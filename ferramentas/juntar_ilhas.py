@@ -4,8 +4,8 @@
 - Concelho e freguesia pelas coordenadas (CAOP 2020, @cartography/pt: municipalities.json e parishes.json), com o
   nome desambiguado como no asfeiras: «Calheta (Madeira)», «Calheta (Açores)», «Lagoa (Açores)».
 - Classificação: a mais alta das que estão em vigor na Wikidata, escrita como no resto do catálogo; estado a partir dela.
-- Ficam de fora os itens que só têm proteção natural (sítio Ramsar, árvore monumental) ou nenhuma em vigor,
-  e as povoações inteiras (ex.: a cidade de Câmara de Lobos).
+- Desde 5 nov 2026 (pedido do Paulo) entram também os que só têm proteção natural (sítio Ramsar, árvore
+  monumental), os sem classificação em vigor («Sem protecção legal») e as povoações inteiras.
 - Não junta itens cujo QID já esteja no catálogo, nem nomes iguais a menos de 100 m de um local que já lá esteja.
 
 Uso: python3 ferramentas/juntar_ilhas.py index.html ilhas.json municipalities.json parishes.json dados/ilhas-AAAA-MM-DD
@@ -18,7 +18,12 @@ from shapely.strtree import STRtree
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from corrigir_locais import norm, toks, km, frase, NOME, LAT, LON, QID  # mesmas regras da revisão
 
-NATURAIS = {'sítio ramsar', 'árvore monumental (funchal)'}
+# Coordenadas erradas na Wikidata (5 nov 2026): três sítios Ramsar apontam para a Horta e Câmara de Lobos para o mar.
+# Fajã dos Cubres: a da Lagoa da Fajã dos Cubres (Q1800460); parques das Flores e de Santa Maria: ponto aproximado no interior da ilha.
+COORD_CERTAS = {'Q5431437': (38.64203, -27.966), 'Q17090631': (39.4100, -31.2150), 'Q16740229': (36.9830, -25.0900),
+                'Q34799706': (32.6500, -16.9770)}
+CLASSIF_EXTRA = {'Q1034530': 'Património geológico (IUGS)'}  # o rótulo só existe em inglês
+NOMES_PT = {'Nature Park of Flores': 'Parque Natural das Flores', 'Nature Park of Santa Maria': 'Parque Natural de Santa Maria'}
 GENERICOS = {'património cultural', 'edifício', 'construção', 'estrutura arquitetónica', 'obra arquitetónica'}
 DISTRITOS_ILHAS = {'31', '32', '41', '42', '43', '44', '45', '46', '47', '48', '49'}  # dicofre: 3x Madeira, 4x Açores
 AMBIGUOS = {'Calheta', 'Lagoa'}
@@ -37,7 +42,7 @@ def peso(c):
         return 4
     if 'municipal' in n or 'valor local' in n:
         return 3
-    if 'quinta madeirense' in n:
+    if 'quinta madeirense' in n or 'ramsar' in n or 'arvore monumental' in n:
         return 2
     if 'incluido' in n:
         return 0.5
@@ -49,14 +54,17 @@ def classif_de(c):
     c = re.sub(r'^Proposto a ', 'Em vias de classificação para ', c)
     return (c.replace('para imóvel de 1.º grau', 'como imóvel de 1.º grau')
              .replace('para imóvel de 2.º grau', 'como imóvel de 2.º grau')
-             .replace('(açores)', '(Açores)'))
+             .replace('(açores)', '(Açores)').replace('Sítio ramsar', 'Sítio Ramsar').replace('(funchal)', '(Funchal)')
+             .replace('(iugs)', '(IUGS)'))
 
 
 def estado_de(c):
     n = norm(c)
     if 'vias' in n:
         return 'Em Vias de Classificação'
-    if n in ('sem proteccao legal', 'quinta madeirense', 'patrimonio mundial provisorio', 'incluido em sitio classificado'):
+    if 'ramsar' in n or 'arvore monumental' in n:
+        return 'Classificado'
+    if n in ('patrimonio geologico (iugs)', 'sem proteccao legal', 'quinta madeirense', 'patrimonio mundial provisorio', 'incluido em sitio classificado'):
         return ''
     return 'Classificado'
 
@@ -94,15 +102,15 @@ def main(html_path, ilhas_path, mun_path, par_path, out_dir):
     novos, fora = [], []
     for q, v in sorted(itens.items(), key=lambda kv: (kv[1]['regiao'], kv[1]['nome'][0])):
         nome = re.sub(r'\s+', ' ', v['nome'][0]).strip()
-        cls = [c for c in v.get('classif', []) if norm(c) not in {norm(x) for x in NATURAIS}]
+        nome = NOMES_PT.get(nome, nome)
+        nome = nome[:1].upper() + nome[1:]
+        cls = v.get('classif', []) or [CLASSIF_EXTRA.get(q, 'Sem protecção legal')]
+        if q in COORD_CERTAS:
+            v['lat'], v['lon'] = COORD_CERTAS[q]
         if q in qids:
             fora.append([q, nome, v['regiao'], 'já está no catálogo']); continue
-        if not cls:
-            fora.append([q, nome, v['regiao'], 'só proteção natural ou nenhuma em vigor: ' + ', '.join(v.get('classif', []))]); continue
         if re.fullmatch(r'Q\d+', nome) or not re.search('[a-zà-ú]', nome, re.I):
             fora.append([q, nome, v['regiao'], 'sem nome']); continue
-        if POVOACOES & set(v.get('tipo', [])):
-            fora.append([q, nome, v['regiao'], 'é uma povoação, não um local a visitar']); continue
         c = classif_de(max(cls, key=peso))
         tipos = [t for t in v.get('tipo', []) if t not in GENERICOS] or v.get('tipo', [''])
         conc, freg, dist, dic = onde(v['lat'], v['lon'])
