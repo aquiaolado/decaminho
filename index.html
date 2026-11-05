@@ -332,7 +332,7 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 $('sf').onsubmit=e=>{
   e.preventDefault(); const q=norm($('q').value.trim()); if(q.length<2) return;
   let hits=M.filter(m=>norm(m.local).split(/[ ,()]+/).join(' ').includes(q));
-  if(!hits.length) hits=M.filter(m=>norm(m.nome+' '+m.alt).includes(q));
+  if(!hits.length) hits=M.filter(m=>norm(m.nome).includes(q));
   if(!hits.length){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta outra localidade.</p>'; $('hero').innerHTML=''; return; }
   // ponto com mais património à volta (centro histórico), em vez da média do concelho
   const sample=hits.length>400?hits.filter((_,i)=>i%Math.ceil(hits.length/400)===0):hits;
