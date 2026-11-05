@@ -336,7 +336,7 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 // procura uma localidade (ou monumento) e devolve o ponto com mais património à volta (centro histórico), em vez da média do concelho
 function findPlace(q){
   let hits=M.filter(m=>norm(m.local).split(/[ ,()]+/).join(' ').includes(q));
-  if(!hits.length) hits=M.filter(m=>norm(m.nome).includes(q));
+  if(!hits.length) hits=M.filter(m=>norm(m.nome+' '+m.alt).includes(q));
   if(!hits.length) return null;
   const sample=hits.length>400?hits.filter((_,i)=>i%Math.ceil(hits.length/400)===0):hits;
   let bestP=sample[0],bestN=-1;
