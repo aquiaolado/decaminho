@@ -6,7 +6,7 @@
 2. Funde «Zona histórica do Porto» na linha «Centro Histórico do Porto, Ponte Luiz I e Mosteiro
    da Serra do Pilar» (a 70 m, o mesmo território); o nome antigo fica em r[12] para a pesquisa.
 
-Uso: python3 ferramentas/correcoes_2026_11_06.py index.html dados/correcoes-2026-11-06
+Uso: python3 ferramentas/correcoes_2026_11_06.py locais.js dados/correcoes-2026-11-06
 """
 import csv, json, os, sys
 

@@ -4,7 +4,7 @@
 O monumentos.gov.pt não tem exportação de dados e não aceita robôs; a Wikidata guarda o número SIPA de cada ficha.
 Para cada item com P1700 e coordenadas em Portugal guarda o número SIPA e, para os que ainda não estão no catálogo
 (QID ou n.º DGPC/P1702), os mesmos campos que wikidata_ilhas.py.
-Uso: python3 ferramentas/wikidata_sipa.py index.html saida.json
+Uso: python3 ferramentas/wikidata_sipa.py locais.js saida.json
 """
 import json, os, sys, time
 

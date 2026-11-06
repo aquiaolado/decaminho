@@ -10,7 +10,7 @@ Um imóvel (NINV) já está no catálogo quando: o NINV ou o código da ficha co
 de 150 m; ou há um local com o mesmo nome a menos de 2 km (o Atlas e a Wikidata às vezes diferem centenas de metros).
 Ponto = média dos centróides dos polígonos do NINV. Concelho e freguesia os do Atlas (concelho pelas coordenadas, CAOP, quando o Atlas indica vários).
 O código (r[9]) só se preenche quando o Atlas liga para a ficha (detalhes.php?code=…).
-Uso: python3 ferramentas/juntar_atlas.py index.html municipalities.json dados/atlas-AAAA-MM-DD
+Uso: python3 ferramentas/juntar_atlas.py locais.js municipalities.json dados/atlas-AAAA-MM-DD
 """
 import csv, json, os, re, sys, time, urllib.parse, urllib.request
 from shapely.geometry import shape, Point

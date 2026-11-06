@@ -1,0 +1,14 @@
+# De Caminho: compressão e cache (Hostinger / LiteSpeed). Se algum módulo não existir, a regra é ignorada.
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+<IfModule mod_headers.c>
+  # o locais.js é pedido sempre com ?v=versão: pode ficar guardado um ano
+  <Files "locais.js">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </Files>
+  # o sw.js e as páginas têm de ser sempre verificados
+  <FilesMatch "^(sw\.js|index\.html)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

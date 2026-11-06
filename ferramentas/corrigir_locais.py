@@ -7,9 +7,9 @@ espaços a mais nos nomes; retira o «Megalitismo Alentejano» (conjunto temáti
 Passo 2: funde duplicados claros (mesmo QID no mesmo sítio, ou nome igual a menos de 100 m sem QIDs
 diferentes). A linha que fica recebe os campos em falta das outras e os outros nomes em r[12] (separados por |).
 
-Uso: python3 ferramentas/corrigir_locais.py index.html municipalities.json dados/correcoes-AAAA-MM-DD
+Uso: python3 ferramentas/corrigir_locais.py locais.js municipalities.json dados/correcoes-AAAA-MM-DD
   municipalities.json = limites dos concelhos (CAOP 2020, pacote npm @cartography/pt, dist/municipalities.json).
-Precisa de shapely (pip install shapely). Escreve o index.html no lugar e os registos CSV na pasta indicada.
+Precisa de shapely (pip install shapely). Escreve o locais.js no lugar e os registos CSV na pasta indicada.
 """
 import csv, json, math, os, re, sys, unicodedata as U
 from collections import Counter, defaultdict

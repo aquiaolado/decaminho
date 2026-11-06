@@ -4,7 +4,7 @@
 Lê coordenadas-diferentes.csv (mesmo nome a menos de 2 km, ponto a mais de 150 m do do Atlas) e muda o ponto
 da linha do catálogo para o do Atlas (média dos centróides dos polígonos oficiais). Se a linha não tiver código
 (r[9]) e o Atlas ligar para a ficha, preenche-o. Decisão do Paulo, 6/11/2026.
-Uso: python3 ferramentas/coordenadas_atlas.py index.html dados/atlas-AAAA-MM-DD/coordenadas-diferentes.csv
+Uso: python3 ferramentas/coordenadas_atlas.py locais.js dados/atlas-AAAA-MM-DD/coordenadas-diferentes.csv
 """
 import csv, json, sys, os
 
