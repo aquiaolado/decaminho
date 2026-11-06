@@ -33,7 +33,14 @@ button.pri{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:
 button:hover{filter:brightness(.97)}
 #map{height:34vh;min-height:200px;background:var(--soft)}
 main{flex:1;overflow:auto;padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
-.search{display:flex;gap:8px;margin-bottom:10px}
+.search{display:flex;gap:8px;margin-bottom:10px;position:relative}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 4px);list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 24px rgba(60,40,20,.18);z-index:1500;overflow:hidden;max-height:60vh;overflow-y:auto}
+.sug li{padding:9px 14px;cursor:pointer;display:flex;flex-direction:column;gap:1px;border-top:1px solid var(--line)}
+.sug li:first-child{border-top:0}
+.sug li[aria-selected=true],.sug li:hover{background:var(--soft)}
+.sug .sn{font-weight:600;line-height:1.3}
+.sug .ss{font-size:12px;color:var(--mut)}
+#pdestl{position:relative}
 .search input{flex:1;min-width:0;font:inherit;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .search input:focus{outline:2px solid var(--acc2);outline-offset:1px}
 .ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px;font-size:13px;color:var(--mut)}
@@ -227,8 +234,9 @@ function initMap(){
   const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
   s.onload=initMap; s.onerror=()=>{$('map').style.display='none';}; document.head.appendChild(s);
 })();
-function simulate(lat,lon,label){ startLabel=label||'ponto escolhido no mapa';  heading=null; prev=null; announced.clear(); setPos(lat,lon,null); $('st').textContent='Posição simulada'; }
+function simulate(lat,lon,label,f){ focus=f||null; startLabel=label||'ponto escolhido no mapa';  heading=null; prev=null; announced.clear(); setPos(lat,lon,null); $('st').textContent='Posição simulada'; }
 
+let focus=null; // local escolhido nas sugestões: aparece primeiro
 let startLabel='', pos=null, prev=null, heading=null, watch=null, lock=null;
 const announced = new Set();
 
@@ -255,6 +263,7 @@ function update(){
   // em viagem (GPS): o mais perto primeiro. A explorar um sítio: o mais interessante primeiro, pesando a distância
   if(watch!=null) near.sort((a,b)=>a.d-b.d);
   else { for(const x of near) x.r=scoreOf(x.m)/(1+x.d*1.5); near.sort((a,b)=>b.r-a.r); }
+  if(focus){ const i=near.findIndex(x=>x.m===focus); if(i>0) near.unshift(near.splice(i,1)[0]); }
   render(near.slice(0,40));
 }
 
@@ -369,9 +378,14 @@ function findPlace(q){
   let hits=pick(x=>x.c===q||x.c0===q);
   if(!hits.length) hits=pick(x=>x.l.includes(w));
   if(!hits.length) hits=pick(x=>x.l.includes(q));
-  if(!hits.length) hits=pick(x=>x.n.includes(w));
-  if(!hits.length) hits=pick(x=>x.n.includes(q));
+  if(hits.length) return densest(hits);
+  hits=pick(x=>x.n.includes(w)); if(!hits.length) hits=pick(x=>x.n.includes(q));
   if(!hits.length) return null;
+  // pesquisa pelo nome de um monumento: vai para o mais importante com esse nome e mostra-o primeiro
+  const m=hits.reduce((a,b)=>scoreOf(b)>scoreOf(a)?b:a);
+  return {lat:m.lat,lon:m.lon,focus:m};
+}
+function densest(hits){
   // ponto com mais património à volta (400 m); grelha de células para não comparar todos com todos
   const G=new Map(), cell=(a,b)=>Math.floor(a/.006)+':'+Math.floor(b/.008);
   for(const o of hits){ const k=cell(o.lat,o.lon); if(!G.has(k)) G.set(k,[]); G.get(k).push(o); }
@@ -386,10 +400,58 @@ $('sf').onsubmit=e=>{
   e.preventDefault(); const q=norm($('q').value.trim()); if(q.length<2) return;
   const P=findPlace(q);
   if(!P){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta outra localidade.</p>'; $('hero').innerHTML=''; return; }
-  const lat=P.lat, lon=P.lon;
-  if(watch!=null) $('go').click();
-  simulate(lat,lon,$('q').value.trim()); if(map) map.setView([lat,lon],plan.on?14:12);
+  goTo(P,$('q').value.trim());
 };
+function goTo(P,label){
+  if(watch!=null) $('go').click();
+  simulate(P.lat,P.lon,label,P.focus); if(map) map.setView([P.lat,P.lon],P.focus?15:plan.on?14:12);
+}
+
+// ---------- sugestões enquanto se escreve ----------
+let PL=null;
+function places(){ if(PL) return PL; const X=prepIX(), mp=new Map();
+  M.forEach((m,i)=>{ const parts=m.local.split(', '), conc=parts.pop(), freg=parts.join(', ');
+    const add=(label,kind,sub)=>{ const k=kind+'|'+label+'|'+sub; let o=mp.get(k); if(!o){o={label,kind,sub,key:words(label),n:0,hits:[]};mp.set(k,o);} o.n++; o.hits.push(m); };
+    if(conc) add(conc,'concelho','');
+    if(freg && freg.length<45 && !/^uni[aã]o/i.test(freg) && norm(freg)!==norm(conc)) add(freg,'freguesia',conc); });
+  return PL=[...mp.values()]; }
+function suggest(q){
+  const ph=words(q).trim(), all=ph.split(' ').filter(Boolean); if(!all.length||q.trim().length<2) return [];
+  // palavras pequenas («de», «da»…) só contam na frase inteira; a última palavra pode estar a meio
+  const STOP=new Set(['de','da','do','das','dos','e','a','o','em','na','no']);
+  const t=all.filter((w,i)=>i===all.length-1||!STOP.has(w));
+  const ok=key=>t.every(w=>key.includes(' '+w));
+  const fit=key=>(key.startsWith(' '+ph)?12:key.includes(' '+ph)?10:0);
+  // terras e monumentos numa só lista: primeiro o que tem a frase escrita, depois o mais importante
+  const pl=places().filter(p=>ok(p.key)).map(p=>({r:fit(p.key)+(p.kind==='concelho'?14:6)+Math.min(Math.log2(p.n),4),label:p.label,sub:p.kind==='concelho'?'concelho · '+p.n+' locais':'freguesia · '+p.sub,go:()=>densest(p.hits)}))
+    .sort((a,b)=>b.r-a.r).slice(0,3);
+  let mo=[]; if(q.trim().length>=3){ const X=prepIX(); for(let i=0;i<M.length;i++) if(ok(X[i].n)) mo.push({m:M[i],r:fit(X[i].n)+scoreOf(M[i])});
+    mo=mo.sort((a,b)=>b.r-a.r).slice(0,6).map(({m,r})=>({r,label:short(m.nome),sub:(/^patrim[oó]nio( cultural)?$/i.test(m.tipo||'')?'':cap(m.tipo)+' · ')+m.local.split(', ').pop(),go:()=>({lat:m.lat,lon:m.lon,focus:m})})); }
+  return pl.concat(mo).sort((a,b)=>b.r-a.r).slice(0,6);
+}
+function attachSuggest(inp,onPick){
+  const box=document.createElement('ul'); box.className='sug'; box.id=inp.id+'-sug'; box.setAttribute('role','listbox'); box.hidden=true;
+  inp.parentNode.appendChild(box); inp.setAttribute('role','combobox'); inp.setAttribute('aria-autocomplete','list'); inp.setAttribute('aria-controls',box.id); inp.setAttribute('aria-expanded','false'); inp.autocomplete='off';
+  let items=[], sel=-1, tm;
+  const close=()=>{ box.hidden=true; box.innerHTML=''; items=[]; inp.setAttribute('aria-expanded','false'); inp.removeAttribute('aria-activedescendant'); sel=-1; };
+  const mark=()=>{ [...box.children].forEach((li,i)=>li.setAttribute('aria-selected',i===sel?'true':'false')); if(sel>=0) inp.setAttribute('aria-activedescendant',box.id+'-'+sel); else inp.removeAttribute('aria-activedescendant'); };
+  const pick=i=>{ const it=items[i]; if(!it) return; inp.value=it.label; close(); onPick(it); };
+  const show=()=>{ items=suggest(inp.value); sel=-1; if(!items.length){ close(); return; }
+    box.innerHTML=items.map((it,i)=>`<li role="option" id="${box.id}-${i}" aria-selected="false" data-i="${i}"><span class="sn">${esc(it.label)}</span><span class="ss">${esc(it.sub)}</span></li>`).join('');
+    box.hidden=false; inp.setAttribute('aria-expanded','true'); };
+  inp.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(show,120); });
+  inp.addEventListener('keydown',e=>{ if(box.hidden) return;
+    if(e.key==='ArrowDown'){ sel=(sel+1)%items.length; mark(); e.preventDefault(); }
+    else if(e.key==='ArrowUp'){ sel=(sel-1+items.length)%items.length; mark(); e.preventDefault(); }
+    else if(e.key==='Enter' && sel>=0){ e.preventDefault(); pick(sel); }
+    else if(e.key==='Escape'){ close(); } });
+  box.addEventListener('mousedown',e=>e.preventDefault());
+  box.addEventListener('click',e=>{ const li=e.target.closest('li'); if(li) pick(+li.dataset.i); });
+  inp.addEventListener('blur',()=>setTimeout(close,100));
+  return close;
+}
+const closeQ=attachSuggest($('q'),it=>goTo(it.go(),it.label));
+$('sf').addEventListener('submit',()=>closeQ());
 document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){$('q').value=b.dataset.q;$('sf').requestSubmit();}});
 $('toast').onclick=()=>{ $('toast').style.display='none'; };
 function fsum(){ const c=$('cls'); $('fsum').textContent=[$('rad').value+' km',c.options[c.selectedIndex].text,$('frente').checked?'à frente':'',$('voz').checked?'':'sem voz'].filter(Boolean).join(' · '); }
@@ -475,7 +537,7 @@ function makePlan(){
   if(!pos){ alert('Escolhe primeiro o ponto de partida: escreve uma localidade, usa o GPS ou toca no mapa.'); return; }
   plan.start={lat:pos.lat,lon:pos.lon}; plan.speed=+$('pspeed').value; plan.loop=$('pshape').value==='loop'; plan.end=null;
   if($('pshape').value==='ab' && $('pmode').value!=='deriva'){
-    const q=$('pdest').value.trim(); const P=q.length>=2?findPlace(norm(q)):null;
+    const q=$('pdest').value.trim(); const P=destPick&&destPick.label===q?destPick.go():q.length>=2?findPlace(norm(q)):null;
     if(!P){ alert(q?'Não encontrei o destino “'+q+'”. Experimenta outra localidade.':'Escreve o destino.'); return; }
     plan.end=P; plan.endLabel=q;
   }
@@ -564,11 +626,12 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   if(pos) $('pstart').textContent=startLabel||'a tua localização';
 });
 $('pbuild').onclick=makePlan;
+let destPick=null; attachSuggest($('pdest'),it=>{destPick=it;});
 
 function collection(c){
   if(!c) return ''; let n=0,k=0; for(const m of M){ if(Math.abs(m.lat-c.lat)>.02||Math.abs(m.lon-c.lon)>.026) continue; if(dist(c.lat,c.lon,m.lat,m.lon)<=1.5){ n++; if(KNOWN.has(key(m))) k++; } }
   if(!n) return ''; const pc=Math.round(100*k/n);
-  return `<div class="coll">A tua coleção aqui: conheces <b>${k}</b> de <b>${n}</b> locais classificados num raio de 1,5 km.<div class="bar"><i style="width:${pc}%"></i></div></div>`;
+  return `<div class="coll">A tua coleção aqui: conheces <b>${k}</b> de <b>${n}</b> locais de património num raio de 1,5 km.<div class="bar"><i style="width:${pc}%"></i></div></div>`;
 }
 async function story(m){ let msg=''; if(m.wp){ try{ let txt=WPC.get(m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(m.wp,txt);} if(txt) msg=txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} } return msg; }
 function startDeriva(){
