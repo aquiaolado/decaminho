@@ -40,6 +40,14 @@ main{flex:1;overflow:auto;padding:14px 16px calc(16px + env(safe-area-inset-bott
 .ctl select{font:inherit;padding:5px 8px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .ctl label{display:flex;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
 .ctl label:has(select){padding:2px 4px 2px 10px}
+.filt{margin-bottom:12px}
+.filt summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);width:max-content;max-width:100%}
+.filt summary::-webkit-details-marker{display:none}
+.filt summary::after{content:"";width:7px;height:7px;border:solid var(--mut);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 2px;transition:transform .15s}
+.filt[open] summary::after{transform:rotate(-135deg);margin-top:3px}
+.filt .fk{font-weight:600;color:var(--ink)}
+#fsum{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.filt[open] .ctl{margin-top:10px;margin-bottom:4px}
 .ctl input[type=checkbox]{accent-color:var(--acc)}
 .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:16px;overflow:hidden;box-shadow:var(--sh)}
 .hero .ph{width:100%;height:190px;object-fit:cover;display:block;background:var(--soft)}
@@ -65,7 +73,7 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 .welcome p{color:var(--mut);font-size:14px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 .empty{color:var(--mut);padding:20px 0;text-align:center}
-#toast{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:#fff;padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
+#toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:#fff;padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
 footer{font-size:11px;color:var(--mut);padding:18px 0 4px;line-height:1.5}
 footer a{color:var(--mut)}
 footer .fl{font-size:13px;margin-bottom:8px}
@@ -111,7 +119,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .coll .bar i{display:block;height:100%;background:var(--acc)}
 .numi{background:var(--acc);color:#fff;border-radius:50%;width:24px;height:24px;font:600 12px/24px Inter,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
 .numi.p{background:var(--acc2)}
-@media (max-width:520px){.st{font-size:0;gap:0}.brand small{display:none}header .pri{padding:8px 12px}}
+@media (max-width:520px){.st{font-size:0;gap:0}.brand small{display:none}header .pri{padding:8px 12px}.brand h1{font-size:19px}#map{height:30vh}.hero .ph{height:160px}.welcome{padding:16px}.welcome h3{font-size:20px}}
 @media (min-width:960px){
   body{display:grid;grid-template-columns:460px 1fr;grid-template-rows:auto 1fr;height:100vh}
   header{grid-column:1/3;padding:14px 24px}
@@ -136,6 +144,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   <form class="search" id="sf"><input id="q" placeholder="Onde estás ou para onde vais? Ex.: Tomar" aria-label="Localidade"><button>Ver</button></form>
   <div class="tabs"><button type="button" class="on" data-tab="road">Na estrada</button><button type="button" data-tab="plan">Planear visita</button></div>
   <div id="road">
+  <details class="filt" id="filt"><summary><span class="fk">Filtros</span> <span id="fsum"></span></summary>
   <div class="ctl">
     <label>Raio <select id="rad"><option value="5">5 km</option><option value="15" selected>15 km</option><option value="30">30 km</option><option value="50">50 km</option></select></label>
     <label><select id="cls">
@@ -146,6 +155,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
     <label><input type="checkbox" id="frente" checked> À minha frente</label>
     <label><input type="checkbox" id="voz" checked> Voz</label>
   </div>
+  </details>
   <div id="hero"></div>
   <div id="list"><div class="welcome">
     <h3>O que há de caminho?</h3>
@@ -194,7 +204,7 @@ function bearing(a,b,c,d){const y=Math.sin(rad(d-b))*Math.cos(rad(c));const x=Ma
 const km = d=>d<1?Math.round(d*1000)+' m':d.toLocaleString('pt-PT',{minimumFractionDigits:2,maximumFractionDigits:2})+' km';
 const thumb = (f,w=400)=>f?'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width='+w:'';
 const esc = s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const classifTxt=m=>semProt(m)?'Património inventariado (sem proteção legal)':(m.classif||'Património classificado');
+const classifTxt=m=>semProt(m)?'Inventariado, sem proteção legal':(m.classif||'Património classificado');
 // ligação para mais informação: ficha oficial (DGPC) ou, se não houver, a Wikidata (as fichas SIPA abrem só a página inicial do monumentos.gov.pt)
 const fichaUrl=m=>m.code?'https://imovel.patrimoniocultural.gov.pt/detalhes.php?code='+encodeURIComponent(m.code):'';
 const wdUrl=m=>m.qid?'https://www.wikidata.org/wiki/'+encodeURIComponent(m.qid):'';
@@ -242,7 +252,9 @@ function update(){
     if(ahead){const diff=Math.abs(((b-heading+540)%360)-180); if(diff>55 && d>0.3) continue;}
     near.push({m,d,b});
   }
-  near.sort((a,b)=>a.d-b.d);
+  // em viagem (GPS): o mais perto primeiro. A explorar um sítio: o mais interessante primeiro, pesando a distância
+  if(watch!=null) near.sort((a,b)=>a.d-b.d);
+  else { for(const x of near) x.r=scoreOf(x.m)/(1+x.d*1.5); near.sort((a,b)=>b.r-a.r); }
   render(near.slice(0,40));
 }
 
@@ -257,7 +269,7 @@ function render(list){
   if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+km(x.d)).addTo(layer));
   const t = list[0];
   showHero(t);
-  $('list').innerHTML = '<h2>Também por perto</h2>'+list.slice(1).map((x,i)=>`<div class="item" data-i="${i+1}">
+  $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" data-i="${i+1}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d">${km(x.d)}</div></div>`).join('');
@@ -301,8 +313,9 @@ let toastT;
 function alertUser(x){
   const nm=short(x.m.nome).replace('…','');
   const msg=aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, a '+km(x.d)+', tens '+nm+'.';
-  $('toast').textContent=msg; $('toast').style.display='block';
-  clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000);
+  // o cartão já mostra o mesmo: o aviso por cima só faz sentido em viagem, com o GPS ligado
+  if(watch!=null){ $('toast').textContent=msg; $('toast').style.display='block';
+  clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
   if(navigator.vibrate) navigator.vibrate([150,80,150]);
   if($('voz').checked && 'speechSynthesis' in window && watch!=null){
     const u=new SpeechSynthesisUtterance(msg.replace(/(\d+),(\d+) km/,'$1 vírgula $2 quilómetros'));
@@ -378,7 +391,11 @@ $('sf').onsubmit=e=>{
   simulate(lat,lon,$('q').value.trim()); if(map) map.setView([lat,lon],plan.on?14:12);
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){$('q').value=b.dataset.q;$('sf').requestSubmit();}});
-['rad','cls','frente'].forEach(id=>$(id).onchange=()=>{announced.clear();update();});
+$('toast').onclick=()=>{ $('toast').style.display='none'; };
+function fsum(){ const c=$('cls'); $('fsum').textContent=[$('rad').value+' km',c.options[c.selectedIndex].text,$('frente').checked?'à frente':'',$('voz').checked?'':'sem voz'].filter(Boolean).join(' · '); }
+['rad','cls','frente'].forEach(id=>$(id).onchange=()=>{announced.clear();fsum();update();});
+$('voz').addEventListener('change',fsum); fsum();
+if(matchMedia('(min-width:960px)').matches) $('filt').open=true;
 document.addEventListener('visibilitychange',async()=>{ if(document.visibilityState==='visible' && watch!=null && 'wakeLock' in navigator){ try{lock=await navigator.wakeLock.request('screen');}catch(e){} }});
 
 // ================= Planear visita =================
