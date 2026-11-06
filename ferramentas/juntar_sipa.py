@@ -9,7 +9,7 @@
 - Os que ficam a menos de 75 m de outro local com nome diferente entram, mas vão para a lista a rever.
 
 r[12] passa a existir em todas as linhas que têm número SIPA (vazio quando não há outros nomes).
-Uso: python3 ferramentas/juntar_sipa.py index.html sipa.json municipalities.json parishes.json dados/sipa-AAAA-MM-DD
+Uso: python3 ferramentas/juntar_sipa.py locais.js sipa.json municipalities.json parishes.json dados/sipa-AAAA-MM-DD
 """
 import csv, json, os, re, sys, urllib.parse
 from shapely.geometry import shape, Point

@@ -8,8 +8,8 @@
   monumental), os sem classificação em vigor («Sem protecção legal») e as povoações inteiras.
 - Não junta itens cujo QID já esteja no catálogo, nem nomes iguais a menos de 100 m de um local que já lá esteja.
 
-Uso: python3 ferramentas/juntar_ilhas.py index.html ilhas.json municipalities.json parishes.json dados/ilhas-AAAA-MM-DD
-Escreve o index.html no lugar e, na pasta indicada, locais-juntados.csv e locais-de-fora.csv.
+Uso: python3 ferramentas/juntar_ilhas.py locais.js ilhas.json municipalities.json parishes.json dados/ilhas-AAAA-MM-DD
+Escreve o locais.js no lugar e, na pasta indicada, locais-juntados.csv e locais-de-fora.csv.
 """
 import csv, json, os, re, sys, urllib.parse
 from shapely.geometry import shape, Point
