@@ -131,6 +131,10 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .coll .bar i{display:block;height:100%;background:var(--acc)}
 .numi{background:var(--acc);color:var(--on);border-radius:50%;width:24px;height:24px;font:600 12px/24px Inter,sans-serif;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
 .numi.p{background:var(--acc2)}
+.mc div{width:100%;height:100%;border-radius:50%;background:rgba(122,46,31,.88);color:#fff;display:flex;align-items:center;justify-content:center;font:600 11px Inter,sans-serif;box-shadow:0 0 0 3px rgba(122,46,31,.25)}
+.lgd{background:var(--card);color:var(--ink);border-radius:10px;padding:6px 10px;font-size:11px;line-height:1.6;box-shadow:var(--sh);max-width:230px}
+.lgd summary{cursor:pointer;font-weight:600}
+.lgd i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid #fff}
 @media (max-width:520px){.st{font-size:0;gap:0}.brand small{display:none}header .pri{padding:8px 12px}.brand h1{font-size:19px}#map{height:30vh}.hero .ph{height:160px}.welcome{padding:16px}.welcome h2{font-size:20px}}
 @media (min-width:960px){
   body{display:grid;grid-template-columns:460px 1fr;grid-template-rows:auto 1fr;height:100vh}
@@ -224,22 +228,75 @@ const aqui=d=>d<0.05;
 const DIRS=['norte','nordeste','este','sudeste','sul','sudoeste','oeste','noroeste'];
 
 // mapa
-let map=null, layer=null, meMarker=null, lastList=[];
+let map=null, layer=null, meMarker=null, lastList=[], allLayer=null;
+// cores por classificação (iguais na legenda)
+const CATS=[['Património mundial e monumentos nacionais','#7a2e1f',6],['Interesse público','#b4532a',5],['Interesse municipal','#d9913a',4.5],['Em vias, em estudo ou em sítio classificado','#8c7a5b',4],['Inventariado, sem proteção legal','#a39e96',3]];
+function catOf(m){ const c=norm(m.classif);
+  if(/sem protec/.test(c)) return 4;
+  if(/vias|estudo|incluido/.test(c)) return 3;
+  if(/mundial|monumento nacional/.test(c)) return 0;
+  if(/interesse publico/.test(c)) return 1;
+  if(/municipal/.test(c)) return 2;
+  return 3; }
 function initMap(){
   if(!window.L){ $('map').style.display='none'; return; }
   try{
-    map=L.map('map',{zoomControl:false,keyboard:true}).setView(pos?[pos.lat,pos.lon]:[39.6,-8.0],pos?11:7);
+    map=L.map('map',{zoomControl:false,keyboard:true,preferCanvas:true}).setView(pos?[pos.lat,pos.lon]:[39.6,-8.0],pos?11:7);
     L.control.zoom({position:'topright',zoomInTitle:'Aproximar',zoomOutTitle:'Afastar'}).addTo(map);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     layer=L.layerGroup().addTo(map); plan.layer=L.layerGroup();
     map.on('click',e=>{ if(watch!=null) return; simulate(e.latlng.lat,e.latlng.lng); });
     if(pos) setPos(pos.lat,pos.lon,null);
+    // todos os locais, agrupados (Supercluster); se não carregar, ficam só os 40 mais perto
+    const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/supercluster@8.0.1/dist/supercluster.min.js';
+    s.onload=()=>(window.requestIdleCallback||setTimeout)(buildAll); document.head.appendChild(s);
   }catch(e){ map=null; $('map').style.display='none'; }
 }
 (function(){
   const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
   s.onload=initMap; s.onerror=()=>{$('map').style.display='none';}; document.head.appendChild(s);
 })();
+// índice de grupos: calculado uma vez (e de novo quando muda o filtro); no mapa só se desenha o que se vê
+let SC=null;
+function buildAll(){
+  if(!map||!window.Supercluster) return;
+  const first=!allLayer;
+  if(first){
+    allLayer=L.layerGroup();
+    map.on('moveend',drawAll);
+    const lg=L.control({position:'bottomleft'});
+    lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join(''); L.DomEvent.disableClickPropagation(d); return d; };
+    lg.addTo(map);
+  }
+  const pts=[]; for(let i=0;i<M.length;i++){ const m=M[i]; if(filt(m)) pts.push({type:'Feature',properties:{i},geometry:{type:'Point',coordinates:[m.lon,m.lat]}}); }
+  SC=new Supercluster({radius:64,maxZoom:15,minPoints:3}).load(pts);
+  if(first && !plan.on) allLayer.addTo(map);
+  drawAll();
+}
+function drawAll(){
+  if(!SC||!allLayer||!map.hasLayer(allLayer)) return;
+  allLayer.clearLayers();
+  const b=map.getBounds().pad(.2), z=Math.round(map.getZoom());
+  for(const f of SC.getClusters([b.getWest(),b.getSouth(),b.getEast(),b.getNorth()],z)){
+    const [lon,lat]=f.geometry.coordinates;
+    if(f.properties.cluster){
+      const n=f.properties.point_count, sz=n<10?26:n<100?32:n<1000?38:44, id=f.properties.cluster_id;
+      L.marker([lat,lon],{icon:L.divIcon({html:'<div><span>'+n.toLocaleString('pt-PT')+'</span></div>',className:'mc',iconSize:[sz,sz]}),keyboard:false,title:n+' locais'})
+        .on('click',()=>map.setView([lat,lon],Math.min(SC.getClusterExpansionZoom(id),17))).addTo(allLayer);
+    } else {
+      const m=M[f.properties.i], c=CATS[catOf(m)];
+      L.circleMarker([lat,lon],{radius:c[2]+1,color:'#fff',weight:1,fillColor:c[1],fillOpacity:.92})
+        .bindTooltip(esc(short(m.nome)),{direction:'top',offset:[0,-4]}).on('click',()=>pickOnMap(m)).addTo(allLayer);
+    }
+  }
+  if(layer) layer.eachLayer(l=>l.bringToFront&&l.bringToFront());
+}
+function pickOnMap(m){
+  // em viagem, mostra o local sem mexer na posição; a explorar, vai até lá
+  if(watch!=null && pos){ showHero({m,d:dist(pos.lat,pos.lon,m.lat,m.lon),b:bearing(pos.lat,pos.lon,m.lat,m.lon)}); }
+  else goTo({lat:m.lat,lon:m.lon,focus:m},short(m.nome));
+  window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0);
+}
 function simulate(lat,lon,label,f){ focus=f||null; startLabel=label||'ponto escolhido no mapa';  heading=null; prev=null; announced.clear(); setPos(lat,lon,null); $('st').textContent='Posição simulada'; }
 
 let focus=null; // local escolhido nas sugestões: aparece primeiro
@@ -281,7 +338,8 @@ function render(list){
     $('list').innerHTML='<p class="empty">Nada classificado neste raio'+($('frente').checked&&heading!=null?' à tua frente':'')+'. Experimenta aumentar o raio.</p>';
     return;
   }
-  if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+km(x.d)).addTo(layer));
+  if(layer && allLayer) layer.addLayer(L.circleMarker([list[0].m.lat,list[0].m.lon],{radius:11,color:'#7a2e1f',weight:3,fill:false,interactive:false}));
+  else if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+km(x.d)).addTo(layer));
   const t = list[0];
   showHero(t);
   $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i+1}">
@@ -462,7 +520,7 @@ $('sf').addEventListener('submit',()=>closeQ());
 document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){$('q').value=b.dataset.q;$('sf').requestSubmit();}});
 $('toast').onclick=()=>{ $('toast').style.display='none'; };
 function fsum(){ const c=$('cls'); $('fsum').textContent=[$('rad').value+' km',c.options[c.selectedIndex].text,$('frente').checked?'à frente':'',$('voz').checked?'':'sem voz'].filter(Boolean).join(' · '); }
-['rad','cls','frente'].forEach(id=>$(id).onchange=()=>{announced.clear();fsum();update();});
+['rad','cls','frente'].forEach(id=>$(id).onchange=()=>{announced.clear();fsum();update();if(id==='cls'&&allLayer) buildAll();});
 $('voz').addEventListener('change',fsum); fsum();
 if(matchMedia('(min-width:960px)').matches) $('filt').open=true;
 document.addEventListener('visibilitychange',async()=>{ if(document.visibilityState==='visible' && watch!=null && 'wakeLock' in navigator){ try{lock=await navigator.wakeLock.request('screen');}catch(e){} }});
@@ -628,7 +686,7 @@ async function planTick(){
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.tabs button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});
   plan.on=b.dataset.tab==='plan'; $('road').hidden=plan.on; $('plan').hidden=!plan.on; $('hero').hidden=plan.on;
-  if(map&&layer&&plan.layer){ if(plan.on){map.removeLayer(layer);plan.layer.addTo(map);} else {map.removeLayer(plan.layer);layer.addTo(map);} }
+  if(map&&layer&&plan.layer){ if(plan.on){map.removeLayer(layer);if(allLayer)map.removeLayer(allLayer);plan.layer.addTo(map);} else {map.removeLayer(plan.layer);if(allLayer){allLayer.addTo(map);drawAll();}layer.addTo(map);} }
   if(plan.on && !$('pt').dataset.set){ const n=nowMin(); $('pt').value=hm(Math.ceil(n/15)*15); $('pt').dataset.set=1; }
   if(pos) $('pstart').textContent=startLabel||'a tua localização';
 });
