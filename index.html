@@ -52,6 +52,10 @@ main{flex:1;overflow:auto;padding:14px 16px calc(16px + env(safe-area-inset-bott
 .ctl select{font:inherit;padding:5px 8px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
 .ctl label{display:flex;gap:6px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
 .ctl label:has(select){padding:2px 4px 2px 10px}
+.ctl label.dest{position:relative;padding:2px 4px 2px 10px}
+.ctl label.dest input{font:inherit;border:0;background:transparent;color:var(--ink);width:150px;padding:3px 4px;outline-offset:2px}
+.ctl label.dest .sug{left:0;top:100%;min-width:240px}
+.item .d small{display:block;font-size:11px;font-weight:400;color:var(--mut)}
 .filt{margin-bottom:12px}
 .filt summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);width:max-content;max-width:100%}
 .filt summary::-webkit-details-marker{display:none}
@@ -168,6 +172,8 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
       <option value="top">Monumentos e interesse público</option>
       <option value="mn">Só Monumentos Nacionais</option>
     </select></label>
+    <label>Vou <select id="perf"><option value="carro" selected>de carro</option><option value="pe">a pé</option><option value="bicicleta">de bicicleta</option></select></label>
+    <label class="dest">Para onde vais <input id="dest" placeholder="opcional" aria-label="Para onde vais (opcional): mostramos o desvio real pela estrada"></label>
     <label><input type="checkbox" id="frente" checked> À minha frente</label>
     <label><input type="checkbox" id="voz" checked> Voz</label>
   </div>
@@ -200,13 +206,14 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
   <footer>
     <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a></nav>
-    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons. Mapa © OpenStreetMap.
+    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap.
     <br><span id="cnt"></span>
   </footer>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script src="locais.js?v=bcc87c5309"></script>
+<script src="desvio.js"></script>
 <script>
 const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
@@ -311,9 +318,38 @@ function filt(m){
   return true;
 }
 
+// ---------- distância e desvio reais pela estrada (desvio.js, OSRM gratuito) ----------
+// sem destino: distância pela estrada até cada local. Com destino: desvio = (aqui → local → destino) − (aqui → destino).
+// Pede-se uma tabela de cada vez, só quando a posição muda de forma visível (regras de uso do OSRM público).
+let roadDest=null;
+const ROAD={res:new Map(),at:null,sig:'',pend:false,wait:false,last:0,fail:0};
+const rkey=m=>m.lat+','+m.lon;
+const roadSig=()=>$('perf').value+'|'+(roadDest?roadDest.lat+','+roadDest.lon:'');
+// fresh: perto de onde se pediu (não vale a pena pedir outra vez). usable: ainda serve para mostrar enquanto chega a nova
+function roadNear(car,other){
+  if(!ROAD.at||ROAD.sig!==roadSig()) return false;
+  return dist(ROAD.at.lat,ROAD.at.lon,pos.lat,pos.lon) < ($('perf').value==='carro'?car:other); }
+const roadFresh=()=>roadNear(0.2,0.06), roadUsable=()=>roadNear(1.5,0.3);
+function roadAsk(list){
+  if(typeof Desvio==='undefined'||!list.length||ROAD.pend) return;
+  const fresh=roadFresh(); if(fresh && list.every(x=>ROAD.res.has(rkey(x.m)))) { ROAD.wait=false; return; }
+  // sem rede ou serviço em baixo: espera mais antes de voltar a tentar
+  const gap=fresh?8000:ROAD.fail?Math.min(60000,5000*2**ROAD.fail):(watch!=null?6000:1200);
+  if(Date.now()-ROAD.last<gap){ if(!ROAD.tm) ROAD.tm=setTimeout(()=>{ROAD.tm=null;update();},gap-(Date.now()-ROAD.last)+50); return; }
+  const at={lat:pos.lat,lon:pos.lon}, sig=roadSig(), pts=list.slice(0,Desvio.MAX_PONTOS-2).map(x=>({lat:x.m.lat,lon:x.m.lon}));
+  const op={perfil:$('perf').value};
+  ROAD.pend=true; ROAD.last=Date.now(); if(!roadUsable()) ROAD.wait=true;
+  (roadDest?Desvio.desvios(at,roadDest,pts,op).then(r=>r.lista):Desvio.distancias(at,pts,op)).then(vals=>{
+    if(sig!==roadSig()) return;
+    if(!fresh||!ROAD.at){ ROAD.res=new Map(); }
+    ROAD.at=at; ROAD.sig=sig; ROAD.fail=0;
+    pts.forEach((p,i)=>ROAD.res.set(p.lat+','+p.lon,vals[i]));
+  }).catch(()=>{ ROAD.fail++; }).finally(()=>{ ROAD.pend=false; ROAD.wait=false; update(); });
+}
 function update(){
   if(!pos) return;
-  const r = +$('rad').value, ahead = $('frente').checked && heading!=null;
+  const r = +$('rad').value, ahead = $('frente').checked && heading!=null && !roadDest;
+  const base = roadDest?dist(pos.lat,pos.lon,roadDest.lat,roadDest.lon):0;
   const near = [];
   for(const m of M){
     if(Math.abs(m.lat-pos.lat)>r/90 || Math.abs(m.lon-pos.lon)>r/70) continue;
@@ -321,13 +357,31 @@ function update(){
     const d = dist(pos.lat,pos.lon,m.lat,m.lon); if(d>r) continue;
     const b = bearing(pos.lat,pos.lon,m.lat,m.lon);
     if(ahead){const diff=Math.abs(((b-heading+540)%360)-180); if(diff>55 && d>0.3) continue;}
-    near.push({m,d,b});
+    // com destino: só o que fica no caminho (desvio em linha reta até 40% do raio)
+    let ds=null; if(roadDest){ ds=d+dist(m.lat,m.lon,roadDest.lat,roadDest.lon)-base; if(ds>Math.max(2,r*.4)) continue; }
+    near.push({m,d,b,ds});
   }
-  // em viagem (GPS): o mais perto primeiro. A explorar um sítio: o mais interessante primeiro, pesando a distância
-  if(watch!=null) near.sort((a,b)=>a.d-b.d);
-  else { for(const x of near) x.r=scoreOf(x.m)/(1+x.d*1.5); near.sort((a,b)=>b.r-a.r); }
+  const usable=roadUsable();
+  for(const x of near){ const v=usable?ROAD.res.get(rkey(x.m)):undefined; if(v!==undefined) x.road=v; }
+  // custo de cada local: desvio pela estrada (ou em linha reta, enquanto não chega) ou distância pela estrada
+  const cost=x=>roadDest?(x.road?x.road.km:x.ds*1.3):(x.road?x.road.km:x.d);
+  // em viagem (GPS) sem destino: o mais perto primeiro. Com destino ou a explorar: o mais interessante, pesando o desvio
+  if(watch!=null && !roadDest) near.sort((a,b)=>cost(a)-cost(b));
+  else { for(const x of near) x.r=scoreOf(x.m)/(1+cost(x)*(roadDest?(+$('rad').value>15?.25:.6):1.5)); near.sort((a,b)=>b.r-a.r); }
   if(focus){ const i=near.findIndex(x=>x.m===focus); if(i>0) near.unshift(near.splice(i,1)[0]); }
-  render(near.slice(0,40));
+  const top=near.slice(0,40);
+  roadAsk(top);
+  render(top);
+}
+// textos da distância: pela estrada quando já se sabe, em linha reta enquanto não
+const mins=v=>v==null?'':v<1?'menos de 1 min':Math.round(v)+' min';
+function distTxt(x){
+  if(roadDest){
+    if(x.road) return {say:'com um desvio de <b>'+km(x.road.km)+'</b>'+(x.road.min!=null?' (+'+Math.max(1,Math.round(x.road.min))+' min)':''),plain:'com um desvio de '+km(x.road.km),d:'+'+km(x.road.km),u:'desvio'};
+    return {say:'com um desvio de cerca de <b>'+km(x.ds)+'</b> em linha reta',plain:'com um desvio de cerca de '+km(x.ds),d:'+'+km(x.ds),u:'linha reta'};
+  }
+  if(x.road) return {say:'a <b>'+km(x.road.km)+'</b> pela estrada'+(x.road.min!=null?' ('+mins(x.road.min)+')':''),plain:'a '+km(x.road.km),d:km(x.road.km),u:'estrada'};
+  return {say:'a <b>'+km(x.d)+'</b>',plain:'a '+km(x.d),d:km(x.d),u:''};
 }
 
 function render(list){
@@ -339,16 +393,17 @@ function render(list){
     return;
   }
   if(layer && allLayer) layer.addLayer(L.circleMarker([list[0].m.lat,list[0].m.lon],{radius:11,color:'#7a2e1f',weight:3,fill:false,interactive:false}));
-  else if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+km(x.d)).addTo(layer));
+  else if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+distTxt(x).d+' '+distTxt(x).u).addTo(layer));
   const t = list[0];
   showHero(t);
   $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i+1}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
-      <div class="d"><span class="sr">a </span>${km(x.d)}</div></div>`).join('');
+      <div class="d"><span class="sr">${roadDest?'desvio de ':'a '}</span>${distTxt(x).d}${distTxt(x).u?`<small>${distTxt(x).u}</small>`:''}</div></div>`).join('');
   document.querySelectorAll('.item').forEach(el=>{ el.onclick=()=>{const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
-  if(!plan.on && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
+  // à espera da estrada: o aviso sai quando chegar (para não avisar de um e logo a seguir de outro)
+  if(!plan.on && !ROAD.wait && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
 }
 
 function short(s){s=String(s||'');if(s.length<=70)return s;const c=s.search(/,| incluindo| compreendendo| constituído/);return (c>15&&c<70?s.slice(0,c):s.slice(0,67).replace(/\s+\S*$/,'')+'…');}
@@ -359,7 +414,7 @@ function card(x){
     ${m.img?`<img class="ph" src="${thumb(m.img,800)}" alt="Fotografia: ${esc(m.nome)}" onerror="this.remove()">`:''}
     <div class="bd">
     <div class="kick">${esc(classifTxt(m))}</div>
-    <div class="say">${aqui(x.d)?`Aqui mesmo tens <b>${esc(s)}</b>.`:`De caminho, a <b>${km(x.d)}</b>, tens <b>${esc(s)}</b>.`}</div>
+    <div class="say">${aqui(x.d)?`Aqui mesmo tens <b>${esc(s)}</b>.`:`De caminho, ${distTxt(x).say}, tens <b>${esc(s)}</b>.`}</div>
     ${s!==m.nome?`<div class="full">${esc(m.nome)}</div>`:''}
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     <div class="wpd" id="wpd"></div>
@@ -386,7 +441,7 @@ function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); }
 let toastT;
 function alertUser(x){
   const nm=short(x.m.nome).replace('…','');
-  const msg=aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, a '+km(x.d)+', tens '+nm+'.';
+  const msg=aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.';
   // o cartão já mostra o mesmo: o aviso por cima só faz sentido em viagem, com o GPS ligado
   if(watch!=null){ $('toast').textContent=msg; $('toast').style.display='block';
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
@@ -519,8 +574,13 @@ const closeQ=attachSuggest($('q'),it=>goTo(it.go(),it.label));
 $('sf').addEventListener('submit',()=>closeQ());
 document.addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){$('q').value=b.dataset.q;$('sf').requestSubmit();}});
 $('toast').onclick=()=>{ $('toast').style.display='none'; };
-function fsum(){ const c=$('cls'); $('fsum').textContent=[$('rad').value+' km',c.options[c.selectedIndex].text,$('frente').checked?'à frente':'',$('voz').checked?'':'sem voz'].filter(Boolean).join(' · '); }
-['rad','cls','frente'].forEach(id=>$(id).onchange=()=>{announced.clear();fsum();update();if(id==='cls'&&allLayer) buildAll();});
+function fsum(){ const c=$('cls'), p=$('perf'); $('fsum').textContent=[roadDest?'para '+roadDest.label:'',$('rad').value+' km',c.options[c.selectedIndex].text,p.options[p.selectedIndex].text,$('frente').checked&&!roadDest?'à frente':'',$('voz').checked?'':'sem voz'].filter(Boolean).join(' · '); }
+['rad','cls','frente','perf'].forEach(id=>$(id).onchange=()=>{announced.clear();fsum();update();if(id==='cls'&&allLayer) buildAll();});
+// destino (opcional): escolhido nas sugestões ou escrito e confirmado com Enter
+function setDest(P,label){ roadDest=P?{lat:P.lat,lon:P.lon,label}:null; announced.clear(); fsum(); update(); }
+attachSuggest($('dest'),it=>setDest(it.go(),it.label));
+$('dest').addEventListener('keydown',e=>{ if(e.key==='Enter'&&$('dest').getAttribute('aria-expanded')!=='true'){ e.preventDefault(); const q=$('dest').value.trim(); setDest(q.length>=2?findPlace(norm(q)):null,q); } });
+$('dest').addEventListener('input',()=>{ if(!$('dest').value.trim()&&roadDest) setDest(null); });
 $('voz').addEventListener('change',fsum); fsum();
 if(matchMedia('(min-width:960px)').matches) $('filt').open=true;
 document.addEventListener('visibilitychange',async()=>{ if(document.visibilityState==='visible' && watch!=null && 'wakeLock' in navigator){ try{lock=await navigator.wakeLock.request('screen');}catch(e){} }});
@@ -540,7 +600,27 @@ function scoreOf(m){const c=norm(m.classif);
   let s=/mundial/.test(c)?12:/monumento nacional/.test(c)?10:/vias/.test(c)?2.5:/interesse publico/.test(c)?6:/municipal/.test(c)?4:3;
   if(m.img)s+=2; if(m.wp)s+=2.5; if(/^(casa|edificio|predio|imovel|moradia|edificios)/.test(norm(m.nome)))s-=1.5;
   return Math.max(s,.5);}
-function walkMin(a,b){return dist(a.lat,a.lon,b.lat,b.lon)*1.3/plan.speed*60;}
+// a pé: pelas ruas reais quando já se sabe (WALKC, preenchido pelo desvio.js), senão linha reta × 1,3
+const WALKC=new Map(), wk=(a,b)=>a.lat+','+a.lon+'|'+b.lat+','+b.lon;
+function walkMin(a,b){const r=WALKC.get(wk(a,b));return (r!=null?r:dist(a.lat,a.lon,b.lat,b.lon)*1.3)/plan.speed*60;}
+// depois de escolher as paragens: pede as distâncias a pé entre elas (um só pedido), reordena e, se já não couber, tira as menos valiosas
+let walkTok=0;
+async function refineWalk(budget,E){
+  if(typeof Desvio==='undefined'||!plan.stops.length) return;
+  const tok=++walkTok, S=plan.start, todo=plan.stops.filter(s=>!s.done);
+  const pts=[S].concat(todo.slice(0,Desvio.MAX_PONTOS-2)); if(E&&E!==S) pts.push(E);
+  const fail=()=>{ if(tok===walkTok){ plan.real=false; renderPlan(); } };
+  if(todo.length>Desvio.MAX_PONTOS-2) return fail(); // percursos muito longos ficam com a estimativa
+  let t; try{ t=await Desvio.matriz(pts.map(p=>({lat:p.lat,lon:p.lon})),{perfil:'pe'}); }catch(e){ return fail(); }
+  if(tok!==walkTok) return;
+  pts.forEach((a,i)=>pts.forEach((b,j)=>{ const v=t.km[i][j]; if(i!==j&&v!=null) WALKC.set(wk(a,b),v); }));
+  const done=plan.stops.filter(s=>s.done);
+  let r=twoOpt(todo,S,E);
+  const cost=r=>{let x=0,p=S;for(const c of r){x+=walkMin(p,c)+c.v;p=c;}if(E)x+=walkMin(p,E);return x;};
+  // tira, uma a uma, as paragens que menos valem pelo tempo que custam, até caber
+  while(r.length>1 && cost(r)>budget){ let wi=0,wv=Infinity; r.forEach((c,i)=>{ const without=r.slice(0,i).concat(r.slice(i+1)); const save=cost(r)-cost(without); const v=c.s/(save+1); if(v<wv){wv=v;wi=i;} }); r.splice(wi,1); }
+  plan.stops=r; plan.real=true; schedule(); plan.stops=done.concat(r); renderPlan(); drawPlan(false);
+}
 function twoOpt(r,S,E){const pt=i=>i<0?S:(i>=r.length?E:r[i]);let imp=true,n=0;
   while(imp&&n++<50){imp=false;for(let i=0;i<r.length-1;i++)for(let k=i+1;k<r.length;k++){
     const a=pt(i-1),b=r[i],c=r[k],d=pt(k+1);
@@ -614,7 +694,7 @@ function makePlan(){
   plan.deriva=null;
   plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set());
   if(plan.stops.length<3 && $('pfoc').value==='top') plan.stops=buildRoute(plan.start,budget,planEnd(),false,new Set());
-  schedule(); renderPlan(); drawPlan(true);
+  plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd());
 }
 function replan(){
   if(!pos) return; const now=nowMin(); const done=new Set(plan.stops.filter(s=>s.done).map(s=>key(s.m)));
@@ -624,7 +704,7 @@ function replan(){
   const keepDone=plan.stops.filter(s=>s.done);
   plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',done);
   if(!pauseLeft) $('pp').value=0;
-  schedule(); plan.stops=keepDone.concat(plan.stops); renderPlan(); drawPlan(false); if(plan.run) planTick();
+  plan.real=null; schedule(); plan.stops=keepDone.concat(plan.stops); renderPlan(); drawPlan(false); if(plan.run) planTick(); refineWalk(budget,planEnd());
 }
 function renderPlan(){
   const S=plan.stops; if(!S.length){ $('pout').innerHTML='<p class="empty">Não encontrei património suficiente perto deste ponto. Experimenta outro ponto de partida ou “Tudo o que couber”.</p>'+(plan.end?'<p class="note">De A para B: o caminho direto leva cerca de '+Math.round(walkMin(plan.start,plan.end))+' min a pé.</p>':''); return; }
@@ -640,7 +720,7 @@ function renderPlan(){
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
-  h+=`</div><p class="note">Tempos estimados a pé (ruas reais podem ser mais longas e há subidas). Horários de abertura ainda não verificados.</p>`;
+  h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} Horários de abertura ainda não verificados.</p>`;
   $('pout').innerHTML=h;
   $('pout').querySelectorAll('[data-kn]').forEach(b=>b.onclick=e=>{ e.stopPropagation(); toggleKnown(key(plan.stops[+b.dataset.kn].m)); if($('pmode').value==='novo'&&!plan.run) makePlan(); else renderPlan(); });
   $('pout').querySelectorAll('.st2[data-k]').forEach(el=>el.onclick=e=>{ if(e.target.tagName==='A'||(e.target.tagName==='BUTTON'&&!e.target.classList.contains('lnk')))return; const s=plan.stops[+el.dataset.k]; if(map) map.setView([s.lat,s.lon],17); });

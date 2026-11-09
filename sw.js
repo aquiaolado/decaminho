@@ -8,7 +8,7 @@ const FIXOS = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=bcc87c5309', 'paginas.css'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=bcc87c5309', 'desvio.js', 'paginas.css'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
