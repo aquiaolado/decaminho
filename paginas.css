@@ -1,5 +1,5 @@
 /* Estilo das páginas de texto (Sobre, Contacto). Usa as mesmas cores da página principal. */
-:root{--bg:#f4efe4;--card:#fffdf8;--ink:#23201b;--mut:#6f675b;--acc:#7a2e1f;--acc2:#b4532a;--line:#e2d8c7;--soft:#ece4d4;--sh:0 1px 2px rgba(60,40,20,.06),0 8px 24px rgba(60,40,20,.07)}
+:root{--bg:#f4efe4;--card:#fffdf8;--ink:#23201b;--mut:#665e52;--acc:#7a2e1f;--acc2:#9e4622;--line:#e2d8c7;--soft:#ece4d4;--sh:0 1px 2px rgba(60,40,20,.06),0 8px 24px rgba(60,40,20,.07)}
 @media (prefers-color-scheme:dark){:root{--bg:#161412;--card:#201d19;--ink:#f2ece2;--mut:#a89f91;--acc:#e08a63;--acc2:#f0a57e;--line:#35302a;--soft:#2a2621;--sh:none}}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}

@@ -8,7 +8,7 @@ const FIXOS = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=89b81df1b9', 'desvio.js', 'paginas.css'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=89b81df1b9', 'desvio.js', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
