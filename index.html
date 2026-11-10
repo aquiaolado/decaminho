@@ -158,9 +158,131 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   .hero .ph{height:230px}
   #toast{left:auto;right:24px;bottom:24px;width:440px}
 }
+/* ---------- entrada (primeira coisa que se vê) ---------- */
+#entrada{position:fixed;inset:0;z-index:3000;overflow:auto;background:var(--bg);color:var(--ink);-webkit-overflow-scrolling:touch}
+#entrada .ew{max-width:1120px;margin:0 auto;padding:0 20px}
+#entrada .etop{display:flex;align-items:center;gap:14px;padding:calc(14px + env(safe-area-inset-top)) 0 14px}
+#entrada .etop .brand h1{font-size:22px}
+#entrada .etop nav{display:flex;gap:18px;align-items:center;font-size:14px}
+#entrada .etop nav a{text-decoration:none;color:var(--mut)}
+#entrada .etop nav a:hover{color:var(--acc)}
+#entrada .ehero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:48px 0 56px}
+#entrada .kick{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2);margin-bottom:14px}
+#entrada .ehero h2{font:600 clamp(32px,4.6vw,54px)/1.08 Fraunces,serif;text-transform:none;letter-spacing:-.01em;margin-bottom:18px;color:var(--ink)}
+#entrada .ehero h2 em{font-style:normal;color:var(--acc)}
+#entrada .lead{font-size:17px;line-height:1.55;color:var(--mut);max-width:34em;margin-bottom:24px}
+#entrada form{display:flex;gap:8px;max-width:520px;margin-bottom:14px}
+#entrada form input{flex:1;min-width:0;font:inherit;font-size:16px;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+#entrada form input:focus{outline:2px solid var(--acc2);outline-offset:1px}
+#entrada form button,#entrada .ebtn{font-size:15px;padding:12px 20px}
+#entrada .eacts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#entrada .eacts .chips{margin:0;justify-content:flex-start}
+#entrada .priv{font-size:13px;color:var(--mut);margin-top:16px;display:flex;gap:8px;align-items:center}
+#entrada .ill{position:relative}
+#entrada .ill svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:var(--sh)}
+#entrada .aviso{position:absolute;left:-18px;bottom:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px 12px 14px;box-shadow:0 10px 30px rgba(60,40,20,.18);display:flex;gap:12px;align-items:center;max-width:340px}
+#entrada .aviso span{white-space:nowrap}
+#entrada .aviso b{display:block;font:600 16px/1.2 Fraunces,serif}
+#entrada .aviso span{font-size:12px;color:var(--mut)}
+#entrada .aviso i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+#entrada .ecomo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:8px 0 40px}
+#entrada h3{text-transform:none}
+#entrada .ecomo h3{font:600 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);grid-column:1/-1;margin-bottom:2px}
+#entrada .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--sh)}
+#entrada .card h4{font:600 20px/1.2 Fraunces,serif;margin:12px 0 6px;color:var(--ink)}
+#entrada .card p{font-size:14.5px;color:var(--mut);line-height:1.5}
+#entrada .card .n{width:34px;height:34px;border-radius:50%;background:var(--soft);color:var(--acc);display:grid;place-items:center;font:700 15px Fraunces,serif}
+#entrada .enum{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 0;margin-bottom:28px}
+#entrada .enum b{display:block;font:600 30px/1.1 Fraunces,serif;color:var(--acc)}
+#entrada .enum span{font-size:14px;color:var(--mut)}
+#entrada .efim{text-align:center;padding:10px 0 30px}
+#entrada .efim h3{font:600 26px/1.2 Fraunces,serif;margin-bottom:14px}
+#entrada .efim .chips{margin-top:0}
+#entrada .erod{font-size:12px;color:var(--mut);padding:18px 0 calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+#entrada .erod a{color:var(--mut)}
+.brand.vol{cursor:pointer}
+@media (max-width:860px){
+  #entrada .ehero{grid-template-columns:1fr;gap:28px;padding:22px 0 36px}
+  #entrada .ill{max-width:520px}
+  #entrada .aviso{left:12px;bottom:12px}
+  #entrada .ecomo,#entrada .enum{grid-template-columns:1fr}
+  #entrada .enum{gap:14px}
+  #entrada .etop nav .ex{display:none}
+  #entrada .lead{font-size:16px}
+}
+@media (max-width:520px){#entrada .etop nav{gap:12px;font-size:13px}#entrada .etop .brand small{display:none}#entrada form{flex-direction:column}#entrada form button{width:100%}}
 </style>
 </head>
 <body>
+<section id="entrada" aria-label="Entrada do De Caminho" hidden>
+  <div class="ew">
+    <div class="etop">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="var(--acc)"/><path d="M9 26c4-3 3-8 8-10s5-6 8-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-dasharray="1 4.2"/><circle cx="25" cy="8" r="2.6" fill="#fff"/></svg>
+        <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+      </div>
+      <nav aria-label="Páginas"><a href="#ecomo" class="ex">Como funciona</a><a href="sobre/">Sobre</a><a href="contacto/">Contacto</a></nav>
+    </div>
+
+    <div class="ehero">
+      <div>
+        <p class="kick">Património de Portugal, no teu caminho</p>
+        <h2>O que vale a pena ver no teu caminho, <em>e cabe no tempo que tens.</em></h2>
+        <p class="lead">Vais de carro para o Algarve, ou tens uma tarde livre em Évora? O De Caminho mostra-te as igrejas, castelos, pontes e pelourinhos por onde vais passar, quanto te desviam e se estão abertos, a começar pelo património classificado oficialmente.</p>
+        <form id="esf" role="search"><input id="eq" placeholder="Para onde vais? Ex.: Tomar" aria-label="Localidade ou monumento" autocomplete="off"><button class="pri">Ver o que há</button></form>
+        <div class="eacts">
+          <button type="button" class="ebtn" id="ego">Começar viagem com GPS</button>
+          <button type="button" class="ebtn" id="emap">Explorar o mapa</button>
+        </div>
+        <p class="priv"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>A tua localização fica no teu telemóvel. Sem registo, sem anúncios.</p>
+      </div>
+      <div class="ill">
+        <svg viewBox="0 0 560 440" role="img" aria-label="Ilustração: uma estrada que atravessa colinas, com um castelo, uma igreja e uma ponte ao longo do caminho">
+          <rect width="560" height="440" fill="#f1e2c6"/>
+          <circle cx="430" cy="110" r="46" fill="#f6c983"/>
+          <path d="M0 200 C90 160 170 190 250 165 S420 120 560 150 V440 H0Z" fill="#d9b98a"/>
+          <path d="M0 250 C110 215 200 245 300 220 S470 185 560 210 V440 H0Z" fill="#c8945f"/>
+          <path d="M0 305 C120 275 230 300 330 280 S480 250 560 270 V440 H0Z" fill="#a8683c"/>
+          <path d="M0 360 C140 335 250 355 360 340 S490 320 560 330 V440 H0Z" fill="#7a2e1f"/>
+          <path d="M0 405 C140 390 260 400 380 392 S500 384 560 386 V440 H0Z" fill="#5a2116"/>
+          <!-- castelo -->
+          <g fill="#5a2116" transform="translate(120 150)"><rect x="0" y="18" width="46" height="30"/><rect x="-6" y="6" width="14" height="42"/><rect x="38" y="6" width="14" height="42"/><rect x="-6" y="0" width="4" height="8"/><rect x="1" y="0" width="4" height="8"/><rect x="38" y="0" width="4" height="8"/><rect x="45" y="0" width="4" height="8"/><path d="M18 48v-14a5 5 0 0 1 10 0v14z" fill="#d9b98a"/></g>
+          <!-- igreja -->
+          <g fill="#f1e2c6" transform="translate(370 168)"><rect x="0" y="22" width="44" height="30"/><path d="M-3 24 22 6 47 24z"/><rect x="34" y="-6" width="14" height="58"/><path d="M33-6 41-20 49-6z"/><rect x="39" y="-30" width="2" height="12"/><rect x="36" y="-26" width="8" height="2"/><path d="M17 52V40a5 5 0 0 1 10 0v12z" fill="#a8683c"/></g>
+          <!-- ponte -->
+          <g fill="none" stroke="#f1e2c6" stroke-width="5" transform="translate(226 300)"><path d="M0 22h110"/><path d="M6 44a22 22 0 0 1 44 0M60 44a22 22 0 0 1 44 0"/></g>
+          <!-- estrada -->
+          <path d="M20 440 C120 380 60 330 190 300 S330 240 300 200 S420 150 520 160" fill="none" stroke="#fff8ea" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
+          <g transform="translate(300 200)"><circle r="13" fill="#fff8ea"/><circle r="6" fill="#7a2e1f"/></g>
+        </svg>
+        <div class="aviso" aria-hidden="true"><i><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#fff"/></svg></i><div><span>Daqui a 5 km, à direita</span><b>Castelo de Almourol</b><span>Monumento Nacional · desvio de 7 min</span></div></div>
+      </div>
+    </div>
+
+    <div class="ecomo" id="ecomo">
+      <h3>Como funciona</h3>
+      <div class="card"><div class="n">1</div><h4>Na estrada</h4><p>Liga o GPS e vamos avisando-te do que vais encontrando, à tua frente e não para trás, com o desvio real pela estrada. Se quiseres, em voz alta.</p></div>
+      <div class="card"><div class="n">2</div><h4>Planear visita</h4><p>Diz-nos quanto tempo tens, a que horas começas e se queres uma pausa. Montamos um percurso a pé que cabe nessa tarde e respeita os horários.</p></div>
+      <div class="card"><div class="n">3</div><h4>Surpreende-me</h4><p>Não sabes por onde começar? Escolhe um tema, como castelos, igrejas ou antas, ou deixa-nos escolher por ti.</p></div>
+    </div>
+
+    <div class="enum">
+      <div><b id="encnt">14 mil</b><span>locais de património, do continente aos Açores e à Madeira</span></div>
+      <div><b id="encls">9 mil</b><span>classificados ou em vias de classificação pelo Estado</span></div>
+      <div><b>Fontes abertas</b><span>Património Cultural, I.P., Wikidata, Wikipédia e OpenStreetMap, sempre identificadas</span></div>
+    </div>
+
+    <div class="efim">
+      <h3>Por onde queres começar?</h3>
+      <div class="chips"><button type="button" data-eq="Évora">Évora</button><button type="button" data-eq="Tomar">Tomar</button><button type="button" data-eq="Guimarães">Guimarães</button><button type="button" data-eq="Tavira">Tavira</button><button type="button" data-eq="Angra do Heroísmo">Angra do Heroísmo</button><button type="button" class="pri" id="emap2">Abrir o mapa</button></div>
+    </div>
+
+    <div class="erod"><span>De Caminho · decaminho.pt · <a href="sobre/">Sobre</a> · <a href="contacto/">Contacto</a></span><span>Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap</span></div>
+  </div>
+</section>
+<script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+</script>
 <header>
   <div class="brand">
     <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="var(--acc)"/><path d="M9 26c4-3 3-8 8-10s5-6 8-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-dasharray="1 4.2"/><circle cx="17" cy="16" r="3.4" fill="#fff"/></svg>
@@ -951,6 +1073,22 @@ function modeUI(){ const m=$('pmode').value; $('pmh').textContent=MODEH[m]; $('p
   $('pdestl').hidden=hide || $('pshape').value!=='ab'; }
 $('pmode').onchange=modeUI; $('pshape').onchange=modeUI; modeUI();
 // guarda o site no telemóvel para abrir depressa e funcionar com pouca rede
+// ---------- entrada: aparece a quem chega; quem já entrou nos últimos 7 dias vai direto ao mapa ----------
+(()=>{
+  const E=$('entrada');
+  const fmt=n=>n.toLocaleString('pt-PT');
+  $('encnt').textContent=fmt(M.length);$('encls').textContent=fmt(M.length-nInv);
+  const mostrar=()=>{E.hidden=false;document.documentElement.style.overflow='hidden';E.scrollTop=0;};
+  const fechar=()=>{E.hidden=true;document.documentElement.style.overflow='';try{localStorage.setItem('dc-entrou',Date.now())}catch(e){}if(map)setTimeout(()=>map.invalidateSize(),0);};
+  const ir=q=>{fechar();$('q').value=q;$('sf').requestSubmit();};
+  $('esf').addEventListener('submit',e=>{e.preventDefault();const q=$('eq').value.trim();if(q)ir(q);else $('eq').focus();});
+  E.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(b)ir(b.dataset.eq);});
+  $('emap').onclick=$('emap2').onclick=fechar;
+  $('ego').onclick=()=>{fechar();$('go').click();};
+  // no mapa, tocar no nome «De Caminho» volta à entrada
+  const br=document.querySelector('header .brand');br.classList.add('vol');br.title='Voltar à entrada';br.setAttribute('role','link');br.tabIndex=0;
+  br.onclick=mostrar;br.onkeydown=e=>{if(e.key==='Enter')mostrar();};
+})();
 if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
 </body>
