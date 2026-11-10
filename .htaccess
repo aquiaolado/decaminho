@@ -12,3 +12,8 @@
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
+# ficheiros do repositório que não fazem parte do site (scripts, dados de trabalho, README)
+<IfModule mod_alias.c>
+  RedirectMatch 404 ^/(dados|ferramentas)(/|$)
+  RedirectMatch 404 ^/(README\.md|\.gitignore)$
+</IfModule>
