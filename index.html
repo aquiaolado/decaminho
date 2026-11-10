@@ -223,7 +223,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="locais.js?v=f308a65f0e"></script>
+<script src="locais.js?v=63f84d81b0"></script>
 <script src="desvio.js"></script>
 <script>
 const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||''}));
@@ -246,10 +246,15 @@ const wdUrl=m=>m.qid?'https://www.wikidata.org/wiki/'+encodeURIComponent(m.qid):
 // («Tu-Su 10:00-18:00», «Mo-Fr 09:00-12:30,14:00-17:30; Sa 10:00-13:00», «24/7»); o resto mostra-se como está escrito
 const DIAS=['Su','Mo','Tu','We','Th','Fr','Sa'], DIAPT={Mo:'seg',Tu:'ter',We:'qua',Th:'qui',Fr:'sex',Sa:'sáb',Su:'dom',PH:'feriados'};
 function lerHorario(t){
-  if(!t) return null; t=t.trim(); if(t==='24/7') return {always:true};
+  if(!t) return null; t=t.trim().replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH),\s+(?=Mo|Tu|We|Th|Fr|Sa|Su|PH)/g,'$1,'); if(t==='24/7') return {always:true};
   const w={}; // dia (0-6) -> [[ini,fim] em minutos]
+  const MESES=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], mes=new Date().getMonth();
   for(let r of t.split(/\s*(?:;|\|\|)\s*/)){ if(!r) continue;
+    // regras por época («Apr-Sep: Tu-Su 10:00-19:00»): só conta a do mês em que estamos
+    const ep=r.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?:-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?\s*:?\s+(.*)$/);
+    if(ep){ const a=MESES.indexOf(ep[1]), b=ep[2]?MESES.indexOf(ep[2]):a; const dentro=a<=b?(mes>=a&&mes<=b):(mes>=a||mes<=b); if(!dentro) continue; r=ep[3]; }
     if(/^PH\b/.test(r)) continue; // feriados: não sabemos que dia é feriado
+    if(/^(easter|(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d+,?)+)\b.*\b(off|closed)$/i.test(r)) continue; // dias do ano (Natal, Páscoa…) fechados
     const m=r.match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)(?:,(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)*)?(?:,PH)?\s*(.*)$/);
     if(!m) return null; let days=[];
     if(m[1]) for(const part of m[1].split(',')){ const [a,b]=part.split('-').map(x=>DIAS.indexOf(x)); if(b==null||isNaN(b)) days.push(a); else for(let d=a;;d=(d+1)%7){ days.push(d); if(d===b) break; } }
