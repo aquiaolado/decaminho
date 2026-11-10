@@ -91,6 +91,7 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 .empty{color:var(--mut);padding:20px 0;text-align:center}
 #toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:var(--on);padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
 #hero .hor{font-size:13px;margin:4px 0 2px;color:var(--mut)}
+#hero .hor a{color:var(--mut)}
 #hero .hor b.ab{color:#2f6b2f}
 #hero .hor b.fe{color:var(--acc)}
 #hero .why{font-size:14px;margin:6px 0 2px;line-height:1.45}
@@ -301,6 +302,9 @@ function popName(m){ if(!m.wp) return ''; let t; try{ t=decodeURIComponent(m.wp)
   const sp=x=>norm(x).split(/[^a-z0-9]+/).filter(w=>w.length>2), W=new Set(sp(m.nome+' '+m.alt)), tw=sp(t);
   return tw.length&&tw.every(w=>W.has(w))?t:''; }
 const minTxt=n=>n<60?n+' min':Math.floor(n/60)+'h'+(n%60?String(n%60).padStart(2,'0'):'');
+// «Estava aberto?»: um email já escrito com o local, o dia e a hora (sem conta, sem servidor)
+const mailHor=(m,ab)=>{ const d=new Date(), dia=['domingo','segunda','terça','quarta','quinta','sexta','sábado'][d.getDay()], hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+  return 'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Horário: '+(ab?'aberto':'fechado')+' — '+short(m.nome))+'&body='+encodeURIComponent('Estive lá '+(ab?'e estava ABERTO':'e estava FECHADO')+'.\nDia e hora: '+dia+', '+d.toLocaleDateString('pt-PT')+', '+hh+'\nHorário que sabes (se viste afixado):\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+'\nHorário no site: '+(m.hor||'—')); };
 const mailFix=m=>'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Correção: '+short(m.nome))+'&body='+encodeURIComponent('O que está mal:\n\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+(m.sipa?' · SIPA: '+m.sipa:'')+'\nCoordenadas: '+m.lat+', '+m.lon);
 const aqui=d=>d<0.05;
 const DIRS=['norte','nordeste','este','sudeste','sul','sudoeste','oeste','noroeste'];
@@ -490,7 +494,7 @@ function card(x){
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
-    <div class="hor">${m.hor?(()=>{const e=estadoHorario(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+'Horário: '+esc(horPT(m.hor))+' (OpenStreetMap; confirma antes de ir).';})():esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}</div>
+    <div class="hor">${m.hor?(()=>{const e=estadoHorario(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+'Horário: '+esc(horPT(m.hor))+' (OpenStreetMap; confirma antes de ir).';})():esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     <div class="src">Fonte: ${[m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
     <div class="acts">
