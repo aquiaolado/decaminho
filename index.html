@@ -90,6 +90,9 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 .empty{color:var(--mut);padding:20px 0;text-align:center}
 #toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:var(--on);padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
+#hero .hor{font-size:13px;margin:4px 0 2px;color:var(--mut)}
+#hero .hor b.ab{color:#2f6b2f}
+#hero .hor b.fe{color:var(--acc)}
 #hero .why{font-size:14px;margin:6px 0 2px;line-height:1.45}
 #hero .src{font-size:12px;color:var(--mut);margin:8px 0 2px;line-height:1.5}
 #hero .src a{color:var(--mut)}
@@ -109,6 +112,8 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .pf .start b{color:var(--acc)}
 .pf .go{width:100%;margin-top:14px;padding:11px}
 .pf .surp{margin-top:8px}
+.tl .ab{color:#2f6b2f}
+.tl .fe{color:var(--acc);font-weight:600}
 .sum{display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 12px;font-size:13px;color:var(--mut)}
 .sum b{display:block;font:600 20px Fraunces,serif;color:var(--ink)}
 .tl{position:relative;margin-left:14px;border-left:2px dashed var(--line);padding-left:18px}
@@ -221,7 +226,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script src="locais.js?v=f308a65f0e"></script>
 <script src="desvio.js"></script>
 <script>
-const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||''}));
+const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
 document.getElementById('cnt').textContent = M.length.toLocaleString('pt-PT')+' locais de património: '+(M.length-nInv).toLocaleString('pt-PT')+' classificados, em vias de classificação ou em sítios classificados, e '+nInv.toLocaleString('pt-PT')+' inventariados sem proteção legal.';
@@ -237,6 +242,33 @@ const classifTxt=m=>semProt(m)?'Inventariado, sem proteção legal':(m.classif||
 // ligação para mais informação: ficha oficial (DGPC) ou, se não houver, a Wikidata (as fichas SIPA abrem só a página inicial do monumentos.gov.pt)
 const fichaUrl=m=>m.code?'https://imovel.patrimoniocultural.gov.pt/detalhes.php?code='+encodeURIComponent(m.code):'';
 const wdUrl=m=>m.qid?'https://www.wikidata.org/wiki/'+encodeURIComponent(m.qid):'';
+// horários de abertura (etiqueta opening_hours do OpenStreetMap): lê só os formatos simples
+// («Tu-Su 10:00-18:00», «Mo-Fr 09:00-12:30,14:00-17:30; Sa 10:00-13:00», «24/7»); o resto mostra-se como está escrito
+const DIAS=['Su','Mo','Tu','We','Th','Fr','Sa'], DIAPT={Mo:'seg',Tu:'ter',We:'qua',Th:'qui',Fr:'sex',Sa:'sáb',Su:'dom',PH:'feriados'};
+function lerHorario(t){
+  if(!t) return null; t=t.trim(); if(t==='24/7') return {always:true};
+  const w={}; // dia (0-6) -> [[ini,fim] em minutos]
+  for(let r of t.split(/\s*(?:;|\|\|)\s*/)){ if(!r) continue;
+    if(/^PH\b/.test(r)) continue; // feriados: não sabemos que dia é feriado
+    const m=r.match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)(?:,(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)*)?(?:,PH)?\s*(.*)$/);
+    if(!m) return null; let days=[];
+    if(m[1]) for(const part of m[1].split(',')){ const [a,b]=part.split('-').map(x=>DIAS.indexOf(x)); if(b==null||isNaN(b)) days.push(a); else for(let d=a;;d=(d+1)%7){ days.push(d); if(d===b) break; } }
+    else days=[0,1,2,3,4,5,6];
+    const rest=m[2].trim();
+    if(/^(off|closed)$/.test(rest)){ for(const d of days) w[d]=[]; continue; }
+    const iv=[]; for(const x of rest.split(',')){ const q=x.trim().match(/^(\d{1,2}):(\d{2})-(\d{1,2}):(\d{2})\+?$/); if(!q) return null; let a=+q[1]*60+ +q[2], b=+q[3]*60+ +q[4]; if(b<=a) b+=1440; iv.push([a,b]); }
+    for(const d of days) w[d]=iv; }
+  return {w};
+}
+// estado agora (ou a uma hora do dia, em minutos): {aberto, txt}; null se não se sabe
+function estadoHorario(m,min,dia){ const h=lerHorario(m.hor); if(!h) return null; if(h.always) return {aberto:true,txt:'Aberto 24 horas'};
+  const d=new Date(), dd=dia!=null?dia:d.getDay(), t=min!=null?min:d.getHours()*60+d.getMinutes(), iv=h.w[dd];
+  if(iv===undefined) return {aberto:false,txt:'Hoje não abre',duvida:true};
+  const hh=x=>String(Math.floor(x/60)%24).padStart(2,'0')+':'+String(x%60).padStart(2,'0');
+  for(const [a,b] of iv) if(t>=a&&t<b) return {aberto:true,txt:'Aberto agora · fecha às '+hh(b),fecha:b};
+  const nx=iv.find(([a])=>a>t); return {aberto:false,txt:nx?'Fechado agora · abre às '+hh(nx[0]):'Hoje já fechou',abre:nx?nx[0]:null}; }
+// o horário em português («ter-dom 10:00-18:00»)
+const horPT=t=>String(t||'').replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,x=>DIAPT[x]).replace(/\boff\b|\bclosed\b/g,'fechado').replace(/;\s*/g,' · ').replace(/24\/7/,'todos os dias, 24 horas').replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g,x=>({Jan:'jan',Feb:'fev',Mar:'mar',Apr:'abr',May:'mai',Jun:'jun',Jul:'jul',Aug:'ago',Sep:'set',Oct:'out',Nov:'nov',Dec:'dez'})[x]);
 // a classificação em palavras do dia a dia (tom de voz, regra 5)
 function classifExpl(m){ const c=norm(m.classif||'');
   if(semProt(m)) return 'Está no inventário do património, mas não tem proteção legal própria.';
@@ -443,6 +475,7 @@ function card(x){
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':'Para ver por fora: cerca de '+minTxt(Math.round(visitMin(m)))+'.'}</div>
+    <div class="hor">${m.hor?(()=>{const e=estadoHorario(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+'Horário: '+esc(horPT(m.hor))+' (OpenStreetMap; confirma antes de ir).';})():'Ainda não sabemos o horário. Confirma antes de ir.'}</div>
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     <div class="src">Fonte: ${[m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
     <div class="acts">
@@ -694,6 +727,7 @@ function buildRoute(S,budget,E,top,skip){
     if(ab){ const dS=dist(S.lat,S.lon,m.lat,m.lon), dE=dist(m.lat,m.lon,E.lat,E.lon); if(dS+dE>maxKm) continue; d=dS+dE-base; }
     else { d=dist(S.lat,S.lon,m.lat,m.lon); if(d>R) continue; }
     if(mode==='novo' && KNOWN.has(key(m))) continue;
+    if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)) continue; } } // fechado durante todo o passeio
     if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
     // «Surpreende-me»: o interesse de cada sítio varia ao acaso (entre 55 % e 145 %), por isso cada percurso sai diferente
     const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
@@ -762,13 +796,13 @@ function renderPlan(){
   <div class="tl"><div class="st2"><div class="dot">●</div><div class="h">${hm(S.find(s=>!s.done)?.arr-(S.find(s=>!s.done)?.walk||0)||plan.startMin)}</div><div class="n">Partida — ${esc(startLabel||'ponto escolhido')}</div></div>`;
   S.forEach((s,i)=>{ const m=s.m;
     h+=`<div class="st2 ${s.done?'done':''}" data-k="${i}"><div class="dot">${i+1}</div><div class="h">${s.arr!=null?hm(s.arr):''}${s.v?` · ${s.v} min`:''}</div>
-      <button type="button" class="n lnk" title="Ver no mapa">${esc(short(m.nome))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ conheço':'já conheço'}</button></div></div>`;
+      <button type="button" class="n lnk" title="Ver no mapa">${esc(short(m.nome))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ conheço':'já conheço'}</button></div></div>`;
     if(plan.pause&&plan.pause.after===i&&!s.done) h+=`<div class="st2 pause"><div class="dot">☕</div><div class="h">${hm(plan.pause.from)} – ${hm(plan.pause.to)}</div><div class="n">Pausa para refrescar</div>
       <div class="w"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/pastelaria/@${plan.pause.lat},${plan.pause.lon},17z">Ver pastelarias e cafés aqui perto</a></div></div>`;
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
-  h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} Horários de abertura ainda não verificados.</p>`;
+  h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
   $('pout').innerHTML=h;
   $('pout').querySelectorAll('[data-kn]').forEach(b=>b.onclick=e=>{ e.stopPropagation(); toggleKnown(key(plan.stops[+b.dataset.kn].m)); if($('pmode').value==='novo'&&!plan.run) makePlan(); else renderPlan(); });
   $('pout').querySelectorAll('.st2[data-k]').forEach(el=>el.onclick=e=>{ if(e.target.tagName==='A'||(e.target.tagName==='BUTTON'&&!e.target.classList.contains('lnk')))return; const s=plan.stops[+el.dataset.k]; if(map) map.setView([s.lat,s.lon],17); });
