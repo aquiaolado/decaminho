@@ -1,0 +1,389 @@
+[
+  {
+    "nome": "Biblioteca da Ajuda",
+    "concelho": "Lisboa",
+    "horario_texto": "Investigadores: de segunda a sexta-feira 10h30-17h15.\nVisitantes: sujeito a marcação prévia, para o seguinte endereço de email: bibajuda@pnajuda.dgpc.pt.\nEncerrado: fins de semana, feriados nacionais, feriado municipal de Lisboa",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/biblioteca-da-ajuda",
+    "tipo": "Outras entidades",
+    "aviso": "Investigadores - Segunda a sexta-feira, das 10h30 às 17h15; Visitantes - marcação prévia",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 974, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Casa-Museu Dr. Anastácio Gonçalves",
+    "concelho": "Lisboa",
+    "horario_texto": "De terça-feira a domingo, entre as 10h00 e as 18h00. (Última entrada às 17h00)\nAs visitas são sempre acompanhadas.\nVisitas em grupo necessitam de marcação prévia e estão sujeitos ao preçário vigente.\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro.\nAos dias feriados poderá haver alterações de horário.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/casa-museu-dr-anastacio-goncalves",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, entre as 10h00 e as 18h00 · Última entrada 17h · Bilhete 5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 904, atualizado 2026-10-19)"
+  },
+  {
+    "nome": "Casa-Museu Fernando de Castro",
+    "concelho": "Porto",
+    "horario_texto": "O acesso à Casa-Museu Fernando de Castro faz-se com visita guiada por marcação online e sujeita a confirmação de disponibilidade.\nEm visitas de grupo, o número máximo é de 10 participantes.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/casa-museu-fernando-de-castro",
+    "tipo": "Museus",
+    "aviso": "Acesso com visita guiada por marcação online · Bilhete 5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 726, atualizado 2026-04-01)"
+  },
+  {
+    "nome": "Castelo de Guimarães",
+    "concelho": "Guimarães",
+    "horario_texto": "Segunda a domingo 10h00 às 18h00 (última entrada às 17h30)\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio e 25 de dezembro.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/castelo-de-guimaraes",
+    "tipo": "Monumentos",
+    "aviso": "Visitas diárias das 10h00 às 18h00 · Bilhete 5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 967, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Convento de Cristo",
+    "concelho": "Tomar",
+    "horario_texto": "Outubro a maio 9h00-17h30 (última entrada às 17h00)\nJunho a setembro 9h00-18h30 (última entrada às 18h00)\nEncerrado: 1 de janeiro, 1 de março, Domingo de Páscoa, 1 de maio, 24 e 25 de dezembro\nNo âmbito das ações de Conservação e Restauro integradas no PRR- Plano de Recuperação e Resiliência, mantêm se condicionamentos de acesso nos seguintes locais:\n-Terraço Sul e acesso à Horta dos Frades;\n-Terraço “da Cera” do Claustro Principal;\n-Claustro da Lavagem;\n-Jardim e Terreiro.\nO Convento de Cristo agradece desde já a atenção e compreensão",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/convento-de-cristo",
+    "tipo": "Monumentos",
+    "aviso": "Todos os dias, das 9h00 às 17h30 · Bilhete 15€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 985, atualizado 2026-10-22)"
+  },
+  {
+    "nome": "Fortaleza de Sagres",
+    "concelho": "Sagres",
+    "horario_texto": "9h30-17h30 (última entrada às 17h00)\nEncerrado: 1 de janeiro, 22 de janeiro (feriado municipal), domingo de Páscoa, 1 de maio, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/fortaleza-de-sagres",
+    "tipo": "Monumentos",
+    "aviso": "Todos os dias, das 9h30 às 17h30 · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 913, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Igreja de Santo Amaro, Núcleo Visigótico do Museu Rainha D. Leonor",
+    "concelho": "Beja",
+    "horario_texto": "Desde 24 de março de 2026, a Igreja de Santo Amaro/Núcleo Visigótico do Museu Rainha Dona Leonor encontra-se encerrada ao público.\nDe terça-feira a domingo 10h00-12h30 | 14h00-17h30\nEncerrado: segundas-feiras, 1 de janeiro, domingo de Páscoa, 1 de maio, feriado municipal de Beja (quinta feira d’Ascensão) e 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/nucleo-visigotico-do-museu-regional-de-beja",
+    "tipo": "Monumentos",
+    "aviso": "Encerrado ao público desde de 24 março 2026",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 989, atualizado 2026-10-22)"
+  },
+  {
+    "nome": "Igreja de São Miguel do Castelo",
+    "concelho": "Guimarães",
+    "horario_texto": "De segunda-feira a domingo 10h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/igreja-de-sao-miguel-do-castelo",
+    "tipo": "Monumentos",
+    "aviso": "Todos os dias, das 10h00 às 18h00 · Entrada livre",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 56, atualizado 2025-03-23)"
+  },
+  {
+    "nome": "Mosteiro da Batalha",
+    "concelho": "Batalha",
+    "horario_texto": "16 de outubro a 31 de março 9h00-18h00 (última entrada às 17h30)\n1 de abril a 15 de outubro 9h00-18h30 (última entrada às 18h00)\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/mosteiro-da-batalha",
+    "tipo": "Monumentos",
+    "aviso": "Todos os dias, das 9h00 às 18h30 (última entrada às 18h00) · Bilhete 15€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 922, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Mosteiro de Alcobaça",
+    "concelho": "Alcobaça",
+    "horario_texto": "Horário de Inverno: de 1 de novembro a 31 de março, das 9h00 às 17h30 (última entrada às 17h00)\nHorário de Verão: de 1 de abril a 31 de outubro, das 9h00 às 18h30 (última entrada às 18h00)\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 20 de agosto, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/mosteiro-de-alcobaca",
+    "tipo": "Monumentos",
+    "aviso": "1 de novembro a 31 de março, das 9h00 às 17h30 | 1 de abril a 31 de outubro, das 9h00 às 18h30 · Bilhete 15,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 919, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Mosteiro dos Jerónimos",
+    "concelho": "Lisboa",
+    "horario_texto": "Claustro\nTerça-feira a domingo 9h30-17h30 (última entrada às 17h00)\nIgreja\nTerça-feira a sábado 10h30-17h00\nDomingos e feriados religiosos 14h00-17h00\nBilheteiras encerram às 16h30\nEncerrado: Segundas-feiras, 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/mosteiro-dos-jeronimos-e-capela-de-sao-jeronimo",
+    "tipo": "Monumentos",
+    "aviso": "Terça-feira a domingo, das 9h30 às 17h30 · Bilhete 18,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 924, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu José Malhoa",
+    "concelho": "Caldas da Rainha",
+    "horario_texto": "De 1 de abril a 30 de setembro: das 10h00 às 12h30 e das 14h00 às 18h00.\nDe 1 de outubro a 31 de março: das 10h00 às 12h30 e das 14h00 às 17h30.\nTerça-feira a domingo\nEncerrado: Segunda-feira,1 de janeiro, domingo de Páscoa, 1 de maio, 15 de maio, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-jose-malhoa",
+    "tipo": "Museus",
+    "aviso": "De terça-feira a domingo, das 10h00 às 12h30 e das 14h00 às 17h30 · Bilhete 5,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 963, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional Frei Manuel do Cenáculo",
+    "concelho": "Évora",
+    "horario_texto": "Terça-feira a domingo 9h30-13h00 | 14h00-17h30 (última entrada às 17h00)\nEncerrado: Domingo de Páscoa, 1 de maio, 1 de janeiro, 25 de dezembro, 29 de junho (feriado municipal)",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-frei-manuel-do-cenaculo-e-igreja-de-nossa-senhora-das-merces",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, das 9h30 às 13h00 e das 14h00 às 17h30 · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 994, atualizado 2026-11-02)"
+  },
+  {
+    "nome": "Museu Nacional Grão Vasco",
+    "concelho": "Viseu",
+    "horario_texto": "Terça feira a domingo 10h00-13h00 | 14h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 21 de setembro (feriado municipal), 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-grao-vasco",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, das 10h00 às 13h00 e das 14h00 às 18h00 - Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 942, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional Resistência e Liberdade",
+    "concelho": "Peniche",
+    "horario_texto": "Terça-feira a domingo 10h00-18h00 (última entrada 17h15)\nEncerrado: segundas-feiras, 1 de janeiro, Domingo de Páscoa, 1 de maio, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-resistencia-e-liberdade",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo 10h00-18h00 · Bilhete 10,00 €",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 948, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional Soares dos Reis",
+    "concelho": "Porto",
+    "horario_texto": "Terça-feira a domingo 10h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 24 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-soares-dos-reis",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, das 10h00 às 18h00 · Bilhete 10€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 950, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional da Música",
+    "concelho": "Mafra",
+    "horario_texto": "Quarta a segunda-feira: 9h30-17h30 (última entrada às 16h30)\nEncerrado: Terças-feiras, 1 de janeiro, Domingo de Páscoa, 1 de maio, Quinta-feira da Ascensão (Feriado Municipal) e 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-da-musica",
+    "tipo": "Museus",
+    "aviso": "De quarta a segunda-feira, das 9h30 às 17h30 · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 987, atualizado 2026-10-22)"
+  },
+  {
+    "nome": "Museu Nacional de Arqueologia",
+    "concelho": "Lisboa",
+    "horario_texto": "Encerrado para obras de requalificação",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-de-arqueologia",
+    "tipo": "Museus",
+    "aviso": "Encerrado para obras de requalificação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 930, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional de Arte Antiga",
+    "concelho": "Lisboa",
+    "horario_texto": "Terça-feira a domingo 10h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro\nReabre dia 21 de novembro após obras de requalificação no âmbito do PRR.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-de-arte-antiga",
+    "tipo": "Museus",
+    "aviso": "Reabre dia 21 de novembro. Entrada gratuita entre 21 de novembro e 1 de dezembro",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 926, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional de Arte Contemporânea - Museu do Chiado",
+    "concelho": "Lisboa",
+    "horario_texto": "Terça a domingo 10h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-de-arte-contemporanea-do-chiado",
+    "tipo": "Museus",
+    "aviso": "Terça a domingo, das 10h00 às 18h00 · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 928, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional de Conímbriga",
+    "concelho": "Condeixa-a-Velha",
+    "horario_texto": "Segunda-feira a domingo 10h00-18h00 (encerramento da bilheteira 17h15)\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 24 de julho, 24 e 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-de-conimbriga",
+    "tipo": "Museus",
+    "aviso": "Segunda-feira a domingo, das 10h00 às 18h00 (encerramento da bilheteira 17h15) · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 936, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional de Etnologia",
+    "concelho": "Lisboa",
+    "horario_texto": "Quarta-feira a segunda-feira 10h00-18h00\nEncerrado: terça-feira, 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-de-etnologia",
+    "tipo": "Museus",
+    "aviso": "Quarta-feira a segunda-feira, das 10h00 às 18h00 · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 938, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional de Machado de Castro",
+    "concelho": "Coimbra",
+    "horario_texto": "O Museu encontra-se aberto parcialmente\nTerça-feira a domingo | 10h00-18h00 (última entrada: 17h30)\nEncerramento da loja: 17h45\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 4 de julho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-de-machado-de-castro",
+    "tipo": "Museus",
+    "aviso": "Museu aberto parcialmente | Terça-feira a domingo | 10h00-18h00 (última entrada: 17h30)",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 1005, atualizado 2026-11-09)"
+  },
+  {
+    "nome": "Museu Nacional do Azulejo",
+    "concelho": "Lisboa",
+    "horario_texto": "Terça-feira a domingo 10h00-18h00 (última entrada às 17h15)\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro\nEncerrado ao público para obras de requalificação no âmbito do PRR.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-do-azulejo",
+    "tipo": "Museus",
+    "aviso": "Encerrado para obras de requalificação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 932, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Nacional do Teatro e da Dança",
+    "concelho": "Lisboa",
+    "horario_texto": "Encerrado ao público para obras de requalificação no âmbito do PRR.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-do-teatro-e-da-danca",
+    "tipo": "Museus",
+    "aviso": "Encerrado para obras de requalificação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 902, atualizado 2026-10-16)"
+  },
+  {
+    "nome": "Museu Nacional do Traje",
+    "concelho": "Lisboa",
+    "horario_texto": "Terça-feira a domingo 10h00-13h00 | 14h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro\nO Museu Nacional do Traje encontra-se temporariamente encerrado ao público.\nO Parque Botânico mantém-se aberto, no horário habitual.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-do-traje",
+    "tipo": "Museus",
+    "aviso": "Museu encerrado  ·  Parque Botânico aberto de terça-feira a domingo, das 10h às 13h e das 14h às 18h · Bilhete 3€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 883, atualizado 2026-09-17)"
+  },
+  {
+    "nome": "Museu Nacional dos Coches",
+    "concelho": "Lisboa",
+    "horario_texto": "Terça-feira a domingo 10h00-18h00\nEncerrado: 1 de janeiro, 1 de maio, domingo de Páscoa, 13 de junho, 25 de dezembro\nO Picadeiro Real encontra-se encerrado ao público para obras de requalificação no âmbito do PRR.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-nacional-dos-coches",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, das 10h00 às 18h00 · Bilhete 15€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 934, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu Rainha D. Leonor",
+    "concelho": "Beja",
+    "horario_texto": "",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-rainha-d-leonor",
+    "tipo": "Museus",
+    "aviso": "Encerrado para obras de requalificação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 953, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu da Cerâmica",
+    "concelho": "Caldas da Rainha",
+    "horario_texto": "Encerrado temporariamente para obras de renovação",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-da-ceramica",
+    "tipo": "Museus",
+    "aviso": "Encerrado temporariamente para obras de renovação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 881, atualizado 2026-09-09)"
+  },
+  {
+    "nome": "Museu da Terra de Miranda",
+    "concelho": "Miranda do Douro",
+    "horario_texto": "Terça a Domingo: 9h30 às 12h30 / 14h00 às 17h30\nEncerrado\n1 de janeiro, domingo de Páscoa, 10 de julho (Dia da Cidade), 1 de maio e 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-da-terra-de-miranda",
+    "tipo": "Museus",
+    "aviso": "Terça a Domingo: 9h30 às 12h30 / 14h00 às 17h30 | Bilhete 5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 955, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu de Alberto Sampaio - Museu de Artes Decorativas",
+    "concelho": "Guimarães",
+    "horario_texto": "Terça-feira a domingo, das 10h00 às 24h00 (durante os meses de julho e agosto)\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 25 de dezembro\nClaustro a ser intervencionado no âmbito das obras do PRR.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-de-alberto-sampaio",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, das 10h00 às 24h00 durante os meses de julho e agosto · Bilhete 5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 978, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu de Arqueologia D. Diogo de Sousa",
+    "concelho": "Braga",
+    "horario_texto": "Terça-feira a domingo 10h00-17h30\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 24 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-de-arqueologia-d-diogo-de-sousa",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo, das 10h00 às 17h30 · Bilhete 5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 979, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu de Arte Popular",
+    "concelho": "Lisboa",
+    "horario_texto": "Quarta a sexta-feira 10h00-18h00 | sábado e domingo 10h00-13h00 | 14h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-de-arte-popular",
+    "tipo": "Museus",
+    "aviso": null,
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 1001, atualizado 2026-11-05)"
+  },
+  {
+    "nome": "Museu de Lamego",
+    "concelho": "Lamego",
+    "horario_texto": "Segunda-feira a domingo 10h00-12h30 | 14h00-18h00\nEncerrado ao público para obras de requalificação no âmbito do PRR a partir de 24 de maio de 2025.",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-de-lamego",
+    "tipo": "Museus",
+    "aviso": "Encerrado temporariamente para obras de requalificação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 958, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu do Abade de Baçal",
+    "concelho": "Bragança",
+    "horario_texto": "Terça-feira a domingo 09h30-12h30 | 14h00-18h00\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 22 de agosto, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-do-abade-de-bacal",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo · Bilhete 5,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 959, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Museu do Tesouro Real",
+    "concelho": "Lisboa",
+    "horario_texto": "Todos os dias 10h00-18h00\nEncerrado: 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-do-tesouro-real",
+    "tipo": "Museus",
+    "aviso": "Todos os dias, das 10h00 às 18h00 · Bilhete 11€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 48, atualizado 2025-08-18)"
+  },
+  {
+    "nome": "Museu dos Biscainhos",
+    "concelho": "Braga",
+    "horario_texto": "Terça-feira a domingo 10h00-12h30 | 14h00-17h30\nÚltima entrada às 12h15 e 17h15\nEncerrado: 1 de janeiro, domingo de Páscoa, 1 de maio, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/museu-dos-biscainhos",
+    "tipo": "Museus",
+    "aviso": "Terça-feira a domingo 10h00-12h30 | 14h00-17h30 - Bilhete 7,5€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 962, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Palácio Nacional da Ajuda",
+    "concelho": "Lisboa",
+    "horario_texto": "Quinta a terça-feira 10h00-18h00\nEncerrado: quarta-feira, 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/palacio-nacional-da-ajuda",
+    "tipo": "Palácios",
+    "aviso": "Quinta a terça-feira, das 10h00 às 18h00 · Bilhete 15,00 €",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 971, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Palácio Nacional de Mafra",
+    "concelho": "Mafra",
+    "horario_texto": "Quarta a segunda-feira 9h30-17h30 (última entrada às 16h30)\nEncerrado: terças-feiras, 1 de janeiro, domingo de Páscoa, 1 de maio, quinta-feira da Ascensão (feriado municipal), 25 de dezembro\nA partir de 9 de janeiro de 2025, a Basílica do Palácio Nacional de Mafra encontra-se encerrada ao público para obras de restauro no âmbito do PRR, com a duração prevista de, pelo menos, um ano",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/palacio-nacional-de-mafra",
+    "tipo": "Palácios",
+    "aviso": "Quarta a segunda-feira, das 9h30 às 17h30 (última entrada às 16h30) · Bilhete 15,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 975, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Panteão Nacional",
+    "concelho": "Lisboa",
+    "horario_texto": "Encerrado ao público entre os dias 15 e 24 de junho, devido à realização de trabalhos de requalificação e melhoria das condições de acolhimento e visita. Reabre dia 25 de junho.\nAbril a setembro | Terça-feira a domingo 10h00-18h00 (última entrada às 17h30)\nOutubro a março | Terça-feira a domingo 10h00-17h00\nEncerrado: 1 de Janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 24 e 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/panteao-nacional",
+    "tipo": "Monumentos",
+    "aviso": "Terça-feira a domingo, das 10h00 às 18h00 · Bilhete 10,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 970, atualizado 2026-10-20)"
+  },
+  {
+    "nome": "Paço dos Duques",
+    "concelho": "Guimarães",
+    "horario_texto": "Segunda-feira a domingo 10h00-18h00\nEncerrado: 1 de janeiro; Domingo de Páscoa; 1 de maio; 25 de dezembro; 24 de junho (feriado municipal)",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/paco-dos-duques",
+    "tipo": "Palácios",
+    "aviso": "Todos os dias, das 10h00 às 18h00 · Bilhete 10€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 999, atualizado 2026-11-03)"
+  },
+  {
+    "nome": "Picadeiro Real",
+    "concelho": "Lisboa",
+    "horario_texto": "De terça-feira a domingo 10h00-18h00 (última entrada às 17h30).\nEncerrado: segundas-feiras, 1 de janeiro, 1 de maio, domingo de Páscoa, 13 de junho, 25 de dezembro\nEncontra-se encerrado para obras de requalificação no âmbito do PRR, desde 29 de setembro de 2025",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/picadeiro-real",
+    "tipo": "Museus",
+    "aviso": "Encerrado para obras de renovação",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 870, atualizado 2026-08-06)"
+  },
+  {
+    "nome": "Torre de Belém",
+    "concelho": "Lisboa",
+    "horario_texto": "Terça a Domingo, das 9h30 às 17h30\nEncerrado: Segundas-feiras, 1 de janeiro, domingo de Páscoa, 1 de maio, 13 de junho, 25 de dezembro",
+    "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/torre-de-belem",
+    "tipo": "Monumentos",
+    "aviso": "Terça a Domingo, das 9h30 às 17h30 · Bilhete 15,00€",
+    "fonte_api": "https://api.mmpcdn.net/api/museusemonumentos (id 872, atualizado 2026-08-06)"
+  }
+]
