@@ -12,3 +12,7 @@
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
+# ficheiros do repositório que não fazem parte do site
+<FilesMatch "^(README\.md|\.gitignore)$">
+  Require all denied
+</FilesMatch>
