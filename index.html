@@ -90,6 +90,9 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 .empty{color:var(--mut);padding:20px 0;text-align:center}
 #toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:var(--on);padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
+#hero .why{font-size:14px;margin:6px 0 2px;line-height:1.45}
+#hero .src{font-size:12px;color:var(--mut);margin:8px 0 2px;line-height:1.5}
+#hero .src a{color:var(--mut)}
 footer{font-size:11px;color:var(--mut);padding:18px 0 4px;line-height:1.5}
 footer a{color:var(--mut)}
 footer .fl{font-size:13px;margin-bottom:8px}
@@ -206,7 +209,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
   <footer>
     <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a></nav>
-    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap.
+    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap.
     <br><span id="cnt"></span>
   </footer>
 </main>
@@ -231,6 +234,24 @@ const classifTxt=m=>semProt(m)?'Inventariado, sem proteção legal':(m.classif||
 // ligação para mais informação: ficha oficial (DGPC) ou, se não houver, a Wikidata (as fichas SIPA abrem só a página inicial do monumentos.gov.pt)
 const fichaUrl=m=>m.code?'https://imovel.patrimoniocultural.gov.pt/detalhes.php?code='+encodeURIComponent(m.code):'';
 const wdUrl=m=>m.qid?'https://www.wikidata.org/wiki/'+encodeURIComponent(m.qid):'';
+// a classificação em palavras do dia a dia (tom de voz, regra 5)
+function classifExpl(m){ const c=norm(m.classif||'');
+  if(semProt(m)) return 'Está no inventário do património, mas não tem proteção legal própria.';
+  if(/mundial/.test(c)) return 'Património mundial: a UNESCO reconhece-o pelo seu valor para toda a humanidade.';
+  if(/^em vias|em estudo/.test(c)) return 'O processo para o proteger por lei está a decorrer.';
+  if(/incluido em/.test(c)) return 'Faz parte de um conjunto ou sítio protegido por lei.';
+  if(/monumento nacional/.test(c)) return 'Monumento nacional: o grau mais alto de proteção do património em Portugal.';
+  if(/interesse publico/.test(c)) return 'Protegido por lei pelo seu valor histórico, artístico ou cultural para o país.';
+  if(/municipal/.test(c)) return 'Protegido pela câmara pelo seu valor para o concelho.';
+  return ''; }
+// nome por que é conhecido (o título do artigo da Wikipédia, quando é diferente do nome oficial)
+function popName(m){ if(!m.wp) return ''; let t; try{ t=decodeURIComponent(m.wp); }catch(e){ t=m.wp; } t=t.replace(/_/g,' ').replace(/\s*\(.*\)$/,'').trim();
+  // só quando todas as palavras do título estão no nome oficial (ex.: «Torre de Belém» em «Torre de São Vicente de Belém»): evita mostrar o nome de outro sítio quando a ligação à Wikipédia está errada
+  const a=norm(t), b=norm(m.nome); if(!a||a===b||b.includes(a)) return '';
+  const sp=x=>norm(x).split(/[^a-z0-9]+/).filter(w=>w.length>2), W=new Set(sp(m.nome+' '+m.alt)), tw=sp(t);
+  return tw.length&&tw.every(w=>W.has(w))?t:''; }
+const minTxt=n=>n<60?n+' min':Math.floor(n/60)+'h'+(n%60?String(n%60).padStart(2,'0'):'');
+const mailFix=m=>'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Correção: '+short(m.nome))+'&body='+encodeURIComponent('O que está mal:\n\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+(m.sipa?' · SIPA: '+m.sipa:'')+'\nCoordenadas: '+m.lat+', '+m.lon);
 const aqui=d=>d<0.05;
 const DIRS=['norte','nordeste','este','sudeste','sul','sudoeste','oeste','noroeste'];
 
@@ -417,7 +438,10 @@ function card(x){
     <div class="say">${aqui(x.d)?`Aqui mesmo tens <b>${esc(s)}</b>.`:`De caminho, ${distTxt(x).say}, tens <b>${esc(s)}</b>.`}</div>
     ${s!==m.nome?`<div class="full">${esc(m.nome)}</div>`:''}
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
-    <div class="wpd" id="wpd"></div>
+    ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
+    <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':'Para ver por fora: cerca de '+minTxt(Math.round(visitMin(m)))+'.'}</div>
+    <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
+    <div class="src">Fonte: ${m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'Wikidata'}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:''}${/^\d+$/.test(m.sipa)?' · SIPA n.º '+esc(m.sipa):''}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
     <div class="acts">
       <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}">Ir para lá</a>
       ${m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Ficha oficial</a>`:m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Mais dados</a>`:''}
@@ -436,7 +460,21 @@ async function wpDesc(m){
     if(txt && $('wpd')===el){ el.textContent=txt.length>420?txt.slice(0,417).replace(/\s+\S*$/,'')+'…':txt; }
   }catch(e){}
 }
-function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); }
+const IMC=new Map();
+async function imgCredit(m){
+  const el=$('imgcred'); if(!el||!m.img) return;
+  try{
+    let c=IMC.get(m.img);
+    if(c===undefined){
+      const r=await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName&titles='+encodeURIComponent('File:'+m.img));
+      const pg=Object.values(((await r.json()).query||{}).pages||{})[0]||{}, md=((pg.imageinfo||[])[0]||{}).extmetadata||{};
+      const tmp=document.createElement('div'); tmp.innerHTML=(md.Artist||{}).value||''; // só para tirar as etiquetas HTML; não entra no ecrã
+      c={a:tmp.textContent.trim().slice(0,80),l:((md.LicenseShortName||{}).value||'').trim()}; IMC.set(m.img,c);
+    }
+    if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(m.img)+'">foto'+(c.a?' de '+esc(c.a):'')+'</a>'+(c.l?' ('+esc(c.l)+')':'');
+  }catch(e){ if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(m.img)+'">foto do Wikimedia Commons</a>'; }
+}
+function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); imgCredit(x.m); }
 
 let toastT;
 function alertUser(x){
@@ -490,7 +528,7 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 const words=s=>' '+norm(s).split(/[^a-z0-9]+/).filter(Boolean).join(' ')+' ';
 // textos normalizados para a pesquisa, calculados uma só vez (na primeira pesquisa)
 let IX=null;
-function prepIX(){ if(IX) return IX; IX=M.map(m=>{const c=norm(m.local.split(', ').pop());return {c,c0:c.replace(/ \(.*\)$/,''),l:words(m.local),n:words(m.nome+' '+m.alt)};}); return IX; }
+function prepIX(){ if(IX) return IX; IX=M.map(m=>{const c=norm(m.local.split(', ').pop());return {c,c0:c.replace(/ \(.*\)$/,''),l:words(m.local),n:words(m.nome+' '+m.alt+' '+popName(m))};}); return IX; }
 (window.requestIdleCallback||setTimeout)(()=>prepIX());
 function findPlace(q){
   q=words(q).trim(); if(!q) return null;
