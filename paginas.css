@@ -7,7 +7,7 @@ a{color:var(--acc)}
 header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:var(--card)}
 .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0;text-decoration:none;color:inherit}
 .brand svg{flex:none}
-.brand h1{font:700 21px/1 Fraunces,serif;color:var(--acc);white-space:nowrap}
+.brand h1{font:600 22px/1 'Familjen Grotesk',Inter,sans-serif;letter-spacing:-.01em;color:var(--acc);white-space:nowrap}
 .brand small{display:block;font:400 12px Inter,sans-serif;color:var(--mut);margin-top:3px}
 nav{display:flex;gap:2px;font-size:14px;flex:none}
 nav a{text-decoration:none;color:var(--mut);padding:6px 10px;border-radius:999px}
