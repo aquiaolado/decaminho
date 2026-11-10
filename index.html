@@ -224,10 +224,10 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="locais.js?v=63f84d81b0"></script>
+<script src="locais.js?v=59c1c40f20"></script>
 <script src="desvio.js"></script>
 <script>
-const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||''}));
+const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
 document.getElementById('cnt').textContent = M.length.toLocaleString('pt-PT')+' locais de património: '+(M.length-nInv).toLocaleString('pt-PT')+' classificados, em vias de classificação ou em sítios classificados, e '+nInv.toLocaleString('pt-PT')+' inventariados sem proteção legal.';
@@ -267,14 +267,20 @@ function lerHorario(t){
   return {w};
 }
 // estado agora (ou a uma hora do dia, em minutos): {aberto, txt}; null se não se sabe
-function estadoHorario(m,min,dia){ const h=lerHorario(m.hor); if(!h) return null; if(h.always) return {aberto:true,txt:'Aberto 24 horas'};
+// horário oficial (Museus e Monumentos de Portugal, Parques de Sintra) e avisos («fechado para obras até…»)
+const FONTES={M:['Museus e Monumentos de Portugal','https://www.museusemonumentos.pt/pt/museus-e-monumentos/'],S:['Parques de Sintra','https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos/']};
+function fonteHor(m){ const f=FONTES[(m.fonte||'').split(':')[0]]; if(!f) return null; return {nome:f[0],url:f[1]+(m.fonte.split(':')[1]||'')}; }
+function avisoHor(m){ if(!m.aviso) return null; const q=m.aviso.match(/^(\d{4}-\d{2}-\d{2})\|(.*)$/);
+  if(!q) return {txt:m.aviso}; return new Date().toISOString().slice(0,10)<q[1]?{txt:q[2],fechado:true}:null; }
+const fechadoJa=m=>m.hor==='off'||!!(avisoHor(m)||{}).fechado;
+function estadoHorario(m,min,dia){ if(fechadoJa(m)) return {aberto:false,txt:'Fechado ao público'}; const h=lerHorario(m.hor); if(!h) return null; if(h.always) return {aberto:true,txt:'Aberto 24 horas'};
   const d=new Date(), dd=dia!=null?dia:d.getDay(), t=min!=null?min:d.getHours()*60+d.getMinutes(), iv=h.w[dd];
   if(iv===undefined) return {aberto:false,txt:'Hoje não abre',duvida:true};
   const hh=x=>String(Math.floor(x/60)%24).padStart(2,'0')+':'+String(x%60).padStart(2,'0');
   for(const [a,b] of iv) if(t>=a&&t<b) return {aberto:true,txt:'Aberto agora · fecha às '+hh(b),fecha:b};
   const nx=iv.find(([a])=>a>t); return {aberto:false,txt:nx?'Fechado agora · abre às '+hh(nx[0]):'Hoje já fechou',abre:nx?nx[0]:null}; }
 // o horário em português («ter-dom 10:00-18:00»)
-const horPT=t=>String(t||'').replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,x=>DIAPT[x]).replace(/\boff\b|\bclosed\b/g,'fechado').replace(/;\s*/g,' · ').replace(/24\/7/,'todos os dias, 24 horas').replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g,x=>({Jan:'jan',Feb:'fev',Mar:'mar',Apr:'abr',May:'mai',Jun:'jun',Jul:'jul',Aug:'ago',Sep:'set',Oct:'out',Nov:'nov',Dec:'dez'})[x]);
+const horPT=t=>String(t||'').replace(/\beaster off\b/g,'fechado no domingo de Páscoa').replace(/((?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d+,?)+) off\b/g,(x,d)=>'fechado a '+d.split(',').map(z=>{const [mm,dd]=z.split(' ');return (+dd)+' '+mm;}).join(', ')).replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,x=>DIAPT[x]).replace(/\boff\b|\bclosed\b/g,'fechado').replace(/;\s*/g,' · ').replace(/24\/7/,'todos os dias, 24 horas').replace(/\beaster\b/g,'domingo de Páscoa').replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g,x=>({Jan:'jan',Feb:'fev',Mar:'mar',Apr:'abr',May:'mai',Jun:'jun',Jul:'jul',Aug:'ago',Sep:'set',Oct:'out',Nov:'nov',Dec:'dez'})[x]);
 // acesso sem horário: o que está ao ar livre vê-se a qualquer hora; edifícios veem-se por fora
 function acesso(m){ const t=' '+norm(m.tipo)+' ', n=' '+norm(m.nome.slice(0,30))+' ', h=(n.trim().split(/[^a-z]+/)[0]||'');
   if(/desaparecid/.test(t)) return 'desap';
@@ -494,7 +500,7 @@ function card(x){
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
-    <div class="hor">${m.hor?(()=>{const e=estadoHorario(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+'Horário: '+esc(horPT(m.hor))+' (OpenStreetMap; confirma antes de ir).';})():esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
+    <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a 10/11/2026; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     <div class="src">Fonte: ${[m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
     <div class="acts">
@@ -746,6 +752,7 @@ function buildRoute(S,budget,E,top,skip){
     if(ab){ const dS=dist(S.lat,S.lon,m.lat,m.lon), dE=dist(m.lat,m.lon,E.lat,E.lon); if(dS+dE>maxKm) continue; d=dS+dE-base; }
     else { d=dist(S.lat,S.lon,m.lat,m.lon); if(d>R) continue; }
     if(mode==='novo' && KNOWN.has(key(m))) continue;
+    if(fechadoJa(m)) continue; // fechado ao público (obras)
     if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)) continue; } } // fechado durante todo o passeio
     if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
     // «Surpreende-me»: o interesse de cada sítio varia ao acaso (entre 55 % e 145 %), por isso cada percurso sai diferente
@@ -821,7 +828,7 @@ function renderPlan(){
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
-  h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
+  h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários dos sites oficiais ou do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
   $('pout').innerHTML=h;
   $('pout').querySelectorAll('[data-kn]').forEach(b=>b.onclick=e=>{ e.stopPropagation(); toggleKnown(key(plan.stops[+b.dataset.kn].m)); if($('pmode').value==='novo'&&!plan.run) makePlan(); else renderPlan(); });
   $('pout').querySelectorAll('.st2[data-k]').forEach(el=>el.onclick=e=>{ if(e.target.tagName==='A'||(e.target.tagName==='BUTTON'&&!e.target.classList.contains('lnk')))return; const s=plan.stops[+el.dataset.k]; if(map) map.setView([s.lat,s.lon],17); });
