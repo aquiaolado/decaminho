@@ -1,0 +1,59 @@
+nome,concelho,qid,horário OSM (antes),horário oficial,fonte,aviso
+"Casa de Malhoa, actualmente Casa-Museu do Dr. Anastácio Gonçalves",Lisboa,Q5047773,,"Tu-Su 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:casa-museu-dr-anastacio-goncalves,Visitas sempre acompanhadas; última entrada às 17h00.
+Casa Museu Fernando de Castro,Porto,Q19903755,,,M:casa-museu-fernando-de-castro,"Só com visita guiada, por marcação no site."
+Castelo de Guimarães,Guimarães,Q2658498,,"Mo-Su 10:00-18:00; Jan 01,May 01,Dec 25 off; easter off",M:castelo-de-guimaraes,Última entrada às 17h30.
+Convento de Cristo,Tomar,Q736692,Mo-Su 09:00-18:30; Oct-May Mo-Su 09:00-17:30; Jan 1 off; May 1 off; Dec 25 off; easter off,"Oct-May: 09:00-17:30; Jun-Sep: 09:00-18:30; Jan 01,Mar 01,May 01,Dec 24,Dec 25 off; easter off",M:convento-de-cristo,Última entrada meia hora antes de fechar. Algumas zonas condicionadas por obras.
+Torre e muralhas de Sagres,Vila do Bispo,Q516573,,"09:30-17:30; Jan 01,Jan 22,May 01,Dec 25 off; easter off",M:fortaleza-de-sagres,Última entrada às 17h00.
+Igreja de Santo Amaro,Beja,Q2138420,,off,M:nucleo-visigotico-do-museu-regional-de-beja,Fechada ao público desde 24 de março de 2026.
+Igreja de São Miguel do Castelo,Guimarães,Q3780680,,"Mo-Su 10:00-18:00; Jan 01,May 01,Dec 25 off; easter off",M:igreja-de-sao-miguel-do-castelo,
+"Mosteiro da Batalha, compreendendo os túmulos, designadamente os de D. João I e da Rainha D. Filipa de Lencastre e do segundo Conde de Miranda",Batalha,Q174779,,"Oct-Mar: 09:00-18:00; Apr-Sep: 09:00-18:30; Jan 01,May 01,Dec 25 off; easter off",M:mosteiro-da-batalha,Até 15 de outubro fecha às 18h30. Última entrada meia hora antes de fechar.
+"Mosteiro de Alcobaça, compreendendo os túmulos de D. Pedro I e de D. Inês",Alcobaça,Q593147,"Oct-Dec, Jan-Mar Mo-Su 09:00-18:00; Apr-Sep Mo-Su 09:00-19:00; Jan 1 off; May 1 off; Aug 20 off; Dec 25 off; easter off","Nov-Mar: 09:00-17:30; Apr-Oct: 09:00-18:30; Jan 01,May 01,Aug 20,Dec 25 off; easter off",M:mosteiro-de-alcobaca,Última entrada meia hora antes de fechar.
+Mosteiro dos Jerónimos,Lisboa,Q272781,Oct-Apr 10:00-17:30; May-Sep 10:00-18:30; Mo off; Jan 1 off; May 1 off; Dec 25 off,"Tu-Su 09:30-17:30; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:mosteiro-dos-jeronimos-e-capela-de-sao-jeronimo,Horário do claustro. A igreja abre de terça a sábado das 10h30 às 17h00 e ao domingo das 14h00 às 17h00.
+Edifício do Museu de José Malhoa,Caldas da Rainha,Q6292942,"Tu-Su 10:00-12:30,14:00-18:00","Apr-Sep: Tu-Su 10:00-12:30,14:00-18:00; Oct-Mar: Tu-Su 10:00-12:30,14:00-17:30; Jan 01,May 01,May 15,Dec 25 off; easter off",M:museu-jose-malhoa,
+"Edifício do antigo seminário de Viseu, depois Paço dos Bispos de Viseu, vulgarmente conhecido pelo nome de Colégio",Viseu,Q5612742,"Tu-Su 10:00-13:00, 14:00-18:00; Jan 1 off; May 1 off; Sep 21 off; Dec 25 off","Tu-Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Sep 21,Dec 25 off; easter off",M:museu-nacional-grao-vasco,
+Fortaleza de São Francisco / Museu Nacional Resistência e Liberdade,Peniche,,Tu-Su 10:00-18:00,"Tu-Su 10:00-18:00; Jan 01,May 01,Dec 25 off; easter off",M:museu-nacional-resistencia-e-liberdade,Última entrada às 17h15.
+Fortaleza de Peniche e todas as muralhas militares que constituem os baluartes e cortinas existentes na vila,Peniche,,Tu-Su 10:00-18:00,"Tu-Su 10:00-18:00; Jan 01,May 01,Dec 25 off; easter off",M:museu-nacional-resistencia-e-liberdade,Última entrada às 17h15.
+Praça-forte de Peniche,Peniche,Q3078430,Tu-Su 10:00-18:00,"Tu-Su 10:00-18:00; Jan 01,May 01,Dec 25 off; easter off",M:museu-nacional-resistencia-e-liberdade,Última entrada às 17h15.
+Palácio dos Carrancas,Porto,Q7128893,,"Tu-Su 10:00-18:00; Jan 01,May 01,Jun 24,Dec 25 off; easter off",M:museu-nacional-soares-dos-reis,
+Palácio Nacional de Mafra,Mafra,Q599223,,"We-Mo 09:30-17:30; Jan 01,May 01,Dec 25 off; easter off",M:palacio-nacional-de-mafra,Última entrada às 16h30. A basílica está fechada para obras.
+"Real Edifício de Mafra - Palácio, Basílica, Convento, Jardim do Cerco e Tapada",Mafra,,,"We-Mo 09:30-17:30; Jan 01,May 01,Dec 25 off; easter off",M:palacio-nacional-de-mafra,Última entrada às 16h30. A basílica está fechada para obras.
+Edifício do Museu Nacional de Arte Antiga,Lisboa,Q212459,Tu-Su 10:00-18:00,"Tu-Su 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:museu-nacional-de-arte-antiga,"2026-11-21|Fechado para obras; reabre a 21 de novembro de 2026, com entrada gratuita até 1 de dezembro."
+Ruínas de Conímbriga,Condeixa-a-Nova,Q66942507,Mo-Su 10:00-18:00,"Mo-Su 10:00-18:00; Jan 01,May 01,Jul 24,Dec 24,Dec 25 off; easter off",M:museu-nacional-de-conimbriga,A bilheteira fecha às 17h15.
+Paço episcopal de Coimbra,Coimbra,Q6974439,Tu-Su 10:00-18:00,"Tu-Su 10:00-18:00; Jan 01,May 01,Jul 04,Dec 25 off; easter off",M:museu-nacional-de-machado-de-castro,Museu Nacional de Machado de Castro: aberto só em parte. Última entrada às 17h30.
+Paço Episcopal de Coimbra,Coimbra,Q135902254,,"Tu-Su 10:00-18:00; Jan 01,May 01,Jul 04,Dec 25 off; easter off",M:museu-nacional-de-machado-de-castro,Museu Nacional de Machado de Castro: aberto só em parte. Última entrada às 17h30.
+Igreja da Madre de Deus,Lisboa,Q11156794,,off,M:museu-nacional-do-azulejo,Museu Nacional do Azulejo: fechado ao público para obras de requalificação.
+Museu Nacional do Teatro e da Dança,Lisboa,Q6940614,,off,M:museu-nacional-do-teatro-e-da-danca,Fechado ao público para obras de requalificação.
+Museu Nacional do Traje,Lisboa,Q9047155,Tu 14:00-18:00; We-Su 10:00-18:00,"Tu-Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:museu-nacional-do-traje,O museu está fechado por agora; o Parque Botânico abre neste horário.
+Igreja de Nossa Senhora da Conceição,Beja,Q21532098,,off,M:museu-rainha-d-leonor,Museu Rainha D. Leonor: fechado ao público para obras de requalificação.
+"Museu da Cerâmica, antigo Palacete Visconde de Sacavém, e jardim envolvente",Caldas da Rainha,Q99244922,,off,M:museu-da-ceramica,Fechado por agora para obras de renovação.
+Museu da Terra de Miranda,Miranda do Douro,Q3329975,,"Tu-Su 09:30-12:30,14:00-17:30; Jan 01,May 01,Jul 10,Dec 25 off; easter off",M:museu-da-terra-de-miranda,
+Edifício do Museu de Arte Popular,Lisboa,Q10333771,"We-Fr 10:00-18:00; Sa,Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off","We-Fr 10:00-18:00; Sa,Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:museu-de-arte-popular,
+Paço Episcopal de Lamego,Lamego,Q123164022,,off,M:museu-de-lamego,Museu de Lamego: fechado ao público para obras desde 24 de maio de 2025.
+"Edifício e jardim do antigo Paço Episcopal, onde se encontra instalado o Museu do Abade de Baçal",Bragança,Q66813464,,"Tu-Su 09:30-12:30,14:00-18:00; Jan 01,May 01,Aug 22,Dec 25 off; easter off",M:museu-do-abade-de-bacal,
+Casa dos Biscaínhos,Braga,Q4917216,"Mo off; Tu-Su 10:00-12:30,14:00-17:30","Tu-Su 10:00-12:30,14:00-17:30; Jan 01,May 01,Dec 25 off; easter off",M:museu-dos-biscainhos,Última entrada às 12h15 e às 17h15.
+Palácio Nacional da Ajuda,Lisboa,Q1478288,Mo-Su 10:00-18:00; We off,"Th-Tu 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:palacio-nacional-da-ajuda,
+Igreja de Santa Engrácia,Lisboa,Q1601019,Tu-Su 10:00-18:00,"Apr-Sep: Tu-Su 10:00-18:00; Oct-Mar: Tu-Su 10:00-17:00; Jan 01,May 01,Jun 13,Dec 24,Dec 25 off; easter off",M:panteao-nacional,Panteão Nacional.
+Paço dos Duques de Bragança,Guimarães,Q4892877,"Mo-Su 10:00-18:00; Jan 1,easter -2 days,May 1,Dec 25 off","Mo-Su 10:00-18:00; Jan 01,May 01,Jun 24,Dec 25 off; easter off",M:paco-dos-duques,
+Torre de São Vicente de Belém,Lisboa,Q215003,Oct-Apr: Tu-Su 10:00-17:30; May-Sep: Tu-Su 10:00-18:30,"Tu-Su 09:30-17:30; Jan 01,May 01,Jun 13,Dec 25 off; easter off",M:torre-de-belem,
+"Palácio Nacional de Queluz, compreendendo os jardins",Sintra,Q1073173,,09:00-18:00,S:,Última entrada às 17h30. Jardins: 9h00 às 18h30.
+Jardim do Palácio de Queluz,Sintra,Q113323902,,09:00-18:30,S:,Última entrada às 17h30.
+Palácio Nacional de Sintra,Sintra,Q532399,Mo-Su 09:30-17:30; We off,09:30-18:30,S:,Última entrada às 17h30.
+Palácio Nacional da Pena,Sintra,Q69513,Mo-Su 09:30-18:30,09:30-18:30,S:,Última entrada às 17h30. Parque: 9h00 às 19h00.
+Parque da Pena,Sintra,Q73771842,,09:00-19:00,S:,Última entrada às 18h00.
+"Castelo dos Mouros, compreendendo a cisterna",Sintra,Q1049008,,09:30-18:00,S:,Última entrada às 17h30.
+Convento dos Capuchos,Sintra,Q1129421,,09:00-17:30,S:,Última entrada às 17h00.
+Cerca do Convento dos Capuchos,Sintra,Q133859355,,09:00-17:30,S:,Última entrada às 17h00.
+"Palácio de Monserrate, com os seus jardins e mata",Sintra,Q3175595,Mo-Su 10:00-18:00,09:00-19:00,S:,Horário do parque (última entrada às 18h00). O palácio abre das 9h30 às 18h00.
+"Chalé da Condessa de Edla, também denominado «Chalé da Condessa»",Sintra,Q54253293,,09:00-17:30,S:,Última entrada às 17h00.
+Villa Sassetti,Sintra,Q101474921,,10:00-18:00,S:,
+Biblioteca da Ajuda,,,,,M,sem local próprio no locais.js
+Museu do Tesouro Real,,,,,M,sem local próprio no locais.js
+Museu Nacional da Música,,,,,M,sem local próprio no locais.js
+Museu Nacional dos Coches,,,,,M,sem local próprio no locais.js
+Picadeiro Real,,,,,M,sem local próprio no locais.js
+Museu Nacional de Arqueologia,,,,,M,sem local próprio no locais.js
+Museu Nacional de Arte Contemporânea - Museu do Chiado,,,,,M,sem local próprio no locais.js
+Museu Nacional de Etnologia,,,,,M,sem local próprio no locais.js
+Museu Nacional Frei Manuel do Cenáculo,,,,,M,sem local próprio no locais.js
+Museu de Arqueologia D. Diogo de Sousa,,,,,M,sem local próprio no locais.js
+Museu de Alberto Sampaio - Museu de Artes Decorativas,,,,,M,sem local próprio no locais.js
