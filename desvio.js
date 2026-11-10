@@ -1,7 +1,7 @@
 /*
  * desvio.js — distâncias e desvios reais pela estrada, com o OSRM público (gratuito).
  *
- * Feito para o De Caminho e pensado para servir também o asfeiras e a Lagenda:
+ * Feito para o De Caminho, pensado para poder ser reutilizado noutros sites:
  * não depende de nada do site (nem do mapa, nem da lista de locais). Basta incluir o ficheiro.
  *
  *   Desvio.distancias(origem, pontos, {perfil})  -> Promise<[{km, min} | null, ...]>
