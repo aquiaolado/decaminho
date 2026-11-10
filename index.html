@@ -108,6 +108,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .pf .start{font-size:14px;margin-bottom:12px}
 .pf .start b{color:var(--acc)}
 .pf .go{width:100%;margin-top:14px;padding:11px}
+.pf .surp{margin-top:8px}
 .sum{display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 12px;font-size:13px;color:var(--mut)}
 .sum b{display:block;font:600 20px Fraunces,serif;color:var(--ink)}
 .tl{position:relative;margin-left:14px;border-left:2px dashed var(--line);padding-left:18px}
@@ -202,8 +203,10 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
         <label id="pdestl" hidden>Destino<input type="text" id="pdest" placeholder="localidade ou monumento" autocomplete="off"></label>
         <label>Ritmo<select id="pspeed"><option value="3.5">Calmo</option><option value="4.3" selected>Normal</option><option value="5.2">Rápido</option></select></label>
         <label>Ver<select id="pfoc"><option value="all">Tudo o que couber</option><option value="top" selected>O mais importante</option></select></label>
+        <label>Tema<select id="ptema"><option value="">Tudo</option><option value="rel">Igrejas, capelas e conventos</option><option value="def">Castelos, torres e muralhas</option><option value="arq">Antas, castros e ruínas</option><option value="agua">Pontes, fontes e chafarizes</option><option value="casa">Casas, solares e palácios</option><option value="rua">Pelourinhos e cruzeiros</option></select></label>
       </div>
       <button class="pri go" type="button" id="pbuild">Criar percurso</button>
+      <button class="go surp" type="button" id="psurp">Surpreende-me</button>
     </div>
     <div id="pout"></div>
   </div>
@@ -477,6 +480,7 @@ async function imgCredit(m){
 function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); imgCredit(x.m); }
 
 let toastT;
+function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block'; clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
 function alertUser(x){
   const nm=short(x.m.nome).replace('…','');
   const msg=aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.';
@@ -673,7 +677,10 @@ function typeOf(m){ const s=' '+norm(m.nome+' '+m.tipo)+' ';
   for(const [k,r] of T) if(r.test(s)) return k; return 'outro'; }
 const HINT={pelourinho:'Repara no remate do topo: esferas armilares, armas ou ferragens ajudam a datá-lo.',chafariz:'Procura as bicas, as inscrições e uma data gravada na pedra.',cruzeiro:'Vê as figuras esculpidas de cada lado da cruz.',muralha:'Repara nas pedras: aparelhos diferentes contam reconstruções de épocas diferentes.',convento:'Procura os símbolos da ordem religiosa nas fachadas e portais.',igreja:'Olha para o portal: colunas, figuras e, por vezes, uma data na padieira.',capela:'Repara no alpendre, nos azulejos e no remate da fachada.',ponte:'Conta os arcos e vê a forma: de volta perfeita ou quebrados.',casa:'Procura o brasão, as cantarias das janelas e os ferros das varandas.',arqueo:'Imagina o lugar sem nada do que está à volta: o que o tornou escolhido?',outro:'Para um minuto e procura o detalhe que o distingue do que está à volta.'};
 const MODEH={max:'O máximo de património que cabe no tempo.',fundo:'Poucas paragens, as mais importantes, com tempo para ver com calma e ouvir a história.',deriva:'Sem plano fechado: a cada passo propomos direções e o que reparar. Decides tu.',novo:'Para quem vive cá: marca o que já conheces e mostramos só o que te falta. A tua coleção vai enchendo.'};
+// temas: grupos de tipos (typeOf)
+const TEMAS={rel:['igreja','capela','convento'],def:['muralha'],arq:['arqueo'],agua:['ponte','chafariz'],casa:['casa'],rua:['pelourinho','cruzeiro']};
 function buildRoute(S,budget,E,top,skip){
+  const tema=TEMAS[$('ptema').value]||null;
   // E: ponto de chegada (o próprio S em círculo, o destino de A para B, ou null em «só ida»)
   const mode=$('pmode').value;
   const ab=E&&E!==S;
@@ -687,7 +694,9 @@ function buildRoute(S,budget,E,top,skip){
     if(ab){ const dS=dist(S.lat,S.lon,m.lat,m.lon), dE=dist(m.lat,m.lon,E.lat,E.lon); if(dS+dE>maxKm) continue; d=dS+dE-base; }
     else { d=dist(S.lat,S.lon,m.lat,m.lon); if(d>R) continue; }
     if(mode==='novo' && KNOWN.has(key(m))) continue;
-    const s=scoreOf(m); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
+    if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
+    // «Surpreende-me»: o interesse de cada sítio varia ao acaso (entre 55 % e 145 %), por isso cada percurso sai diferente
+    const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
     const v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m);
     C.push({m,s,v,lat:m.lat,lon:m.lon,d,t:typeOf(m)}); }
   C.sort((a,b)=>b.s/(1+b.d)-a.s/(1+a.d)); C=C.slice(0,250);
@@ -732,6 +741,7 @@ function makePlan(){
   plan.deriva=null;
   plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set());
   if(plan.stops.length<3 && $('pfoc').value==='top') plan.stops=buildRoute(plan.start,budget,planEnd(),false,new Set());
+  if(plan.stops.length<2 && $('ptema').value){ const t=$('ptema').selectedOptions[0].textContent.toLowerCase(); $('ptema').value=''; plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set()); toast('Há pouco de «'+t+'» por perto, por isso juntámos tudo.'); }
   plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd());
 }
 function replan(){
@@ -808,7 +818,9 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   if(plan.on && !$('pt').dataset.set){ const n=nowMin(); $('pt').value=hm(Math.ceil(n/15)*15); $('pt').dataset.set=1; }
   if(pos) $('pstart').textContent=startLabel||'a tua localização';
 });
-$('pbuild').onclick=makePlan;
+$('pbuild').onclick=()=>{ plan.surp=false; makePlan(); };
+// «Surpreende-me»: um passeio em círculo, diferente de cada vez (o flanêur com rede)
+$('psurp').onclick=()=>{ plan.surp=true; if($('pmode').value==='deriva') $('pmode').value='max'; if($('pshape').value==='ab'){ $('pshape').value='loop'; $('pshape').dispatchEvent(new Event('change')); } modeUI(); makePlan(); plan.surp=false; };
 let destPick=null; attachSuggest($('pdest'),it=>{destPick=it;});
 
 function collection(c){
