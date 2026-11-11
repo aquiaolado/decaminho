@@ -9,14 +9,16 @@
 <title>De Caminho</title>
 <link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="marca/icone-180.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://tile.openstreetmap.org">
 <link rel="preconnect" href="https://commons.wikimedia.org">
+<link rel="preconnect" href="https://router.project-osrm.org">
 <link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link href="fontes/fontes.css" rel="stylesheet">
 <style>
-:root{--bg:#f4efe4;--card:#fffdf8;--ink:#23201b;--mut:#665e52;--on:#fff;--acc:#7a2e1f;--acc2:#9e4622;--line:#e2d8c7;--soft:#ece4d4;--sh:0 1px 2px rgba(60,40,20,.06),0 8px 24px rgba(60,40,20,.07)}
-@media (prefers-color-scheme:dark){:root{--bg:#161412;--card:#201d19;--ink:#f2ece2;--mut:#a89f91;--acc:#e08a63;--acc2:#f0a57e;--line:#35302a;--soft:#2a2621;--sh:none;--on:#1a1410}}
+:root{--okc:#2f6b2f;--bg:#f4efe4;--card:#fffdf8;--ink:#23201b;--mut:#665e52;--on:#fff;--acc:#7a2e1f;--acc2:#9e4622;--line:#e2d8c7;--soft:#ece4d4;--sh:0 1px 2px rgba(60,40,20,.06),0 8px 24px rgba(60,40,20,.07)}
+@media (prefers-color-scheme:dark){:root{--okc:#86c98a;--bg:#161412;--card:#201d19;--ink:#f2ece2;--mut:#a89f91;--acc:#e08a63;--acc2:#f0a57e;--line:#35302a;--soft:#2a2621;--sh:none;--on:#1a1410}}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html,body{height:100%}
@@ -160,6 +162,21 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   .hero .ph{height:230px}
   #toast{left:auto;right:24px;bottom:24px;width:440px}
 }
+/* a ida toda (De / Para) */
+.ida{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:var(--sh);border-top:4px solid var(--acc)}
+.ida .kick{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);font-weight:600}
+.ida h2{font:600 22px/1.2 Fraunces,serif;margin:4px 0 6px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.ida .meta{font-size:14px;color:var(--mut)}
+.idaf{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.idaf button{font-size:13px;padding:5px 12px}
+.idaf button.on{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
+.ida .acts button{font-size:14px}
+.idaqr{display:flex;gap:14px;align-items:center;margin-top:12px;font-size:13px;color:var(--mut)}
+.idaqr .qr{flex:none;width:120px;height:120px;background:#fff;padding:6px;border-radius:8px}
+.idaqr .qr img,.idaqr .qr canvas{display:block;width:100%!important;height:100%!important}
+.idaqr input{width:100%;margin-top:6px;font:inherit;font-size:12px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#list .ab{color:var(--okc);font-weight:600}
+#list .fe{color:var(--acc);font-weight:600}
 /* ---------- entrada (primeira coisa que se vê) ---------- */
 #entrada{position:fixed;inset:0;z-index:3000;overflow:auto;background:var(--bg);color:var(--ink);-webkit-overflow-scrolling:touch}
 #entrada .ew{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -173,20 +190,66 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .ehero h2{font:600 clamp(32px,4.6vw,54px)/1.08 Fraunces,serif;text-transform:none;letter-spacing:-.01em;margin-bottom:18px;color:var(--ink)}
 #entrada .ehero h2 em{font-style:normal;color:var(--acc)}
 #entrada .lead{font-size:17px;line-height:1.55;color:var(--mut);max-width:34em;margin-bottom:24px}
-#entrada form{display:flex;gap:8px;max-width:520px;margin-bottom:14px}
-#entrada form input{flex:1;min-width:0;font:inherit;font-size:16px;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:var(--sh)}
-#entrada form input:focus{outline:2px solid var(--acc2);outline-offset:1px}
-#entrada form button,#entrada .ebtn{font-size:15px;padding:12px 20px}
-#entrada .eacts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-#entrada .eacts .chips{margin:0;justify-content:flex-start}
+/* uma só entrada: no PC prepara-se a ida (De / Para), no telemóvel vê-se o que há perto; a largura decide o que aparece */
+.so-tel{display:none}
+@media (max-width:760px){.so-pc{display:none!important}.so-tel{display:block}}
+#entrada .ebig{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;font-size:16px;padding:14px 20px}
+#entrada .eab{display:grid;gap:10px;max-width:480px}
+#entrada .eabl{position:relative;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 0 0 16px;box-shadow:var(--sh)}
+#entrada .eabl:focus-within{outline:2px solid var(--acc2);outline-offset:1px}
+#entrada .eabl span{width:38px;font-size:13px;font-weight:600;color:var(--mut)}
+#entrada .eabl input{flex:1;min-width:0;font:inherit;font-size:16px;padding:13px 14px 13px 0;border:0;background:transparent;color:var(--ink);outline:0}
+#entrada .eabl .sug{top:calc(100% + 4px)}
+#entrada .etm{border:0;padding:0;margin:4px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#entrada .etm legend{font-size:13px;color:var(--mut);margin-bottom:8px;padding:0}
+#entrada .etm label{position:relative;cursor:pointer}
+#entrada .etm input{position:absolute;opacity:0;inset:0;cursor:pointer}
+#entrada .etm label{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px}
+#entrada .etm label:has(input:checked){background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
+#entrada .etm label:has(input:focus-visible){outline:3px solid var(--acc2);outline-offset:2px}
+#entrada .eerr{font-size:14px;color:var(--acc2);font-weight:600}
+#entrada .eou{font-size:14px;color:var(--mut);margin-top:14px}
+#entrada .elnk{all:unset;cursor:pointer;color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+#entrada .elnk:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+#entrada #esf{display:flex;gap:8px;margin-top:10px}
+#entrada #esf input{flex:1;min-width:0;font:inherit;font-size:16px;padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#entrada #esf input:focus{outline:2px solid var(--acc2);outline-offset:1px}
 #entrada .priv{font-size:13px;color:var(--mut);margin-top:16px;display:flex;gap:8px;align-items:center}
-#entrada .ill{position:relative}
-#entrada .ill svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:var(--sh)}
-#entrada .aviso{position:absolute;left:-18px;bottom:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px 12px 14px;box-shadow:0 10px 30px rgba(60,40,20,.18);display:flex;gap:12px;align-items:center;max-width:340px}
-#entrada .aviso span{white-space:nowrap}
-#entrada .aviso b{display:block;font:600 16px/1.2 Fraunces,serif}
-#entrada .aviso span{font-size:12px;color:var(--mut)}
-#entrada .aviso i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+#entrada .excard{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);overflow:hidden}
+#entrada .exh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px 6px}
+#entrada .exh b{font:600 18px Fraunces,serif}
+#entrada .extag{font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--soft);color:var(--acc2);border-radius:999px;padding:3px 9px}
+#entrada .exmap svg{display:block;width:100%;height:auto}
+#entrada .exlst{padding:6px 18px 12px}
+#entrada .exw{font-size:14px;color:var(--mut);padding:10px 0}
+#entrada .exs{display:flex;gap:12px;align-items:center;padding:10px 0}
+#entrada .exs+.exs{border-top:1px solid var(--line)}
+#entrada .exs i{flex:none;width:14px;height:14px;border-radius:50%}
+#entrada .exs b{display:block;font:600 15.5px/1.25 Fraunces,serif;color:var(--ink)}
+#entrada .exs small{display:block;font-size:12.5px;color:var(--mut)}
+#entrada .exs .r{margin-left:auto;text-align:right;font-size:12.5px;color:var(--mut);white-space:nowrap}
+#entrada .exs .r strong{display:block;font-size:14px;color:var(--ink)}
+#entrada .ab{color:var(--okc);font-weight:600}
+#entrada .fe{color:var(--acc2);font-weight:600}
+#entrada .exf{display:flex;gap:12px;align-items:center;padding:0 18px 16px;font-size:12px;color:var(--mut)}
+#entrada .exf button{flex:none}
+#entrada .leva{display:flex;gap:16px;align-items:center;margin-top:16px;padding:14px 16px;border:1px dashed var(--line);border-radius:16px}
+#entrada .leva .qr{flex:none;width:88px;height:88px;background:#fff;padding:6px;border-radius:8px}
+#entrada .leva .qr img,#entrada .leva .qr canvas{display:block;width:100%!important;height:100%!important}
+#entrada .leva b{display:block;font:600 17px Fraunces,serif;margin-bottom:2px}
+#entrada .leva span{font-size:13.5px;color:var(--mut)}
+#entrada .exlbl{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);margin:4px 0 8px}
+#entrada .exlbl+.excard,#entrada #extel{cursor:pointer;margin-bottom:22px}
+#entrada .emodos{display:grid;gap:8px}
+#entrada .emodo{display:flex;gap:12px;align-items:center;text-align:left;border-radius:14px;padding:11px 13px;width:100%}
+#entrada .emodo i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--acc)}
+#entrada .emodo b{display:block;font-size:15px}
+#entrada .emodo small{display:block;font-size:12.5px;color:var(--mut)}
+#entrada .emodo::after{content:"›";margin-left:auto;color:var(--mut);font-size:22px;line-height:1}
+#entrada .einst{display:flex;gap:12px;align-items:center;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;font-size:13px;color:var(--mut)}
+#entrada .einst b{color:var(--ink)}
+#entrada .eplus{flex:none;width:30px;height:30px;border-radius:8px;background:var(--soft);color:var(--acc);display:grid;place-items:center;font-size:20px;font-weight:600}
+#entrada .einst button{flex:none}
 #entrada .ecomo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:8px 0 40px}
 #entrada h3{text-transform:none}
 #entrada .ecomo h3{font:600 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);grid-column:1/-1;margin-bottom:2px}
@@ -205,14 +268,14 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .brand.vol{cursor:pointer}
 @media (max-width:860px){
   #entrada .ehero{grid-template-columns:1fr;gap:28px;padding:22px 0 36px}
-  #entrada .ill{max-width:520px}
-  #entrada .aviso{left:12px;bottom:12px}
+  #entrada .eex{max-width:560px}
   #entrada .ecomo,#entrada .enum{grid-template-columns:1fr}
   #entrada .enum{gap:14px}
   #entrada .etop nav .ex{display:none}
   #entrada .lead{font-size:16px}
 }
-@media (max-width:520px){#entrada .etop nav{gap:12px;font-size:13px}#entrada .etop .brand small{display:none}#entrada form{flex-direction:column}#entrada form button{width:100%}}
+@media (max-width:760px){#entrada .ehero{gap:22px;padding:14px 0 30px}#entrada .ehero h2{font-size:clamp(28px,8vw,36px);margin-bottom:18px}#entrada .kick{margin-bottom:10px}}
+@media (max-width:520px){#entrada .etop nav{gap:12px;font-size:13px}#entrada .etop .brand small{display:none}}
 </style>
 </head>
 <body>
@@ -227,41 +290,55 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
     </div>
 
     <div class="ehero">
-      <div>
+      <div class="etxt">
         <p class="kick">Património de Portugal, no teu caminho</p>
         <h2>O que vale a pena ver no teu caminho, <em>e cabe no tempo que tens.</em></h2>
-        <p class="lead">Vais de carro para o Algarve, ou tens uma tarde livre em Évora? O De Caminho mostra-te as igrejas, castelos, pontes e pelourinhos por onde vais passar, quanto te desviam e se estão abertos, a começar pelo património classificado oficialmente.</p>
-        <form id="esf" role="search"><input id="eq" placeholder="Para onde vais? Ex.: Tomar" aria-label="Localidade ou monumento" autocomplete="off"><button class="pri">Ver o que há</button></form>
-        <div class="eacts">
-          <button type="button" class="ebtn" id="ego">Começar viagem com GPS</button>
-          <button type="button" class="ebtn" id="emap">Explorar o mapa</button>
+        <!-- no PC prepara-se a ida; no telemóvel vive-se (o CSS mostra uma ou outra parte conforme a largura do ecrã) -->
+        <div class="so-pc">
+          <p class="lead">Diz-nos de onde partes e para onde vais. Mostramos o património por onde passas, quanto te desvia e se está aberto, a começar pelo classificado oficialmente.</p>
+          <form id="eab" class="eab" autocomplete="off">
+            <label class="eabl"><span>De</span><input id="ea" placeholder="Ex.: Lisboa" aria-label="De onde partes"></label>
+            <label class="eabl"><span>Para</span><input id="eb" placeholder="Ex.: Porto" aria-label="Para onde vais"></label>
+            <fieldset class="etm"><legend>Quanto tempo tens para paragens?</legend>
+              <label><input type="radio" name="etm" value="1">Pouco</label><label><input type="radio" name="etm" value="2" checked>Umas horas</label><label><input type="radio" name="etm" value="3">O dia todo</label>
+            </fieldset>
+            <p class="eerr" id="eerr" role="alert" hidden></p>
+            <button class="pri ebig">Ver o que há no caminho</button>
+          </form>
+          <p class="eou">Já estás no destino? <button type="button" class="elnk" data-modo="plan">Planeia uma tarde a pé</button> · <button type="button" class="elnk" id="emap">Explora o mapa</button></p>
         </div>
-        <p class="priv"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>A tua localização fica no teu telemóvel. Sem registo, sem anúncios.</p>
+        <div class="so-tel">
+          <button type="button" class="pri ebig" id="ego"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg> Ver o que há perto de mim</button>
+          <form id="esf" role="search"><input id="eq" placeholder="ou escreve para onde vais…" aria-label="Localidade ou monumento" autocomplete="off"><button>Ver</button></form>
+        </div>
+        <p class="priv"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>A tua localização fica no teu aparelho. Sem registo, sem anúncios.</p>
       </div>
-      <div class="ill">
-        <svg viewBox="0 0 560 440" role="img" aria-label="Ilustração: uma estrada que atravessa colinas, com um castelo, uma igreja e uma ponte ao longo do caminho">
-          <rect width="560" height="440" fill="#f1e2c6"/>
-          <circle cx="430" cy="110" r="46" fill="#f6c983"/>
-          <path d="M0 200 C90 160 170 190 250 165 S420 120 560 150 V440 H0Z" fill="#d9b98a"/>
-          <path d="M0 250 C110 215 200 245 300 220 S470 185 560 210 V440 H0Z" fill="#c8945f"/>
-          <path d="M0 305 C120 275 230 300 330 280 S480 250 560 270 V440 H0Z" fill="#a8683c"/>
-          <path d="M0 360 C140 335 250 355 360 340 S490 320 560 330 V440 H0Z" fill="#7a2e1f"/>
-          <path d="M0 405 C140 390 260 400 380 392 S500 384 560 386 V440 H0Z" fill="#5a2116"/>
-          <!-- castelo -->
-          <g fill="#5a2116" transform="translate(120 150)"><rect x="0" y="18" width="46" height="30"/><rect x="-6" y="6" width="14" height="42"/><rect x="38" y="6" width="14" height="42"/><rect x="-6" y="0" width="4" height="8"/><rect x="1" y="0" width="4" height="8"/><rect x="38" y="0" width="4" height="8"/><rect x="45" y="0" width="4" height="8"/><path d="M18 48v-14a5 5 0 0 1 10 0v14z" fill="#d9b98a"/></g>
-          <!-- igreja -->
-          <g fill="#f1e2c6" transform="translate(370 168)"><rect x="0" y="22" width="44" height="30"/><path d="M-3 24 22 6 47 24z"/><rect x="34" y="-6" width="14" height="58"/><path d="M33-6 41-20 49-6z"/><rect x="39" y="-30" width="2" height="12"/><rect x="36" y="-26" width="8" height="2"/><path d="M17 52V40a5 5 0 0 1 10 0v12z" fill="#a8683c"/></g>
-          <!-- ponte -->
-          <g fill="none" stroke="#f1e2c6" stroke-width="5" transform="translate(226 300)"><path d="M0 22h110"/><path d="M6 44a22 22 0 0 1 44 0M60 44a22 22 0 0 1 44 0"/></g>
-          <!-- estrada -->
-          <path d="M20 440 C120 380 60 330 190 300 S330 240 300 200 S420 150 520 160" fill="none" stroke="#fff8ea" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14"/>
-          <g transform="translate(300 200)"><circle r="13" fill="#fff8ea"/><circle r="6" fill="#7a2e1f"/></g>
-        </svg>
-        <div class="aviso" aria-hidden="true"><i><svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#fff"/></svg></i><div><span>Daqui a 5 km, à direita</span><b>Castelo de Almourol</b><span>Monumento Nacional · desvio de 7 min</span></div></div>
+      <div class="eex">
+        <div class="so-pc">
+          <div class="excard">
+            <div class="exh"><b>Lisboa → Porto</b><span class="extag">Exemplo</span></div>
+            <div id="exmap" class="exmap" aria-hidden="true"></div>
+            <div id="exab" class="exlst"><p class="exw">A preparar o exemplo…</p></div>
+            <div class="exf"><button type="button" class="pri" id="exabgo">Ver este exemplo</button><span>Desvio aproximado; na tua ida calculamos pela estrada.</span></div>
+          </div>
+          <div class="leva"><div class="qr" id="eqr" aria-hidden="true"></div><div><b>Leva a ida no telemóvel</b><span>Aponta a câmara do telemóvel. No caminho, avisamos-te de cada paragem, em voz alta se quiseres.</span></div></div>
+        </div>
+        <div class="so-tel">
+          <div class="exlbl"><span>Assim fica no teu ecrã</span><span class="extag">Exemplo · Tomar</span></div>
+          <div id="extel" class="excard exlst" role="button" tabindex="0" aria-label="Ver o que há em Tomar"><p class="exw">A preparar o exemplo…</p></div>
+          <div class="exlbl"><span>Ou escolhe como</span></div>
+          <div class="emodos">
+            <button type="button" class="emodo" data-modo="gps"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="16" r="1"/><circle cx="16.5" cy="16" r="1"/></svg></i><span><b>Vou de carro</b><small>Avisamos-te do que vem à frente</small></span></button>
+            <button type="button" class="emodo" data-modo="ab"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg></i><span><b>Vou de um sítio a outro</b><small>O que há ao longo da ida toda</small></span></button>
+            <button type="button" class="emodo" data-modo="plan"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Tenho umas horas</b><small>Percurso a pé que cabe no teu tempo</small></span></button>
+            <button type="button" class="emodo" data-modo="surp"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></i><span><b>Surpreende-me</b><small>Castelos, igrejas, antas…</small></span></button>
+          </div>
+          <div class="einst" id="einst" hidden><span class="eplus" aria-hidden="true">+</span><span><b>Junta ao ecrã principal</b> e abre como uma aplicação, mesmo com pouca rede. <span id="einstt"></span></span><button type="button" id="einstb" hidden>Juntar</button></div>
+        </div>
       </div>
     </div>
 
-    <div class="ecomo" id="ecomo">
+    <div class="ecomo so-pc" id="ecomo">
       <h3>Como funciona</h3>
       <div class="card"><div class="n">1</div><h4>Na estrada</h4><p>Liga o GPS e vamos avisando-te do que vais encontrando, à tua frente e não para trás, com o desvio real pela estrada. Se quiseres, em voz alta.</p></div>
       <div class="card"><div class="n">2</div><h4>Planear visita</h4><p>Diz-nos quanto tempo tens, a que horas começas e se queres uma pausa. Montamos um percurso a pé que cabe nessa tarde e respeita os horários.</p></div>
@@ -283,7 +360,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
 </section>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#ida=/.test(location.hash)&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
   <div class="brand">
@@ -440,6 +517,7 @@ const aqui=d=>d<0.05;
 const DIRS=['norte','nordeste','este','sudeste','sul','sudoeste','oeste','noroeste'];
 
 // mapa
+let ida=null; // a ida de A para B (ver «a ida toda»)
 let map=null, layer=null, meMarker=null, lastList=[], allLayer=null;
 // cores por classificação (iguais na legenda)
 const CATS=[['Património mundial e monumentos nacionais','#7a2e1f',6],['Interesse público','#b4532a',5],['Interesse municipal','#d9913a',4.5],['Em vias, em estudo ou em sítio classificado','#8c7a5b',4],['Inventariado, sem proteção legal','#a39e96',3]];
@@ -459,6 +537,7 @@ function initMap(){
     layer=L.layerGroup().addTo(map); plan.layer=L.layerGroup();
     map.on('click',e=>{ if(watch!=null) return; simulate(e.latlng.lat,e.latlng.lng); });
     if(pos) setPos(pos.lat,pos.lon,null);
+    if(ida&&ida.stops) drawIda();
     // todos os locais, agrupados (Supercluster); se não carregar, ficam só os 40 mais perto
     const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/supercluster@8.0.1/dist/supercluster.min.js';
     s.onload=()=>(window.requestIdleCallback||setTimeout)(buildAll); document.head.appendChild(s);
@@ -482,7 +561,7 @@ function buildAll(){
   }
   const pts=[]; for(let i=0;i<M.length;i++){ const m=M[i]; if(filt(m)) pts.push({type:'Feature',properties:{i},geometry:{type:'Point',coordinates:[m.lon,m.lat]}}); }
   SC=new Supercluster({radius:64,maxZoom:15,minPoints:3}).load(pts);
-  if(first && !plan.on) allLayer.addTo(map);
+  if(first && !plan.on && !ida) allLayer.addTo(map);
   drawAll();
 }
 function drawAll(){
@@ -552,7 +631,7 @@ function roadAsk(list){
   }).catch(()=>{ ROAD.fail++; }).finally(()=>{ ROAD.pend=false; ROAD.wait=false; update(); });
 }
 function update(){
-  if(!pos) return;
+  if(!pos||ida) return;
   const r = +$('rad').value, ahead = $('frente').checked && heading!=null && !roadDest;
   const base = roadDest?dist(pos.lat,pos.lon,roadDest.lat,roadDest.lon):0;
   const near = [];
@@ -581,6 +660,7 @@ function update(){
 // textos da distância: pela estrada quando já se sabe, em linha reta enquanto não
 const mins=v=>v==null?'':v<1?'menos de 1 min':Math.round(v)+' min';
 function distTxt(x){
+  if(x.ida){ const r=x.road; return r?{say:'com um desvio de <b>'+km(r.km)+'</b>'+(r.min!=null?' (+'+Math.max(1,Math.round(r.min))+' min)':''),plain:'com um desvio de '+km(r.km),d:'+'+km(r.km),u:r.min!=null?'+'+Math.max(1,Math.round(r.min))+' min':'desvio'}:{say:'com um desvio de cerca de <b>'+km(x.ds)+'</b> em linha reta',plain:'com um desvio de cerca de '+km(x.ds),d:'+'+km(x.ds),u:'linha reta'}; }
   if(roadDest){
     if(x.road) return {say:'com um desvio de <b>'+km(x.road.km)+'</b>'+(x.road.min!=null?' (+'+Math.max(1,Math.round(x.road.min))+' min)':''),plain:'com um desvio de '+km(x.road.km),d:'+'+km(x.road.km),u:'desvio'};
     return {say:'com um desvio de cerca de <b>'+km(x.ds)+'</b> em linha reta',plain:'com um desvio de cerca de '+km(x.ds),d:'+'+km(x.ds),u:'linha reta'};
@@ -678,6 +758,7 @@ function alertUser(x){
 }
 
 function setPos(lat,lon,hd){
+  if(ida) sairIda();
   pos={lat,lon};
   if(hd!=null && !isNaN(hd)) heading=hd;
   else if(prev && dist(prev.lat,prev.lon,lat,lon)>0.05){heading=bearing(prev.lat,prev.lon,lat,lon);}
@@ -1075,21 +1156,191 @@ function modeUI(){ const m=$('pmode').value; $('pmh').textContent=MODEH[m]; $('p
   $('pdestl').hidden=hide || $('pshape').value!=='ab'; }
 $('pmode').onchange=modeUI; $('pshape').onchange=modeUI; modeUI();
 // guarda o site no telemóvel para abrir depressa e funcionar com pouca rede
+// ---------- a ida toda: o que vale a pena ao longo do caminho de A para B (para preparar a viagem, sobretudo no PC) ----------
+// 1) caminho de carro pelo OSRM público (gratuito); sem rede, uma linha reta; 2) locais classificados num corredor à volta do caminho;
+// 3) as paragens repartidas ao longo da ida; 4) o desvio real pela estrada (desvio.js), quando chega
+const FOLGA={1:{w:5,n:6,k:.5},2:{w:12,n:9,k:.15},3:{w:25,n:12,k:.06}};
+const idaOk=m=>/nacional|interesse público|mundial/i.test(m.classif)&&!/vias de/i.test(m.classif);
+function corredor(line,f){
+  const F=FOLGA[f]||FOLGA[2], lat0=(line[0].lat+line[line.length-1].lat)/2, kx=111.32*Math.cos(rad(lat0)), ky=110.57;
+  const L=line.map(p=>[p.lon*kx,p.lat*ky]), cum=[0];
+  for(let i=1;i<L.length;i++) cum.push(cum[i-1]+Math.hypot(L[i][0]-L[i-1][0],L[i][1]-L[i-1][1]));
+  const tot=cum[cum.length-1]||1;
+  let a=90,b=-90,c=180,d=-180; for(const p of line){a=Math.min(a,p.lat);b=Math.max(b,p.lat);c=Math.min(c,p.lon);d=Math.max(d,p.lon);}
+  const dy=F.w/ky, dx=F.w/kx, cand=[], edge=Math.min(12,tot*.06);
+  for(const m of M){
+    if(m.lat<a-dy||m.lat>b+dy||m.lon<c-dx||m.lon>d+dx||!idaOk(m)||fechadoJa(m)) continue;
+    const x=m.lon*kx, y=m.lat*ky; let best=1e9, at=0, near=null;
+    for(let i=1;i<L.length;i++){ const [x1,y1]=L[i-1],[x2,y2]=L[i], vx=x2-x1, vy=y2-y1, q=vx*vx+vy*vy;
+      const t=q?Math.max(0,Math.min(1,((x-x1)*vx+(y-y1)*vy)/q)):0, px=x1+t*vx, py=y1+t*vy, e=Math.hypot(x-px,y-py);
+      if(e<best){best=e;at=cum[i-1]+t*Math.sqrt(q);near=[py/ky,px/kx];} }
+    if(best>F.w) continue;
+    // o que fica à porta de casa ou já no destino não é «no caminho»
+    if(at<edge||at>tot-edge) continue;
+    const sc=scoreOf(m); cand.push({m,ida:true,ds:best*2,at,b:bearing(near[0],near[1],m.lat,m.lon),d:Math.max(best,.06),r:sc*sc/(1+best*F.k)});
+  }
+  // a melhor de cada troço, para as paragens ficarem repartidas pela ida toda; depois as melhores que faltarem
+  const n=F.n, bins=new Array(n).fill(null), out=new Set();
+  for(const x of cand){ const i=Math.min(n-1,Math.floor(x.at/tot*n)); if(!bins[i]||x.r>bins[i].r) bins[i]=x; }
+  bins.forEach(x=>x&&out.add(x));
+  for(const x of cand.sort((p,q)=>q.r-p.r)){ if(out.size>=n) break; if([...out].every(o=>dist(o.m.lat,o.m.lon,x.m.lat,x.m.lon)>1.5)) out.add(x); }
+  return {tot,stops:[...out].sort((p,q)=>p.at-q.at)};
+}
+async function rotaCarro(A,B){
+  try{
+    const ctl=new AbortController(), tm=setTimeout(()=>ctl.abort(),10000), c=p=>(+p.lon).toFixed(5)+','+(+p.lat).toFixed(5);
+    const r=await fetch('https://router.project-osrm.org/route/v1/driving/'+c(A)+';'+c(B)+'?overview=simplified&geometries=geojson',{signal:ctl.signal}); clearTimeout(tm);
+    const rt=((await r.json()).routes||[])[0]; if(!rt) throw 0;
+    return {line:rt.geometry.coordinates.map(([lon,lat])=>({lat,lon})),km:rt.distance/1000,min:rt.duration/60,real:true};
+  }catch(e){ return {line:[A,B],km:dist(A.lat,A.lon,B.lat,B.lon),min:null,real:false}; }
+}
+const idaHash=(la,lb,f)=>'#ida='+encodeURIComponent(la)+';'+encodeURIComponent(lb)+';'+f;
+const idaUrl=()=>location.origin+location.pathname+idaHash(ida.la,ida.lb,ida.f);
+const hmin=v=>{v=Math.round(v);return v<60?v+' min':Math.floor(v/60)+' h'+(v%60?' '+String(v%60).padStart(2,'0'):'');};
+async function abrirIda(A,B,la,lb,f){
+  if(plan.on) document.querySelector('.tabs [data-tab=road]').click();
+  const me={A,B,la,lb,f}; if(ida) limparIda(); ida=me;
+  try{ history.replaceState(null,'',idaHash(la,lb,f)); }catch(e){}
+  $('hero').innerHTML=''; $('list').innerHTML='<div class="ida"><div class="kick">A tua ida</div><h2>'+esc(la)+' → '+esc(lb)+'</h2><p class="meta">A calcular o caminho…</p></div>';
+  if(map) map.fitBounds([[A.lat,A.lon],[B.lat,B.lon]],{padding:[30,30]});
+  const R=await rotaCarro(A,B); if(ida!==me) return;
+  const c=corredor(R.line,f); me.R=R; me.stops=c.stops;
+  renderIda(); drawIda();
+  if(R.real && typeof Desvio!=='undefined' && me.stops.length)
+    Desvio.desvios(A,B,me.stops.map(x=>({lat:x.m.lat,lon:x.m.lon})),{perfil:'carro'}).then(r=>{ if(ida!==me) return; r.lista.forEach((v,i)=>{ if(v) me.stops[i].road=v; }); renderIda(); }).catch(()=>{});
+}
+function renderIda(){
+  const I=ida, R=I.R, st=I.stops;
+  const res=R.real?`${km(R.km)} pela estrada${R.min?', cerca de '+hmin(R.min)+' sem paragens':''}.`:`Cerca de ${km(R.km)} em linha reta (não conseguimos calcular o caminho pela estrada; os desvios são aproximados).`;
+  const est=m=>{ const e=estadoHorario(m); return e?`<span class="${e.aberto?'ab':'fe'}">${e.aberto?'aberto agora':esc(e.txt.replace(/ ·.*/,'').toLowerCase())}</span>`:esc(acesso(m)==='livre'?'ao ar livre':'vê-se por fora'); };
+  $('list').innerHTML=`<div class="ida"><div class="kick">A tua ida</div><h2>${esc(I.la)} → ${esc(I.lb)}</h2>
+    <p class="meta">${res} ${st.length?`Escolhemos ${st.length} paragens que valem a pena, repartidas pelo caminho. Toca numa para saberes mais.`:'Não encontrámos património classificado perto deste caminho. Experimenta dar mais tempo para paragens.'}</p>
+    <div class="idaf" role="radiogroup" aria-label="Tempo para paragens">${[[1,'Pouco tempo'],[2,'Umas horas'],[3,'O dia todo']].map(([v,t])=>`<button type="button" role="radio" aria-checked="${v==I.f}" class="${v==I.f?'on':''}" data-f="${v}">${t}</button>`).join('')}</div>
+    <div class="acts"><button class="pri" type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button><button type="button" id="idax">Fechar</button></div>
+    <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div></div>
+    <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
+      ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
+      <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
+      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('');
+  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
+    el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
+  document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
+  $('idago').onclick=()=>{ const B=I.B, lb=I.lb; sairIda(); $('dest').value=lb; setDest(B,lb); if(watch==null) $('go').click(); };
+  $('idax').onclick=()=>{ sairIda(); if(pos) update(); };
+  $('idaqr').onclick=()=>{ const b=$('idaqrb'); b.hidden=!b.hidden; if(!b.hidden) qrEm($('idaqrc'),idaUrl()); };
+  $('idaurl').onfocus=e=>e.target.select();
+}
+function drawIda(){
+  if(!map||!ida||!ida.R) return;
+  if(!ida.layer) ida.layer=L.layerGroup().addTo(map); ida.layer.clearLayers(); if(allLayer&&map.hasLayer(allLayer)) map.removeLayer(allLayer);
+  const ll=ida.R.line.map(p=>[p.lat,p.lon]);
+  L.polyline(ll,{color:'#fff',weight:8,opacity:.9}).addTo(ida.layer); L.polyline(ll,{color:'#7a2e1f',weight:4,dashArray:ida.R.real?null:'6 8'}).addTo(ida.layer);
+  [[ida.A,ida.la],[ida.B,ida.lb]].forEach(([p,t])=>L.circleMarker([p.lat,p.lon],{radius:7,color:'#fff',weight:3,fillColor:'#23201b',fillOpacity:1}).bindTooltip(esc(t)).addTo(ida.layer));
+  ida.stops.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:8,color:'#fff',weight:2,fillColor:CATS[catOf(x.m)][1],fillOpacity:1}).bindTooltip(esc(short(x.m.nome))).on('click',()=>document.querySelector('#list .item[data-i="'+i+'"]')?.click()).addTo(ida.layer));
+  map.fitBounds(L.latLngBounds(ll),{padding:[30,30]});
+}
+function limparIda(){ if(ida&&ida.layer&&map) map.removeLayer(ida.layer); if(map&&allLayer&&!plan.on&&!map.hasLayer(allLayer)){ allLayer.addTo(map); drawAll(); } }
+function sairIda(){
+  limparIda(); ida=null;
+  try{ if(/^#ida=/.test(location.hash)) history.replaceState(null,'',location.pathname); }catch(e){}
+  $('hero').innerHTML=''; $('list').innerHTML=LIST0;
+}
+const LIST0=$('list').innerHTML;
+// código QR feito no próprio aparelho (biblioteca qrcodejs, carregada só quando é precisa)
+let QRL=null;
+function qrEm(el,txt){
+  QRL=QRL||new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'; s.onload=ok; s.onerror=ko; document.head.appendChild(s); });
+  QRL.then(()=>{ el.innerHTML=''; new QRCode(el,{text:txt,width:160,height:160,colorDark:'#23201b',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M}); el.title=''; }).catch(()=>{ el.textContent=''; });
+}
+// ligação partilhada (#ida=Lisboa;Porto;2): abre a ida
+function idaDoEndereco(){
+  const h=location.hash.match(/^#ida=([^;]*);([^;]*);?([123])?/); if(!h) return false;
+  let la,lb; try{ la=decodeURIComponent(h[1]); lb=decodeURIComponent(h[2]); }catch(e){ return false; }
+  const A=findPlace(norm(la)), B=findPlace(norm(lb)); if(!A||!B) return false;
+  abrirIda(A,B,la,lb,+(h[3]||2)); return true;
+}
 // ---------- entrada: aparece a quem chega; quem já entrou nos últimos 7 dias vai direto ao mapa ----------
+// No PC prepara-se a ida (De / Para); no telemóvel vê-se o que há perto. Os exemplos são calculados com os dados verdadeiros.
 (()=>{
   const E=$('entrada');
   const fmt=n=>n.toLocaleString('pt-PT');
   $('encnt').textContent=fmt(M.length);$('encls').textContent=fmt(M.length-nInv);
-  const mostrar=()=>{E.hidden=false;document.documentElement.style.overflow='hidden';E.scrollTop=0;};
+  const pc=()=>matchMedia('(min-width:761px)').matches;
+  const mostrar=()=>{E.hidden=false;document.documentElement.style.overflow='hidden';E.scrollTop=0;exemplos();};
   const fechar=()=>{E.hidden=true;document.documentElement.style.overflow='';try{localStorage.setItem('dc-entrou',Date.now())}catch(e){}if(map)setTimeout(()=>map.invalidateSize(),0);};
   const ir=q=>{fechar();$('q').value=q;$('sf').requestSubmit();};
   $('esf').addEventListener('submit',e=>{e.preventDefault();const q=$('eq').value.trim();if(q)ir(q);else $('eq').focus();});
   E.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(b)ir(b.dataset.eq);});
   $('emap').onclick=$('emap2').onclick=fechar;
-  $('ego').onclick=()=>{fechar();$('go').click();};
+  $('ego').onclick=()=>{fechar();if(watch==null)$('go').click();};
+  // os modos (telemóvel) e «Planeia uma tarde a pé» (PC)
+  E.addEventListener('click',e=>{ const b=e.target.closest('[data-modo]'); if(!b) return; const m=b.dataset.modo;
+    if(m==='ab'){ fechar(); $('filt').open=true; $('dest').focus(); toast('Escreve para onde vais em «Para onde vais» e começa a viagem: avisamos-te do que fica no caminho.'); return; }
+    fechar();
+    if(m==='gps'){ if(watch==null) $('go').click(); return; }
+    document.querySelector('.tabs [data-tab=plan]').click();
+    if(m==='surp') toast('Escolhe onde começas (escreve uma localidade, usa o GPS ou toca no mapa) e carrega em «Surpreende-me».');
+    else toast('Escolhe onde começas e quanto tempo tens. Montamos um percurso a pé que cabe nesse tempo.');
+  });
+  // PC: De / Para
+  const pick={a:null,b:null};
+  attachSuggest($('ea'),it=>{pick.a=it;}); attachSuggest($('eb'),it=>{pick.b=it;});
+  const ponto=(inp,k)=>{ const q=inp.value.trim(); if(pick[k]&&pick[k].label===q) return pick[k].go(); return q.length>=2?findPlace(norm(q)):null; };
+  const tempo=()=>+(E.querySelector('input[name=etm]:checked')||{value:2}).value;
+  $('eab').addEventListener('submit',e=>{ e.preventDefault(); const er=$('eerr'); er.hidden=true;
+    const la=$('ea').value.trim(), lb=$('eb').value.trim();
+    if(!la){ $('ea').focus(); return; } if(!lb){ $('eb').focus(); return; }
+    const A=ponto($('ea'),'a'), B=ponto($('eb'),'b');
+    if(!A||!B){ er.textContent='Não encontrei «'+(!A?la:lb)+'». Escreve o nome de uma localidade, por exemplo Coimbra.'; er.hidden=false; return; }
+    if(dist(A.lat,A.lon,B.lat,B.lon)<3){ er.textContent='Os dois sítios ficam muito perto. Para uma visita a pé, usa «Planeia uma tarde a pé».'; er.hidden=false; return; }
+    fechar(); abrirIda(A,B,la,lb,tempo()); });
+  $('exabgo').onclick=()=>{ const A=findPlace('lisboa'), B=findPlace('porto'); if(A&&B){ fechar(); abrirIda(A,B,'Lisboa','Porto',2); } };
+  // exemplos verdadeiros, calculados uma vez
+  let feito=false;
+  const est=m=>{ const e=estadoHorario(m); return e?`<span class="${e.aberto?'ab':'fe'}">${e.aberto?'aberto agora':esc(e.txt.replace(/ ·.*/,'').toLowerCase())}</span>`:esc(acesso(m)==='livre'?'ao ar livre':'vê-se por fora'); };
+  const linha=(m,dir,sub)=>`<div class="exs"><i style="background:${CATS[catOf(m)][1]}"></i><div><b>${esc(short(m.nome))}</b><small>${esc(classifTxt(m))}</small></div><div class="r"><strong>${dir}</strong>${sub}</div></div>`;
+  function exemplos(){
+    if(feito||E.hidden) return; feito=true;
+    if(pc()){
+      const A=findPlace('lisboa'), B=findPlace('porto'); if(!A||!B) return;
+      // pontos aproximados da A1 (Vila Franca, Santarém, Torres Novas, Leiria, Pombal, Coimbra, Albergaria, Feira); a ida verdadeira usa o caminho do OSRM
+      const A1=[[38.95,-8.99],[39.23,-8.69],[39.48,-8.54],[39.74,-8.81],[39.92,-8.63],[40.2,-8.42],[40.6,-8.47],[40.93,-8.54]].map(([lat,lon])=>({lat,lon}));
+      const c=corredor([A].concat(A1,[B]),2), st=c.stops.slice().sort((p,q)=>q.r-p.r).slice(0,3).sort((p,q)=>p.at-q.at);
+      $('exab').innerHTML=st.map(x=>linha(x.m,'+'+km(x.ds),est(x.m))).join('')||'<p class="exw">Sem exemplo.</p>';
+      // mapa pequeno: o caminho e as paragens, à escala
+      const all=[A,B].concat(c.stops.map(x=>x.m)), la=all.map(p=>p.lat), lo=all.map(p=>p.lon);
+      const x0=Math.min(...lo)-.25, x1=Math.max(...lo)+.25, y0=Math.min(...la)-.12, y1=Math.max(...la)+.12, W=420, H=150;
+      // o caminho sobe de Lisboa ao Porto: roda-se o mapa um quarto de volta (norte para a direita, mar em cima) para caber num cartão largo
+      const P=p=>[20+(p.lat-y0)/(y1-y0)*(W-40), 14+(p.lon-x0)/(x1-x0)*(H-28)];
+      const [ax,ay]=P(A),[bx,by]=P(B), top=new Set(st.map(x=>x.m)), pth='M'+[A].concat(A1,[B]).map(p=>P(p).map(v=>v.toFixed(1)).join(' ')).join('L');
+      $('exmap').innerHTML=`<svg viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="var(--soft)"/>
+        <path d="${pth}" fill="none" stroke="var(--card)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="${pth}" fill="none" stroke="var(--acc)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        ${c.stops.map(x=>{const [px,py]=P(x.m);return `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${top.has(x.m)?7:4.5}" fill="${CATS[catOf(x.m)][1]}" stroke="var(--card)" stroke-width="1.5"/>`;}).join('')}
+        <circle cx="${ax}" cy="${ay}" r="6" fill="var(--ink)"/><circle cx="${bx}" cy="${by}" r="6" fill="var(--ink)"/>
+        <text x="${ax}" y="${ay+(ay>H/2?-12:20)}" font-size="12" font-family="Inter,sans-serif" fill="var(--ink)">Lisboa</text><text x="${bx}" y="${by+(by>H/2?-12:20)}" text-anchor="end" font-size="12" font-family="Inter,sans-serif" fill="var(--ink)">Porto</text></svg>`;
+      qrEm($('eqr'),location.origin+location.pathname+idaHash('Lisboa','Porto',2));
+    } else {
+      const T=findPlace('tomar'); if(!T) return;
+      const near=M.filter(m=>Math.abs(m.lat-T.lat)<.05&&Math.abs(m.lon-T.lon)<.06&&!semProt(m)).map(m=>({m,d:dist(T.lat,T.lon,m.lat,m.lon)})).filter(x=>x.d<4)
+        .map(x=>(x.r=scoreOf(x.m)/(1+x.d*.4),x)).sort((p,q)=>q.r-p.r).slice(0,3);
+      $('extel').innerHTML=near.map(x=>linha(x.m,km(x.d),est(x.m))).join('');
+      $('extel').onclick=()=>ir('Tomar'); $('extel').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();ir('Tomar');}};
+      // juntar ao ecrã principal (não aparece se já abriu como aplicação)
+      const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+      if(!app){ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+        $('einstt').textContent=ios?'No Safari, toca em Partilhar e depois em «Adicionar ao ecrã principal».':'No menu do navegador, escolhe «Adicionar ao ecrã principal» ou «Instalar».';
+        $('einst').hidden=false; }
+    }
+  }
+  let pedido=null;
+  window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); pedido=e; $('einstt').textContent=''; $('einstb').hidden=false; });
+  $('einstb').onclick=async()=>{ if(!pedido) return; pedido.prompt(); try{ await pedido.userChoice; }catch(e){} pedido=null; $('einst').hidden=true; };
+  exemplos(); matchMedia('(min-width:761px)').addEventListener('change',()=>{feito=false;exemplos();});
   // no mapa, tocar no nome «De Caminho» volta à entrada
   const br=document.querySelector('header .brand');br.classList.add('vol');br.title='Voltar à entrada';br.setAttribute('role','link');br.tabIndex=0;
   br.onclick=mostrar;br.onkeydown=e=>{if(e.key==='Enter')mostrar();};
+  // ligação de uma ida (por exemplo, lida com o código QR no telemóvel)
+  if(/^#ida=/.test(location.hash)){ fechar(); if(!idaDoEndereco()) toast('Não consegui abrir esta ida. Escreve de onde partes e para onde vais.'); }
 })();
 if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
