@@ -1,6 +1,6 @@
 // De Caminho: guarda o site no aparelho para abrir depressa e funcionar com pouca rede.
 // O locais.js e o lendas.js têm a versão no endereço (ferramentas/versao_locais.py atualiza-a aqui e no index.html).
-const CACHE = 'decaminho-locais.js?v=59c1c40f20-lendas.js?v=512136454b';
+const CACHE = 'decaminho-locais.js?v=59c1c40f20-lendas.js?v=8451581e08';
 const FIXOS = [
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',
@@ -8,7 +8,7 @@ const FIXOS = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=59c1c40f20', 'lendas.js?v=512136454b', 'desvio.js', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=59c1c40f20', 'lendas.js?v=8451581e08', 'desvio.js', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
