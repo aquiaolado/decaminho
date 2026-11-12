@@ -7,11 +7,12 @@ a versão muda. Correr sempre que o locais.js mudar:  python3 ferramentas/versao
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-v = hashlib.sha1((raiz / 'locais.js').read_bytes()).hexdigest()[:10]
-for nome in ('index.html', 'sw.js'):
-    f = raiz / nome
-    s = f.read_text(encoding='utf-8')
-    s2 = re.sub(r'locais\.js\?v=[0-9a-z]+', 'locais.js?v=' + v, s)
-    if s2 != s:
-        f.write_text(s2, encoding='utf-8')
-print('locais.js versão', v)
+for js in ('locais', 'lendas'):  # lendas.js desde 12 nov 2026 (ferramentas/lendas_site.py)
+    v = hashlib.sha1((raiz / (js + '.js')).read_bytes()).hexdigest()[:10]
+    for nome in ('index.html', 'sw.js'):
+        f = raiz / nome
+        s = f.read_text(encoding='utf-8')
+        s2 = re.sub(js + r'\.js\?v=[0-9a-z]+', js + '.js?v=' + v, s)
+        if s2 != s:
+            f.write_text(s2, encoding='utf-8')
+    print(js + '.js versão', v)

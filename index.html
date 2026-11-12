@@ -99,6 +99,12 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 #hero .hor b.ab{color:#2f6b2f}
 #hero .hor b.fe{color:var(--acc)}
 #hero .why{font-size:14px;margin:6px 0 2px;line-height:1.45}
+#hero .lenda{font-size:14px;line-height:1.5;margin:10px 0 2px;padding:10px 12px;border-left:3px solid var(--acc);background:color-mix(in srgb,var(--acc) 7%,transparent);border-radius:0 10px 10px 0}
+#hero .lenda .lk{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-bottom:2px}
+#hero .lenda .lt{font-weight:600}
+#hero .lenda .lf{font-size:12px;color:var(--mut);margin-top:4px}
+#hero .lenda .lf a{color:var(--mut)}
+#hero details.lenda summary{cursor:pointer;font-weight:600}
 #hero .src{font-size:12px;color:var(--mut);margin:8px 0 2px;line-height:1.5}
 #hero .src a{color:var(--mut)}
 footer{font-size:11px;color:var(--mut);padding:18px 0 4px;line-height:1.5}
@@ -426,9 +432,10 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script src="locais.js?v=59c1c40f20"></script>
+<script src="lendas.js?v=512136454b"></script>
 <script src="desvio.js"></script>
 <script>
-const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||''}));
+const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',freg:r[11]||'',conc:r[4]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
 document.getElementById('cnt').textContent = M.length.toLocaleString('pt-PT')+' locais de património: '+(M.length-nInv).toLocaleString('pt-PT')+' classificados, em vias de classificação ou em sítios classificados, e '+nInv.toLocaleString('pt-PT')+' inventariados sem proteção legal.';
@@ -691,6 +698,23 @@ function render(list){
   if(!plan.on && !ROAD.wait && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
 }
 
+// lendas (lendas.js, gerado da base comum): as do próprio local e, à parte, as da terra (freguesia) sem monumento
+const normF=s=>norm(s).replace(/^uniao (das|de) freguesias (de|do|da|dos|das) /,'').replace(/[^a-z0-9]+/g,' ').trim();
+function lendasDe(m){
+  if(typeof LENDAS==='undefined') return {proprias:[],terra:[]};
+  const proprias=(LENDAS.q[m.qid]||[]).map(i=>LENDAS.l[i]);
+  const terra=(LENDAS.f[normF(m.freg)+'|'+normF(m.conc)]||[]).map(i=>LENDAS.l[i]);
+  return {proprias,terra};
+}
+function lendaHTML(l){
+  const fonte=l.u?`<a target="_blank" rel="noopener" href="${esc(l.u)}">${esc(l.f)}</a>`:esc(l.f);
+  return `<div class="lt">${esc(l.t)}</div><div>${esc(l.r)}</div><div class="lf">Lenda, não história. Fonte: ${fonte}</div>`;
+}
+function lendasCard(m){
+  const {proprias,terra}=lendasDe(m);
+  return proprias.map(l=>`<div class="lenda"><div class="lk">Conta-se que…</div>${lendaHTML(l)}</div>`).join('')
+    + (terra.length?`<details class="lenda"><summary>${terra.length===1?'Uma lenda':terra.length+' lendas'} desta terra</summary>${terra.map(lendaHTML).join('<br>')}</details>`:'');
+}
 function short(s){s=String(s||'');if(s.length<=70)return s;const c=s.search(/,| incluindo| compreendendo| constituído/);return (c>15&&c<70?s.slice(0,c):s.slice(0,67).replace(/\s+\S*$/,'')+'…');}
 function cap(s){return s?s[0].toUpperCase()+s.slice(1):'Património'}
 function card(x){
@@ -705,6 +729,7 @@ function card(x){
     ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a 10/11/2026; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
+    ${lendasCard(m)}
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     <div class="src">Fonte: ${[m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
     <div class="acts">
@@ -745,7 +770,8 @@ let toastT;
 function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block'; clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
 function alertUser(x){
   const nm=short(x.m.nome).replace('…','');
-  const msg=aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.';
+  const lp=lendasDe(x.m).proprias[0];
+  const msg=(aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.')+(lp?' Tem uma lenda: '+lp.t+'.':'');
   // o cartão já mostra o mesmo: o aviso por cima só faz sentido em viagem, com o GPS ligado
   if(watch!=null){ $('toast').textContent=msg; $('toast').style.display='block';
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
