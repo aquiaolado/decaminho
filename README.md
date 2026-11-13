@@ -19,3 +19,8 @@ para os telemóveis descarregarem a lista nova.
 Não depende do resto do site, para poder ser usado também no asfeiras e na Lagenda.
 Respeita as regras de uso desses servidores: no máximo um pedido por segundo, uma só tabela por pedido,
 respostas guardadas em memória e atribuição no rodapé. Sem rede, o site volta à linha reta.
+
+## Páginas para o Google (13 nov 2026)
+
+`terras/` (uma página por concelho), `locais/` (uma por monumento nacional, de interesse público ou património mundial) e `sitemap.xml` são gerados por `python3 ferramentas/paginas_site.py`, a partir do `locais.js` e do `lendas.js`: correr de novo sempre que estes mudarem. Cada página de local abre o mapa no sítio com `#ver=lat,lon`.
+Até ao lançamento suave as páginas levam `noindex`. No lançamento (dezembro de 2026): `python3 ferramentas/paginas_site.py --publico`, tirar o `noindex` do `index.html` e das páginas fixas, e trocar o `robots.txt` por `Allow: /` com `Sitemap: https://decaminho.pt/sitemap.xml`.
