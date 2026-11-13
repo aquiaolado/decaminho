@@ -33,6 +33,8 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line)}
 .st.on::before{background:#2fa36b;box-shadow:0 0 0 3px rgba(47,163,107,.2)}
 button,label.btn{position:relative;font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer}
+
+.xi span{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--card);border:1.5px solid var(--acc2);font-size:12px;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.25)}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 .leaflet-control-attribution a{color:#7a2e1f}
 button:hover{filter:brightness(.97)}
@@ -494,6 +496,11 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script src="lendas.js?v=6e044cf3dc"></script>
 <script src="desvio.js"></script>
 <script>
+// camada 2 (extras.js, OpenStreetMap por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais
+const XT=(typeof EXTRAS!=='undefined')?EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||''})):[];
+const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮'};
+const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais'};
+function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
 const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',freg:r[11]||'',conc:r[4]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
@@ -645,7 +652,7 @@ function buildAll(){
   const first=!allLayer;
   if(first){
     allLayer=L.layerGroup();
-    map.on('moveend',drawAll);
+    map.on('moveend',drawAll); map.on('moveend',drawX);
     const lg=L.control({position:'bottomleft'});
     lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join(''); L.DomEvent.disableClickPropagation(d); return d; };
     lg.addTo(map);
@@ -654,6 +661,15 @@ function buildAll(){
   SC=new Supercluster({radius:64,maxZoom:15,minPoints:3}).load(pts);
   if(first && !plan.on && !ida) allLayer.addTo(map);
   drawAll();
+}
+// camada 2 no mapa: só de perto (zoom 13 ou mais), no máximo 250 de cada vez
+let xLayer=null;
+function drawX(){
+  if(!map||!XT.length) return; if(!xLayer) xLayer=L.layerGroup().addTo(map); xLayer.clearLayers();
+  if(map.getZoom()<13) return; const b=map.getBounds().pad(.1); let n=0;
+  for(const x of XT){ if(!b.contains([x.lat,x.lon])) continue; if(++n>250) break;
+    L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi',html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
+      .bindTooltip(esc((x.nome||XNOME[x.t])+' · '+XNOME[x.t].toLowerCase()),{direction:'top',offset:[0,-8]}).addTo(xLayer); }
 }
 function drawAll(){
   if(!SC||!allLayer||!map.hasLayer(allLayer)) return;
@@ -1158,6 +1174,8 @@ function schedule(){
   plan.stops.forEach((s,i)=>{ const w=walkMin(p,s); walked+=w; s.walk=w; s.arr=t+w; s.dep=s.arr+s.v; t=s.dep; p=s;
     if(P && !plan.pause && t>=half-5 && i<plan.stops.length-1){ plan.pause={after:i,from:t,to:t+P,lat:s.lat,lon:s.lon}; t+=P; } });
   if(P && !plan.pause && plan.stops.length){const s=plan.stops[plan.stops.length-1]; plan.pause={after:plan.stops.length-1,from:t,to:t+P,lat:s.lat,lon:s.lon}; t+=P;}
+  // pausa num sítio a sério: doces conventuais até 700 m, senão um miradouro ou jardim até 400 m
+  if(plan.pause){ const x=xPerto(plan.pause.lat,plan.pause.lon,['doce_conventual'],.7)||xPerto(plan.pause.lat,plan.pause.lon,['miradouro','jardim'],.4); if(x){ plan.pause.sitio=x; plan.pause.lat=x.lat; plan.pause.lon=x.lon; } }
   const fin=plan.loop?(plan.stops.length?plan.start:null):plan.end; plan.backWalk=fin?walkMin(p,fin):0; walked+=plan.backWalk;
   plan.finish=t+plan.backWalk; plan.walked=walked;
 }
@@ -1202,11 +1220,13 @@ function renderPlan(){
   S.forEach((s,i)=>{ const m=s.m;
     h+=`<div class="st2 ${s.done?'done':''}" data-k="${i}"><div class="dot">${i+1}</div><div class="h">${s.arr!=null?hm(s.arr):''}${s.v?` · ${s.v} min`:''}</div>
       <button type="button" class="n lnk" title="Ver no mapa">${esc(short(m.nome))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ visto':'marcar como visto'}</button></div></div>`;
-    if(plan.pause&&plan.pause.after===i&&!s.done) h+=`<div class="st2 pause"><div class="dot">☕</div><div class="h">${hm(plan.pause.from)} – ${hm(plan.pause.to)}</div><div class="n">Pausa para refrescar</div>
-      <div class="w"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/pastelaria/@${plan.pause.lat},${plan.pause.lon},17z">Ver pastelarias e cafés aqui perto</a></div></div>`;
+    if(plan.pause&&plan.pause.after===i&&!s.done) h+=`<div class="st2 pause"><div class="dot">☕</div><div class="h">${hm(plan.pause.from)} – ${hm(plan.pause.to)}</div><div class="n">${plan.pause.sitio?`Pausa: ${esc(plan.pause.sitio.nome)}`:'Pausa para refrescar'}</div>
+      <div class="w">${plan.pause.sitio?esc(XNOME[plan.pause.sitio.t])+' · '+(plan.pause.sitio.t==='doce_conventual'?'prova um doce conventual':plan.pause.sitio.t==='miradouro'?'descansa com vista':'descansa à sombra')+' · ':''}<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/${plan.pause.sitio?encodeURIComponent(plan.pause.sitio.nome):'pastelaria'}/@${plan.pause.lat},${plan.pause.lon},17z">${plan.pause.sitio?'Ver no Google Maps':'Ver pastelarias e cafés aqui perto'}</a></div></div>`;
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
+  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.t==='doce_conventual'||x.t==='museu'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
+    if(dp.length) h+=`<p class="note"><b>De passagem:</b> ${dp.slice(0,5).map(x=>XICO[x.t]+' '+esc(x.nome||XNOME[x.t])).join(' · ')}</p>`; }
   h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários dos sites oficiais ou do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
   $('pout').innerHTML=h;
   $('pout').querySelectorAll('[data-kn]').forEach(b=>b.onclick=e=>{ e.stopPropagation(); toggleKnown(key(plan.stops[+b.dataset.kn].m)); if($('pmode').value==='novo'&&!plan.run) makePlan(); else renderPlan(); });
