@@ -338,7 +338,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
         <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
         <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
       </div>
-      <nav aria-label="Páginas"><a href="#ecomo" class="ex">Como funciona</a><a href="sobre/">Sobre</a><a href="contacto/">Contacto</a></nav>
+      <nav aria-label="Páginas"><a href="#ecomo" class="ex">Como funciona</a><a href="sobre/">Sobre</a><a href="contacto/">Contacto</a><a href="privacidade/">Privacidade</a></nav>
     </div>
 
     <div class="ehero">
@@ -411,7 +411,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
       <div class="chips"><button type="button" data-eq="Évora">Évora</button><button type="button" data-eq="Tomar">Tomar</button><button type="button" data-eq="Guimarães">Guimarães</button><button type="button" data-eq="Tavira">Tavira</button><button type="button" data-eq="Angra do Heroísmo">Angra do Heroísmo</button><button type="button" class="pri" id="emap2">Abrir o mapa</button></div>
     </div>
 
-    <div class="erod"><span>De Caminho · decaminho.pt · <a href="sobre/">Sobre</a> · <a href="contacto/">Contacto</a></span><span>Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap</span></div>
+    <div class="erod"><span>De Caminho · decaminho.pt · <a href="sobre/">Sobre</a> · <a href="contacto/">Contacto</a> · <a href="privacidade/">Privacidade</a></span><span>Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap</span></div>
   </div>
 </section>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
@@ -481,7 +481,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
     <div id="psug"></div>
   </div>
   <footer>
-    <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a></nav>
+    <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="privacidade/">Privacidade</a></nav>
     Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap.
     <br><span id="cnt"></span>
   </footer>
@@ -905,6 +905,7 @@ $('go').onclick=async()=>{
   if('speechSynthesis' in window) speechSynthesis.speak(new SpeechSynthesisUtterance(''));
   try{ if('wakeLock' in navigator) lock=await navigator.wakeLock.request('screen'); }catch(e){}
   let first=true;
+  conta('viagem');
   watch=navigator.geolocation.watchPosition(p=>{
     const c=p.coords; startLabel='a tua localização';$('st').className='st on';$('st').textContent='GPS ativo'+(c.speed?(' · '+Math.round(c.speed*3.6)+' km/h'):'');
     setPos(c.latitude,c.longitude,(c.speed>2&&c.heading!=null)?c.heading:null);
@@ -1065,6 +1066,9 @@ function toggleKnown(k){ if(KNOWN.has(k)){ KNOWN.delete(k); delete HIST[k]; } el
 // ---------- o teu passado (só neste aparelho): quando viste cada local, o teu ritmo a pé medido pelo GPS e os temas que mais vês ----------
 let HIST={}, RITMO={km:0,h:0}; try{ HIST=JSON.parse(localStorage.getItem('dc_hist')||'{}')||{}; RITMO=JSON.parse(localStorage.getItem('dc_ritmo')||'null')||RITMO; }catch(e){}
 function saveHist(){ try{ localStorage.setItem('dc_hist',JSON.stringify(HIST)); localStorage.setItem('dc_ritmo',JSON.stringify(RITMO)); }catch(e){} }
+// contador próprio sem cookies (contar.php): só totais por dia; não envia posição, nem identificador
+function conta(e){ try{ if(location.protocol!=='https:') return; const u='contar.php?e='+e; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
+conta('visita');
 function viu(m){ const k=key(m); if(!KNOWN.has(k)){ KNOWN.add(k); HIST[k]=Date.now(); } saveKnown(); verSelos(); }
 // ritmo: só os troços a andar (entre 1,5 e 7 km/h, com fixações a menos de 2 min); a partir de 1,5 km medidos passa a valer
 let ultFix=null;
@@ -1142,6 +1146,7 @@ function schedule(){
 const planEnd=()=>plan.loop?plan.start:(plan.end||null);
 function makePlan(){
   if(!pos){ toast('Escreve primeiro, na caixa de cima, a cidade ou vila onde queres passear (ou escolhe um dos passeios sugeridos).'); $('q').focus(); return; }
+  conta('passeio');
   plan.start={lat:pos.lat,lon:pos.lon}; plan.speed=+$('pspeed').value; plan.loop=$('pshape').value==='loop'; plan.end=null;
   if($('pshape').value==='ab' && $('pmode').value!=='deriva'){
     const q=$('pdest').value.trim(); const P=destPick&&destPick.label===q?destPick.go():q.length>=2?findPlace(norm(q)):null;
@@ -1219,7 +1224,7 @@ async function planTick(){
   const next=plan.stops.find(s=>!s.done);
   if(!next){ el.innerHTML='<b>Percurso concluído!</b> Viste '+plan.stops.length+' locais. Obrigado por aproveitares o caminho.'; if(!plan.endSaid){plan.endSaid=1;saveHist();opRitmo();speak('Percurso concluído. Até à próxima!');} return; }
   const d=dist(pos.lat,pos.lon,next.lat,next.lon);
-  if(d<0.04){ next.done=true; viu(next.m); const i=plan.stops.indexOf(next);
+  if(d<0.04){ next.done=true; viu(next.m); conta('paragem'); const i=plan.stops.indexOf(next);
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
     let msg='Chegaste a '+short(next.m.nome).replace('…','')+'.';
     if(next.m.wp){ try{ let txt=WPC.get(next.m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+next.m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(next.m.wp,txt);} if(txt) msg+=' '+txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} }
@@ -1324,7 +1329,7 @@ function infoSelo(k){ const c=k.slice(2), pre=k.slice(0,2);
   const o=nucleos().find(x=>x.label===k); return o?{nivel:'b',nome:o.label,ms:o.ms}:{nivel:'b',nome:k,ms:[]}; }
 const vistos=ms=>{ let v=0; for(const m of ms) if(KNOWN.has(key(m))) v++; return v; };
 function verSelos(){ const novos=[], hoje=new Date().toISOString().slice(0,10); GOSTO=null;
-  const ganha=(k,txt)=>{ SELOS[k]=hoje; novos.push(txt); };
+  const ganha=(k,txt)=>{ SELOS[k]=hoje; novos.push(txt); conta('selo'); };
   for(const o of nucleos()) if(!SELOS[o.label] && vistosNuc(o)===o.ms.length) ganha(o.label,'🥉 bronze em '+o.label);
   for(const c of concelhos().values()){
     if(c.ess.length && !SELOS['p:'+c.k] && vistos(c.ess)===c.ess.length) ganha('p:'+c.k,'🥈 prata em '+c.nome);
@@ -1449,7 +1454,7 @@ function renderDeriva(){
   if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
 }
 async function arriveDeriva(){
-  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); D.count++; D.target=null;
+  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); conta('paragem'); D.count++; D.target=null;
   if(watch==null) setPos(t.m.lat,t.m.lon,null);
   let msg='Chegaste a '+short(t.m.nome).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
   speak(msg); renderDeriva(); drawDeriva();
@@ -1516,6 +1521,7 @@ const idaUrl=()=>location.origin+location.pathname+idaHash(ida.la,ida.lb,ida.f);
 const hmin=v=>{v=Math.round(v);return v<60?v+' min':Math.floor(v/60)+' h'+(v%60?' '+String(v%60).padStart(2,'0'):'');};
 async function abrirIda(A,B,la,lb,f){
   if(plan.on) document.querySelector('.tabs [data-tab=road]').click();
+  conta('ida');
   const me={A,B,la,lb,f}; if(ida) limparIda(); ida=me;
   try{ history.replaceState(null,'',idaHash(la,lb,f)); }catch(e){}
   $('hero').innerHTML=''; $('list').innerHTML='<div class="ida"><div class="kick">A tua ida</div><h2>'+esc(la)+' → '+esc(lb)+'</h2><p class="meta">A calcular o caminho…</p></div>';
