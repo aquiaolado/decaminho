@@ -10,6 +10,10 @@
   <Files "locais.js">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </Files>
+  # bibliotecas no próprio site (lib/, versões fixas): um mês
+  <If "%{REQUEST_URI} =~ m#^/lib/#">
+    Header set Cache-Control "public, max-age=2592000"
+  </If>
   # o sw.js e as páginas têm de ser sempre verificados
   <FilesMatch "^(sw\.js|index\.html|desvio\.js)$">
     Header set Cache-Control "no-cache"

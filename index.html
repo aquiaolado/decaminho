@@ -10,11 +10,11 @@
 <link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="marca/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="preconnect" href="https://tile.openstreetmap.org">
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="preconnect" href="https://commons.wikimedia.org">
 <link rel="preconnect" href="https://router.project-osrm.org">
-<link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preload" as="script" href="lib/leaflet/leaflet.js">
+<link rel="stylesheet" href="lib/leaflet/leaflet.css">
 <link href="fontes/fontes.css" rel="stylesheet">
 <style>
 :root{--okc:#2f6b2f;--bg:#f4efe4;--card:#fffdf8;--ink:#23201b;--mut:#665e52;--on:#fff;--acc:#7a2e1f;--acc2:#9e4622;--line:#e2d8c7;--soft:#ece4d4;--sh:0 1px 2px rgba(60,40,20,.06),0 8px 24px rgba(60,40,20,.07)}
@@ -593,23 +593,45 @@ function catOf(m){ const c=norm(m.classif);
   if(/interesse publico/.test(c)) return 1;
   if(/municipal/.test(c)) return 2;
   return 3; }
+// fundo do mapa (incremento 7 do plano da v1): mapa vetorial do OpenFreeMap (gratuito, pensado para uso público),
+// desenhado pelo MapLibre dentro do Leaflet. Sem WebGL, ou se o OpenFreeMap não responder em 8 s, volta aos mosaicos do OSM.
+// As bibliotecas ficam no próprio site (lib/), sem pedidos a CDNs.
+const ESTILO_MAPA='https://tiles.openfreemap.org/styles/liberty';
+function fundoOSM(map){
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+}
+function fundoMapa(map){
+  const gl=(()=>{ try{ const c=document.createElement('canvas'); return !!(c.getContext('webgl2')||c.getContext('webgl')); }catch(e){ return false; } })();
+  if(!gl){ fundoOSM(map); return; }
+  const css=document.createElement('link'); css.rel='stylesheet'; css.href='lib/maplibre/maplibre-gl.css'; document.head.appendChild(css);
+  const carregar=src=>new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src=src; s.onload=ok; s.onerror=ko; document.head.appendChild(s); });
+  let feito=false; const recurso=()=>{ if(feito) return; feito=true; if(camada){ try{ map.removeLayer(camada); }catch(e){} } fundoOSM(map); };
+  let camada=null; const relogio=setTimeout(recurso,8000);
+  carregar('lib/maplibre/maplibre-gl.js').then(()=>carregar('lib/maplibre/leaflet-maplibre-gl.js')).then(()=>{
+    if(feito) return;
+    camada=L.maplibreGL({style:ESTILO_MAPA,attribution:'<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, dados © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+    const m=camada.getMaplibreMap();
+    m.once('load',()=>{ if(!feito){ feito=true; clearTimeout(relogio); } });
+    m.on('error',e=>{ if(!feito && e && e.error && /style|Failed to fetch|NetworkError/i.test(String(e.error.message||e.error))){ clearTimeout(relogio); recurso(); } });
+  }).catch(()=>{ clearTimeout(relogio); recurso(); });
+}
 function initMap(){
   if(!window.L){ $('map').style.display='none'; return; }
   try{
     map=L.map('map',{zoomControl:false,keyboard:true,preferCanvas:true}).setView(pos?[pos.lat,pos.lon]:[39.6,-8.0],pos?11:7);
     L.control.zoom({position:'topright',zoomInTitle:'Aproximar',zoomOutTitle:'Afastar'}).addTo(map);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+    fundoMapa(map);
     layer=L.layerGroup().addTo(map); plan.layer=L.layerGroup();
     map.on('click',e=>{ if(watch!=null) return; simulate(e.latlng.lat,e.latlng.lng); });
     if(pos) setPos(pos.lat,pos.lon,null);
     if(ida&&ida.stops) drawIda();
     // todos os locais, agrupados (Supercluster); se não carregar, ficam só os 40 mais perto
-    const s=document.createElement('script'); s.src='https://cdn.jsdelivr.net/npm/supercluster@8.0.1/dist/supercluster.min.js';
+    const s=document.createElement('script'); s.src='lib/supercluster.min.js';
     s.onload=()=>(window.requestIdleCallback||setTimeout)(buildAll); document.head.appendChild(s);
   }catch(e){ map=null; $('map').style.display='none'; }
 }
 (function(){
-  const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+  const s=document.createElement('script'); s.src='lib/leaflet/leaflet.js';
   s.onload=initMap; s.onerror=()=>{$('map').style.display='none';}; document.head.appendChild(s);
 })();
 // índice de grupos: calculado uma vez (e de novo quando muda o filtro); no mapa só se desenha o que se vê
@@ -1544,7 +1566,7 @@ const LIST0=$('list').innerHTML;
 // código QR feito no próprio aparelho (biblioteca qrcodejs, carregada só quando é precisa)
 let QRL=null;
 function qrEm(el,txt){
-  QRL=QRL||new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js'; s.onload=ok; s.onerror=ko; document.head.appendChild(s); });
+  QRL=QRL||new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='lib/qrcode.min.js'; s.onload=ok; s.onerror=ko; document.head.appendChild(s); });
   QRL.then(()=>{ el.innerHTML=''; new QRCode(el,{text:txt,width:160,height:160,colorDark:'#23201b',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M}); el.title=''; }).catch(()=>{ el.textContent=''; });
 }
 // ligação partilhada (#ida=Lisboa;Porto;2): abre a ida
