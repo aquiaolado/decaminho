@@ -32,7 +32,7 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .st{font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px;white-space:nowrap}
 .st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line)}
 .st.on::before{background:#2fa36b;box-shadow:0 0 0 3px rgba(47,163,107,.2)}
-button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer}
+button,label.btn{position:relative;font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 button:hover{filter:brightness(.97)}
 .lnk{all:unset;display:block;cursor:pointer;font-weight:600;line-height:1.3}
@@ -125,6 +125,47 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .pf .start b{color:var(--acc)}
 .pf .go{width:100%;margin-top:14px;padding:11px}
 .pf .surp{margin-top:8px}
+.pf h2.peh{font:600 22px/1.25 Fraunces,serif;letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 4px}
+.pf .pesub{font-size:14px;color:var(--mut);margin:0 0 12px}
+.pf .start button{all:unset;cursor:pointer;color:var(--acc);text-decoration:underline;text-underline-offset:2px;font-size:13px;margin-left:4px;white-space:nowrap}
+.pf .start button:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.pdur{border:0;padding:0;margin:0}
+.pdur legend{font-size:12px;color:var(--mut);font-weight:500;margin-bottom:6px;padding:0}
+.pdur div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+.pdur button{padding:9px 2px;font-weight:600;font-variant-numeric:tabular-nums}
+.pdur button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.pmais{margin-top:12px;font-size:14px}
+.pmais summary{cursor:pointer;color:var(--acc);font-weight:600;margin-bottom:10px}
+#psug h2 .sub{display:block;font:400 13px/1.4 Inter,sans-serif;color:var(--mut);text-transform:none;letter-spacing:0;margin-top:2px}
+#psug .item .w{font-size:13px;color:var(--mut);line-height:1.35}
+#psug .pi{width:40px;height:40px;border-radius:50%;flex:none;background:var(--soft);display:grid;place-items:center;color:var(--acc)}
+#psug .pme2{margin:4px 0 10px}
+.pf .norep{flex-direction:row!important;align-items:center;gap:8px!important;font-size:14px!important;color:var(--ink)!important;margin-top:12px}
+.pf .norep input{width:18px;height:18px;accent-color:var(--acc)}
+.ppasb{border-radius:14px!important;display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;padding:10px 12px;text-align:left;font-weight:600}
+.ppasb small{display:block;font-weight:400;color:var(--mut);font-size:12.5px}
+.ppasb::after{content:"›";margin-left:auto;color:var(--mut);font-size:22px;line-height:1}
+.pas{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:var(--sh)}
+.pas h2{font:600 22px/1.25 Fraunces,serif;letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 4px}
+.pas h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:18px 0 8px}
+.selos{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.selo{text-align:center;font-size:11.5px;color:var(--mut)}
+.selo svg{width:100%;max-width:110px;height:auto;display:block;margin:0 auto 2px}
+.selo.vazio svg{opacity:.28;filter:grayscale(1)}
+.selos.f{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.selof{position:relative;border-radius:12px;overflow:hidden;background:var(--soft) center/cover no-repeat;aspect-ratio:4/5;box-shadow:var(--sh)}
+.selof .st3{position:absolute;right:8px;bottom:58px;width:54%;transform:rotate(-12deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.selof .st3 svg{width:100%;height:auto;display:block}
+.selof .bt{position:absolute;left:0;right:0;bottom:0;display:flex;gap:4px;padding:6px;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.selof .bt button,.selof .bt label{flex:1;font-size:12px;padding:6px 4px;border-radius:8px;text-align:center;background:rgba(255,255,255,.92);color:#23201b;border:0;cursor:pointer;font-weight:600}
+.selof .bt input{position:absolute;width:1px;height:1px;opacity:0}
+.pasl{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.pasl .n{font-weight:600}
+.pasl .w{font-size:12.5px;color:var(--mut)}
+.pasl .bar{height:6px;border-radius:3px;background:var(--soft);margin-top:5px;overflow:hidden}
+.pasl .bar i{display:block;height:100%;background:var(--acc)}
+.pasl button{margin-left:auto;flex:none;font-size:13px;padding:7px 10px}
+.acts button.vis.on,.known.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
 .tl .ab{color:#2f6b2f}
 .tl .fe{color:var(--acc);font-weight:600}
 .sum{display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 12px;font-size:13px;color:var(--mut)}
@@ -202,6 +243,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .so-tel{display:none}
 @media (max-width:760px){.so-pc{display:none!important}.so-tel{display:block}}
 #entrada .ebig{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;font-size:16px;padding:14px 20px}
+#entrada .ebig.sec{margin-top:10px;background:var(--card);color:var(--acc);border:2px solid var(--acc);font-weight:600}
 #entrada .eab{display:grid;gap:10px;max-width:480px}
 #entrada .eabl{position:relative;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 0 0 16px;box-shadow:var(--sh)}
 #entrada .eabl:focus-within{outline:2px solid var(--acc2);outline-offset:1px}
@@ -313,10 +355,11 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
             <p class="eerr" id="eerr" role="alert" hidden></p>
             <button class="pri ebig">Ver o que há no caminho</button>
           </form>
-          <p class="eou">Já estás no destino? <button type="button" class="elnk" data-modo="plan">Planeia uma tarde a pé</button> · <button type="button" class="elnk" id="emap">Explora o mapa</button></p>
+          <p class="eou">Já estás no destino? <button type="button" class="elnk" data-modo="plan">Passeia a pé pela cidade ou vila</button> · <button type="button" class="elnk" id="emap">Explora o mapa</button></p>
         </div>
         <div class="so-tel">
           <button type="button" class="pri ebig" id="ego"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg> Ver o que há perto de mim</button>
+          <button type="button" class="ebig sec" data-modo="plan"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="m9 21 2.5-6 2.5 2v4"/><path d="M8 11l3-3 3 1 2 3 2 1"/><path d="m11 8-1 6"/></svg> Passear a pé, 1 a 3 horas</button>
           <form id="esf" role="search"><input id="eq" placeholder="ou escreve para onde vais…" aria-label="Localidade ou monumento" autocomplete="off"><button>Ver</button></form>
         </div>
         <p class="priv"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>A tua localização fica no teu aparelho. Sem registo, sem anúncios.</p>
@@ -336,9 +379,9 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
           <div id="extel" class="excard exlst" role="button" tabindex="0" aria-label="Ver o que há em Tomar"><p class="exw">A preparar o exemplo…</p></div>
           <div class="exlbl"><span>Ou escolhe como</span></div>
           <div class="emodos">
+            <button type="button" class="emodo" data-modo="plan"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="m9 21 2.5-6 2.5 2v4"/><path d="M8 11l3-3 3 1 2 3 2 1"/><path d="m11 8-1 6"/></svg></i><span><b>Passeio a pé numa cidade ou vila</b><small>Em círculo, pelo centro histórico, no tempo que tens</small></span></button>
             <button type="button" class="emodo" data-modo="gps"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="16" r="1"/><circle cx="16.5" cy="16" r="1"/></svg></i><span><b>Vou de carro</b><small>Avisamos-te do que vem à frente</small></span></button>
             <button type="button" class="emodo" data-modo="ab"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg></i><span><b>Vou de um sítio a outro</b><small>O que há ao longo da ida toda</small></span></button>
-            <button type="button" class="emodo" data-modo="plan"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span><b>Tenho umas horas</b><small>Percurso a pé que cabe no teu tempo</small></span></button>
             <button type="button" class="emodo" data-modo="surp"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></i><span><b>Surpreende-me</b><small>Castelos, igrejas, antas…</small></span></button>
           </div>
           <div class="einst" id="einst" hidden><span class="eplus" aria-hidden="true">+</span><span><b>Junta ao ecrã principal</b> e abre como uma aplicação, mesmo com pouca rede. <span id="einstt"></span></span><button type="button" id="einstb" hidden>Juntar</button></div>
@@ -349,7 +392,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
     <div class="ecomo so-pc" id="ecomo">
       <h3>Como funciona</h3>
       <div class="card"><div class="n">1</div><h4>Na estrada</h4><p>Liga o GPS e vamos avisando-te do que vais encontrando, à tua frente e não para trás, com o desvio real pela estrada. Se quiseres, em voz alta.</p></div>
-      <div class="card"><div class="n">2</div><h4>Planear visita</h4><p>Diz-nos quanto tempo tens, a que horas começas e se queres uma pausa. Montamos um percurso a pé que cabe nessa tarde e respeita os horários.</p></div>
+      <div class="card"><div class="n">2</div><h4>Passeio a pé</h4><p>Escolhe a cidade ou vila e quanto tempo tens. Montamos um passeio a pé em círculo, pelo centro histórico, que cabe nessa tarde e respeita os horários. Ou escolhe um dos passeios que sugerimos.</p></div>
       <div class="card"><div class="n">3</div><h4>Surpreende-me</h4><p>Não sabes por onde começar? Escolhe um tema, como castelos, igrejas ou antas, ou deixa-nos escolher por ti.</p></div>
     </div>
 
@@ -360,6 +403,8 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
     </div>
 
     <div class="efim">
+      <h3>Passeios a pé prontos</h3>
+      <div class="chips" style="margin-bottom:22px"><button type="button" data-epe="Évora">Évora</button><button type="button" data-epe="Guimarães">Guimarães</button><button type="button" data-epe="Tomar">Tomar</button><button type="button" data-epe="Coimbra">Coimbra</button><button type="button" data-epe="Óbidos">Óbidos</button><button type="button" data-epe="Tavira">Tavira</button><button type="button" data-epe="Angra do Heroísmo">Angra do Heroísmo</button></div>
       <h3>Por onde queres começar?</h3>
       <div class="chips"><button type="button" data-eq="Évora">Évora</button><button type="button" data-eq="Tomar">Tomar</button><button type="button" data-eq="Guimarães">Guimarães</button><button type="button" data-eq="Tavira">Tavira</button><button type="button" data-eq="Angra do Heroísmo">Angra do Heroísmo</button><button type="button" class="pri" id="emap2">Abrir o mapa</button></div>
     </div>
@@ -368,7 +413,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
 </section>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#ida=/.test(location.hash)&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe)=/.test(location.hash)&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
   <div class="brand">
@@ -381,7 +426,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <div id="map" role="region" aria-label="Mapa"></div>
 <main>
   <form class="search" id="sf"><input id="q" placeholder="Onde estás ou para onde vais? Ex.: Tomar" aria-label="Procurar localidade ou monumento"><button>Ver</button></form>
-  <div class="tabs" role="tablist" aria-label="Modo"><button type="button" role="tab" aria-selected="true" aria-controls="road" class="on" data-tab="road">Na estrada</button><button type="button" role="tab" aria-selected="false" aria-controls="plan" data-tab="plan">Planear visita</button></div>
+  <div class="tabs" role="tablist" aria-label="Modo"><button type="button" role="tab" aria-selected="true" aria-controls="road" class="on" data-tab="road">Na estrada</button><button type="button" role="tab" aria-selected="false" aria-controls="plan" data-tab="plan">A pé</button></div>
   <div id="road">
   <details class="filt" id="filt"><summary><span class="fk">Filtros</span> <span id="fsum"></span></summary>
   <div class="ctl">
@@ -407,23 +452,31 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
   <div id="plan" hidden>
     <div class="pf">
-      <div class="start">Partida: <b id="pstart">escreve uma localidade acima, usa o GPS ou toca no mapa</b></div>
+      <h2 class="peh">Passear a pé</h2>
+      <p class="pesub">Escreve na caixa de cima a cidade ou vila e escolhe quanto tempo tens. Montamos um passeio em círculo pelo que vale a pena ver, a começar no centro histórico.</p>
+      <div class="start">Partida: <b id="pstart">escreve uma cidade ou vila acima, ou toca no mapa</b> <button type="button" id="pme">Usar onde estou</button></div>
+      <fieldset class="pdur" id="pdur"><legend>Quanto tempo tens?</legend><div><button type="button" data-d="60">1h</button><button type="button" data-d="90">1h30</button><button type="button" data-d="120">2h</button><button type="button" data-d="150">2h30</button><button type="button" data-d="180">3h</button><button type="button" data-d="240">4h</button></div></fieldset>
+      <label class="norep"><input type="checkbox" id="pnorep" checked> Não repetir o que já vi</label>
+      <button class="pri go" type="button" id="pbuild">Sugerir passeio</button>
+      <button class="go surp" type="button" id="psurp">Surpreende-me</button>
+      <button type="button" class="ppasb" id="ppas"><span aria-hidden="true">🎫</span><span>O meu passaporte De Caminho<small id="ppass">Marca o que vês e ganha um selo por cada cidade ou vila vista de ponta a ponta.</small></span></button>
+      <details class="pmais" id="pmais"><summary>Mais opções</summary>
       <div class="row">
         <label class="mode">Modo de visita<select id="pmode"><option value="max">O máximo que cabe</option><option value="fundo">Pouco, a fundo</option><option value="deriva">Deriva guiada</option><option value="novo">O que nunca viste</option></select></label>
         <div class="mh" id="pmh"></div>
         <label>Hora de início<input type="time" id="pt" value="15:00"></label>
-        <label>Duração<select id="pd"><option value="60">1h</option><option value="90">1h30</option><option value="120">2h</option><option value="150">2h30</option><option value="180">3h</option><option value="210" selected>3h30</option><option value="240">4h</option><option value="300">5h</option><option value="360">6h</option></select></label>
-        <label>Pausa a meio<select id="pp"><option value="0">Sem pausa</option><option value="20">20 min</option><option value="30" selected>30 min</option><option value="45">45 min</option><option value="60">1h (almoço)</option></select></label>
+        <label hidden>Duração<select id="pd"><option value="60">1h</option><option value="90">1h30</option><option value="120">2h</option><option value="150" selected>2h30</option><option value="180">3h</option><option value="210">3h30</option><option value="240">4h</option><option value="300">5h</option><option value="360">6h</option></select></label>
+        <label>Pausa a meio<select id="pp"><option value="0">Sem pausa</option><option value="20" selected>20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">1h (almoço)</option></select></label>
         <label>Percurso<select id="pshape"><option value="loop" selected>Em círculo (volta ao início)</option><option value="open">Só ida</option><option value="ab">De A para B</option></select></label>
         <label id="pdestl" hidden>Destino<input type="text" id="pdest" placeholder="localidade ou monumento" autocomplete="off"></label>
         <label>Ritmo<select id="pspeed"><option value="3.5">Calmo</option><option value="4.3" selected>Normal</option><option value="5.2">Rápido</option></select></label>
         <label>Ver<select id="pfoc"><option value="all">Tudo o que couber</option><option value="top" selected>O mais importante</option></select></label>
         <label>Tema<select id="ptema"><option value="">Tudo</option><option value="rel">Igrejas, capelas e conventos</option><option value="def">Castelos, torres e muralhas</option><option value="arq">Antas, castros e ruínas</option><option value="agua">Pontes, fontes e chafarizes</option><option value="casa">Casas, solares e palácios</option><option value="rua">Pelourinhos e cruzeiros</option></select></label>
       </div>
-      <button class="pri go" type="button" id="pbuild">Criar percurso</button>
-      <button class="go surp" type="button" id="psurp">Surpreende-me</button>
+      </details>
     </div>
     <div id="pout"></div>
+    <div id="psug"></div>
   </div>
   <footer>
     <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a></nav>
@@ -695,7 +748,7 @@ function render(list){
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">${roadDest?'desvio de ':'a '}</span>${distTxt(x).d}${distTxt(x).u?`<small>${distTxt(x).u}</small>`:''}</div></div>`).join('');
-  document.querySelectorAll('.item').forEach(el=>{ el.onclick=()=>{const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
+  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   // à espera da estrada: o aviso sai quando chegar (para não avisar de um e logo a seguir de outro)
   if(!plan.on && !ROAD.wait && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
@@ -754,6 +807,7 @@ function card(x){
     <div class="src">Fonte: ${[m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
     <div class="acts">
       <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}">Ir para lá</a>
+      <button type="button" class="vis ${KNOWN.has(key(m))?'on':''}" data-vis="${M.indexOf(m)}" aria-pressed="${KNOWN.has(key(m))}">${KNOWN.has(key(m))?'✓ Visto':'Marcar como visto'}</button>
       ${m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Ficha oficial</a>`:m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Mais dados</a>`:''}
       ${m.wp?`<a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/${m.wp}">Wikipédia</a>`:''}
     </div></div></div>`;
@@ -816,6 +870,7 @@ function setPos(lat,lon,hd){
   update();
   if($('pstart')) $('pstart').textContent=startLabel||'a tua localização';
   if(plan.run) planTick();
+  else if(plan.on && !plan.stops.length && (!sugAt||dist(sugAt.lat,sugAt.lon,lat,lon)>1)) sugPasseios();
 }
 
 $('go').onclick=async()=>{
@@ -876,6 +931,7 @@ $('sf').onsubmit=e=>{
 function goTo(P,label){
   if(watch!=null) $('go').click();
   simulate(P.lat,P.lon,label,P.focus); if(map) map.setView([P.lat,P.lon],P.focus?15:plan.on?14:12);
+  if(plan.on && !plan.run && $('pshape').value!=='ab'){ plan.surp=false; makePlan(); }
 }
 
 // ---------- sugestões enquanto se escreve ----------
@@ -980,7 +1036,7 @@ function twoOpt(r,S,E){const pt=i=>i<0?S:(i>=r.length?E:r[i]);let imp=true,n=0;
   return r;}
 let KNOWN=new Set(); try{ KNOWN=new Set(JSON.parse(localStorage.getItem('dc_known')||'[]')); }catch(e){}
 function saveKnown(){ try{ localStorage.setItem('dc_known',JSON.stringify([...KNOWN])); }catch(e){} }
-function toggleKnown(k){ if(KNOWN.has(k)) KNOWN.delete(k); else KNOWN.add(k); saveKnown(); }
+function toggleKnown(k){ if(KNOWN.has(k)) KNOWN.delete(k); else KNOWN.add(k); saveKnown(); verSelos(); }
 function typeOf(m){ const s=' '+norm(m.nome+' '+m.tipo)+' ';
   const T=[['pelourinho',/pelourinho/],['chafariz',/chafariz|fonte|fontanario/],['cruzeiro',/cruzeiro|cruz /],['muralha',/muralha|cerca|torre|\bporta\b|castelo|fortaleza|baluarte/],['convento',/mosteiro|convento/],['igreja',/igreja|se |catedral|basilica|matriz/],['capela',/capela|ermida|santuario/],['ponte',/ponte|aqueduto/],['casa',/casa|edificio|predio|imovel|moradia|solar|palacete|palacio|habitacao/],['arqueo',/anta|dolmen|menir|castro|villa|romano|ruinas|necropole/]];
   for(const [k,r] of T) if(r.test(s)) return k; return 'outro'; }
@@ -1002,7 +1058,7 @@ function buildRoute(S,budget,E,top,skip){
     if(skip.has(key(m))) continue; let d;
     if(ab){ const dS=dist(S.lat,S.lon,m.lat,m.lon), dE=dist(m.lat,m.lon,E.lat,E.lon); if(dS+dE>maxKm) continue; d=dS+dE-base; }
     else { d=dist(S.lat,S.lon,m.lat,m.lon); if(d>R) continue; }
-    if(mode==='novo' && KNOWN.has(key(m))) continue;
+    if((mode==='novo'||$('pnorep').checked) && KNOWN.has(key(m))) continue; // o que já viste não se repete
     if(fechadoJa(m)) continue; // fechado ao público (obras)
     if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)) continue; } } // fechado durante todo o passeio
     if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
@@ -1037,7 +1093,7 @@ function schedule(){
 }
 const planEnd=()=>plan.loop?plan.start:(plan.end||null);
 function makePlan(){
-  if(!pos){ alert('Escolhe primeiro o ponto de partida: escreve uma localidade, usa o GPS ou toca no mapa.'); return; }
+  if(!pos){ toast('Escreve primeiro, na caixa de cima, a cidade ou vila onde queres passear (ou escolhe um dos passeios sugeridos).'); $('q').focus(); return; }
   plan.start={lat:pos.lat,lon:pos.lon}; plan.speed=+$('pspeed').value; plan.loop=$('pshape').value==='loop'; plan.end=null;
   if($('pshape').value==='ab' && $('pmode').value!=='deriva'){
     const q=$('pdest').value.trim(); const P=destPick&&destPick.label===q?destPick.go():q.length>=2?findPlace(norm(q)):null;
@@ -1053,7 +1109,8 @@ function makePlan(){
   plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set());
   if(plan.stops.length<3 && $('pfoc').value==='top') plan.stops=buildRoute(plan.start,budget,planEnd(),false,new Set());
   if(plan.stops.length<2 && $('ptema').value){ const t=$('ptema').selectedOptions[0].textContent.toLowerCase(); $('ptema').value=''; plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set()); toast('Há pouco de «'+t+'» por perto, por isso juntámos tudo.'); }
-  plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd());
+  plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd()); sugPasseios();
+  try{ const t=peLabel(); history.replaceState(null,'',t?location.pathname+peHash(t):location.pathname); }catch(e){}
 }
 function replan(){
   if(!pos) return; const now=nowMin(); const done=new Set(plan.stops.filter(s=>s.done).map(s=>key(s.m)));
@@ -1066,14 +1123,14 @@ function replan(){
   plan.real=null; schedule(); plan.stops=keepDone.concat(plan.stops); renderPlan(); drawPlan(false); if(plan.run) planTick(); refineWalk(budget,planEnd());
 }
 function renderPlan(){
-  const S=plan.stops; if(!S.length){ $('pout').innerHTML='<p class="empty">Não encontrei património suficiente perto deste ponto. Experimenta outro ponto de partida ou “Tudo o que couber”.</p>'+(plan.end?'<p class="note">De A para B: o caminho direto leva cerca de '+Math.round(walkMin(plan.start,plan.end))+' min a pé.</p>':''); return; }
+  const S=plan.stops; if(!S.length){ $('pout').innerHTML='<p class="empty">'+($('pnorep').checked&&KNOWN.size?'Já viste quase tudo o que há perto deste ponto. Tira «Não repetir o que já vi» para voltar a passar pelo que conheces, ou escolhe outro passeio.':'Não encontrei património suficiente perto deste ponto. Experimenta outro ponto de partida ou “Tudo o que couber”.')+'</p>'+(plan.end?'<p class="note">De A para B: o caminho direto leva cerca de '+Math.round(walkMin(plan.start,plan.end))+' min a pé.</p>':''); return; }
   const km2=plan.walked*plan.speed/60;
   let h=`<div id="prun" aria-live="polite"></div>${collection(plan.start)}<div class="sum"><div><b>${S.filter(s=>!s.done).length}</b>paragens</div><div><b>${km(km2)}</b>a pé</div><div><b>${hm(plan.finish)}</b>${plan.loop?'regresso':plan.end?'chegada':'fim'}</div></div>
-  <div class="btns">${plan.run?'<button type="button" id="preplan">Refazer a partir daqui</button><button type="button" id="pstop">Terminar</button>':'<button class="pri" type="button" id="prun_b">Iniciar percurso</button>'}<button type="button" id="pgm">Abrir no Google Maps</button></div>
+  <div class="btns">${plan.run?'<button type="button" id="preplan">Refazer a partir daqui</button><button type="button" id="pstop">Terminar</button>':'<button class="pri" type="button" id="prun_b">Iniciar percurso</button>'}<button type="button" id="pgm">Abrir no Google Maps</button>${!plan.run&&peLabel()?'<button type="button" id="pshare">Partilhar passeio</button>':''}</div>
   <div class="tl"><div class="st2"><div class="dot">●</div><div class="h">${hm(S.find(s=>!s.done)?.arr-(S.find(s=>!s.done)?.walk||0)||plan.startMin)}</div><div class="n">Partida — ${esc(startLabel||'ponto escolhido')}</div></div>`;
   S.forEach((s,i)=>{ const m=s.m;
     h+=`<div class="st2 ${s.done?'done':''}" data-k="${i}"><div class="dot">${i+1}</div><div class="h">${s.arr!=null?hm(s.arr):''}${s.v?` · ${s.v} min`:''}</div>
-      <button type="button" class="n lnk" title="Ver no mapa">${esc(short(m.nome))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ conheço':'já conheço'}</button></div></div>`;
+      <button type="button" class="n lnk" title="Ver no mapa">${esc(short(m.nome))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ visto':'marcar como visto'}</button></div></div>`;
     if(plan.pause&&plan.pause.after===i&&!s.done) h+=`<div class="st2 pause"><div class="dot">☕</div><div class="h">${hm(plan.pause.from)} – ${hm(plan.pause.to)}</div><div class="n">Pausa para refrescar</div>
       <div class="w"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/pastelaria/@${plan.pause.lat},${plan.pause.lon},17z">Ver pastelarias e cafés aqui perto</a></div></div>`;
   });
@@ -1084,6 +1141,7 @@ function renderPlan(){
   $('pout').querySelectorAll('[data-kn]').forEach(b=>b.onclick=e=>{ e.stopPropagation(); toggleKnown(key(plan.stops[+b.dataset.kn].m)); if($('pmode').value==='novo'&&!plan.run) makePlan(); else renderPlan(); });
   $('pout').querySelectorAll('.st2[data-k]').forEach(el=>el.onclick=e=>{ if(e.target.tagName==='A'||(e.target.tagName==='BUTTON'&&!e.target.classList.contains('lnk')))return; const s=plan.stops[+el.dataset.k]; if(map) map.setView([s.lat,s.lon],17); });
   const b=$('prun_b'); if(b) b.onclick=startRun;
+  if($('pshare')) $('pshare').onclick=partilharPasseio;
   if($('preplan')) $('preplan').onclick=replan;
   if($('pstop')) $('pstop').onclick=()=>{plan.run=false; renderPlan();};
   $('pgm').onclick=()=>{ const rest=plan.stops.filter(s=>!s.done); const o=pos||plan.start; const dest=plan.loop?plan.start:(plan.end||rest[rest.length-1]); const wp=(plan.loop||plan.end?rest:rest.slice(0,-1)).slice(0,9).map(s=>s.lat+','+s.lon).join('|');
@@ -1113,7 +1171,7 @@ async function planTick(){
   const next=plan.stops.find(s=>!s.done);
   if(!next){ el.innerHTML='<b>Percurso concluído!</b> Viste '+plan.stops.length+' locais. Obrigado por aproveitares o caminho.'; if(!plan.endSaid){plan.endSaid=1;speak('Percurso concluído. Até à próxima!');} return; }
   const d=dist(pos.lat,pos.lon,next.lat,next.lon);
-  if(d<0.04){ next.done=true; KNOWN.add(key(next.m)); saveKnown(); const i=plan.stops.indexOf(next);
+  if(d<0.04){ next.done=true; KNOWN.add(key(next.m)); saveKnown(); verSelos(); const i=plan.stops.indexOf(next);
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
     let msg='Chegaste a '+short(next.m.nome).replace('…','')+'.';
     if(next.m.wp){ try{ let txt=WPC.get(next.m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+next.m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(next.m.wp,txt);} if(txt) msg+=' '+txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} }
@@ -1128,16 +1186,129 @@ document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   if(map&&layer&&plan.layer){ if(plan.on){map.removeLayer(layer);if(allLayer)map.removeLayer(allLayer);plan.layer.addTo(map);} else {map.removeLayer(plan.layer);if(allLayer){allLayer.addTo(map);drawAll();}layer.addTo(map);} }
   if(plan.on && !$('pt').dataset.set){ const n=nowMin(); $('pt').value=hm(Math.ceil(n/15)*15); $('pt').dataset.set=1; }
   if(pos) $('pstart').textContent=startLabel||'a tua localização';
+  $('q').placeholder=plan.on?'Cidade ou vila. Ex.: Évora':'Onde estás ou para onde vais? Ex.: Tomar';
+  if(plan.on) sugPasseios();
 });
 $('pbuild').onclick=()=>{ plan.surp=false; makePlan(); };
 // «Surpreende-me»: um passeio em círculo, diferente de cada vez (o flanêur com rede)
 $('psurp').onclick=()=>{ plan.surp=true; if($('pmode').value==='deriva') $('pmode').value='max'; if($('pshape').value==='ab'){ $('pshape').value='loop'; $('pshape').dispatchEvent(new Event('change')); } modeUI(); makePlan(); plan.surp=false; };
 let destPick=null; attachSuggest($('pdest'),it=>{destPick=it;});
+// ---------- passeios a pé: duração em botões, «usar onde estou», passeios sugeridos e ligação para partilhar ----------
+function marcaDur(){ const v=$('pd').value; $('pdur').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===v)); }
+$('pdur').addEventListener('click',e=>{ const b=e.target.closest('[data-d]'); if(!b) return; $('pd').value=b.dataset.d;
+  // pausa conforme o tempo, se a pessoa não a escolheu à mão: até 1h30 sem pausa, 2h a 2h30 vinte minutos, 3h ou mais meia hora
+  if(!$('pp').dataset.mao){ const d=+b.dataset.d; $('pp').value=d<=90?0:d<=150?20:30; }
+  marcaDur(); if(pos&&plan.stops.length&&!plan.run&&$('pmode').value!=='deriva') makePlan(); });
+$('pp').addEventListener('change',()=>{ $('pp').dataset.mao=1; }); marcaDur();
+// a posição pedida uma só vez; fica no aparelho, como tudo o resto
+$('pme').onclick=()=>{ if(!navigator.geolocation){ toast('Este navegador não dá a localização. Escreve a cidade ou vila na caixa de cima.'); return; }
+  toast('A procurar onde estás…');
+  navigator.geolocation.getCurrentPosition(p=>{ if(watch==null){ startLabel='a tua localização'; focus=null; setPos(p.coords.latitude,p.coords.longitude,null); if(map) map.setView([pos.lat,pos.lon],14); }
+    $('toast').style.display='none'; plan.surp=false; makePlan(); },
+    ()=>toast('Não foi possível saber onde estás. Escreve a cidade ou vila na caixa de cima.'),{enableHighAccuracy:true,timeout:15000,maximumAge:60000}); };
+// núcleos: os sítios do país com mais património classificado junto (células de cerca de 450 m, somadas 3 × 3 ≈ 1,3 km),
+// o melhor de cada zona; o nome é o do concelho (e, nos outros núcleos do mesmo concelho, a freguesia ou o monumento principal)
+let NUC=null;
+function nucleos(){ if(NUC) return NUC;
+  const A=.004,B=.005,G=new Map(), K=(a,b)=>a+':'+b;
+  for(const m of M){ if(semProt(m)||fechadoJa(m)) continue; const a=Math.floor(m.lat/A), b=Math.floor(m.lon/B), k=K(a,b); if(!G.has(k)) G.set(k,{a,b,ms:[]}); G.get(k).ms.push(m); }
+  const S=new Map(), viz=(c,r,f)=>{ for(let i=-r;i<=r;i++) for(let j=-r;j<=r;j++){ const o=G.get(K(c.a+i,c.b+j)); if(o) f(o); } };
+  for(const [k,c] of G){ let s=0,n=0; viz(c,1,o=>{ for(const m of o.ms){ s+=scoreOf(m); n++; } }); S.set(k,{s,n}); }
+  const out=[];
+  for(const [k,c] of G){ const v=S.get(k); if(v.s<45||v.n<6) continue; let mx=true;
+    viz(c,2,o=>{ const ko=K(o.a,o.b), w=S.get(ko); if(w.s>v.s||(w.s===v.s&&ko<k)) mx=false; }); if(!mx) continue;
+    const ms=[]; viz(c,1,o=>ms.push(...o.ms));
+    const conta=f=>{ const x={}; for(const m of ms){ const y=f(m); if(y) x[y]=(x[y]||0)+1; } return Object.entries(x).sort((p,q)=>q[1]-p[1])[0]?.[0]||''; };
+    const P=densest(ms), top=ms.slice().sort((p,q)=>scoreOf(q)-scoreOf(p));
+    out.push({lat:P.lat,lon:P.lon,ms,s:v.s,n:v.n,conc:conta(m=>m.conc),freg:conta(m=>m.freg),top}); }
+  out.sort((p,q)=>q.s-p.s); const visto=new Set(), curto=t=>short(t).replace(/…$/,'');
+  for(const o of out){ const c=o.conc.replace(/ \((Algarve|Açores|Madeira)\)$/,'');
+    if(!visto.has(o.conc)){ o.label=c; visto.add(o.conc); }
+    else { const f=o.freg.replace(/ \(.*\)$/,''); o.label=(f&&f.length<=24&&!/^uni[aã]o|freguesias| e /i.test(f)&&!norm(f).includes(norm(c)))?f+' ('+c+')':c+', junto a '+curto(o.top[0].nome); }
+    o.ver=o.top.slice(0,3).map(m=>curto(m.nome)).filter(t=>t.length<=48).slice(0,2); }
+  return NUC=out; }
+let sugAt=null;
+const iconeNuc=o=>{ const t=typeOf(o.top[0]); return TEMAS.def.includes(t)?'🏰':TEMAS.rel.includes(t)?'⛪':TEMAS.arq.includes(t)?'🏛️':'🚶'; };
+function sugPasseios(){
+  const el=$('psug'); if(!el||!plan.on) return; const N=nucleos(), aqui=pos&&!plan.deriva?pos:null; sugAt=aqui?{lat:aqui.lat,lon:aqui.lon}:null;
+  let L2;
+  if(aqui){ L2=N.map(o=>({o,d:dist(aqui.lat,aqui.lon,o.lat,o.lon)})).filter(x=>x.d<70&&!(plan.stops.length&&x.d<1.2)).sort((p,q)=>q.o.s/(1+q.d/8)-p.o.s/(1+p.d/8)).slice(0,6); }
+  else { const c=new Set(); L2=N.filter(o=>!c.has(o.conc)&&c.add(o.conc)).slice(0,8).map(o=>({o,d:null})); }
+  if(!L2.length){ el.innerHTML=''; return; }
+  const titulo=plan.stops.length?'Outros passeios a pé por perto':aqui?'Passeios a pé sugeridos perto':'Passeios a pé sugeridos';
+  const sub=aqui?'Os centros históricos com mais património perto de '+esc(startLabel&&startLabel!=='ponto escolhido no mapa'?startLabel:'aqui')+'.':'Os centros históricos com mais património classificado. Toca num e montamos o passeio.';
+  el.innerHTML=`<h2>${titulo}<span class="sub">${sub}</span></h2>`+L2.map((x,i)=>`<div class="item" role="button" tabindex="0" data-nu="${i}"><span class="pi" aria-hidden="true">${iconeNuc(x.o)}</span><div><div class="n">${esc(x.o.label)}</div><div class="w">${(()=>{ const v=vistosNuc(x.o); return SELOS[x.o.label]?'🏅 Pleno! Viste os '+x.o.n+' locais classificados':v?'Já viste '+v+' de '+x.o.n+' locais classificados':x.o.n+' locais classificados a poucos minutos uns dos outros'; })()}${x.o.ver.length?' · '+esc(x.o.ver.join(', ')):''}</div></div>${x.d!=null?`<span class="d">${km(x.d)}</span>`:''}</div>`).join('');
+  el.querySelectorAll('[data-nu]').forEach(it=>{ const go=()=>{ const o=L2[+it.dataset.nu].o; if($('pshape').value==='ab'){ $('pshape').value='loop'; modeUI(); } if($('pmode').value==='deriva'){ $('pmode').value='max'; modeUI(); }
+      $('q').value=o.label; goTo({lat:o.lat,lon:o.lon},o.label); document.querySelector('main').scrollTo({top:0,behavior:'smooth'}); window.scrollTo(0,0); };
+    it.onclick=go; it.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } }; });
+}
+// ---------- passaporte De Caminho: o que já viste, cidade a cidade; pleno (todos os locais classificados de um núcleo) = selo ----------
+// fica só neste aparelho (localStorage), como a coleção
+let SELOS={}; try{ SELOS=JSON.parse(localStorage.getItem('dc_selos')||'{}')||{}; }catch(e){}
+const vistosNuc=o=>{ let v=0; for(const m of o.ms) if(KNOWN.has(key(m))) v++; return v; };
+function verSelos(){ const novos=[];
+  for(const o of nucleos()) if(!SELOS[o.label] && vistosNuc(o)===o.ms.length){ SELOS[o.label]=new Date().toISOString().slice(0,10); novos.push(o.label); }
+  if(novos.length){ try{ localStorage.setItem('dc_selos',JSON.stringify(SELOS)); }catch(e){} toast('🏅 Pleno em '+novos.join(', ')+'! Viste tudo o que está classificado e ganhaste o selo no teu passaporte.'); speak('Pleno! Ganhaste o selo de '+novos.join(', ')+'.'); }
+  resumoPas(); return novos; }
+function resumoPas(){ const n=Object.keys(SELOS).length; $('ppass').textContent=KNOWN.size?'Já viste '+KNOWN.size+' '+(KNOWN.size===1?'local':'locais')+' · '+n+' '+(n===1?'selo':'selos'):'Marca o que vês e ganha um selo por cada cidade ou vila vista de ponta a ponta.'; }
+const seloSvg=(t,d,cor,fundo)=>{ const id='s'+Math.random().toString(36).slice(2,8), nome=t.length>22?t.slice(0,21)+'…':t;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true">${fundo?`<circle cx="60" cy="60" r="57" fill="${fundo}" fill-opacity=".9"/>`:''}<defs><path id="${id}" d="M60 60m-37 0a37 37 0 1 1 74 0a37 37 0 1 1 -74 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="${cor}" stroke-width="3"/><circle cx="60" cy="60" r="50.5" fill="none" stroke="${cor}" stroke-width="1.2" stroke-dasharray="2 3"/><text font-size="${nome.length>14?9.5:11}" font-family="Inter,sans-serif" font-weight="700" letter-spacing="1" fill="${cor}"><textPath href="#${id}" startOffset="25%" text-anchor="middle">${esc(nome.toUpperCase())}</textPath></text><g transform="translate(43 40) scale(.34)"><circle cx="50" cy="50" r="46" fill="none" stroke="${cor}" stroke-width="5"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="${cor}" stroke-width="4" stroke-dasharray="5 6" fill="none"/><circle cx="30" cy="74" r="6" fill="${cor}"/><circle cx="43" cy="43" r="13" fill="${cor}"/><circle cx="70" cy="31" r="9" fill="${cor}"/></g><text x="60" y="88" text-anchor="middle" font-size="9" font-family="Inter,sans-serif" fill="${cor}">${esc(d||'')}</text></svg>`; };
+function passaporte(){
+  const N=nucleos(), em=N.map(o=>({o,v:vistosNuc(o)})).filter(x=>x.v>0&&!SELOS[x.o.label]).sort((a,b)=>b.v/b.o.ms.length-a.v/a.o.ms.length);
+  const ganhos=Object.entries(SELOS).sort((a,b)=>b[1]<a[1]?-1:1), dt=d=>{ const [y,m,dd]=d.split('-'); return dd+'/'+m+'/'+y; };
+  const prox=em.length?[]:N.filter(o=>o.ms.length<=12).slice(0,3);
+  let h=`<div class="pas"><h2>Passaporte De Caminho</h2><p class="note" style="margin-top:0">Viste <b>${KNOWN.size}</b> ${KNOWN.size===1?'local':'locais'} de património. Cada cidade ou vila vista de ponta a ponta (todos os locais classificados do centro histórico) dá um selo. Marca «visto» em cada paragem; com o GPS ligado, marcamos sozinhos quando lá chegas. Fica guardado só neste aparelho.</p>
+    <h3>Selos (${ganhos.length})</h3>${ganhos.length?`<div class="selos f">${ganhos.map(([t,d],i)=>`<div class="selof" style="background-image:url('${esc(fotoSelo(t))}')"><div class="st3">${seloSvg(t,dt(d),'#7a2e1f','#fff8ea')}</div><div class="bt"><label>Mudar foto<input type="file" accept="image/*" data-foto="${i}"></label><button type="button" data-sh="${i}">Partilhar</button></div></div>`).join('')}</div><p class="note">O selo vai sobre a fotografia oficial do monumento principal; troca-a por uma tua (fica só neste aparelho).</p>`:`<div class="selos"><div class="selo vazio">${seloSvg('O teu primeiro selo','','var(--acc)')}</div></div>`}`;
+  if(em.length) h+=`<h3>Em curso</h3>`+em.slice(0,30).map((x,i)=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.o.label)}</div><div class="w">${x.v} de ${x.o.ms.length} · faltam ${x.o.ms.length-x.v}</div><div class="bar"><i style="width:${Math.round(100*x.v/x.o.ms.length)}%"></i></div></div><button type="button" data-pf="${N.indexOf(x.o)}">Ver o que falta</button></div>`).join('');
+  else h+=`<h3>Para começar</h3><p class="note" style="margin-top:0">Vilas onde o pleno se faz numa tarde:</p>`+prox.map(o=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(o.label)}</div><div class="w">${o.ms.length} locais classificados</div></div><button type="button" data-pf="${N.indexOf(o)}">Passeio</button></div>`).join('');
+  h+=`<div class="btns" style="margin-top:14px"><button type="button" id="pasx">Fechar</button><button type="button" id="pasexp">Guardar cópia</button><label class="btn" style="cursor:pointer">Repor cópia<input type="file" accept=".json,application/json" id="pasimp" style="position:absolute;width:1px;height:1px;opacity:0"></label></div><p class="note">A cópia é um ficheiro com o que viste, os selos e as tuas fotografias, para guardares ou passares para outro telemóvel.</p></div>`;
+  $('pout').innerHTML=h; $('psug').hidden=true;
+  $('pasx').onclick=()=>{ $('psug').hidden=false; if(plan.stops.length) renderPlan(); else { $('pout').innerHTML=''; sugPasseios(); } };
+  $('pout').querySelectorAll('[data-foto]').forEach(inp=>inp.onchange=async()=>{ const f=inp.files&&inp.files[0]; if(!f) return; try{ FOTOS[ganhos[+inp.dataset.foto][0]]=await reduzir(f); localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){ toast('Não consegui guardar a fotografia (pouco espaço no aparelho?).'); } passaporte(); });
+  $('pasexp').onclick=()=>{ const b=new Blob([JSON.stringify({decaminho:'passaporte',v:1,vistos:[...KNOWN],selos:SELOS,fotos:FOTOS})],{type:'application/json'}); const l=document.createElement('a'); l.href=URL.createObjectURL(b); l.download='passaporte-decaminho-'+new Date().toISOString().slice(0,10)+'.json'; document.body.appendChild(l); l.click(); setTimeout(()=>{URL.revokeObjectURL(l.href);l.remove();},1000); };
+  $('pasimp').onchange=async()=>{ const f=$('pasimp').files[0]; if(!f) return; try{ const j=JSON.parse(await f.text()); if(j.decaminho!=='passaporte') throw 0;
+      (j.vistos||[]).forEach(k=>KNOWN.add(String(k))); Object.assign(SELOS,j.selos||{}); Object.assign(FOTOS,j.fotos||{}); saveKnown(); localStorage.setItem('dc_selos',JSON.stringify(SELOS)); try{ localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){} verSelos(); toast('Cópia reposta: '+KNOWN.size+' locais vistos.'); passaporte(); }catch(e){ toast('Este ficheiro não é uma cópia do passaporte De Caminho.'); } };
+  $('pout').querySelectorAll('[data-sh]').forEach(b=>b.onclick=()=>{ const [t,d]=ganhos[+b.dataset.sh]; partilharSelo(t,dt(d)); });
+  $('pout').querySelectorAll('[data-pf]').forEach(b=>b.onclick=()=>{ const o=N[+b.dataset.pf]; $('pnorep').checked=true; $('pfoc').value='all'; $('psug').hidden=false; if($('pshape').value==='ab'){ $('pshape').value='loop'; modeUI(); } $('q').value=o.label; goTo({lat:o.lat,lon:o.lon},o.label); });
+  document.querySelector('main').scrollTo({top:0}); }
+$('ppas').onclick=passaporte;
+// fotografias dos selos: a da pessoa (reduzida e guardada só no aparelho) ou a oficial do monumento principal (Wikimedia Commons)
+let FOTOS={}; try{ FOTOS=JSON.parse(localStorage.getItem('dc_fotos')||'{}')||{}; }catch(e){}
+function fotoSelo(t){ if(FOTOS[t]) return FOTOS[t]; const o=nucleos().find(x=>x.label===t); const m=o&&o.top.find(m=>m.img); return m?thumb(m.img,800):''; }
+function carregar(src){ return new Promise((ok,ko)=>{ const i=new Image(); if(!/^data:|^blob:/.test(src)) i.crossOrigin='anonymous'; i.onload=()=>ok(i); i.onerror=ko; i.src=src; }); }
+async function reduzir(f){ const u=URL.createObjectURL(f); try{ const i=await carregar(u), k=Math.min(1,900/Math.max(i.width,i.height)), c=document.createElement('canvas'); c.width=Math.round(i.width*k); c.height=Math.round(i.height*k); c.getContext('2d').drawImage(i,0,0,c.width,c.height); return c.toDataURL('image/jpeg',.8); } finally{ URL.revokeObjectURL(u); } }
+async function partilharSelo(t,d){
+  const W=1080,H=1350,c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d');
+  g.fillStyle='#efe6d6'; g.fillRect(0,0,W,H);
+  try{ const f=fotoSelo(t); if(f){ const i=await carregar(f), k=Math.max(W/i.width,H/i.height); g.drawImage(i,(W-i.width*k)/2,(H-i.height*k)/2,i.width*k,i.height*k); } }catch(e){}
+  try{ const i=await carregar('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(seloSvg(t,d,'#7a2e1f','#fff8ea'))); g.save(); g.translate(W-330,H-420); g.rotate(-.21); g.drawImage(i,-260,-260,520,520); g.restore(); }catch(e){}
+  const gr=g.createLinearGradient(0,H-150,0,H); gr.addColorStop(0,'rgba(0,0,0,0)'); gr.addColorStop(1,'rgba(0,0,0,.6)'); g.fillStyle=gr; g.fillRect(0,H-150,W,150);
+  g.fillStyle='#fff'; g.font='600 40px Inter,sans-serif'; g.fillText('Passaporte De Caminho · '+t,48,H-56); g.font='30px Inter,sans-serif'; g.fillText('decaminho.pt',48,H-16);
+  let blob=null; try{ blob=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.88)); }catch(e){}
+  if(!blob){ toast('Não consegui fazer a imagem do selo.'); return; }
+  const file=new File([blob],'selo-'+norm(t).replace(/[^a-z0-9]+/g,'-')+'.jpg',{type:'image/jpeg'});
+  try{ if(navigator.canShare&&navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'Selo De Caminho',text:'Fiz o pleno em '+t+' com o De Caminho.'}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=file.name; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },1000); }
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-vis]'); if(!b) return; const m=M[+b.dataset.vis]; if(!m) return; toggleKnown(key(m)); const on=KNOWN.has(key(m)); b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); b.textContent=on?'✓ Visto':'Marcar como visto'; });
+(window.requestIdleCallback||setTimeout)(()=>resumoPas());
+// ligação para partilhar (#pe=Évora;150): leva só o nome da terra e a duração, nunca a posição de quem partilha
+const peLabel=()=>{ const t=(startLabel||'').trim(); return !t||/^a tua localiza|^ponto escolhido/.test(t)?'':t; };
+const peHash=t=>'#pe='+encodeURIComponent(t)+';'+$('pd').value;
+async function partilharPasseio(){ const t=peLabel(); if(!t) return; const url=location.origin+location.pathname+peHash(t), txt='Passeio a pé por '+t+' ('+$('pd').selectedOptions[0].textContent+')';
+  try{ if(navigator.share){ await navigator.share({title:'De Caminho',text:txt,url}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
+  try{ await navigator.clipboard.writeText(url); toast('Ligação copiada: '+url); }catch(e){ toast(url); } }
+function passeioDoEndereco(){
+  const h=location.hash.match(/^#pe=([^;]+);?(\d+)?/); if(!h) return false; let t; try{ t=decodeURIComponent(h[1]); }catch(e){ return false; }
+  const P=findPlace(norm(t)); if(!P) return false;
+  if(h[2]&&$('pd').querySelector('option[value="'+h[2]+'"]')){ $('pd').value=h[2]; if(!$('pp').dataset.mao) $('pp').value=+h[2]<=90?0:+h[2]<=150?20:30; marcaDur(); }
+  if(!plan.on) document.querySelector('.tabs [data-tab=plan]').click();
+  $('q').value=t; goTo(P,t); return true;
+}
 
 function collection(c){
   if(!c) return ''; let n=0,k=0; for(const m of M){ if(Math.abs(m.lat-c.lat)>.02||Math.abs(m.lon-c.lon)>.026) continue; if(dist(c.lat,c.lon,m.lat,m.lon)<=1.5){ n++; if(KNOWN.has(key(m))) k++; } }
   if(!n) return ''; const pc=Math.round(100*k/n);
-  return `<div class="coll">A tua coleção aqui: conheces <b>${k}</b> de <b>${n}</b> locais de património num raio de 1,5 km.<div class="bar"><i style="width:${pc}%"></i></div></div>`;
+  return `<div class="coll">Já viste <b>${k}</b> de <b>${n}</b> locais de património num raio de 1,5 km.<div class="bar"><i style="width:${pc}%"></i></div></div>`;
 }
 async function story(m){ let msg=''; if(m.wp){ try{ let txt=WPC.get(m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(m.wp,txt);} if(txt) msg=txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} } return msg; }
 function startDeriva(){
@@ -1153,7 +1324,7 @@ function derivaOptions(){
   for(const R of [0.5,0.9,1.4]){
     for(const [nm,ang] of sectors){ if(out.find(o=>o.dir===nm)) continue; let best=null;
       for(const m of M){ if(Math.abs(m.lat-pos.lat)>R/100||Math.abs(m.lon-pos.lon)>R/75) continue; const k=key(m); if(D.seen.has(k)) continue;
-        if($('pmode').value==='novo'&&KNOWN.has(k)) continue;
+        if(($('pmode').value==='novo'||$('pnorep').checked)&&KNOWN.has(k)) continue;
         const d=dist(pos.lat,pos.lon,m.lat,m.lon); if(d>R||d<0.03) continue; const b=bearing(pos.lat,pos.lon,m.lat,m.lon); const diff=Math.abs(((b-ang+540)%360)-180); if(diff>45) continue;
         const v=scoreOf(m)*Math.pow(.6,cnt[typeOf(m)]||0)/(1+d*3); if(!best||v>best.v) best={m,d,v,dir:nm}; }
       if(best) out.push(best); }
@@ -1178,7 +1349,7 @@ function renderDeriva(){
   if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
 }
 async function arriveDeriva(){
-  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); KNOWN.add(key(t.m)); saveKnown(); D.count++; D.target=null;
+  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); KNOWN.add(key(t.m)); saveKnown(); verSelos(); D.count++; D.target=null;
   if(watch==null) setPos(t.m.lat,t.m.lon,null);
   let msg='Chegaste a '+short(t.m.nome).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
   speak(msg); renderDeriva(); drawDeriva();
@@ -1197,7 +1368,7 @@ function drawDeriva(){
   list.forEach(o=>{ L.marker([o.m.lat,o.m.lon],{icon:L.divIcon({className:'',html:`<div class="numi">${o.dir[0].toUpperCase()}</div>`,iconSize:[24,24],iconAnchor:[12,12]})}).bindPopup('<b>'+esc(o.m.nome)+'</b>').addTo(plan.layer);
     if(pos) L.polyline([[pos.lat,pos.lon],[o.m.lat,o.m.lon]],{color:'#7a2e1f',weight:2,opacity:.6,dashArray:'4 6'}).addTo(plan.layer); });
 }
-function modeUI(){ const m=$('pmode').value; $('pmh').textContent=MODEH[m]; $('pbuild').textContent=m==='deriva'?'Começar deriva':'Criar percurso';
+function modeUI(){ const m=$('pmode').value; $('pmh').textContent=MODEH[m]; $('pbuild').textContent=m==='deriva'?'Começar deriva':'Sugerir passeio';
   const hide=m==='deriva'; for(const id of ['pp','pshape','pfoc','pt']) $(id).closest('label').hidden=hide || (m==='fundo'&&id==='pfoc');
   $('pdestl').hidden=hide || $('pshape').value!=='ab'; }
 $('pmode').onchange=modeUI; $('pshape').onchange=modeUI; modeUI();
@@ -1326,8 +1497,10 @@ function idaDoEndereco(){
     if(m==='gps'){ if(watch==null) $('go').click(); return; }
     document.querySelector('.tabs [data-tab=plan]').click();
     if(m==='surp') toast('Escolhe onde começas (escreve uma localidade, usa o GPS ou toca no mapa) e carrega em «Surpreende-me».');
-    else toast('Escolhe onde começas e quanto tempo tens. Montamos um percurso a pé que cabe nesse tempo.');
+    else setTimeout(()=>$('q').focus({preventScroll:true}),50);
   });
+  // passeios a pé prontos: abre logo o passeio dessa terra
+  E.addEventListener('click',e=>{ const b=e.target.closest('[data-epe]'); if(!b) return; fechar(); document.querySelector('.tabs [data-tab=plan]').click(); $('q').value=b.dataset.epe; const P=findPlace(norm(b.dataset.epe)); if(P) goTo(P,b.dataset.epe); });
   // PC: De / Para
   const pick={a:null,b:null};
   attachSuggest($('ea'),it=>{pick.a=it;}); attachSuggest($('eb'),it=>{pick.b=it;});
@@ -1387,6 +1560,7 @@ function idaDoEndereco(){
   br.onclick=mostrar;br.onkeydown=e=>{if(e.key==='Enter')mostrar();};
   // ligação de uma ida (por exemplo, lida com o código QR no telemóvel)
   if(/^#ida=/.test(location.hash)){ fechar(); if(!idaDoEndereco()) toast('Não consegui abrir esta ida. Escreve de onde partes e para onde vais.'); }
+  if(/^#pe=/.test(location.hash)){ fechar(); if(!passeioDoEndereco()) toast('Não consegui abrir este passeio. Escreve a cidade ou vila onde queres passear.'); }
 })();
 if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
