@@ -11,7 +11,9 @@ Com --verificar, não grava: diz se o locais.js atual tem exatamente os mesmos l
 
 Colunas do locais.js (index.html, const M): 0 nome, 1 lat, 2 lon, 3 tipo, 4 concelho, 5 classificação, 6 imagem do
 Commons, 7 Wikipédia, 8 Wikidata, 9 código do Património Cultural, 10 proteção, 11 freguesia, 12 nomes antigos,
-13 n.º SIPA, 14 horário (opening_hours), 15 fonte do horário, 16 aviso.
+13 n.º SIPA, 14 horário (opening_hours), 15 fonte do horário, 16 aviso, 17 dados fornecidos por (nome da entidade),
+18 licença desses dados. As colunas 17 e 18 (13 nov 2026, convite «Contribuir com dados») vêm dos campos opcionais
+fornecido_por_nome e licenca da base comum; só aparecem nos locais que vieram de uma entidade.
 """
 import json, pathlib, sys
 
@@ -19,7 +21,8 @@ raiz = pathlib.Path(__file__).resolve().parent.parent
 CAB = ('// Locais do De Caminho. Gerado por ferramentas/locais_site.py a partir de comum/lugares_patrimonio.json (asfeiras): '
        'não editar à mão. Depois de mudar, correr ferramentas/versao_locais.py.\nconst RAW = ')
 CAMPOS = ['nome', 'lat', 'lon', 'tipo_lugar', 'concelho', 'classificacao', 'imagem', 'wikipedia', 'wikidata',
-          'codigo_patrimonio', 'protecao', 'freguesia', 'nomes_antigos', 'sipa', 'horario', 'horario_fonte', 'aviso']
+          'codigo_patrimonio', 'protecao', 'freguesia', 'nomes_antigos', 'sipa', 'horario', 'horario_fonte', 'aviso',
+          'fornecido_por_nome', 'licenca']
 
 
 def linha(x):

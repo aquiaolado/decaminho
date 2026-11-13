@@ -11,6 +11,7 @@ Até ao lançamento suave as páginas levam noindex (o robots.txt também fecha 
     python3 ferramentas/paginas_site.py --publico
 """
 import html, json, pathlib, re, shutil, sys, unicodedata
+from urllib.parse import quote
 from collections import defaultdict
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
@@ -88,7 +89,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None):
 <main>
 {corpo}
 </main>
-<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA, Atlas do Património, CC BY-NC 4.0), Wikidata (CC0), Wikipédia (CC BY-SA), Wikimedia Commons. · <a href="{prefixo}privacidade/">Privacidade</a></footer>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA, Atlas do Património, CC BY-NC 4.0), Wikidata (CC0), Wikipédia (CC BY-SA), Wikimedia Commons. · <a href="{prefixo}contribuir/">Contribuir com dados</a> · <a href="{prefixo}privacidade/">Privacidade</a></footer>
 <script src="{prefixo}marca/lema.js"></script>
 </body>
 </html>
@@ -101,9 +102,10 @@ def main():
     except (OSError, ValueError): LENDAS = {'l': [], 'q': {}}
     M = []
     for r in R:
-        r = list(r) + [''] * (17 - len(r))
+        r = list(r) + [''] * (19 - len(r))
         M.append({'nome': r[0], 'lat': r[1], 'lon': r[2], 'tipo': r[3], 'conc': r[4], 'classif': r[5], 'img': r[6],
-                  'wp': r[7], 'qid': r[8], 'code': r[9], 'freg': r[11], 'alt': r[12], 'hor': r[14]})
+                  'wp': r[7], 'qid': r[8], 'code': r[9], 'freg': r[11], 'alt': r[12], 'hor': r[14],
+                  'forn': r[17], 'lic': r[18]})
     for d in ('terras', 'locais'):
         shutil.rmtree(raiz / d, ignore_errors=True)
     por_conc = defaultdict(list)
@@ -141,6 +143,10 @@ def main():
         if m['wp']: lig.append(f'<a href="https://pt.wikipedia.org/wiki/{e(m["wp"])}" target="_blank" rel="noopener">Wikipédia</a>')
         if m['qid']: lig.append(f'<a href="https://www.wikidata.org/wiki/{e(m["qid"])}" target="_blank" rel="noopener">Wikidata</a>')
         if lig: corpo.append('<p>' + ' · '.join(lig) + '</p>')
+        if m['forn']: corpo.append(f'<p class="note">Dados fornecidos por <b>{e(m["forn"])}</b>{" · " + e(m["lic"]) if m["lic"] else ""}.</p>')
+        assunto = quote('Sugestão de correção: ' + nome)
+        corpo_mail = quote(f'O que está mal (nome, sítio no mapa, horário, fechado ou em obras, fotografia, outra coisa):\n\n\nComo sabes:\n\n\n---\n{m["nome"]} ({lugar})\nWikidata: {m["qid"] or "—"}' + (f' · Património Cultural: {m["code"]}' if m['code'] else '') + f'\n{SITE}{m["url"]}')
+        corpo.append(f'<p class="note">Está alguma coisa mal? <a href="mailto:estamos@decaminho.pt?subject={assunto}&amp;body={corpo_mail}">Sugerir correção</a>.</p>')
         if perto:
             corpo.append(f'<h3>Mais para ver em {e(m["conc"])}</h3><ul>' + ''.join(
                 f'<li>{"<a href=" + chr(34) + "../../" + x["url"] + chr(34) + ">" + e(curto(x["nome"])) + "</a>" if "url" in x else e(curto(x["nome"]))} <span class="note">· {e(x["classif"])}</span></li>' for x in perto) + '</ul>')
@@ -184,7 +190,7 @@ def main():
     corpo = ['<h2>Terras</h2>', '<p class="lead">O património de cada concelho de Portugal, por ordem de importância.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
-    urls = ['', 'sobre/', 'contacto/', 'privacidade/', 'terras/'] + sorted(urls)
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/'] + sorted(urls)
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
