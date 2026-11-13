@@ -110,6 +110,8 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 #hero .nota{border-left-color:var(--mut);background:color-mix(in srgb,var(--mut) 7%,transparent)}
 #hero .nota .lk{color:var(--mut)}
 #hero details.lenda summary{cursor:pointer;font-weight:600}
+#hero .forn{display:inline-block;font-size:12.5px;line-height:1.45;color:var(--ink);background:var(--soft);border-radius:12px;padding:5px 11px;margin:10px 0 0}
+#hero .forn::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--okc);margin-right:7px;vertical-align:1px}
 #hero .src{font-size:12px;color:var(--mut);margin:8px 0 2px;line-height:1.5}
 #hero .src a{color:var(--mut)}
 footer{font-size:11px;color:var(--mut);padding:18px 0 4px;line-height:1.5}
@@ -318,6 +320,11 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .efim{text-align:center;padding:10px 0 30px}
 #entrada .efim h3{font:600 26px/1.2 Fraunces,serif;margin-bottom:14px}
 #entrada .efim .chips{margin-top:0}
+#entrada .econtrib{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--soft);border-radius:18px;padding:20px 22px;margin:0 0 28px}
+#entrada .econtrib>div{flex:1 1 320px}
+#entrada .econtrib h3{font:600 20px/1.25 Fraunces,serif;margin-bottom:4px}
+#entrada .econtrib p{font-size:14.5px;color:var(--mut);line-height:1.5}
+#entrada .econtribbt{flex:none;background:var(--acc);color:var(--on);text-decoration:none;font-weight:600;border-radius:999px;padding:10px 18px}
 #entrada .erod{font-size:12px;color:var(--mut);padding:18px 0 calc(24px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 #entrada .erod a{color:var(--mut)}
 .brand.vol{cursor:pointer}
@@ -414,7 +421,12 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
       <div class="chips"><button type="button" data-eq="Évora">Évora</button><button type="button" data-eq="Tomar">Tomar</button><button type="button" data-eq="Guimarães">Guimarães</button><button type="button" data-eq="Tavira">Tavira</button><button type="button" data-eq="Angra do Heroísmo">Angra do Heroísmo</button><button type="button" class="pri" id="emap2">Abrir o mapa</button></div>
     </div>
 
-    <div class="erod"><span>De Caminho · decaminho.pt · <a href="sobre/">Sobre</a> · <a href="contacto/">Contacto</a> · <a href="privacidade/">Privacidade</a></span><span>Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap</span></div>
+    <div class="econtrib">
+      <div><h3>Tens dados sobre a tua terra?</h3><p>Câmaras, juntas, museus, associações ou particulares: se tens uma lista ou um mapa do que vale a pena ver e fazer por aí, partilha-o connosco.</p></div>
+      <a class="econtribbt" href="contribuir/">Contribuir com dados</a>
+    </div>
+
+    <div class="erod"><span>De Caminho · decaminho.pt · <a href="sobre/">Sobre</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir</a> · <a href="privacidade/">Privacidade</a></span><span>Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap</span></div>
   </div>
 </section>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
@@ -484,7 +496,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
     <div id="psug"></div>
   </div>
   <footer>
-    <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="privacidade/">Privacidade</a></nav>
+    <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="privacidade/">Privacidade</a></nav>
     Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap.
     <br><span id="cnt"></span>
   </footer>
@@ -502,7 +514,7 @@ const XT=(typeof EXTRAS!=='undefined')?EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:
 const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮'};
 const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais'};
 function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
-const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',freg:r[11]||'',conc:r[4]||''}));
+const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
 document.getElementById('cnt').textContent = M.length.toLocaleString('pt-PT')+' locais de património: '+(M.length-nInv).toLocaleString('pt-PT')+' classificados, em vias de classificação ou em sítios classificados, e '+nInv.toLocaleString('pt-PT')+' inventariados sem proteção legal.';
@@ -586,7 +598,7 @@ const minTxt=n=>n<60?n+' min':Math.floor(n/60)+'h'+(n%60?String(n%60).padStart(2
 // «Estava aberto?»: um email já escrito com o local, o dia e a hora (sem conta, sem servidor)
 const mailHor=(m,ab)=>{ const d=new Date(), dia=['domingo','segunda','terça','quarta','quinta','sexta','sábado'][d.getDay()], hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
   return 'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Horário: '+(ab?'aberto':'fechado')+' — '+short(m.nome))+'&body='+encodeURIComponent('Estive lá '+(ab?'e estava ABERTO':'e estava FECHADO')+'.\nDia e hora: '+dia+', '+d.toLocaleDateString('pt-PT')+', '+hh+'\nHorário que sabes (se viste afixado):\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+'\nHorário no site: '+(m.hor||'—')); };
-const mailFix=m=>'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Correção: '+short(m.nome))+'&body='+encodeURIComponent('O que está mal:\n\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+(m.sipa?' · SIPA: '+m.sipa:'')+'\nCoordenadas: '+m.lat+', '+m.lon);
+const mailFix=m=>'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Sugestão de correção: '+short(m.nome))+'&body='+encodeURIComponent('O que está mal (nome, sítio no mapa, horário, fechado ou em obras, fotografia, outra coisa):\n\n\nComo sabes (estiveste lá, site oficial, placa no local…):\n\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+(m.sipa?' · SIPA: '+m.sipa:'')+'\nCoordenadas: '+m.lat+', '+m.lon);
 const aqui=d=>d<0.05;
 const DIRS=['norte','nordeste','este','sudeste','sul','sudoeste','oeste','noroeste'];
 
@@ -849,12 +861,14 @@ function card(x){
     ${lendasCard(m)}
     ${notaCard(m)}
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
-    <div class="src">Fonte: ${[m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>. <a href="${mailFix(m)}">Está mal? Diz-nos</a>, que corrigimos.</div>
+    ${m.forn?`<div class="forn">Dados fornecidos por <b>${esc(m.forn)}</b>${m.lic?' · '+esc(m.lic):''}</div>`:''}
+    <div class="src">Fonte: ${[m.forn?esc(m.forn):'',m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>.</div>
     <div class="acts">
       <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}">Ir para lá</a>
       <button type="button" class="vis ${KNOWN.has(key(m))?'on':''}" data-vis="${M.indexOf(m)}" aria-pressed="${KNOWN.has(key(m))}">${KNOWN.has(key(m))?'✓ Visto':'Marcar como visto'}</button>
       ${m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Ficha oficial</a>`:m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Mais dados</a>`:''}
       ${m.wp?`<a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/${m.wp}">Wikipédia</a>`:''}
+      <a class="fix" href="${mailFix(m)}">Sugerir correção</a>
     </div></div></div>`;
 }
 const WPC=new Map();
