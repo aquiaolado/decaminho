@@ -637,8 +637,11 @@ function initMap(){
 })();
 // índice de grupos: calculado uma vez (e de novo quando muda o filtro); no mapa só se desenha o que se vê
 let SC=null;
+let buildPend=false;
 function buildAll(){
   if(!map||!window.Supercluster) return;
+  // enquanto a entrada tapa o mapa, os grupos esperam (abre mais depressa); fazem-se quando a entrada fecha
+  const ent=document.getElementById('entrada'); if(!allLayer && ent && !ent.hidden){ buildPend=true; return; }
   const first=!allLayer;
   if(first){
     allLayer=L.layerGroup();
@@ -922,9 +925,16 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLo
 // ordem: 1) concelho com esse nome; 2) freguesia ou concelho com essas palavras inteiras; 3) parte do nome da terra; 4) nome do monumento
 const words=s=>' '+norm(s).split(/[^a-z0-9]+/).filter(Boolean).join(' ')+' ';
 // textos normalizados para a pesquisa, calculados uma só vez (na primeira pesquisa)
-let IX=null;
-function prepIX(){ if(IX) return IX; IX=M.map(m=>{const c=norm(m.local.split(', ').pop());return {c,c0:c.replace(/ \(.*\)$/,''),l:words(m.local),n:words(m.nome+' '+m.alt+' '+popName(m))};}); return IX; }
-(window.requestIdleCallback||setTimeout)(()=>prepIX());
+// feitos aos bocados nos tempos mortos (para o ecrã não prender ao abrir); a primeira pesquisa acaba o que faltar
+let IX=null, IXp=null, IXi=0;
+const ixItem=m=>{const c=norm(m.local.split(', ').pop());return {c,c0:c.replace(/ \(.*\)$/,''),l:words(m.local),n:words(m.nome+' '+m.alt+' '+popName(m))};};
+function prepIX(){ if(IX) return IX; IXp=IXp||new Array(M.length); for(;IXi<M.length;IXi++) IXp[IXi]=ixItem(M[IXi]); IX=IXp; return IX; }
+function prepIXaos(dl){ if(IX) return; IXp=IXp||new Array(M.length); const fim=performance.now()+8;
+  while(IXi<M.length && (dl&&dl.timeRemaining?dl.timeRemaining()>3:performance.now()<fim)){ IXp[IXi]=ixItem(M[IXi]); IXi++; }
+  if(IXi<M.length) (window.requestIdleCallback||setTimeout)(prepIXaos); else IX=IXp; }
+setTimeout(()=>(window.requestIdleCallback||setTimeout)(prepIXaos),1500);
+// para os exemplos da entrada: o concelho pelo nome exato, sem o índice de pesquisa (que se faz depois, sem prender o ecrã)
+function concelhoRapido(nome){ const h=M.filter(m=>m.conc===nome); return h.length?densest(h):null; }
 function findPlace(q){
   q=words(q).trim(); if(!q) return null;
   const X=prepIX(), w=' '+q+' ', pick=f=>M.filter((m,i)=>f(X[i]));
@@ -1598,7 +1608,7 @@ function idaDoEndereco(){
   $('encnt').textContent=fmt(M.length);$('encls').textContent=fmt(M.length-nInv);
   const pc=()=>matchMedia('(min-width:761px)').matches;
   const mostrar=()=>{E.hidden=false;document.documentElement.style.overflow='hidden';E.scrollTop=0;exemplos();};
-  const fechar=()=>{E.hidden=true;document.documentElement.style.overflow='';try{localStorage.setItem('dc-entrou',Date.now())}catch(e){}if(map)setTimeout(()=>map.invalidateSize(),0);};
+  const fechar=()=>{E.hidden=true;document.documentElement.style.overflow='';try{localStorage.setItem('dc-entrou',Date.now())}catch(e){}if(map)setTimeout(()=>map.invalidateSize(),0);if(buildPend){buildPend=false;setTimeout(buildAll,60);}};
   const ir=q=>{fechar();$('q').value=q;$('sf').requestSubmit();};
   $('esf').addEventListener('submit',e=>{e.preventDefault();const q=$('eq').value.trim();if(q)ir(q);else $('eq').focus();});
   E.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(b)ir(b.dataset.eq);});
@@ -1635,7 +1645,7 @@ function idaDoEndereco(){
   function exemplos(){
     if(feito||E.hidden) return; feito=true;
     if(pc()){
-      const A=findPlace('lisboa'), B=findPlace('porto'); if(!A||!B) return;
+      const A=concelhoRapido('Lisboa'), B=concelhoRapido('Porto'); if(!A||!B) return;
       // pontos aproximados da A1 (Vila Franca, Santarém, Torres Novas, Leiria, Pombal, Coimbra, Albergaria, Feira); a ida verdadeira usa o caminho do OSRM
       const A1=[[38.95,-8.99],[39.23,-8.69],[39.48,-8.54],[39.74,-8.81],[39.92,-8.63],[40.2,-8.42],[40.6,-8.47],[40.93,-8.54]].map(([lat,lon])=>({lat,lon}));
       const c=corredor([A].concat(A1,[B]),2), st=c.stops.slice().sort((p,q)=>q.r-p.r).slice(0,3).sort((p,q)=>p.at-q.at);
@@ -1653,7 +1663,7 @@ function idaDoEndereco(){
         <text x="${ax}" y="${ay+(ay>H/2?-12:20)}" font-size="12" font-family="Inter,sans-serif" fill="var(--ink)">Lisboa</text><text x="${bx}" y="${by+(by>H/2?-12:20)}" text-anchor="end" font-size="12" font-family="Inter,sans-serif" fill="var(--ink)">Porto</text></svg>`;
       qrEm($('eqr'),location.origin+location.pathname+idaHash('Lisboa','Porto',2));
     } else {
-      const T=findPlace('tomar'); if(!T) return;
+      const T=concelhoRapido('Tomar'); if(!T) return;
       const near=M.filter(m=>Math.abs(m.lat-T.lat)<.05&&Math.abs(m.lon-T.lon)<.06&&!semProt(m)).map(m=>({m,d:dist(T.lat,T.lon,m.lat,m.lon)})).filter(x=>x.d<4)
         .map(x=>(x.r=scoreOf(x.m)/(1+x.d*.4),x)).sort((p,q)=>q.r-p.r).slice(0,3);
       $('extel').innerHTML=near.map(x=>linha(x.m,km(x.d),est(x.m))).join('');
