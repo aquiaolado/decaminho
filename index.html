@@ -158,6 +158,8 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .selof .st3 svg{width:100%;height:auto;display:block}
 .selof .bt{position:absolute;left:0;right:0;bottom:0;display:flex;gap:4px;padding:6px;background:linear-gradient(transparent,rgba(0,0,0,.55))}
 .selof .bt button,.selof .bt label{flex:1;font-size:12px;padding:6px 4px;border-radius:8px;text-align:center;background:rgba(255,255,255,.92);color:#23201b;border:0;cursor:pointer;font-weight:600}
+.pas .niveis{margin:4px 0 0;padding-left:18px}
+.pas .niveis li{margin:2px 0}
 .selof .bt input{position:absolute;width:1px;height:1px;opacity:0}
 .pasl{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
 .pasl .n{font-weight:600}
@@ -459,7 +461,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
       <label class="norep"><input type="checkbox" id="pnorep" checked> Não repetir o que já vi</label>
       <button class="pri go" type="button" id="pbuild">Sugerir passeio</button>
       <button class="go surp" type="button" id="psurp">Surpreende-me</button>
-      <button type="button" class="ppasb" id="ppas"><span aria-hidden="true">🎫</span><span>O meu passaporte De Caminho<small id="ppass">Marca o que vês e ganha um selo por cada cidade ou vila vista de ponta a ponta.</small></span></button>
+      <button type="button" class="ppasb" id="ppas"><span aria-hidden="true">🎫</span><span>O meu passaporte De Caminho<small id="ppass">Marca o que vês e ganha selos de bronze, prata, ouro e platina.</small></span></button>
       <details class="pmais" id="pmais"><summary>Mais opções</summary>
       <div class="row">
         <label class="mode">Modo de visita<select id="pmode"><option value="max">O máximo que cabe</option><option value="fundo">Pouco, a fundo</option><option value="deriva">Deriva guiada</option><option value="novo">O que nunca viste</option></select></label>
@@ -469,7 +471,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
         <label>Pausa a meio<select id="pp"><option value="0">Sem pausa</option><option value="20" selected>20 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">1h (almoço)</option></select></label>
         <label>Percurso<select id="pshape"><option value="loop" selected>Em círculo (volta ao início)</option><option value="open">Só ida</option><option value="ab">De A para B</option></select></label>
         <label id="pdestl" hidden>Destino<input type="text" id="pdest" placeholder="localidade ou monumento" autocomplete="off"></label>
-        <label>Ritmo<select id="pspeed"><option value="3.5">Calmo</option><option value="4.3" selected>Normal</option><option value="5.2">Rápido</option></select></label>
+        <label>Ritmo<select id="pspeed" onchange="this.dataset.mao=1"><option value="3.5">Calmo</option><option value="4.3" selected>Normal</option><option value="5.2">Rápido</option></select></label>
         <label>Ver<select id="pfoc"><option value="all">Tudo o que couber</option><option value="top" selected>O mais importante</option></select></label>
         <label>Tema<select id="ptema"><option value="">Tudo</option><option value="rel">Igrejas, capelas e conventos</option><option value="def">Castelos, torres e muralhas</option><option value="arq">Antas, castros e ruínas</option><option value="agua">Pontes, fontes e chafarizes</option><option value="casa">Casas, solares e palácios</option><option value="rua">Pelourinhos e cruzeiros</option></select></label>
       </div>
@@ -869,6 +871,7 @@ function setPos(lat,lon,hd){
   }
   update();
   if($('pstart')) $('pstart').textContent=startLabel||'a tua localização';
+  medirRitmo(lat,lon);
   if(plan.run) planTick();
   else if(plan.on && !plan.stops.length && (!sugAt||dist(sugAt.lat,sugAt.lon,lat,lon)>1)) sugPasseios();
 }
@@ -1035,8 +1038,31 @@ function twoOpt(r,S,E){const pt=i=>i<0?S:(i>=r.length?E:r[i]);let imp=true,n=0;
     if(aft<bef-.05){r=r.slice(0,i).concat(r.slice(i,k+1).reverse(),r.slice(k+1));imp=true;}}}
   return r;}
 let KNOWN=new Set(); try{ KNOWN=new Set(JSON.parse(localStorage.getItem('dc_known')||'[]')); }catch(e){}
-function saveKnown(){ try{ localStorage.setItem('dc_known',JSON.stringify([...KNOWN])); }catch(e){} }
-function toggleKnown(k){ if(KNOWN.has(k)) KNOWN.delete(k); else KNOWN.add(k); saveKnown(); verSelos(); }
+function saveKnown(){ try{ localStorage.setItem('dc_known',JSON.stringify([...KNOWN])); }catch(e){} saveHist(); }
+function toggleKnown(k){ if(KNOWN.has(k)){ KNOWN.delete(k); delete HIST[k]; } else { KNOWN.add(k); HIST[k]=Date.now(); } saveKnown(); verSelos(); }
+// ---------- o teu passado (só neste aparelho): quando viste cada local, o teu ritmo a pé medido pelo GPS e os temas que mais vês ----------
+let HIST={}, RITMO={km:0,h:0}; try{ HIST=JSON.parse(localStorage.getItem('dc_hist')||'{}')||{}; RITMO=JSON.parse(localStorage.getItem('dc_ritmo')||'null')||RITMO; }catch(e){}
+function saveHist(){ try{ localStorage.setItem('dc_hist',JSON.stringify(HIST)); localStorage.setItem('dc_ritmo',JSON.stringify(RITMO)); }catch(e){} }
+function viu(m){ const k=key(m); if(!KNOWN.has(k)){ KNOWN.add(k); HIST[k]=Date.now(); } saveKnown(); verSelos(); }
+// ritmo: só os troços a andar (entre 1,5 e 7 km/h, com fixações a menos de 2 min); a partir de 1,5 km medidos passa a valer
+let ultFix=null;
+function medirRitmo(lat,lon){ if(!(plan.run||plan.deriva)||watch==null){ ultFix=null; return; } const t=Date.now();
+  if(ultFix){ const d=dist(ultFix.lat,ultFix.lon,lat,lon), h=(t-ultFix.t)/36e5; if(d<.008) return; const v=d/h;
+    if(h>0&&h<2/60&&v>1.5&&v<7){ RITMO.km+=d; RITMO.h+=h; if(Math.random()<.2) saveHist(); } }
+  ultFix={lat,lon,t}; }
+const meuRitmo=()=>RITMO.km>=1.5?Math.min(6,Math.max(2.5,RITMO.km/RITMO.h)):null;
+function opRitmo(){ const r=meuRitmo(), sel=$('pspeed'); let o=sel.querySelector('[data-me]'); if(!r){ if(o) o.remove(); return; }
+  const v=(Math.round(r*10)/10).toString(); if(!o){ o=document.createElement('option'); o.dataset.me=1; sel.prepend(o); if(!sel.dataset.mao) o.selected=true; }
+  o.value=v; o.textContent='O meu ritmo ('+r.toLocaleString('pt-PT',{maximumFractionDigits:1})+' km/h)'; if(!sel.dataset.mao) sel.value=v; }
+// gostos: a parte de cada tema no que já viste (a partir de 8 locais vistos); dá até mais 40 % aos temas preferidos
+let GOSTO=null;
+function gostos(){ if(GOSTO) return GOSTO; const c={}; let n=0; for(const m of M){ if(KNOWN.has(key(m))){ const t=typeOf(m); c[t]=(c[t]||0)+1; n++; } } GOSTO={c,n}; return GOSTO; }
+const gosto=t=>{ const g=gostos(); if(g.n<8||t==='outro') return 1; return 1+Math.min(.4,(g.c[t]||0)/g.n); };
+const NOMET={pelourinho:'pelourinhos',chafariz:'chafarizes e fontes',cruzeiro:'cruzeiros',muralha:'castelos e muralhas',convento:'conventos e mosteiros',igreja:'igrejas',capela:'capelas',ponte:'pontes',casa:'casas e solares',arqueo:'antas e ruínas'};
+function perfil(){ const g=gostos(), hs=Object.values(HIST); if(!hs.length&&!meuRitmo()) return null;
+  const hora=Array(24).fill(0), dias=new Set(); hs.forEach(t=>{ const d=new Date(t); hora[d.getHours()]++; dias.add(d.toDateString()); });
+  const hm2=hora.indexOf(Math.max(...hora)), fav=Object.entries(g.c).filter(([t])=>t!=='outro').sort((a,b)=>b[1]-a[1]).slice(0,2).map(([t])=>NOMET[t]||t);
+  return {ritmo:meuRitmo(),hora:hs.length>=5?hm2:null,fav:g.n>=8?fav:[],dias:dias.size,n:KNOWN.size}; }
 function typeOf(m){ const s=' '+norm(m.nome+' '+m.tipo)+' ';
   const T=[['pelourinho',/pelourinho/],['chafariz',/chafariz|fonte|fontanario/],['cruzeiro',/cruzeiro|cruz /],['muralha',/muralha|cerca|torre|\bporta\b|castelo|fortaleza|baluarte/],['convento',/mosteiro|convento/],['igreja',/igreja|se |catedral|basilica|matriz/],['capela',/capela|ermida|santuario/],['ponte',/ponte|aqueduto/],['casa',/casa|edificio|predio|imovel|moradia|solar|palacete|palacio|habitacao/],['arqueo',/anta|dolmen|menir|castro|villa|romano|ruinas|necropole/]];
   for(const [k,r] of T) if(r.test(s)) return k; return 'outro'; }
@@ -1063,7 +1089,7 @@ function buildRoute(S,budget,E,top,skip){
     if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)) continue; } } // fechado durante todo o passeio
     if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
     // «Surpreende-me»: o interesse de cada sítio varia ao acaso (entre 55 % e 145 %), por isso cada percurso sai diferente
-    const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
+    const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1)*gosto(typeOf(m)); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
     const v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m);
     C.push({m,s,v,lat:m.lat,lon:m.lon,d,t:typeOf(m)}); }
   C.sort((a,b)=>b.s/(1+b.d)-a.s/(1+a.d)); C=C.slice(0,250);
@@ -1143,7 +1169,7 @@ function renderPlan(){
   const b=$('prun_b'); if(b) b.onclick=startRun;
   if($('pshare')) $('pshare').onclick=partilharPasseio;
   if($('preplan')) $('preplan').onclick=replan;
-  if($('pstop')) $('pstop').onclick=()=>{plan.run=false; renderPlan();};
+  if($('pstop')) $('pstop').onclick=()=>{plan.run=false; saveHist(); opRitmo(); renderPlan();};
   $('pgm').onclick=()=>{ const rest=plan.stops.filter(s=>!s.done); const o=pos||plan.start; const dest=plan.loop?plan.start:(plan.end||rest[rest.length-1]); const wp=(plan.loop||plan.end?rest:rest.slice(0,-1)).slice(0,9).map(s=>s.lat+','+s.lon).join('|');
     window.open(`https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${o.lat},${o.lon}&destination=${dest.lat},${dest.lon}&waypoints=${encodeURIComponent(wp)}`,'_blank'); };
   if(plan.run) planTick();
@@ -1169,9 +1195,9 @@ async function planTick(){
   if(plan.deriva) return derivaTick();
   const el=$('prun'); if(!el||!pos) return;
   const next=plan.stops.find(s=>!s.done);
-  if(!next){ el.innerHTML='<b>Percurso concluído!</b> Viste '+plan.stops.length+' locais. Obrigado por aproveitares o caminho.'; if(!plan.endSaid){plan.endSaid=1;speak('Percurso concluído. Até à próxima!');} return; }
+  if(!next){ el.innerHTML='<b>Percurso concluído!</b> Viste '+plan.stops.length+' locais. Obrigado por aproveitares o caminho.'; if(!plan.endSaid){plan.endSaid=1;saveHist();opRitmo();speak('Percurso concluído. Até à próxima!');} return; }
   const d=dist(pos.lat,pos.lon,next.lat,next.lon);
-  if(d<0.04){ next.done=true; KNOWN.add(key(next.m)); saveKnown(); verSelos(); const i=plan.stops.indexOf(next);
+  if(d<0.04){ next.done=true; viu(next.m); const i=plan.stops.indexOf(next);
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
     let msg='Chegaste a '+short(next.m.nome).replace('…','')+'.';
     if(next.m.wp){ try{ let txt=WPC.get(next.m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+next.m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(next.m.wp,txt);} if(txt) msg+=' '+txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} }
@@ -1198,7 +1224,10 @@ function marcaDur(){ const v=$('pd').value; $('pdur').querySelectorAll('button')
 $('pdur').addEventListener('click',e=>{ const b=e.target.closest('[data-d]'); if(!b) return; $('pd').value=b.dataset.d;
   // pausa conforme o tempo, se a pessoa não a escolheu à mão: até 1h30 sem pausa, 2h a 2h30 vinte minutos, 3h ou mais meia hora
   if(!$('pp').dataset.mao){ const d=+b.dataset.d; $('pp').value=d<=90?0:d<=150?20:30; }
+  try{ localStorage.setItem('dc_dur',b.dataset.d); }catch(e){}
   marcaDur(); if(pos&&plan.stops.length&&!plan.run&&$('pmode').value!=='deriva') makePlan(); });
+try{ const d=localStorage.getItem('dc_dur'); if(d&&$('pd').querySelector('option[value="'+d+'"]')){ $('pd').value=d; $('pp').value=+d<=90?0:+d<=150?20:30; } }catch(e){}
+opRitmo();
 $('pp').addEventListener('change',()=>{ $('pp').dataset.mao=1; }); marcaDur();
 // a posição pedida uma só vez; fica no aparelho, como tudo o resto
 $('pme').onclick=()=>{ if(!navigator.geolocation){ toast('Este navegador não dá a localização. Escreve a cidade ou vila na caixa de cima.'); return; }
@@ -1215,24 +1244,29 @@ function nucleos(){ if(NUC) return NUC;
   const S=new Map(), viz=(c,r,f)=>{ for(let i=-r;i<=r;i++) for(let j=-r;j<=r;j++){ const o=G.get(K(c.a+i,c.b+j)); if(o) f(o); } };
   for(const [k,c] of G){ let s=0,n=0; viz(c,1,o=>{ for(const m of o.ms){ s+=scoreOf(m); n++; } }); S.set(k,{s,n}); }
   const out=[];
-  for(const [k,c] of G){ const v=S.get(k); if(v.s<45||v.n<6) continue; let mx=true;
-    viz(c,2,o=>{ const ko=K(o.a,o.b), w=S.get(ko); if(w.s>v.s||(w.s===v.s&&ko<k)) mx=false; }); if(!mx) continue;
+  const cand=[...G].filter(([k])=>{ const v=S.get(k); return v.s>=45&&v.n>=6; }).sort((p,q)=>S.get(q[0]).s-S.get(p[0]).s||(p[0]<q[0]?-1:1));
+  const cen=c=>({lat:(c.a+.5)*A,lon:(c.b+.5)*B});
+  for(const [k,c] of cand){ const v=S.get(k), cc=cen(c); if(out.some(o=>dist(o.c.lat,o.c.lon,cc.lat,cc.lon)<1.6)) continue;
     const ms=[]; viz(c,1,o=>ms.push(...o.ms));
     const conta=f=>{ const x={}; for(const m of ms){ const y=f(m); if(y) x[y]=(x[y]||0)+1; } return Object.entries(x).sort((p,q)=>q[1]-p[1])[0]?.[0]||''; };
     const P=densest(ms), top=ms.slice().sort((p,q)=>scoreOf(q)-scoreOf(p));
-    out.push({lat:P.lat,lon:P.lon,ms,s:v.s,n:v.n,conc:conta(m=>m.conc),freg:conta(m=>m.freg),top}); }
+    out.push({c:cc,lat:P.lat,lon:P.lon,ms,s:v.s,n:v.n,conc:conta(m=>m.conc),freg:conta(m=>m.freg),top}); }
   out.sort((p,q)=>q.s-p.s); const visto=new Set(), curto=t=>short(t).replace(/…$/,'');
   for(const o of out){ const c=o.conc.replace(/ \((Algarve|Açores|Madeira)\)$/,'');
     if(!visto.has(o.conc)){ o.label=c; visto.add(o.conc); }
-    else { const f=o.freg.replace(/ \(.*\)$/,''); o.label=(f&&f.length<=24&&!/^uni[aã]o|freguesias| e /i.test(f)&&!norm(f).includes(norm(c)))?f+' ('+c+')':c+', junto a '+curto(o.top[0].nome); }
+    else { const f=o.freg.replace(/ \(.*\)$/,''); o.label=(f&&f.length<=24&&!/^uni[aã]o|freguesias| e /i.test(f)&&!norm(f).includes(norm(c)))?f+' ('+c+')':c+', junto a '+curto(o.top[0].nome);
+      if(visto.has('#'+o.label)) o.label=c+', junto a '+curto(o.top[0].nome); }
+    visto.add('#'+o.label);
     o.ver=o.top.slice(0,3).map(m=>curto(m.nome)).filter(t=>t.length<=48).slice(0,2); }
   return NUC=out; }
 let sugAt=null;
+// ordem das sugestões: património ÷ distância; o que já tem selo desce, e o que está perto do pleno sobe (até ao dobro)
+function rankNuc(x){ const o=x.o, v=vistosNuc(o), p=v/o.ms.length; let r=o.s/(1+x.d/8); if(SELOS[o.label]) r*=.3; else if(v) r*=1+p; return r; }
 const iconeNuc=o=>{ const t=typeOf(o.top[0]); return TEMAS.def.includes(t)?'🏰':TEMAS.rel.includes(t)?'⛪':TEMAS.arq.includes(t)?'🏛️':'🚶'; };
 function sugPasseios(){
   const el=$('psug'); if(!el||!plan.on) return; const N=nucleos(), aqui=pos&&!plan.deriva?pos:null; sugAt=aqui?{lat:aqui.lat,lon:aqui.lon}:null;
   let L2;
-  if(aqui){ L2=N.map(o=>({o,d:dist(aqui.lat,aqui.lon,o.lat,o.lon)})).filter(x=>x.d<70&&!(plan.stops.length&&x.d<1.2)).sort((p,q)=>q.o.s/(1+q.d/8)-p.o.s/(1+p.d/8)).slice(0,6); }
+  if(aqui){ L2=N.map(o=>({o,d:dist(aqui.lat,aqui.lon,o.lat,o.lon)})).filter(x=>x.d<70&&!(plan.stops.length&&x.d<1.2)).sort((p,q)=>rankNuc(q)-rankNuc(p)).slice(0,6); }
   else { const c=new Set(); L2=N.filter(o=>!c.has(o.conc)&&c.add(o.conc)).slice(0,8).map(o=>({o,d:null})); }
   if(!L2.length){ el.innerHTML=''; return; }
   const titulo=plan.stops.length?'Outros passeios a pé por perto':aqui?'Passeios a pé sugeridos perto':'Passeios a pé sugeridos';
@@ -1246,48 +1280,92 @@ function sugPasseios(){
 // fica só neste aparelho (localStorage), como a coleção
 let SELOS={}; try{ SELOS=JSON.parse(localStorage.getItem('dc_selos')||'{}')||{}; }catch(e){}
 const vistosNuc=o=>{ let v=0; for(const m of o.ms) if(KNOWN.has(key(m))) v++; return v; };
-function verSelos(){ const novos=[];
-  for(const o of nucleos()) if(!SELOS[o.label] && vistosNuc(o)===o.ms.length){ SELOS[o.label]=new Date().toISOString().slice(0,10); novos.push(o.label); }
-  if(novos.length){ try{ localStorage.setItem('dc_selos',JSON.stringify(SELOS)); }catch(e){} toast('🏅 Pleno em '+novos.join(', ')+'! Viste tudo o que está classificado e ganhaste o selo no teu passaporte.'); speak('Pleno! Ganhaste o selo de '+novos.join(', ')+'.'); }
+// ---------- níveis do passaporte (seguem a lei do património e o mapa administrativo) ----------
+// bronze: centro histórico ou bairro (núcleo, chave = nome do núcleo); prata «p:»: os essenciais do concelho (monumentos nacionais e de interesse público);
+// ouro «c:»: o concelho inteiro (todos os classificados); platina «d:»: os essenciais de todos os concelhos do distrito ou região autónoma
+const NIVEIS={b:{n:'Bronze',cor:'#9a5b2a',e:'🥉',txt:'centro histórico ou bairro'},p:{n:'Prata',cor:'#6f7782',e:'🥈',txt:'os essenciais do concelho'},o:{n:'Ouro',cor:'#a8771a',e:'🥇',txt:'o concelho inteiro'},pl:{n:'Platina',cor:'#3f6f80',e:'💎',txt:'o distrito'}};
+// distritos e regiões autónomas (CAOP); a chave é o concelho em minúsculas, como o locais.js nem sempre escreve igual as maiúsculas
+const DISTRITOS={"Santarém":["abrantes","alcanena","almeirim","alpiarça","benavente","cartaxo","chamusca","constância","coruche","entroncamento","ferreira do zêzere","golegã","mação","ourém","rio maior","salvaterra de magos","santarém","sardoal","tomar","torres novas","vila nova da barquinha"],"Guarda":["aguiar da beira","almeida","celorico da beira","figueira de castelo rodrigo","fornos de algodres","gouveia","guarda","manteigas","mêda","pinhel","sabugal","seia","trancoso","vila nova de foz côa"],"Évora":["alandroal","arraiolos","borba","estremoz","montemor-o-novo","mora","mourão","portel","redondo","reguengos de monsaraz","vendas novas","viana do alentejo","vila viçosa","évora"],"Aveiro":["albergaria-a-velha","anadia","arouca","aveiro","castelo de paiva","espinho","estarreja","mealhada","murtosa","oliveira de azeméis","oliveira do bairro","ovar","santa maria da feira","sever do vouga","são joão da madeira","vagos","vale de cambra","águeda","ílhavo"],"Faro":["albufeira","alcoutim","aljezur","castro marim","faro","lagoa (algarve)","lagos","loulé","monchique","olhão","portimão","silves","são brás de alportel","tavira","vila do bispo","vila real de santo antónio"],"Leiria":["alcobaça","alvaiázere","ansião","batalha","bombarral","caldas da rainha","castanheira de pêra","figueiró dos vinhos","leiria","marinha grande","nazaré","pedrógão grande","peniche","pombal","porto de mós","óbidos"],"Setúbal":["alcochete","alcácer do sal","almada","barreiro","grândola","moita","montijo","palmela","santiago do cacém","seixal","sesimbra","setúbal","sines"],"Lisboa":["alenquer","amadora","arruda dos vinhos","azambuja","cadaval","cascais","lisboa","loures","lourinhã","mafra","odivelas","oeiras","sintra","sobral de monte agraço","torres vedras","vila franca de xira"],"Bragança":["alfândega da fé","bragança","carrazeda de ansiães","freixo de espada à cinta","macedo de cavaleiros","miranda do douro","mirandela","mogadouro","torre de moncorvo","vila flor","vimioso","vinhais"],"Vila Real":["alijó","boticas","chaves","mesão frio","mondim de basto","montalegre","murça","peso da régua","ribeira de pena","sabrosa","santa marta de penaguião","valpaços","vila pouca de aguiar","vila real"],"Beja":["aljustrel","almodôvar","alvito","barrancos","beja","castro verde","cuba","ferreira do alentejo","moura","mértola","odemira","ourique","serpa","vidigueira"],"Portalegre":["alter do chão","arronches","avis","campo maior","castelo de vide","crato","elvas","fronteira","gavião","marvão","monforte","nisa","ponte de sor","portalegre","sousel"],"Porto":["amarante","baião","felgueiras","gondomar","lousada","maia","marco de canaveses","matosinhos","paredes","paços de ferreira","penafiel","porto","póvoa de varzim","santo tirso","trofa","valongo","vila do conde","vila nova de gaia"],"Braga":["amares","barcelos","braga","cabeceiras de basto","celorico de basto","esposende","fafe","guimarães","póvoa de lanhoso","terras de bouro","vieira do minho","vila nova de famalicão","vila verde","vizela"],"Açores":["angra do heroísmo","calheta (açores)","corvo","horta","lagoa (açores)","lajes das flores","lajes do pico","madalena","nordeste","ponta delgada","povoação","praia da vitória","ribeira grande","santa cruz da graciosa","santa cruz das flores","são roque do pico","velas","vila do porto","vila franca do campo"],"Viana do Castelo":["arcos de valdevez","caminha","melgaço","monção","paredes de coura","ponte da barca","ponte de lima","valença","viana do castelo","vila nova de cerveira"],"Coimbra":["arganil","cantanhede","coimbra","condeixa-a-nova","figueira da foz","góis","lousã","mira","miranda do corvo","montemor-o-velho","oliveira do hospital","pampilhosa da serra","penacova","penela","soure","tábua","vila nova de poiares"],"Viseu":["armamar","carregal do sal","castro daire","cinfães","lamego","mangualde","moimenta da beira","mortágua","nelas","oliveira de frades","penalva do castelo","penedono","resende","santa comba dão","sernancelhe","sátão","são joão da pesqueira","são pedro do sul","tabuaço","tarouca","tondela","vila nova de paiva","viseu","vouzela"],"Castelo Branco":["belmonte","castelo branco","covilhã","fundão","idanha-a-nova","oleiros","penamacor","proença-a-nova","sertã","vila de rei","vila velha de ródão"],"Madeira":["calheta (madeira)","câmara de lobos","funchal","machico","ponta do sol","porto moniz","porto santo","ribeira brava","santa cruz","santana","são vicente"]}, DIST_DE={}; for(const d in DISTRITOS) for(const c of DISTRITOS[d]) DIST_DE[c]=d;
+const essencial=m=>/nacional|interesse p[uú]blico|mundial/i.test(m.classif)&&!/vias de/i.test(m.classif);
+let CONC=null, DIST=null;
+function concelhos(){ if(CONC) return CONC; const mp=new Map(), grafia={};
+  for(const m of M){ if(semProt(m)||fechadoJa(m)||!m.conc) continue; const k=m.conc.toLowerCase(); grafia[k]=grafia[k]||{}; grafia[k][m.conc]=(grafia[k][m.conc]||0)+1;
+    if(!mp.has(k)) mp.set(k,{k,ms:[],ess:[],dist:DIST_DE[k]||''}); const c=mp.get(k); c.ms.push(m); if(essencial(m)) c.ess.push(m); }
+  for(const [k,c] of mp) c.nome=Object.entries(grafia[k]).sort((a,b)=>b[1]-a[1])[0][0].replace(/ \((Algarve)\)$/,'');
+  return CONC=mp; }
+function distritos(){ if(DIST) return DIST; const mp=new Map(); for(const c of concelhos().values()){ if(!c.dist||!c.ess.length) continue; if(!mp.has(c.dist)) mp.set(c.dist,{k:c.dist,nome:c.dist,ess:[],concs:[],de:c.dist==='Açores'?'na Região Autónoma dos Açores':c.dist==='Madeira'?'na Região Autónoma da Madeira':'no distrito de '+c.dist}); const d=mp.get(c.dist); d.ess.push(...c.ess); d.concs.push(c); } return DIST=mp; }
+// o que um selo pede: {nivel, nome, ms}
+function infoSelo(k){ const c=k.slice(2), pre=k.slice(0,2);
+  if(pre==='p:'){ const o=concelhos().get(c); return o&&{nivel:'p',nome:o.nome,ms:o.ess}; }
+  if(pre==='c:'){ const o=concelhos().get(c); return o&&{nivel:'o',nome:o.nome,ms:o.ms}; }
+  if(pre==='d:'){ const o=distritos().get(c); return o&&{nivel:'pl',nome:o.nome,ms:o.ess}; }
+  const o=nucleos().find(x=>x.label===k); return o?{nivel:'b',nome:o.label,ms:o.ms}:{nivel:'b',nome:k,ms:[]}; }
+const vistos=ms=>{ let v=0; for(const m of ms) if(KNOWN.has(key(m))) v++; return v; };
+function verSelos(){ const novos=[], hoje=new Date().toISOString().slice(0,10); GOSTO=null;
+  const ganha=(k,txt)=>{ SELOS[k]=hoje; novos.push(txt); };
+  for(const o of nucleos()) if(!SELOS[o.label] && vistosNuc(o)===o.ms.length) ganha(o.label,'🥉 bronze em '+o.label);
+  for(const c of concelhos().values()){
+    if(c.ess.length && !SELOS['p:'+c.k] && vistos(c.ess)===c.ess.length) ganha('p:'+c.k,'🥈 prata em '+c.nome);
+    if(!SELOS['c:'+c.k] && vistos(c.ms)===c.ms.length) ganha('c:'+c.k,'🥇 ouro em '+c.nome); }
+  for(const d of distritos().values()) if(!SELOS['d:'+d.k] && vistos(d.ess)===d.ess.length) ganha('d:'+d.k,'💎 platina '+d.de);
+  if(novos.length){ try{ localStorage.setItem('dc_selos',JSON.stringify(SELOS)); }catch(e){} toast('Pleno! Ganhaste '+(novos.length>3?novos.length+' selos: '+novos.slice(-2).reverse().join(', ')+' e mais '+(novos.length-2):novos.join(', '))+'. Está no teu passaporte.'); speak('Pleno! Ganhaste '+(novos.length>3?novos.length+' selos':novos.map(t=>t.replace(/^\S+ /,'o selo de ')).join(', '))+'.'); }
   resumoPas(); return novos; }
-function resumoPas(){ const n=Object.keys(SELOS).length; $('ppass').textContent=KNOWN.size?'Já viste '+KNOWN.size+' '+(KNOWN.size===1?'local':'locais')+' · '+n+' '+(n===1?'selo':'selos'):'Marca o que vês e ganha um selo por cada cidade ou vila vista de ponta a ponta.'; }
+function resumoPas(){ const n=Object.keys(SELOS).length; $('ppass').textContent=KNOWN.size?'Já viste '+KNOWN.size+' '+(KNOWN.size===1?'local':'locais')+' · '+n+' '+(n===1?'selo':'selos'):'Marca o que vês e ganha selos de bronze, prata, ouro e platina.'; }
 const seloSvg=(t,d,cor,fundo)=>{ const id='s'+Math.random().toString(36).slice(2,8), nome=t.length>22?t.slice(0,21)+'…':t;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true">${fundo?`<circle cx="60" cy="60" r="57" fill="${fundo}" fill-opacity=".9"/>`:''}<defs><path id="${id}" d="M60 60m-37 0a37 37 0 1 1 74 0a37 37 0 1 1 -74 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="${cor}" stroke-width="3"/><circle cx="60" cy="60" r="50.5" fill="none" stroke="${cor}" stroke-width="1.2" stroke-dasharray="2 3"/><text font-size="${nome.length>14?9.5:11}" font-family="Inter,sans-serif" font-weight="700" letter-spacing="1" fill="${cor}"><textPath href="#${id}" startOffset="25%" text-anchor="middle">${esc(nome.toUpperCase())}</textPath></text><g transform="translate(43 40) scale(.34)"><circle cx="50" cy="50" r="46" fill="none" stroke="${cor}" stroke-width="5"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="${cor}" stroke-width="4" stroke-dasharray="5 6" fill="none"/><circle cx="30" cy="74" r="6" fill="${cor}"/><circle cx="43" cy="43" r="13" fill="${cor}"/><circle cx="70" cy="31" r="9" fill="${cor}"/></g><text x="60" y="88" text-anchor="middle" font-size="9" font-family="Inter,sans-serif" fill="${cor}">${esc(d||'')}</text></svg>`; };
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true">${fundo?`<circle cx="60" cy="60" r="57" fill="${fundo}" fill-opacity=".9"/>`:''}<defs><path id="${id}" d="M60 60m-37 0a37 37 0 1 1 74 0a37 37 0 1 1 -74 0"/></defs><circle cx="60" cy="60" r="56" fill="none" stroke="${cor}" stroke-width="3"/><circle cx="60" cy="60" r="50.5" fill="none" stroke="${cor}" stroke-width="1.2" stroke-dasharray="2 3"/><text font-size="${nome.length>14?9.5:11}" font-family="Inter,sans-serif" font-weight="700" letter-spacing="1" fill="${cor}"><textPath href="#${id}" startOffset="25%" text-anchor="middle">${esc(nome.toUpperCase())}</textPath></text><g transform="translate(43 38) scale(.34)"><circle cx="50" cy="50" r="46" fill="none" stroke="${cor}" stroke-width="5"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="${cor}" stroke-width="4" stroke-dasharray="5 6" fill="none"/><circle cx="30" cy="74" r="6" fill="${cor}"/><circle cx="43" cy="43" r="13" fill="${cor}"/><circle cx="70" cy="31" r="9" fill="${cor}"/></g>${String(d||'').split('|').map((x,i)=>`<text x="60" y="${84+i*10}" text-anchor="middle" font-size="${i?8:9}" font-weight="${i?400:700}" letter-spacing="${i?0:1}" font-family="Inter,sans-serif" fill="${cor}">${esc(x)}</text>`).join('')}</svg>`; };
+const dtPt=d=>{ const [y,m,dd]=d.split('-'); return dd+'/'+m+'/'+y; };
+const linhaSelo=(k,d)=>{ const i=infoSelo(k)||{nivel:'b'}; return NIVEIS[i.nivel].n.toUpperCase()+'|'+dtPt(d); };
+const barra=(v,n)=>`<div class="bar"><i style="width:${Math.max(v?2:0,Math.round(100*v/n))}%"></i></div>`;
 function passaporte(){
   const N=nucleos(), em=N.map(o=>({o,v:vistosNuc(o)})).filter(x=>x.v>0&&!SELOS[x.o.label]).sort((a,b)=>b.v/b.o.ms.length-a.v/a.o.ms.length);
-  const ganhos=Object.entries(SELOS).sort((a,b)=>b[1]<a[1]?-1:1), dt=d=>{ const [y,m,dd]=d.split('-'); return dd+'/'+m+'/'+y; };
+  const ordem={pl:0,o:1,p:2,b:3}, ganhos=Object.entries(SELOS).map(([k,d])=>({k,d,i:infoSelo(k)})).filter(x=>x.i).sort((a,b)=>ordem[a.i.nivel]-ordem[b.i.nivel]||(b.d<a.d?-1:1));
+  const conta=n=>ganhos.filter(x=>x.i.nivel===n).length;
   const prox=em.length?[]:N.filter(o=>o.ms.length<=12).slice(0,3);
-  let h=`<div class="pas"><h2>Passaporte De Caminho</h2><p class="note" style="margin-top:0">Viste <b>${KNOWN.size}</b> ${KNOWN.size===1?'local':'locais'} de património. Cada cidade ou vila vista de ponta a ponta (todos os locais classificados do centro histórico) dá um selo. Marca «visto» em cada paragem; com o GPS ligado, marcamos sozinhos quando lá chegas. Fica guardado só neste aparelho.</p>
-    <h3>Selos (${ganhos.length})</h3>${ganhos.length?`<div class="selos f">${ganhos.map(([t,d],i)=>`<div class="selof" style="background-image:url('${esc(fotoSelo(t))}')"><div class="st3">${seloSvg(t,dt(d),'#7a2e1f','#fff8ea')}</div><div class="bt"><label>Mudar foto<input type="file" accept="image/*" data-foto="${i}"></label><button type="button" data-sh="${i}">Partilhar</button></div></div>`).join('')}</div><p class="note">O selo vai sobre a fotografia oficial do monumento principal; troca-a por uma tua (fica só neste aparelho).</p>`:`<div class="selos"><div class="selo vazio">${seloSvg('O teu primeiro selo','','var(--acc)')}</div></div>`}`;
-  if(em.length) h+=`<h3>Em curso</h3>`+em.slice(0,30).map((x,i)=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.o.label)}</div><div class="w">${x.v} de ${x.o.ms.length} · faltam ${x.o.ms.length-x.v}</div><div class="bar"><i style="width:${Math.round(100*x.v/x.o.ms.length)}%"></i></div></div><button type="button" data-pf="${N.indexOf(x.o)}">Ver o que falta</button></div>`).join('');
-  else h+=`<h3>Para começar</h3><p class="note" style="margin-top:0">Vilas onde o pleno se faz numa tarde:</p>`+prox.map(o=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(o.label)}</div><div class="w">${o.ms.length} locais classificados</div></div><button type="button" data-pf="${N.indexOf(o)}">Passeio</button></div>`).join('');
-  h+=`<div class="btns" style="margin-top:14px"><button type="button" id="pasx">Fechar</button><button type="button" id="pasexp">Guardar cópia</button><label class="btn" style="cursor:pointer">Repor cópia<input type="file" accept=".json,application/json" id="pasimp" style="position:absolute;width:1px;height:1px;opacity:0"></label></div><p class="note">A cópia é um ficheiro com o que viste, os selos e as tuas fotografias, para guardares ou passares para outro telemóvel.</p></div>`;
+  let h=`<div class="pas"><h2>Passaporte De Caminho</h2><p class="note" style="margin-top:0">Viste <b>${KNOWN.size}</b> ${KNOWN.size===1?'local':'locais'} de património. Marca «visto» em cada paragem; com o GPS ligado, marcamos sozinhos quando lá chegas. Fica guardado só neste aparelho.</p>
+    <ul class="note niveis">${Object.entries(NIVEIS).map(([k,n])=>`<li><b>${n.e} ${n.n}</b> (${conta(k)}): ${n.txt}${k==='p'?' (monumentos nacionais e de interesse público)':k==='o'?' (todos os classificados)':k==='pl'?' (a prata em todos os concelhos)':''}.</li>`).join('')}</ul>
+    ${(()=>{ const pf=perfil(); if(!pf) return ''; const it=[];
+      if(pf.ritmo) it.push('Andas a <b>'+pf.ritmo.toLocaleString('pt-PT',{maximumFractionDigits:1})+' km/h</b>; os passeios já contam com isso.');
+      if(pf.fav.length) it.push('Gostas sobretudo de <b>'+esc(pf.fav.join(' e '))+'</b>: aparecem mais nos teus passeios.');
+      if(pf.hora!=null) it.push('Costumas passear por volta das <b>'+pf.hora+'h</b>.');
+      it.push('<b>'+pf.dias+'</b> '+(pf.dias===1?'dia':'dias')+' de passeio registados.');
+      return `<h3>O teu ritmo e os teus gostos</h3><ul class="note" style="margin:0;padding-left:18px">${it.map(x=>'<li>'+x+'</li>').join('')}</ul>`; })()}
+    <h3>Os teus selos (${ganhos.length})</h3>${ganhos.length?`<div class="selos f">${ganhos.map((x,i)=>`<div class="selof" style="background-image:url('${esc(fotoSelo(x.k))}')"><div class="st3">${seloSvg(x.i.nome,linhaSelo(x.k,x.d),NIVEIS[x.i.nivel].cor,'#fff8ea')}</div><div class="bt"><label>Mudar foto<input type="file" accept="image/*" data-foto="${i}"></label><button type="button" data-sh="${i}">Partilhar</button></div></div>`).join('')}</div><p class="note">O selo vai sobre a fotografia oficial do monumento principal; troca-a por uma tua (fica só neste aparelho).</p>`:`<div class="selos"><div class="selo vazio">${seloSvg('O teu primeiro selo','BRONZE','var(--acc)')}</div></div>`}`;
+  if(em.length) h+=`<h3>${NIVEIS.b.e} Rumo ao bronze: centros históricos e bairros</h3>`+em.slice(0,20).map(x=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.o.label)}</div><div class="w">${x.v} de ${x.o.ms.length} · faltam ${x.o.ms.length-x.v}</div>${barra(x.v,x.o.ms.length)}</div><button type="button" data-pf="${N.indexOf(x.o)}">Ver o que falta</button></div>`).join('');
+  const cem=[...concelhos().values()].map(c=>({c,vp:vistos(c.ess),vo:vistos(c.ms)})).filter(x=>x.vo>0&&!SELOS['c:'+x.c.k]).sort((a,b)=>b.vo/b.c.ms.length-a.vo/a.c.ms.length);
+  if(cem.length) h+=`<h3>${NIVEIS.p.e} ${NIVEIS.o.e} Rumo à prata e ao ouro: concelhos</h3>`+cem.slice(0,12).map(x=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.c.nome)}</div>
+      ${x.c.ess.length?`<div class="w">Prata: ${SELOS['p:'+x.c.k]?'conseguida ✓':x.vp+' de '+x.c.ess.length+' essenciais'}</div>${SELOS['p:'+x.c.k]?'':barra(x.vp,x.c.ess.length)}`:''}
+      <div class="w" style="margin-top:4px">Ouro: ${x.vo} de ${x.c.ms.length} classificados</div>${barra(x.vo,x.c.ms.length)}</div></div>`).join('');
+  const dem=[...distritos().values()].map(d=>({d,v:vistos(d.ess)})).filter(x=>x.v>0&&!SELOS['d:'+x.d.k]).sort((a,b)=>b.v/b.d.ess.length-a.v/a.d.ess.length);
+  if(dem.length) h+=`<h3>${NIVEIS.pl.e} Rumo à platina: distritos e regiões</h3>`+dem.slice(0,6).map(x=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.d.nome)}</div><div class="w">${x.v} de ${x.d.ess.length} essenciais em ${x.d.concs.length} concelhos · prata em ${x.d.concs.filter(c=>SELOS['p:'+c.k]).length}</div>${barra(x.v,x.d.ess.length)}</div></div>`).join('');
+  if(!em.length) h+=`<h3>Para começar</h3><p class="note" style="margin-top:0">Vilas onde o bronze se faz numa tarde:</p>`+prox.map(o=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(o.label)}</div><div class="w">${o.ms.length} locais classificados</div></div><button type="button" data-pf="${N.indexOf(o)}">Passeio</button></div>`).join('');
+  h+=`<div class="btns" style="margin-top:14px"><button type="button" id="pasx">Fechar</button><button type="button" id="pasexp">Guardar cópia</button><button type="button" id="pasdel">Esquecer tudo</button><label class="btn" style="cursor:pointer">Repor cópia<input type="file" accept=".json,application/json" id="pasimp" style="position:absolute;width:1px;height:1px;opacity:0"></label></div><p class="note">A cópia é um ficheiro com o que viste, os selos e as tuas fotografias, para guardares ou passares para outro telemóvel.</p></div>`;
   $('pout').innerHTML=h; $('psug').hidden=true;
   $('pasx').onclick=()=>{ $('psug').hidden=false; if(plan.stops.length) renderPlan(); else { $('pout').innerHTML=''; sugPasseios(); } };
-  $('pout').querySelectorAll('[data-foto]').forEach(inp=>inp.onchange=async()=>{ const f=inp.files&&inp.files[0]; if(!f) return; try{ FOTOS[ganhos[+inp.dataset.foto][0]]=await reduzir(f); localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){ toast('Não consegui guardar a fotografia (pouco espaço no aparelho?).'); } passaporte(); });
-  $('pasexp').onclick=()=>{ const b=new Blob([JSON.stringify({decaminho:'passaporte',v:1,vistos:[...KNOWN],selos:SELOS,fotos:FOTOS})],{type:'application/json'}); const l=document.createElement('a'); l.href=URL.createObjectURL(b); l.download='passaporte-decaminho-'+new Date().toISOString().slice(0,10)+'.json'; document.body.appendChild(l); l.click(); setTimeout(()=>{URL.revokeObjectURL(l.href);l.remove();},1000); };
+  $('pout').querySelectorAll('[data-foto]').forEach(inp=>inp.onchange=async()=>{ const f=inp.files&&inp.files[0]; if(!f) return; try{ FOTOS[ganhos[+inp.dataset.foto].k]=await reduzir(f); localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){ toast('Não consegui guardar a fotografia (pouco espaço no aparelho?).'); } passaporte(); });
+  $('pasdel').onclick=()=>{ if(!confirm('Apagar deste aparelho tudo o que viste, os selos, as fotografias e o teu ritmo?')) return; KNOWN.clear(); HIST={}; RITMO={km:0,h:0}; SELOS={}; FOTOS={}; GOSTO=null; ['dc_known','dc_hist','dc_ritmo','dc_selos','dc_fotos'].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); opRitmo(); resumoPas(); passaporte(); };
+  $('pasexp').onclick=()=>{ const b=new Blob([JSON.stringify({decaminho:'passaporte',v:2,vistos:[...KNOWN],hist:HIST,ritmo:RITMO,selos:SELOS,fotos:FOTOS})],{type:'application/json'}); const l=document.createElement('a'); l.href=URL.createObjectURL(b); l.download='passaporte-decaminho-'+new Date().toISOString().slice(0,10)+'.json'; document.body.appendChild(l); l.click(); setTimeout(()=>{URL.revokeObjectURL(l.href);l.remove();},1000); };
   $('pasimp').onchange=async()=>{ const f=$('pasimp').files[0]; if(!f) return; try{ const j=JSON.parse(await f.text()); if(j.decaminho!=='passaporte') throw 0;
-      (j.vistos||[]).forEach(k=>KNOWN.add(String(k))); Object.assign(SELOS,j.selos||{}); Object.assign(FOTOS,j.fotos||{}); saveKnown(); localStorage.setItem('dc_selos',JSON.stringify(SELOS)); try{ localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){} verSelos(); toast('Cópia reposta: '+KNOWN.size+' locais vistos.'); passaporte(); }catch(e){ toast('Este ficheiro não é uma cópia do passaporte De Caminho.'); } };
-  $('pout').querySelectorAll('[data-sh]').forEach(b=>b.onclick=()=>{ const [t,d]=ganhos[+b.dataset.sh]; partilharSelo(t,dt(d)); });
+      (j.vistos||[]).forEach(k=>KNOWN.add(String(k))); Object.assign(HIST,j.hist||{}); if(j.ritmo&&j.ritmo.km>RITMO.km) RITMO=j.ritmo; Object.assign(SELOS,j.selos||{}); Object.assign(FOTOS,j.fotos||{}); saveKnown(); opRitmo(); localStorage.setItem('dc_selos',JSON.stringify(SELOS)); try{ localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){} verSelos(); toast('Cópia reposta: '+KNOWN.size+' locais vistos.'); passaporte(); }catch(e){ toast('Este ficheiro não é uma cópia do passaporte De Caminho.'); } };
+  $('pout').querySelectorAll('[data-sh]').forEach(b=>b.onclick=()=>{ const x=ganhos[+b.dataset.sh]; partilharSelo(x.k,x.d); });
   $('pout').querySelectorAll('[data-pf]').forEach(b=>b.onclick=()=>{ const o=N[+b.dataset.pf]; $('pnorep').checked=true; $('pfoc').value='all'; $('psug').hidden=false; if($('pshape').value==='ab'){ $('pshape').value='loop'; modeUI(); } $('q').value=o.label; goTo({lat:o.lat,lon:o.lon},o.label); });
   document.querySelector('main').scrollTo({top:0}); }
 $('ppas').onclick=passaporte;
 // fotografias dos selos: a da pessoa (reduzida e guardada só no aparelho) ou a oficial do monumento principal (Wikimedia Commons)
 let FOTOS={}; try{ FOTOS=JSON.parse(localStorage.getItem('dc_fotos')||'{}')||{}; }catch(e){}
-function fotoSelo(t){ if(FOTOS[t]) return FOTOS[t]; const o=nucleos().find(x=>x.label===t); const m=o&&o.top.find(m=>m.img); return m?thumb(m.img,800):''; }
+function fotoSelo(k){ if(FOTOS[k]) return FOTOS[k]; const i=infoSelo(k); const m=i&&i.ms.filter(m=>m.img).sort((a,b)=>scoreOf(b)-scoreOf(a))[0]; return m?thumb(m.img,800):''; }
 function carregar(src){ return new Promise((ok,ko)=>{ const i=new Image(); if(!/^data:|^blob:/.test(src)) i.crossOrigin='anonymous'; i.onload=()=>ok(i); i.onerror=ko; i.src=src; }); }
 async function reduzir(f){ const u=URL.createObjectURL(f); try{ const i=await carregar(u), k=Math.min(1,900/Math.max(i.width,i.height)), c=document.createElement('canvas'); c.width=Math.round(i.width*k); c.height=Math.round(i.height*k); c.getContext('2d').drawImage(i,0,0,c.width,c.height); return c.toDataURL('image/jpeg',.8); } finally{ URL.revokeObjectURL(u); } }
-async function partilharSelo(t,d){
+async function partilharSelo(k,d0){ const inf=infoSelo(k)||{nivel:'b',nome:k}, t=inf.nome, d=linhaSelo(k,d0), cor=NIVEIS[inf.nivel].cor;
   const W=1080,H=1350,c=document.createElement('canvas'); c.width=W; c.height=H; const g=c.getContext('2d');
   g.fillStyle='#efe6d6'; g.fillRect(0,0,W,H);
-  try{ const f=fotoSelo(t); if(f){ const i=await carregar(f), k=Math.max(W/i.width,H/i.height); g.drawImage(i,(W-i.width*k)/2,(H-i.height*k)/2,i.width*k,i.height*k); } }catch(e){}
-  try{ const i=await carregar('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(seloSvg(t,d,'#7a2e1f','#fff8ea'))); g.save(); g.translate(W-330,H-420); g.rotate(-.21); g.drawImage(i,-260,-260,520,520); g.restore(); }catch(e){}
+  try{ const f=fotoSelo(k); if(f){ const i=await carregar(f), k=Math.max(W/i.width,H/i.height); g.drawImage(i,(W-i.width*k)/2,(H-i.height*k)/2,i.width*k,i.height*k); } }catch(e){}
+  try{ const i=await carregar('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(seloSvg(t,d,cor,'#fff8ea'))); g.save(); g.translate(W-330,H-420); g.rotate(-.21); g.drawImage(i,-260,-260,520,520); g.restore(); }catch(e){}
   const gr=g.createLinearGradient(0,H-150,0,H); gr.addColorStop(0,'rgba(0,0,0,0)'); gr.addColorStop(1,'rgba(0,0,0,.6)'); g.fillStyle=gr; g.fillRect(0,H-150,W,150);
-  g.fillStyle='#fff'; g.font='600 40px Inter,sans-serif'; g.fillText('Passaporte De Caminho · '+t,48,H-56); g.font='30px Inter,sans-serif'; g.fillText('decaminho.pt',48,H-16);
+  g.fillStyle='#fff'; g.font='600 40px Inter,sans-serif'; g.fillText('Passaporte De Caminho · '+NIVEIS[inf.nivel].n+' · '+t,48,H-56); g.font='30px Inter,sans-serif'; g.fillText('decaminho.pt',48,H-16);
   let blob=null; try{ blob=await new Promise(ok=>c.toBlob(ok,'image/jpeg',.88)); }catch(e){}
   if(!blob){ toast('Não consegui fazer a imagem do selo.'); return; }
   const file=new File([blob],'selo-'+norm(t).replace(/[^a-z0-9]+/g,'-')+'.jpg',{type:'image/jpeg'});
-  try{ if(navigator.canShare&&navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'Selo De Caminho',text:'Fiz o pleno em '+t+' com o De Caminho.'}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
+  try{ if(navigator.canShare&&navigator.canShare({files:[file]})){ await navigator.share({files:[file],title:'Selo De Caminho',text:'Selo de '+NIVEIS[inf.nivel].n.toLowerCase()+' em '+t+' ('+NIVEIS[inf.nivel].txt+') com o De Caminho.'}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=file.name; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },1000); }
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-vis]'); if(!b) return; const m=M[+b.dataset.vis]; if(!m) return; toggleKnown(key(m)); const on=KNOWN.has(key(m)); b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); b.textContent=on?'✓ Visto':'Marcar como visto'; });
 (window.requestIdleCallback||setTimeout)(()=>resumoPas());
@@ -1349,7 +1427,7 @@ function renderDeriva(){
   if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
 }
 async function arriveDeriva(){
-  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); KNOWN.add(key(t.m)); saveKnown(); verSelos(); D.count++; D.target=null;
+  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); D.count++; D.target=null;
   if(watch==null) setPos(t.m.lat,t.m.lon,null);
   let msg='Chegaste a '+short(t.m.nome).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
   speak(msg); renderDeriva(); drawDeriva();
