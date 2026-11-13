@@ -415,7 +415,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
 </section>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe)=/.test(location.hash)&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver)=/.test(location.hash)&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
   <div class="brand">
@@ -954,6 +954,13 @@ $('sf').onsubmit=e=>{
   if(!P){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta outra localidade.</p>'; $('hero').innerHTML=''; return; }
   goTo(P,$('q').value.trim());
 };
+// ligação para um local (#ver=lat,lon), usada pelas páginas de cada monumento (locais/…)
+function verDoEndereco(){
+  const h=location.hash.match(/^#ver=(-?[\d.]+),(-?[\d.]+)/); if(!h) return false; const la=+h[1], lo=+h[2];
+  let best=null, bd=1e9; for(const m of M){ const d=Math.abs(m.lat-la)+Math.abs(m.lon-lo); if(d<bd){ bd=d; best=m; } }
+  if(!best||bd>0.002) return false;
+  goTo({lat:best.lat,lon:best.lon,focus:true},short(best.nome)); showHero({m:best,d:0,b:0}); return true;
+}
 function goTo(P,label){
   if(watch!=null) $('go').click();
   simulate(P.lat,P.lon,label,P.focus); if(map) map.setView([P.lat,P.lon],P.focus?15:plan.on?14:12);
@@ -1667,6 +1674,7 @@ function idaDoEndereco(){
   // ligação de uma ida (por exemplo, lida com o código QR no telemóvel)
   if(/^#ida=/.test(location.hash)){ fechar(); if(!idaDoEndereco()) toast('Não consegui abrir esta ida. Escreve de onde partes e para onde vais.'); }
   if(/^#pe=/.test(location.hash)){ fechar(); if(!passeioDoEndereco()) toast('Não consegui abrir este passeio. Escreve a cidade ou vila onde queres passear.'); }
+  if(/^#ver=/.test(location.hash)){ fechar(); if(!verDoEndereco()) toast('Não encontrei este local no mapa.'); }
 })();
 if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
