@@ -521,7 +521,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script src="locais.js?v=f948b673ee"></script>
 <script src="notas.js?v=89a7d0ebe2"></script>
 <script src="lendas.js?v=bd61d1c2a3"></script>
-<script src="porque.js?v=87e2458acb"></script>
+<script src="porque.js?v=16d8f68a2f"></script>
 <script src="extras.js?v=12a3bdd13c"></script>
 <script src="desvio.js"></script>
 <script>
@@ -616,6 +616,8 @@ function popName(m){ if(!m.wp) return ''; let t; try{ t=decodeURIComponent(m.wp)
   const a=norm(t), b=norm(m.nome); if(!a||a===b||b.includes(a)) return '';
   const sp=x=>norm(x).split(/[^a-z0-9]+/).filter(w=>w.length>2), W=new Set(sp(m.nome+' '+m.alt)), tw=sp(t);
   return tw.length&&tw.every(w=>W.has(w))?t:''; }
+// nome que se mostra (14 nov 2026): o conhecido primeiro (o nosso, do porque.js, ou o título da Wikipédia), o oficial por baixo
+function nomeVis(m){ if(m._nv===undefined) m._nv=(typeof PORQUE!=='undefined'&&m.qid&&PORQUE.n&&PORQUE.n[m.qid])||popName(m)||short(m.nome); return m._nv; }
 const minTxt=n=>n<60?n+' min':Math.floor(n/60)+'h'+(n%60?String(n%60).padStart(2,'0'):'');
 // «Estava aberto?»: um email já escrito com o local, o dia e a hora (sem conta, sem servidor)
 const mailHor=(m,ab)=>{ const d=new Date(), dia=['domingo','segunda','terça','quarta','quinta','sexta','sábado'][d.getDay()], hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
@@ -726,7 +728,7 @@ function drawAll(){
     } else {
       const m=M[f.properties.i], c=CATS[catOf(m)];
       L.circleMarker([lat,lon],{radius:c[2]+1,color:'#fff',weight:1,fillColor:c[1],fillOpacity:.92})
-        .bindTooltip(esc(short(m.nome)),{direction:'top',offset:[0,-4]}).on('click',()=>pickOnMap(m)).addTo(allLayer);
+        .bindTooltip(esc(nomeVis(m)),{direction:'top',offset:[0,-4]}).on('click',()=>pickOnMap(m)).addTo(allLayer);
     }
   }
   if(layer) layer.eachLayer(l=>l.bringToFront&&l.bringToFront());
@@ -734,7 +736,7 @@ function drawAll(){
 function pickOnMap(m){
   // em viagem, mostra o local sem mexer na posição; a explorar, vai até lá
   if(watch!=null && pos){ showHero({m,d:dist(pos.lat,pos.lon,m.lat,m.lon),b:bearing(pos.lat,pos.lon,m.lat,m.lon)}); }
-  else goTo({lat:m.lat,lon:m.lon,focus:m},short(m.nome));
+  else goTo({lat:m.lat,lon:m.lon,focus:m},nomeVis(m));
   window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0);
 }
 function simulate(lat,lon,label,f){ focus=f||null; startLabel=label||'ponto escolhido no mapa';  heading=null; prev=null; announced.clear(); setPos(lat,lon,null); $('st').textContent='Posição simulada'; }
@@ -799,8 +801,8 @@ function update(){
   // custo de cada local: desvio pela estrada (ou em linha reta, enquanto não chega) ou distância pela estrada
   const cost=x=>roadDest?(x.road?x.road.km:x.ds*1.3):(x.road?x.road.km:x.d);
   // em viagem (GPS) sem destino: o mais perto primeiro. Com destino ou a explorar: o mais interessante, pesando o desvio
-  if(watch!=null && !roadDest) near.sort((a,b)=>cost(a)-cost(b));
-  else { for(const x of near) x.r=scoreOf(x.m)/(1+cost(x)*(roadDest?(+$('rad').value>15?.25:.6):1.5)); near.sort((a,b)=>b.r-a.r); }
+  // desde 14 nov 2026 também com GPS: um sítio sem proteção legal a 30 m já não passa à frente de um monumento nacional a 500 m
+  { for(const x of near) x.r=scoreOf(x.m)/(1+cost(x)*(roadDest?(+$('rad').value>15?.25:.6):1.5)); near.sort((a,b)=>b.r-a.r); }
   if(focus){ const i=near.findIndex(x=>x.m===focus); if(i>0) near.unshift(near.splice(i,1)[0]); }
   const top=near.slice(0,40);
   roadAsk(top);
@@ -832,7 +834,7 @@ function render(list){
   showHero(t);
   $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i+1}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
-      <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
+      <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">${roadDest?'desvio de ':'a '}</span>${distTxt(x).d}${distTxt(x).u?`<small>${distTxt(x).u}</small>`:''}</div></div>`).join('');
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
@@ -876,7 +878,7 @@ function notaCard(m){
 function short(s){s=String(s||'');if(s.length<=70)return s;const c=s.search(/,| incluindo| compreendendo| constituído/);return (c>15&&c<70?s.slice(0,c):s.slice(0,67).replace(/\s+\S*$/,'')+'…');}
 function cap(s){return s?s[0].toUpperCase()+s.slice(1):'Património'}
 function card(x){
-  const m=x.m, dir=DIRS[Math.round(x.b/45)%8], s=short(m.nome);
+  const m=x.m, dir=DIRS[Math.round(x.b/45)%8], s=nomeVis(m);
   return `<div class="hero">
     ${fotoHero(m)}
     <div class="bd">
@@ -884,7 +886,7 @@ function card(x){
     <div class="say">${aqui(x.d)?`Aqui mesmo tens <b>${esc(s)}</b>.`:`De caminho, ${distTxt(x).say}, tens <b>${esc(s)}</b>.`}</div>
     ${s!==m.nome?`<div class="full">${esc(m.nome)}</div>`:''}
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
-    ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
+    ${popName(m)&&popName(m)!==s?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a 10/11/2026; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${porqueCard(m)}
@@ -911,7 +913,7 @@ function contaSe(r){ return /^(conta-se|diz-se|reza a lenda|segundo a lenda)/i.t
 function frases(t,n){ return String(t||'').split(/(?<=[.!?])\s+/).slice(0,n).join(' '); }
 // o que se diz em voz alta quando já se está no sítio: o porquê (ou a Wikipédia), a lenda e o «Sabias que…»
 async function historia(m,longa){
-  const nm=popName(m)||short(m.nome).replace('…',''), p=porqueDe(m), out=[];
+  const nm=nomeVis(m).replace('…',''), p=porqueDe(m), out=[];
   out.push(p||frases(await wpTexto(m),longa?3:2));
   if(longa){
     const l=lendasDe(m).proprias[0]; if(l) out.push(contaSe(l.r));
@@ -987,12 +989,13 @@ function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); ligarDN(x.m); im
 let toastT;
 function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block'; clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
 function alertUser(x){
-  const nm=short(x.m.nome).replace('…','');
+  const nm=nomeVis(x.m).replace('…','');
   const lp=lendasDe(x.m).proprias[0];
   const pq=frases(porqueDe(x.m),1);
   const msg=(aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.')+(pq?' '+pq:'')+(lp?' Tem uma lenda: '+lp.t+'.':'');
   // o cartão já mostra o mesmo: o aviso por cima só faz sentido em viagem, com o GPS ligado
-  if(watch!=null){ $('toast').textContent=msg; $('toast').style.display='block';
+  const hr=$('hero').getBoundingClientRect(), vis=!$('hero').hidden&&hr.top<innerHeight-80&&hr.bottom>80;
+  if(watch!=null&&!vis){ $('toast').textContent=msg; $('toast').style.display='block';
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
   if(navigator.vibrate) navigator.vibrate([150,80,150]);
   if($('voz').checked && 'speechSynthesis' in window && watch!=null){
@@ -1114,7 +1117,7 @@ function suggest(q){
   const pl=places().filter(p=>ok(p.key)).map(p=>({r:fit(p.key)+(p.kind==='concelho'?14:6)+Math.min(Math.log2(p.n),4),label:p.label,sub:p.kind==='concelho'?'concelho · '+p.n+' locais':'freguesia · '+p.sub,go:()=>densest(p.hits)}))
     .sort((a,b)=>b.r-a.r).slice(0,3);
   let mo=[]; if(q.trim().length>=3){ const X=prepIX(); for(let i=0;i<M.length;i++) if(ok(X[i].n)) mo.push({m:M[i],r:fit(X[i].n)+scoreOf(M[i])});
-    mo=mo.sort((a,b)=>b.r-a.r).slice(0,6).map(({m,r})=>({r,label:short(m.nome),sub:(/^patrim[oó]nio( cultural)?$/i.test(m.tipo||'')?'':cap(m.tipo)+' · ')+m.local.split(', ').pop(),go:()=>({lat:m.lat,lon:m.lon,focus:m})})); }
+    mo=mo.sort((a,b)=>b.r-a.r).slice(0,6).map(({m,r})=>({r,label:nomeVis(m),sub:(/^patrim[oó]nio( cultural)?$/i.test(m.tipo||'')?'':cap(m.tipo)+' · ')+m.local.split(', ').pop(),go:()=>({lat:m.lat,lon:m.lon,focus:m})})); }
   return pl.concat(mo).sort((a,b)=>b.r-a.r).slice(0,6);
 }
 function attachSuggest(inp,onPick){
@@ -1320,7 +1323,7 @@ function renderPlan(){
   <div class="tl"><div class="st2"><div class="dot">●</div><div class="h">${hm(S.find(s=>!s.done)?.arr-(S.find(s=>!s.done)?.walk||0)||plan.startMin)}</div><div class="n">Partida — ${esc(startLabel||'ponto escolhido')}</div></div>`;
   S.forEach((s,i)=>{ const m=s.m;
     h+=`<div class="st2 ${s.done?'done':''}" data-k="${i}"><div class="dot">${i+1}</div><div class="h">${s.arr!=null?hm(s.arr):''}${s.v?` · ${s.v} min`:''}</div>
-      <button type="button" class="n lnk" title="Ver no mapa">${esc(short(m.nome))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ visto':'marcar como visto'}</button></div></div>`;
+      <button type="button" class="n lnk" title="Ver no mapa">${esc(nomeVis(m))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ visto':'marcar como visto'}</button></div></div>`;
     if(plan.pause&&plan.pause.after===i&&!s.done) h+=`<div class="st2 pause"><div class="dot">☕</div><div class="h">${hm(plan.pause.from)} – ${hm(plan.pause.to)}</div><div class="n">${plan.pause.sitio?`Pausa: ${esc(plan.pause.sitio.nome)}`:'Pausa para refrescar'}</div>
       <div class="w">${plan.pause.sitio?esc(XNOME[plan.pause.sitio.t])+' · '+(plan.pause.sitio.t==='doce_conventual'?'prova um doce conventual':plan.pause.sitio.t==='miradouro'?'descansa com vista':'descansa à sombra')+' · ':''}<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/${plan.pause.sitio?encodeURIComponent(plan.pause.sitio.nome):'pastelaria'}/@${plan.pause.lat},${plan.pause.lon},17z">${plan.pause.sitio?'Ver no Google Maps':'Ver pastelarias e cafés aqui perto'}</a></div></div>`;
   });
@@ -1355,7 +1358,7 @@ function startRun(){
   plan.run=true; const shift=nowMin()-plan.startMin;
   if(Math.abs(shift)>15){ plan.startMin=nowMin(); plan.endMin+=shift; schedule(); }
   if(watch==null) $('go').click();
-  renderPlan(); speak('Vamos a isso. Primeira paragem: '+short(plan.stops[0].m.nome).replace('…','')+'.');
+  renderPlan(); speak('Vamos a isso. Primeira paragem: '+nomeVis(plan.stops[0].m).replace('…','')+'.');
 }
 async function planTick(){
   if(plan.deriva) return derivaTick();
@@ -1365,12 +1368,12 @@ async function planTick(){
   const d=dist(pos.lat,pos.lon,next.lat,next.lon);
   if(d<0.04){ next.done=true; viu(next.m); conta('paragem'); const i=plan.stops.indexOf(next);
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
-    let msg='Chegaste a '+short(next.m.nome).replace('…','')+'.';
+    let msg='Chegaste a '+nomeVis(next.m).replace('…','')+'.';
     { const h=await historia(next.m,false); if(h) msg+=' '+h; const l=lendasDe(next.m).proprias[0]; if(l) msg+=' '+contaSe(l.r); }
     if(plan.pause&&plan.pause.after===i) msg+=' A seguir, é hora da pausa.';
     speak(msg); renderPlan(); drawPlan(false); return; }
   const w=walkMin(pos,next), late=Math.round(nowMin()+w-next.arr);
-  el.className='prun'; el.innerHTML=`Próxima: <b>${esc(short(next.m.nome))}</b><br>a ${km(d)} · cerca de ${Math.max(1,Math.round(w))} min a pé<br><span class="late">${late>3?`Estás ${late} min atrasado — se quiseres, refaz o percurso.`:late<-3?`Vais ${-late} min adiantado.`:'Estás dentro do horário.'}</span>`;
+  el.className='prun'; el.innerHTML=`Próxima: <b>${esc(nomeVis(next.m))}</b><br>a ${km(d)} · cerca de ${Math.max(1,Math.round(w))} min a pé<br><span class="late">${late>3?`Estás ${late} min atrasado — se quiseres, refaz o percurso.`:late<-3?`Vais ${-late} min adiantado.`:'Estás dentro do horário.'}</span>`;
 }
 document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.tabs button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});
@@ -1577,17 +1580,17 @@ function derivaOptions(){
 }
 function renderDeriva(){
   const D=plan.deriva; if(!D||!pos) return; const now=nowMin(), left=Math.round(D.endMin-now), back=walkMin(pos,D.start);
-  let h=`<div id="prun" class="prun">${D.target?`A caminho de <b>${esc(short(D.target.m.nome))}</b><br>a ${km(dist(pos.lat,pos.lon,D.target.m.lat,D.target.m.lon))} · para ${D.target.dir}<br><span class="late">${esc(HINT[typeOf(D.target.m)])}</span>`:`<b>Para onde agora?</b><br><span class="late">Faltam ${Math.max(0,left)} min · o ponto de partida fica a ${Math.round(back)} min a pé.</span>`}</div>`;
+  let h=`<div id="prun" class="prun">${D.target?`A caminho de <b>${esc(nomeVis(D.target.m))}</b><br>a ${km(dist(pos.lat,pos.lon,D.target.m.lat,D.target.m.lon))} · para ${D.target.dir}<br><span class="late">${esc(HINT[typeOf(D.target.m)])}</span>`:`<b>Para onde agora?</b><br><span class="late">Faltam ${Math.max(0,left)} min · o ponto de partida fica a ${Math.round(back)} min a pé.</span>`}</div>`;
   if(left<=back+5) h+=`<p class="note"><b>Está na hora de voltar.</b> O ponto de partida fica a cerca de ${Math.round(back)} min a pé.</p>`;
   h+=collection(pos);
   if(D.target) h+=`<div class="btns"><button class="pri" type="button" id="dcheg">Cheguei</button><button type="button" id="dmud">Mudar de ideias</button><button type="button" id="dfim">Terminar deriva</button></div>`;
   else { const opts=derivaOptions(); D.opts=opts;
     if(!opts.length) h+='<p class="empty">Não encontro património por perto. Experimenta andar um pouco noutra direção.</p>';
-    h+=opts.map((o,i)=>`<button type="button" class="dir" data-o="${i}"><div class="k">Para ${o.dir} · ${km(o.d)}</div><div class="n">${esc(short(o.m.nome))}</div><div class="w">${esc(cap(o.m.tipo))} · ${esc(classifTxt(o.m))}</div></button>`).join('');
+    h+=opts.map((o,i)=>`<button type="button" class="dir" data-o="${i}"><div class="k">Para ${o.dir} · ${km(o.d)}</div><div class="n">${esc(nomeVis(o.m))}</div><div class="w">${esc(cap(o.m.tipo))} · ${esc(classifTxt(o.m))}</div></button>`).join('');
     h+=`<div class="btns"><button type="button" id="dfim">Terminar deriva</button></div>`; }
   h+=`<p class="note">Já viste ${D.count} ${D.count===1?'local':'locais'} nesta deriva.</p>`;
   $('pout').innerHTML=h;
-  $('pout').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{ D.target=D.opts[+b.dataset.o]; speak('Segue para '+D.target.dir+'. '+short(D.target.m.nome).replace('…','')+', a '+km(D.target.d)+'.'); renderDeriva(); drawDeriva(); });
+  $('pout').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{ D.target=D.opts[+b.dataset.o]; speak('Segue para '+D.target.dir+'. '+nomeVis(D.target.m).replace('…','')+', a '+km(D.target.d)+'.'); renderDeriva(); drawDeriva(); });
   if($('dcheg')) $('dcheg').onclick=()=>arriveDeriva();
   if($('dmud')) $('dmud').onclick=()=>{ D.target=null; renderDeriva(); drawDeriva(); };
   if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
@@ -1595,7 +1598,7 @@ function renderDeriva(){
 async function arriveDeriva(){
   const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); conta('paragem'); D.count++; D.target=null;
   if(watch==null) setPos(t.m.lat,t.m.lon,null);
-  let msg='Chegaste a '+short(t.m.nome).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
+  let msg='Chegaste a '+nomeVis(t.m).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
   speak(msg); renderDeriva(); drawDeriva();
 }
 function derivaTick(){
@@ -1713,7 +1716,7 @@ function renderIda(){
     <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div></div>
     <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
-      <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
+      <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real);
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
@@ -1729,7 +1732,7 @@ function drawIda(){
   const ll=ida.R.line.map(p=>[p.lat,p.lon]);
   L.polyline(ll,{color:'#fff',weight:8,opacity:.9}).addTo(ida.layer); L.polyline(ll,{color:'#7a2e1f',weight:4,dashArray:ida.R.real?null:'6 8'}).addTo(ida.layer);
   [[ida.A,ida.la],[ida.B,ida.lb]].forEach(([p,t])=>L.circleMarker([p.lat,p.lon],{radius:7,color:'#fff',weight:3,fillColor:'#23201b',fillOpacity:1}).bindTooltip(esc(t)).addTo(ida.layer));
-  ida.stops.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:8,color:'#fff',weight:2,fillColor:CATS[catOf(x.m)][1],fillOpacity:1}).bindTooltip(esc(short(x.m.nome))).on('click',()=>document.querySelector('#list .item[data-i="'+i+'"]')?.click()).addTo(ida.layer));
+  ida.stops.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:8,color:'#fff',weight:2,fillColor:CATS[catOf(x.m)][1],fillOpacity:1}).bindTooltip(esc(nomeVis(x.m))).on('click',()=>document.querySelector('#list .item[data-i="'+i+'"]')?.click()).addTo(ida.layer));
   map.fitBounds(L.latLngBounds(ll),{padding:[30,30]});
 }
 function limparIda(){ if(ida&&ida.layer&&map) map.removeLayer(ida.layer); if(map&&allLayer&&!plan.on&&!map.hasLayer(allLayer)){ allLayer.addTo(map); drawAll(); } }
@@ -1793,7 +1796,7 @@ function idaDoEndereco(){
   // exemplos verdadeiros, calculados uma vez
   let feito=false;
   const est=m=>{ const e=estadoHorario(m); return e?`<span class="${e.aberto?'ab':'fe'}">${e.aberto?'aberto agora':esc(e.txt.replace(/ ·.*/,'').toLowerCase())}</span>`:esc(acesso(m)==='livre'?'ao ar livre':'vê-se por fora'); };
-  const linha=(m,dir,sub)=>`<div class="exs"><i style="background:${CATS[catOf(m)][1]}"></i><div><b>${esc(short(m.nome))}</b><small>${esc(classifTxt(m))}</small></div><div class="r"><strong>${dir}</strong>${sub}</div></div>`;
+  const linha=(m,dir,sub)=>`<div class="exs"><i style="background:${CATS[catOf(m)][1]}"></i><div><b>${esc(nomeVis(m))}</b><small>${esc(classifTxt(m))}</small></div><div class="r"><strong>${dir}</strong>${sub}</div></div>`;
   function exemplos(){
     if(feito||E.hidden) return; feito=true;
     if(pc()){
