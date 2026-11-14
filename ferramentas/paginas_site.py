@@ -153,7 +153,8 @@ def caminhos(M, PORQUE):
         esc = sorted({id(m): (t, m) for t, m in esc}.values(), key=lambda x: x[0])[:20]
         if len(esc) < 3: continue
         u = f'caminhos/{slug(a)}-{slug(b)}/'
-        onde = lambda d, c: f'logo à saída de {e(c)}' if d < 4 else f'a cerca de {round(d)} km de {e(c)}'
+        de = lambda c: ('do ' if c == 'Porto' else 'de ') + e(c)
+        onde = lambda d, c: f'logo à saída {de(c)}' if d < 4 else f'a cerca de {round(d)} km {de(c)}'
         nome = lambda m: nomes.get(m['qid']) or curto(m['nome'])
         desc = f'O que ver entre {a} e {b}: {len(esc)} sítios classificados perto do caminho, de {nome(esc[0][1])} a {nome(esc[-1][1])}, com o desvio pela estrada no mapa.'
         corpo = [f'<h2>O que ver entre {e(a)} e {e(b)}</h2>',
