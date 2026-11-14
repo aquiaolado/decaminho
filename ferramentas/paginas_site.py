@@ -102,10 +102,10 @@ def main():
     except (OSError, ValueError): LENDAS = {'l': [], 'q': {}}
     M = []
     for r in R:
-        r = list(r) + [''] * (19 - len(r))
+        r = list(r) + [''] * (20 - len(r))
         M.append({'nome': r[0], 'lat': r[1], 'lon': r[2], 'tipo': r[3], 'conc': r[4], 'classif': r[5], 'img': r[6],
                   'wp': r[7], 'qid': r[8], 'code': r[9], 'freg': r[11], 'alt': r[12], 'hor': r[14],
-                  'forn': r[17], 'lic': r[18]})
+                  'forn': r[17], 'lic': r[18], 'noite': r[19]})
     for d in ('terras', 'locais'):
         shutil.rmtree(raiz / d, ignore_errors=True)
     por_conc = defaultdict(list)
@@ -133,7 +133,11 @@ def main():
         corpo = [f'<h2>{e(nome)}</h2>', f'<p class="lead">{e(m["classif"])} · {e(m["tipo"].capitalize()) if m["tipo"] else "Património"} · {e(lugar)}</p>']
         if nome != m['nome']: corpo.append(f'<p class="note">{e(m["nome"])}</p>')
         if m['alt']: corpo.append(f'<p>Também conhecido como {e(m["alt"])}.</p>')
-        if m['img']: corpo.append(f'<p><img src="{thumb(m["img"])}" alt="Fotografia: {e(nome)}" loading="lazy" style="width:100%;height:auto;border-radius:12px"></p>')
+        dia = m['img'] if m['img'] != m['noite'] else ''
+        if dia: corpo.append(f'<p><img src="{thumb(dia)}" alt="Fotografia: {e(nome)}" loading="lazy" style="width:100%;height:auto;border-radius:12px"></p>')
+        if m['noite']:  # fotografia de noite (13 nov 2026), com ligação para o autor e a licença no Commons
+            corpo.append(f'<figure style="margin:0 0 1em"><img src="{thumb(m["noite"])}" alt="Fotografia de noite: {e(nome)}" loading="lazy" style="width:100%;height:auto;border-radius:12px">'
+                         f'<figcaption class="note">De noite. <a href="https://commons.wikimedia.org/wiki/File:{e(m["noite"].replace(" ", "_"))}" target="_blank" rel="noopener">Autor e licença no Wikimedia Commons</a></figcaption></figure>')
         if m['hor'] and m['hor'] != 'off': corpo.append(f'<p><b>Horário</b> (OpenStreetMap ou fonte oficial; confirma antes de ir): {e(m["hor"])}</p>')
         for l in lendas[:2]:
             corpo.append(f'<div class="card"><p><b>Conta-se que…</b> {e(l["t"])}</p><p>{e(l["r"])}</p><p class="note">Fonte: {e(l["f"])}</p></div>')

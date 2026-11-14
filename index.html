@@ -74,6 +74,11 @@ main{flex:1;overflow:auto;padding:14px 16px calc(16px + env(safe-area-inset-bott
 .ctl input[type=checkbox]{accent-color:var(--acc)}
 .hero{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:16px;overflow:hidden;box-shadow:var(--sh)}
 .hero .ph{width:100%;height:190px;object-fit:cover;display:block;background:var(--soft)}
+.hero .phw{position:relative}
+.hero .dn{position:absolute;right:10px;bottom:10px;display:flex;border-radius:999px;overflow:hidden;background:rgba(20,16,12,.62);backdrop-filter:blur(4px)}
+.hero .dn button,.hero .dn span{appearance:none;border:0;background:transparent;color:#fff8ea;font:600 12px/1 Inter,sans-serif;padding:7px 11px;min-height:30px;cursor:pointer}
+.hero .dn span{cursor:default}
+.hero .dn button[aria-pressed="true"]{background:#fff8ea;color:#2a2018}
 .hero .bd{padding:14px 16px 16px;border-top:4px solid var(--acc)}
 .hero .kick{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);font-weight:600}
 .hero .say{font:500 21px/1.25 Fraunces,serif;margin-top:4px}
@@ -503,7 +508,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="locais.js?v=2af70ff2fc"></script>
+<script src="locais.js?v=82ea8c3285"></script>
 <script src="notas.js?v=fec6c8f5ac"></script>
 <script src="lendas.js?v=6e044cf3dc"></script>
 <script src="extras.js?v=593c501167"></script>
@@ -514,7 +519,7 @@ const XT=(typeof EXTRAS!=='undefined')?EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:
 const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮'};
 const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais'};
 function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
-const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||''}));
+const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||'',noite:r[19]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
 document.getElementById('cnt').textContent = M.length.toLocaleString('pt-PT')+' locais de património: '+(M.length-nInv).toLocaleString('pt-PT')+' classificados, em vias de classificação ou em sítios classificados, e '+nInv.toLocaleString('pt-PT')+' inventariados sem proteção legal.';
@@ -849,7 +854,7 @@ function cap(s){return s?s[0].toUpperCase()+s.slice(1):'Património'}
 function card(x){
   const m=x.m, dir=DIRS[Math.round(x.b/45)%8], s=short(m.nome);
   return `<div class="hero">
-    ${m.img?`<img class="ph" src="${thumb(m.img,800)}" alt="Fotografia: ${esc(m.nome)}" onerror="this.remove()">`:''}
+    ${fotoHero(m)}
     <div class="bd">
     <div class="kick">${esc(classifTxt(m))}</div>
     <div class="say">${aqui(x.d)?`Aqui mesmo tens <b>${esc(s)}</b>.`:`De caminho, ${distTxt(x).say}, tens <b>${esc(s)}</b>.`}</div>
@@ -883,21 +888,50 @@ async function wpDesc(m){
     if(txt && $('wpd')===el){ el.textContent=txt.length>420?txt.slice(0,417).replace(/\s+\S*$/,'')+'…':txt; }
   }catch(e){}
 }
+// fotografias de dia e de noite (13 nov 2026): m.img é a principal; m.noite, quando existe, a de noite (Commons).
+// Se as duas são o mesmo ficheiro, a única fotografia que temos é de noite.
+function fotosDN(m){ const n=m.noite||'', d=m.img&&m.img!==n?m.img:''; return {dia:d,noite:n}; }
+function eNoite(m){ // de noite entre o pôr e o nascer do sol (aproximado ao dia do ano e à longitude)
+  const t=new Date(), dia=(t-new Date(t.getFullYear(),0,0))/864e5, dec=-23.44*Math.cos(2*Math.PI*(dia+10)/365)*Math.PI/180;
+  const lat=(m&&m.lat||39.5)*Math.PI/180, h=Math.acos(Math.max(-1,Math.min(1,-Math.tan(lat)*Math.tan(dec))))*12/Math.PI;
+  const meio=12-((m&&m.lon)||-8)/15, u=t.getUTCHours()+t.getUTCMinutes()/60;
+  return u<meio-h-0.5||u>meio+h+0.5;
+}
+let FOTO_DN=null; // 'dia' ou 'noite' escolhido pela pessoa nesta visita
+function fotoHero(m){
+  const f=fotosDN(m); if(!f.dia&&!f.noite) return '';
+  const qual=f.dia&&f.noite?(FOTO_DN||(eNoite(m)?'noite':'dia')):(f.dia?'dia':'noite');
+  const img=`<img class="ph" id="phdn" src="${thumb(f[qual],800)}" alt="Fotografia${qual==='noite'?' de noite':''}: ${esc(m.nome)}" onerror="this.remove()">`;
+  if(!f.noite) return img;
+  const sel=f.dia?`<div class="dn" role="group" aria-label="Fotografia de dia ou de noite"><button type="button" data-dn="dia" aria-pressed="${qual==='dia'}">☀ Dia</button><button type="button" data-dn="noite" aria-pressed="${qual==='noite'}">☾ Noite</button></div>`:`<div class="dn"><span>☾ De noite</span></div>`;
+  return `<div class="phw" data-dnf="${qual}">${img}${sel}</div>`;
+}
+function ligarDN(m){
+  const w=document.querySelector('#hero .phw'); if(!w) return;
+  w.querySelectorAll('[data-dn]').forEach(b=>b.onclick=()=>{
+    const f=fotosDN(m), q=b.dataset.dn; FOTO_DN=q; w.dataset.dnf=q;
+    const i=$('phdn'); if(i){ i.src=thumb(f[q],800); i.alt='Fotografia'+(q==='noite'?' de noite':'')+': '+m.nome; }
+    w.querySelectorAll('[data-dn]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+    imgCredit(m);
+  });
+}
 const IMC=new Map();
 async function imgCredit(m){
-  const el=$('imgcred'); if(!el||!m.img) return;
+  const el=$('imgcred'), w=document.querySelector('#hero .phw'), f=fotosDN(m), file=w?f[w.dataset.dnf]:(m.img||m.noite);
+  if(!el||!file) return;
+  const nt=w&&w.dataset.dnf==='noite'?' de noite':'';
   try{
-    let c=IMC.get(m.img);
+    let c=IMC.get(file);
     if(c===undefined){
-      const r=await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName&titles='+encodeURIComponent('File:'+m.img));
+      const r=await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName&titles='+encodeURIComponent('File:'+file));
       const pg=Object.values(((await r.json()).query||{}).pages||{})[0]||{}, md=((pg.imageinfo||[])[0]||{}).extmetadata||{};
       const tmp=document.createElement('div'); tmp.innerHTML=(md.Artist||{}).value||''; // só para tirar as etiquetas HTML; não entra no ecrã
-      c={a:tmp.textContent.trim().slice(0,80),l:((md.LicenseShortName||{}).value||'').trim()}; IMC.set(m.img,c);
+      c={a:tmp.textContent.trim().slice(0,80),l:((md.LicenseShortName||{}).value||'').trim()}; IMC.set(file,c);
     }
-    if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(m.img)+'">foto'+(c.a?' de '+esc(c.a):'')+'</a>'+(c.l?' ('+esc(c.l)+')':'');
-  }catch(e){ if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(m.img)+'">foto do Wikimedia Commons</a>'; }
+    if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file)+'">foto'+nt+(c.a?' de '+esc(c.a):'')+'</a>'+(c.l?' ('+esc(c.l)+')':'');
+  }catch(e){ if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file)+'">foto'+nt+' do Wikimedia Commons</a>'; }
 }
-function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); imgCredit(x.m); }
+function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); ligarDN(x.m); imgCredit(x.m); }
 
 let toastT;
 function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block'; clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }

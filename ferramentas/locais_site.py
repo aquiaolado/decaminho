@@ -14,6 +14,8 @@ Commons, 7 Wikipédia, 8 Wikidata, 9 código do Património Cultural, 10 proteç
 13 n.º SIPA, 14 horário (opening_hours), 15 fonte do horário, 16 aviso, 17 dados fornecidos por (nome da entidade),
 18 licença desses dados. As colunas 17 e 18 (13 nov 2026, convite «Contribuir com dados») vêm dos campos opcionais
 fornecido_por_nome e licenca da base comum; só aparecem nos locais que vieram de uma entidade.
+19 fotografia de noite do Commons (13 nov 2026; igual à 6 quando a única fotografia que há é de noite; ver
+ferramentas/fotos_noite.py).
 """
 import json, pathlib, sys
 
@@ -22,7 +24,7 @@ CAB = ('// Locais do De Caminho. Gerado por ferramentas/locais_site.py a partir 
        'não editar à mão. Depois de mudar, correr ferramentas/versao_locais.py.\nconst RAW = ')
 CAMPOS = ['nome', 'lat', 'lon', 'tipo_lugar', 'concelho', 'classificacao', 'imagem', 'wikipedia', 'wikidata',
           'codigo_patrimonio', 'protecao', 'freguesia', 'nomes_antigos', 'sipa', 'horario', 'horario_fonte', 'aviso',
-          'fornecido_por_nome', 'licenca']
+          'fornecido_por_nome', 'licenca', 'imagem_noite']
 
 
 def linha(x):
