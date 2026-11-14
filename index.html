@@ -34,6 +34,8 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .st.on::before{background:#2fa36b;box-shadow:0 0 0 3px rgba(47,163,107,.2)}
 button,label.btn{position:relative;font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer}
 
+.xa span{border-color:#4f7a3a}
+.nat{list-style:none;padding:0;margin:.3rem 0 1rem}.nat li{padding:.35rem 0;border-bottom:1px solid var(--line,#e5ddd0)}.nat small{color:var(--mut,#6b6358)}
 .xi span{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--card);border:1.5px solid var(--acc2);font-size:12px;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.25)}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 .leaflet-control-attribution a{color:#7a2e1f}
@@ -502,7 +504,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
   <footer>
     <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="privacidade/">Privacidade</a></nav>
-    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap.
+    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap. Natureza e percursos: OpenStreetMap (ODbL), <a href="https://dados.gov.pt/pt/datasets/rede-nacional-de-areas-protegidas/" target="_blank" rel="noopener">ICNF</a> e <a href="https://dadosabertos.turismodeportugal.pt/" target="_blank" rel="noopener">Turismo de Portugal</a> (CC BY 4.0).
     <br><span id="cnt"></span>
   </footer>
 </main>
@@ -511,13 +513,19 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script src="locais.js?v=82ea8c3285"></script>
 <script src="notas.js?v=fec6c8f5ac"></script>
 <script src="lendas.js?v=6e044cf3dc"></script>
-<script src="extras.js?v=593c501167"></script>
+<script src="extras.js?v=fe597d625f"></script>
 <script src="desvio.js"></script>
 <script>
-// camada 2 (extras.js, OpenStreetMap por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais
-const XT=(typeof EXTRAS!=='undefined')?EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||''})):[];
-const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮'};
-const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais'};
+// camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
+// e, desde 14 nov 2026, natureza e percursos: percursos pedestres (OSM e Turismo de Portugal), áreas protegidas (ICNF e OSM),
+// estradas panorâmicas (OSM) e praias, com a Bandeira Azul do Turismo de Portugal
+const XT=(typeof EXTRAS!=='undefined')?EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||'',info:r[6]||'',url:r[7]||''})):[];
+const XA=(typeof EXTRAS!=='undefined'&&EXTRAS.a)?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[];
+const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️'};
+const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia'};
+// de que zoom para cima aparece cada tipo no mapa
+const XZOOM={area_protegida:9,estrada_panoramica:11,percurso:12,praia:12};
+function naArea(lat,lon,x){ const [a,c,b,d]=x.bb; if(lat<a||lat>b||lon<c||lon>d) return false; let n=0; for(const r of x.an){ let k=false; for(let i=0,j=r.length-1;i<r.length;j=i++){ const [y1,x1]=r[i],[y2,x2]=r[j]; if((y1>lat)!==(y2>lat)&&lon<(x2-x1)*(lat-y1)/(y2-y1)+x1) k=!k; } if(k) n++; } return n%2===1; }
 function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
 const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||'',noite:r[19]||''}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
@@ -672,7 +680,7 @@ function buildAll(){
     allLayer=L.layerGroup();
     map.on('moveend',drawAll); map.on('moveend',drawX);
     const lg=L.control({position:'bottomleft'});
-    lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join(''); L.DomEvent.disableClickPropagation(d); return d; };
+    lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join('')+'<div style="margin-top:.4rem;font-weight:600">De perto</div>'+Object.keys(XICO).map(k=>`<div>${XICO[k]} ${XNOME[k]}</div>`).join('')+'<div><i style="background:transparent;border:1.5px dashed #4f7a3a"></i>Área protegida</div>'; L.DomEvent.disableClickPropagation(d); return d; };
     lg.addTo(map);
   }
   const pts=[]; for(let i=0;i<M.length;i++){ const m=M[i]; if(filt(m)) pts.push({type:'Feature',properties:{i},geometry:{type:'Point',coordinates:[m.lon,m.lat]}}); }
@@ -684,10 +692,17 @@ function buildAll(){
 let xLayer=null;
 function drawX(){
   if(!map||!XT.length) return; if(!xLayer) xLayer=L.layerGroup().addTo(map); xLayer.clearLayers();
-  if(map.getZoom()<13) return; const b=map.getBounds().pad(.1); let n=0;
-  for(const x of XT){ if(!b.contains([x.lat,x.lon])) continue; if(++n>250) break;
-    L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi',html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
-      .bindTooltip(esc((x.nome||XNOME[x.t])+' · '+XNOME[x.t].toLowerCase()),{direction:'top',offset:[0,-8]}).addTo(xLayer); }
+  const z=map.getZoom(), b=map.getBounds().pad(.1);
+  // áreas protegidas: o contorno, de longe (zoom 9 ou mais)
+  if(z>=9) for(const x of XA){ const [a,c,bb,d]=x.bb; if(!b.intersects([[a,c],[bb,d]])) continue;
+    L.polygon(x.an,{color:'#4f7a3a',weight:1.5,dashArray:'4 4',fillColor:'#4f7a3a',fillOpacity:.06,interactive:false}).addTo(xLayer); }
+  let n=0;
+  for(const x of XT){ if(z<(XZOOM[x.t]||13)||!b.contains([x.lat,x.lon])) continue; if(++n>300) break;
+    const tip=(x.nome||XNOME[x.t])+' · '+XNOME[x.t].toLowerCase()+(x.info?' · '+x.info:'');
+    const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
+      .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
+    if(x.url||x.info) mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+(x.t==='percurso'?'Ver o traçado':'Saber mais')+'</a>':''));
+    mk.addTo(xLayer); }
 }
 function drawAll(){
   if(!SC||!allLayer||!map.hasLayer(allLayer)) return;
@@ -1274,7 +1289,7 @@ function renderPlan(){
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
-  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.t==='doce_conventual'||x.t==='museu'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
+  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.t==='doce_conventual'||x.t==='museu'||x.t==='area_protegida'||x.t==='estrada_panoramica'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
     if(dp.length) h+=`<p class="note"><b>De passagem:</b> ${dp.slice(0,5).map(x=>XICO[x.t]+' '+esc(x.nome||XNOME[x.t])).join(' · ')}</p>`; }
   h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários dos sites oficiais ou do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
   $('pout').innerHTML=h;
@@ -1603,6 +1618,37 @@ async function rotaCarro(A,B){
     return {line:rt.geometry.coordinates.map(([lon,lat])=>({lat,lon})),km:rt.distance/1000,min:rt.duration/60,real:true};
   }catch(e){ return {line:[A,B],km:dist(A.lat,A.lon,B.lat,B.lon),min:null,real:false}; }
 }
+// natureza ao longo da ida: áreas protegidas que o caminho atravessa, estradas panorâmicas por onde passa,
+// percursos pedestres que começam perto e praias com Bandeira Azul a poucos km (camada 2, extras.js)
+function naturezaNoCaminho(line){
+  if(!XT.length||line.length<2) return null;
+  const lat0=(line[0].lat+line[line.length-1].lat)/2, kx=111.32*Math.cos(rad(lat0)), ky=110.57;
+  const P=[line[0]]; for(let i=1;i<line.length;i++){ const a=line[i-1],b=line[i], n=Math.ceil(dist(a.lat,a.lon,b.lat,b.lon)/1); for(let k=1;k<=n;k++) P.push({lat:a.lat+(b.lat-a.lat)*k/n,lon:a.lon+(b.lon-a.lon)*k/n}); }
+  const cum=[0]; for(let i=1;i<P.length;i++) cum.push(cum[i-1]+dist(P[i-1].lat,P[i-1].lon,P[i].lat,P[i].lon));
+  const tot=cum[cum.length-1], edge=Math.min(5,tot*.04);
+  let a=90,b=-90,c=180,d=-180; for(const p of P){a=Math.min(a,p.lat);b=Math.max(b,p.lat);c=Math.min(c,p.lon);d=Math.max(d,p.lon);}
+  const areas=[];
+  for(const x of XA){ const [y1,x1,y2,x2]=x.bb; if(y2<a||y1>b||x2<c||x1>d) continue;
+    for(let i=0;i<P.length;i+=2){ if(naArea(P[i].lat,P[i].lon,x)){ areas.push({x,at:cum[i]}); break; } } }
+  const W={percurso:2,praia:3,estrada_panoramica:.4}, pts={percurso:[],praia:[],estrada_panoramica:[]};
+  for(const x of XT){ const w=W[x.t]; if(!w) continue; if(x.t==='praia'&&!/bandeira azul/i.test(x.info)) continue;
+    if(x.lat<a-.05||x.lat>b+.05||x.lon<c-.06||x.lon>d+.06) continue;
+    let best=1e9, at=0; for(let i=0;i<P.length;i++){ const e=Math.hypot((x.lon-P[i].lon)*kx,(x.lat-P[i].lat)*ky); if(e<best){best=e;at=cum[i];} }
+    if(best>w||at<edge||at>tot-edge) continue; pts[x.t].push({x,at,d:best}); }
+  for(const k in pts){ const seen=new Set(); pts[k]=pts[k].sort((p,q)=>p.d-q.d).filter(o=>{ const n=norm(o.x.nome); if(seen.has(n)) return false; seen.add(n); return true; }).slice(0,k==='percurso'?6:5).sort((p,q)=>p.at-q.at); }
+  areas.sort((p,q)=>p.at-q.at);
+  return (areas.length||pts.percurso.length||pts.praia.length||pts.estrada_panoramica.length)?{areas,...pts}:null;
+}
+function natHtml(N,real){
+  if(!N) return '';
+  const kmT=o=>real?'ao km '+Math.round(o.at):'', li=(o,extra)=>`<li>${XICO[o.x.t]} ${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)}<small> · ${[kmT(o),extra].filter(Boolean).join(' · ')}</small></li>`;
+  let h='<h2>Natureza no caminho</h2><ul class="nat">';
+  for(const o of N.areas) h+=li(o,'atravessas · '+esc(o.x.info.split(' · ')[0]||'área protegida').toLowerCase());
+  for(const o of N.estrada_panoramica) h+=li(o,'estrada panorâmica');
+  for(const o of N.percurso) h+=li(o,'percurso a '+km(o.d)+' do caminho'+(o.x.info?' · '+esc(o.x.info):''));
+  for(const o of N.praia) h+=li(o,'praia com Bandeira Azul a '+km(o.d));
+  return h+'</ul>';
+}
 const idaHash=(la,lb,f)=>'#ida='+encodeURIComponent(la)+';'+encodeURIComponent(lb)+';'+f;
 const idaUrl=()=>location.origin+location.pathname+idaHash(ida.la,ida.lb,ida.f);
 const hmin=v=>{v=Math.round(v);return v<60?v+' min':Math.floor(v/60)+' h'+(v%60?' '+String(v%60).padStart(2,'0'):'');};
@@ -1614,7 +1660,7 @@ async function abrirIda(A,B,la,lb,f){
   $('hero').innerHTML=''; $('list').innerHTML='<div class="ida"><div class="kick">A tua ida</div><h2>'+esc(la)+' → '+esc(lb)+'</h2><p class="meta">A calcular o caminho…</p></div>';
   if(map) map.fitBounds([[A.lat,A.lon],[B.lat,B.lon]],{padding:[30,30]});
   const R=await rotaCarro(A,B); if(ida!==me) return;
-  const c=corredor(R.line,f); me.R=R; me.stops=c.stops;
+  const c=corredor(R.line,f); me.R=R; me.stops=c.stops; me.nat=naturezaNoCaminho(R.line);
   renderIda(); drawIda();
   if(R.real && typeof Desvio!=='undefined' && me.stops.length)
     Desvio.desvios(A,B,me.stops.map(x=>({lat:x.m.lat,lon:x.m.lon})),{perfil:'carro'}).then(r=>{ if(ida!==me) return; r.lista.forEach((v,i)=>{ if(v) me.stops[i].road=v; }); renderIda(); }).catch(()=>{});
@@ -1631,7 +1677,7 @@ function renderIda(){
     <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(short(x.m.nome))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
-      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('');
+      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real);
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
