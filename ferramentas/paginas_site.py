@@ -127,7 +127,7 @@ def main():
     # páginas dos locais
     for m in M:
         if 'url' not in m: continue
-        nome = curto(m['nome'])
+        nome = PORQUE.get('n', {}).get(m['qid']) or curto(m['nome'])  # nome conhecido primeiro (14 nov 2026)
         lugar = ', '.join(x for x in (m['freg'], m['conc']) if x)
         desc = f'{nome}, {m["classif"].lower()}, em {lugar}. Onde fica, horário quando o há, e o que mais ver perto, no De Caminho.'
         perto = sorted((x for x in por_conc[m['conc']] if x is not m and x['g'] is not None and x['g'] < 3),
