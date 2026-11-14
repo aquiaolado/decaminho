@@ -73,6 +73,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None):
 <meta name="description" content="{e(descricao)}">
 <link rel="canonical" href="{SITE}{endereco}">
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(descricao)}"><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="{SITE}{endereco}"><meta property="og:image" content="{SITE}marca/partilha.png"><meta name="twitter:card" content="summary">
 <link rel="icon" href="{prefixo}marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{prefixo}marca/icone-180.png">
 <link href="{prefixo}fontes/fontes.css" rel="stylesheet">

@@ -100,7 +100,7 @@ for x in src:
     for fr in {x.get('freguesia') or '', terra}:
         if fr: K.setdefault(norm(fr) + '|' + norm(x['concelho']), []).append(len(N) - 1)
 VOL = {1: '538', 2: '470', 3: '413', 4: '595', 5: '652', 6: '231', 7: '827', 8: '777', 9: '710', 10: '298', 11: '355', 12: '884'}
-out = ('// Notas «Sabias que…» do De Caminho. Gerado por ferramentas/notas_site.py a partir de comum/notas_terras.json (asfeiras): '
+out = ('// Notas «Sabias que…» do De Caminho. Gerado por ferramentas/notas_site.py a partir de comum/notas_terras.json (base comum): '
        'não editar à mão.\nconst NOTAS = ' + json.dumps({'n': N, 'k': K, 'v': VOL}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 (raiz / 'notas.js').write_text(out, encoding='utf-8')
 print(sum(1 for z in N if z[1]), 'forais;', len(N), 'notas;', len(K), 'chaves;', round(len(out.encode()) / 1024), 'KB')

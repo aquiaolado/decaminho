@@ -23,7 +23,11 @@ respostas guardadas em memória e atribuição no rodapé. Sem rede, o site volt
 ## Páginas para o Google (13 nov 2026)
 
 `terras/` (uma página por concelho), `locais/` (uma por monumento nacional, de interesse público ou património mundial) e `sitemap.xml` são gerados por `python3 ferramentas/paginas_site.py`, a partir do `locais.js` e do `lendas.js`: correr de novo sempre que estes mudarem. Cada página de local abre o mapa no sítio com `#ver=lat,lon`.
-Até ao lançamento suave as páginas levam `noindex`. No lançamento (dezembro de 2026): `python3 ferramentas/paginas_site.py --publico`, tirar o `noindex` do `index.html` e das páginas fixas, e trocar o `robots.txt` por `Allow: /` com `Sitemap: https://decaminho.pt/sitemap.xml`.
+Até ao lançamento suave as páginas levam `noindex`. No lançamento (dezembro de 2026, só quando o Paulo pedir): `python3 ferramentas/lancamento.py --publicar`, que gera as páginas sem `noindex`, tira-o do `index.html` e das páginas fixas, troca o `robots.txt` pelo público (com o sitemap) e o aviso de pré-visualização da página Sobre. Sem opções, `lancamento.py` só verifica o que está pronto. Depois do lançamento, `paginas_site.py` corre-se sempre com `--publico`.
+
+## Alojamento (.htaccess)
+
+Página de erro `404.html`, pastas sem listagem, compressão, cache longa para os ficheiros com versão no endereço (`locais.js`, `lendas.js`, `notas.js`, `extras.js`), tipos de letra e imagens da marca, e cabeçalhos de segurança (`Referrer-Policy`, `nosniff`, `Permissions-Policy`). A imagem de partilha `marca/partilha.png` gera-se a partir de `ferramentas/partilha.html` (captura de 1200×630).
 
 ## Fotografias de dia e de noite (13 nov 2026)
 
