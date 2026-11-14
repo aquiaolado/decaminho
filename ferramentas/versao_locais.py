@@ -7,7 +7,7 @@ a versão muda. Correr sempre que o locais.js mudar:  python3 ferramentas/versao
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-for js in ('locais', 'lendas', 'notas', 'extras'):  # extras.js (camada 2 do OSM) desde 13 nov 2026  # lendas.js desde 12 nov 2026, notas.js desde 13 nov (ferramentas/*_site.py)
+for js in ('locais', 'lendas', 'notas', 'extras', 'porque'):  # porque.js desde 14 nov 2026  # extras.js (camada 2 do OSM) desde 13 nov 2026  # lendas.js desde 12 nov 2026, notas.js desde 13 nov (ferramentas/*_site.py)
     v = hashlib.sha1((raiz / (js + '.js')).read_bytes()).hexdigest()[:10]
     for nome in ('index.html', 'sw.js'):
         f = raiz / nome
