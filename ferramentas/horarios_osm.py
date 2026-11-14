@@ -65,6 +65,8 @@ def main(src, osm, pasta):
     for r in dados['d']:
         while len(r) <= HOR:
             r.append('')
+        if len(r) > HOR + 1 and r[HOR + 1]:
+            continue  # já tem horário de fonte oficial (M:, S:); o do OSM não o substitui
         e, como = porq.get(r[QID]), 'wikidata'
         if not e:
             como, melhor = 'perto', None
