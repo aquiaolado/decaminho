@@ -518,7 +518,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="locais.js?v=ae1a372085"></script>
+<script src="locais.js?v=ac0beb789c"></script>
 <script src="porque.js?v=ed4ee01537"></script>
 <script src="desvio.js"></script>
 <script>
@@ -564,11 +564,15 @@ function lerHorario(t){
   const w={}; // dia (0-6) -> [[ini,fim] em minutos]
   const MESES=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], mes=new Date().getMonth();
   for(let r of t.split(/\s*(?:;|\|\|)\s*/)){ if(!r) continue;
-    // regras por época («Apr-Sep: Tu-Su 10:00-19:00»): só conta a do mês em que estamos
-    const ep=r.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?:-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?\s*:?\s+(.*)$/);
-    if(ep){ const a=MESES.indexOf(ep[1]), b=ep[2]?MESES.indexOf(ep[2]):a; const dentro=a<=b?(mes>=a&&mes<=b):(mes>=a||mes<=b); if(!dentro) continue; r=ep[3]; }
-    if(/^PH\b/.test(r)) continue; // feriados: não sabemos que dia é feriado
     if(/^(easter|(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d+,?)+)\b.*\b(off|closed)$/i.test(r)) continue; // dias do ano (Natal, Páscoa…) fechados
+    // regras por época («Apr-Sep: Tu-Su 10:00-19:00», «Mar-May,Oct …», «Jun 01-Sep 14 …», «Dec 31 …»): só conta a de hoje
+    const ep=r.match(/^((?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?: \d{1,2})?(?:-(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?: \d{1,2})?)?,?)+)\s*:?\s+(.*)$/);
+    if(ep){ const hoje=mes*100+new Date().getDate(); let dentro=false;
+      for(const part of ep[1].split(',').filter(Boolean)){ const [x,y]=part.split('-'), pa=x.split(' '), pb=(y||x).split(' ');
+        const a=MESES.indexOf(pa[0])*100+(pa[1]?+pa[1]:1), b=MESES.indexOf(pb[0])*100+(pb[1]?+pb[1]:31);
+        if(a<=b?(hoje>=a&&hoje<=b):(hoje>=a||hoje<=b)) dentro=true; }
+      if(!dentro) continue; r=ep[2]; }
+    if(/^PH\b/.test(r)) continue; // feriados: não sabemos que dia é feriado
     const m=r.match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)(?:,(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)*)?(?:,PH)?\s*(.*)$/);
     if(!m) return null; let days=[];
     if(m[1]) for(const part of m[1].split(',')){ const [a,b]=part.split('-').map(x=>DIAS.indexOf(x)); if(b==null||isNaN(b)) days.push(a); else for(let d=a;;d=(d+1)%7){ days.push(d); if(d===b) break; } }
@@ -582,7 +586,8 @@ function lerHorario(t){
 // estado agora (ou a uma hora do dia, em minutos): {aberto, txt}; null se não se sabe
 // horário oficial (Museus e Monumentos de Portugal, Parques de Sintra) e avisos («fechado para obras até…»)
 const FONTES={M:['Museus e Monumentos de Portugal','https://www.museusemonumentos.pt/pt/museus-e-monumentos/'],S:['Parques de Sintra','https://www.parquesdesintra.pt/pt/planear-a-visita/horarios-e-precos/']};
-function fonteHor(m){ const f=FONTES[(m.fonte||'').split(':')[0]]; if(!f) return null; return {nome:f[0],url:f[1]+(m.fonte.split(':')[1]||'')}; }
+function fonteHor(m){ const fo=m.fonte||''; if(fo.startsWith('U:')){ const url=fo.slice(2); let nome='site oficial'; try{ nome=new URL(url).hostname.replace(/^www\./,''); }catch(e){} return {nome,url,dia:'14/11/2026'}; }
+  const f=FONTES[fo.split(':')[0]]; if(!f) return null; return {nome:f[0],url:f[1]+(fo.split(':')[1]||''),dia:'10/11/2026'}; }
 function avisoHor(m){ if(!m.aviso) return null; const q=m.aviso.match(/^(\d{4}-\d{2}-\d{2})\|(.*)$/);
   if(!q) return {txt:m.aviso}; return new Date().toISOString().slice(0,10)<q[1]?{txt:q[2],fechado:true}:null; }
 const fechadoJa=m=>m.hor==='off'||!!(avisoHor(m)||{}).fechado;
@@ -593,7 +598,7 @@ function estadoHorario(m,min,dia){ if(fechadoJa(m)) return {aberto:false,txt:'Fe
   for(const [a,b] of iv) if(t>=a&&t<b) return {aberto:true,txt:'Aberto agora · fecha às '+hh(b),fecha:b};
   const nx=iv.find(([a])=>a>t); return {aberto:false,txt:nx?'Fechado agora · abre às '+hh(nx[0]):'Hoje já fechou',abre:nx?nx[0]:null}; }
 // o horário em português («ter-dom 10:00-18:00»)
-const horPT=t=>String(t||'').replace(/\beaster off\b/g,'fechado no domingo de Páscoa').replace(/((?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d+,?)+) off\b/g,(x,d)=>'fechado a '+d.split(',').map(z=>{const [mm,dd]=z.split(' ');return (+dd)+' '+mm;}).join(', ')).replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,x=>DIAPT[x]).replace(/\boff\b|\bclosed\b/g,'fechado').replace(/;\s*/g,' · ').replace(/24\/7/,'todos os dias, 24 horas').replace(/\beaster\b/g,'domingo de Páscoa').replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g,x=>({Jan:'jan',Feb:'fev',Mar:'mar',Apr:'abr',May:'mai',Jun:'jun',Jul:'jul',Aug:'ago',Sep:'set',Oct:'out',Nov:'nov',Dec:'dez'})[x]);
+const horPT=t=>String(t||'').replace(/\bsunrise-sunset\b/g,'do nascer ao pôr do sol').replace(/\beaster off\b/g,'fechado no domingo de Páscoa').replace(/((?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d+,?)+) off\b/g,(x,d)=>'fechado a '+d.split(',').map(z=>{const [mm,dd]=z.split(' ');return (+dd)+' '+mm;}).join(', ')).replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g,x=>DIAPT[x]).replace(/\boff\b|\bclosed\b/g,'fechado').replace(/;\s*/g,' · ').replace(/24\/7/,'todos os dias, 24 horas').replace(/\beaster\b/g,'domingo de Páscoa').replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g,x=>({Jan:'jan',Feb:'fev',Mar:'mar',Apr:'abr',May:'mai',Jun:'jun',Jul:'jul',Aug:'ago',Sep:'set',Oct:'out',Nov:'nov',Dec:'dez'})[x]);
 // acesso sem horário: o que está ao ar livre vê-se a qualquer hora; edifícios veem-se por fora
 function acesso(m){ const t=' '+norm(m.tipo)+' ', n=' '+norm(m.nome.slice(0,30))+' ', h=(n.trim().split(/[^a-z]+/)[0]||'');
   if(/desaparecid/.test(t)) return 'desap';
@@ -892,7 +897,7 @@ function card(x){
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     ${popName(m)&&popName(m)!==s?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
-    <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a 10/11/2026; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
+    <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a ${f.dia}; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${porqueCard(m)}
     ${lendasCard(m)}
     ${notaCard(m)}
