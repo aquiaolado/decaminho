@@ -1,0 +1,494 @@
+[
+ {
+  "qid": "Q10260557",
+  "nome": "Edifício da Fábrica Nacional da Cordoaria, também denominado «Cordoaria Nacional», «Real Fábrica da Cordoaria da Junqueira» ou «Real Cordoaria da Junqueira»",
+  "opening_hours": "Tu-Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Dec 25,Dec 31 off",
+  "url": "https://egeac.pt/espacos/torreao-nascente-da-cordoaria-nacional-2/",
+  "texto": "Todos os dias 10h-13h e 14h-18h; encerra às segundas e a 1 jan, 1 mai, 25 e 31 dez",
+  "nota": "Horário da galeria municipal Torreão Nascente (EGEAC); outras exposições no edifício têm horário próprio"
+ },
+ {
+  "qid": "Q10283913",
+  "nome": "Forte ou Castelo de Santiago",
+  "opening_hours": "Mo-Fr 09:00-12:30,14:00-17:30",
+  "url": "https://www.visitportugal.com/pt-pt/content/forte-de-santiago-da-barra",
+  "texto": "De 2ª a 6ª feira: 9h00 - 12h30 / 14h00 - 17H30",
+  "nota": "Visitas guiadas com marcação prévia"
+ },
+ {
+  "qid": "Q10284015",
+  "nome": "Forte de São João Baptista",
+  "opening_hours": "Mo-Fr 09:00-17:00",
+  "url": "https://visitporto.travel/en-GB/poi/5cd04b4ef979e00001fe4811",
+  "texto": "Monday-Friday 09:00-17:00; Saturday and Sunday closed",
+  "nota": "Visit Porto (turismo municipal); o forte acolhe o Instituto da Defesa Nacional"
+ },
+ {
+  "qid": "Q10300049",
+  "nome": "Igreja de Nossa Senhora da Assunção, matriz de Cascais",
+  "opening_hours": "Mo-Su 09:00-20:00",
+  "url": "https://paroquiadecascais.org/en/parish/churches/igreja-de-nossa-senhora-da-assuncao/",
+  "texto": "Todos os dias 9h às 20h"
+ },
+ {
+  "qid": "Q10300248",
+  "nome": "Igreja e Cemitério de Nossa Senhora da Lapa",
+  "opening_hours": "Tu-Fr 08:30-12:00,15:00-20:00; Sa 08:30-12:00,14:30-20:30; Su 08:30-14:00,17:30-20:30",
+  "url": "https://visitporto.travel/pt-PT/poi/5cd04b4af979e000013ddcab",
+  "texto": "Domingo 08:30-14:00 e 17:30-20:30; segunda fechado; terça a sexta 08:30-12:00 e 15:00-20:00; sábado 08:30-12:00 e 14:30-20:30",
+  "nota": "Horário da igreja (Visit Porto, turismo municipal)"
+ },
+ {
+  "qid": "Q10300891",
+  "nome": "Igreja do Carmo",
+  "opening_hours": "Mo-Su 09:30-18:00",
+  "url": "https://visitporto.travel/pt-PT/poi/5cd04b43f979e000013bee41",
+  "texto": "Todos os dias 09:30-18:00",
+  "nota": "Visit Porto (turismo municipal); circuito pago da Ordem do Carmo"
+ },
+ {
+  "qid": "Q10300948",
+  "nome": "Conjunto constituído pela Igreja dos Carmelitas Descalços e Igreja de Nossa Senhora do Monte do Carmo",
+  "opening_hours": "Mo-Su 10:00-12:30,14:30-15:00,16:30-17:00",
+  "url": "https://visitporto.travel/pt-PT/poi/5cd04b46f979e00001234b2d",
+  "texto": "Todos os dias 10:00-12:30, 14:30-15:00 e 16:30-17:00",
+  "nota": "Horário da Igreja dos Carmelitas segundo o Visit Porto; a Igreja do Carmo, ao lado, abre 09:30-18:00"
+ },
+ {
+  "qid": "Q10306238",
+  "nome": "Edifício-Sede e Parque da Fundação Calouste Gulbenkian",
+  "opening_hours": "Mo-Su sunrise-sunset",
+  "url": "https://gulbenkian.pt/informacoes-uteis/horarios/",
+  "texto": "Jardim aberto todos os dias, do nascer ao pôr-do-sol. Entrada livre",
+  "nota": "Horário do Jardim; museu e outros serviços têm horário próprio"
+ },
+ {
+  "qid": "Q10332618",
+  "nome": "Igreja da Flor da Rosa (ruínas), compreendendo o túmulo de D. Álvaro Gonçalves Pereira",
+  "opening_hours": "Mo-Su,PH 10:00-12:30,14:30-17:30; Jan 01,easter -2 days,easter,easter +1 day,May 01,Dec 25 off",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/mosteiro-de-santa-maria-de-flor-da-rosa/",
+  "texto": "2ª a domingo e feriados 10h00-12h30 e 14h30-17h30; encerra 25 dez, 1 jan, 1 mai, Sexta-feira Santa, Domingo e Segunda-feira de Páscoa",
+  "nota": "Horário do Mosteiro de Flor da Rosa (pousada e núcleo museológico)"
+ },
+ {
+  "qid": "Q10332624",
+  "nome": "Mosteiro de Lorvão, compreendendo os túmulos de Santa Teresa e de Santa Sancha",
+  "opening_hours": "Tu-Su 09:00-12:00,14:00-17:30; Jan 01,easter,Dec 25 off",
+  "url": "https://www.visitportugal.com/pt-pt/node/136190",
+  "texto": "Inverno: 09h00-12h00 / 14h00-17h30; verão: 09h00-12h00 / 14h00-18h30. Encerra: 2ª feira, 1 jan, Domingo de Páscoa e 25 dez",
+  "nota": "Horário de inverno; no verão fecha às 18h30 (o site não diz as datas das épocas)"
+ },
+ {
+  "qid": "Q10344054",
+  "nome": "Palácio dos marqueses de Pombal, abrangendo o jardim, casa de pesca e cascata junta",
+  "opening_hours": "May-Sep 09:00-21:00; Oct-Apr 09:00-20:00",
+  "url": "https://www.oeiras.pt/palacio-do-marques",
+  "texto": "Jardim: verão (1 mai a 30 set) das 9h às 21h; inverno (1 out a 30 abr) das 9h às 20h; aberto todo o ano",
+  "nota": "Horário dos jardins; o palácio está temporariamente fechado ao público"
+ },
+ {
+  "qid": "Q10376079",
+  "nome": "Sé de Lamego",
+  "opening_hours": "08:00-13:00,15:00-19:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/se-catedral-de-lamego",
+  "texto": "08h00 - 13h00 / 15h00 - 19h00"
+ },
+ {
+  "qid": "Q1094262",
+  "nome": "Citânia de Briteiros",
+  "opening_hours": "10:00-12:30,14:00-17:00; Jan 01,easter,Dec 25 off",
+  "url": "https://www.visitportugal.com/pt-pt/content/citania-de-briteiros",
+  "texto": "Inverno: 10:00-12:30 / 14:00-17:00; Verão: 10:00-12:30 / 14:00-18:00; Encerrado: 1 jan, Domingo de Páscoa e 25 dez",
+  "nota": "Horário de inverno; no verão fecha às 18h00"
+ },
+ {
+  "qid": "Q1129408",
+  "nome": "Convento de Santa Cruz do Buçaco",
+  "opening_hours": "Nov-Feb 09:30-17:00; Mar-May,Oct 09:00-18:30; Jun-Sep 09:00-19:30",
+  "url": "https://fmb.pt/fundacao/informacoes/horarios/",
+  "texto": "Convento de Santa Cruz do Bussaco: novembro a fevereiro todos os dias 09h30-17h00; março, abril, maio e outubro 09h00-18h30; junho a setembro 09h00-19h30"
+ },
+ {
+  "qid": "Q1410441",
+  "nome": "Palácio de Mateus",
+  "opening_hours": "Mo-Su 09:00-18:00",
+  "url": "https://www.casademateus.com/visitas/",
+  "texto": "Horário: Diariamente 9h00 às 18h00"
+ },
+ {
+  "qid": "Q1601334",
+  "nome": "Capela de São Pedro de Balsemão",
+  "opening_hours": "Tu 14:00-18:00; We-Su 09:30-13:00,14:00-18:00; PH off",
+  "url": "https://www.visitportugal.com/pt-pt/content/capela-de-sao-pedro-de-balsemao",
+  "texto": "9:30-13:00 / 14:00-18:00 (quarta a domingo); 14:00-18:00 (terça); encerrado segunda, terça de manhã, primeiro fim de semana de cada mês e feriados nacionais",
+  "nota": "Também encerra no primeiro fim de semana de cada mês"
+ },
+ {
+  "qid": "Q17167637",
+  "nome": "Paço Episcopal de Castelo Branco, incluindo o Jardim Episcopal e o passadiço",
+  "opening_hours": "Mo-Su 09:00-17:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/jardim-do-paco-episcopal",
+  "texto": "Outubro - Abril: 09h00 - 17h00; Abril - Outubro: 09h00 - 19h00",
+  "nota": "Horário do Jardim do Paço Episcopal, de inverno; de abril a outubro fecha às 19h00"
+ },
+ {
+  "qid": "Q1776148",
+  "nome": "Convento de São João de Tarouca, com todos os elementos que ainda possui",
+  "opening_hours": "09:30-13:00,14:00-18:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/mosteiro-de-sao-joao-de-tarouca",
+  "texto": "9h30-13h00 / 14h-18h",
+  "nota": "A fonte não indica dias de encerramento"
+ },
+ {
+  "qid": "Q1862815",
+  "nome": "Jardim do Paço Episcopal de Castelo Branco",
+  "opening_hours": "Mo-Su 09:00-17:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/jardim-do-paco-episcopal",
+  "texto": "Outubro - Abril: 09h00 - 17h00; Abril - Outubro: 09h00 - 19h00",
+  "nota": "Horário de inverno; de abril a outubro fecha às 19h00"
+ },
+ {
+  "qid": "Q2043483",
+  "nome": "Castelo de Évoramonte",
+  "opening_hours": "Tu 14:00-17:00; We-Su 10:00-13:00,14:00-17:00; Jan 01,easter,May 01,Jun 03,Dec 25 off",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-evoramonte/",
+  "texto": "10h00-13h00 / 14h00-17h00; encerra 2ª feira, 3ª feira de manhã e no 2º fim de semana de cada mês; feriados 1 jan, Domingo de Páscoa, 1 mai, 25 dez e 3 jun",
+  "nota": "Também encerra no 2.º fim de semana de cada mês"
+ },
+ {
+  "qid": "Q213362",
+  "nome": "Castelo de Elvas",
+  "opening_hours": "Mo-Fr 09:30-13:00,14:30-17:30; PH off",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-elvas/",
+  "texto": "09h30-13h00 / 14h30-17h30; encerra fins de semana e feriados"
+ },
+ {
+  "qid": "Q2202565",
+  "nome": "Villa Romana do Rabaçal",
+  "opening_hours": "Tu-Su 10:00-13:00,14:00-18:00",
+  "url": "https://www.cm-penela.pt/artigo-177-0",
+  "texto": "Espaço-Museu: Terça a Domingo das 10h às 13h e das 14h às 18h; Villa romana: Terça a Domingo mediante marcação prévia no Espaço-Museu",
+  "nota": "Horário do Espaço-Museu (Penela); a visita à villa exige marcação"
+ },
+ {
+  "qid": "Q2351947",
+  "nome": "Igreja da Sé Velha",
+  "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-18:30; Su,PH 11:00-17:00; Jan 01,easter,May 01,Dec 25 off",
+  "url": "https://www.visitportugal.com/pt-pt/content/se-velha-coimbra",
+  "texto": "Segunda a sexta 10h00-17h30; sábado 10h00-18h30; domingo e dias santos 11h00-17h00; encerra 1 jan, Domingo de Páscoa, 1 mai e 25 dez"
+ },
+ {
+  "qid": "Q25442581",
+  "nome": "Igreja de Santa Maria de Óbidos",
+  "opening_hours": "Oct-Mar 09:30-12:30,14:30-17:00; Apr-Sep 09:30-12:30,14:30-19:00",
+  "url": "https://www.visitportugal.com/pt-pt/node/136526",
+  "texto": "Outubro-março: 9h30-12h30 / 14h30-17h00; abril-setembro: 9h30-12h30 / 14h30-19h00"
+ },
+ {
+  "qid": "Q2599326",
+  "nome": "Castelo de Almourol",
+  "opening_hours": "09:00-17:00; Jan 01,easter,Dec 25 off",
+  "url": "https://www.visitportugal.com/pt-pt/content/castelo-de-almourol",
+  "texto": "Verão: 9h00-19h00 / Inverno: 9h00-17h00; encerra 1 jan, Domingo de Páscoa e 25 dez",
+  "nota": "Horário de inverno; no verão até às 19h00. Acesso só de barco"
+ },
+ {
+  "qid": "Q2707216",
+  "nome": "Santuário do Bom Jesus do Monte",
+  "opening_hours": "Mo-Su 08:00-18:00",
+  "url": "https://bomjesus.pt/informacoes/",
+  "texto": "Horário da Basílica todos os dias: Verão 08h00 às 19h00; Inverno 08h00 às 18h00",
+  "nota": "Horário de inverno da Basílica; no verão fecha às 19h"
+ },
+ {
+  "qid": "Q2970821",
+  "nome": "Castelo de Tomar",
+  "opening_hours": "Oct-May 09:00-17:30; Jun-Sep 09:00-18:30; Jan 01,Mar 01,easter,May 01,Dec 24,Dec 25 off",
+  "url": "https://www.museusemonumentos.pt/pt/museus-e-monumentos/convento-de-cristo",
+  "texto": "Outubro a maio 9h00-17h30 (última entrada 17h00); junho a setembro 9h00-18h30 (última entrada 18h00); encerrado 1 jan, 1 mar, Domingo de Páscoa, 1 mai, 24 e 25 dez",
+  "nota": "Horário do Convento de Cristo, onde fica o castelo; encerrado a 17, 18 e 19 de novembro de 2026 por obras na instalação elétrica"
+ },
+ {
+  "qid": "Q3137311",
+  "nome": "Igreja do antigo Mosteiro de Jesus e claustro, incluindo a primitiva Casa do Capítulo",
+  "opening_hours": "Tu-Su 09:00-13:00,14:00-17:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/convento-de-jesus-setubal",
+  "texto": "9h00-13h00 / 14h00-17h00; encerra 2ª feira"
+ },
+ {
+  "qid": "Q3487144",
+  "nome": "Sé da Guarda",
+  "opening_hours": "Jun-Sep 10:00-13:30,15:00-18:30; Oct-May 09:00-12:30,14:00-17:30",
+  "url": "https://www.visitportugal.com/pt-pt/node/136438",
+  "texto": "Verão (junho a setembro): 10h00-13h30 / 15h00-18h30; Inverno (outubro a maio): 9h00-12h30 / 14h00-17h30"
+ },
+ {
+  "qid": "Q3510219",
+  "nome": "Palácio de São Lourenço",
+  "opening_hours": "Mo 12:30; Tu,We 10:00; Th 10:00,12:30; Fr 15:00",
+  "url": "https://visitmadeira.com/pt/o-que-fazer/apaixonados-por-cultura/patrimonio/museus/nucleo-museologico-do-palacio-de-sao-lourenco/",
+  "texto": "Segunda-feira: 12:30 | Terça e Quarta-feira: 10:00 | Quinta-feira: 10:00 e 12:30 | Sexta-feira: 15:00",
+  "nota": "Horas de início das visitas guiadas ao Núcleo Museológico (não é horário de porta aberta)"
+ },
+ {
+  "qid": "Q3811187",
+  "nome": "Castelo de Marvão",
+  "opening_hours": "Mo-Su 10:00-19:00",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-marvao/",
+  "texto": "Verão 09h00-21h00 / Inverno 10h00-19h00",
+  "nota": "Horário de inverno; no verão abre 09h00-21h00 (o site não diz as datas das épocas)"
+ },
+ {
+  "qid": "Q4902904",
+  "nome": "Paço Ducal de Vila Viçosa",
+  "opening_hours": "Oct-May Tu 14:00-17:00; Oct-May We-Su 10:00-13:00,14:00-17:00; Jun,Sep Tu 14:00-17:00; Jun,Sep We-Su 10:00-13:00,14:00-18:00; Jul-Aug Tu-Su 10:00-13:00,14:00-18:00; Jan 01,easter,May 01,Dec 08,Dec 25 off",
+  "url": "https://www.fcbraganca.pt/visitas/",
+  "texto": "Out-Mai: 3.ª 14h-17h, 4.ª-Dom 10h-13h e 14h-17h; Jun e Set: 3.ª 14h-17h, 4.ª-Dom 10h-13h e 14h-18h; Jul-Ago: 3.ª-Dom 10h-13h e 14h-18h; encerra 1 jan, Domingo de Páscoa, 1 mai, 8 dez, 25 dez",
+  "nota": "Última visita uma hora antes do fecho; visitas guiadas"
+ },
+ {
+  "qid": "Q4993716",
+  "nome": "Castelo de Alvito",
+  "opening_hours": "24/7",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-alvito-atual-pousada/",
+  "texto": "Sempre aberto. Dia de encerramento: Não encerra",
+  "nota": "O castelo é hoje pousada"
+ },
+ {
+  "qid": "Q5049734",
+  "nome": "Castelo de Alcácer do Sal",
+  "opening_hours": "Tu-Su 09:00-12:30,14:00-17:30; Jul-Aug Tu-Su 09:30-13:00,15:00-18:30",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-alcacer-do-sal-e-cripta-arqueologica/",
+  "texto": "3ª a Domingo: Verão (julho e agosto) 9h30-13h e 15h-18h30; Inverno 9h-12h30 e 14h-17h30; encerra à segunda",
+  "nota": "Castelo e Cripta Arqueológica; última entrada 30 min antes do fecho"
+ },
+ {
+  "qid": "Q5049749",
+  "nome": "Castelo de Arraiolos",
+  "opening_hours": "24/7",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-arraiolos/",
+  "texto": "Sempre aberto. Não encerra"
+ },
+ {
+  "qid": "Q5049757",
+  "nome": "Castelo de Beja, designadamente a Torre de Menagem",
+  "opening_hours": "Mo-Su 09:30-12:30,14:00-18:00; Jan 01,May 01,Dec 25 off",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-beja/",
+  "texto": "09h30-12h30 | 14h00-18h00; encerra 01/01, 01/05 e 25/12"
+ },
+ {
+  "qid": "Q5049758",
+  "nome": "Castelo de Belmonte",
+  "opening_hours": "Jun 01-Sep 14 Tu-Su 09:30-13:00,14:30-18:00; Sep 15-May 31 Tu-Su 09:00-12:30,14:00-17:30; Jan 01,easter,May 01,Dec 25 off",
+  "url": "https://www.cm-belmonte.pt/diretorio/castelo-de-belmonte/",
+  "texto": "1 jun a 15 set: 09h30-13h00 / 14h30-18h00; 15 set a 31 mai: 09h00-12h30 / 14h00-17h30; encerra segundas, 1 jan, Domingo de Páscoa, 1 mai e 25 dez"
+ },
+ {
+  "qid": "Q5049794",
+  "nome": "Fortificações e todo o conjunto intramuros da vila de Monsaraz",
+  "opening_hours": "24/7",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-monsaraz/",
+  "texto": "Sempre aberto. Não encerra"
+ },
+ {
+  "qid": "Q5049796",
+  "nome": "Castelo de Montemor-o-Novo",
+  "opening_hours": "Oct-Mar Tu-Su 09:00-12:30,14:00-17:30; Apr-Sep Tu-Su 10:00-13:00,14:30-18:30",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-montemor-o-novo/",
+  "texto": "Outubro a março: 9h00-12h30 e 14h00-17h30; abril a setembro: 10h00-13h00 e 14h30-18h30; encerra à segunda-feira"
+ },
+ {
+  "qid": "Q5049803",
+  "nome": "Castelo de Mértola",
+  "opening_hours": "Tu-Su 09:30-12:30,14:00-17:30; Jul-Sep Tu-Su 09:30-12:30,14:00-18:00; Jan 01,May 01,Dec 25 off",
+  "url": "https://www.visitportugal.com/pt-pt/content/castelo-de-mértola",
+  "texto": "9h30-12h30 / 14h00-17h30; 9h30-12h30 / 14h00-18h00 (julho, agosto, setembro); fechado 2ª feira, 1 jan, 1 mai, 25 dez"
+ },
+ {
+  "qid": "Q5049812",
+  "nome": "Castelo de Palmela",
+  "opening_hours": "Apr-Sep 08:00-20:00; Oct-Mar 10:00-18:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/castelo-de-palmela",
+  "texto": "1 abril - 30 setembro: 08:00-20:00; 1 outubro - 31 março: 10:00-18:00"
+ },
+ {
+  "qid": "Q5049817",
+  "nome": "Castelo de Portel",
+  "opening_hours": "Mo-Su 09:30-18:30; Jan 01,Dec 25 off",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-portel/",
+  "texto": "09h30-18h30; encerra 1 jan e 25 dez",
+  "nota": "O Centro de Interpretação do castelo abre 9h00-12h30 e 14h00-17h30 e encerra à segunda"
+ },
+ {
+  "qid": "Q5049824",
+  "nome": "Castelo de Santiago do Cacém",
+  "opening_hours": "Tu-Fr 10:00-12:00,14:00-17:00; Sa,Su 14:00-17:00; PH off",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-santiago-do-cacem/",
+  "texto": "10h00-12h00 / 14h00-17h00; fim de semana 14h00-17h00; encerra segunda-feira e feriados"
+ },
+ {
+  "qid": "Q5049828",
+  "nome": "Castelo de Sesimbra",
+  "opening_hours": "Mo-Su 07:00-19:00",
+  "url": "https://www.visitsesimbra.pt/to-visit/20/castelo-de-sesimbra",
+  "texto": "Verão: todos os dias, das 10 às 20 horas; Inverno: todos os dias, das 7 às 19 horas",
+  "nota": "Horário de inverno; no verão abre das 10h às 20h (o site não diz as datas das épocas). Entrada gratuita"
+ },
+ {
+  "qid": "Q5049839",
+  "nome": "Castelo e muralhas de Trancoso",
+  "opening_hours": "Jun-Sep 09:30-12:30,14:00-18:00; Oct-May 09:00-12:30,14:00-17:30; Dec 31 09:00-12:30; easter,May 01,Nov 01,Dec 24,Dec 25,Jan 01 off",
+  "url": "https://www.cm-trancoso.pt/turismo/",
+  "texto": "1 jun a 30 set: todos os dias 09h30-12h30 e 14h00-18h00; 1 out a 31 mai: 09h00-12h30 e 14h00-17h30; encerra dia de Páscoa, 1 mai, 1 nov, 24 e 25 dez, tarde de 31 dez e 1 jan"
+ },
+ {
+  "qid": "Q5049846",
+  "nome": "Castelo de Vila Viçosa",
+  "opening_hours": "Oct-May Tu 14:00-17:00; Oct-May We-Su 10:00-13:00,14:00-17:00; Jun,Sep Tu 14:00-17:00; Jun,Sep We-Su 10:00-13:00,14:00-18:00; Jul-Aug Tu-Su 10:00-13:00,14:00-18:00; Jan 01,easter,May 01,Dec 08,Dec 25 off",
+  "url": "https://www.fcbraganca.pt/visitas/",
+  "texto": "Out-Mai: 3.ª 14h-17h, 4.ª-Dom 10h-13h e 14h-17h; Jun e Set: 3.ª 14h-17h, 4.ª-Dom 10h-13h e 14h-18h; Jul-Ago: 3.ª-Dom 10h-13h e 14h-18h; encerra 1 jan, Domingo de Páscoa, 1 mai, 8 dez, 25 dez",
+  "nota": "Horário comum ao Paço Ducal (núcleos de Arqueologia e da Caça); última visita uma hora antes do fecho"
+ },
+ {
+  "qid": "Q5049850",
+  "nome": "Castelo do Alandroal",
+  "opening_hours": "24/7",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-alandroal/",
+  "texto": "Sempre aberto. Não encerra"
+ },
+ {
+  "qid": "Q5050363",
+  "nome": "Castelo de Aljezur",
+  "opening_hours": "24/7",
+  "url": "https://www.visitportugal.com/pt-pt/content/castelo-de-aljezur",
+  "texto": "Aberto diariamente com acesso livre."
+ },
+ {
+  "qid": "Q5050365",
+  "nome": "Castelo de Amieira",
+  "opening_hours": "We-Su 09:00-13:00,14:00-17:00",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-amieira-do-tejo/",
+  "texto": "Das 09h00 às 13h00 e das 14h00 às 17h00; encerra segunda e terça-feira"
+ },
+ {
+  "qid": "Q5050369",
+  "nome": "Castelo de Braga (restos), designadamente a Torre de Menagem",
+  "opening_hours": "off",
+  "url": "https://visitbraga.travel/highlights/monumentos/torre-de-menagem/",
+  "texto": "Temporariamente encerrado",
+  "nota": "Torre de Menagem encerrada temporariamente, sem data de reabertura indicada (Visit Braga, turismo municipal)"
+ },
+ {
+  "qid": "Q5050407",
+  "nome": "Castelo de Pombal",
+  "opening_hours": "Apr-Sep Tu-Su 10:00-13:00,14:00-18:00; Oct-Mar Tu-Su 10:00-13:00,14:00-17:00; Jan 01,easter,May 01,Dec 25 off",
+  "url": "https://www.cm-pombal.pt/visitar/o-que-visitar/galeria",
+  "texto": "De 1 abr a 30 set: 10h00-13h00 | 14h00-18h00; de 1 out a 31 mar: 10h00-13h00 | 14h00-17h00; encerra à segunda-feira e 1 jan, Domingo de Páscoa, 1 mai e 25 dez",
+  "nota": "Última entrada 15 minutos antes do fecho"
+ },
+ {
+  "qid": "Q5050421",
+  "nome": "Castelo de Terena",
+  "opening_hours": "24/7",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-terena/",
+  "texto": "Sempre aberto. Não encerra"
+ },
+ {
+  "qid": "Q5050437",
+  "nome": "Castelo de Viana do Alentejo",
+  "opening_hours": "Oct-Mar 09:30-13:00,14:00-17:30; Apr-Sep 10:00-13:00,14:00-18:00",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/castelo-de-viana-do-alentejo/",
+  "texto": "Inverno (1 out a 31 mar): 9h30-13h / 14h-17h30; Verão (1 abr a 30 set): 10h-13h / 14h-18h; não encerra"
+ },
+ {
+  "qid": "Q570733",
+  "nome": "Sé de Viseu",
+  "opening_hours": "Mo-Fr 08:00-12:00,14:00-19:00; Sa,Su 09:00-12:00,14:00-19:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/se-catedral-de-viseu",
+  "texto": "Segunda a sexta: 08h00-12h00 / 14h00-19h00; sábados e domingos: 09h00-12h00 / 14h00-19h00"
+ },
+ {
+  "qid": "Q66942404",
+  "nome": "Paço das Escolas",
+  "opening_hours": "Mo-Su 09:00-13:00,14:00-17:00",
+  "url": "https://visit.uc.pt/pt/info",
+  "texto": "Palácio Real / Biblioteca Joanina: Todos os dias 09H00 - 13H00 | 14H00 - 17H00",
+  "nota": "Últimas entradas 12h40 e 16h40 (Biblioteca Joanina); Torre da Universidade encerrada ao público"
+ },
+ {
+  "qid": "Q6898329",
+  "nome": "Igreja de São Pedro de Rates",
+  "opening_hours": "Tu-Sa 09:00-13:00,14:00-17:30; PH off",
+  "url": "https://www.cm-pvarzim.pt/territorio/povoa-cultural/museu-municipal/nucleo-rates/",
+  "texto": "Aberto de terça-feira a sábado (encerrado ao domingo, segunda-feira e feriados), das 9h00 às 13h00 e das 14h00 às 17h30",
+  "nota": "Horário do Núcleo Museológico da igreja; outra página da câmara indica 9h00-12h30 e 13h30-17h00"
+ },
+ {
+  "qid": "Q7111322",
+  "nome": "Castelo de Ourém",
+  "opening_hours": "Mar-Oct Tu-Su 10:00-13:00,14:00-18:00; Nov-Feb Tu-Su 09:00-13:00,14:00-17:00; Jan 01,easter,May 01,Nov 01,Dec 25 off",
+  "url": "https://museu.ourem.pt/",
+  "texto": "Castelo e Paço dos Condes: terça a domingo; março a outubro 10h-13h / 14h-18h; novembro a fevereiro 09h-13h / 14h-17h; encerra 1 jan, Domingo de Páscoa, 1 mai, 1 nov e 25 dez"
+ },
+ {
+  "qid": "Q7661942",
+  "nome": "Antiga Sinagoga de Tomar",
+  "opening_hours": "Apr-Sep Tu-Su 10:00-13:00,14:00-18:00; Oct-Mar Tu-Su 10:00-12:00,14:00-17:00; Jan 01,May 01,Dec 25 off",
+  "url": "https://www.cm-tomar.pt/index.php/visitar/o-que-visitar/sinagoga",
+  "texto": "Verão (abril a setembro): terça a domingo 10h-13h e 14h-18h; Inverno (outubro a março): terça a domingo 10h-12h e 14h-17h; encerrado 1 jan, 1 mai e 25 dez"
+ },
+ {
+  "qid": "Q8342841",
+  "nome": "Sé de Leiria, incluindo o claustro, o adro envolvente, a torre sineira e a casa do sineiro",
+  "opening_hours": "Mo-Sa 08:30-19:00; Su 10:00-19:30",
+  "url": "https://www.visitportugal.com/pt-pt/content/sé-catedral-de-leiria",
+  "texto": "Segunda a sábado: 08h30-19h00; domingo: 10h00-19h30"
+ },
+ {
+  "qid": "Q8342859",
+  "nome": "Sé de Portalegre",
+  "opening_hours": "Mo-Fr 09:00-17:00; Sa,Su 10:00-17:00",
+  "url": "https://www.visitalentejo.pt/pt/catalogo/o-que-fazer/museus-e-monumentos/catedral-de-portalegre/",
+  "texto": "2ª a 6ª feira das 09h00 às 17h00; sábados e domingos das 10h00 às 17h00",
+  "nota": "Confirmar horário ao fim de semana; não é visitável durante as celebrações"
+ },
+ {
+  "qid": "Q8963003",
+  "nome": "Castelo de São Filipe",
+  "opening_hours": "Tu-Su 08:00-20:00",
+  "url": "https://visitsetubal.com/cultura-patrimonio/forte-de-sao-filipe/",
+  "texto": "Forte: 3ª feira a Domingo | 8h00 - 20h00",
+  "nota": "Turismo municipal de Setúbal; o guia de eventos da câmara (maio 2026) indicava ter a dom 10h-13h e 14h-17h"
+ },
+ {
+  "qid": "Q9034352",
+  "nome": "Mosteiro de Leça do Balio, compreendendo a lâmina sepulcral de bronze",
+  "opening_hours": "We-Su 10:00-18:00",
+  "url": "https://www.visitportugal.com/pt-pt/content/mosteiro-de-leca-do-balio",
+  "texto": "De quarta-feira a domingo: 10:00-18:00; encerrado segundas e terças-feiras",
+  "nota": "Gerido pela Fundação Livraria Lello"
+ },
+ {
+  "qid": "Q9672205",
+  "nome": "Antiga Cadeia e Tribunal da Relação do Porto",
+  "opening_hours": "Tu-Su 10:00-18:00; Jan 01,easter,May 01,Dec 25 off",
+  "url": "https://cpf.pt/visitar/",
+  "texto": "Exposições: terça a domingo 10h-18h; encerrado 1 jan, 1 mai, Domingo de Páscoa e 25 dez",
+  "nota": "Centro Português de Fotografia (horário das exposições)"
+ },
+ {
+  "qid": "Q979100",
+  "nome": "Sé de Coimbra",
+  "opening_hours": "Mo-Sa 09:00-18:30; Su 10:00-12:30",
+  "url": "https://www.visitportugal.com/pt-pt/content/se-nova-de-coimbra",
+  "texto": "Segunda a sábado 9h00-18h30; domingo 10h00-12h30"
+ },
+ {
+  "qid": "Q99636",
+  "nome": "Elevador da Glória",
+  "opening_hours": "off",
+  "url": "https://www.carris.pt/descubra/frota/ascensores/",
+  "texto": "Ascensor da Glória (Encerrado temporariamente)",
+  "nota": "Fora de serviço desde setembro de 2025, segundo a Carris; sem data de reabertura"
+ }
+]
