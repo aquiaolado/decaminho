@@ -5,6 +5,7 @@ Gera, a partir do locais.js (que vem da base comum) e do lendas.js:
   terras/<concelho>/index.html   uma página por concelho: o que ver, por importância, e o passeio a pé
   locais/<local>/index.html      uma página por monumento nacional, de interesse público ou património mundial
   terras/index.html               lista de todos os concelhos
+  caminhos/<a>-<b>/index.html     «o que ver entre A e B» para as idas mais procuradas (14 nov 2026)
   sitemap.xml                     todas as páginas, com endereços https://decaminho.pt/...
 Correr depois de mudar os locais:   python3 ferramentas/paginas_site.py
 Até ao lançamento suave as páginas levam noindex (o robots.txt também fecha o site). No lançamento:
@@ -96,6 +97,98 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None):
 </html>
 '''
 
+# «O que ver entre A e B» (14 nov 2026): as idas mais procuradas. O corredor é a linha reta com 12 km para cada lado
+# (20 km nas idas com mais de 150 km; a página não pede rotas a ninguém); no site, «Ver a ida no mapa» calcula o caminho pela estrada.
+CIDADES = {'Lisboa': (38.7223, -9.1393), 'Porto': (41.1579, -8.6291), 'Coimbra': (40.2033, -8.4103), 'Braga': (41.5454, -8.4265),
+           'Faro': (37.0194, -7.9304), 'Évora': (38.5714, -7.9135), 'Aveiro': (40.6405, -8.6538), 'Viseu': (40.6566, -7.9125),
+           'Leiria': (39.7436, -8.8071), 'Setúbal': (38.5244, -8.8882), 'Guimarães': (41.4425, -8.2918), 'Viana do Castelo': (41.6932, -8.8329),
+           'Vila Real': (41.3006, -7.7441), 'Bragança': (41.8061, -6.7567), 'Guarda': (40.5373, -7.2676), 'Castelo Branco': (39.8222, -7.4909),
+           'Portalegre': (39.2967, -7.4285), 'Santarém': (39.2362, -8.6859), 'Beja': (38.0151, -7.8632), 'Tomar': (39.6036, -8.4153),
+           'Sintra': (38.8029, -9.3817), 'Óbidos': (39.3606, -9.1571), 'Lagos': (37.1028, -8.6730), 'Elvas': (38.8809, -7.1628),
+           'Chaves': (41.7406, -7.4689), 'Lamego': (41.0970, -7.8096), 'Peniche': (39.3558, -9.3811), 'Nazaré': (39.6012, -9.0701)}
+IDAS = [('Lisboa', x) for x in ('Porto', 'Faro', 'Coimbra', 'Évora', 'Tomar', 'Óbidos', 'Nazaré', 'Leiria', 'Setúbal', 'Sintra', 'Santarém',
+        'Elvas', 'Castelo Branco', 'Beja', 'Lagos', 'Peniche', 'Aveiro', 'Viseu', 'Guarda', 'Portalegre')] + \
+       [('Porto', x) for x in ('Braga', 'Guimarães', 'Coimbra', 'Aveiro', 'Viseu', 'Vila Real', 'Bragança', 'Viana do Castelo', 'Lamego',
+        'Chaves', 'Faro', 'Guarda')] + \
+       [('Coimbra', 'Viseu'), ('Coimbra', 'Tomar'), ('Coimbra', 'Leiria'), ('Coimbra', 'Guarda'), ('Évora', 'Faro'), ('Évora', 'Beja'),
+        ('Évora', 'Elvas'), ('Faro', 'Lagos'), ('Braga', 'Viana do Castelo')]
+
+# passagens pelo meio, para o corredor seguir o caminho habitual
+VIA = {('Lisboa', 'Porto'): ['Leiria', 'Coimbra', 'Aveiro'], ('Lisboa', 'Faro'): ['Setúbal', 'Beja'], ('Lisboa', 'Aveiro'): ['Leiria', 'Coimbra'],
+       ('Lisboa', 'Viseu'): ['Santarém', 'Coimbra'], ('Lisboa', 'Guarda'): ['Santarém', 'Castelo Branco'], ('Porto', 'Faro'): ['Coimbra', 'Leiria', 'Santarém', 'Évora', 'Beja'],
+       ('Lisboa', 'Lagos'): ['Setúbal'], ('Lisboa', 'Castelo Branco'): ['Santarém'], ('Porto', 'Guarda'): ['Viseu'], ('Lisboa', 'Coimbra'): ['Leiria']}
+
+
+def caminhos(M, PORQUE):
+    import math
+    def xy(la, lo): return (lo * 111.32 * math.cos(math.radians(39.5)), la * 110.57)
+    def km(a, b): return math.hypot(a[0] - b[0], a[1] - b[1])
+    pq, nomes = PORQUE.get('q', {}), PORQUE.get('n', {})
+    def pts(m):
+        c = norm(m['classif']); s = 12 if 'mundial' in c else 10 if 'monumento nacional' in c else 6
+        menos = 5 if re.match(r'(pelourinho|cruzeiro|padr[aã]o|marco|chafariz|fonte|lápide|lapide|casa |edif)', norm(m['nome'])) else 0
+        return s + (2 if m['img'] else 0) + (2.5 if m['wp'] else 0) + (4 if pq.get(m['qid']) else 0) - menos
+    cand = [m for m in M if m['g'] is not None and m['g'] < COM_PAGINA and (m['img'] or m['wp'])]
+    for m in cand: m['_xy'] = xy(m['lat'], m['lon'])
+    urls, lista = [], []
+    for a, b in IDAS:
+        P = [xy(*CIDADES[c]) for c in [a] + VIA.get((a, b), []) + [b]]; A, B = P[0], P[-1]
+        L = sum(km(P[i], P[i + 1]) for i in range(len(P) - 1)); larg = 20 if L > 150 else 12
+        perto = []
+        for m in cand:
+            best = None; acc = 0
+            for i in range(len(P) - 1):
+                p0, p1 = P[i], P[i + 1]; ls = km(p0, p1); ux, uy = (p1[0] - p0[0]) / ls, (p1[1] - p0[1]) / ls
+                dx, dy = m['_xy'][0] - p0[0], m['_xy'][1] - p0[1]; t = dx * ux + dy * uy
+                ok = (-3 if i == 0 else 0) < t < ls + (3 if i == len(P) - 2 else 0.001)
+                d = abs(dx * uy - dy * ux)
+                if ok and d <= larg and (best is None or d < best[0]): best = (d, acc + t)
+                acc += ls
+            if best: perto.append((best[1], m))
+        # os melhores de cada troço, para não ficarem todos à porta das cidades
+        tro = max(4, round(L / 40)); esc = []
+        for i in range(tro):
+            fat = sorted((x for x in perto if i * L / tro <= x[0] < (i + 1) * L / tro or (i == 0 and x[0] < 0) or (i == tro - 1 and x[0] >= L)), key=lambda x: -pts(x[1]))
+            esc += fat[:max(2, 18 // tro)]
+        esc = sorted({id(m): (t, m) for t, m in esc}.values(), key=lambda x: x[0])[:20]
+        if len(esc) < 3: continue
+        u = f'caminhos/{slug(a)}-{slug(b)}/'
+        de = lambda c: ('do ' if c == 'Porto' else 'de ') + e(c)
+        onde = lambda d, c: f'logo à saída {de(c)}' if d < 4 else f'a cerca de {round(d)} km {de(c)}'
+        nome = lambda m: nomes.get(m['qid']) or curto(m['nome'])
+        desc = f'O que ver entre {a} e {b}: {len(esc)} sítios classificados perto do caminho, de {nome(esc[0][1])} a {nome(esc[-1][1])}, com o desvio pela estrada no mapa.'
+        corpo = [f'<h2>O que ver entre {e(a)} e {e(b)}</h2>',
+                 f'<p class="lead">{len(esc)} sítios de património classificado perto do caminho, pela ordem em que os encontras. Cerca de {round(L)} km.</p>',
+                 f'<p><a class="btn" href="../../#ida={quote(a)};{quote(b)};2"><b>Ver a ida no mapa, com o desvio pela estrada</b></a></p>', '<ol>']
+        for t, m in esc:
+            ln = f'<a href="../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else e(nome(m))
+            corpo.append(f'<li><b>{ln}</b> <span class="note">· {e(m["conc"])} · {e(m["classif"])} · {onde(t, a)}</span>'
+                         + (f'<br>{e(pq[m["qid"]])}' if pq.get(m['qid']) else '') + '</li>')
+        corpo.append('</ol>')
+        corpo.append(f'<p class="note">As distâncias são aproximadas; no mapa calculamos o caminho e o desvio pela estrada. No sentido contrário: <a href="../{slug(b)}-{slug(a)}/">de {e(b)} para {e(a)}</a>.</p>')
+        corpo.append(f'<p><a href="../../terras/{slug(a)}/">O que ver em {e(a)}</a> · <a href="../../terras/{slug(b)}/">O que ver em {e(b)}</a> · <a href="../">Outros caminhos</a></p>')
+        ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': f'O que ver entre {a} e {b}', 'url': SITE + u,
+              'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': nome(m)} for i, (_, m) in enumerate(esc)]}
+        for (x, y, ux_) in ((a, b, u), (b, a, f'caminhos/{slug(b)}-{slug(a)}/')):
+            c2 = corpo if x == a else [c.replace(f'entre {e(a)} e {e(b)}', f'entre {e(b)} e {e(a)}') for c in corpo[:1]] + \
+                 [f'<p class="lead">{len(esc)} sítios de património classificado perto do caminho, pela ordem em que os encontras. Cerca de {round(L)} km.</p>',
+                  f'<p><a class="btn" href="../../#ida={quote(b)};{quote(a)};2"><b>Ver a ida no mapa, com o desvio pela estrada</b></a></p>', '<ol>'] + \
+                 [f'<li><b>{(chr(60) + "a href=" + chr(34) + "../../" + m["url"] + chr(34) + chr(62) + e(nome(m)) + "</a>") if "url" in m else e(nome(m))}</b> <span class="note">· {e(m["conc"])} · {e(m["classif"])} · {onde(L - t, b)}</span>'
+                  + (f'<br>{e(pq[m["qid"]])}' if pq.get(m['qid']) else '') + '</li>' for t, m in reversed(esc)] + ['</ol>',
+                  f'<p class="note">As distâncias são aproximadas; no mapa calculamos o caminho e o desvio pela estrada. No sentido contrário: <a href="../{slug(a)}-{slug(b)}/">de {e(a)} para {e(b)}</a>.</p>', corpo[-1]]
+            d2 = desc if x == a else f'O que ver entre {b} e {a}: {len(esc)} sítios classificados perto do caminho, de {nome(esc[-1][1])} a {nome(esc[0][1])}, com o desvio pela estrada no mapa.'
+            ld2 = dict(ld, name=f'O que ver entre {x} e {y}', url=SITE + ux_)
+            pth = raiz / ux_; pth.mkdir(parents=True, exist_ok=True)
+            (pth / 'index.html').write_text(pagina('../../', f'O que ver entre {x} e {y}', d2, '\n'.join(c2), ux_, ld2), encoding='utf-8')
+            urls.append(ux_); lista.append((x, y, ux_, len(esc)))
+    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais.</p>', '<ul>'] + \
+            [f'<li><a href="../{u}">{e(x)} → {e(y)}</a> <span class="note">· {n} sítios</span></li>' for x, y, u, n in sorted(lista, key=lambda r: (norm(r[0]), norm(r[1])))] + ['</ul>']
+    (raiz / 'caminhos').mkdir(exist_ok=True)
+    (raiz / 'caminhos' / 'index.html').write_text(pagina('../', 'Caminhos', 'O que ver entre duas terras de Portugal: património classificado perto do caminho, pela ordem em que o encontras.', '\n'.join(corpo), 'caminhos/'), encoding='utf-8')
+    print(f'Caminhos: {len(lista)} páginas.')
+    return urls
+
+
 
 def main():
     R = ler('locais.js', 'd')
@@ -109,7 +202,7 @@ def main():
         M.append({'nome': r[0], 'lat': r[1], 'lon': r[2], 'tipo': r[3], 'conc': r[4], 'classif': r[5], 'img': r[6],
                   'wp': r[7], 'qid': r[8], 'code': r[9], 'freg': r[11], 'alt': r[12], 'hor': r[14],
                   'forn': r[17], 'lic': r[18], 'noite': r[19]})
-    for d in ('terras', 'locais'):
+    for d in ('terras', 'locais', 'caminhos'):
         shutil.rmtree(raiz / d, ignore_errors=True)
     por_conc = defaultdict(list)
     for m in M:
@@ -197,10 +290,11 @@ def main():
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
         (p / 'index.html').write_text(pagina('../../', f'O que ver em {conc}', desc, '\n'.join(corpo), u, ld), encoding='utf-8')
         urls.append(u); lista.append((conc, u, len(cls)))
-    corpo = ['<h2>Terras</h2>', '<p class="lead">O património de cada concelho de Portugal, por ordem de importância.</p>', '<ul>'] + \
+    corpo = ['<h2>Terras</h2>', '<p class="lead">O património de cada concelho de Portugal, por ordem de importância. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/'] + sorted(urls)
+    urls += caminhos(M, PORQUE)
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/'] + sorted(set(urls) - {'caminhos/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
