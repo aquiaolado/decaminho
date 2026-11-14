@@ -5,14 +5,16 @@ Regras do Paulo (11 nov 2026): do OpenStreetMap só por regras: miradouros, casc
 museus, jardins e parques conhecidos, e pastelarias com doces conventuais. A recolha corre no portátil
 (ferramentas/recolher_camada2_osm.py, porque a nuvem não chega ao Overpass) e o resultado vai para a base comum
 (comum/lugares_osm.json no asfeiras). Correr:
-    python3 ferramentas/extras_site.py ../asfeiras/comum/lugares_osm.json
-e depois python3 ferramentas/versao_locais.py.
+    python3 ferramentas/extras_site.py ../asfeiras/comum/lugares_osm.json ../asfeiras/comum/lugares_natureza.json
+(o segundo ficheiro, natureza e percursos, desde 14 nov 2026: ferramentas/natureza_para_comum.py) e depois python3 ferramentas/versao_locais.py.
 Dados © contribuidores do OpenStreetMap, licença ODbL: a atribuição aparece no mapa e na privacidade.
 """
 import json, math, pathlib, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-TIPOS = ['miradouro', 'cascata', 'praia_fluvial', 'arvore_notavel', 'museu', 'jardim', 'doce_conventual']
+TIPOS = ['miradouro', 'cascata', 'praia_fluvial', 'arvore_notavel', 'museu', 'jardim', 'doce_conventual',
+         'percurso', 'area_protegida', 'estrada_panoramica', 'praia']
+NATUREZA = TIPOS[7:]
 
 
 def main():
@@ -43,9 +45,40 @@ def main():
         r = [nome, round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), x.get('horario') or x.get('opening_hours') or '', x.get('wikidata') or '']
         while len(r) > 4 and r[-1] == '': r.pop()
         out.append(r)
+    # natureza e percursos (comum/lugares_natureza.json): info curta e ligação; áreas protegidas com o contorno simplificado
+    contornos, ba_fluv = {}, []
+    if len(sys.argv) > 2:
+        nat = json.load(open(sys.argv[2], encoding='utf-8'))
+        ba_fluv = nat.get('bandeira_azul_fluviais', [])
+        for x in nat['lugares']:
+            t = x['tipo_lugar']
+            if t not in NATUREZA: continue
+            info, url = [], x.get('site', '')
+            if t == 'percurso':
+                if x.get('ref') and x['ref'].lower() not in x['nome'].lower(): info.append(x['ref'])
+                info.append(f"{x['km']:.1f} km".replace('.', ',')); info.append('circular' if x.get('circular') else 'linear')
+                if x['id'].startswith('osm-r'): url = 'https://hiking.waymarkedtrails.org/#route?id=' + x['id'][5:]
+            elif t == 'area_protegida':
+                info.append(x.get('classe', 'Área protegida'))
+                if x.get('km2'): info.append(f"{x['km2']:,.0f} km²".replace(',', ' ') if x['km2'] >= 10 else f"{x['km2']:.1f} km²".replace('.', ','))
+                if not url and x.get('wikidata'): url = 'https://www.wikidata.org/wiki/' + x['wikidata']
+            elif t == 'estrada_panoramica':
+                info.append(f"{x['km']:.0f} km com vista")
+            elif t == 'praia':
+                if x.get('bandeira_azul'): info.append('Bandeira Azul')
+            r = [x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), '', x.get('wikidata', ''), ' · '.join(info), url]
+            while len(r) > 4 and r[-1] == '': r.pop()
+            if t == 'area_protegida' and x.get('contorno'): contornos[id(r)] = x['contorno']
+            out.append(r)
+    # praias fluviais com Bandeira Azul (Turismo de Portugal), pela proximidade (400 m)
+    for r in out:
+        if r[3] == TIPOS.index('praia_fluvial') and any(math.hypot((r[1] - a) * 111000, (r[2] - b) * 87000) < 400 for a, b in ba_fluv):
+            while len(r) < 7: r.append('')
+            r[6] = 'Bandeira Azul'
     out.sort(key=lambda r: (r[3], r[1], r[2]))
-    corpo = json.dumps({'t': TIPOS, 'd': out, 'data': src.get('data', '')}, ensure_ascii=False, separators=(',', ':'))
-    (raiz / 'extras.js').write_text('// Camada 2 do De Caminho (OpenStreetMap por regras, ODbL). Gerado por ferramentas/extras_site.py a partir da base comum: não editar à mão.\nconst EXTRAS = ' + corpo + ';\n', encoding='utf-8')
+    areas = [[i, contornos[id(r)]] for i, r in enumerate(out) if id(r) in contornos]
+    corpo = json.dumps({'t': TIPOS, 'd': out, 'a': areas, 'data': src.get('data', '')}, ensure_ascii=False, separators=(',', ':'))
+    (raiz / 'extras.js').write_text('// Camada 2 do De Caminho (por regras: OpenStreetMap ODbL; Turismo de Portugal e ICNF CC BY 4.0). Gerado por ferramentas/extras_site.py a partir da base comum: não editar à mão.\nconst EXTRAS = ' + corpo + ';\n', encoding='utf-8')
     from collections import Counter
     c = Counter(TIPOS[r[3]] for r in out)
     print(f'extras.js: {len(out)} sítios ({", ".join(f"{k} {v}" for k, v in c.most_common())}); {fora} já eram património oficial.')

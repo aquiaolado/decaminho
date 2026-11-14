@@ -1,0 +1,6 @@
+SELECT ?i ?iLabel ?clsLabel ?c WHERE {
+ VALUES ?cls { wd:Q728904 wd:Q179049 wd:Q759882 wd:Q23790 wd:Q46169 wd:Q1324355 wd:Q2981866 }
+ ?i wdt:P31 ?cls; wdt:P17 wd:Q45; wdt:P625 ?c.
+ FILTER(geof:longitude(?c) < -13)
+ SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". }
+}
