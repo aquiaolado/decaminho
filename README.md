@@ -24,3 +24,7 @@ respostas guardadas em memória e atribuição no rodapé. Sem rede, o site volt
 
 `terras/` (uma página por concelho), `locais/` (uma por monumento nacional, de interesse público ou património mundial) e `sitemap.xml` são gerados por `python3 ferramentas/paginas_site.py`, a partir do `locais.js` e do `lendas.js`: correr de novo sempre que estes mudarem. Cada página de local abre o mapa no sítio com `#ver=lat,lon`.
 Até ao lançamento suave as páginas levam `noindex`. No lançamento (dezembro de 2026): `python3 ferramentas/paginas_site.py --publico`, tirar o `noindex` do `index.html` e das páginas fixas, e trocar o `robots.txt` por `Allow: /` com `Sitemap: https://decaminho.pt/sitemap.xml`.
+
+## Fotografias de dia e de noite (13 nov 2026)
+
+A ficha mostra um botão ☀ Dia / ☾ Noite quando o local tem as duas fotografias (coluna 19 do `locais.js`, campo `imagem_noite` da base comum), e escolhe sozinha a de noite depois do pôr do sol. Autor e licença da fotografia à vista vêm do Commons. As fotografias de noite recolhem-se com `python3 ferramentas/fotos_noite.py ../asfeiras/comum/lugares_patrimonio.json` (Wikidata P3451 e Commons, gratuito); depois, `locais_site.py`, `versao_locais.py` e `paginas_site.py`. Regras e campo para contributos: `docs/decaminho/fotos-dia-noite.md` no asfeiras.
