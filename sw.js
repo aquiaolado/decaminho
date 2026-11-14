@@ -1,6 +1,6 @@
 // De Caminho: guarda o site no aparelho para abrir depressa e funcionar com pouca rede.
 // O locais.js, o lendas.js e o notas.js têm a versão no endereço (ferramentas/versao_locais.py atualiza-a aqui e no index.html).
-const CACHE = 'decaminho-locais.js?v=82ea8c3285-notas.js?v=fec6c8f5ac-lendas.js?v=6e044cf3dc-extras.js?v=12a3bdd13c';
+const CACHE = 'decaminho-locais.js?v=7ddcacb18e-notas.js?v=fec6c8f5ac-lendas.js?v=6e044cf3dc-extras.js?v=12a3bdd13c';
 // bibliotecas no próprio site desde 13 nov 2026 (lib/), sem CDNs
 const FIXOS = ['lib/leaflet/leaflet.js', 'lib/leaflet/leaflet.css', 'lib/supercluster.min.js', 'lib/maplibre/maplibre-gl.js', 'lib/maplibre/maplibre-gl.css', 'lib/maplibre/leaflet-maplibre-gl.js'];
 // mapa: o que já se viu fica guardado no aparelho para funcionar sem rede (até MAX_MAPA pedidos; os mais antigos saem)
@@ -8,7 +8,7 @@ const MAPA = 'decaminho-mapa-1', MAX_MAPA = 3000;
 const ehMapa = u => u.hostname === 'tiles.openfreemap.org' || u.hostname === 'tile.openstreetmap.org';
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=82ea8c3285', 'notas.js?v=fec6c8f5ac', 'extras.js?v=12a3bdd13c', 'lendas.js?v=6e044cf3dc', 'desvio.js', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=7ddcacb18e', 'notas.js?v=fec6c8f5ac', 'extras.js?v=12a3bdd13c', 'lendas.js?v=6e044cf3dc', 'desvio.js', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
