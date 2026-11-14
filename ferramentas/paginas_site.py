@@ -100,6 +100,8 @@ def main():
     R = ler('locais.js', 'd')
     try: LENDAS = ler('lendas.js', None)
     except (OSError, ValueError): LENDAS = {'l': [], 'q': {}}
+    try: PORQUE = ler('porque.js', None)  # «Porquê parar» (14 nov 2026)
+    except (OSError, ValueError): PORQUE = {'q': {}}
     M = []
     for r in R:
         r = list(r) + [''] * (20 - len(r))
@@ -129,10 +131,13 @@ def main():
         desc = f'{nome}, {m["classif"].lower()}, em {lugar}. Onde fica, horário quando o há, e o que mais ver perto, no De Caminho.'
         perto = sorted((x for x in por_conc[m['conc']] if x is not m and x['g'] is not None and x['g'] < 3),
                        key=lambda x: (x['lat'] - m['lat']) ** 2 + ((x['lon'] - m['lon']) * 0.78) ** 2)[:6]
+        pq = PORQUE.get('q', {}).get(m['qid'], '') if m['qid'] else ''
+        if pq: desc = pq if len(pq) <= 300 else pq[:297].rsplit(' ', 1)[0] + '…'
         lendas = [LENDAS['l'][i] for i in LENDAS.get('q', {}).get(m['qid'], [])] if m['qid'] else []
         corpo = [f'<h2>{e(nome)}</h2>', f'<p class="lead">{e(m["classif"])} · {e(m["tipo"].capitalize()) if m["tipo"] else "Património"} · {e(lugar)}</p>']
         if nome != m['nome']: corpo.append(f'<p class="note">{e(m["nome"])}</p>')
         if m['alt']: corpo.append(f'<p>Também conhecido como {e(m["alt"])}.</p>')
+        if pq: corpo.append(f'<div class="card"><p><b>Porquê parar</b></p><p>{e(pq)}</p></div>')
         dia = m['img'] if m['img'] != m['noite'] else ''
         if dia: corpo.append(f'<p><img src="{thumb(dia)}" alt="Fotografia: {e(nome)}" loading="lazy" style="width:100%;height:auto;border-radius:12px"></p>')
         if m['noite']:  # fotografia de noite (13 nov 2026), com ligação para o autor e a licença no Commons
@@ -155,7 +160,7 @@ def main():
             corpo.append(f'<h3>Mais para ver em {e(m["conc"])}</h3><ul>' + ''.join(
                 f'<li>{"<a href=" + chr(34) + "../../" + x["url"] + chr(34) + ">" + e(curto(x["nome"])) + "</a>" if "url" in x else e(curto(x["nome"]))} <span class="note">· {e(x["classif"])}</span></li>' for x in perto) + '</ul>')
         corpo.append(f'<p><a href="../../terras/{slug(m["conc"])}/">Tudo o que ver em {e(m["conc"])}</a> · <a href="../../#pe={e(m["conc"])};120">Passear a pé em {e(m["conc"])}</a></p>')
-        ld = {'@context': 'https://schema.org', '@type': 'TouristAttraction', 'name': nome, 'description': m['classif'],
+        ld = {'@context': 'https://schema.org', '@type': 'TouristAttraction', 'name': nome, 'description': pq or m['classif'],
               'geo': {'@type': 'GeoCoordinates', 'latitude': m['lat'], 'longitude': m['lon']},
               'address': {'@type': 'PostalAddress', 'addressLocality': m['conc'], 'addressCountry': 'PT'},
               'url': SITE + m['url']}

@@ -37,6 +37,9 @@ button,label.btn{position:relative;font:inherit;border:1px solid var(--line);bac
 .xa span{border-color:#4f7a3a}
 .nat{list-style:none;padding:0;margin:.3rem 0 1rem}.nat li{padding:.35rem 0;border-bottom:1px solid var(--line,#e5ddd0)}.nat small{color:var(--mut,#6b6358)}
 .xi span{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--card);border:1.5px solid var(--acc2);font-size:12px;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+button.ouvir{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
+button.ouvir[aria-pressed=true]{background:var(--card);color:var(--acc)}
+.lenda.pq{border-left-color:var(--acc)}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 .leaflet-control-attribution a{color:#7a2e1f}
 button:hover{filter:brightness(.97)}
@@ -513,6 +516,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script src="locais.js?v=3c066f14d7"></script>
 <script src="notas.js?v=fec6c8f5ac"></script>
 <script src="lendas.js?v=6e044cf3dc"></script>
+<script src="porque.js?v=589513a7b0"></script>
 <script src="extras.js?v=12a3bdd13c"></script>
 <script src="desvio.js"></script>
 <script>
@@ -878,12 +882,14 @@ function card(x){
     ${popName(m)?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a 10/11/2026; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
+    ${porqueCard(m)}
     ${lendasCard(m)}
     ${notaCard(m)}
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     ${m.forn?`<div class="forn">Dados fornecidos por <b>${esc(m.forn)}</b>${m.lic?' · '+esc(m.lic):''}</div>`:''}
     <div class="src">Fonte: ${[m.forn?esc(m.forn):'',m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>.</div>
     <div class="acts">
+      ${'speechSynthesis' in window?`<button type="button" class="ouvir" data-ouvir="${M.indexOf(m)}" aria-pressed="false">▶ Ouvir</button>`:''}
       <a class="go" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}">Ir para lá</a>
       <button type="button" class="vis ${KNOWN.has(key(m))?'on':''}" data-vis="${M.indexOf(m)}" aria-pressed="${KNOWN.has(key(m))}">${KNOWN.has(key(m))?'✓ Visto':'Marcar como visto'}</button>
       ${m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Ficha oficial</a>`:m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Mais dados</a>`:''}
@@ -892,6 +898,31 @@ function card(x){
     </div></div></div>`;
 }
 const WPC=new Map();
+// «Porquê parar» (porque.js, 14 nov 2026): duas ou três frases nossas, escritas para ouvir; sem elas, a Wikipédia
+function porqueDe(m){ return (typeof PORQUE!=='undefined'&&m.qid&&PORQUE.q[m.qid])||''; }
+function porqueCard(m){ const t=porqueDe(m); return t?`<div class="lenda pq"><div class="lk">Porquê parar</div><div>${esc(t)}</div></div>`:''; }
+async function wpTexto(m){ if(!m.wp) return ''; try{ let txt=WPC.get(m.wp); if(txt===undefined){ const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(m.wp,txt); } return txt; }catch(e){ return ''; } }
+function contaSe(r){ return /^(conta-se|diz-se|reza a lenda|segundo a lenda)/i.test(r)?r:'Conta-se que… '+r; }
+function frases(t,n){ return String(t||'').split(/(?<=[.!?])\s+/).slice(0,n).join(' '); }
+// o que se diz em voz alta quando já se está no sítio: o porquê (ou a Wikipédia), a lenda e o «Sabias que…»
+async function historia(m,longa){
+  const nm=popName(m)||short(m.nome).replace('…',''), p=porqueDe(m), out=[];
+  out.push(p||frases(await wpTexto(m),longa?3:2));
+  if(longa){
+    const l=lendasDe(m).proprias[0]; if(l) out.push(contaSe(l.r));
+    const n=notaDe(m); if(n){ const [terra,rei,ano,fg,orago]=n; if(rei) out.push('Sabias que '+terra+' recebeu foral de '+rei+' em '+ano+'?'); else if(orago) out.push('O padroeiro da freguesia era '+orago+'.'); }
+  }
+  const t=out.filter(Boolean).join(' ');
+  return longa?nm+'. '+(t||'Ainda não temos a história deste sítio. Se a souberes, conta-nos.'):t;
+}
+let FALA=null;
+function calar(){ if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent='▶ Ouvir'; FALA=null; } }
+function falar(txt,b){ calar(); const u=new SpeechSynthesisUtterance(txt.replace(/(\d+),(\d+) km/g,'$1 vírgula $2 quilómetros').replace(/\bséc\.\s*/g,'século ')); u.lang='pt-PT'; u.rate=.97;
+  const v=speechSynthesis.getVoices().find(v=>v.lang==='pt-PT')||speechSynthesis.getVoices().find(v=>/^pt/.test(v.lang)); if(v) u.voice=v;
+  if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent='■ Parar'; u.onend=u.onerror=()=>{ if(FALA===b) calar(); }; }
+  speechSynthesis.speak(u); }
+document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
 async function wpDesc(m){
   const el=$('wpd'); if(!el||!m.wp) return;
   try{
@@ -953,7 +984,8 @@ function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block
 function alertUser(x){
   const nm=short(x.m.nome).replace('…','');
   const lp=lendasDe(x.m).proprias[0];
-  const msg=(aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.')+(lp?' Tem uma lenda: '+lp.t+'.':'');
+  const pq=frases(porqueDe(x.m),1);
+  const msg=(aqui(x.d)?'Aqui mesmo tens '+nm+'.':'De caminho, '+distTxt(x).plain+', tens '+nm+'.')+(pq?' '+pq:'')+(lp?' Tem uma lenda: '+lp.t+'.':'');
   // o cartão já mostra o mesmo: o aviso por cima só faz sentido em viagem, com o GPS ligado
   if(watch!=null){ $('toast').textContent=msg; $('toast').style.display='block';
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
@@ -1329,7 +1361,7 @@ async function planTick(){
   if(d<0.04){ next.done=true; viu(next.m); conta('paragem'); const i=plan.stops.indexOf(next);
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
     let msg='Chegaste a '+short(next.m.nome).replace('…','')+'.';
-    if(next.m.wp){ try{ let txt=WPC.get(next.m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+next.m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(next.m.wp,txt);} if(txt) msg+=' '+txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} }
+    { const h=await historia(next.m,false); if(h) msg+=' '+h; const l=lendasDe(next.m).proprias[0]; if(l) msg+=' '+contaSe(l.r); }
     if(plan.pause&&plan.pause.after===i) msg+=' A seguir, é hora da pausa.';
     speak(msg); renderPlan(); drawPlan(false); return; }
   const w=walkMin(pos,next), late=Math.round(nowMin()+w-next.arr);
@@ -1517,7 +1549,7 @@ function collection(c){
   if(!n) return ''; const pc=Math.round(100*k/n);
   return `<div class="coll">Já viste <b>${k}</b> de <b>${n}</b> locais de património num raio de 1,5 km.<div class="bar"><i style="width:${pc}%"></i></div></div>`;
 }
-async function story(m){ let msg=''; if(m.wp){ try{ let txt=WPC.get(m.wp); if(txt===undefined){const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(m.wp,txt);} if(txt) msg=txt.split(/(?<=\.)\s/).slice(0,2).join(' '); }catch(e){} } return msg; }
+async function story(m){ return historia(m,false); }
 function startDeriva(){
   const [h,mi]=$('pt').value.split(':').map(Number);
   plan.stops=[]; plan.pause=null; plan.run=true;
