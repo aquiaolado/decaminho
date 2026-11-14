@@ -20,7 +20,7 @@ ferramentas/fotos_noite.py).
 import json, pathlib, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-CAB = ('// Locais do De Caminho. Gerado por ferramentas/locais_site.py a partir de comum/lugares_patrimonio.json (asfeiras): '
+CAB = ('// Locais do De Caminho. Gerado por ferramentas/locais_site.py a partir de comum/lugares_patrimonio.json (base comum): '
        'não editar à mão. Depois de mudar, correr ferramentas/versao_locais.py.\nconst RAW = ')
 CAMPOS = ['nome', 'lat', 'lon', 'tipo_lugar', 'concelho', 'classificacao', 'imagem', 'wikipedia', 'wikidata',
           'codigo_patrimonio', 'protecao', 'freguesia', 'nomes_antigos', 'sipa', 'horario', 'horario_fonte', 'aviso',

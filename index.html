@@ -6,7 +6,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7a2e1f">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>De Caminho</title>
+<title>De Caminho · Aproveita cada ida.</title>
+<meta name="description" content="O que vale a pena ver no teu caminho e cabe no tempo que tens, a começar pelo património oficial: paragens na estrada, passeios a pé pelas cidades e vilas, e o que há de A para B.">
+<link rel="canonical" href="https://decaminho.pt/">
+<meta property="og:title" content="De Caminho"><meta property="og:description" content="O que vale a pena ver no teu caminho e cabe no tempo que tens, a começar pelo património oficial: paragens na estrada, passeios a pé pelas cidades e vilas, e o que há de A para B."><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/"><meta property="og:image" content="https://decaminho.pt/marca/partilha.png"><meta name="twitter:card" content="summary">
 <link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="marca/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -303,7 +307,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .leva b{display:block;font:600 17px Fraunces,serif;margin-bottom:2px}
 #entrada .leva span{font-size:13.5px;color:var(--mut)}
 #entrada .exlbl{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);margin:4px 0 8px}
-#entrada .exlbl+.excard,#entrada #extel{cursor:pointer;margin-bottom:22px}
+#entrada .exlbl+.excard{margin-bottom:22px}#entrada #extel{cursor:pointer}
 #entrada .emodos{display:grid;gap:8px}
 #entrada .emodo{display:flex;gap:12px;align-items:center;text-align:left;border-radius:14px;padding:11px 13px;width:100%}
 #entrada .emodo i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--acc)}
@@ -395,7 +399,8 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
         </div>
         <div class="so-tel">
           <div class="exlbl"><span>Assim fica no teu ecrã</span><span class="extag">Exemplo · Tomar</span></div>
-          <div id="extel" class="excard exlst" role="button" tabindex="0" aria-label="Ver o que há em Tomar"><p class="exw">A preparar o exemplo…</p></div>
+          <div class="excard"><div id="extel" class="exlst"><p class="exw">A preparar o exemplo…</p></div>
+            <div class="exf"><button type="button" class="pri" id="extelgo">Ver o que há em Tomar</button></div></div>
           <div class="exlbl"><span>Ou escolhe como</span></div>
           <div class="emodos">
             <button type="button" class="emodo" data-modo="plan"><i><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="m9 21 2.5-6 2.5 2v4"/><path d="M8 11l3-3 3 1 2 3 2 1"/><path d="m11 8-1 6"/></svg></i><span><b>Passeio a pé numa cidade ou vila</b><small>Em círculo, pelo centro histórico, no tempo que tens</small></span></button>
@@ -510,9 +515,9 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="locais.js?v=3c066f14d7"></script>
-<script src="notas.js?v=fec6c8f5ac"></script>
-<script src="lendas.js?v=6e044cf3dc"></script>
+<script src="locais.js?v=1de23203e8"></script>
+<script src="notas.js?v=89a7d0ebe2"></script>
+<script src="lendas.js?v=bd61d1c2a3"></script>
 <script src="extras.js?v=12a3bdd13c"></script>
 <script src="desvio.js"></script>
 <script>
@@ -1782,7 +1787,7 @@ function idaDoEndereco(){
       const near=M.filter(m=>Math.abs(m.lat-T.lat)<.05&&Math.abs(m.lon-T.lon)<.06&&!semProt(m)).map(m=>({m,d:dist(T.lat,T.lon,m.lat,m.lon)})).filter(x=>x.d<4)
         .map(x=>(x.r=scoreOf(x.m)/(1+x.d*.4),x)).sort((p,q)=>q.r-p.r).slice(0,3);
       $('extel').innerHTML=near.map(x=>linha(x.m,km(x.d),est(x.m))).join('');
-      $('extel').onclick=()=>ir('Tomar'); $('extel').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();ir('Tomar');}};
+      $('extel').onclick=$('extelgo').onclick=()=>ir('Tomar');
       // juntar ao ecrã principal (não aparece se já abriu como aplicação)
       const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
       if(!app){ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);

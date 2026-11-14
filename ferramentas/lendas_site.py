@@ -29,7 +29,7 @@ for l in src:
             Q.setdefault(m.group(1), []).append(i)
     if not l['lugares'] and l.get('freguesia'):
         F.setdefault(norm(l['freguesia']) + '|' + norm(l['concelho']), []).append(i)
-out = ('// Lendas do De Caminho. Gerado por ferramentas/lendas_site.py a partir de comum/lendas.json (asfeiras): '
+out = ('// Lendas do De Caminho. Gerado por ferramentas/lendas_site.py a partir de comum/lendas.json (base comum): '
        'não editar à mão.\nconst LENDAS = ' + json.dumps({'l': L, 'q': Q, 'f': F}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 (raiz / 'lendas.js').write_text(out, encoding='utf-8')
 print(len(L), 'lendas;', len(Q), 'locais;', len(F), 'freguesias')
