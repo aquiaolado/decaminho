@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
 <link rel="preconnect" href="https://commons.wikimedia.org">
 <link rel="preconnect" href="https://router.project-osrm.org">
+<link rel="preconnect" href="https://routing.openstreetmap.de">
 <link rel="preload" as="script" href="lib/leaflet/leaflet.js">
 <link rel="stylesheet" href="lib/leaflet/leaflet.css">
 <link href="fontes/fontes.css" rel="stylesheet">
@@ -519,17 +520,21 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script src="locais.js?v=f948b673ee"></script>
-<script src="notas.js?v=89a7d0ebe2"></script>
-<script src="lendas.js?v=bd61d1c2a3"></script>
 <script src="porque.js?v=16d8f68a2f"></script>
-<script src="extras.js?v=12a3bdd13c"></script>
 <script src="desvio.js"></script>
+<script>
+// 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
+// estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c'};
+</script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
 // e, desde 14 nov 2026, natureza e percursos: percursos pedestres (OSM e Turismo de Portugal), áreas protegidas (ICNF e OSM),
 // estradas panorâmicas (OSM) e praias, com a Bandeira Azul do Turismo de Portugal
-const XT=(typeof EXTRAS!=='undefined')?EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||'',info:r[6]||'',url:r[7]||''})):[];
-const XA=(typeof EXTRAS!=='undefined'&&EXTRAS.a)?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[];
+let XT=[], XA=[];
+function prepX(){ if(typeof EXTRAS==='undefined'||XT.length) return;
+XT=EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||'',info:r[6]||'',url:r[7]||''}));
+XA=EXTRAS.a?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[]; }
 const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️'};
 const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia'};
 // de que zoom para cima aparece cada tipo no mapa
@@ -984,7 +989,14 @@ async function imgCredit(m){
     if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file)+'">foto'+nt+(c.a?' de '+esc(c.a):'')+'</a>'+(c.l?' ('+esc(c.l)+')':'');
   }catch(e){ if($('imgcred')===el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file)+'">foto'+nt+' do Wikimedia Commons</a>'; }
 }
-function showHero(x){ $('hero').innerHTML=card(x); wpDesc(x.m); ligarDN(x.m); imgCredit(x.m); }
+let HERO_X=null;
+function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarDN(x.m); imgCredit(x.m); }
+
+// camadas que chegam depois (ver DEPOIS, no início)
+function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
+  sc.onload=()=>{ if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  document.body.appendChild(sc); } }
+if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
 let toastT;
 function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block'; clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
@@ -1652,9 +1664,7 @@ function corredor(line,f){
 }
 async function rotaCarro(A,B){
   try{
-    const ctl=new AbortController(), tm=setTimeout(()=>ctl.abort(),10000), c=p=>(+p.lon).toFixed(5)+','+(+p.lat).toFixed(5);
-    const r=await fetch('https://router.project-osrm.org/route/v1/driving/'+c(A)+';'+c(B)+'?overview=simplified&geometries=geojson',{signal:ctl.signal}); clearTimeout(tm);
-    const rt=((await r.json()).routes||[])[0]; if(!rt) throw 0;
+    const rt=await Desvio.rota(A,B); // OSRM, com o servidor de carro da FOSSGIS como plano B (desvio.js)
     return {line:rt.geometry.coordinates.map(([lon,lat])=>({lat,lon})),km:rt.distance/1000,min:rt.duration/60,real:true};
   }catch(e){ return {line:[A,B],km:dist(A.lat,A.lon,B.lat,B.lon),min:null,real:false}; }
 }

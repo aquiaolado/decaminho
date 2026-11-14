@@ -32,6 +32,10 @@
     pe: 'https://routing.openstreetmap.de/routed-foot/table/v1/driving/',
     bicicleta: 'https://routing.openstreetmap.de/routed-bike/table/v1/driving/'
   };
+  // plano B (14 nov 2026): se o servidor principal recusar ou demorar, tenta o outro servidor gratuito para o mesmo perfil
+  // (carro: o perfil de carro da FOSSGIS) e deixa o principal de lado durante 10 minutos.
+  const RESERVA = { carro: 'https://routing.openstreetmap.de/routed-car/table/v1/driving/' };
+  const emBaixo = {}, PAUSA = 10 * 60 * 1000;
   const MAX_PONTOS = 40, INTERVALO = 1100, ESPERA = 9000;
   const cache = new Map(), MAX_CACHE = 300;
   const ultimo = {};      // hora do último pedido a cada servidor
@@ -62,8 +66,17 @@
 
   // tabela OSRM: distâncias (m) e tempos (s) das origens aos destinos (índices em pts)
   async function tabela(pts, origens, destinos, perfil) {
+    const prim = servidor(perfil), res = RESERVA[perfil];
+    if (res && (emBaixo[prim] || 0) > Date.now()) return tabelaEm(res, pts, origens, destinos);
+    try { return await tabelaEm(prim, pts, origens, destinos); }
+    catch (e) {
+      if (!res || /demasiados|não há caminho/.test(e.message)) throw e;
+      emBaixo[prim] = Date.now() + PAUSA;
+      return tabelaEm(res, pts, origens, destinos);
+    }
+  }
+  async function tabelaEm(base, pts, origens, destinos) {
     if (pts.length > MAX_PONTOS) throw new Error('demasiados pontos para um pedido (' + pts.length + ')');
-    const base = servidor(perfil);
     const url = base + pts.map(coord).join(';') + '?annotations=distance,duration' +
       (origens ? '&sources=' + origens.join(';') : '') + (destinos ? '&destinations=' + destinos.join(';') : '');
     if (cache.has(url)) return cache.get(url);
@@ -125,5 +138,20 @@
     return tabela(pontos, null, null, perfil);
   }
 
-  g.Desvio = { distancias, desvios, matriz, linhaReta, MAX_PONTOS, atribuicao: 'Percursos: OSRM / FOSSGIS, dados © OpenStreetMap' };
+  // caminho completo de carro (para «a ida toda»), com o mesmo plano B
+  async function rota(A, B) {
+    const c = p => (+p.lon).toFixed(5) + ',' + (+p.lat).toFixed(5), q = c(A) + ';' + c(B) + '?overview=simplified&geometries=geojson';
+    const bases = ['https://router.project-osrm.org/route/v1/driving/', 'https://routing.openstreetmap.de/routed-car/route/v1/driving/'];
+    if ((emBaixo[SERV.carro] || 0) > Date.now()) bases.reverse();
+    let erro;
+    for (const b of bases) {
+      const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null, t = ctl && setTimeout(() => ctl.abort(), 12000);
+      try { const r = await fetch(b + q, ctl ? { signal: ctl.signal } : {}); if (!r.ok) throw new Error('OSRM respondeu ' + r.status); const j = await r.json(); if (j.code !== 'Ok' || !j.routes || !j.routes[0]) throw new Error('OSRM: ' + (j.message || j.code)); return j.routes[0]; }
+      catch (e) { erro = e; if (b === bases[0] && /project-osrm/.test(b)) emBaixo[SERV.carro] = Date.now() + PAUSA; }
+      finally { if (t) clearTimeout(t); }
+    }
+    throw erro;
+  }
+
+  g.Desvio = { distancias, desvios, matriz, linhaReta, rota, MAX_PONTOS, atribuicao: 'Percursos: OSRM / FOSSGIS, dados © OpenStreetMap' };
 })(typeof window !== 'undefined' ? window : globalThis);
