@@ -1,4 +1,7 @@
 # De Caminho: compressão e cache (Hostinger / LiteSpeed). Se algum módulo não existir, a regra é ignorada.
+# página de erro própria (em vez da do alojamento) e sem listagem de pastas
+ErrorDocument 404 /404.html
+Options -Indexes
 <IfModule mod_mime.c>
   AddType application/manifest+json .webmanifest
 </IfModule>
@@ -14,6 +17,19 @@
   <If "%{REQUEST_URI} =~ m#^/lib/#">
     Header set Cache-Control "public, max-age=2592000"
   </If>
+  # lendas.js, notas.js e extras.js também levam ?v=versão
+  <FilesMatch "^(lendas|notas|extras)\.js$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # tipos de letra e imagens da marca: um mês (o fontes.css e o lema.js não, para as mudanças chegarem logo)
+  <If "%{REQUEST_URI} =~ m#^/(fontes/.+\.woff2|marca/.+\.(png|svg))$#">
+    Header set Cache-Control "public, max-age=2592000"
+  </If>
+  # segurança e privacidade: outros sites não recebem o endereço completo da página (que pode ter #pe=… ou ?…),
+  # o GPS só pode ser pedido pelo próprio site, e o navegador não adivinha tipos de ficheiro
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Permissions-Policy "geolocation=(self), camera=(self), microphone=(), payment=()"
   # o sw.js e as páginas têm de ser sempre verificados
   <FilesMatch "^(sw\.js|index\.html|desvio\.js)$">
     Header set Cache-Control "no-cache"
