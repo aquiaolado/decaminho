@@ -17,8 +17,8 @@ Options -Indexes
   <If "%{REQUEST_URI} =~ m#^/lib/#">
     Header set Cache-Control "public, max-age=2592000"
   </If>
-  # lendas.js, notas.js e extras.js também levam ?v=versão
-  <FilesMatch "^(lendas|notas|extras)\.js$">
+  # lendas.js, notas.js, extras.js e genericas.js também levam ?v=versão
+  <FilesMatch "^(lendas|notas|extras|genericas)\.js$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
   # tipos de letra e imagens da marca: um mês (o fontes.css e o lema.js não, para as mudanças chegarem logo)

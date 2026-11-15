@@ -196,6 +196,9 @@ def main():
     except (OSError, ValueError): LENDAS = {'l': [], 'q': {}}
     try: PORQUE = ler('porque.js', None)  # «Porquê parar» (14 nov 2026)
     except (OSError, ValueError): PORQUE = {'q': {}}
+    try: GEN = ler('genericas.js', None)  # notas genéricas, «para que servia» (15 nov 2026)
+    except (OSError, ValueError): GEN = None
+    from genericas_site import detetar
     M = []
     for r in R:
         r = list(r) + [''] * (20 - len(r))
@@ -232,6 +235,11 @@ def main():
         if nome != m['nome']: corpo.append(f'<p class="note">{e(m["nome"])}</p>')
         if m['alt']: corpo.append(f'<p>Também conhecido como {e(m["alt"])}.</p>')
         if pq: corpo.append(f'<div class="card"><p><b>Porquê parar</b></p><p>{e(pq)}</p></div>')
+        if GEN:  # notas genéricas: para que servia, estilo, santo e momento da história
+            gd = detetar(GEN, m, pq)
+            for fam, cab in (('tipo', 'Para que servia'), ('estilo', 'Estilo e época'), ('santo', 'Santos e devoções'), ('historia', 'Momentos da história')):
+                for n, _ in gd.get(fam, [])[:1]:
+                    corpo.append(f'<div class="card"><p><b>{cab}: {e(n[2])}</b></p><p>{e(n[3])}</p>' + (f'<p><b>Sabias que…</b> {e(n[4])}</p>' if n[4] else '') + '</div>')
         dia = m['img'] if m['img'] != m['noite'] else ''
         if dia: corpo.append(f'<p><img src="{thumb(dia)}" alt="Fotografia: {e(nome)}" loading="lazy" style="width:100%;height:auto;border-radius:12px"></p>')
         if m['noite']:  # fotografia de noite (13 nov 2026), com ligação para o autor e a licença no Commons

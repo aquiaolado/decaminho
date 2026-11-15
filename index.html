@@ -125,6 +125,15 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 #hero .nota{border-left-color:var(--mut);background:color-mix(in srgb,var(--mut) 7%,transparent)}
 #hero .nota .lk{color:var(--mut)}
 #hero details.lenda summary{cursor:pointer;font-weight:600}
+#hero .lenda.gen{border-left-color:var(--acc2,var(--acc))}
+#hero .lenda.gen .lk{color:var(--acc2,var(--acc))}
+#hero .lenda .gs{margin-top:6px}
+#hero .lenda .gi{margin-top:10px}
+#hero .lenda .gt{font-weight:600}
+#hero .lenda .gt span{font-weight:400;color:var(--mut);font-size:12px}
+#hero .lenda.glos dl{margin:6px 0 0}
+#hero .lenda.glos dt{font-weight:600;margin-top:6px}
+#hero .lenda.glos dd{margin:0}
 #hero .forn{display:inline-block;font-size:12.5px;line-height:1.45;color:var(--ink);background:var(--soft);border-radius:12px;padding:5px 11px;margin:10px 0 0}
 #hero .forn::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--okc);margin-right:7px;vertical-align:1px}
 #hero .src{font-size:12px;color:var(--mut);margin:8px 0 2px;line-height:1.5}
@@ -524,7 +533,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -899,6 +908,7 @@ function card(x){
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a ${f.dia}; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${porqueCard(m)}
+    ${genCard(m)}
     ${lendasCard(m)}
     ${notaCard(m)}
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
@@ -917,14 +927,63 @@ const WPC=new Map();
 // «Porquê parar» (porque.js, 14 nov 2026): duas ou três frases nossas, escritas para ouvir; sem elas, a Wikipédia
 function porqueDe(m){ return (typeof PORQUE!=='undefined'&&m.qid&&PORQUE.q[m.qid])||''; }
 function porqueCard(m){ const t=porqueDe(m); return t?`<div class="lenda pq"><div class="lk">Porquê parar</div><div>${esc(t)}</div></div>`:''; }
+// Notas genéricas (genericas.js, 15 nov 2026): «para que servia», estilo e época, santos, nome da terra, paisagem e ofícios,
+// momentos da história, à mesa e glossário, que acendem sozinhas em todos os locais de um tipo. A deteção é igual à de
+// ferramentas/genericas_site.py (detetar): quem mudar uma, muda a outra.
+const GLIM={tipo:1,estilo:2,santo:1,toponimo:1,paisagem:1,historia:2,mesa:2,glossario:8};
+const normG=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+let GRX=null;
+function genDe(m){
+  if(typeof GENERICAS==='undefined') return null;
+  if(m._g) return m._g;
+  if(!GRX) GRX=GENERICAS.n.map(n=>{ const r=n[6], c=a=>(a||[]).map(x=>new RegExp(x)); return {tipos:r.tipos?new Set(r.tipos):null,nome:c(r.nome),estilo:c(r.estilo),termos:c(r.termos),terra:c(r.terra),exclui:c(r.exclui),requer:r.requer?c(r.requer):null,conc:r.concelhos?new Set(r.concelhos):null,ou:!!r.ou}; });
+  const pq=porqueDe(m), nome=normG(m.nome+' | '+(m.alt||'')), tipo=normG(m.tipo), est=normG(((GENERICAS.e||{})[m.qid]||'')+' | '+m.nome+' | '+pq),
+    tudo=normG([m.nome,m.tipo,m.classif,pq].join(' | ')), terras=[m.freg,m.conc].filter(Boolean), achou={};
+  GENERICAS.n.forEach((n,i)=>{ const fam=n[1], r=GRX[i];
+    if(r.exclui.some(x=>x.test(fam==='estilo'?est:nome))) return;
+    if(r.requer&&!r.requer.some(x=>x.test(nome+' | '+tipo))) return;
+    const regiao=r.conc?r.conc.has(m.conc):null; let pos=null, terra='', tem=false;
+    if(r.tipos){ tem=true; if(r.tipos.has(tipo)) pos=-1; }
+    for(const x of r.nome){ tem=true; const k=nome.search(x); if(k>=0&&(pos===null||k<pos)) pos=k; }
+    for(const x of r.estilo){ tem=true; if(pos===null&&x.test(est)) pos=0; }
+    for(const x of r.termos){ tem=true; if(pos===null&&x.test(tudo)) pos=0; }
+    for(const x of r.terra){ tem=true; for(const t of terras) if(pos===null&&x.test(normG(t))){ pos=0; terra=t; } }
+    let ok;
+    if(!tem){ ok=!!regiao; pos=999; }
+    else if(r.ou){ ok=pos!==null||!!regiao; if(pos===null) pos=999; }
+    else ok=pos!==null&&regiao!==false;
+    if(ok) (achou[fam]=achou[fam]||[]).push({n,terra,pos});
+  });
+  const out={};
+  for(const [fam,l] of Object.entries(achou)){ l.sort((a,b)=>(b.n[5]-a.n[5])||(a.pos-b.pos)); out[fam]=l.slice(0,GLIM[fam]||2); }
+  return m._g=out;
+}
+function genItem(fam,x){
+  const [,,titulo,texto,sabias]=x.n, cab=fam==='toponimo'&&x.terra?`O nome de ${esc(x.terra)}`:esc(titulo);
+  return `<div class="gi"><div class="gt">${cab} <span>· ${esc(GENERICAS.f[fam]||'')}</span></div><div>${esc(texto)}</div>${sabias?`<div class="gs"><b>Sabias que…</b> ${esc(sabias)}</div>`:''}</div>`;
+}
+function genCard(m){
+  const g=genDe(m); if(!g) return '';
+  let h='';
+  const t=(g.tipo||[])[0];
+  if(t){ const [,,titulo,texto,sabias]=t.n; h+=`<div class="lenda gen"><div class="lk">Para que servia · ${esc(titulo)}</div><div>${esc(texto)}</div>${sabias?`<div class="gs"><b>Sabias que…</b> ${esc(sabias)}</div>`:''}</div>`; }
+  const mais=['estilo','santo','historia','toponimo','paisagem','mesa'].flatMap(f=>(g[f]||[]).map(x=>genItem(f,x)));
+  if(mais.length) h+=`<details class="lenda gen"><summary>Para perceber melhor (${mais.length})</summary>${mais.join('')}</details>`;
+  const gl=g.glossario||[];
+  if(gl.length) h+=`<details class="lenda gen glos"><summary>Palavras desta ficha (${gl.length})</summary><dl>${gl.map(x=>`<dt>${esc(x.n[2])}</dt><dd>${esc(x.n[3])}</dd>`).join('')}</dl></details>`;
+  return h;
+}
 async function wpTexto(m){ if(!m.wp) return ''; try{ let txt=WPC.get(m.wp); if(txt===undefined){ const r=await fetch('https://pt.wikipedia.org/api/rest_v1/page/summary/'+m.wp); txt=r.ok?((await r.json()).extract||''):''; WPC.set(m.wp,txt); } return txt; }catch(e){ return ''; } }
 function contaSe(r){ return /^(conta-se|diz-se|reza a lenda|segundo a lenda)/i.test(r)?r:'Conta-se que… '+r; }
 function frases(t,n){ return String(t||'').split(/(?<=[.!?])\s+/).slice(0,n).join(' '); }
 // o que se diz em voz alta quando já se está no sítio: o porquê (ou a Wikipédia), a lenda e o «Sabias que…»
 async function historia(m,longa){
-  const nm=nomeVis(m).replace('…',''), p=porqueDe(m), out=[];
-  out.push(p||frases(await wpTexto(m),longa?3:2));
+  const nm=nomeVis(m).replace('…',''), p=porqueDe(m), out=[], g=genDe(m)||{}, gt=(g.tipo||[])[0];
+  out.push(p||frases(await wpTexto(m),longa?3:2)||(gt?frases(gt.n[3],2):''));
   if(longa){
+    if(gt) out.push(((p?gt.n[3]:'')+(gt.n[4]?' E mais: '+gt.n[4]:'')).trim());
+    const gs=(g.santo||[])[0]; if(gs) out.push(frases(gs.n[3],2));
+    const ge=(g.estilo||[])[0]; if(ge) out.push(frases(ge.n[3],2));
     const l=lendasDe(m).proprias[0]; if(l) out.push(contaSe(l.r));
     const n=notaDe(m); if(n){ const [terra,rei,ano,fg,orago]=n; if(rei) out.push('Sabias que '+terra+' recebeu foral de '+rei+' em '+ano+'?'); else if(orago) out.push('O padroeiro da freguesia era '+orago+'.'); }
   }
