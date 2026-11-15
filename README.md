@@ -32,3 +32,8 @@ Página de erro `404.html`, pastas sem listagem, compressão, cache longa para o
 ## Fotografias de dia e de noite (13 nov 2026)
 
 A ficha mostra um botão ☀ Dia / ☾ Noite quando o local tem as duas fotografias (coluna 19 do `locais.js`, campo `imagem_noite` da base comum), e escolhe sozinha a de noite depois do pôr do sol. Autor e licença da fotografia à vista vêm do Commons. As fotografias de noite recolhem-se com `python3 ferramentas/fotos_noite.py ../asfeiras/comum/lugares_patrimonio.json` (Wikidata P3451 e Commons, gratuito); depois, `locais_site.py`, `versao_locais.py` e `paginas_site.py`. Regras e campo para contributos: `docs/decaminho/fotos-dia-noite.md` no asfeiras.
+
+## Notas genéricas: «para que servia» (15 nov 2026)
+
+Explicações que aparecem sozinhas em todos os locais de um tipo, estilo, santo, terra ou região: para que servia (pelourinho, chafariz, anta, padrão…), estilo e época, santos e devoções, o nome da terra, paisagem e ofícios, momentos da história, à mesa e um glossário de bolso. Na ficha, «Para que servia» fica à vista, o resto em «Para perceber melhor» e «Palavras desta ficha»; o «▶ Ouvir» lê o «para que servia», o santo e o estilo, e as páginas `/locais/` levam o tipo, o estilo, o santo e a história.
+A fonte é `comum/notas_genericas.json` do asfeiras (estilos de cada local no campo `estilo` de `comum/lugares_patrimonio.json`, Wikidata P149). O `genericas.js` gera-se com `python3 ferramentas/genericas_site.py ../asfeiras` (com `--contar` mostra quantos locais recebe cada família); depois `versao_locais.py` e `paginas_site.py`. A deteção existe duas vezes, igual, em `genericas_site.py` (`detetar`) e no `index.html` (`genDe`): quem muda uma muda a outra. Regras: `docs/decaminho/notas-genericas.md` no asfeiras.
