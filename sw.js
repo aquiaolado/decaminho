@@ -5,7 +5,7 @@ const CACHE = 'decaminho-locais.js?v=c310b8df67-notas.js?v=89a7d0ebe2-lendas.js?
 const FIXOS = ['lib/leaflet/leaflet.js', 'lib/leaflet/leaflet.css', 'lib/supercluster.min.js', 'lib/maplibre/maplibre-gl.js', 'lib/maplibre/maplibre-gl.css', 'lib/maplibre/leaflet-maplibre-gl.js'];
 // mapa: o que já se viu fica guardado no aparelho para funcionar sem rede (até MAX_MAPA pedidos; os mais antigos saem)
 const MAPA = 'decaminho-mapa-1', MAX_MAPA = 3000;
-const ehMapa = u => u.hostname === 'tiles.openfreemap.org' || u.hostname === 'tile.openstreetmap.org';
+const ehMapa = u => u.hostname === 'tiles.openfreemap.org' || u.hostname === 'tile.openstreetmap.org' || u.hostname === 'geo.dgterritorio.gov.pt'; // + fotografia aérea da DGT (15 nov 2026)
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=c310b8df67', 'notas.js?v=89a7d0ebe2', 'extras.js?v=12a3bdd13c', 'lendas.js?v=bd61d1c2a3', 'porque.js?v=ed4ee01537', 'genericas.js?v=a745bcce47', 'desvio.js', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
