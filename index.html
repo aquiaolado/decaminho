@@ -533,7 +533,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -707,7 +707,7 @@ function buildAll(){
   const first=!allLayer;
   if(first){
     allLayer=L.layerGroup();
-    map.on('moveend',drawAll); map.on('moveend',drawX);
+    map.on('moveend',drawAll); map.on('moveend',drawX); map.on('moveend',drawRuas);
     const lg=L.control({position:'bottomleft'});
     lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join('')+'<div style="margin-top:.4rem;font-weight:600">De perto</div>'+Object.keys(XICO).map(k=>`<div>${XICO[k]} ${XNOME[k]}</div>`).join('')+'<div><i style="background:transparent;border:1.5px dashed #4f7a3a"></i>Área protegida</div>'; L.DomEvent.disableClickPropagation(d); return d; };
     lg.addTo(map);
@@ -998,6 +998,43 @@ function falar(txt,b){ calar(); const u=new SpeechSynthesisUtterance(txt.replace
   speechSynthesis.speak(u); }
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
   if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
+// Ruas com história (15 nov 2026, piloto: Baixa e Alfama em Lisboa, Ribeira no Porto). Dados em ruas.js (ferramentas/ruas_site.py).
+// A rua em que se está calcula-se aqui, no aparelho, com o traçado do OpenStreetMap: a posição não vai para nenhum servidor.
+// A pé: ao entrar numa rua com história, aparece e ouve-se (com a voz ligada). De carro (mais de 18 km/h): só as ruas principais, e só por voz.
+let RU=[], ruCand=null, ruVez=0, ruLayer=null; const ruDitas=new Set();
+function prepRuas(){ if(typeof RUAS==='undefined'||RU.length) return;
+  RU=RUAS.r.map(r=>{ let a=90,b=-90,c=180,d=-180; for(const l of r[5]) for(const [la,lo] of l){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);}
+    return {n:r[0],cid:RUAS.c[r[1]],p:!!r[2],t:r[3],e:r[4],l:r[5],bb:[a-.0003,c-.0004,b+.0003,d+.0004]}; }); }
+// distância em metros de um ponto a um troço (plano local, chega para dezenas de metros)
+function dSeg(lat,lon,p,q){ const k=Math.cos(rad(lat))*111320, y0=(p[0]-lat)*110540, x0=(p[1]-lon)*k, y1=(q[0]-lat)*110540, x1=(q[1]-lon)*k;
+  const dx=x1-x0, dy=y1-y0, l2=dx*dx+dy*dy; const t=l2?Math.max(0,Math.min(1,-(x0*dx+y0*dy)/l2)):0; return Math.hypot(x0+t*dx,y0+t*dy); }
+function ruaEm(lat,lon,carro){ let best=null,bd=carro?20:14;
+  for(const r of RU){ if(carro&&!r.p) continue; const [a,c,b,d]=r.bb; if(lat<a||lat>b||lon<c||lon>d) continue;
+    for(const l of r.l) for(let i=1;i<l.length;i++){ const x=dSeg(lat,lon,l[i-1],l[i]); if(x<bd){bd=x;best=r;} } }
+  return best; }
+let ruToastT;
+function ruasTick(lat,lon,vel){
+  if(!RU.length||watch==null) return; const carro=(vel||0)>5, r=ruaEm(lat,lon,carro);
+  // só conta quando se está mesmo na rua (duas leituras seguidas), para não falar de cada rua que se cruza
+  if(r!==ruCand){ ruCand=r; ruVez=1; return; } ruVez++;
+  if(!r||ruVez<2||ruDitas.has(r.n)) return;
+  if('speechSynthesis' in window && speechSynthesis.speaking) return; // espera que acabe o que se está a dizer
+  ruDitas.add(r.n); conta('rua');
+  if(!carro){ $('toast').innerHTML='<b>'+esc(r.n)+'</b><br><span style="font-weight:400">'+esc(r.t)+'</span>'; $('toast').style.display='block';
+    clearTimeout(toastT); clearTimeout(ruToastT); ruToastT=setTimeout(()=>$('toast').style.display='none',20000); }
+  if($('voz').checked && 'speechSynthesis' in window) falar(r.n+'. '+r.t);
+}
+// no mapa, de perto (zoom 15 ou mais): as ruas com história a tracejado, com o texto e o botão «Ouvir»
+function drawRuas(){
+  if(!map||!RU.length) return; if(!ruLayer) ruLayer=L.layerGroup().addTo(map); ruLayer.clearLayers();
+  if(map.getZoom()<15) return; const b=map.getBounds().pad(.1);
+  RU.forEach((r,i)=>{ const [a,c,bb,d]=r.bb; if(!b.intersects([[a,c],[bb,d]])) return;
+    L.polyline(r.l,{color:'#9e4622',weight:5,opacity:.55,dashArray:'2 7',lineCap:'round'})
+      .bindTooltip(esc(r.n)+' · rua com história',{sticky:true})
+      .bindPopup('<b>'+esc(r.n)+'</b><br>'+esc(r.t)+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-rua="'+i+'">▶ Ouvir</button>':''),{maxWidth:280})
+      .addTo(ruLayer); }); }
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-ouvir-rua]'); if(!b) return; const r=RU[+b.dataset.ouvirRua]; if(!r) return;
+  if(FALA===b){ calar(); return; } falar(r.n+'. '+r.t,b); conta('ouvir'); });
 async function wpDesc(m){
   const el=$('wpd'); if(!el||!m.wp) return;
   try{
@@ -1057,7 +1094,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 
 // camadas que chegam depois (ver DEPOIS, no início)
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
@@ -1108,6 +1145,7 @@ $('go').onclick=async()=>{
   watch=navigator.geolocation.watchPosition(p=>{
     const c=p.coords; startLabel='a tua localização';$('st').className='st on';$('st').textContent='GPS ativo'+(c.speed?(' · '+Math.round(c.speed*3.6)+' km/h'):'');
     setPos(c.latitude,c.longitude,(c.speed>2&&c.heading!=null)?c.heading:null);
+    ruasTick(c.latitude,c.longitude,c.speed);
     if(map){ if(first) map.setView([c.latitude,c.longitude],11); else map.panTo([c.latitude,c.longitude]); }
     first=false;
   },e=>{$('st').textContent='GPS indisponível';alert('Não foi possível obter a localização: '+e.message+'\nPodes escrever uma localidade para ver o que há por perto.');},
