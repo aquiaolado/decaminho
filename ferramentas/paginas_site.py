@@ -268,7 +268,11 @@ def series_paginas(M, PORQUE):
     for fam, tit, u, n in lista:
         if fam != fam_ant: corpo.append(('</ul>' if fam_ant else '') + f'<h3>{e(fam)}</h3><ul>'); fam_ant = fam
         corpo.append(f'<li><a href="../{u}">{e(tit)}</a> <span class="note">· {n}</span></li>')
+    # caminhos laicos (15 nov 2026): página feita à mão em caminho-da-liberdade/, não gerada aqui
+    corpo.append('</ul><h3>Caminhos laicos</h3><ul>')
+    corpo.append('<li><a href="../caminho-da-liberdade/">Caminho da Liberdade</a> <span class="note">· Santarém → Largo do Carmo, 5 etapas a pé, com passaporte</span></li>')
     corpo.append('</ul>')
+    urls.append('caminho-da-liberdade/')
     (raiz / 'series' / 'index.html').write_text(pagina('../', 'Séries de monumentos', 'Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, marcos miliários, pontes antigas, moinhos: séries para seguir pelo país.', '\n'.join(corpo), 'series/'), encoding='utf-8')
     print(f'Séries: {len(lista)} páginas e a das vilas.')
     return urls
