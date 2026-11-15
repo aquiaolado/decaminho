@@ -128,6 +128,18 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 #hero .lenda.gen{border-left-color:var(--acc2,var(--acc))}
 #hero .lenda.gen .lk{color:var(--acc2,var(--acc))}
 #hero .lenda .gs{margin-top:6px}
+#hero .lenda.ser{border-left-color:#8c6d2f;background:color-mix(in srgb,#d9913a 9%,transparent)}
+#hero .lenda.ser .lk{color:#8c6d2f}
+#hero .lenda ul.kit,#hero .lenda ul.serl{list-style:none;margin:6px 0;padding:0}
+#hero .lenda ul.kit li,#hero .lenda ul.serl li{margin:3px 0}
+#hero .lenda ul.kit li i{display:inline-block;width:1.1em;font-style:normal;font-weight:700;color:#5f7d3a}
+#hero .lenda ul.kit li.no{color:var(--mut)} #hero .lenda ul.kit li.no i{color:var(--mut)}
+#hero .lenda .mut{color:var(--mut)}
+.slnk{background:none;border:0;padding:0;font:inherit;color:var(--acc);text-decoration:underline;cursor:pointer;text-align:left;display:inline}
+.cad details{border-top:1px solid var(--line,#e5ddd0);padding:8px 0}
+.cad summary{cursor:pointer;font-weight:600}
+.cad ol{margin:6px 0 4px;padding-left:22px;font-size:14px;line-height:1.55}
+.cad li.vi{opacity:.75}
 #hero .lenda .gi{margin-top:10px}
 #hero .lenda .gt{font-weight:600}
 #hero .lenda .gt span{font-weight:400;color:var(--mut);font-size:12px}
@@ -533,7 +545,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88',series:'series.js?v=11b6b9565a'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -909,6 +921,7 @@ function card(x){
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a ${f.dia}; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${porqueCard(m)}
     ${genCard(m)}
+    ${seriesCard(m)}
     ${lendasCard(m)}
     ${notaCard(m)}
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
@@ -998,6 +1011,95 @@ function falar(txt,b){ calar(); const u=new SpeechSynthesisUtterance(txt.replace
   speechSynthesis.speak(u); }
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
   if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
+// Séries de monumentos e kit da vila medieval (series.js, 15 nov 2026; ferramentas/series_site.py a partir de comum/series.json).
+// Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, miliários, pontes antigas, moinhos…: cada local
+// diz de que séries faz parte e em que vila está; a ida conta as séries que tem pelo caminho («a caderneta da ida»).
+let SER=null;
+function prepSeries(){
+  if(SER||typeof SERIES==='undefined') return SER;
+  const byK=new Map(); for(const m of M) byK.set(rkey(m),m);
+  const S=SERIES.s.map(([id,fam,tit,txt,sab,ordem,mem,um,varios])=>{ const ms=[];
+    for(const x of mem){ const k=Array.isArray(x)?x[0]:x, m=byK.get(k); if(m) ms.push({m,ex:Array.isArray(x)?x[1]:null}); }
+    return {id,fam,tit,txt,sab,ordem,ms,um,varios}; }).filter(s=>s.ms.length);
+  const de=new Map(); S.forEach(s=>s.ms.forEach((o,i)=>{ if(!de.has(o.m)) de.set(o.m,[]); de.get(o.m).push({s,i,ex:o.ex}); }));
+  const V=SERIES.v.map(([nome,conc,lat,lon,tem,p])=>{ const v={nome,conc,lat,lon,tem,p};
+    for(const c of ['pelourinho','camara','matriz','misericordia','castelo']) v[c]=(p[c]||[]).map(k=>byK.get(k)).filter(Boolean);
+    v.ros=p.feira?(p.feira[0]||[]).map(k=>byK.get(k)).filter(Boolean):[]; return v; });
+  const vde=new Map(); V.forEach(v=>[v.pelourinho,v.camara,v.matriz,v.misericordia,v.castelo,v.ros].flat().forEach(m=>{ if(!vde.has(m)) vde.set(m,v); }));
+  return SER={S,de,V,vde};
+}
+const PECAS=[['foral','Foral'],['pelourinho','Pelourinho'],['camara','Câmara e cadeia'],['matriz','Igreja matriz'],['misericordia','Misericórdia'],['feira','Rossio e feira']];
+const serLink=m=>`<button type="button" class="slnk" data-sv="${M.indexOf(m)}">${esc(nomeVis(m))}</button>`;
+function kitHtml(v){
+  const p=v.p, li=[];
+  for(const [k,t] of PECAS){ let ok=false, det='';
+    if(k==='foral'){ const f=p.foral; if(f){ ok=true; det=f[0]==='sim'?esc('de '+f[1]+(f[2]?', em '+f[2]:''))+' <small>(Pinho Leal)</small>':'o pelourinho é o sinal; ainda não temos a data'; } }
+    else if(k==='feira'){ const f=p.feira; if(f){ ok=true; det=[...v.ros.map(serLink),...(f[1]||[]).slice(0,2).map(esc),...((f[2]||[]).length?['já no tempo de Pinho Leal: '+esc(f[2].slice(0,2).join(', '))]:[])].join(' · '); } }
+    else if(v[k].length){ ok=true; det=v[k].slice(0,2).map(serLink).join(' · '); }
+    li.push(`<li class="${ok?'ok':'no'}"><i aria-hidden="true">${ok?'✓':'·'}</i> <b>${t}</b>${ok?(det?' · '+det:''):' · <span class="mut">não está no nosso registo</span>'}</li>`); }
+  if(v.castelo.length) li.push(`<li class="ok"><i aria-hidden="true">+</i> <b>Castelo ou muralhas</b> · ${v.castelo.slice(0,2).map(serLink).join(' · ')}</li>`);
+  return `<div class="lk">O kit da vila medieval · ${esc(v.nome)}</div><div>${v.tem===6?'Tem as seis peças: ':'Tem '+v.tem+' das seis peças: '}vê o que ainda lá está.</div><ul class="kit">${li.join('')}</ul>
+    <details><summary>O que é o kit da vila?</summary><div>${esc(SERIES.k.texto)}</div><div class="lf">«Não está no nosso registo» quer dizer que não o encontrámos no inventário do património; pode existir. <a href="series/vilas/">Todas as vilas</a></div></details>`;
+}
+function seriesCard(m){
+  const X=prepSeries(); if(!X) return '';
+  const l=X.de.get(m)||[], v=X.vde.get(m); if(!l.length&&!v) return '';
+  let h='';
+  if(v) h+=`<div class="lenda ser">${kitHtml(v)}</div>`;
+  if(l.length) h+=`<div class="lenda ser"><div class="lk">Faz parte ${l.length>1?'das séries':'da série'}</div><ul class="serl">${l.map(o=>{ const n=o.s.ms.length, vs=vistos(o.s.ms.map(x=>x.m));
+      return `<li><b>${esc(o.s.tit)}</b> · ${o.s.ordem==='caminho'&&o.ex!=null?'ao km '+o.ex+' do caminho, que tem '+n+' sítios':n+' no país'+(o.s.ordem==='norte-sul'?', este é o n.º '+(o.i+1)+' de norte para sul':'')}${vs?' · já viste '+vs:''} · <a href="series/${o.s.id}/">ver a série</a></li>`; }).join('')}</ul>
+    <details><summary>${esc(l[0].s.tit)}: porquê uma série?</summary><div>${esc(l[0].s.txt)}</div>${l[0].s.sab?`<div class="gs"><b>Sabias que…</b> ${esc(l[0].s.sab)}</div>`:''}</details></div>`;
+  return h;
+}
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-sv]'); if(!b) return; const m=M[+b.dataset.sv]; if(!m) return;
+  showHero({m,d:pos?dist(pos.lat,pos.lon,m.lat,m.lon):0,b:pos?bearing(pos.lat,pos.lon,m.lat,m.lon):0}); if(map) map.setView([m.lat,m.lon],15); const h=document.querySelector('#hero'); if(h) h.scrollIntoView({block:'start'}); });
+// a caderneta da ida: quantos de cada série ficam a poucos km do caminho («nesta ida passas por 4 pelourinhos e 3 Misericórdias»)
+const CAD_LARG={1:2,2:4,3:8};
+function caderneta(line,f){
+  const X=prepSeries(); if(!X||line.length<2) return null;
+  const w=CAD_LARG[f]||4, lat0=(line[0].lat+line[line.length-1].lat)/2, kx=111.32*Math.cos(rad(lat0)), ky=110.57;
+  const Lp=line.map(p=>[p.lon*kx,p.lat*ky]), cum=[0]; for(let i=1;i<Lp.length;i++) cum.push(cum[i-1]+Math.hypot(Lp[i][0]-Lp[i-1][0],Lp[i][1]-Lp[i-1][1]));
+  let a=90,b=-90,c=180,d=-180; for(const p of line){a=Math.min(a,p.lat);b=Math.max(b,p.lat);c=Math.min(c,p.lon);d=Math.max(d,p.lon);}
+  const dy=w/ky, dx=w/kx, memo=new Map();
+  const onde=(lat,lon)=>{ const k=lat+','+lon; if(memo.has(k)) return memo.get(k); let r=null;
+    if(lat>=a-dy&&lat<=b+dy&&lon>=c-dx&&lon<=d+dx){ const x=lon*kx, y=lat*ky; let best=1e9, at=0;
+      for(let i=1;i<Lp.length;i++){ const [x1,y1]=Lp[i-1],[x2,y2]=Lp[i], vx=x2-x1, vy=y2-y1, q=vx*vx+vy*vy;
+        if(Math.min(x1,x2)-w>x||Math.max(x1,x2)+w<x||Math.min(y1,y2)-w>y||Math.max(y1,y2)+w<y) continue;
+        const t=q?Math.max(0,Math.min(1,((x-x1)*vx+(y-y1)*vy)/q)):0, e=Math.hypot(x-x1-t*vx,y-y1-t*vy); if(e<best){best=e;at=cum[i-1]+t*Math.sqrt(q);} }
+      if(best<=w) r={at,d:best}; }
+    memo.set(k,r); return r; };
+  const out=[];
+  const vilas=X.V.map(v=>{ const o=onde(v.lat,v.lon); return o?{v,...o}:null; }).filter(Boolean).sort((p,q)=>p.at-q.at);
+  for(const s of X.S){ const it=[]; for(const o of s.ms){ const r=onde(o.m.lat,o.m.lon); if(r) it.push({m:o.m,...r}); }
+    if(it.length) out.push({s,it:it.sort((p,q)=>p.at-q.at)}); }
+  return {vilas,series:out,w};
+}
+function cadHtml(C,real){
+  if(!C||(!C.vilas.length&&!C.series.length)) return '';
+  const nn=(n,s)=>n+' '+(n===1?s.um:s.varios);
+  // a frase: as séries com nome mais conhecido primeiro (as matrizes no fim, que há em todo o lado)
+  const ORD=['pelourinhos','misericordias','castelos-raia','camaras','forais-manuelinos','miliarios','pontes-antigas','vias-romanas','caminho-central','caminho-costa','caminho-interior','fatima-tejo','fatima-norte','moinhos','espigueiros','pombais','lagares','fornos','matrizes'];
+  const ss=C.series.slice().sort((p,q)=>ORD.indexOf(p.s.id)-ORD.indexOf(q.s.id));
+  const fr=ss.slice(0,4).map(x=>'<b>'+esc(nn(x.it.length,x.s))+'</b>');
+  const frase=fr.length>1?fr.slice(0,-1).join(', ')+' e '+fr[fr.length-1]:fr[0]||'';
+  const kmT=o=>real?'km '+Math.round(o.at)+' · ':'';
+  const vis=it=>vistos(it.map(x=>x.m));
+  let h=`<h2>Caderneta desta ida</h2><p class="meta">${frase?'Nesta ida passas por '+frase+(ss.length>4?', e mais':'')+', a menos de '+C.w+' km do caminho.':''}${C.vilas.length?` Atravessas ou passas perto de <b>${C.vilas.length} ${C.vilas.length===1?'vila':'vilas'} com o kit medieval</b>.`:''} Marca «visto» em cada um e completa a caderneta: fica guardada só neste aparelho.</p><div class="cad">`;
+  if(C.vilas.length) h+=`<details><summary>Vilas medievais · ${C.vilas.length}</summary><ol>${C.vilas.map(o=>{ const m=o.v.pelourinho[0]||o.v.camara[0]||o.v.matriz[0]; return `<li>${kmT(o)}${m?`<button type="button" class="slnk" data-sv="${M.indexOf(m)}">${esc(o.v.nome)}</button>`:esc(o.v.nome)} <small>· ${esc(o.v.conc)} · ${o.v.tem} de 6 peças</small></li>`; }).join('')}</ol></details>`;
+  for(const x of ss){ const v=vis(x.it);
+    h+=`<details><summary>${esc(x.s.tit)} · ${x.it.length}${v?` <small>(já viste ${v})</small>`:''}</summary><ol>${x.it.map(o=>`<li class="${KNOWN.has(key(o.m))?'vi':''}">${kmT(o)}<button type="button" class="slnk" data-sv="${M.indexOf(o.m)}">${esc(nomeVis(o.m))}</button> <small>· ${esc(o.m.local.split(', ').pop())}${o.d>.3?' · a '+km(o.d)+' do caminho':''}${KNOWN.has(key(o.m))?' · ✓ visto':''}</small></li>`).join('')}</ol><p class="note"><a href="series/${x.s.id}/">A série toda: ${x.s.ms.length} no país</a></p></details>`; }
+  return h+'</div>';
+}
+// no passaporte: como vão as séries
+function seriesPas(){
+  const X=prepSeries(); if(!X) return '';
+  const em=X.S.map(s=>({s,v:vistos(s.ms.map(x=>x.m))})).filter(x=>x.v>0).sort((p,q)=>q.v/q.s.ms.length-p.v/p.s.ms.length);
+  const vil=X.V.map(v=>{ const ms=[v.pelourinho,v.camara,v.matriz,v.misericordia].flat(); return {v,n:ms.length,k:vistos(ms)}; }).filter(x=>x.k>0&&x.n>1).sort((p,q)=>q.k/q.n-p.k/p.n);
+  if(!em.length&&!vil.length) return `<h3>Séries</h3><p class="note" style="margin-top:0">Pelourinhos, Misericórdias, castelos da raia, marcos miliários…: cada local que vês conta para a sua série. <a href="series/">Ver as séries</a></p>`;
+  return `<h3>Séries</h3>`+em.slice(0,10).map(x=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.s.tit)}</div><div class="w">${x.v} de ${x.s.ms.length}</div>${barra(x.v,x.s.ms.length)}</div></div>`).join('')+
+    (vil.length?`<p class="note">Vilas medievais em que já viste peças do kit: ${vil.slice(0,8).map(x=>esc(x.v.nome)+' ('+x.k+' de '+x.n+')').join(', ')}.</p>`:'')+`<p class="note"><a href="series/">Ver todas as séries</a></p>`;
+}
+
 // Ruas com história (15 nov 2026, piloto: Baixa e Alfama em Lisboa, Ribeira no Porto). Dados em ruas.js (ferramentas/ruas_site.py).
 // A rua em que se está calcula-se aqui, no aparelho, com o traçado do OpenStreetMap: a posição não vai para nenhum servidor.
 // A pé: ao entrar numa rua com história, aparece e ouve-se (com a voz ligada). De carro (mais de 18 km/h): só as ruas principais, e só por voz.
@@ -1094,7 +1196,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 
 // camadas que chegam depois (ver DEPOIS, no início)
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
@@ -1619,6 +1721,7 @@ function passaporte(){
       <div class="w" style="margin-top:4px">Ouro: ${x.vo} de ${x.c.ms.length} classificados</div>${barra(x.vo,x.c.ms.length)}</div></div>`).join('');
   const dem=[...distritos().values()].map(d=>({d,v:vistos(d.ess)})).filter(x=>x.v>0&&!SELOS['d:'+x.d.k]).sort((a,b)=>b.v/b.d.ess.length-a.v/a.d.ess.length);
   if(dem.length) h+=`<h3>${NIVEIS.pl.e} Rumo à platina: distritos e regiões</h3>`+dem.slice(0,6).map(x=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(x.d.nome)}</div><div class="w">${x.v} de ${x.d.ess.length} essenciais em ${x.d.concs.length} concelhos · prata em ${x.d.concs.filter(c=>SELOS['p:'+c.k]).length}</div>${barra(x.v,x.d.ess.length)}</div></div>`).join('');
+  h+=seriesPas();
   if(!em.length) h+=`<h3>Para começar</h3><p class="note" style="margin-top:0">Vilas onde o bronze se faz numa tarde:</p>`+prox.map(o=>`<div class="pasl"><div style="flex:1;min-width:0"><div class="n">${esc(o.label)}</div><div class="w">${o.ms.length} locais classificados</div></div><button type="button" data-pf="${N.indexOf(o)}">Passeio</button></div>`).join('');
   h+=`<div class="btns" style="margin-top:14px"><button type="button" id="pasx">Fechar</button><button type="button" id="pasexp">Guardar cópia</button><button type="button" id="pasdel">Esquecer tudo</button><label class="btn" style="cursor:pointer">Repor cópia<input type="file" accept=".json,application/json" id="pasimp" style="position:absolute;width:1px;height:1px;opacity:0"></label></div><p class="note">A cópia é um ficheiro com o que viste, os selos e as tuas fotografias, para guardares ou passares para outro telemóvel.</p></div>`;
   $('pout').innerHTML=h; $('psug').hidden=true;
@@ -1828,7 +1931,7 @@ function renderIda(){
     <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
-      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real);
+      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
