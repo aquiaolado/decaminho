@@ -209,6 +209,28 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .pasl .bar i{display:block;height:100%;background:var(--acc)}
 .pasl button{margin-left:auto;flex:none;font-size:13px;padding:7px 10px}
 .acts button.vis.on,.known.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
+/* Visto de cima (15 nov 2026) */
+.acts button.cimab{font-size:13px;padding:6px 12px}
+.acts button.cimab[aria-expanded=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.cima{margin-top:12px}
+.cima .cw{position:relative;aspect-ratio:3/2;border-radius:12px;overflow:hidden;background:var(--soft);touch-action:pan-y}
+.cima .cw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cima .cw .an{clip-path:inset(0 50% 0 0)}
+.cima .cw .lin{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 4px rgba(0,0,0,.5);pointer-events:none}
+.cima .cw .alvo{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border:2.5px solid #fff;border-radius:50%;box-shadow:0 0 0 1.5px var(--acc),0 0 6px rgba(0,0,0,.5);pointer-events:none}
+.cima .cw .lb{position:absolute;top:8px;font:600 12px Inter,sans-serif;color:#fff;background:rgba(20,16,12,.62);padding:3px 8px;border-radius:999px;pointer-events:none}
+.cima .cw .lb.l{left:8px}.cima .cw .lb.r{right:8px}
+.cima .cw .msg[hidden]{display:none}
+.cima .cw .msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:13px;color:var(--mut)}
+.cima input[type=range]{width:100%;margin:8px 0 2px;accent-color:var(--acc)}
+.cima .esc{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.cima .esc button{font-size:12.5px;padding:5px 10px}
+.cima .esc button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.cima .cr{font-size:12px;color:var(--mut);margin-top:6px}
+.cima .cr a{color:var(--mut)}
+.cima .dica{font-size:13px;margin-top:6px}
+.leaflet-control.aer button{font:600 12.5px Inter,sans-serif;padding:6px 10px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.leaflet-control.aer button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
 .tl .ab{color:#2f6b2f}
 .tl .fe{color:var(--acc);font-weight:600}
 .sum{display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 12px;font-size:13px;color:var(--mut)}
@@ -545,7 +567,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88',series:'series.js?v=b237add92b'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88',historias:'historias.js?v=8b2673082d',series:'series.js?v=b237add92b'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -690,12 +712,25 @@ function fundoMapa(map){
     m.on('error',e=>{ if(!feito && e && e.error && /style|Failed to fetch|NetworkError/i.test(String(e.error.message||e.error))){ clearTimeout(relogio); recurso(); } });
   }).catch(()=>{ clearTimeout(relogio); recurso(); });
 }
+// botão «Vista aérea» no mapa: põe por cima a fotografia aérea da DGT (a mais recente), só quando se carrega
+function vistaAerea(map){
+  let cam=null; const c=L.control({position:'topright'});
+  c.onAdd=()=>{ const d=L.DomUtil.create('div','leaflet-control aer'); d.innerHTML='<button type="button" aria-pressed="false" title="Fotografia aérea da Direção-Geral do Território">Vista aérea</button>';
+    L.DomEvent.disableClickPropagation(d); const bt=d.firstChild;
+    bt.onclick=()=>{ const on=!cam||!map.hasLayer(cam);
+      if(on){ if(!cam) cam=L.tileLayer.wms(DGT_WMS+CIMA_ANOS[CIMA_AGORA].srv,{layers:CIMA_ANOS[CIMA_AGORA].camada,format:'image/jpeg',version:'1.3.0',maxZoom:19,bounds:[[36.9,-9.6],[42.2,-6.15]],attribution:'Ortofotos © <a href="https://www.dgterritorio.gov.pt/dados-abertos" target="_blank" rel="noopener">DGT</a>'}); cam.addTo(map); }
+      else map.removeLayer(cam);
+      bt.setAttribute('aria-pressed',on); };
+    return d; };
+  c.addTo(map);
+}
 function initMap(){
   if(!window.L){ $('map').style.display='none'; return; }
   try{
     map=L.map('map',{zoomControl:false,keyboard:true,preferCanvas:true}).setView(pos?[pos.lat,pos.lon]:[39.6,-8.0],pos?11:7);
     L.control.zoom({position:'topright',zoomInTitle:'Aproximar',zoomOutTitle:'Afastar'}).addTo(map);
     fundoMapa(map);
+    vistaAerea(map);
     layer=L.layerGroup().addTo(map); plan.layer=L.layerGroup();
     map.on('click',e=>{ if(watch!=null) return; simulate(e.latlng.lat,e.latlng.lng); });
     if(pos) setPos(pos.lat,pos.lon,null);
@@ -719,7 +754,7 @@ function buildAll(){
   const first=!allLayer;
   if(first){
     allLayer=L.layerGroup();
-    map.on('moveend',drawAll); map.on('moveend',drawX); map.on('moveend',drawRuas);
+    map.on('moveend',drawAll); map.on('moveend',drawX); map.on('moveend',drawRuas); map.on('moveend',drawHist);
     const lg=L.control({position:'bottomleft'});
     lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join('')+'<div style="margin-top:.4rem;font-weight:600">De perto</div>'+Object.keys(XICO).map(k=>`<div>${XICO[k]} ${XNOME[k]}</div>`).join('')+'<div><i style="background:transparent;border:1.5px dashed #4f7a3a"></i>Área protegida</div>'; L.DomEvent.disableClickPropagation(d); return d; };
     lg.addTo(map);
@@ -924,6 +959,7 @@ function card(x){
     ${seriesCard(m)}
     ${lendasCard(m)}
     ${notaCard(m)}
+    <div id="cima" class="cima" hidden></div>
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     ${m.forn?`<div class="forn">Dados fornecidos por <b>${esc(m.forn)}</b>${m.lic?' · '+esc(m.lic):''}</div>`:''}
     <div class="src">Fonte: ${[m.forn?esc(m.forn):'',m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Wikidata</a>`:'',m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Património Cultural, I.P.</a>`:'',/^\d+$/.test(m.sipa)?'SIPA n.º '+esc(m.sipa):''].filter(Boolean).join(' · ')||'Wikidata'}${m.wp?' · texto da Wikipédia (CC BY-SA)':''}<span id="imgcred"></span>.</div>
@@ -933,9 +969,71 @@ function card(x){
       <button type="button" class="vis ${KNOWN.has(key(m))?'on':''}" data-vis="${M.indexOf(m)}" aria-pressed="${KNOWN.has(key(m))}">${KNOWN.has(key(m))?'✓ Visto':'Marcar como visto'}</button>
       ${m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Ficha oficial</a>`:m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Mais dados</a>`:''}
       ${m.wp?`<a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/${m.wp}">Wikipédia</a>`:''}
+      ${cimaTem(m)?`<button type="button" class="cimab" data-cima="${M.indexOf(m)}" aria-expanded="false" aria-controls="cima">Visto de cima</button>`:''}
       <a class="fix" href="${mailFix(m)}">Sugerir correção</a>
     </div></div></div>`;
 }
+// «Visto de cima» (15 nov 2026): fotografias aéreas da Direção-Geral do Território (WMS abertos e gratuitos, sem chave;
+// dados abertos da DGT em CC BY 4.0), com uma barra para passar do «antes» ao «agora». Nada se pede antes de se carregar
+// no botão: são só duas imagens pequenas (GetMap), sem mapa nem biblioteca. Só no continente (os serviços não cobrem as ilhas).
+// Os voos de 1947 e 1958 não existem como serviço aberto (só fotografias soltas, a pedido); o mais antigo é 1995, em falsa cor.
+// O 2021 vem em branco em EPSG:3857 (falha da DGT), por isso fica de fora.
+const DGT_WMS='https://geo.dgterritorio.gov.pt/wms/';
+const CIMA_ANOS=[
+  {ano:'1995',srv:'ortos1995',camada:'Ortos1995-FalsaCor',nota:'falsa cor: a vegetação aparece a vermelho'},
+  {ano:'2005',rot:'2004–06',srv:'ortos2004-2006',camada:'Ortos2004-2006-RGB'},
+  {ano:'2010',srv:'ortos2010',camada:'Ortos2010-RGB'},
+  {ano:'2015',srv:'ortos2015',camada:'Ortos2015-RGB'},
+  {ano:'2018',srv:'ortos2018',camada:'Ortos2018-RGB'},
+  {ano:'2023',srv:'ortosat2023',camada:'ortoSat2023-CorVerdadeira',nota:'satélite'},
+  {ano:'2025',srv:'ortos2025',camada:'Ortos2025-RGB'}
+];
+const CIMA_AGORA=6; // índice em CIMA_ANOS
+const CIMA_ANTES=[0,1,2,3,4]; // anos que se podem escolher para o «antes»
+const CIMA_ESC=[['Perto',350],['Mais longe',1000],['À volta',3000]]; // largura mostrada, em metros
+let CIMA_E=0, CIMA_A=null;
+const rotAno=a=>a.rot||a.ano;
+const cimaTem=m=>m.lat>36.9&&m.lat<42.2&&m.lon>-9.6&&m.lon<-6.15;
+function cimaUrl(a,m,larg,w,h){ const R=6378137, x=R*m.lon*Math.PI/180, y=R*Math.log(Math.tan(Math.PI/4+m.lat*Math.PI/360)),
+    hw=larg/Math.cos(m.lat*Math.PI/180)/2, hh=hw*h/w;
+  return DGT_WMS+a.srv+'?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS='+encodeURIComponent(a.camada)+'&STYLES=&CRS=EPSG:3857&BBOX='+[x-hw,y-hh,x+hw,y+hh].map(v=>Math.round(v)).join(',')+'&WIDTH='+w+'&HEIGHT='+h+'&FORMAT=image/jpeg'; }
+function cimaDesenhar(m,v){
+  const el=$('cima'); if(!el) return;
+  const desap=acesso(m)==='desap';
+  if(CIMA_A==null) CIMA_A=desap?0:1;
+  const A=CIMA_ANOS[CIMA_A], G=CIMA_ANOS[CIMA_AGORA], larg=CIMA_ESC[CIMA_E][1];
+  const w=Math.max(512,Math.min(1024,Math.round((el.clientWidth||600)*Math.min(2,window.devicePixelRatio||1)/16)*16)), h=Math.round(w*2/3);
+  if(v==null) v=desap?80:50;
+  el.innerHTML=`<div class="cw">
+      <img class="ag" alt="${esc(m.nome)} visto de cima em ${G.ano}" src="${cimaUrl(G,m,larg,w,h)}" onerror="this.parentNode.querySelector('.msg').hidden=false">
+      <img class="an" alt="${esc(m.nome)} visto de cima em ${A.ano}" src="${cimaUrl(A,m,larg,w,h)}" style="clip-path:inset(0 ${100-v}% 0 0)">
+      <i class="lin" style="left:${v}%"></i><span class="lb l">${rotAno(A)}</span><span class="lb r">${rotAno(G)}</span><i class="alvo" title="${esc(m.nome)}"></i>
+      <div class="msg" hidden>A fotografia aérea não respondeu. Tenta daqui a pouco.</div>
+    </div>
+    <input type="range" min="0" max="100" value="${v}" aria-label="Passar de ${rotAno(A)} para ${rotAno(G)}">
+    <div class="esc" role="group" aria-label="Ano do antes"><span class="meta" style="margin:0 2px 0 0;align-self:center">Antes:</span>${CIMA_ANTES.map(i=>`<button type="button" data-cano="${i}" aria-pressed="${i===CIMA_A}">${rotAno(CIMA_ANOS[i])}</button>`).join('')}</div>
+    <div class="esc" role="group" aria-label="Distância">${CIMA_ESC.map((e,i)=>`<button type="button" data-cesc="${i}" aria-pressed="${i===CIMA_E}">${e[0]}</button>`).join('')}</div>
+    <div class="dica">${desap?`Este sítio já não existe. Puxa a barra: em ${rotAno(A)} talvez ainda se veja o que lá estava.`:`Puxa a barra para ver como era em ${rotAno(A)}.`}${A.nota?' ('+esc(A.nota)+'.)':''}</div>
+    <div class="cr">Ortofotos © <a target="_blank" rel="noopener" href="https://www.dgterritorio.gov.pt/dados-abertos">Direção-Geral do Território</a> (${rotAno(A)} e ${rotAno(G)}${G.nota?', '+esc(G.nota):''}). O círculo marca o sítio.</div>`;
+  const r=el.querySelector('input[type=range]');
+  const por=p=>{ r.value=p; el.querySelector('.an').style.clipPath=`inset(0 ${100-p}% 0 0)`; el.querySelector('.lin').style.left=p+'%'; };
+  r.addEventListener('input',()=>por(+r.value));
+  // também se arrasta na própria fotografia (no telemóvel, o deslizar vertical continua a fazer scroll)
+  const cw=el.querySelector('.cw'); let arr=false;
+  const mover=e=>{ const b=cw.getBoundingClientRect(); por(Math.round(Math.max(0,Math.min(100,(e.clientX-b.left)/b.width*100)))); };
+  cw.addEventListener('pointerdown',e=>{ arr=true; mover(e); });
+  cw.addEventListener('pointermove',e=>{ if(arr) mover(e); });
+  ['pointerup','pointercancel','pointerleave'].forEach(t=>cw.addEventListener(t,()=>{ arr=false; }));
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-cima]');
+  if(b){ const m=M[+b.dataset.cima], el=$('cima'); if(!m||!el) return; const abrir=el.hidden;
+    el.hidden=!abrir; b.setAttribute('aria-expanded',abrir); if(abrir){ CIMA_A=null; cimaDesenhar(m); el.scrollIntoView({block:'nearest',behavior:'smooth'}); } else el.innerHTML=''; return; }
+  const c=e.target.closest('[data-cesc],[data-cano]'); if(!c) return;
+  const bb=document.querySelector('[data-cima]'), r=document.querySelector('#cima input[type=range]'); if(!bb) return;
+  if(c.dataset.cesc!=null) CIMA_E=+c.dataset.cesc; else CIMA_A=+c.dataset.cano;
+  cimaDesenhar(M[+bb.dataset.cima], r?+r.value:null);
+});
 const WPC=new Map();
 // «Porquê parar» (porque.js, 14 nov 2026): duas ou três frases nossas, escritas para ouvir; sem elas, a Wikipédia
 function porqueDe(m){ return (typeof PORQUE!=='undefined'&&m.qid&&PORQUE.q[m.qid])||''; }
@@ -1145,6 +1243,44 @@ function drawRuas(){
       .addTo(ruLayer); }); }
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-ouvir-rua]'); if(!b) return; const r=RU[+b.dataset.ouvirRua]; if(!r) return;
   if(FALA===b){ calar(); return; } falar(r.n+'. '+r.t,b); conta('ouvir'); });
+// Histórias à volta (15 nov 2026): o que já não existe, quem viveu aqui, aqui aconteceu (com «faz hoje N anos»), sons e palavras,
+// paisagem pela janela do carro, filmes e livros. Dados em historias.js (ferramentas/historias_site.py). Tal como as ruas,
+// calcula-se no aparelho: a pé conta-se tudo o que está perto (cartão e voz); de carro, só as marcadas para o carro, e só por voz.
+let HI=[], hiCand=null, hiVez=0, hiLayer=null; const hiDitas=new Set();
+const HICO={'ja-nao-existe':'🏚️',viveu:'✒️',aconteceu:'📅',sons:'🎵',paisagem:'⛰️','filmes-livros':'🎬'};
+const HINOME={'ja-nao-existe':'O que já não existe',viveu:'Quem viveu aqui',aconteceu:'Aqui aconteceu',sons:'Sons e palavras da terra',paisagem:'Paisagem',
+  'filmes-livros':'Filmes e livros'};
+function prepHist(){ if(typeof HISTORIAS==='undefined'||HI.length) return;
+  HI=HISTORIAS.h.map(r=>({t:r[0],x:r[1],lat:r[2],lon:r[3],r:r[4],c:!!r[5],p:HISTORIAS.p[r[6]],md:r[7],ano:r[8]})); }
+function hiTexto(h){ const d=new Date(), md=String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  return (h.md&&h.md===md&&h.ano?'Faz hoje '+(d.getFullYear()-h.ano)+' anos. ':'')+h.x; }
+function histEm(lat,lon,carro){ let best=null,bq=1;
+  for(const h of HI){ if(carro&&!h.c) continue; const m=h.r/111000; if(Math.abs(h.lat-lat)>m||Math.abs(h.lon-lon)>m*1.4) continue;
+    const q=dist(lat,lon,h.lat,h.lon)*1000/h.r; if(q<=bq){bq=q;best=h;} }
+  return best; }
+// devolve verdadeiro quando contou uma história (para as ruas esperarem pela leitura seguinte)
+function histTick(lat,lon,vel){
+  if(!HI.length||watch==null) return false; const carro=(vel||0)>5, h=histEm(lat,lon,carro);
+  if(h!==hiCand){ hiCand=h; hiVez=1; return false; } hiVez++;
+  if(!h||hiVez<2||hiDitas.has(h)) return false;
+  if('speechSynthesis' in window && speechSynthesis.speaking) return false;
+  hiDitas.add(h); conta('rua'); const txt=hiTexto(h);
+  if(!carro){ $('toast').innerHTML='<b>'+HICO[h.p]+' '+esc(h.t)+'</b><br><span style="font-weight:400">'+esc(txt)+'</span>'; $('toast').style.display='block';
+    clearTimeout(toastT); clearTimeout(ruToastT); ruToastT=setTimeout(()=>$('toast').style.display='none',20000); }
+  if($('voz').checked && 'speechSynthesis' in window) falar(h.t.replace(/[«»]/g,'')+'. '+txt);
+  return true;
+}
+// no mapa: as de perto a partir do zoom 14, as do carro (terras, serras, batalhas) a partir do zoom 10
+function drawHist(){
+  if(!map||!HI.length) return; if(!hiLayer) hiLayer=L.layerGroup().addTo(map); hiLayer.clearLayers();
+  const z=map.getZoom(), b=map.getBounds().pad(.1); let n=0;
+  HI.forEach((h,i)=>{ if(z<(h.r>=1000?10:14)||!b.contains([h.lat,h.lon])||++n>200) return;
+    L.marker([h.lat,h.lon],{icon:L.divIcon({className:'xi',html:'<span>'+HICO[h.p]+'</span>',iconSize:[22,22]}),keyboard:false,title:HINOME[h.p]+': '+h.t})
+      .bindTooltip(esc(h.t)+' · '+HINOME[h.p].toLowerCase(),{direction:'top',offset:[0,-8]})
+      .bindPopup('<div class="lk">'+HINOME[h.p]+'</div><b>'+esc(h.t)+'</b><br>'+esc(hiTexto(h))+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-hist="'+i+'">▶ Ouvir</button>':''),{maxWidth:290})
+      .addTo(hiLayer); }); }
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-ouvir-hist]'); if(!b) return; const h=HI[+b.dataset.ouvirHist]; if(!h) return;
+  if(FALA===b){ calar(); return; } falar(h.t.replace(/[«»]/g,'')+'. '+hiTexto(h),b); conta('ouvir'); });
 async function wpDesc(m){
   const el=$('wpd'); if(!el||!m.wp) return;
   try{
@@ -1204,7 +1340,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 
 // camadas que chegam depois (ver DEPOIS, no início)
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
@@ -1255,7 +1391,7 @@ $('go').onclick=async()=>{
   watch=navigator.geolocation.watchPosition(p=>{
     const c=p.coords; startLabel='a tua localização';$('st').className='st on';$('st').textContent='GPS ativo'+(c.speed?(' · '+Math.round(c.speed*3.6)+' km/h'):'');
     setPos(c.latitude,c.longitude,(c.speed>2&&c.heading!=null)?c.heading:null);
-    ruasTick(c.latitude,c.longitude,c.speed);
+    if(!histTick(c.latitude,c.longitude,c.speed)) ruasTick(c.latitude,c.longitude,c.speed);
     if(map){ if(first) map.setView([c.latitude,c.longitude],11); else map.panTo([c.latitude,c.longitude]); }
     first=false;
   },e=>{$('st').textContent='GPS indisponível';alert('Não foi possível obter a localização: '+e.message+'\nPodes escrever uma localidade para ver o que há por perto.');},
