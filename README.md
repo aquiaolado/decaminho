@@ -41,3 +41,7 @@ A fonte é `comum/notas_genericas.json` do asfeiras (estilos de cada local no ca
 ## Ruas com história (15 nov 2026)
 
 `ruas.js` traz as ruas com história do piloto (Baixa e Alfama em Lisboa, Ribeira no Porto): o texto e o traçado do OpenStreetMap de cada rua. Gera-se a partir da base comum com `python3 ferramentas/ruas_site.py ../asfeiras/comum/ruas_historia.json`, depois `versao_locais.py`. A rua em que se está calcula-se no aparelho (`ruasTick` no `index.html`): a pé, ao entrar numa rua com história aparece o cartão e ouve-se; de carro, só as ruas principais e só por voz. No mapa, de perto, as ruas aparecem a tracejado com «▶ Ouvir». Regras e formato: `docs/decaminho/ruas-com-historia.md` no asfeiras. A recolha do Overpass de 15/11/2026 está em `dados/ruas-2026-11-15/`.
+
+## Histórias à volta (15 nov 2026)
+
+`historias.js` traz 434 histórias com ponto e raio: o que já não existe, quem viveu aqui, aqui aconteceu (com «faz hoje N anos»), sons e palavras, paisagem pela janela do carro, filmes e livros. Gera-se com `python3 ferramentas/historias_site.py ../asfeiras/comum/historias_lugar.json`, depois `versao_locais.py`. Calcula-se no aparelho (`histTick` no `index.html`), antes da rua: a pé, cartão e voz; de carro, só as marcadas para o carro, por voz. No mapa, ícones por programa. Regras: `docs/decaminho/historias-a-volta.md` no asfeiras.
