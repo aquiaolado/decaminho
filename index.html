@@ -545,7 +545,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88',series:'series.js?v=11b6b9565a'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=d5a9a45b88',series:'series.js?v=b237add92b'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1018,9 +1018,11 @@ let SER=null;
 function prepSeries(){
   if(SER||typeof SERIES==='undefined') return SER;
   const byK=new Map(); for(const m of M) byK.set(rkey(m),m);
-  const S=SERIES.s.map(([id,fam,tit,txt,sab,ordem,mem,um,varios])=>{ const ms=[];
+  const S=SERIES.s.map(([id,fam,tit,txt,sab,ordem,mem,um,varios,osm])=>{ const ms=[];
     for(const x of mem){ const k=Array.isArray(x)?x[0]:x, m=byK.get(k); if(m) ms.push({m,ex:Array.isArray(x)?x[1]:null}); }
-    return {id,fam,tit,txt,sab,ordem,ms,um,varios}; }).filter(s=>s.ms.length);
+    // do campo: os que só estão no OpenStreetMap (moinhos, espigueiros, eiras…), sem ficha
+    const os=(osm||[]).map(([lat,lon,nome])=>({lat,lon,nome:nome||(um?um[0].toUpperCase()+um.slice(1):'')}));
+    return {id,fam,tit,txt,sab,ordem,ms,um,varios,os}; }).filter(s=>s.ms.length||s.os.length);
   const de=new Map(); S.forEach(s=>s.ms.forEach((o,i)=>{ if(!de.has(o.m)) de.set(o.m,[]); de.get(o.m).push({s,i,ex:o.ex}); }));
   const V=SERIES.v.map(([nome,conc,lat,lon,tem,p])=>{ const v={nome,conc,lat,lon,tem,p};
     for(const c of ['pelourinho','camara','matriz','misericordia','castelo']) v[c]=(p[c]||[]).map(k=>byK.get(k)).filter(Boolean);
@@ -1051,6 +1053,9 @@ function seriesCard(m){
     <details><summary>${esc(l[0].s.tit)}: porquê uma série?</summary><div>${esc(l[0].s.txt)}</div>${l[0].s.sab?`<div class="gs"><b>Sabias que…</b> ${esc(l[0].s.sab)}</div>`:''}</details></div>`;
   return h;
 }
+// um sítio do campo que só está no OpenStreetMap: mostra-o no mapa
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-sm]'); if(!b) return; const [la,lo]=b.dataset.sm.split(',').map(Number);
+  if(map){ map.setView([la,lo],17); L.popup().setLatLng([la,lo]).setContent(esc(b.textContent)+'<br><small>OpenStreetMap</small>').openOn(map); document.getElementById('map').scrollIntoView({block:'center'}); } });
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-sv]'); if(!b) return; const m=M[+b.dataset.sv]; if(!m) return;
   showHero({m,d:pos?dist(pos.lat,pos.lon,m.lat,m.lon):0,b:pos?bearing(pos.lat,pos.lon,m.lat,m.lon):0}); if(map) map.setView([m.lat,m.lon],15); const h=document.querySelector('#hero'); if(h) h.scrollIntoView({block:'start'}); });
 // a caderneta da ida: quantos de cada série ficam a poucos km do caminho («nesta ida passas por 4 pelourinhos e 3 Misericórdias»)
@@ -1071,6 +1076,7 @@ function caderneta(line,f){
   const out=[];
   const vilas=X.V.map(v=>{ const o=onde(v.lat,v.lon); return o?{v,...o}:null; }).filter(Boolean).sort((p,q)=>p.at-q.at);
   for(const s of X.S){ const it=[]; for(const o of s.ms){ const r=onde(o.m.lat,o.m.lon); if(r) it.push({m:o.m,...r}); }
+    for(const o of s.os){ const r=onde(o.lat,o.lon); if(r) it.push({o,...r}); }
     if(it.length) out.push({s,it:it.sort((p,q)=>p.at-q.at)}); }
   return {vilas,series:out,w};
 }
@@ -1078,16 +1084,18 @@ function cadHtml(C,real){
   if(!C||(!C.vilas.length&&!C.series.length)) return '';
   const nn=(n,s)=>n+' '+(n===1?s.um:s.varios);
   // a frase: as séries com nome mais conhecido primeiro (as matrizes no fim, que há em todo o lado)
-  const ORD=['pelourinhos','misericordias','castelos-raia','camaras','forais-manuelinos','miliarios','pontes-antigas','vias-romanas','caminho-central','caminho-costa','caminho-interior','fatima-tejo','fatima-norte','moinhos','espigueiros','pombais','lagares','fornos','matrizes'];
+  const ORD=['pelourinhos','misericordias','castelos-raia','camaras','forais-manuelinos','miliarios','pontes-antigas','vias-romanas','caminho-central','caminho-costa','caminho-interior','fatima-tejo','fatima-norte','moinhos','espigueiros','pombais','eiras','lagares','fornos','matrizes'];
   const ss=C.series.slice().sort((p,q)=>ORD.indexOf(p.s.id)-ORD.indexOf(q.s.id));
   const fr=ss.slice(0,4).map(x=>'<b>'+esc(nn(x.it.length,x.s))+'</b>');
   const frase=fr.length>1?fr.slice(0,-1).join(', ')+' e '+fr[fr.length-1]:fr[0]||'';
   const kmT=o=>real?'km '+Math.round(o.at)+' · ':'';
-  const vis=it=>vistos(it.map(x=>x.m));
+  const vis=it=>vistos(it.filter(x=>x.m).map(x=>x.m));
+  const li=o=>o.m?`<li class="${KNOWN.has(key(o.m))?'vi':''}">${kmT(o)}<button type="button" class="slnk" data-sv="${M.indexOf(o.m)}">${esc(nomeVis(o.m))}</button> <small>· ${esc(o.m.local.split(', ').pop())}${o.d>.3?' · a '+km(o.d)+' do caminho':''}${KNOWN.has(key(o.m))?' · ✓ visto':''}</small></li>`
+    :`<li>${kmT(o)}<button type="button" class="slnk" data-sm="${o.o.lat},${o.o.lon}">${esc(o.o.nome)}</button> <small>·${o.d>.3?' a '+km(o.d)+' do caminho ·':''} OpenStreetMap</small></li>`;
   let h=`<h2>Caderneta desta ida</h2><p class="meta">${frase?'Nesta ida passas por '+frase+(ss.length>4?', e mais':'')+', a menos de '+C.w+' km do caminho.':''}${C.vilas.length?` Atravessas ou passas perto de <b>${C.vilas.length} ${C.vilas.length===1?'vila':'vilas'} com o kit medieval</b>.`:''} Marca «visto» em cada um e completa a caderneta: fica guardada só neste aparelho.</p><div class="cad">`;
   if(C.vilas.length) h+=`<details><summary>Vilas medievais · ${C.vilas.length}</summary><ol>${C.vilas.map(o=>{ const m=o.v.pelourinho[0]||o.v.camara[0]||o.v.matriz[0]; return `<li>${kmT(o)}${m?`<button type="button" class="slnk" data-sv="${M.indexOf(m)}">${esc(o.v.nome)}</button>`:esc(o.v.nome)} <small>· ${esc(o.v.conc)} · ${o.v.tem} de 6 peças</small></li>`; }).join('')}</ol></details>`;
   for(const x of ss){ const v=vis(x.it);
-    h+=`<details><summary>${esc(x.s.tit)} · ${x.it.length}${v?` <small>(já viste ${v})</small>`:''}</summary><ol>${x.it.map(o=>`<li class="${KNOWN.has(key(o.m))?'vi':''}">${kmT(o)}<button type="button" class="slnk" data-sv="${M.indexOf(o.m)}">${esc(nomeVis(o.m))}</button> <small>· ${esc(o.m.local.split(', ').pop())}${o.d>.3?' · a '+km(o.d)+' do caminho':''}${KNOWN.has(key(o.m))?' · ✓ visto':''}</small></li>`).join('')}</ol><p class="note"><a href="series/${x.s.id}/">A série toda: ${x.s.ms.length} no país</a></p></details>`; }
+    h+=`<details><summary>${esc(x.s.tit)} · ${x.it.length}${v?` <small>(já viste ${v})</small>`:''}</summary><ol>${x.it.slice(0,60).map(li).join('')}${x.it.length>60?`<li class="note">e mais ${x.it.length-60}, no mapa</li>`:''}</ol><p class="note"><a href="series/${x.s.id}/">A série toda: ${x.s.ms.length+x.s.os.length} no país</a>${x.s.os.length?' (com os do OpenStreetMap)':''}</p></details>`; }
   return h+'</div>';
 }
 // no passaporte: como vão as séries
