@@ -45,6 +45,7 @@ button,label.btn{position:relative;font:inherit;border:1px solid var(--line);bac
 button.ouvir{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 button.ouvir[aria-pressed=true]{background:var(--card);color:var(--acc)}
 .lenda.pq{border-left-color:var(--acc)}
+.lenda.art summary{cursor:pointer}.lenda.art p{margin:8px 0 0}.lenda.art .fon{font-size:12px;opacity:.75}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 .leaflet-control-attribution a{color:#7a2e1f}
 button:hover{filter:brightness(.97)}
@@ -567,7 +568,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',series:'series.js?v=b237add92b'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=fb0b741a8d',series:'series.js?v=b237add92b'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -955,6 +956,7 @@ function card(x){
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a ${f.dia}; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${porqueCard(m)}
+    ${artigoCard(m)}
     ${genCard(m)}
     ${seriesCard(m)}
     ${lendasCard(m)}
@@ -1037,6 +1039,8 @@ document.addEventListener('click',e=>{
 const WPC=new Map();
 // «Porquê parar» (porque.js, 14 nov 2026): duas ou três frases nossas, escritas para ouvir; sem elas, a Wikipédia
 function porqueDe(m){ return (typeof PORQUE!=='undefined'&&m.qid&&PORQUE.q[m.qid])||''; }
+// Artigo do local (artigos.js, 15 nov 2026): 150–250 palavras nossas, fechado em «Ler o artigo»
+function artigoCard(m){ const a=(typeof ARTIGOS!=='undefined'&&m.qid&&ARTIGOS[m.qid]); if(!a) return ''; return `<details class="lenda art"><summary class="lk">Ler o artigo</summary>${a[0].split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}${a[1]&&a[1].length?`<p class="fon">Fontes: ${esc(a[1].join(' · '))}</p>`:''}</details>`; }
 function porqueCard(m){ const t=porqueDe(m); return t?`<div class="lenda pq"><div class="lk">Porquê parar</div><div>${esc(t)}</div></div>`:''; }
 // Notas genéricas (genericas.js, 15 nov 2026): «para que servia», estilo e época, santos, nome da terra, paisagem e ofícios,
 // momentos da história, à mesa e glossário, que acendem sozinhas em todos os locais de um tipo. A deteção é igual à de
