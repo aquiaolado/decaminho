@@ -6,6 +6,7 @@ Gera, a partir do locais.js (que vem da base comum) e do lendas.js:
   locais/<local>/index.html      uma página por monumento nacional, de interesse público ou património mundial
   terras/index.html               lista de todos os concelhos
   caminhos/<a>-<b>/index.html     «o que ver entre A e B» para as idas mais procuradas (14 nov 2026)
+  series/<série>/index.html       séries de monumentos (pelourinhos, Misericórdias…) e series/vilas/, o kit da vila medieval (15 nov 2026)
   sitemap.xml                     todas as páginas, com endereços https://decaminho.pt/...
 Correr depois de mudar os locais:   python3 ferramentas/paginas_site.py
 Até ao lançamento suave as páginas levam noindex (o robots.txt também fecha o site). No lançamento:
@@ -86,7 +87,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None):
     <img src="{prefixo}marca/simbolo.svg" width="34" height="34" alt="">
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </a>
-  <nav><a class="casa" href="{prefixo}">Mapa</a><a href="{prefixo}terras/">Terras</a><a href="{prefixo}sobre/">Sobre</a><a href="{prefixo}contacto/">Contacto</a></nav>
+  <nav><a class="casa" href="{prefixo}">Mapa</a><a href="{prefixo}terras/">Terras</a><a href="{prefixo}series/">Séries</a><a href="{prefixo}sobre/">Sobre</a><a href="{prefixo}contacto/">Contacto</a></nav>
 </header>
 <main>
 {corpo}
@@ -188,6 +189,89 @@ def caminhos(M, PORQUE):
     print(f'Caminhos: {len(lista)} páginas.')
     return urls
 
+
+# Séries de monumentos e kit da vila medieval (15 nov 2026): a partir do series.js (ferramentas/series_site.py)
+def series_paginas(M, PORQUE):
+    try: S = ler('series.js', None)
+    except (OSError, ValueError): return []
+    num = lambda v: str(int(v)) if float(v).is_integer() else json.dumps(v)
+    por = {num(m['lat']) + ',' + num(m['lon']): m for m in M}
+    nomes = PORQUE.get('n', {})
+    nome = lambda m: nomes.get(m['qid']) or curto(m['nome'])
+    lig = lambda m: (f'<a href="../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else f'<a href="../../#ver={m["lat"]},{m["lon"]}">{e(nome(m))}</a>')
+    shutil.rmtree(raiz / 'series', ignore_errors=True)
+    urls, lista = [], []
+    # concelho de um ponto do OSM: o do local do património mais perto (grelha de 0,1°)
+    grelha = defaultdict(list)
+    for m in M: grelha[(int(m['lat'] * 10), int(m['lon'] * 10))].append(m)
+    def conc_de(la, lo):
+        best, bd = '', 1e9
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for m in grelha.get((int(la * 10) + dx, int(lo * 10) + dy), ()):
+                    d = (m['lat'] - la) ** 2 + ((m['lon'] - lo) * .78) ** 2
+                    if d < bd: best, bd = m['conc'], d
+        return best or 'Sem concelho'
+    for sid, fam, tit, txt, sab, ordem, mem, um, varios, *resto in S['s']:
+        osm = resto[0] if resto else []
+        ms = []
+        for x in mem:
+            k, ex = (x[0], x[1]) if isinstance(x, list) else (x, None)
+            if k in por: ms.append((por[k], ex))
+        if not ms and not osm: continue
+        u = f'series/{sid}/'
+        tot = len(ms) + len(osm)
+        desc = f'{tit}: {tot} {varios if tot != 1 else um} em Portugal, ' + ('pela ordem do caminho.' if ordem == 'caminho' else 'de norte para sul.') + ' ' + txt[:160].rsplit(' ', 1)[0] + '…'
+        corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">{e(txt)}</p>']
+        if sab: corpo.append(f'<div class="card"><p><b>Sabias que…</b> {e(sab)}</p></div>')
+        if ms: corpo.append(f'<p>{len(ms)} {e(varios if len(ms) != 1 else um)} no inventário do património, ' + ('pela ordem do caminho (km aproximado desde o início).' if ordem == 'caminho' else 'de norte para sul.')
+                     + ' Vais de um sítio a outro? No mapa, a <a href="../../#mapa">caderneta da ida</a> diz quantos tens pelo caminho.</p>')
+        corpo.append('<ol>')
+        for m, ex in ms:
+            extra = f'km {ex} · ' if ordem == 'caminho' and ex is not None else (f'foral de {ex} · ' if sid == 'forais-manuelinos' and ex else '')
+            corpo.append(f'<li>{lig(m)} <span class="note">· {extra}{e(", ".join(x for x in (m["freg"], m["conc"]) if x))}</span></li>')
+        corpo.append('</ol>')
+        if osm:
+            pc = defaultdict(list)
+            for o in osm: pc[conc_de(o[0], o[1])].append(o)
+            corpo.append(f'<h3>No OpenStreetMap: mais {len(osm)}</h3><p class="note">Mapeados por voluntários no OpenStreetMap (dados © contribuidores do OpenStreetMap, ODbL), recolhidos a 15/11/2026. Não têm ficha; no mapa aparecem na caderneta da ida. Por concelho:</p><ul>')
+            for c in sorted(pc, key=lambda c: (-len(pc[c]), norm(c))):
+                nomes_c = sorted({o[2] for o in pc[c] if len(o) > 2 and not re.match(r'^(moinho|azenha)s? de (vento|agua|água|mare|maré)$', norm(o[2]))})[:4]
+                corpo.append(f'<li><b>{e(c)}</b> <span class="note">· {len(pc[c])}' + (f' · {e(", ".join(nomes_c))}' if nomes_c else '') + '</span></li>')
+            corpo.append('</ul>')
+        corpo.append('<p><a href="../">Todas as séries</a> · <a href="../vilas/">O kit da vila medieval</a></p>')
+        ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': tit, 'url': SITE + u, 'numberOfItems': tot}
+        p = raiz / u; p.mkdir(parents=True, exist_ok=True)
+        (p / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), u, ld), encoding='utf-8')
+        urls.append(u); lista.append((S['f'].get(fam, fam), tit, u, tot))
+    # o kit da vila medieval: todas as vilas, por concelho
+    P = [('foral', 'foral'), ('pelourinho', 'pelourinho'), ('camara', 'câmara e cadeia'), ('matriz', 'matriz'), ('misericordia', 'Misericórdia'), ('feira', 'rossio e feira')]
+    k = S['k']
+    corpo = [f'<h2>{e(k["titulo"])}</h2>', f'<p class="lead">{e(k["texto"])}</p>',
+             f'<p>{len(S["v"])} vilas e antigos concelhos, com o que cada uma ainda tem. «·» quer dizer que não o encontrámos no inventário do património (pode existir). O foral vem do Pinho Leal (<i>Portugal Antigo e Moderno</i>, 1873–1890); onde ainda não o lemos, o pelourinho é o sinal de que houve foral.</p>']
+    por_conc = defaultdict(list)
+    for v in S['v']: por_conc[v[1]].append(v)
+    for conc in sorted(por_conc, key=norm):
+        corpo.append(f'<h3>{e(conc)}</h3><ul>')
+        for nome_v, _, lat, lon, tem, q in sorted(por_conc[conc], key=lambda v: (-v[4], norm(v[0]))):
+            pc = ', '.join(('✓ ' if q.get(c) else '· ') + t + (f' ({q["foral"][1]}, {q["foral"][2]})' if c == 'foral' and q.get('foral') and q['foral'][0] == 'sim' and q['foral'][2] else '') for c, t in P)
+            corpo.append(f'<li><a href="../../#ver={lat},{lon}"><b>{e(nome_v)}</b></a> <span class="note">· {tem} de 6 · {e(pc)}{" · com castelo ou muralhas" if q.get("castelo") else ""}</span></li>')
+        corpo.append('</ul>')
+    corpo.append('<p><a href="../">Todas as séries</a></p>')
+    p = raiz / 'series' / 'vilas'; p.mkdir(parents=True, exist_ok=True)
+    seis = sum(1 for v in S['v'] if v[4] == 6)
+    (p / 'index.html').write_text(pagina('../../', k['titulo'], f'Foral, pelourinho, câmara e cadeia, igreja matriz, Misericórdia, rossio e feira: o que ainda tem cada uma das {len(S["v"])} vilas medievais de Portugal ({seis} têm as seis peças).', '\n'.join(corpo), 'series/vilas/'), encoding='utf-8')
+    urls.append('series/vilas/')
+    corpo = ['<h2>Séries</h2>', '<p class="lead">Todas as terras com concelho tinham pelourinho; quase todas as vilas, uma Misericórdia. Estas regularidades dão séries que se seguem pelo país, como uma caderneta. No mapa, cada ficha diz de que séries faz parte, e cada ida conta as séries que tens pelo caminho.</p>',
+             f'<p><a class="btn" href="vilas/"><b>{e(k["titulo"])}</b></a> <span class="note">· {len(S["v"])} vilas</span></p>']
+    fam_ant = None
+    for fam, tit, u, n in lista:
+        if fam != fam_ant: corpo.append(('</ul>' if fam_ant else '') + f'<h3>{e(fam)}</h3><ul>'); fam_ant = fam
+        corpo.append(f'<li><a href="../{u}">{e(tit)}</a> <span class="note">· {n}</span></li>')
+    corpo.append('</ul>')
+    (raiz / 'series' / 'index.html').write_text(pagina('../', 'Séries de monumentos', 'Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, marcos miliários, pontes antigas, moinhos: séries para seguir pelo país.', '\n'.join(corpo), 'series/'), encoding='utf-8')
+    print(f'Séries: {len(lista)} páginas e a das vilas.')
+    return urls
 
 
 def main():
@@ -302,7 +386,8 @@ def main():
             [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
     urls += caminhos(M, PORQUE)
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/'] + sorted(set(urls) - {'caminhos/'})
+    urls += series_paginas(M, PORQUE)
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + sorted(set(urls) - {'caminhos/', 'series/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
