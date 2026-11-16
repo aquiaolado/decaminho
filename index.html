@@ -580,7 +580,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
   </div>
   <footer>
     <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="privacidade/">Privacidade</a></nav>
-    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap. Natureza e percursos: OpenStreetMap (ODbL), <a href="https://dados.gov.pt/pt/datasets/rede-nacional-de-areas-protegidas/" target="_blank" rel="noopener">ICNF</a> e <a href="https://dadosabertos.turismodeportugal.pt/" target="_blank" rel="noopener">Turismo de Portugal</a> (CC BY 4.0). Património geológico: <a href="https://geoportal.lneg.pt/pt/bds/geossitios/" target="_blank" rel="noopener">LNEG, Inventário Nacional de Património Geológico</a> (CC BY 4.0), ICNF, Inventário Nacional do Património Geológico (16/11/2026), Governo dos Açores, Geossítios (CC BY 4.0), Câmara Municipal de Lisboa, Geomonumentos (CC0).
+    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap. Natureza e percursos: OpenStreetMap (ODbL), <a href="https://dados.gov.pt/pt/datasets/rede-nacional-de-areas-protegidas/" target="_blank" rel="noopener">ICNF</a> e <a href="https://dadosabertos.turismodeportugal.pt/" target="_blank" rel="noopener">Turismo de Portugal</a> (CC BY 4.0). Produtos da terra: selos do <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" target="_blank" rel="noopener">registo europeu das indicações geográficas</a> (Comissão Europeia); onde provar e comprar: OpenStreetMap (ODbL). Património geológico: <a href="https://geoportal.lneg.pt/pt/bds/geossitios/" target="_blank" rel="noopener">LNEG, Inventário Nacional de Património Geológico</a> (CC BY 4.0), ICNF, Inventário Nacional do Património Geológico (16/11/2026), Governo dos Açores, Geossítios (CC BY 4.0), Câmara Municipal de Lisboa, Geomonumentos (CC0).
     <br><span id="cnt"></span>
   </footer>
 </main>
@@ -593,15 +593,16 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=19a02b9261',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=19a02b9261',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2',produtos:'produtos.js?v=314dbcef31'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
 // e, desde 14 nov 2026, natureza e percursos: percursos pedestres (OSM e Turismo de Portugal), áreas protegidas (ICNF e OSM),
 // estradas panorâmicas (OSM) e praias, com a Bandeira Azul do Turismo de Portugal
-let XT=[], XA=[];
+let XT=[], XA=[], XP=[];
 function prepX(){ if(typeof EXTRAS==='undefined'||XT.length) return;
 XT=EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||'',info:r[6]||'',url:r[7]||''}));
+if(XP.length) XT.push(...XP);
 XA=EXTRAS.a?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[]; }
 const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️',geossitio:'🪨',geoparque:'⛰️'};
 const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia',geossitio:'Património geológico',geoparque:'Geoparque'};
@@ -1154,7 +1155,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
   return (m._pal||[]).length?`<div class="jav">Toca nas palavras sublinhadas para saber o que são: ficam guardadas nas <a href="palavras/">tuas palavras</a>.</div>`:''; }
 // os textos da ficha com as palavras sublinhadas, a linha «palavras que já conheces», os esquemas e «A minha visita»
 function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
-  return h+(prepPal()?jaViste(m)+esqCard(m)+mvCard(m):''); }
+  return h+prodCard(m)+(prepPal()?jaViste(m)+esqCard(m)+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&ARTIGOS[m.qid]||[''])[0]),ja); m._pal=[...ja]; }
   const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,2); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
@@ -1221,6 +1222,7 @@ async function historia(m,longa){
     const ge=(g.estilo||[])[0]; if(ge) out.push(frases(ge.n[3],2));
     const l=lendasDe(m).proprias[0]; if(l) out.push(contaSe(l.r));
     const n=notaDe(m); if(n){ const [terra,rei,ano,fg,orago]=n; if(rei) out.push('Sabias que '+terra+' recebeu foral de '+rei+' em '+ano+'?'); else if(orago) out.push('O padroeiro da freguesia era '+orago+'.'); }
+    const pd=prodVoz(m); if(pd) out.push(pd);
   }
   if(longa) out.push(palavrasVoz(m));
   const t=out.filter(Boolean).join(' ');
@@ -1511,7 +1513,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 
 // camadas que chegam depois (ver DEPOIS, no início)
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
@@ -1809,7 +1811,7 @@ function schedule(){
     if(P && !plan.pause && t>=half-5 && i<plan.stops.length-1){ plan.pause={after:i,from:t,to:t+P,lat:s.lat,lon:s.lon}; t+=P; } });
   if(P && !plan.pause && plan.stops.length){const s=plan.stops[plan.stops.length-1]; plan.pause={after:plan.stops.length-1,from:t,to:t+P,lat:s.lat,lon:s.lon}; t+=P;}
   // pausa num sítio a sério: doces conventuais até 700 m, senão um miradouro ou jardim até 400 m
-  if(plan.pause){ const x=xPerto(plan.pause.lat,plan.pause.lon,['doce_conventual'],.7)||xPerto(plan.pause.lat,plan.pause.lon,['miradouro','jardim'],.4); if(x){ plan.pause.sitio=x; plan.pause.lat=x.lat; plan.pause.lon=x.lon; } }
+  if(plan.pause){ const x=xPerto(plan.pause.lat,plan.pause.lon,['doce_conventual','doces'],.7)||xPerto(plan.pause.lat,plan.pause.lon,['miradouro','jardim'],.4); if(x){ plan.pause.sitio=x; plan.pause.lat=x.lat; plan.pause.lon=x.lon; } }
   const fin=plan.loop?(plan.stops.length?plan.start:null):plan.end; plan.backWalk=fin?walkMin(p,fin):0; walked+=plan.backWalk;
   plan.finish=t+plan.backWalk; plan.walked=walked;
 }
@@ -1855,11 +1857,11 @@ function renderPlan(){
     h+=`<div class="st2 ${s.done?'done':''}" data-k="${i}"><div class="dot">${i+1}</div><div class="h">${s.arr!=null?hm(s.arr):''}${s.v?` · ${s.v} min`:''}</div>
       <button type="button" class="n lnk" title="Ver no mapa">${esc(nomeVis(m))}</button><div class="w">${esc(classifTxt(m))}${s.walk?` · ${Math.max(1,Math.round(s.walk))} min a pé`:''}${(()=>{ if(!m.hor||s.arr==null) return ''; const e=estadoHorario(m,Math.round(s.arr)); return e?(e.aberto?` · <span class="ab">aberto a essa hora</span>`:` · <span class="fe">fechado a essa hora</span>`):''; })()}${m.code?` · <a target="_blank" rel="noopener" href="${fichaUrl(m)}">ficha</a>`:m.qid?` · <a target="_blank" rel="noopener" href="${wdUrl(m)}">mais dados</a>`:''}<button type="button" class="known ${KNOWN.has(key(m))?'on':''}" data-kn="${i}">${KNOWN.has(key(m))?'✓ visto':'marcar como visto'}</button></div></div>`;
     if(plan.pause&&plan.pause.after===i&&!s.done) h+=`<div class="st2 pause"><div class="dot">☕</div><div class="h">${hm(plan.pause.from)} – ${hm(plan.pause.to)}</div><div class="n">${plan.pause.sitio?`Pausa: ${esc(plan.pause.sitio.nome)}`:'Pausa para refrescar'}</div>
-      <div class="w">${plan.pause.sitio?esc(XNOME[plan.pause.sitio.t])+' · '+(plan.pause.sitio.t==='doce_conventual'?'prova um doce conventual':plan.pause.sitio.t==='miradouro'?'descansa com vista':'descansa à sombra')+' · ':''}<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/${plan.pause.sitio?encodeURIComponent(plan.pause.sitio.nome):'pastelaria'}/@${plan.pause.lat},${plan.pause.lon},17z">${plan.pause.sitio?'Ver no Google Maps':'Ver pastelarias e cafés aqui perto'}</a></div></div>`;
+      <div class="w">${plan.pause.sitio?esc(XNOME[plan.pause.sitio.t])+' · '+(plan.pause.sitio.t==='doce_conventual'?'prova um doce conventual':plan.pause.sitio.t==='doces'?'prova o doce da terra':plan.pause.sitio.t==='miradouro'?'descansa com vista':'descansa à sombra')+' · ':''}<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/${plan.pause.sitio?encodeURIComponent(plan.pause.sitio.nome):'pastelaria'}/@${plan.pause.lat},${plan.pause.lon},17z">${plan.pause.sitio?'Ver no Google Maps':'Ver pastelarias e cafés aqui perto'}</a></div></div>`;
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
-  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.t==='doce_conventual'||x.t==='museu'||x.t==='area_protegida'||x.t==='estrada_panoramica'||x.t==='geoparque'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
+  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.prod||x.t==='doce_conventual'||x.t==='museu'||x.t==='area_protegida'||x.t==='estrada_panoramica'||x.t==='geoparque'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
     if(dp.length) h+=`<p class="note"><b>De passagem:</b> ${dp.slice(0,5).map(x=>XICO[x.t]+' '+esc(x.nome||XNOME[x.t])).join(' · ')}</p>`; }
   h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários dos sites oficiais ou do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
   $('pout').innerHTML=h;
@@ -2212,6 +2214,62 @@ function naturezaNoCaminho(line){
   areas.sort((p,q)=>p.at-q.at);
   return (areas.length||pts.percurso.length||pts.praia.length||pts.estrada_panoramica.length||pts.geossitio.length)?{areas,...pts}:null;
 }
+// Doçaria e produtos da terra (produtos.js, 16 nov 2026; ferramentas/produtos_site.py a partir de comum/produtos_terra.json,
+// com selos confirmados no registo europeu, e de comum/lugares_produtos.json, OpenStreetMap ODbL): «Da terra» na ficha e na voz,
+// «Prove no caminho» na ida, e no mapa onde provar e comprar (pastelarias de tradição, queijarias, adegas, lagares, mercados…).
+let PRT=null;
+const PICO={doces:'🥮',queijaria:'🧀',adega:'🍷',garrafeira:'🍾',lagar:'🫒',mel:'🍯',loja_regional:'🧺',conservas:'🐟',bebidas:'🥃',artesao:'🏺',mercado:'🏪'};
+const PNOME={doces:'Doçaria da terra',queijaria:'Queijaria',adega:'Adega',garrafeira:'Garrafeira',lagar:'Lagar de azeite',mel:'Mel',loja_regional:'Produtos regionais',conservas:'Conservas',bebidas:'Destilaria ou cervejaria',artesao:'Artesão',mercado:'Mercado'};
+const PCAT_ICO={doce:'🥮',pao:'🍞',queijo:'🧀',enchido:'🥓',carne:'🍖',fruta:'🍒',mel:'🍯',azeite:'🫒',vinho:'🍷',peixe:'🐟',artesanato:'🏺'};
+function prepProd(){
+  if(PRT||typeof PRODUTOS==='undefined') return PRT;
+  PRT=new Map(); for(const [c,l] of Object.entries(PRODUTOS.t)) PRT.set(norm(c),l);
+  Object.assign(XICO,PICO); Object.assign(XNOME,PNOME);
+  XP=PRODUTOS.o.map(r=>{ const t=PRODUTOS.ot[r[3]], pr=(r[5]||[]).map(i=>PRODUTOS.p[i]);
+    return {nome:r[0]||PNOME[t],lat:r[1],lon:r[2],t,hor:r[4]||'',pr,url:r[6]||'',info:pr.length?'da terra: '+pr.slice(0,2).map(p=>p[0]).join(', '):'',prod:1}; });
+  if(XT.length) XT.push(...XP);
+  return PRT;
+}
+function produtosDe(m){ const T=prepProd(); return T?(T.get(norm(m.conc))||[]).map(i=>PRODUTOS.p[i]):[]; }
+const mailProd=m=>'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Produto da terra: '+(m.conc||''))+'&body='+encodeURIComponent('Doce, produto ou artesanato de '+(m.conc||'')+' que falta no De Caminho (nome, onde se compra ou prova, época do ano):\n\n');
+function prodItem(p){
+  const [nome,cat,selo,txt,url,fs]=p;
+  return `<div class="gi"><div class="gt">${PCAT_ICO[cat]||''} ${esc(nome)} <span>· ${esc(PRODUTOS.c[cat]||'')}${selo?' · '+esc(selo):''}</span></div><div>${esc(txt)}</div>`+
+    ((fs||[]).length?`<div class="gs"><b>Feiras:</b> ${fs.map(f=>esc(f[0])+(f[1]?' ('+esc(f[1])+')':'')).join('; ')}</div>`:'')+
+    (url?`<div class="lf"><a target="_blank" rel="noopener" href="${esc(url)}">${esc(selo.split(' · ')[0])} no registo europeu</a></div>`:'')+'</div>';
+}
+function prodCard(m){
+  const l=produtosDe(m); if(!l.length) return '';
+  // primeiro um de cada categoria (até 3), dando a vez aos da terra antes dos da região inteira; o resto fica em «mais»
+  const vis=[], cats=new Set();
+  for(const p of l){ if(vis.length>=3) break; if(!cats.has(p[1])){ vis.push(p); cats.add(p[1]); } }
+  const resto=l.filter(p=>!vis.includes(p));
+  const perto=XP.filter(x=>Math.abs(x.lat-m.lat)<.03&&Math.abs(x.lon-m.lon)<.04).map(x=>({x,d:dist(m.lat,m.lon,x.lat,x.lon)})).filter(o=>o.d<2.5).sort((a,b)=>a.d-b.d).slice(0,4);
+  return `<div class="lenda gen prod"><div class="lk">Da terra · ${esc(m.conc)}</div>${vis.map(prodItem).join('')}`+
+    (resto.length?`<details><summary>Mais da terra (${resto.length})</summary>${resto.map(prodItem).join('')}</details>`:'')+
+    (perto.length?`<div class="gs"><b>Onde provar e comprar aqui perto:</b> ${perto.map(o=>`${XICO[o.x.t]} ${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)} <small>(${km(o.d)})</small>`).join(' · ')}</div>`:'')+
+    `<div class="lf">Falta um doce, um produto ou um ofício desta terra? <a href="${mailProd(m)}">Diz-nos</a>. Selos do registo europeu (eAmbrosia); sítios do OpenStreetMap.</div></div>`;
+}
+function prodVoz(m){ const l=produtosDe(m).filter(p=>p[1]!=='artesanato'), p=l.find(p=>p[1]==='doce')||l[0]; return p?'Já que estás em '+m.conc+', prova '+p[0].replace(/^(.)/,c=>c.toLowerCase())+'. '+frases(p[3],1):''; }
+// na ida: as terras por onde passa o caminho (o local de património mais perto, de 8 em 8 km) e um produto de cada
+let PGR=null;
+function prodNoCaminho(line){
+  if(!prepProd()||line.length<2) return null;
+  if(!PGR){ PGR=new Map(); for(const m of M){ const k=Math.round(m.lat*10)+','+Math.round(m.lon*10); if(!PGR.has(k)) PGR.set(k,[]); PGR.get(k).push(m); } }
+  const terra=(lat,lon)=>{ let best=null,bd=6; for(let a=-1;a<=1;a++) for(let b=-1;b<=1;b++) for(const m of PGR.get((Math.round(lat*10)+a)+','+(Math.round(lon*10)+b))||[]){ const d=dist(lat,lon,m.lat,m.lon); if(d<bd){bd=d;best=m;} } return best&&best.conc; };
+  const terras=[]; let cum=0, prox=0;
+  for(let i=0;i<line.length;i++){ if(i) cum+=dist(line[i-1].lat,line[i-1].lon,line[i].lat,line[i].lon); if(cum<prox&&i<line.length-1) continue; prox=cum+8;
+    const c=terra(line[i].lat,line[i].lon); if(c&&!terras.some(t=>t.c===c)) terras.push({c,at:cum}); }
+  const vistos=new Set(), out=[];
+  for(const t of terras){ const l=(PRT.get(norm(t.c))||[]).map(i=>PRODUTOS.p[i]).filter(p=>p[1]!=='artesanato'&&!vistos.has(p[0]));
+    const p=l[0]; if(!p) continue; vistos.add(p[0]); out.push({p,c:t.c,at:t.at}); }
+  // os mais próprios primeiro (os da lista já vêm ordenados: com selo e de poucas terras), no máximo 8, pela ordem do caminho
+  return out.length?out.slice(0,8):null;
+}
+function prodIdaHtml(L,real){
+  if(!L) return '';
+  return '<h2>Prove no caminho</h2><ul class="nat">'+L.map(o=>`<li>${PCAT_ICO[o.p[1]]||''} <b>${esc(o.p[0])}</b><small> · ${[real?'ao km '+Math.round(o.at):'',esc(o.c),o.p[2]?esc(o.p[2]):''].filter(Boolean).join(' · ')}</small><br><small>${esc(frases(o.p[3],1))}</small></li>`).join('')+'</ul>';
+}
 function natHtml(N,real){
   if(!N) return '';
   const kmT=o=>real?'ao km '+Math.round(o.at):'', li=(o,extra)=>`<li>${XICO[o.x.t]} ${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)}<small> · ${[kmT(o),extra].filter(Boolean).join(' · ')}</small></li>`;
@@ -2251,7 +2309,7 @@ function renderIda(){
     <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
-      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
+      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
