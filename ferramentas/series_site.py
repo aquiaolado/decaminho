@@ -10,7 +10,7 @@ e depois python3 ferramentas/versao_locais.py e python3 ferramentas/paginas_site
 Formato do series.js (const SERIES):
   f  famílias {id: título}
   k  o kit da vila {pecas, titulo, texto}
-  s  [[id, família, título, texto, sabias, ordem, membros, um, vários]]; um/vários = como se conta («pelourinho»/«pelourinhos»); osm = [[lat, lon, nome?]] dos sítios do campo vindos do OpenStreetMap (ODbL); membro = "lat,lon" ou ["lat,lon", km ao longo do caminho | ano do foral]
+  s  [[id, família, título, texto, sabias, ordem, membros, um, vários]]; um/vários = como se conta («pelourinho»/«pelourinhos»); osm = [[lat, lon, nome?]] dos sítios do campo vindos do OpenStreetMap (ODbL) e, desde 16 nov 2026, dos sítios geológicos (comum/lugares_geologia.json); membro = "lat,lon" ou ["lat,lon", km ao longo do caminho | ano do foral]
   v  [[nome, concelho, lat, lon, tem, peças]]; peças = {foral:[estado, rei, ano], pelourinho:["lat,lon"…], camara, matriz,
      misericordia, castelo, feira:[["lat,lon"…], ["Feira de … (regra)"…], ["Feira de 24 de fevereiro"…]]}
 """
@@ -58,7 +58,7 @@ def main():
         mem, osm = [], []
         gen = (x.get('um') or '').capitalize()
         for m in x['membros']:
-            if 'osm' in m:  # do campo, vindos do OpenStreetMap (não estão no locais.js): coordenadas e, se não for o genérico, o nome
+            if 'osm' in m or 'geo' in m:  # do campo (OpenStreetMap) ou da terra (lugares_geologia.json), fora do locais.js: coordenadas e, se não for o genérico, o nome
                 o = [m['lat'], m['lon']]
                 if m['nome'] != gen: o.append(m['nome'])
                 osm.append(o); continue
@@ -84,7 +84,7 @@ def main():
     out = {'f': S['familias'], 'k': S['kit'], 's': ser, 'v': vil}
     corpo = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     (raiz / 'series.js').write_text(CAB + corpo + ';\n', encoding='utf-8')
-    print(f'series.js: {len(ser)} séries, {sum(len(x[6]) for x in ser)} entradas do património e {sum(len(x[9]) for x in ser)} do OpenStreetMap, {len(vil)} vilas; {len(corpo) // 1024} KB.'
+    print(f'series.js: {len(ser)} séries, {sum(len(x[6]) for x in ser)} entradas do património e {sum(len(x[9]) for x in ser)} de fora do locais.js (OpenStreetMap e geologia), {len(vil)} vilas; {len(corpo) // 1024} KB.'
           + (f' ATENÇÃO: {falta} locais sem correspondência no locais.js (correr locais_site.py primeiro?)' if falta else ''))
 
 

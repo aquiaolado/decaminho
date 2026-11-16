@@ -556,7 +556,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   </div>
   <footer>
     <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="privacidade/">Privacidade</a></nav>
-    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap. Natureza e percursos: OpenStreetMap (ODbL), <a href="https://dados.gov.pt/pt/datasets/rede-nacional-de-areas-protegidas/" target="_blank" rel="noopener">ICNF</a> e <a href="https://dadosabertos.turismodeportugal.pt/" target="_blank" rel="noopener">Turismo de Portugal</a> (CC BY 4.0).
+    Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap. Natureza e percursos: OpenStreetMap (ODbL), <a href="https://dados.gov.pt/pt/datasets/rede-nacional-de-areas-protegidas/" target="_blank" rel="noopener">ICNF</a> e <a href="https://dadosabertos.turismodeportugal.pt/" target="_blank" rel="noopener">Turismo de Portugal</a> (CC BY 4.0). Património geológico: <a href="https://geoportal.lneg.pt/pt/bds/geossitios/" target="_blank" rel="noopener">LNEG, Inventário Nacional de Património Geológico</a> (CC BY 4.0), ICNF, Inventário Nacional do Património Geológico (16/11/2026), Governo dos Açores, Geossítios (CC BY 4.0), Câmara Municipal de Lisboa, Geomonumentos (CC0).
     <br><span id="cnt"></span>
   </footer>
 </main>
@@ -568,7 +568,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=12a3bdd13c',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=bb1a31fca6',series:'series.js?v=b237add92b'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=a745bcce47',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=bb1a31fca6',series:'series.js?v=91839dd8d4'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -578,10 +578,10 @@ let XT=[], XA=[];
 function prepX(){ if(typeof EXTRAS==='undefined'||XT.length) return;
 XT=EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||'',info:r[6]||'',url:r[7]||''}));
 XA=EXTRAS.a?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[]; }
-const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️'};
-const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia'};
+const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️',geossitio:'🪨',geoparque:'⛰️'};
+const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia',geossitio:'Património geológico',geoparque:'Geoparque'};
 // de que zoom para cima aparece cada tipo no mapa
-const XZOOM={area_protegida:9,estrada_panoramica:11,percurso:12,praia:12};
+const XZOOM={area_protegida:9,estrada_panoramica:11,percurso:12,praia:12,geossitio:11,geoparque:8};
 function naArea(lat,lon,x){ const [a,c,b,d]=x.bb; if(lat<a||lat>b||lon<c||lon>d) return false; let n=0; for(const r of x.an){ let k=false; for(let i=0,j=r.length-1;i<r.length;j=i++){ const [y1,x1]=r[i],[y2,x2]=r[j]; if((y1>lat)!==(y2>lat)&&lon<(x2-x1)*(lat-y1)/(y2-y1)+x1) k=!k; } if(k) n++; } return n%2===1; }
 function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
 const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||'',noite:r[19]||''}));
@@ -1692,7 +1692,7 @@ function renderPlan(){
   });
   if(plan.loop) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Regresso ao ponto de partida</div><div class="w">${Math.round(plan.backWalk)} min a pé</div></div>`;
   else if(plan.end) h+=`<div class="st2"><div class="dot">●</div><div class="h">${hm(plan.finish)}</div><div class="n">Chegada — ${esc(plan.endLabel||'destino')}</div><div class="w">${Math.max(1,Math.round(plan.backWalk))} min a pé</div></div>`;
-  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.t==='doce_conventual'||x.t==='museu'||x.t==='area_protegida'||x.t==='estrada_panoramica'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
+  { const ja=new Set(), dp=[]; for(const s of plan.stops){ for(const x of XT){ if(x.t==='doce_conventual'||x.t==='museu'||x.t==='area_protegida'||x.t==='estrada_panoramica'||x.t==='geoparque'||ja.has(x)) continue; if(Math.abs(x.lat-s.m.lat)>.003||Math.abs(x.lon-s.m.lon)>.004) continue; if(dist(s.m.lat,s.m.lon,x.lat,x.lon)<.2){ ja.add(x); dp.push(x); } } }
     if(dp.length) h+=`<p class="note"><b>De passagem:</b> ${dp.slice(0,5).map(x=>XICO[x.t]+' '+esc(x.nome||XNOME[x.t])).join(' · ')}</p>`; }
   h+=`</div><p class="note">${plan.real?'Tempos a pé calculados pelas ruas (OpenStreetMap); as subidas podem atrasar.':plan.real===null?'Tempos estimados a pé, a confirmar pelas ruas…':'Tempos estimados a pé (sem ligação ao cálculo pelas ruas: as ruas reais podem ser mais longas e há subidas).'} ${plan.stops.some(s=>s.m.hor)?'Horários dos sites oficiais ou do OpenStreetMap, só onde existem: confirma antes de ir.':'Ainda não sabemos os horários destes sítios: os exteriores veem-se a qualquer hora, os interiores confirma antes de ir.'}</p>`;
   $('pout').innerHTML=h;
@@ -2032,14 +2032,15 @@ function naturezaNoCaminho(line){
   const areas=[];
   for(const x of XA){ const [y1,x1,y2,x2]=x.bb; if(y2<a||y1>b||x2<c||x1>d) continue;
     for(let i=0;i<P.length;i+=2){ if(naArea(P[i].lat,P[i].lon,x)){ areas.push({x,at:cum[i]}); break; } } }
-  const W={percurso:2,praia:3,estrada_panoramica:.4}, pts={percurso:[],praia:[],estrada_panoramica:[]};
+  const W={percurso:2,praia:3,estrada_panoramica:.4,geossitio:1.5}, pts={percurso:[],praia:[],estrada_panoramica:[],geossitio:[]};
   for(const x of XT){ const w=W[x.t]; if(!w) continue; if(x.t==='praia'&&!/bandeira azul/i.test(x.info)) continue;
     if(x.lat<a-.05||x.lat>b+.05||x.lon<c-.06||x.lon>d+.06) continue;
     let best=1e9, at=0; for(let i=0;i<P.length;i++){ const e=Math.hypot((x.lon-P[i].lon)*kx,(x.lat-P[i].lat)*ky); if(e<best){best=e;at=cum[i];} }
     if(best>w||at<edge||at>tot-edge) continue; pts[x.t].push({x,at,d:best}); }
-  for(const k in pts){ const seen=new Set(); pts[k]=pts[k].sort((p,q)=>p.d-q.d).filter(o=>{ const n=norm(o.x.nome); if(seen.has(n)) return false; seen.add(n); return true; }).slice(0,k==='percurso'?6:5).sort((p,q)=>p.at-q.at); }
+  const pk=o=>o.d-(o.x.t==='geossitio'&&/nacional|Monumento natural/.test(o.x.info)?1:0);
+  for(const k in pts){ const seen=new Set(); pts[k]=pts[k].sort((p,q)=>pk(p)-pk(q)).filter(o=>{ const n=norm(o.x.nome); if(seen.has(n)) return false; seen.add(n); return true; }).slice(0,k==='percurso'?6:5).sort((p,q)=>p.at-q.at); }
   areas.sort((p,q)=>p.at-q.at);
-  return (areas.length||pts.percurso.length||pts.praia.length||pts.estrada_panoramica.length)?{areas,...pts}:null;
+  return (areas.length||pts.percurso.length||pts.praia.length||pts.estrada_panoramica.length||pts.geossitio.length)?{areas,...pts}:null;
 }
 function natHtml(N,real){
   if(!N) return '';
@@ -2049,6 +2050,7 @@ function natHtml(N,real){
   for(const o of N.estrada_panoramica) h+=li(o,'estrada panorâmica');
   for(const o of N.percurso) h+=li(o,'percurso a '+km(o.d)+' do caminho'+(o.x.info?' · '+esc(o.x.info):''));
   for(const o of N.praia) h+=li(o,'praia com Bandeira Azul a '+km(o.d));
+  for(const o of N.geossitio||[]) h+=li(o,esc((o.x.info||'geossítio').split(' · ')[0]).toLowerCase()+' a '+km(o.d)+' do caminho');
   return h+'</ul>';
 }
 const idaHash=(la,lb,f)=>'#ida='+encodeURIComponent(la)+';'+encodeURIComponent(lb)+';'+f;
