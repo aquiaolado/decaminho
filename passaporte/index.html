@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Passaporte de coleções · De Caminho</title>
+<meta name="description" content="Faróis, praias do mar e de rio, castelos, antas, pontes antigas, aquedutos, estações e mais: 18 coleções pelo país, cada uma com o seu percurso, carimbos no teu telemóvel e certificado.">
+<link rel="canonical" href="https://decaminho.pt/passaporte/">
+<meta property="og:title" content="Passaporte de coleções"><meta property="og:description" content="Faróis, praias, castelos, antas e mais: coleciona carimbos pelo país."><meta property="og:type" content="website">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+#mapa{height:380px;border-radius:16px;border:1px solid var(--line);margin:16px 0;background:var(--soft)}
+.fam{margin-top:26px}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:10px 0}
+.col{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--sh)}
+.col b{font:600 17px/1.25 Fraunces,serif;display:block;color:var(--acc)}
+.col small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.bar{height:6px;border-radius:9px;background:var(--soft);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.nv{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:1px 8px;margin-left:4px;color:#fff;vertical-align:1px}
+.nv.b{background:#9a6a3a}.nv.p{background:#7d858c}.nv.o{background:#b8901f}.nv.pl{background:#4f6f7a}
+.niveis{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}
+.niveis div{border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center;font-size:13px;background:var(--card)}
+.niveis div.ok{border:2px solid var(--acc)}
+.niveis b{display:block;font-size:14px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.ctl button,.it button,.passa button{font:inherit;font-size:14px;border:0;border-radius:999px;padding:8px 14px;background:var(--acc);color:var(--on);cursor:pointer}
+.ctl button.sec,.it button.sec,.passa button.sec{background:var(--soft);color:var(--acc)}
+.ctl button[aria-pressed=true]{outline:2px solid var(--acc);outline-offset:1px}
+.ctl input,.passa input{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1;min-width:160px}
+.it{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.it .n{flex:1;min-width:0}
+.it .n b{font-weight:600}
+.it .n small{display:block;color:var(--mut);font-size:13px}
+.it .num{width:36px;flex:none;text-align:right;color:var(--mut);font-size:13px}
+.it.ok .n b{color:var(--acc)}
+.it.ok .num::after{content:" ✓";color:var(--acc);font-weight:700}
+.it button{padding:5px 10px;font-size:13px}
+.ba{font-size:11px;font-weight:600;color:#1d5fa0;border:1px solid #1d5fa0;border-radius:6px;padding:0 4px;margin-left:4px}
+#cert{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;display:none}
+.estado{min-height:1.4em}
+.sr{position:absolute;width:1px;height:1px;opacity:0}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../series/">Séries</a><a href="./" aria-current="page">Passaporte</a><a href="../palavras/">Palavras</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main id="main"><p>A carregar as coleções…</p></main>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), © colaboradores do OpenStreetMap (ODbL), Turismo de Portugal (Bandeira Azul, CC BY 4.0). Escolha das coleções a partir do índice remissivo da coleção «Portugal Património». Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../colecoes.js?v=c96031c2eb"></script>
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n.toLocaleString('pt-PT');
+const NV=[['b','Bronze'],['p','Prata'],['o','Ouro'],['pl','Platina']];
+const ZN=['Continente','Açores','Madeira'];
+const DADOS=typeof COLECOES!=='undefined'?COLECOES:{c:[],f:{}};
+const C=DADOS.c.map(x=>({id:x[0],fam:x[1],t:x[2],txt:x[3],um:x[4],varios:x[5],raio:x[6],niv:x[7],ind:x[8],km:x[9],m:x[10].map((r,i)=>({i,n:r[0],la:r[1],lo:r[2],c:r[3],z:r[4],km:r[5],ba:r[6]==='b',k:r[1]+','+r[2]}))}));
+const F=DADOS.f;
+// ---- carimbos guardados só neste aparelho (localStorage dc_colecoes: {coleção: {"lat,lon": {d: data, g: 1 com GPS | 0 de palavra}}}) ----
+const CH='dc_colecoes';
+let EST={};
+try{EST=JSON.parse(localStorage.getItem(CH)||'{}')||{};}catch(e){EST={};}
+let NOME='';try{NOME=localStorage.getItem('dc_nome')||'';}catch(e){}
+function guarda(){try{localStorage.setItem(CH,JSON.stringify(EST));}catch(e){}}
+const hoje=()=>new Date().toISOString().slice(0,10);
+const dataPT=s=>s?s.split('-').reverse().join('/'):'';
+function dist(a,b,c,d){const r=Math.PI/180,x=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 12742000*Math.asin(Math.sqrt(x));}
+const feitos=c=>{const e=EST[c.id]||{};return c.m.filter(m=>e[m.k]).length;};
+function nivel(c,n){let r=-1;c.niv.forEach((v,i)=>{if(n>=v)r=i;});return r;}
+const badge=i=>i<0?'':`<span class="nv ${NV[i][0]}">${NV[i][1]}</span>`;
+const barra=(a,b)=>`<div class="bar"><i style="width:${b?Math.min(100,Math.round(a*100/b)):0}%"></i></div>`;
+let POS=null; // posição só em memória, nesta página; nunca é enviada
+function ondeEstou(ok){
+  if(!navigator.geolocation){estado('Este aparelho não tem GPS. Podes carimbar de palavra.');return;}
+  estado('A ver onde estás…');
+  navigator.geolocation.getCurrentPosition(p=>{POS={la:p.coords.latitude,lo:p.coords.longitude,acc:p.coords.accuracy||0};ok(POS);},
+    ()=>estado('Não consegui saber onde estás. Liga a localização ou carimba de palavra.'),{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
+}
+function estado(t){const e=$('estado');if(e)e.textContent=t;}
+function carimbarAqui(lista){
+  ondeEstou(p=>{
+    const novos=[];let perto=null;
+    lista.forEach(c=>c.m.forEach(m=>{const d=dist(p.la,p.lo,m.la,m.lo);
+      if(d<=c.raio+Math.min(p.acc,200)){EST[c.id]=EST[c.id]||{};if(!EST[c.id][m.k]){EST[c.id][m.k]={d:hoje(),g:1};novos.push(m.n+' ('+c.t.toLowerCase()+')');}}
+      else if(!perto||d<perto.d)perto={d,m,c};}));
+    guarda();desenha();
+    if(novos.length)estado('Carimbado: '+novos.join(', ')+'.');
+    else estado(perto?'Nada para carimbar aqui. O mais perto é '+perto.m.n+' ('+perto.c.um+'), a '+(perto.d>=1000?(perto.d/1000).toFixed(1).replace('.',',')+' km':Math.round(perto.d)+' m')+'.':'Nada para carimbar aqui.');
+  });
+}
+// ---- página de entrada: todas as coleções ----
+function entrada(){
+  document.title='Passaporte de coleções · De Caminho';
+  const tot=C.reduce((s,c)=>s+feitos(c),0), np=C.reduce((s,c)=>s+c.m.length,0);
+  let cam=0;try{const j=JSON.parse(localStorage.getItem('dc_caminhos')||'{}');cam=Object.keys((j.liberdade||{}).c||{}).length;}catch(e){}
+  let h=`<h2>Passaporte de coleções</h2>
+<p class="lead">Faróis, praias do mar e de rio, castelos, antas, pontes antigas, aquedutos, estações de comboio… ${C.length} coleções com ${fmt(np)} paragens pelo país. Cada uma tem o seu percurso, os seus carimbos e um certificado quando chegas ao bronze, à prata, ao ouro ou à platina.</p>
+<div class="card"><p><b>Como funciona.</b> Quando estiveres num farol, numa praia ou num castelo, carrega em «Carimbar onde estou»: o telemóvel vê onde estás e compara com as coleções <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar de palavra. Os carimbos ficam guardados só neste telemóvel; guarda uma cópia para não os perderes.</p>
+<div class="ctl"><button id="aqui">Carimbar onde estou</button><span class="note">${tot?'<b>'+fmt(tot)+'</b> '+(tot===1?'carimbo':'carimbos')+' até agora':'Ainda sem carimbos'}</span></div><p class="estado note" id="estado" aria-live="polite"></p></div>`;
+  const fams=[...new Set(C.map(c=>c.fam))];
+  fams.forEach(f=>{h+=`<h3 class="fam">${esc(F[f]||f)}</h3><div class="cols">`+C.filter(c=>c.fam===f).map(c=>{const n=feitos(c),nv=nivel(c,n);
+    return `<a class="col" href="#${c.id}"><b>${esc(c.t)}${badge(nv)}</b><small>${fmt(c.m.length)} ${esc(c.varios)} · percurso de ${fmt(c.km)} km</small>${n?`<small>${n} ${n===1?'carimbo':'carimbos'}</small>`+barra(n,c.m.length):''}</a>`;}).join('')+'</div>';});
+  h+=`<h3 class="fam">Caminhos a pé</h3><div class="cols"><a class="col" href="../caminho-da-liberdade/#passaporte"><b>Caminho da Liberdade</b><small>Santarém → Largo do Carmo, 5 etapas</small>${cam?`<small>${cam} carimbos</small>`:''}</a></div>
+<h3>Porquê estas coleções</h3>
+<p>Escolhemo-las a partir do índice remissivo da coleção «Portugal Património», que reúne cerca de 9600 entradas dos dez volumes: contámos que tipos de sítio aparecem mais, em quantas regiões, e cruzámos com o que temos no mapa com coordenadas. Ficaram as que se podem visitar por fora, a qualquer hora, estão espalhadas pelo país e dão um número que se consegue completar. Igrejas, capelas e casas são muitíssimas (mais de 1700 no índice) e ficam para os selos das terras, no <a href="../">passaporte do mapa</a>.</p>
+<div class="card passa"><p><b>O teu nome e a tua cópia.</b> O nome aparece nos certificados e fica só neste aparelho.</p>
+<input id="nome" maxlength="60" autocomplete="name" placeholder="O teu nome" value="${esc(NOME)}">
+<p style="margin-top:10px"><button class="sec" id="exp">Guardar cópia</button> <label class="btn sec" style="cursor:pointer;margin:0;padding:8px 14px;font-weight:400">Repor cópia<input type="file" accept=".json,application/json" id="imp" class="sr"></label> <button class="sec" id="apagar">Apagar carimbos</button></p>
+<p class="note">A cópia é a mesma do passaporte do mapa: um ficheiro só teu, para guardares ou passares para outro telemóvel.</p></div>`;
+  $('main').innerHTML=h;
+  $('aqui').onclick=()=>carimbarAqui(C);
+  $('nome').oninput=()=>{NOME=$('nome').value.trim();try{localStorage.setItem('dc_nome',NOME);}catch(e){}};
+  $('exp').onclick=exportar;$('imp').onchange=importar;
+  $('apagar').onclick=()=>{if(!confirm('Apagar deste aparelho todos os carimbos das coleções?'))return;EST={};guarda();desenha();};
+}
+function exportar(){
+  let base={};try{base={decaminho:'passaporte',v:2,colecoes:EST,caminhos:JSON.parse(localStorage.getItem('dc_caminhos')||'{}')};}catch(e){base={decaminho:'passaporte',v:2,colecoes:EST};}
+  const b=new Blob([JSON.stringify(base)],{type:'application/json'}),a=document.createElement('a');
+  a.href=URL.createObjectURL(b);a.download='passaporte-colecoes-'+hoje()+'.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);
+}
+async function importar(ev){
+  const f=ev.target.files[0];if(!f)return;
+  try{const j=JSON.parse(await f.text());if(j.decaminho!=='passaporte')throw 0;
+    for(const [c,v] of Object.entries(j.colecoes||{}))EST[c]=Object.assign({},EST[c]||{},v);guarda();
+    if(j.caminhos&&typeof j.caminhos==='object'){const o=JSON.parse(localStorage.getItem('dc_caminhos')||'{}')||{};for(const [x,y] of Object.entries(j.caminhos))o[x]=Object.assign({},o[x]||{},y);localStorage.setItem('dc_caminhos',JSON.stringify(o));}
+    desenha();estado('Cópia reposta.');}catch(e){alert('Este ficheiro não é uma cópia do passaporte De Caminho.');}
+}
+// ---- uma coleção: percurso, mapa, lista e certificado ----
+let MAPA=null,VISTA={ordem:'percurso',z:-1,q:'',mais:60};
+function colecao(c){
+  document.title=c.t+' · Passaporte de coleções · De Caminho';
+  const e=EST[c.id]||{},n=feitos(c),nv=nivel(c,n),zonas=[...new Set(c.m.map(m=>m.z))];
+  let h=`<p class="note" style="margin-bottom:4px"><a href="#">← Todas as coleções</a> · ${esc(F[c.fam]||'')}</p>
+<h2>${esc(c.t)}${badge(nv)}</h2><p class="lead">${esc(c.txt)}</p>
+<p><b>${fmt(c.m.length)}</b> ${esc(c.varios)} · percurso de <b>${fmt(c.km)} km</b> em linha reta${zonas.length>1?', '+zonas.map(z=>z?ZN[z]:'continente').join(', ').replace(/, ([^,]*)$/,' e $1'):''} · tens <b>${n}</b>.</p>
+<div class="niveis">${NV.map((x,i)=>`<div class="${n>=c.niv[i]?'ok':''}"><b>${x[1]}</b>${n>=c.niv[i]?'conseguido':fmt(c.niv[i])+(i===3?' (todos)':'')}</div>`).join('')}</div>
+<div class="ctl"><button id="aqui">Carimbar onde estou</button>${nv>=0?'<button class="sec" id="fazer">Ver o meu certificado</button>':''}</div>
+<p class="estado note" id="estado" aria-live="polite"></p>
+<canvas id="cert" width="1200" height="850" aria-label="Certificado da coleção"></canvas><p><button class="sec" id="guardar" hidden style="font:inherit;font-size:14px;border:0;border-radius:999px;padding:8px 14px;background:var(--soft);color:var(--acc)">Guardar imagem</button></p>
+<div id="mapa" role="img" aria-label="Mapa da coleção ${esc(c.t)}"></div>
+<p class="note">O percurso liga as paragens pela ordem mais curta que encontrámos, a começar no ponto mais a norte (nos Açores, a oeste). As distâncias são em linha reta; pela estrada são maiores.</p>
+<div class="ctl"><button class="sec" data-o="percurso" aria-pressed="${VISTA.ordem==='percurso'}">Pelo percurso</button><button class="sec" data-o="perto" aria-pressed="${VISTA.ordem==='perto'}">Mais perto de mim</button><button class="sec" data-o="falta" aria-pressed="${VISTA.ordem==='falta'}">O que me falta</button>
+${zonas.length>1?`<button class="sec" data-z="-1" aria-pressed="${VISTA.z===-1}">Tudo</button>`+zonas.map(z=>`<button class="sec" data-z="${z}" aria-pressed="${VISTA.z===z}">${ZN[z]}</button>`).join(''):''}</div>
+<div class="ctl"><input id="q" type="search" placeholder="Procurar por nome ou concelho" value="${esc(VISTA.q)}"></div>
+<div id="lista"></div>`;
+  $('main').innerHTML=h;
+  $('aqui').onclick=()=>carimbarAqui([c]);
+  if($('fazer'))$('fazer').onclick=()=>certificado(c);
+  $('guardar').onclick=()=>{const a=document.createElement('a');a.download='passaporte-'+c.id+'.png';a.href=$('cert').toDataURL('image/png');document.body.appendChild(a);a.click();a.remove();};
+  document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const o=b.dataset.o;if(o==='perto'&&!POS){ondeEstou(()=>{VISTA.ordem='perto';estado('');colecao(c);});return;}VISTA.ordem=o;VISTA.mais=60;colecao(c);});
+  document.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{VISTA.z=+b.dataset.z;VISTA.mais=60;colecao(c);});
+  $('q').oninput=()=>{VISTA.q=$('q').value;VISTA.mais=60;lista(c);};
+  lista(c);mapa(c);
+}
+function lista(c){
+  const e=EST[c.id]||{},q=VISTA.q.trim().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  let L=c.m.filter(m=>(VISTA.z<0||m.z===VISTA.z)&&(!q||(m.n+' '+m.c).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').includes(q)));
+  if(VISTA.ordem==='falta')L=L.filter(m=>!e[m.k]);
+  if(VISTA.ordem==='perto'&&POS)L=L.map(m=>({m,d:dist(POS.la,POS.lo,m.la,m.lo)})).sort((a,b)=>a.d-b.d).map(x=>Object.assign({},x.m,{dd:x.d}));
+  const total=L.length;L=L.slice(0,VISTA.mais);
+  $('lista').innerHTML=(total?'':'<p class="note">Nada a mostrar.</p>')+L.map(m=>{const v=e[m.k];
+    const onde=[m.c,m.dd!=null?(m.dd>=1000?(m.dd/1000).toFixed(m.dd<10000?1:0).replace('.',',')+' km de ti':Math.round(m.dd)+' m de ti'):(VISTA.ordem==='percurso'&&m.km?'+'+String(m.km).replace('.',',')+' km':'')].filter(Boolean).join(' · ');
+    return `<div class="it${v?' ok':''}"><span class="num">${m.i+1}</span><div class="n"><b>${esc(m.n)}</b>${m.ba?'<span class="ba" title="Bandeira Azul">Bandeira Azul</span>':''}<small>${esc(onde)}${v?' · carimbado a '+dataPT(v.d)+(v.g?'':' (de palavra)'):''}</small></div>
+${v?`<button class="sec" data-x="${m.i}" title="Tirar o carimbo">Tirar</button>`:`<button class="sec" data-p="${m.i}" title="Sem GPS: carimbar de palavra">De palavra</button>`}<a class="note" href="../#ver=${m.la},${m.lo}" title="Ver no mapa e o que há perto">mapa</a></div>`;}).join('')
+    +(total>L.length?`<p><button class="sec" id="mais" style="font:inherit;border:0;border-radius:999px;padding:8px 14px;background:var(--soft);color:var(--acc);margin-top:10px">Mostrar mais (${fmt(total-L.length)})</button></p>`:'');
+  $('lista').querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{const m=c.m[+b.dataset.p];EST[c.id]=EST[c.id]||{};EST[c.id][m.k]={d:hoje(),g:0};guarda();colecao(c);});
+  $('lista').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{const m=c.m[+b.dataset.x];if(EST[c.id])delete EST[c.id][m.k];guarda();colecao(c);});
+  if($('mais'))$('mais').onclick=()=>{VISTA.mais+=120;lista(c);};
+}
+function mapa(c){
+  if(!window.L)return;
+  if(MAPA){MAPA.remove();MAPA=null;}
+  const e=EST[c.id]||{},ms=c.m.filter(m=>VISTA.z<0||m.z===VISTA.z);
+  MAPA=L.map('mapa',{scrollWheelZoom:false,preferCanvas:true});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© colaboradores do OpenStreetMap'}).addTo(MAPA);
+  [0,1,2].forEach(z=>{const p=ms.filter(m=>m.z===z).map(m=>[m.la,m.lo]);if(p.length>1)L.polyline(p,{color:'#9e4622',weight:2,opacity:.55,dashArray:'4 6'}).addTo(MAPA);});
+  ms.forEach(m=>L.circleMarker([m.la,m.lo],{radius:ms.length>300?4:6,color:'#7a2e1f',weight:2,fillColor:e[m.k]?'#7a2e1f':'#f4efe4',fillOpacity:1}).addTo(MAPA).bindTooltip((m.i+1)+'. '+m.n+(e[m.k]?' ✓':'')));
+  const zs=[...new Set(ms.map(m=>m.z))];
+  const foco=zs.length>1&&zs.includes(0)?ms.filter(m=>m.z===0):ms; // com ilhas, abre no continente
+  if(foco.length)MAPA.fitBounds(L.latLngBounds(foco.map(m=>[m.la,m.lo])),{padding:[16,16]});
+}
+function certificado(c){
+  const e=EST[c.id]||{},n=feitos(c),nv=nivel(c,n);if(nv<0)return;
+  const cv=$('cert'),g=cv.getContext('2d'),W=cv.width,H=cv.height,cor=['#9a6a3a','#7d858c','#b8901f','#4f6f7a'][nv];
+  g.fillStyle='#f4efe4';g.fillRect(0,0,W,H);
+  g.strokeStyle=cor;g.lineWidth=6;g.strokeRect(30,30,W-60,H-60);g.lineWidth=2;g.strokeRect(44,44,W-88,H-88);
+  g.textAlign='center';g.fillStyle='#7a2e1f';
+  g.font='600 30px Inter,sans-serif';g.fillText('DE CAMINHO · PASSAPORTE DE COLEÇÕES',W/2,120);
+  g.font='600 76px Fraunces,serif';g.fillText(c.t,W/2,215);
+  g.fillStyle='#23201b';g.font='30px Inter,sans-serif';g.fillText('Certifica-se que',W/2,310);
+  g.font='600 58px Fraunces,serif';g.fillText(NOME||'quem colecionou',W/2,390);
+  const ds=Object.values(e).map(v=>v.d).sort();
+  g.font='30px Inter,sans-serif';g.fillText('carimbou '+n+' de '+c.m.length+' '+c.varios+', de '+dataPT(ds[0])+' a '+dataPT(ds[ds.length-1])+'.',W/2,450);
+  g.beginPath();g.arc(W/2,600,95,0,7);g.fillStyle=cor;g.fill();
+  g.fillStyle='#fff';g.font='600 40px Inter,sans-serif';g.fillText(NV[nv][1].toUpperCase(),W/2,614);
+  g.fillStyle='#665e52';g.font='22px Inter,sans-serif';g.fillText('Certificado de honra · decaminho.pt · carimbos guardados no telemóvel de quem os fez',W/2,H-80);
+  cv.style.display='block';$('guardar').hidden=false;
+}
+function desenha(){
+  const id=decodeURIComponent(location.hash.slice(1)),c=C.find(x=>x.id===id);
+  if(c)colecao(c);else{if(MAPA){MAPA.remove();MAPA=null;}entrada();}
+}
+let ULT=null;
+window.addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(id!==ULT){VISTA={ordem:'percurso',z:-1,q:'',mais:60};ULT=id;}desenha();window.scrollTo(0,0);});
+ULT=location.hash.slice(1);
+if(!C.length){$('main').innerHTML='<p>Não consegui carregar as coleções. Tenta outra vez daqui a pouco.</p>';return;}
+desenha();
+})();
+</script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>
