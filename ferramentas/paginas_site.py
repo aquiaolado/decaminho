@@ -234,7 +234,10 @@ def series_paginas(M, PORQUE):
         if osm:
             pc = defaultdict(list)
             for o in osm: pc[conc_de(o[0], o[1])].append(o)
-            corpo.append(f'<h3>No OpenStreetMap: mais {len(osm)}</h3><p class="note">Mapeados por voluntários no OpenStreetMap (dados © contribuidores do OpenStreetMap, ODbL), recolhidos a 15/11/2026. Não têm ficha; no mapa aparecem na caderneta da ida. Por concelho:</p><ul>')
+            if fam == 'terra':
+                corpo.append(f'<h3>No inventário geológico: mais {len(osm)}</h3><p class="note">Geossítios do Inventário Nacional de Património Geológico (LNEG, CC BY 4.0; ICNF, dados abertos), dos Açores (Governo dos Açores, CC BY 4.0), geomonumentos de Lisboa (Câmara Municipal de Lisboa, CC0) e formações do OpenStreetMap (ODbL), recolhidos a 16/11/2026. Não têm ficha; no mapa aparecem com o símbolo 🪨 e na caderneta da ida. Por concelho:</p><ul>')
+            else:
+                corpo.append(f'<h3>No OpenStreetMap: mais {len(osm)}</h3><p class="note">Mapeados por voluntários no OpenStreetMap (dados © contribuidores do OpenStreetMap, ODbL), recolhidos a 15/11/2026. Não têm ficha; no mapa aparecem na caderneta da ida. Por concelho:</p><ul>')
             for c in sorted(pc, key=lambda c: (-len(pc[c]), norm(c))):
                 nomes_c = sorted({o[2] for o in pc[c] if len(o) > 2 and not re.match(r'^(moinho|azenha)s? de (vento|agua|água|mare|maré)$', norm(o[2]))})[:4]
                 corpo.append(f'<li><b>{e(c)}</b> <span class="note">· {len(pc[c])}' + (f' · {e(", ".join(nomes_c))}' if nomes_c else '') + '</span></li>')

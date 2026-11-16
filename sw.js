@@ -1,6 +1,6 @@
 // De Caminho: guarda o site no aparelho para abrir depressa e funcionar com pouca rede.
 // O locais.js, o lendas.js e o notas.js têm a versão no endereço (ferramentas/versao_locais.py atualiza-a aqui e no index.html).
-const CACHE = 'decaminho-locais.js?v=b980e7a6dd-notas.js?v=89a7d0ebe2-lendas.js?v=bd61d1c2a3-extras.js?v=12a3bdd13c-porque.js?v=ed4ee01537-genericas.js?v=d35c752cb8-ruas.js?v=7d6037dc31-historias.js?v=a075c02a32-artigos.js?v=19a02b9261-series.js?v=b237add92b-epocas.js?v=1d4788b14b-palavras.js?v=e6bed889f2';
+const CACHE = 'decaminho-locais.js?v=b980e7a6dd-notas.js?v=89a7d0ebe2-lendas.js?v=bd61d1c2a3-extras.js?v=57162be17a-porque.js?v=ed4ee01537-genericas.js?v=d35c752cb8-ruas.js?v=7d6037dc31-historias.js?v=a075c02a32-artigos.js?v=19a02b9261-series.js?v=91839dd8d4-epocas.js?v=1d4788b14b-palavras.js?v=e6bed889f2';
 // bibliotecas no próprio site desde 13 nov 2026 (lib/), sem CDNs
 const FIXOS = ['lib/leaflet/leaflet.js', 'lib/leaflet/leaflet.css', 'lib/supercluster.min.js', 'lib/maplibre/maplibre-gl.js', 'lib/maplibre/maplibre-gl.css', 'lib/maplibre/leaflet-maplibre-gl.js'];
 // mapa: o que já se viu fica guardado no aparelho para funcionar sem rede (até MAX_MAPA pedidos; os mais antigos saem)
@@ -8,7 +8,7 @@ const MAPA = 'decaminho-mapa-1', MAX_MAPA = 3000;
 const ehMapa = u => u.hostname === 'tiles.openfreemap.org' || u.hostname === 'tile.openstreetmap.org' || u.hostname === 'geo.dgterritorio.gov.pt'; // + fotografia aérea da DGT (15 nov 2026)
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=b980e7a6dd', 'notas.js?v=89a7d0ebe2', 'extras.js?v=12a3bdd13c', 'lendas.js?v=bd61d1c2a3', 'porque.js?v=ed4ee01537', 'genericas.js?v=d35c752cb8', 'ruas.js?v=7d6037dc31', 'historias.js?v=a075c02a32', 'artigos.js?v=19a02b9261', 'series.js?v=b237add92b', 'epocas.js?v=1d4788b14b', 'palavras.js?v=e6bed889f2', 'desvio.js', 'visita.js', 'palavras/', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'locais.js?v=b980e7a6dd', 'notas.js?v=89a7d0ebe2', 'extras.js?v=57162be17a', 'lendas.js?v=bd61d1c2a3', 'porque.js?v=ed4ee01537', 'genericas.js?v=d35c752cb8', 'ruas.js?v=7d6037dc31', 'historias.js?v=a075c02a32', 'artigos.js?v=19a02b9261', 'series.js?v=91839dd8d4', 'epocas.js?v=1d4788b14b', 'palavras.js?v=e6bed889f2', 'desvio.js', 'visita.js', 'palavras/', 'paginas.css', 'fontes/fontes.css', 'fontes/fraunces-latin.woff2', 'fontes/inter-latin.woff2', 'fontes/familjen-grotesk-latin.woff2', 'marca/lema.js', 'manifest.webmanifest'].concat(FIXOS)).catch(() => {})).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
