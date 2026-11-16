@@ -586,7 +586,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script src="locais.js?v=b980e7a6dd"></script>
+<script src="locais.js?v=34a37f218f"></script>
 <script src="porque.js?v=ed4ee01537"></script>
 <script src="desvio.js"></script>
 <script src="visita.js"></script>
@@ -610,7 +610,9 @@ const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvia
 const XZOOM={area_protegida:9,estrada_panoramica:11,percurso:12,praia:12,geossitio:11,geoparque:8};
 function naArea(lat,lon,x){ const [a,c,b,d]=x.bb; if(lat<a||lat>b||lon<c||lon>d) return false; let n=0; for(const r of x.an){ let k=false; for(let i=0,j=r.length-1;i<r.length;j=i++){ const [y1,x1]=r[i],[y2,x2]=r[j]; if((y1>lat)!==(y2>lat)&&lon<(x2-x1)*(lat-y1)/(y2-y1)+x1) k=!k; } if(k) n++; } return n%2===1; }
 function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
-const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||'',noite:r[19]||''}));
+// tipos (typeOf) em que a base está mais fraca face ao índice remissivo: contam mais nas sugestões (1,0 a 1,3; escrito por ferramentas/locais_site.py)
+const PESO_TIPO={"igreja":1.12,"capela":1.13,"casa":1.13,"muralha":1.12,"convento":1.16,"pelourinho":1.03,"arqueo":1.18,"ponte":1.22,"cruzeiro":1.17,"chafariz":1.12};
+const M = RAW.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],tipo:r[3],local:[r[11],r[4]].filter(Boolean).join(', '),classif:r[5],img:r[6],wp:r[7],qid:r[8],code:r[9],alt:r[12]||'',sipa:r[13]||'',hor:r[14]||'',fonte:r[15]||'',aviso:r[16]||'',forn:r[17]||'',lic:r[18]||'',freg:r[11]||'',conc:r[4]||'',noite:r[19]||'',idx:+r[20]||0}));
 const semProt=m=>/sem prote[c]?ção legal/i.test(m.classif);
 const nInv=M.filter(semProt).length;
 document.getElementById('cnt').textContent = M.length.toLocaleString('pt-PT')+' locais de património: '+(M.length-nInv).toLocaleString('pt-PT')+' classificados, em vias de classificação ou em sítios classificados, e '+nInv.toLocaleString('pt-PT')+' inventariados sem proteção legal.';
@@ -1699,10 +1701,14 @@ function visitMin(m){const s=' '+norm(m.nome+' '+m.tipo)+' ';
   if(/pelourinho|chafariz|fonte|cruzeiro|padrao|estatua|marco|nicho|alminha|lapide|portal|arco|janela|azulejo|memoria|coreto|obelisco/.test(s))return 3;
   if(/casa|edificio|predio|imovel|moradia|solar|palacete|habitacao|fachada|quinta/.test(s))return 4;
   return 6;}
-function scoreOf(m){const c=norm(m.classif);
+// índice remissivo da coleção «Portugal Património» (16 nov 2026): citado no livro = +0,8, e +0,4 por página (até 4);
+// os tipos em que a base ainda está fraca face ao livro contam um pouco mais (PESO_TIPO, junto ao M, lá em cima)
+function scoreOf(m){ if(m._sc!=null) return m._sc; const c=norm(m.classif);
   let s=/mundial/.test(c)?12:/monumento nacional/.test(c)?10:/vias/.test(c)?2.5:/interesse publico/.test(c)?6:/municipal/.test(c)?4:3;
   if(m.img)s+=2; if(m.wp)s+=2.5; if(/^(casa|edificio|predio|imovel|moradia|edificios)/.test(norm(m.nome)))s-=1.5;
-  return Math.max(s,.5);}
+  if(m.idx) s+=.8+.4*Math.min(m.idx,4);
+  s*=PESO_TIPO[typeOf(m)]||1;
+  return m._sc=Math.max(s,.5);}
 // a pé: pelas ruas reais quando já se sabe (WALKC, preenchido pelo desvio.js), senão linha reta × 1,3
 const WALKC=new Map(), wk=(a,b)=>a.lat+','+a.lon+'|'+b.lat+','+b.lon;
 function walkMin(a,b){const r=WALKC.get(wk(a,b));return (r!=null?r:dist(a.lat,a.lon,b.lat,b.lon)*1.3)/plan.speed*60;}

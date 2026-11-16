@@ -16,21 +16,27 @@ Commons, 7 Wikipédia, 8 Wikidata, 9 código do Património Cultural, 10 proteç
 fornecido_por_nome e licenca da base comum; só aparecem nos locais que vieram de uma entidade.
 19 fotografia de noite do Commons (13 nov 2026; igual à 6 quando a única fotografia que há é de noite; ver
 ferramentas/fotos_noite.py).
+20 páginas do índice remissivo da coleção «Portugal Património» onde o local aparece (16 nov 2026; campo
+indice_paginas da base comum; conta para a ordem das sugestões, ver scoreOf no index.html).
+No index.html fica também a linha PESO_TIPO (escrita por este programa): os tipos (typeOf) em que a base está mais fraca face ao índice contam um pouco
+mais nas sugestões (1,0 a 1,3); vem de asfeiras docs/decaminho/indice-remissivo/cobertura.json, se existir.
 """
-import json, pathlib, sys
+import json, pathlib, re, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 CAB = ('// Locais do De Caminho. Gerado por ferramentas/locais_site.py a partir de comum/lugares_patrimonio.json (base comum): '
        'não editar à mão. Depois de mudar, correr ferramentas/versao_locais.py.\nconst RAW = ')
 CAMPOS = ['nome', 'lat', 'lon', 'tipo_lugar', 'concelho', 'classificacao', 'imagem', 'wikipedia', 'wikidata',
           'codigo_patrimonio', 'protecao', 'freguesia', 'nomes_antigos', 'sipa', 'horario', 'horario_fonte', 'aviso',
-          'fornecido_por_nome', 'licenca', 'imagem_noite']
+          'fornecido_por_nome', 'licenca', 'imagem_noite', 'indice_paginas']
 
 
 def linha(x):
     r = []
     for c in CAMPOS:
         v = x.get(c, '')
+        if c == 'indice_paginas' and not v:
+            v = ''
         if c == 'protecao' and v == 'Sem proteção legal':
             v = ''  # a base comum escreve-o por extenso; o site usa o vazio
         r.append(v)
@@ -64,7 +70,15 @@ def main():
                 print(' ', t, r[:160])
         raise SystemExit(0 if a == b else 1)
     corpo = json.dumps({'d': d}, ensure_ascii=False, separators=(',', ':'))
+    peso = {}
+    cob = pathlib.Path(args[0]).resolve().parent.parent / 'docs/decaminho/indice-remissivo/cobertura.json'
+    if cob.exists():
+        peso = json.load(open(cob, encoding='utf-8')).get('peso_por_tipo', {})
     (raiz / 'locais.js').write_text(CAB + corpo + ';\n', encoding='utf-8')
+    h = (raiz / 'index.html').read_text(encoding='utf-8')
+    h2 = re.sub(r'const PESO_TIPO=\{[^}]*\};', 'const PESO_TIPO=' + json.dumps(peso, ensure_ascii=False, separators=(',', ':')) + ';', h, count=1)
+    if h2 != h:
+        (raiz / 'index.html').write_text(h2, encoding='utf-8')
     print(f'locais.js: {len(d)} locais, gerados da base comum.')
 
 
