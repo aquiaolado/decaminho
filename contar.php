@@ -6,7 +6,7 @@
 // Os totais ficam em contagem/AAAA-MM-DD.json (pasta fechada ao público pelo .htaccess dela).
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
-$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca'];
+$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos'];
 $PASTA = __DIR__ . '/contagem';
 
 if (isset($_GET['ver'])) {

@@ -5,16 +5,21 @@ Regras do Paulo (11 nov 2026): do OpenStreetMap só por regras: miradouros, casc
 museus, jardins e parques conhecidos, e pastelarias com doces conventuais. A recolha corre no portátil
 (ferramentas/recolher_camada2_osm.py, porque a nuvem não chega ao Overpass) e o resultado vai para a base comum
 (comum/lugares_osm.json no asfeiras). Correr:
-    python3 ferramentas/extras_site.py ../asfeiras/comum/lugares_osm.json ../asfeiras/comum/lugares_natureza.json
-(o segundo ficheiro, natureza e percursos, desde 14 nov 2026: ferramentas/natureza_para_comum.py) e depois python3 ferramentas/versao_locais.py.
+    python3 ferramentas/extras_site.py ../asfeiras/comum/lugares_osm.json ../asfeiras/comum/lugares_natureza.json \
+        ../asfeiras/comum/lugares_geologia.json
+(o segundo ficheiro, natureza e percursos, desde 14 nov 2026: ferramentas/natureza_para_comum.py; o terceiro, património
+geológico, desde 16 nov 2026: ferramentas/geologia_para_comum.py) e depois python3 ferramentas/versao_locais.py.
 Dados © contribuidores do OpenStreetMap, licença ODbL: a atribuição aparece no mapa e na privacidade.
 """
 import json, math, pathlib, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 TIPOS = ['miradouro', 'cascata', 'praia_fluvial', 'arvore_notavel', 'museu', 'jardim', 'doce_conventual',
-         'percurso', 'area_protegida', 'estrada_panoramica', 'praia']
-NATUREZA = TIPOS[7:]
+         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque']
+NATUREZA = TIPOS[7:11]
+# património geológico (comum/lugares_geologia.json, 16 nov 2026: ferramentas/geologia_para_comum.py)
+GEO_CLASSE = {'geossitio': 'Geossítio', 'monumento_natural': 'Monumento natural', 'geomonumento': 'Geomonumento',
+              'gruta': 'Gruta', 'geoparque': 'Geoparque Mundial da UNESCO'}
 
 
 def main():
@@ -70,6 +75,22 @@ def main():
             while len(r) > 4 and r[-1] == '': r.pop()
             if t == 'area_protegida' and x.get('contorno'): contornos[id(r)] = x['contorno']
             out.append(r)
+    # património geológico: geossítios, monumentos naturais, geomonumentos, grutas (tipo geossitio) e geoparques
+    if len(sys.argv) > 3:
+        geo = json.load(open(sys.argv[3], encoding='utf-8'))
+        for x in geo['lugares']:
+            tl = x['tipo_lugar']
+            t = 'geoparque' if tl == 'geoparque' else 'geossitio'
+            info = [GEO_CLASSE.get(tl, 'Geossítio')]
+            if tl == 'geoparque' and x.get('unesco_desde'): info.append(f"desde {x['unesco_desde']}")
+            elif x.get('relevancia') in ('internacional', 'nacional'): info.append('relevância ' + x['relevancia'])
+            if x.get('interesse'): info.append(', '.join(x['interesse'][:2]))
+            url = x.get('site') or ('https://www.wikidata.org/wiki/' + x['wikidata'] if x.get('wikidata') else '')
+            if not url and x['id'].startswith('geo-osm-'):
+                url = 'https://www.openstreetmap.org/' + {'n': 'node', 'w': 'way', 'r': 'relation'}[x['id'][8]] + '/' + x['id'][9:]
+            r = [x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), '', x.get('wikidata', ''), ' · '.join(info), url]
+            while len(r) > 4 and r[-1] == '': r.pop()
+            out.append(r)
     # praias fluviais com Bandeira Azul (Turismo de Portugal), pela proximidade (400 m)
     for r in out:
         if r[3] == TIPOS.index('praia_fluvial') and any(math.hypot((r[1] - a) * 111000, (r[2] - b) * 87000) < 400 for a, b in ba_fluv):
@@ -78,7 +99,7 @@ def main():
     out.sort(key=lambda r: (r[3], r[1], r[2]))
     areas = [[i, contornos[id(r)]] for i, r in enumerate(out) if id(r) in contornos]
     corpo = json.dumps({'t': TIPOS, 'd': out, 'a': areas, 'data': src.get('data', '')}, ensure_ascii=False, separators=(',', ':'))
-    (raiz / 'extras.js').write_text('// Camada 2 do De Caminho (por regras: OpenStreetMap ODbL; Turismo de Portugal e ICNF CC BY 4.0). Gerado por ferramentas/extras_site.py a partir da base comum: não editar à mão.\nconst EXTRAS = ' + corpo + ';\n', encoding='utf-8')
+    (raiz / 'extras.js').write_text('// Camada 2 do De Caminho (por regras: OpenStreetMap ODbL; Turismo de Portugal, ICNF e LNEG CC BY 4.0; Açores CC BY 4.0; Lisboa CC0). Gerado por ferramentas/extras_site.py a partir da base comum: não editar à mão.\nconst EXTRAS = ' + corpo + ';\n', encoding='utf-8')
     from collections import Counter
     c = Counter(TIPOS[r[3]] for r in out)
     print(f'extras.js: {len(out)} sítios ({", ".join(f"{k} {v}" for k, v in c.most_common())}); {fora} já eram património oficial.')

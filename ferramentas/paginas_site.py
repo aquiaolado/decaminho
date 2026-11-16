@@ -234,7 +234,10 @@ def series_paginas(M, PORQUE):
         if osm:
             pc = defaultdict(list)
             for o in osm: pc[conc_de(o[0], o[1])].append(o)
-            corpo.append(f'<h3>No OpenStreetMap: mais {len(osm)}</h3><p class="note">Mapeados por voluntários no OpenStreetMap (dados © contribuidores do OpenStreetMap, ODbL), recolhidos a 15/11/2026. Não têm ficha; no mapa aparecem na caderneta da ida. Por concelho:</p><ul>')
+            if fam == 'terra':
+                corpo.append(f'<h3>No inventário geológico: mais {len(osm)}</h3><p class="note">Geossítios do Inventário Nacional de Património Geológico (LNEG, CC BY 4.0; ICNF, dados abertos), dos Açores (Governo dos Açores, CC BY 4.0), geomonumentos de Lisboa (Câmara Municipal de Lisboa, CC0) e formações do OpenStreetMap (ODbL), recolhidos a 16/11/2026. Não têm ficha; no mapa aparecem com o símbolo 🪨 e na caderneta da ida. Por concelho:</p><ul>')
+            else:
+                corpo.append(f'<h3>No OpenStreetMap: mais {len(osm)}</h3><p class="note">Mapeados por voluntários no OpenStreetMap (dados © contribuidores do OpenStreetMap, ODbL), recolhidos a 15/11/2026. Não têm ficha; no mapa aparecem na caderneta da ida. Por concelho:</p><ul>')
             for c in sorted(pc, key=lambda c: (-len(pc[c]), norm(c))):
                 nomes_c = sorted({o[2] for o in pc[c] if len(o) > 2 and not re.match(r'^(moinho|azenha)s? de (vento|agua|água|mare|maré)$', norm(o[2]))})[:4]
                 corpo.append(f'<li><b>{e(c)}</b> <span class="note">· {len(pc[c])}' + (f' · {e(", ".join(nomes_c))}' if nomes_c else '') + '</span></li>')
@@ -274,9 +277,13 @@ def series_paginas(M, PORQUE):
     corpo.append('</ul><h3>Passaporte de coleções</h3><ul>')
     # passaporte de coleções (16 nov 2026): página feita à mão em passaporte/, dados em colecoes.js (ferramentas/colecoes_site.py)
     corpo.append('<li><a href="../passaporte/">Faróis, praias, castelos, antas e mais</a> <span class="note">· 18 coleções com percurso, carimbos e certificado</span></li>')
+    corpo.append('</ul><h3>Palavras do caminho</h3><ul>')
+    # palavras do caminho (16 nov 2026): página feita à mão em palavras/, dados em palavras.js (ferramentas/palavras_site.py)
+    corpo.append('<li><a href="../palavras/">Palavras, esquemas «Ler um monumento» e cartas dos santos</a> <span class="note">· retábulo, ameia, mamoa… e o jogo «Quem é este santo?»</span></li>')
     corpo.append('</ul>')
     urls.append('caminho-da-liberdade/')
     urls.append('passaporte/')
+    urls.append('palavras/')
     (raiz / 'series' / 'index.html').write_text(pagina('../', 'Séries de monumentos', 'Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, marcos miliários, pontes antigas, moinhos: séries para seguir pelo país.', '\n'.join(corpo), 'series/'), encoding='utf-8')
     print(f'Séries: {len(lista)} páginas e a das vilas.')
     return urls
