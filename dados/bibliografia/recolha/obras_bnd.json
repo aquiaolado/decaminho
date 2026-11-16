@@ -1,0 +1,694 @@
+[
+ {
+  "id": "BIB-231",
+  "titulo_procurado": "Cruzeiros de Portugal",
+  "autor": "Sousa Viterbo",
+  "livre": true,
+  "pesquisa": "cruzeiros portugal Viterbo",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/260596-portugal-es-de-nosotros-todos-todos-nosotros-somos-portugal",
+    "registo": "Portugal es de nosotros todos, todos nosotros somos Portugal : discurso / Marcello Caetano. - [Lisboa] : Secretaria de Estado da Informação e Turismo, 1970",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/260698-portugal-e-de-nos-todos-nos-todos-somos-portugal",
+    "registo": "Portugal é de nós todos, nós todos somos Portugal / Marcello Caetano. - [Lisboa] : Secretaria de Estado da Informação e Turismo, 1970",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/260571-portugal-gehort-uns-wir-allen-sind-portugal",
+    "registo": "Portugal gehört uns wir allen sind Portugal / Marcello Caetano. - [Lisboa] : Secretaria de Estado da Informação e Turismo, 1970",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/68104-portugal",
+    "registo": "Portugal : recordações do anno de 1842 / pelo Príncipe Lichnowsky. - Lisboa : Impr. Nacional, 1845",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/35540-portugal",
+    "registo": "Portugal : a poem in two parts / George N. Grenville. - London : printed for Longman, Hurst, Rees, Orme, and Brown, 1812",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-288",
+  "titulo_procurado": "A jardinagem em Portugal",
+  "autor": "Sousa Viterbo",
+  "livre": true,
+  "pesquisa": "jardinagem portugal Viterbo",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/260596-portugal-es-de-nosotros-todos-todos-nosotros-somos-portugal",
+    "registo": "Portugal es de nosotros todos, todos nosotros somos Portugal : discurso / Marcello Caetano. - [Lisboa] : Secretaria de Estado da Informação e Turismo, 1970",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/260698-portugal-e-de-nos-todos-nos-todos-somos-portugal",
+    "registo": "Portugal é de nós todos, nós todos somos Portugal / Marcello Caetano. - [Lisboa] : Secretaria de Estado da Informação e Turismo, 1970",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/260571-portugal-gehort-uns-wir-allen-sind-portugal",
+    "registo": "Portugal gehört uns wir allen sind Portugal / Marcello Caetano. - [Lisboa] : Secretaria de Estado da Informação e Turismo, 1970",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/68104-portugal",
+    "registo": "Portugal : recordações do anno de 1842 / pelo Príncipe Lichnowsky. - Lisboa : Impr. Nacional, 1845",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/35540-portugal",
+    "registo": "Portugal : a poem in two parts / George N. Grenville. - London : printed for Longman, Hurst, Rees, Orme, and Brown, 1812",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-227",
+  "titulo_procurado": "Banhos de caldas e aguas mineraes",
+  "autor": "Ramalho Ortigão",
+  "livre": true,
+  "pesquisa": "banhos caldas aguas mineraes Ortigão",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": []
+ },
+ {
+  "id": "BIB-175",
+  "titulo_procurado": "A arquitectura religiosa em Portugal",
+  "autor": "Joaquim de Vasconcelos",
+  "livre": true,
+  "pesquisa": "arquitectura religiosa portugal Vasconcelos",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/14209-arte-religiosa-em-portugal",
+    "registo": "Arte religiosa em Portugal / Joaquim de Vasconcellos. - Porto : Emílio Biel & Cª Editores, 1914",
+    "titulo_coincide": 0.67,
+    "autor_coincide": true
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/20194-arquitectura-romana-em-portugal",
+    "registo": "Arquitectura romana em Portugal : exposição de documentação fotográfica / Serviço de Belas-Artes da Fundação Calouste Gulbenkian. - Lisboa : FCG, [D.L. 1985]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/14236-terminologia-controlada-para-a-indexacao-de-documentos-na-area-da-arquitectura-religiosa",
+    "registo": "Terminologia controlada para a indexação de documentos na área da arquitectura religiosa / José Ventura ; rev. Maria Luísa Santos. - Lisboa : Biblioteca Nacional, 1998",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/35527-monumentos-elementos-de-arquitectura-e-arqueologia-do-sul-de-portugal",
+    "registo": "[Monumentos, elementos de arquitectura e arqueologia do Sul de Portugal] : [ álbum de desenhos de viagem]. - [entre 1790 e 1810?]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/18743-o-mosteiro-da-batalha-e-a-arquitectura-em-portugal-no-sec-xv",
+    "registo": "O Mosteiro da Batalha e a arquitectura em Portugal no séc. XV : exposição temporária / Museu do Mosteiro de Santa Maria da Vitória. - [Batalha] : M.M., 1983",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-196",
+  "titulo_procurado": "Os castelos da Beira",
+  "autor": "Humberto Beça",
+  "livre": true,
+  "pesquisa": "castelos beira Beça",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/300159-castelos-no-ar",
+    "registo": "Castelos no ar : opereta em 1 acto / original de Pedro Bandeira ; musica de D. Manuela de Menezes Bonito e Tomaz del Negro. - 1932",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/262127-a-regiao-dos-tres-castelos",
+    "registo": "A região dos três castelos : circuito turístico / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Vila Fresca de Azeitão : Transportadora Setubalense, [D.L.1956]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/31471-pombeiro-da-beira",
+    "registo": "Pombeiro da Beira : festejos em honra de Nossa Senhora do Loureiro. - Pombeiro da Beira : [s.n.], 2002",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/32187-pombeiro-da-beira",
+    "registo": "Pombeiro da Beira : festejos em honra de Nossa Senhora do Loureiro. - Pombeiro da Beira : [s.n.], 2003",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/30911-pombeiro-da-beira",
+    "registo": "Pombeiro da Beira : festejos em honra de Nossa Senhora do Loureiro. - Pombeiro da Beira : [s.n.], 2001",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-199",
+  "titulo_procurado": "Os castelos de Entre Douro e Minho",
+  "autor": "Humberto Beça",
+  "livre": true,
+  "pesquisa": "castelos entre douro minho Beça",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/15202-provincia-de-entre-douro-e-minho",
+    "registo": "Provincia de Entre Douro e Minho / sculp. Laurent. - : s.n., ca 1760?]",
+    "titulo_coincide": 0.75,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/27996-jornadas-pecuarias-de-entre-douro-e-minho",
+    "registo": "Jornadas Pecuárias de Entre Douro e Minho / Direcção Regional de Agricultura de Entre Douro e Minho... [et al.]. - [Braga] : D.R.E.D.M., 1990",
+    "titulo_coincide": 0.75,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/15743-mappa-do-distrito-entre-os-rios-douro-e-minho",
+    "registo": "Mappa do distrito entre os rios Douro e Minho / feito pela ordem do Ilm.º e Exm.º Snr Nicolau Trante Brigadeiro encarregado do governo das armas do partido do Porto, anno 1813 ; Rebello, gr.. - Lisboa : Deposito dos Trabalhos Geodesicos, 1861",
+    "titulo_coincide": 0.75,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/256880-memorias-geographicas-e-historicas-da-provincia-d-entre-douro-e-minho",
+    "registo": "Memorias Geographicas e Historicas da Provincia d'Entre Douro e Minho. - 1721-1759",
+    "titulo_coincide": 0.75,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/7186-o-minho-e-o-douro",
+    "registo": "O Minho e o Douro : semanario politico, noticioso, litterario e humoristico / propr., dir. e ed. Jose Augusto Corrêa Guimarães. - Porto : J.A.C. Guimarães, 1893",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-202",
+  "titulo_procurado": "Castelos de Portugal",
+  "autor": "Humberto Beça",
+  "livre": true,
+  "pesquisa": "castelos portugal Beça",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/300159-castelos-no-ar",
+    "registo": "Castelos no ar : opereta em 1 acto / original de Pedro Bandeira ; musica de D. Manuela de Menezes Bonito e Tomaz del Negro. - 1932",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/262127-a-regiao-dos-tres-castelos",
+    "registo": "A região dos três castelos : circuito turístico / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Vila Fresca de Azeitão : Transportadora Setubalense, [D.L.1956]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/261757-circuito-turistico-a-regiao-dos-tres-castelos",
+    "registo": "Circuito turístico à região dos três castelos / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Vila Fresca de Azeitão : Transportadora Setubalense, [D.L.1956]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/262133-a-regiao-dos-tres-castelos-circuito-turistico",
+    "registo": "A região dos três castelos (circuito turístico) / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Azeitão : Transportadora Setubalense, impr. 1949",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/37236-hotel-tivoli-lisboapraia-da-rocha-edificio-tres-castelos",
+    "registo": "Hotel Tivoli - LisboaPraia da Rocha - edifício três castelos. - : s.n., D.L. 1985]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-218",
+  "titulo_procurado": "Roteiro dos monumentos militares portugueses",
+  "autor": "João de Almeida",
+  "livre": true,
+  "pesquisa": "roteiro monumentos militares portugueses Almeida",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/67992-roteiro-da-cidade-de-evora-e-breve-noticia-dos-seus-principais-monumentos",
+    "registo": "Roteiro da cidade de Évora e breve notícia dos seus principais monumentos / por A. F. B.. - Évora : Minerva Commercial, 1881",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/249136-manuel-da-maia-e-os-engenheiros-militares-portugueses-no-terremoto-de-1755",
+    "registo": "Manuel da Maia e os engenheiros militares portugueses no terremoto de 1755 / Cristóvão Aires de Magalhães Sepúlveda. - Lisboa : Imp. Nacional, 1910",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/6986-boletim-do-comite-portugues-de-soccorros-aos-militares-e-civis-portugueses-prisioneiros-de-guerra",
+    "registo": "Boletim do Comité Português de Soccorros aos Militares e Civis Portuguêses Prisioneiros de Guerra. - Lausanne : Typ. Fritz Ruedi, [1917-1919]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-382",
+  "titulo_procurado": "Espigueiros",
+  "autor": "Armando de Matos",
+  "livre": true,
+  "pesquisa": "espigueiros Matos",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": []
+ },
+ {
+  "id": "BIB-509",
+  "titulo_procurado": "Arquitectura pre-romanica em Portugal",
+  "autor": "José Pessanha",
+  "livre": true,
+  "pesquisa": "arquitectura pre romanica portugal Pessanha",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/248910-arte-romanica-em-portugal",
+    "registo": "Arte românica em Portugal / Joaquim de Vasconcelos ; reproduções seleccionadas e executadas por Marques Abreu. - Porto : Marques Abreu, 1918",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/20194-arquitectura-romana-em-portugal",
+    "registo": "Arquitectura romana em Portugal : exposição de documentação fotográfica / Serviço de Belas-Artes da Fundação Calouste Gulbenkian. - Lisboa : FCG, [D.L. 1985]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/35527-monumentos-elementos-de-arquitectura-e-arqueologia-do-sul-de-portugal",
+    "registo": "[Monumentos, elementos de arquitectura e arqueologia do Sul de Portugal] : [ álbum de desenhos de viagem]. - [entre 1790 e 1810?]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/18743-o-mosteiro-da-batalha-e-a-arquitectura-em-portugal-no-sec-xv",
+    "registo": "O Mosteiro da Batalha e a arquitectura em Portugal no séc. XV : exposição temporária / Museu do Mosteiro de Santa Maria da Vitória. - [Batalha] : M.M., 1983",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-491",
+  "titulo_procurado": "Miliarios do Conventus Bracaraugustanus",
+  "autor": "Martins Capela",
+  "livre": true,
+  "pesquisa": "miliarios conventus bracaraugustanus Capela",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": []
+ },
+ {
+  "id": "BIB-570",
+  "titulo_procurado": "Construcção de casas economicas e salubres para habitação das classes pobres",
+  "autor": "Augusto Fuschini",
+  "livre": true,
+  "pesquisa": "construcao casas economicas salubres Fuschini",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": []
+ },
+ {
+  "id": "BIB-459",
+  "titulo_procurado": "Ensaio de inventario dos castros portugueses",
+  "autor": "Tavares Proença",
+  "livre": true,
+  "pesquisa": "ensaio inventario castros portugueses Proença",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": []
+ },
+ {
+  "id": "BIB-209",
+  "titulo_procurado": "Castles of Portugal",
+  "autor": "Almeida d'Eça",
+  "livre": "provavel",
+  "pesquisa": "castles portugal d'Eça",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/29991-portugal",
+    "registo": "Portugal / created and issued by Portuguese National Tourist Office ; photo by A. D'Eça. - [Lisboa] : P.N.T.O., imp. 1977",
+    "titulo_coincide": 0.5,
+    "autor_coincide": true
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/30054-portugal",
+    "registo": "Portugal / created and issued by Portuguese National Tourist Office ; photo by A. D'Eça. - [Lisboa] : P.N.T.O., imp. 1977",
+    "titulo_coincide": 0.5,
+    "autor_coincide": true
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/30058-portugal",
+    "registo": "Portugal / created and issued by Portuguese National Tourist Office ; photo by A. D'Eça. - [Lisboa] : P.N.T.O., imp. 1977",
+    "titulo_coincide": 0.5,
+    "autor_coincide": true
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/29131-portugal",
+    "registo": "Portugal : peça inédita de Almada Negreiros (1924) / Fundação Calouste Gulbenkian - Acarte. - [Lisboa] : FCG, 1993",
+    "titulo_coincide": 0.5,
+    "autor_coincide": true
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/28623-portugal",
+    "registo": "Portugal / created and issued by Portuguese National Tourist Board ; photo by A. D'Eça. - [Lisboa] : P.N.T.B., imp. 1985",
+    "titulo_coincide": 0.5,
+    "autor_coincide": true
+   }
+  ]
+ },
+ {
+  "id": "BIB-024",
+  "titulo_procurado": "Historia da arte em Portugal",
+  "autor": "Aarão de Lacerda",
+  "livre": "provavel",
+  "pesquisa": "historia arte portugal Lacerda",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/30270-historia-da-arte-portuguesa",
+    "registo": "História da Arte Portuguesa : novos caminhos de investigação / Reitoria da Universidade de Lisboa. - Lisboa : R.U., 2000",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/316816-apontamentos-sobre-historia-da-arte",
+    "registo": "[Apontamentos sobre história da arte] / [Gabriel Pereira]. - [1847-1911]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/68589-historia-de-portugal",
+    "registo": "História de Portugal / J. P. Oliveira Martins. - Lisboa : Viúva Bertrand, 1882",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/68755-historia-de-portugal",
+    "registo": "História de Portugal : desde o começo da monarchia até o fim do reinado de Affonso III / por A. Herculano ; dir. Pedro de Azevedo. - Lisboa [etc.] : livrarias Aillaud & Bertrand, [1875]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/28045-i-encontro-nacional-de-historia-da-arte",
+    "registo": "I Encontro Nacional de História da Arte / Departamento de História da Arte da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa ; design Vitor Manaças. - Lisboa : F.C.S.H., 1988",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-080",
+  "titulo_procurado": "Descripção da costa de Portugal",
+  "autor": "Nunes de Carvalho",
+  "livre": "provavel",
+  "pesquisa": "descripcao costa portugal Carvalho",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/84572-descripcao-do-reino-de-portugal",
+    "registo": "Descripção do Reino de Portugal : dirigido ao... Sñor Dom Diogo da Sylva, Duque de Francavilla... / per Duarte Nunez do Leão, desembargador da casa da supplicação. - Em Lisboa : impresso com licença, por Iorge Rodriguez, 1610",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/32328-costa-do-estoril-portugal",
+    "registo": "Costa do Estoril - Portugal / foto Rui Bernardes. - : s.n., 1995]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/32313-costa-do-estoril-portugal",
+    "registo": "Costa do Estoril - Portugal / foto Rui Bernardes. - : s.n., 1995]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/30022-portugal-costa-de-prata",
+    "registo": "Portugal - Costa de Prata / created and issued by Portuguese National Tourist Office ; photo by A. D'Eça. - [Lisboa] : P.N.T.O., imp. 1977",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/28610-portugal-costa-de-prata",
+    "registo": "Portugal - Costa de Prata / created and issued by Portuguese National Tourist Board ; photo by A. D'Eça. - [Lisboa] : Portuguese National Tourist Board, imp. 1985",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-200",
+  "titulo_procurado": "Castelos de Portugal",
+  "autor": "Larcher",
+  "livre": "provavel",
+  "pesquisa": "castelos portugal Larcher",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/300159-castelos-no-ar",
+    "registo": "Castelos no ar : opereta em 1 acto / original de Pedro Bandeira ; musica de D. Manuela de Menezes Bonito e Tomaz del Negro. - 1932",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/262127-a-regiao-dos-tres-castelos",
+    "registo": "A região dos três castelos : circuito turístico / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Vila Fresca de Azeitão : Transportadora Setubalense, [D.L.1956]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/261757-circuito-turistico-a-regiao-dos-tres-castelos",
+    "registo": "Circuito turístico à região dos três castelos / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Vila Fresca de Azeitão : Transportadora Setubalense, [D.L.1956]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/262133-a-regiao-dos-tres-castelos-circuito-turistico",
+    "registo": "A região dos três castelos (circuito turístico) / [texto de Sebastião da Gama] ; org. Transportadora Setubalense. - Azeitão : Transportadora Setubalense, impr. 1949",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/37236-hotel-tivoli-lisboapraia-da-rocha-edificio-tres-castelos",
+    "registo": "Hotel Tivoli - LisboaPraia da Rocha - edifício três castelos. - : s.n., D.L. 1985]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-192",
+  "titulo_procurado": "Alguns castelos do Norte de Portugal",
+  "autor": "Gouveia Portuense",
+  "livre": "a confirmar",
+  "pesquisa": "alguns castelos norte portugal Portuense",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/28682-i-congresso-dos-vinhos-do-norte-de-portugal",
+    "registo": "I Congresso dos vinhos do norte de Portugal / IDARN - Instituto para o Desenvolvimento Agrário da Região Norte ; designer Helder Bandarra. - : IDARN, 1992",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/26507-a-regiao-norte-de-portugal-e-a-cooperacao",
+    "registo": "A região norte de Portugal e a cooperação : campanha pública europeia sobre a interdependência e a solidariedade norte-sul / Centro de Estudos da Cultura e Ensino dos Países de Expressão Oficial Portuguesa, IDL - Instituto Amaro da Costa. - Lisboa : IDL, 1988",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/20423-alguns-reflexos-da-arte-da-china-em-portugal",
+    "registo": "Alguns reflexos da arte da China em Portugal : exposição itinerante de documentação fotográfica / Serviço de Belas-Artes da Fundação Calouste Gulbenkian. - [Lisboa] : F.C.G., [D.L. 1983",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-255",
+  "titulo_procurado": "Os pelourinhos estudo historico",
+  "autor": "Félix da Costa",
+  "livre": "a confirmar",
+  "pesquisa": "pelourinhos estudo historico Costa",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/25816-grammatica-portugueza-ensaio-sobre-o-estudo-historico-das-linguas",
+    "registo": "Grammatica Portugueza ;[Ensaio sobre o ] estudo historico das Linguas / [José Tavares de Macedo]. - [1831-1835]",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/68725-estudo-historico-sobre-a-campanha-do-marechal-soult-em-portugal-considerada-nas-suas-relacoes-com-a",
+    "registo": "Estudo historico sobre a Campanha do Marechal Soult em Portugal considerada nas suas relações com a ... / por A. P. Taveira. - Lisboa : Typ. Cooperativa Militar, 1898",
+    "titulo_coincide": 0.67,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-550",
+  "titulo_procurado": "Inventario de Lisboa",
+  "autor": "Norberto de Araújo",
+  "livre": "a confirmar",
+  "pesquisa": "inventario lisboa Araújo",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/14228-inventario-seccao-xiii-manuscriptos",
+    "registo": "Inventário - Secção XIII - Manuscriptos. - Lisboa : [Biblioteca Nacional de <em>Lisboa</em>], 1896",
+    "titulo_coincide": 1.0,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/14230-inventario",
+    "registo": "Inventário : secção XIII / Biblioteca Nacional de Lisboa. - Lisboa : [Biblioteca Nacional], 1889",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/32087-inventario-i",
+    "registo": "Inventário I : obras da colecção da Secretaria de Estado da Cultura / design dos S.C.A.T. - Serviços Criativos e Apoio Técnico da Secretaria de Estado da Cultura. - [Lisboa] : SEC, imp. 1978",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/25787-iluminados-elementos-para-inventario",
+    "registo": "Iluminados. Elementos para Inventário / António Joaquim Anselmo. - [1914-1925]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/255429-inventario-do-patrimonio-cultural",
+    "registo": "Inventário do património cultural : códices iluminados - até 1500 / coord. cientif. Isabel Vilares Cepeda ; colab. Teresa A. S. Duarte Ferreira, Ana Cristina Santana Silva ; concepção, design gráfico, digitalização e tratamento de imagem Pedro Sousa. - Lisboa : Biblioteca Nacional, [2002]",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-248",
+  "titulo_procurado": "Pelourinhos",
+  "autor": "Catarino Cardoso",
+  "livre": false,
+  "pesquisa": "pelourinhos Cardoso",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/87525-pelourinhos",
+    "registo": "Pelourinhos : inventário conforme o inquérito determinado pelo decreto nº 23122 de 11 de Outubro de 1935 / [ed. lit.] Academia Nacional de Belas Artes. - Lisboa : [s.n.], 1935",
+    "titulo_coincide": 1.0,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "BIB-254",
+  "titulo_procurado": "Os pelourinhos elementos para o seu catalogo geral",
+  "autor": "Luís Chaves",
+  "livre": false,
+  "pesquisa": "pelourinhos elementos catalogo geral Chaves",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/256292-catalogo-geral-das-edicoes-s-n-i",
+    "registo": "Catálogo geral das edições S.N.I. : 1943-1948 / Secretariado Nacional da Informação, Cultura Popular e Turismo. - [Lisboa] : S.N.I.C.P.T., 1948",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ },
+ {
+  "id": "GUIA",
+  "titulo_procurado": "Guia de Portugal",
+  "autor": "Proença",
+  "livre": "a confirmar",
+  "pesquisa": "guia portugal Proença",
+  "encontrado": false,
+  "correspondencias": [],
+  "outros_candidatos": [
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/248873-guia-de-portugal-artistico",
+    "registo": "Guia de Portugal artístico / coord. Robélia de Sousa Lobo Ramalho. - [Lisboa] : M. Costa Ramalho, 1933",
+    "titulo_coincide": 1.0,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/6410-guia-official-dos-caminhos-de-ferro-de-portugal",
+    "registo": "Guia official dos Caminhos de Ferro de Portugal / propr. e ed. Pessoa & Cª.. - Lisboa : Tip. das Horas Romanticas, [1874]-1974",
+    "titulo_coincide": 1.0,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/93052-guia-do-jardim-zoologico-e-de-acclimacao-em-portugal",
+    "registo": "Guia do Jardim Zoológico e de acclimação em Portugal : Parque de S. Sebastião da Pedreira. - Lisboa : Typ. da Pap. Progresso, 1884",
+    "titulo_coincide": 1.0,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/88395-guia-dos-cambistas",
+    "registo": "Guia dos cambistas / offerecida ao Ill.mo e Ex.mo Sr. Sebastião Joze de Carvalho e Mello Secretario de Estado dos Negocios do Reino da Christovão Marcus Targini. - Lix.ª,, 15 Fevr.º de 1759",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   },
+   {
+    "endereco": "https://bndigital.bnportugal.gov.pt/records/item/93272-guia-de-jurados",
+    "registo": "Guia de jurados / [António Pereira dos Reis]. - Lisboa : Na Imp. Nacional, 1834",
+    "titulo_coincide": 0.5,
+    "autor_coincide": false
+   }
+  ]
+ }
+]

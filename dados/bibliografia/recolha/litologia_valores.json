@@ -1,0 +1,738 @@
+{
+ "codlito": [
+  [
+   "7",
+   304
+  ],
+  [
+   "4",
+   168
+  ],
+  [
+   "21",
+   152
+  ],
+  [
+   "310",
+   142
+  ],
+  [
+   "1",
+   137
+  ],
+  [
+   "8",
+   136
+  ],
+  [
+   "9",
+   127
+  ],
+  [
+   "22",
+   126
+  ],
+  [
+   "25",
+   109
+  ],
+  [
+   "18",
+   88
+  ],
+  [
+   "12",
+   79
+  ],
+  [
+   "14",
+   64
+  ],
+  [
+   "15",
+   54
+  ],
+  [
+   "19",
+   49
+  ],
+  [
+   "17",
+   49
+  ],
+  [
+   "282",
+   45
+  ],
+  [
+   "2",
+   43
+  ],
+  [
+   "26",
+   43
+  ],
+  [
+   "13",
+   41
+  ],
+  [
+   "331",
+   39
+  ],
+  [
+   "311",
+   38
+  ],
+  [
+   "10",
+   24
+  ],
+  [
+   "0",
+   23
+  ],
+  [
+   "3",
+   21
+  ],
+  [
+   "11",
+   20
+  ],
+  [
+   "23",
+   16
+  ],
+  [
+   "16",
+   15
+  ],
+  [
+   "280",
+   11
+  ],
+  [
+   "341",
+   10
+  ],
+  [
+   "320",
+   8
+  ],
+  [
+   "332",
+   8
+  ],
+  [
+   "271",
+   8
+  ],
+  [
+   "24",
+   7
+  ],
+  [
+   "300",
+   7
+  ],
+  [
+   "301",
+   5
+  ],
+  [
+   "20",
+   5
+  ],
+  [
+   "292",
+   4
+  ],
+  [
+   "5",
+   4
+  ],
+  [
+   "283",
+   4
+  ],
+  [
+   "291",
+   3
+  ],
+  [
+   "281",
+   3
+  ],
+  [
+   "330",
+   2
+  ],
+  [
+   "302",
+   2
+  ],
+  [
+   "6",
+   1
+  ],
+  [
+   "321",
+   1
+  ]
+ ],
+ "comp_lit": [
+  [
+   "FORM. SEDIMENTARES",
+   1223
+  ],
+  [
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   659
+  ],
+  [
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   247
+  ],
+  [
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   93
+  ],
+  [
+   " ",
+   23
+  ]
+ ],
+ "per_geol": [
+  [
+   " ",
+   363
+  ],
+  [
+   "PLIO-PLISTOCÉNICO",
+   304
+  ],
+  [
+   "HOLOCÉNICO",
+   201
+  ],
+  [
+   "PLISTOCÉNICO",
+   173
+  ],
+  [
+   "DO DEVÓNICO AO ORDOVÍCICO",
+   152
+  ],
+  [
+   "DO DEVÓNICO MARINHO AO PRÉ-CÂMBRICO",
+   137
+  ],
+  [
+   "MIO-PLISTOCÉNICO",
+   136
+  ],
+  [
+   "PALEOGÉNICO-MIOCÉNICO",
+   127
+  ],
+  [
+   "SILÚRICO E ORDOVÍCICO",
+   126
+  ],
+  [
+   "DO CÂMBRICO AO PRÉ-CÂMBRICO",
+   109
+  ],
+  [
+   "JURÁSSICO",
+   105
+  ],
+  [
+   "PALEOGÉNICO",
+   103
+  ],
+  [
+   "JURÁSSICO-TRIÁSICO",
+   54
+  ],
+  [
+   "CARBÓNICO MARINHO E DEVÓNICO",
+   49
+  ],
+  [
+   "PRÉ-CÂMBRICO",
+   43
+  ],
+  [
+   "CÂMBRICO",
+   23
+  ],
+  [
+   "CRETÁCICO",
+   20
+  ],
+  [
+   "PERMO-CARBÓNICO CONTINENTAL",
+   15
+  ],
+  [
+   "DEVÓNICO E SILÚRICO",
+   5
+  ]
+ ],
+ "designa": [
+  [
+   "Areias, calhaus rolados, arenitos pouco consolidados, argilas",
+   304
+  ],
+  [
+   "Areias e cascalheiras",
+   168
+  ],
+  [
+   "Quartzitos",
+   152
+  ],
+  [
+   "Granitos e rochas afins",
+   142
+  ],
+  [
+   "Aluviões",
+   137
+  ],
+  [
+   "Arenitos, calcários mais ou menos margosos, areias, cascalheiras, argilas",
+   136
+  ],
+  [
+   "Cascalheiras de planalto, arcoses da Beira Baixa, arenitos, calcários",
+   127
+  ],
+  [
+   "Xistos, grauvaques",
+   126
+  ],
+  [
+   "Xistos, grauvaques (Complexo xisto-grauváquico)",
+   109
+  ],
+  [
+   "Metavulcanitos",
+   88
+  ],
+  [
+   "Arenitos, conglomerados, calcários, calcários dolomíticos, calcários margosos, margas",
+   79
+  ],
+  [
+   "Calcários, calcários dolomíticos, calcários margosos, margas",
+   64
+  ],
+  [
+   "Grês vermelhos (de Silves), conglomerados, margas, calcários geralmente dolomíticos",
+   54
+  ],
+  [
+   "Rochas carbonatadas",
+   49
+  ],
+  [
+   "Xistos argilosos, grauvaques, arenitos",
+   49
+  ],
+  [
+   "Doleritos",
+   45
+  ],
+  [
+   "Dunas e areias eólicas",
+   43
+  ],
+  [
+   "Xistos, anfibolitos, micaxistos, grauvaques quartzitos, rochas carbonatadas, gnaises",
+   43
+  ],
+  [
+   "Conglomerados, arenitos, calcários, calcários dolomíticos, calcários margosos, margas",
+   41
+  ],
+  [
+   "Gabros",
+   39
+  ],
+  [
+   "Quartzodioritos",
+   38
+  ],
+  [
+   "Conglomerados, arenitos, calcários brancos, margas avermelhadas",
+   24
+  ],
+  [
+   " ",
+   23
+  ],
+  [
+   "Depósitos de vertente, areias superficiais e de terraço",
+   21
+  ],
+  [
+   "Arenitos e arenitos arcosicos",
+   20
+  ],
+  [
+   "Conglomerados",
+   16
+  ],
+  [
+   "Conglomerados, xistos carbonosos, xistos argilosos",
+   15
+  ],
+  [
+   "Basaltos",
+   11
+  ],
+  [
+   "Dioritos piroxenitos ou horneblenditos",
+   10
+  ],
+  [
+   "Sienitos",
+   8
+  ],
+  [
+   "Dioritos ou gabros",
+   8
+  ],
+  [
+   "Mantos e tufos basálticos ou brechas vulcânicas",
+   8
+  ],
+  [
+   "Xistos, grauvaques, quartzitos, corneanas",
+   7
+  ],
+  [
+   "Pórfiros quartzíferos",
+   7
+  ],
+  [
+   "Pórfiros graníticos",
+   5
+  ],
+  [
+   "Xistos, quartzitos, anfibolitos",
+   5
+  ],
+  [
+   "Microgranitos",
+   4
+  ],
+  [
+   "Depósitos glaciários",
+   4
+  ],
+  [
+   "Andesitos",
+   4
+  ],
+  [
+   "Aplito-pegmatitos",
+   3
+  ],
+  [
+   "Teschenitos",
+   3
+  ],
+  [
+   "Dioritos",
+   2
+  ],
+  [
+   "Tarquitos",
+   2
+  ],
+  [
+   "Tufos calcários",
+   1
+  ],
+  [
+   "Sienitos nefelínicos",
+   1
+  ]
+ ],
+ "codlito_comp_lit_designa": [
+  [
+   0,
+   " ",
+   " ",
+   23
+  ],
+  [
+   1,
+   "FORM. SEDIMENTARES",
+   "Aluviões",
+   137
+  ],
+  [
+   2,
+   "FORM. SEDIMENTARES",
+   "Dunas e areias eólicas",
+   43
+  ],
+  [
+   3,
+   "FORM. SEDIMENTARES",
+   "Depósitos de vertente, areias superficiais e de terraço",
+   21
+  ],
+  [
+   4,
+   "FORM. SEDIMENTARES",
+   "Areias e cascalheiras",
+   168
+  ],
+  [
+   5,
+   "FORM. SEDIMENTARES",
+   "Depósitos glaciários",
+   4
+  ],
+  [
+   6,
+   "FORM. SEDIMENTARES",
+   "Tufos calcários",
+   1
+  ],
+  [
+   7,
+   "FORM. SEDIMENTARES",
+   "Areias, calhaus rolados, arenitos pouco consolidados, argilas",
+   304
+  ],
+  [
+   8,
+   "FORM. SEDIMENTARES",
+   "Arenitos, calcários mais ou menos margosos, areias, cascalheiras, argilas",
+   136
+  ],
+  [
+   9,
+   "FORM. SEDIMENTARES",
+   "Cascalheiras de planalto, arcoses da Beira Baixa, arenitos, calcários",
+   127
+  ],
+  [
+   10,
+   "FORM. SEDIMENTARES",
+   "Conglomerados, arenitos, calcários brancos, margas avermelhadas",
+   24
+  ],
+  [
+   11,
+   "FORM. SEDIMENTARES",
+   "Arenitos e arenitos arcosicos",
+   20
+  ],
+  [
+   12,
+   "FORM. SEDIMENTARES",
+   "Arenitos, conglomerados, calcários, calcários dolomíticos, calcários margosos, margas",
+   79
+  ],
+  [
+   13,
+   "FORM. SEDIMENTARES",
+   "Conglomerados, arenitos, calcários, calcários dolomíticos, calcários margosos, margas",
+   41
+  ],
+  [
+   14,
+   "FORM. SEDIMENTARES",
+   "Calcários, calcários dolomíticos, calcários margosos, margas",
+   64
+  ],
+  [
+   15,
+   "FORM. SEDIMENTARES",
+   "Grês vermelhos (de Silves), conglomerados, margas, calcários geralmente dolomíticos",
+   54
+  ],
+  [
+   16,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Conglomerados, xistos carbonosos, xistos argilosos",
+   15
+  ],
+  [
+   17,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Xistos argilosos, grauvaques, arenitos",
+   49
+  ],
+  [
+   18,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Metavulcanitos",
+   88
+  ],
+  [
+   19,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Rochas carbonatadas",
+   49
+  ],
+  [
+   20,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Xistos, quartzitos, anfibolitos",
+   5
+  ],
+  [
+   21,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Quartzitos",
+   152
+  ],
+  [
+   22,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Xistos, grauvaques",
+   126
+  ],
+  [
+   23,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Conglomerados",
+   16
+  ],
+  [
+   24,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Xistos, grauvaques, quartzitos, corneanas",
+   7
+  ],
+  [
+   25,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Xistos, grauvaques (Complexo xisto-grauváquico)",
+   109
+  ],
+  [
+   26,
+   "FORM. SEDIMENTARES E METAMÓRFICAS",
+   "Xistos, anfibolitos, micaxistos, grauvaques quartzitos, rochas carbonatadas, gnaises",
+   43
+  ],
+  [
+   271,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Mantos e tufos basálticos ou brechas vulcânicas",
+   8
+  ],
+  [
+   280,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Basaltos",
+   11
+  ],
+  [
+   281,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Teschenitos",
+   3
+  ],
+  [
+   282,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Doleritos",
+   45
+  ],
+  [
+   283,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Andesitos",
+   4
+  ],
+  [
+   291,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Aplito-pegmatitos",
+   3
+  ],
+  [
+   292,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Microgranitos",
+   4
+  ],
+  [
+   300,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Pórfiros quartzíferos",
+   7
+  ],
+  [
+   301,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Pórfiros graníticos",
+   5
+  ],
+  [
+   302,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Tarquitos",
+   2
+  ],
+  [
+   310,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Granitos e rochas afins",
+   142
+  ],
+  [
+   311,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Quartzodioritos",
+   38
+  ],
+  [
+   320,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Sienitos",
+   8
+  ],
+  [
+   321,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Sienitos nefelínicos",
+   1
+  ],
+  [
+   330,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Dioritos",
+   2
+  ],
+  [
+   331,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Gabros",
+   39
+  ],
+  [
+   332,
+   "ROCHAS ERUPTIVAS VULCÂNICAS",
+   "Dioritos ou gabros",
+   8
+  ],
+  [
+   341,
+   "ROCHAS ERUPTIVAS PLUTÔNICAS",
+   "Dioritos piroxenitos ou horneblenditos",
+   10
+  ]
+ ]
+}

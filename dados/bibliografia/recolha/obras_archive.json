@@ -1,0 +1,925 @@
+{
+ "BIB-231": {
+  "obra": {
+   "id": "BIB-231",
+   "titulo": "Cruzeiros de Portugal",
+   "autor": "Sousa Viterbo",
+   "ano": "1907-1910",
+   "morte": "1910",
+   "qid": "Q966568",
+   "livre": true,
+   "uso": "cruzeiros: série e passaporte"
+  },
+  "archive": []
+ },
+ "BIB-288": {
+  "obra": {
+   "id": "BIB-288",
+   "titulo": "A jardinagem em Portugal",
+   "autor": "Sousa Viterbo",
+   "ano": "1906-1909",
+   "morte": "1910",
+   "qid": "Q966568",
+   "livre": true,
+   "uso": "jardins históricos"
+  },
+  "archive": []
+ },
+ "BIB-402": {
+  "obra": {
+   "id": "BIB-402",
+   "titulo": "Diccionario historico e documental dos architectos engenheiros e constructores portuguezes",
+   "autor": "Sousa Viterbo",
+   "ano": "1899-1922",
+   "morte": "1910",
+   "qid": "Q966568",
+   "livre": true,
+   "uso": "quem fez cada monumento"
+  },
+  "archive": [
+   {
+    "creator": "Viterbo, Sousa, 1845-1910",
+    "date": "1899-01-01T00:00:00Z",
+    "identifier": "diccionariohist01lisbgoog",
+    "language": "spa",
+    "title": "Diccionario historico e documental dos architectos, engenheiros e constructores portuguezes ou a serviço de Portugal",
+    "consulta": "title:(diccionario AND historico AND documental AND architectos AND engenheiros) AND creator:(viterbo)",
+    "djvu_txt": "diccionariohist01lisbgoog_djvu.txt",
+    "pdf": "diccionariohist01lisbgoog.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Lopes de Mendonça, Henrique, 1856-1931",
+     "Viterbo, Sousa, 1845-1910. Diccionario historico e documental dos architectos, engenheiros e constructores portuguezes ou ao serviço de Portugal"
+    ],
+    "date": "1922-01-01T00:00:00Z",
+    "identifier": "notassobrealguns00lope",
+    "language": "por",
+    "title": "Notas sôbre alguns engenheiros nas praças de Africa; para servir de aditamento ao \"Diccionario historico e documental dos architectos, engenheiros e constructores portuguezes ou ao serviço de Portugal,\" coordenado por Sousa Viterbo",
+    "consulta": "title:(diccionario AND historico AND documental AND architectos AND engenheiros) AND creator:(viterbo)",
+    "djvu_txt": "notassobrealguns00lope_djvu.txt",
+    "pdf": "notassobrealguns00lope.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": "Viterbo, Sousa, 1845-1910",
+    "date": "1899-01-01T00:00:00Z",
+    "identifier": "diccionariohisto03vite",
+    "language": "spa",
+    "title": "Diccionario historico e documental dos architectos, engenheiros e constructores portuguezes ou a serviço de Portugal",
+    "consulta": "title:(diccionario AND historico AND documental AND architectos AND engenheiros) AND creator:(viterbo)",
+    "djvu_txt": "diccionariohisto03vite_djvu.txt",
+    "pdf": "diccionariohisto03vite.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": "Viterbo, Sousa, 1845-1910",
+    "date": "1899-01-01T00:00:00Z",
+    "identifier": "diccionariohisto01vite",
+    "language": "spa",
+    "title": "Diccionario historico e documental dos architectos, engenheiros e constructores portuguezes ou a serviço de Portugal",
+    "consulta": "title:(diccionario AND historico AND documental AND architectos AND engenheiros) AND creator:(viterbo)",
+    "djvu_txt": "diccionariohisto01vite_djvu.txt",
+    "pdf": "diccionariohisto01vite.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": "Viterbo, Sousa, 1845-1910",
+    "date": "1899-01-01T00:00:00Z",
+    "identifier": "diccionariohisto02vite",
+    "language": "spa",
+    "title": "Diccionario historico e documental dos architectos, engenheiros e constructores portuguezes ou a serviço de Portugal",
+    "consulta": "title:(diccionario AND historico AND documental AND architectos AND engenheiros) AND creator:(viterbo)",
+    "djvu_txt": "diccionariohisto02vite_djvu.txt",
+    "pdf": "diccionariohisto02vite.pdf",
+    "texto_guardado": true
+   }
+  ]
+ },
+ "BIB-227": {
+  "obra": {
+   "id": "BIB-227",
+   "titulo": "Banhos de caldas e aguas mineraes",
+   "autor": "Ramalho Ortigão",
+   "ano": "1875",
+   "morte": "1915",
+   "qid": "Q2096754",
+   "livre": true,
+   "uso": "termas: coleção do passaporte"
+  },
+  "archive": []
+ },
+ "BIB-175": {
+  "obra": {
+   "id": "BIB-175",
+   "titulo": "A arquitectura religiosa em Portugal",
+   "autor": "Joaquim de Vasconcelos",
+   "ano": "1914-1915",
+   "morte": "1936",
+   "qid": "Q3492420",
+   "livre": true,
+   "uso": "igrejas"
+  },
+  "archive": []
+ },
+ "BIB-196": {
+  "obra": {
+   "id": "BIB-196",
+   "titulo": "Os castelos da Beira",
+   "autor": "Humberto Beça",
+   "ano": "1922",
+   "morte": "1924",
+   "qid": "Q130365453",
+   "livre": true,
+   "uso": "castelos"
+  },
+  "archive": [
+   {
+    "creator": "Catarina Mateus / Maria Trindade / Universidade de Coimbra",
+    "date": "2021-01-01T00:00:00Z",
+    "identifier": "catarina-mateus-2021-castelos-da-raia-uma-rota-sobre-os-castelos-da-beira-baixa",
+    "language": "por",
+    "title": "Catarina Mateus 2021 Castelos Da Raia Uma Rota Sobre Os Castelos Da Beira Baixa",
+    "consulta": "title:(castelos AND beira)",
+    "djvu_txt": "Catarina Mateus 2021 Castelos da Raia Uma Rota sobre os Castelos da Beira Baixa_djvu.txt",
+    "pdf": "Catarina Mateus 2021 Castelos da Raia Uma Rota sobre os Castelos da Beira Baixa.pdf"
+   }
+  ]
+ },
+ "BIB-199": {
+  "obra": {
+   "id": "BIB-199",
+   "titulo": "Os castelos de Entre Douro e Minho",
+   "autor": "Humberto Beça",
+   "ano": "1923",
+   "morte": "1924",
+   "qid": "Q130365453",
+   "livre": true,
+   "uso": "castelos"
+  },
+  "archive": []
+ },
+ "BIB-202": {
+  "obra": {
+   "id": "BIB-202",
+   "titulo": "Castelos de Portugal",
+   "autor": "Humberto Beça",
+   "ano": "1922-1925",
+   "morte": "1924",
+   "qid": "Q130365453",
+   "livre": true,
+   "uso": "castelos"
+  },
+  "archive": [
+   {
+    "identifier": "CastelosEPalciosDaEuropaEstremaduraDePortugalRTP2",
+    "title": "Castelos E Palácios Da Europa, Estremadura De Portugal, RTP 2",
+    "consulta": "title:(castelos AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "creator": "Forum Multimedia",
+    "date": "1995-01-01T00:00:00Z",
+    "identifier": "Castelos-de-Portugal-portugal-PC",
+    "language": [
+     "por",
+     "eng"
+    ],
+    "title": "Castelos de Portugal (Portugal) PC",
+    "consulta": "title:(castelos AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "date": "2020-01-01T00:00:00Z",
+    "identifier": "castelos-aldeias-historicas-portugal",
+    "language": "por",
+    "title": "Castelos Das Aldeias Históricas De Portugal",
+    "consulta": "title:(castelos AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   }
+  ]
+ },
+ "BIB-218": {
+  "obra": {
+   "id": "BIB-218",
+   "titulo": "Roteiro dos monumentos militares portugueses",
+   "autor": "João de Almeida",
+   "ano": "1945-1947",
+   "morte": "1953",
+   "qid": "Q10312420",
+   "livre": true,
+   "uso": "castelos, fortes, atalaias"
+  },
+  "archive": []
+ },
+ "BIB-382": {
+  "obra": {
+   "id": "BIB-382",
+   "titulo": "Espigueiros",
+   "autor": "Armando de Matos",
+   "ano": "1944",
+   "morte": "1953",
+   "qid": "Q9629434",
+   "livre": true,
+   "uso": "espigueiros (arquitetura popular)"
+  },
+  "archive": []
+ },
+ "BIB-509": {
+  "obra": {
+   "id": "BIB-509",
+   "titulo": "Arquitectura pre-romanica em Portugal",
+   "autor": "José Pessanha",
+   "ano": "1927",
+   "morte": "1939",
+   "qid": "Q104116549",
+   "livre": true,
+   "uso": "Idade Média"
+  },
+  "archive": []
+ },
+ "BIB-491": {
+  "obra": {
+   "id": "BIB-491",
+   "titulo": "Miliarios do Conventus Bracaraugustanus",
+   "autor": "Martins Capela",
+   "ano": "1895",
+   "morte": "1925",
+   "qid": "Q94543361",
+   "livre": true,
+   "uso": "vias romanas e miliários (só a edição de 1895)"
+  },
+  "archive": []
+ },
+ "BIB-570": {
+  "obra": {
+   "id": "BIB-570",
+   "titulo": "Construcção de casas economicas e salubres para habitação das classes pobres",
+   "autor": "Augusto Fuschini",
+   "ano": "1884",
+   "morte": "1911",
+   "qid": "Q16495214",
+   "livre": true,
+   "uso": "séc. XIX: bairros operários"
+  },
+  "archive": []
+ },
+ "BIB-459": {
+  "obra": {
+   "id": "BIB-459",
+   "titulo": "Ensaio de inventario dos castros portugueses",
+   "autor": "Tavares Proença",
+   "ano": "1898-1908",
+   "morte": "1916",
+   "qid": "",
+   "livre": true,
+   "uso": "castros (morte de Francisco Tavares de Proença Júnior a confirmar na Wikidata)"
+  },
+  "archive": []
+ },
+ "BIB-209": {
+  "obra": {
+   "id": "BIB-209",
+   "titulo": "Castles of Portugal",
+   "autor": "Almeida d'Eça",
+   "ano": "1925",
+   "morte": "1929?",
+   "qid": "",
+   "livre": "provavel",
+   "uso": "castelos (confirmar o autor)"
+  },
+  "archive": []
+ },
+ "BIB-325": {
+  "obra": {
+   "id": "BIB-325",
+   "titulo": "Azulejos",
+   "autor": "Vergílio Correia",
+   "ano": "1956",
+   "morte": "1944",
+   "qid": "",
+   "livre": "provavel",
+   "uso": "azulejo (edição póstuma; confirmar)"
+  },
+  "archive": [
+   {
+    "creator": "Correia, Vergílio, 1888-1944",
+    "date": "1922-01-01T00:00:00Z",
+    "identifier": "azulejosdatados100corr",
+    "language": "por",
+    "title": "Azulejos datados : (1.a série)",
+    "consulta": "title:(azulejos) AND creator:(correia)",
+    "djvu_txt": "azulejosdatados100corr_djvu.txt",
+    "pdf": "azulejosdatados100corr.pdf",
+    "texto_guardado": true
+   }
+  ]
+ },
+ "BIB-024": {
+  "obra": {
+   "id": "BIB-024",
+   "titulo": "Historia da arte em Portugal",
+   "autor": "Aarão de Lacerda",
+   "ano": "1942-1956",
+   "morte": "1947",
+   "qid": "Q8183671",
+   "livre": "provavel",
+   "uso": "só o volume 1, os outros têm coautores vivos depois de 1955"
+  },
+  "archive": [
+   {
+    "creator": "45 Graus",
+    "date": "2024-06-20T00:00:00Z",
+    "identifier": "jagih1tnrm3uotjpmuoruzlcla4ov04m3he5yla5",
+    "title": "#166 António Filipe Pimentel - História da Arte, o papel dos museus e a cultura em Portugal",
+    "consulta": "title:(historia AND arte AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   }
+  ]
+ },
+ "BIB-013": {
+  "obra": {
+   "id": "BIB-013",
+   "titulo": "Portugal diccionario historico chorographico biographico",
+   "autor": "Esteves Pereira",
+   "ano": "1904-1915",
+   "morte": "?",
+   "qid": "",
+   "livre": "provavel",
+   "uso": "dicionário de terras (Esteves Pereira e Guilherme Rodrigues; confirmar mortes)"
+  },
+  "archive": [
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona03pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)",
+    "djvu_txt": "portugaldicciona03pere_djvu.txt",
+    "pdf": "portugaldicciona03pere.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Esteves Pereira, João Manuel, 1872-",
+     "Rodrigues, Guilherme, joint author"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldiccion00peregoog",
+    "language": "por",
+    "title": "Portugal; diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)",
+    "djvu_txt": "portugaldiccion00peregoog_djvu.txt",
+    "pdf": "portugaldiccion00peregoog.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona07pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)",
+    "djvu_txt": "portugaldicciona07pere_djvu.txt",
+    "pdf": "portugaldicciona07pere.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona01pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)",
+    "djvu_txt": "portugaldicciona01pere_djvu.txt",
+    "pdf": "portugaldicciona01pere.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona02pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)",
+    "djvu_txt": "portugaldicciona02pere_djvu.txt",
+    "pdf": "portugaldicciona02pere.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona05pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)",
+    "djvu_txt": "portugaldicciona05pere_djvu.txt",
+    "pdf": "portugaldicciona05pere.pdf",
+    "texto_guardado": true
+   },
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona04pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)"
+   },
+   {
+    "creator": "Esteves Pereira e Guilherme Rodrigues",
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugal_202604",
+    "language": "por",
+    "title": "O Portugal: Diccionario Historico, Chorographico, Heraldico, Biographico, Bibliographico, Numismatico e Artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)"
+   },
+   {
+    "creator": [
+     "Esteves Pereira, João Manuel, 1872-",
+     "Rodrigues, Guilherme, joint author"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldiccion00rodrgoog",
+    "language": "por",
+    "title": "Portugal; diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)"
+   },
+   {
+    "creator": [
+     "Pereira, Esteves, 1872-1944",
+     "Rodrigues, Guilherme"
+    ],
+    "date": "1904-01-01T00:00:00Z",
+    "identifier": "portugaldicciona06pere",
+    "language": "por",
+    "title": "Portugal : diccionario historico, chorographico, heraldico, biographico, bibliographico, numismatico e artistico",
+    "consulta": "title:(portugal AND diccionario AND historico AND chorographico AND biographico) AND creator:(pereira)"
+   }
+  ]
+ },
+ "BIB-080": {
+  "obra": {
+   "id": "BIB-080",
+   "titulo": "Descripção da costa de Portugal",
+   "autor": "Nunes de Carvalho",
+   "ano": "1897",
+   "morte": "?",
+   "qid": "",
+   "livre": "provavel",
+   "uso": "faróis e costa"
+  },
+  "archive": []
+ },
+ "BIB-200": {
+  "obra": {
+   "id": "BIB-200",
+   "titulo": "Castelos de Portugal",
+   "autor": "Larcher",
+   "ano": "1933-1935",
+   "morte": "?",
+   "qid": "",
+   "livre": "provavel",
+   "uso": "castelos (confirmar morte de Jorge das Neves Larcher)"
+  },
+  "archive": [
+   {
+    "identifier": "CastelosEPalciosDaEuropaEstremaduraDePortugalRTP2",
+    "title": "Castelos E Palácios Da Europa, Estremadura De Portugal, RTP 2",
+    "consulta": "title:(castelos AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "creator": "Forum Multimedia",
+    "date": "1995-01-01T00:00:00Z",
+    "identifier": "Castelos-de-Portugal-portugal-PC",
+    "language": [
+     "por",
+     "eng"
+    ],
+    "title": "Castelos de Portugal (Portugal) PC",
+    "consulta": "title:(castelos AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "date": "2020-01-01T00:00:00Z",
+    "identifier": "castelos-aldeias-historicas-portugal",
+    "language": "por",
+    "title": "Castelos Das Aldeias Históricas De Portugal",
+    "consulta": "title:(castelos AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   }
+  ]
+ },
+ "BIB-192": {
+  "obra": {
+   "id": "BIB-192",
+   "titulo": "Alguns castelos do Norte de Portugal",
+   "autor": "Gouveia Portuense",
+   "ano": "1940",
+   "morte": "?",
+   "qid": "",
+   "livre": "a confirmar",
+   "uso": "castelos"
+  },
+  "archive": []
+ },
+ "BIB-255": {
+  "obra": {
+   "id": "BIB-255",
+   "titulo": "Os pelourinhos estudo historico",
+   "autor": "Félix da Costa",
+   "ano": "1926",
+   "morte": "?",
+   "qid": "",
+   "livre": "a confirmar",
+   "uso": "pelourinhos"
+  },
+  "archive": []
+ },
+ "BIB-550": {
+  "obra": {
+   "id": "BIB-550",
+   "titulo": "Inventario de Lisboa",
+   "autor": "Norberto de Araújo",
+   "ano": "1944-1956",
+   "morte": "1952",
+   "qid": "Q10337344",
+   "livre": "a confirmar",
+   "uso": "Lisboa (coautor Durval Pires de Lima sem data de morte)"
+  },
+  "archive": [
+   {
+    "creator": "Portugal, Biblioteca Nacional Moniz, José António, 1849-1917, compil.",
+    "date": "1896-01-01T00:00:00Z",
+    "identifier": "b-1272-a_0000_capa-capa_t24-C-R0150",
+    "language": "por",
+    "title": "Inventário - Secção XIII - Manuscriptos. - Lisboa : [Biblioteca Nacional de Lisboa], 1896. - [376] p.; 32 cmb-1272-a_0000_capa-capa_t24-C-R0150",
+    "consulta": "title:(inventario AND lisboa)",
+    "djvu_txt": "b-1272-a_0000_capa-capa_t24-C-R0150_djvu.txt",
+    "pdf": "b-1272-a_0000_capa-capa_t24-C-R0150.pdf"
+   },
+   {
+    "creator": "Biblioteca Nacional de Lisboa",
+    "date": "1891-01-01T00:00:00Z",
+    "identifier": "b-672-a_0000_capa-143_t08-g-r0072_202610",
+    "language": "por",
+    "title": "Inventário : secção XIII : manuscriptos : collecção pombalina / Biblioteca Nacional de Lisboa",
+    "consulta": "title:(inventario AND lisboa)",
+    "djvu_txt": "b-672-a_0000_capa-143_t08-G-R0072_djvu.txt",
+    "pdf": "b-672-a_0000_capa-143_t08-G-R0072.pdf"
+   },
+   {
+    "creator": "AUTOR(ES): Portugal. Biblioteca Nacional; Moniz, José António, 1849-1917, co-autor PUBLICAÇÃO: Lisboa : [Biblioteca Nacional], 1889",
+    "date": "1891-01-01T00:00:00Z",
+    "identifier": "b-686-a_0000",
+    "language": "por",
+    "title": "Inventário : secção XIII : manuscriptos : collecção pombalina / Biblioteca Nacional de Lisboa",
+    "consulta": "title:(inventario AND lisboa)",
+    "djvu_txt": "b-686-a_0000_djvu.txt",
+    "pdf": "b-686-a_0000.pdf"
+   },
+   {
+    "creator": "Portugal. Biblioteca Nacional; Moniz, José António, 1849-1917, co-autor",
+    "date": "1891-01-01T00:00:00Z",
+    "identifier": "ds-xix-282_0000_capa-capa_t24-c-r0150_202608",
+    "language": "por",
+    "title": "Inventário : secção XIII : manuscriptos : collecção pombalina / Biblioteca Nacional de Lisboa",
+    "consulta": "title:(inventario AND lisboa)",
+    "djvu_txt": "ds-xix-282_0000_capa-capa_t24-C-R0150_djvu.txt",
+    "pdf": "ds-xix-282_0000_capa-capa_t24-C-R0150.pdf"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc07almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)",
+    "djvu_txt": "inventariodosdoc07almeuoft_djvu.txt",
+    "pdf": "inventariodosdoc07almeuoft.pdf"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc02almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)",
+    "djvu_txt": "inventariodosdoc02almeuoft_djvu.txt",
+    "pdf": "inventariodosdoc02almeuoft.pdf"
+   },
+   {
+    "creator": [
+     "Lisbon. Biblioteca Nacional. Secção ultramarina",
+     "Almeida, Eduardo de Castro e"
+    ],
+    "date": "1914-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc03lisbuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil, existentes no Archivo de Marinha e Ultramar de Lisboa. Organisado para a Bibliotheca Nacional do Rio de Janeiro por Eduardo de Castro e Almeida",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc03almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc05almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc04almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Lisbon. Biblioteca Nacional. Secção ultramarina",
+     "Almeida, Eduardo de Castro e"
+    ],
+    "date": "1914-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc02lisbuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil, existentes no Archivo de Marinha e Ultramar de Lisboa. Organisado para a Bibliotheca Nacional do Rio de Janeiro por Eduardo de Castro e Almeida",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc06almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc01almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)"
+   },
+   {
+    "creator": [
+     "Almeida, Eduardo de Castro e",
+     "Biblioteca Nacional de Lisboa. Archivo de Marina",
+     "Biblioteca Nacional (Brazil)"
+    ],
+    "date": "1913-01-01T00:00:00Z",
+    "identifier": "inventariodosdoc08almeuoft",
+    "language": "por",
+    "title": "Inventario dos documentos relativos ao Brasil existentes no Archivo de Marinha e Ultramar de Lisboa",
+    "consulta": "title:(inventario AND lisboa)"
+   }
+  ]
+ },
+ "BIB-248": {
+  "obra": {
+   "id": "BIB-248",
+   "titulo": "Pelourinhos",
+   "autor": "Catarino Cardoso",
+   "ano": "1935-1936",
+   "morte": "1969",
+   "qid": "Q110137341",
+   "livre": false,
+   "uso": "protegido até 2039: só como pista, não se lê"
+  },
+  "archive": [
+   {
+    "creator": "Eurico Malafaia",
+    "date": "2005-01-01T00:00:00Z",
+    "identifier": "pelourinhos-portugueses-2005",
+    "language": "por",
+    "title": "Pelourinhos Portugueses 2005",
+    "consulta": "title:(pelourinhos)",
+    "djvu_txt": "Pelourinhos Portugueses 2005_djvu.txt",
+    "pdf": "Pelourinhos Portugueses 2005.pdf"
+   },
+   {
+    "creator": "Dias, Jaime Lopes, 1890-1977.",
+    "date": "1935-01-01T00:00:00Z",
+    "identifier": "pelourinhos-e-forcas-do-distrito-de-castelo-branco",
+    "language": "por",
+    "title": "Pelourinhos E Fôrcas De Castelo Branco",
+    "consulta": "title:(pelourinhos)",
+    "djvu_txt": "Pelourinhos_e_fôrcas_do_distrito_de_Cas_djvu.txt",
+    "pdf": "Pelourinhos_e_fôrcas_do_distrito_de_Cas.pdf"
+   },
+   {
+    "creator": "nn",
+    "identifier": "pelourinhos-portugueses-2005-0616",
+    "language": "lat",
+    "title": "Pelourinhos Portugueses Nomes Antigos das Localidades Portuguesas",
+    "consulta": "title:(pelourinhos)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "date": "2005-01-01T00:00:00Z",
+    "identifier": "pelourinhos-portugueses-2005-0375",
+    "language": "por",
+    "title": "Pelourinhos Portugueses Ribeira da Pena, Portugal, Portela de Santa Eulália, Sta Olália",
+    "consulta": "title:(pelourinhos)",
+    "djvu_txt": "",
+    "pdf": ""
+   }
+  ]
+ },
+ "BIB-254": {
+  "obra": {
+   "id": "BIB-254",
+   "titulo": "Os pelourinhos elementos para o seu catalogo geral",
+   "autor": "Luís Chaves",
+   "ano": "1938",
+   "morte": "1975",
+   "qid": "Q110137042",
+   "livre": false,
+   "uso": "protegido até 2045"
+  },
+  "archive": []
+ },
+ "GUIA": {
+  "obra": {
+   "id": "GUIA",
+   "titulo": "Guia de Portugal",
+   "autor": "Proença",
+   "ano": "1924-1927",
+   "morte": "1941",
+   "qid": "Q530097",
+   "livre": "a confirmar",
+   "uso": "vários autores; ver obras-antigas.md"
+  },
+  "archive": [
+   {
+    "identifier": "miraheze-wiki-cineastaswiki-20260302",
+    "language": "pt",
+    "title": "Guia dos Cineastas e Actores de Portugal (cineastaswiki) - https://guia.cineastas.pt - Miraheze",
+    "consulta": "title:(guia AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "identifier": "miraheze-wiki-cineastaswiki-20250604",
+    "language": "pt",
+    "title": "Guia dos Cineastas e Actores de Portugal (cineastaswiki) - https://guia.cineastas.pt - Miraheze",
+    "consulta": "title:(guia AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "identifier": "CASGA_380311_003",
+    "language": "spa",
+    "title": "Guía oficial de los ferro-carriles de España, Francia y Portugal y de todos los servicios marítimos :única publicación mensual aprobada por todas las compañías de ferro-carriles.",
+    "consulta": "title:(guia AND portugal)",
+    "djvu_txt": "CASGA_380311_003_djvu.txt",
+    "pdf": "CASGA_380311_003.pdf"
+   },
+   {
+    "identifier": "CASGA_380311_005",
+    "language": "spa",
+    "title": "Guía oficial de los ferro-carriles de España, Francia y Portugal y de todos los servicios marítimos :única publicación mensual aprobada por todas las compañías de ferro-carriles.",
+    "consulta": "title:(guia AND portugal)",
+    "djvu_txt": "CASGA_380311_005_djvu.txt",
+    "pdf": "CASGA_380311_005.pdf"
+   },
+   {
+    "identifier": "miraheze-wiki-cineastaswiki-20260502",
+    "language": "pt",
+    "title": "Guia dos Cineastas e Actores de Portugal (cineastaswiki) - https://guia.cineastas.pt - Miraheze",
+    "consulta": "title:(guia AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "creator": "l Portugal, Illustração Trasmontana",
+    "date": "1890-01-01T00:00:00Z",
+    "identifier": "gri_33125006187088_0018",
+    "language": "lat",
+    "title": "Bairro da Guia Villa Real Portugal, Illustração Trasmontana",
+    "consulta": "title:(guia AND portugal)",
+    "djvu_txt": "",
+    "pdf": ""
+   },
+   {
+    "identifier": "guia-guatemala-tap-air-portugal-annyij_20260818",
+    "title": "guia-guatemala-tap-air-portugal-annyij",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "date": "1866-01-01T00:00:00Z",
+    "identifier": "CASGA_380308_006",
+    "language": "spa",
+    "title": "Guía Oficial de los Caminos de Hierro de España, Portugal: Indicador del Viajero y del Comerciante.",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "identifier": "miraheze-wiki-cineastaswiki-20260104",
+    "language": "pt",
+    "title": "Guia dos Cineastas e Actores de Portugal (cineastaswiki) - https://guia.cineastas.pt - Miraheze",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "identifier": "miraheze-wiki-cineastaswiki-20250803",
+    "language": "pt",
+    "title": "Guia dos Cineastas e Actores de Portugal (cineastaswiki) - https://guia.cineastas.pt - Miraheze",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "identifier": "CASGA_380310_006",
+    "language": "spa",
+    "title": "Guía oficial de los ferro-carriles de España, Francia y Portugal y de todos los servicios marítimos :única publicación mensual aprobada por todas las compañías de ferro-carriles.",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "identifier": "CASGA_380311_004",
+    "language": "spa",
+    "title": "Guía oficial de los ferro-carriles de España, Francia y Portugal y de todos los servicios marítimos :única publicación mensual aprobada por todas las compañías de ferro-carriles.",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "creator": "Santanna Dionisio",
+    "date": "1924-01-01T00:00:00Z",
+    "identifier": "bwb_T3-BNN-629",
+    "title": "Guia de Portugal I Generalidades Lisboa e Arredores",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "identifier": "guia-completo-air-france-portugal",
+    "title": "Guia Completo Air France Portugal",
+    "consulta": "title:(guia AND portugal)"
+   },
+   {
+    "identifier": "miraheze-wiki-cineastaswiki-20261003",
+    "language": "pt",
+    "title": "Guia dos Cineastas e Actores de Portugal (cineastaswiki) - https://guia.cineastas.pt - Miraheze",
+    "consulta": "title:(guia AND portugal)"
+   }
+  ]
+ }
+}
