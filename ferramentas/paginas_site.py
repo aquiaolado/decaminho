@@ -298,6 +298,8 @@ def main():
     try: GEN = ler('genericas.js', None)  # notas genéricas, «para que servia» (15 nov 2026)
     except (OSError, ValueError): GEN = None
     from genericas_site import detetar
+    try: SABER = ler('saber.js', None)  # «Para saber mais» (16 nov 2026, ferramentas/bibliografia_site.py)
+    except (OSError, ValueError): SABER = {'b': [], 't': {}}
     M = []
     for r in R:
         r = list(r) + [''] * (20 - len(r))
@@ -392,6 +394,10 @@ def main():
                 corpo.append(f'<li>{ln}{" <span class=" + chr(34) + "note" + chr(34) + ">· " + e(m["freg"]) + "</span>" if m["freg"] else ""}</li>')
             if len(g) > 150: corpo.append(f'<li class="note">e mais {len(g) - 150}, no mapa.</li>')
             corpo.append('</ul>')
+        sab = [SABER['b'][i] for i in SABER['t'].get(conc, [])]
+        if sab:
+            corpo.append('<h3>Para saber mais</h3><p class="note">Obras de inventário desta terra (título, autor e ano). Procura-as na biblioteca municipal.</p><ul>' +
+                         ''.join(f'<li><i>{e(b[0])}</i>{", " + e(b[1]) if b[1] else ""}{" (" + str(b[2]) + ")" if b[2] else ""}</li>' for b in sab) + '</ul>')
         ld = {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': conc, 'url': SITE + u,
               'containedInPlace': {'@type': 'Country', 'name': 'Portugal'}}
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)

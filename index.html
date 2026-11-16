@@ -593,7 +593,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=2df7960bba',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2',produtos:'produtos.js?v=f7ec278ca3'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=2df7960bba',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1157,7 +1157,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
   return (m._pal||[]).length?`<div class="jav">Toca nas palavras sublinhadas para saber o que são: ficam guardadas nas <a href="palavras/">tuas palavras</a>.</div>`:''; }
 // os textos da ficha com as palavras sublinhadas, a linha «palavras que já conheces», os esquemas e «A minha visita»
 function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
-  return h+prodCard(m)+(prepPal()?jaViste(m)+esqCard(m)+mvCard(m):''); }
+  return h+prodCard(m)+chaoCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
   const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,2); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
@@ -1515,7 +1515,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 
 // camadas que chegam depois (ver DEPOIS, no início)
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
@@ -2244,6 +2244,51 @@ function prodItem(p){
     ((fs||[]).length?`<div class="gs"><b>Feiras:</b> ${fs.map(f=>esc(f[0])+(f[1]?' ('+esc(f[1])+')':'')).join('; ')}</div>`:'')+
     (url?`<div class="lf"><a target="_blank" rel="noopener" href="${esc(url)}">${esc(selo.split(' · ')[0])} no registo europeu</a></div>`:'')+'</div>';
 }
+// «Para saber mais» (saber.js, 16 nov 2026; ferramentas/bibliografia_site.py a partir de comum/bibliografia.json): obras de
+// inventário sobre a terra da ficha, só título, autor e ano, para procurar na biblioteca municipal.
+// «O chão que pisas» (chao.js, 16 nov 2026; ferramentas/chao_site.py a partir da Carta Litológica do Atlas do Ambiente, APA,
+// 1:1 000 000, e de comum/chao_que_pisas.json): a rocha da zona e o que ela explica. A procura é feita no aparelho.
+let CHR=null;
+function chaoDe(lat,lon){
+  if(typeof CHAO==='undefined') return null;
+  if((lat>36.8&&lat<39.9&&lon>-31.5&&lon<-24.7)||(lat>32.3&&lat<33.2&&lon>-17.4&&lon<-16.1)) return 'ilha';
+  const [la0,lo0,p,nl,nc]=CHAO.o, i=Math.floor((lat-la0)/p), j=Math.floor((lon-lo0)/p);
+  if(i<0||i>=nl||j<0||j>=nc) return null;
+  if(!CHR) CHR=new Array(nl);
+  if(!CHR[i]){ const r=[]; for(const t of CHAO.r[i].match(/[a-z_]\d*/g)) r.push(...Array(+(t.slice(1)||1)).fill(t[0])); CHR[i]=r; }
+  const c=CHR[i][j]; return c&&c!=='_'?CHAO.k[c.charCodeAt(0)-97]:null;
+}
+function chaoCard(m){
+  const g=chaoDe(m.lat,m.lon); if(!g) return ''; const n=CHAO.g[g];
+  return `<details class="lenda gen"><summary class="lk">O chão que pisas · ${esc(n[0].toLowerCase())}</summary><div class="gi"><div>${esc(n[1])}</div></div>`+
+    `<div class="gs"><b>Repara:</b> ${esc(n[2])}</div>`+(g==='ilha'?'':`<div class="lf">Rocha dominante da zona, na ${esc(CHAO.f)}.</div>`)+`</details>`;
+}
+function chaoNoCaminho(line){
+  if(typeof CHAO==='undefined'||line.length<2) return null;
+  const seg=[]; let cum=0, prox=0;
+  for(let i=0;i<line.length;i++){ if(i) cum+=dist(line[i-1].lat,line[i-1].lon,line[i].lat,line[i].lon); if(cum<prox&&i<line.length-1) continue; prox=cum+2;
+    const g=chaoDe(line[i].lat,line[i].lon); if(!g) continue;
+    if(seg.length&&seg[seg.length-1].g===g) seg[seg.length-1].b=cum; else seg.push({g,a:cum,b:cum}); }
+  const L=seg.filter(o=>o.b-o.a>=6), out=[];  // trechos com 6 km ou mais, juntando os iguais seguidos
+  for(const o of L){ if(out.length&&out[out.length-1].g===o.g) out[out.length-1].b=o.b; else out.push({...o}); }
+  return out.length>1?out:null;
+}
+function chaoIdaHtml(L,real){
+  if(!L) return '';
+  return '<h2>O chão que pisas</h2><p class="note">A rocha muda pelo caminho, e com ela as casas, os muros e a paisagem.</p><ul class="nat">'+
+    L.slice(0,10).map(o=>`<li>🪨 <b>${esc(CHAO.g[o.g][0])}</b>${real?`<small> · do km ${Math.round(o.a)} ao ${Math.round(o.b)}</small>`:''}<br><small>${esc(CHAO.g[o.g][2])}</small></li>`).join('')+'</ul>';
+}
+let SBT=null;
+const slugT=c=>norm(c).replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,80);
+function saberCard(m){
+  if(typeof SABER==='undefined'||!m.conc) return '';
+  if(!SBT){ SBT=new Map(); for(const [c,l] of Object.entries(SABER.t)) SBT.set(norm(c),l); }
+  const l=(SBT.get(norm(m.conc))||[]).map(i=>SABER.b[i]); if(!l.length) return '';
+  const it=b=>`<div class="gi"><div><i>${esc(b[0])}</i>${b[1]?', '+esc(b[1]):''}${b[2]?' ('+b[2]+')':''}</div></div>`;
+  return `<details class="lenda gen"><summary class="lk">Para saber mais sobre ${esc(m.conc)} (${l.length})</summary>${l.slice(0,4).map(it).join('')}`+
+    (l.length>4?`<div class="lf">e mais ${l.length-4} na <a href="terras/${slugT(m.conc)}/">página da terra</a>.</div>`:'')+
+    `<div class="lf">Obras de inventário desta terra. Procura-as na biblioteca municipal.</div></details>`;
+}
 function prodCard(m){
   const l=produtosDe(m); if(!l.length) return '';
   // primeiro um de cada categoria (até 3), dando a vez aos da terra antes dos da região inteira; o resto fica em «mais»
@@ -2315,7 +2360,7 @@ function renderIda(){
     <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
-      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
+      <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+chaoIdaHtml(typeof CHAO!=='undefined'&&I.ch===undefined?(I.ch=chaoNoCaminho(R.line)):I.ch,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
