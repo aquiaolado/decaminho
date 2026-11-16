@@ -593,7 +593,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=b2ee561bcc',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2',produtos:'produtos.js?v=314dbcef31'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=3c7b3691c8',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2',produtos:'produtos.js?v=314dbcef31'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1068,7 +1068,7 @@ const WPC=new Map();
 // «Porquê parar» (porque.js, 14 nov 2026): duas ou três frases nossas, escritas para ouvir; sem elas, a Wikipédia
 function porqueDe(m){ return (typeof PORQUE!=='undefined'&&m.qid&&PORQUE.q[m.qid])||''; }
 // Artigo do local (artigos.js, 15 nov 2026): 150–250 palavras nossas, fechado em «Ler o artigo»
-function artigoCard(m){ const a=(typeof ARTIGOS!=='undefined'&&m.qid&&ARTIGOS[m.qid]); if(!a) return ''; return `<details class="lenda art"><summary class="lk">Ler o artigo</summary>${a[0].split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}${a[1]&&a[1].length?`<p class="fon">Fontes: ${esc(a[1].join(' · '))}</p>`:''}</details>`; }
+function artigoCard(m){ const a=(typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])); if(!a) return ''; return `<details class="lenda art"><summary class="lk">Ler o artigo</summary>${a[0].split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}${a[1]&&a[1].length?`<p class="fon">Fontes: ${esc(a[1].join(' · '))}</p>`:''}</details>`; }
 function porqueCard(m){ const t=porqueDe(m); return t?`<div class="lenda pq"><div class="lk">Porquê parar</div><div>${esc(t)}</div></div>`:''; }
 // Notas genéricas (genericas.js, 15 nov 2026): «para que servia», estilo e época, santos, nome da terra, paisagem e ofícios,
 // momentos da história, à mesa e glossário, que acendem sozinhas em todos os locais de um tipo. A deteção é igual à de
@@ -1159,7 +1159,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
 function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
   return h+prodCard(m)+(prepPal()?jaViste(m)+esqCard(m)+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
-function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&ARTIGOS[m.qid]||[''])[0]),ja); m._pal=[...ja]; }
+function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
   const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,2); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
   return nov.map(id=>{ const p=PID.get(id); return 'Palavra nova: '+p[1]+'. '+p[2]; }).join(' '); }
 // folha que abre ao tocar numa palavra
