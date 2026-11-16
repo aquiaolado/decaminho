@@ -274,9 +274,13 @@ def series_paginas(M, PORQUE):
     corpo.append('</ul><h3>Passaporte de coleções</h3><ul>')
     # passaporte de coleções (16 nov 2026): página feita à mão em passaporte/, dados em colecoes.js (ferramentas/colecoes_site.py)
     corpo.append('<li><a href="../passaporte/">Faróis, praias, castelos, antas e mais</a> <span class="note">· 18 coleções com percurso, carimbos e certificado</span></li>')
+    corpo.append('</ul><h3>Palavras do caminho</h3><ul>')
+    # palavras do caminho (16 nov 2026): página feita à mão em palavras/, dados em palavras.js (ferramentas/palavras_site.py)
+    corpo.append('<li><a href="../palavras/">Palavras, esquemas «Ler um monumento» e cartas dos santos</a> <span class="note">· retábulo, ameia, mamoa… e o jogo «Quem é este santo?»</span></li>')
     corpo.append('</ul>')
     urls.append('caminho-da-liberdade/')
     urls.append('passaporte/')
+    urls.append('palavras/')
     (raiz / 'series' / 'index.html').write_text(pagina('../', 'Séries de monumentos', 'Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, marcos miliários, pontes antigas, moinhos: séries para seguir pelo país.', '\n'.join(corpo), 'series/'), encoding='utf-8')
     print(f'Séries: {len(lista)} páginas e a das vilas.')
     return urls
