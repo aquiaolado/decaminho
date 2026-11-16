@@ -1,0 +1,354 @@
+volume	numero	pagina_pdf	pagina_livro	nome	nome_no_indice	categoria	regiao	regiao_fonte	area_geografica	epoca	selo	conferencia
+1	1	16	25	Azeite de Moura	Azeite de Moura t)0P	Azeites	Alentejo	ficha			DOP	indice+ficha
+1	2	20	29	Azeite de Tras-os•Montes	Azeite de Tras-os•Montes I)OP	Azeites	Norte	indice_regiao			DOP	indice+ficha
+1	3	24	33	Azeites da Beira Interior	Azeites da Beira Interjor 001'	Azeites	Centro	ficha			DOP	indice+ficha
+1	4	28	37	Azeites do Norte Alentejano	Azeites do Norte Alentejano	Azeites	Alentejo	ficha	concelhos de Alter do Chio		DOP	indice+ficha
+1	5	32	41	Azeite6 do Ribatejo	Azeites do Ribatejo 1)01'	Azeites	Lisboa e Vale do Tejo	ficha			DOP	indice+ficha
+1	6	37	46	Azeitona Britada	Azeitona britada	Azeitonas	Algarve	ficha				indice+ficha
+1	7	39	48	Azeitona de Comerva	Azeitona de conserva	Azeitonas	Alentejo	ficha				indice+ficha
+1	8	41	50	Azeitona de Comerva Negrinha	Azeitona de conserva Negrinha de Freno	Azeitonas	Norte	ficha	concelhos de Vila Nova dc Foz Coa			indice+ficha
+1	9	45	54	Azeitona de Elvas e Carnpo Major	Azeitona de Elvas e Carnpo Major	Azeitonas	Alentejo	ficha	concelhos de Elvas Campo Maior Azeitonaa Azeitona de Sal Algarve PARTICULARIDADE Azeitona enegrecida e enrugada pela ura e conservaçao pelo sai			indice+ficha
+1	10	47	56	Azeitona de Sal	Azeitona de sal	Azeitonas	Algarve	ficha				indice+ficha
+1	11	50	59	Aguardente de Cana	Aguardente de cana	Bebidas Alcoólicas	Madeira	ficha				indice+ficha
+1	12	52	61	Aguardente de Medronho	Aguardente de medronho	Bebidas Alcoólicas	Algarve	ficha				indice+ficha
+1	13	54	63	Fedriaco	Fedrtsco	Bebidas Alcoólicas	Alentejo	ficha				indice+ficha
+1	14	56	65	Ginja de Alcobaça	Ginja de Alcobaça	Bebidas Alcoólicas	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	15	58	67	Ginja de Óbidos	Ginja de Obidos	Bebidas Alcoólicas	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	16	60	69	Granito Montemoreme	Granito Montemorense	Bebidas Alcoólicas	Alentejo	ficha				indice+ficha
+1	17	62	71	Licor de Amora	Licor de amora	Bebidas Alcoólicas	Açores	ficha				indice+ficha
+1	18	64	73	Licor de Leite	Licor de leite	Bebidas Alcoólicas	Açores	ficha				indice+ficha
+1	19	66	75	Licor de Poejo	Licor de poeJ0	Bebidas Alcoólicas	Alentejo	ficha				indice+ficha
+1	20	69	78	Amendoados	Amendoados	Biscoitos E Bolos Secos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	21	71	80	Arrep;ados do Convento de Almoster	Arrep;ados do Convento de Almoster	Biscoitos E Bolos Secos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	22	73	82	Biscoitos da Guarda	Biscoitos da Guarda	Biscoitos E Bolos Secos	Centro	ficha				indice+ficha
+1	23	75	84	BISCOItos dc Escalhao	BISCOItos dc Escalhao	Biscoitos E Bolos Secos	Centro	ficha				indice+ficha
+1	24	77	86	Biscoitos do Louriçal	Biscoitos do Louriçal	Biscoitos E Bolos Secos						indice+ficha
+1	25	79	88	Broas dos Santos	Broas dos Santos	Biscoitos E Bolos Secos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	26	79	88	Cascorels da Guarda	Cascorels da Guarda	Biscoitos E Bolos Secos	Algarve	indice_regiao				so_indice
+1	27	83	92	Cavacas das Caldas	Cavacas das Caldas	Biscoitos E Bolos Secos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	28	85	94	Cavacas do Freixinho	Cavacas do Freixtnho	Biscoitos E Bolos Secos	Norte	ficha				indice+ficha
+1	29	87	96	Cavacao de Resende	Cavacas de Resende	Biscoitos E Bolos Secos	Norte	ficha				indice+ficha
+1	30	89	98	Esquecidos da Guarda	Esquecidos da Guarda	Biscoitos E Bolos Secos	Centro	ficha				indice+ficha
+1	31	91	100	Filhós de Forma	Filhós de forma	Biscoitos E Bolos Secos	Alentejo	ficha				indice+ficha
+1	32	93	102	Filhós enrolada	Filhos enrolada	Biscoitos E Bolos Secos	Alentejo	ficha				indice+ficha
+1	33	96	105	Boleima	Boletnta	Bolos Grandes						indice+ficha
+1	34	98	107	Bolo Bom Como Tão Bom	BOIO bom como tôo	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	35	100	109	Bolo de Faca	Bolo de	Bolos Grandes	Algarve	ficha				indice+ficha
+1	36	102	111	Bolo de Masoa de Pão	Boio de massa de pao	Bolos Grandes	Algarve	ficha				indice+ficha
+1	37	104	113	Bolo de Mel-da-Madeira	Bojo de mel-da-Made ra	Bolos Grandes	Madeira	ficha				indice+ficha
+1	38	106	115	Bolo de Tacho de Monchique	Bolo de tacho de Monchique	Bolos Grandes	Algarve	ficha				indice+ficha
+1	39	108	117	BOIO Podre	golo podre	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	40	110	119	enxovalhada de Torrennos	Enxovalhada de 'orresmos	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	41	112	121	Morgado de Amêndoa	Morgado de amendoa	Bolos Grandes	Algarve	ficha				indice+ficha
+1	42	114	123	Morgado de Figo	M'/rga(lo dc ligo	Bolos Grandes	Algarve	ficha				indice+ficha
+1	43	116	125	Pão-de-Ló de Albeizerào	Pii0.deAo de Alfejzerao	Bolos Grandes	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	44	118	127	Pão-de-Ló de Margaride	Pito-de-lo de Margaride	Bolos Grandes	Norte	ficha				indice+ficha
+1	45	120	129	Pão-de-Ló de Ovar	Pao-de.io de Ovar	Bolos Grandes	Centro	ficha	concelhos do distrito de Aveiro, aki Pào-de-Ló de Rio Maior OU TRAS DENOMINAÇÓes PARTICI-IL-ARIDAOE parle rentr,il uma (Temosa			indice+ficha
+1	46	122	131	Pào-de-Ló de Rio Maior	Pào-de•lo de RIO Maior	Bolos Grandes			concelhos de RIO M			indice+ficha
+1	47	124	133	Pão de Rala	Pao de rala	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	48	126	135	Porquinhos de Doce	Porqutnhos de doce	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	49	128	137	Queijo de Figo	QuetJ0 de figo	Bolos Grandes	Algarve	ficha				indice+ficha
+1	50	130	139	Tecula-Meca	Tecula-meca	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	51	132	141	Toucinho-do-Céu	Toucinho-do-Cét1	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	52	134	143	Toucinho-do-Céu de Murça	Toucinho-do•Ceu de Murcn	Bolos Grandes	Norte	ficha				indice+ficha
+1	53	136	145	Touclnho rançoso	Touclnho rançoso	Bolos Grandes	Alentejo	ficha				indice+ficha
+1	54	139	148	A BcJta Oueljacjltñha de Barcelos	A BcJta Oueljacjltñha de Barcelos	Bolos Pequenos	Norte	ficha				indice+ficha
+1	55	141	150	Areias Brancas	Aretas Brancas	Bolos Pequenos	Lisboa	ficha				indice+ficha
+1	56	143	152	Azevia	Azevia	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	57	145	154	Bolos lêvedos	Bolos lêvedos	Bolos Pequenos	Açores	ficha				indice+ficha
+1	58	147	156	Bolota de Chocolate	Bolota dc chocolate	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	59	149	158	Briaas do Liz	Brr„as do	Bolos Pequenos	Centro	ficha				indice+ficha
+1	60	151	160	Broas	Broas	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	61	153	162	Broaó Caótelar	Broas Costetar	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	62	155	164	Broas de opécie	Broas ele especte	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	63	157	166	Celestes de Santa Clara	Celestes de Santa Clara	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	64	159	168	Cernelha	Cernelha	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	65	161	170	Clarinhas de Fdo	Clarinhas de Fáo	Bolos Pequenos	Norte	ficha				indice+ficha
+1	66	163	172	Delícias do Convento	Dell€las do Convento	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	67	165	174	Doçaria Fina do Algarve	Doçaria Fma do Algarve	Bolos Pequenos						indice+ficha
+1	68	167	176	empanadilhas	Empanadtlhas	Bolos Pequenos	Algarve	ficha				indice+ficha
+1	69	169	178	Fofos de Betas	Fofos de Betas	Bolos Pequenos	Lisboa e Vale do Tejo	indice_regiao				indice+ficha
+1	70	171	180	Folhadob de Tavira	Folhados de lavira	Bolos Pequenos						indice+ficha
+1	71	173	182	Granadas	Granadas	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	72	175	184	Lériao de Amarante	lenas de Amarante	Bolos Pequenos	Norte	ficha				indice+ficha
+1	73	177	186	Malassadas	Malassadas	Bolos Pequenos	Açores	ficha				indice+ficha
+1	74	179	188	Manjar Branco	Manjar branco	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	75	181	190	Metas-Luas de Viana	Metas-Luas de Viana	Bolos Pequenos	Norte	ficha				indice+ficha
+1	76	183	192	Melindres	Mejtndres	Bolos Pequenos	Norte	ficha				indice+ficha
+1	77	185	194	Morcela de Arouca	Morcela de Arouca	Bolos Pequenos	Norte	ficha				indice+ficha
+1		187	196	Nógado Alentejano								so_ficha
+1	79	189	198	Nógado Algarvio	Nogado algarvio	Bolos Pequenos	Algarve	ficha				indice+ficha
+1	80	191	200	Paimogo	Pa I mogo	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	81	193	202	Pampilho	Pampilho	Bolos Pequenos	Lisboa	ficha				indice+ficha
+1	82	195	204	Pasteis de Belém	Pasteis de Belém	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	83	197	206	Pasteis de fetJào de Torres Vedras	Pasteis de fetJào de Torres Vedras	Bolos Pequenos						so_indice
+1	84	199	208	Pastets de Santil Clara	Pastets de Santil Clara	Bolos Pequenos	Centro	ficha				indice+ficha
+1	85	201	210	Pastets de Tentugal	Pastets de Tentugal	Bolos Pequenos	Centro	ficha				indice+ficha
+1	86	203	212	Pastets de louc'nhn do Convento cla Esperança	Pastets de louc'nhn do Convento cla Esperança	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	87	205	214	Pastéi6 de Vouzela	Pastets de Votitel;v	Bolos Pequenos	Centro	ficha				indice+ficha
+1	88	207	216	F'!tos de Santa	F'!tos de Santa	Bolos Pequenos	Norte	ficha				indice+ficha
+1	89	209	218	Ottetgadas da Maclegra	Ottetgadas da Maclegra	Bolos Pequenos						indice+ficha
+1	90	211	220	Queijadas de Requeijão	Quetjadas de requei]áo	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	91	213	222	Queijadas de Sintra	Queijadas de Sititra	Bolos Pequenos						indice+ficha
+1	92	215	224	Roscas de amendoa	Roscas de amendoa	Bolos Pequenos	Norte	ficha				indice+ficha
+1	93	217	226	Sardinhas doces de Trancoso	Sardinhas doces de Trancoso	Bolos Pequenos	Centro	ficha				indice+ficha
+1	94	219	228	Tiborna de Vila Viçosa	Tiborna de Vila Viçosa	Bolos Pequenos	Alentejo	ficha				indice+ficha
+1	95	221	230	Tigelada de Abrantes	11Wlada de Abrantes	Bolos Pequenos	Lisboa e Vale do Tejo	ficha	Concelho de Abrantes um conwnto de documentaçào no qual figura uma reiàcao cle receitas cli			indice+ficha
+1	96	223	232	Torta de Azeitào	Torta de Atcvtao	Bolos Pequenos	Lisboa	ficha				indice+ficha
+1		225	234	Traveueiroo da Piriquita			Lisboa e Vale do Tejo	ficha				so_ficha
+1	97	227	236	ravesselros da dii Malveira	ravesselros da dii Malveira	Bolos Pequenos	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	98	230	239	Capão de Freamunde	Capao de i re.jmunde	Carne De Aves	Norte	ficha				indice+ficha
+1	99	233	242	Carnalentejana	Carnalentejana	Carne Bovina	Alentejo	ficha			DOP	indice+ficha
+1	100	237	246	Carne Arouquesa	Carne Arouquesa	Carne Bovina	Norte	ficha			DOP	indice+ficha
+1	101	241	250	Carne Barroad	Carne Barrosa IJC•P	Carne Bovina					DOP	indice+ficha
+1	102	245	254	Carne Cachena da Peneda DO	Carne Cachena da Peneda	Carne Bovina	Norte	ficha				indice+ficha
+1	103	249	258	Carne da Charneca DO	Carne da Charneca l)Ci	Carne Bovina	Lisboa e Vale do Tejo	ficha				indice+ficha
+1	104	253	262	Carne de Bovino Tradicional do Montado	Carne de Bovino Tradicional do Montado	Carne Bovina	Alentejo	ficha				indice+ficha
+1	105	257	266	Carne Marinhoa	Carne Marjnhoa	Carne Bovina					DOP	indice+ficha
+1	106	261	270	Carne Maronesa	Carne Maronesa 1001'	Carne Bovina			concelhos de Vila Pouca de Aguiar, Vila Real, Mondim de Basto Ribeira de Pena e Ribeira de Serva ate ao Tâmega defronte do Rarroso• ,1Ulor volta a destacar esta raça cnrno produtora de Iere Ja no nosso seculoe o O		DOP	indice+ficha
+1	107	265	274	Carne Mertolenga	Carne Mertolenga	Carne Bovina	Lisboa e Vale do Tejo; Alentejo	ficha	concelho de Barrancos, zonas mais pobres dos concelhos ce Bela e Serpa, vale do Sado e volc do Sorrata		DOP	indice+ficha
+1	108	269	278	Carne Mirandesa	Carne	Carne Bovina					DOP	indice+ficha
+1	109	273	282	Vitela de Labões	Vitela de laroes ,iCiP	Carne Bovina	Centro	ficha			IGP	indice+ficha
+1	78			Ninado	Ninado	Bolos Pequenos						so_indice
+2	1	6	17	Cabrito Charnequeiro	Cabrito Charnequeiro	Carne Caprina	Alentejo	ficha				indice+ficha
+2	2	8	19	Cabrito Serpentino	Cabrtto Serpentino	Carne Caprina	Alentejo	ficha				indice+ficha
+2	3	10	21	Cabrito da Beira	Cabrito da Beira IGP	Carne Caprina	Centro	ficha			IGP	indice+ficha
+2	4	14	25	Cabrito da Gralheira	Cabrito da Gralheira IGP	Carne Caprina	Centro	ficha			IGP	indice+ficha
+2	5	18	29	Cabrito das Terras Altas do Minho	Cabrito das Terras Altas do Minho IGP	Carne Caprina	Norte	ficha			IGP	indice+ficha
+2	6	22	33	Cabrito de Barroso	Cabrito de Barroso IGP	Carne Caprina	Norte	ficha			IGP	indice+ficha
+2	7	26	37	Cabrito Trannnontano	Cabrito Transmontano I)OP	Carne Caprina	Norte	ficha	concelhos de Mtrandela		DOP	indice+ficha
+2	8	31	42	Borrego da Beira	Borrego da Beira IGP	Carne Ovina					IGP	indice+ficha
+2	10	33	44	Borrego do Baixo Alentejo tGP	Borrego do Baixo Alentejo tGP	Carne Ovina	Alentejo	indice_regiao				so_indice
+2	9	35	46	Borrego de Montemor-o-Novo	Borrego de Montemor-o-Novo IGP	Carne Ovina	Alentejo	ficha			IGP	indice+ficha
+2	11	43	54	Borrego do Nordeste Alentejano IG	Borrego do Nordeste Alentejano IG	Carne Ovina	Alentejo	ficha				indice+ficha
+2	12	47	58	Borrego Serra da Estrela	Borrego Serra da Estrela I)OP	Carne Ovina	Centro	ficha	concelhos de Came Ovina		DOP	indice+ficha
+2	13	51	62	Borrego Terrincho	Borrego Terrincho DOP	Carne Ovina	Norte	ficha			DOP	indice+ficha
+2	14	55	66	Cordeiro Bragançano	Cordeiro Bragançano DCV	Carne Ovina	Norte	ficha			DOP	indice+ficha
+2	15	60	71	Carne de Porco Alentejano DO	Carne de porco alentejano DO	Carne De Porco E Derivados	Alentejo	ficha				indice+ficha
+2	16	64	75	Carne de porco bisaro	Carne de porco bisaro	Carne De Porco E Derivados	Norte	ficha	concelho de Vinhats, dtstribwnclas por 86 criadores Inscritos na Associaçao Carne de Porec e Derivada Leitão da Bairrada Centro PARTICULARIDADE Lettáo pequeno (8 a 10 kg de peso VIVO			indice+ficha
+2	17	66	77	Leitão da Bairrada	I.ettào da Bajrrada	Carne De Porco E Derivados	Centro	ficha	concelho de Agueda			indice+ficha
+2	18	68	79	Leitão de Negrais	Leitão de Negrais	Carne De Porco E Derivados	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	19	70	81	Torrennos	Torresmos	Carne De Porco E Derivados	Açores	ficha				indice+ficha
+2	20	73	84	Manjar de Língua de Arouca	Manjar de lingua de Arouca	Doces De Colher	Norte	ficha	concelho de Braga			indice+ficha
+2	21	75	86	Pudim do Abade de Priscos	Pucilm do Abade de Pnscos	Doces De Colher	Norte	ficha	concelho de Braga			indice+ficha
+2	22	77	88	Sencaia de Elvas	Sencaia de Elvas	Doces De Colher	Alentejo	ficha				indice+ficha
+2	23	80	91	Arroubo	Arroubo	Doces De Fruta	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	24	82	93	Barquilhos de Setúbal	Barquilhos de Setúbal	Doces De Fruta	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	25	84	95	Doce de Gila	Doce de gila	Doces De Fruta	Alentejo	ficha				indice+ficha
+2	26	86	97	Quartos de Marmelada	Quartos de marmelada do Convento de Odivelas	Doces De Fruta	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	27	89	100	Barriga de Freira de Arouca	Barriga de [regra de Arouca	Doces De Ovos	Norte	ficha				indice+ficha
+2	28	91	102	Castanha Doce de Arouca	Castanha doce de Arouca.-...„...—	Doces De Ovos	Norte	ficha				indice+ficha
+2	29	93	104	Charutos	Charutos	Doces De Ovos	Norte	ficha				indice+ficha
+2	30	95	106	Cristas de Galo	Cristas de galo	Doces De Ovos	Norte	ficha				indice+ficha
+2	31	97	108	Dom Rodrigo	Dom R0(lrtgo	Doces De Ovos	Algarve	ficha				indice+ficha
+2	32	99	110	Fatias de Tomar	Fanas de Tomar	Doces De Ovos	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	33	101	112	Lampreia de Portalegre	Lampreia dc Portalegre	Doces De Ovos	Alentejo	ficha				indice+ficha
+2	34	103	114	ovos Moles de Aveiro	Ovos moles de Aveiro	Doces De Ovos	Centro	ficha				indice+ficha
+2	35	105	116	Palha de Abrante6	Palha de .Abrantes	Doces De Ovos	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	36	107	118	Oueijinhos de hostta	Oueijinhos de hostta	Doces De Ovos	Alentejo	ficha				indice+ficha
+2	37	109	120	Oueijinhos do Céu	Oueijinhos do Céu	Doces De Ovos	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	38	111	122	Rebuçados de ovos	Rebuçados de ovos	Doces De Ovos	Alentejo	ficha				indice+ficha
+2	39	113	124	Trouxas de ovos das Caldas	Trouxas de ovos das Caldas	Doces De Ovos	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	40	116	127	Alheira de Mirandela CTG-RP	Alheira dc Mirandela ETG-RP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha			ETG	indice+ficha
+2	41	120	131	Bucho da Guarda	Bucho da Guarda	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	42	122	133	Butelo de Bragança	Butelo de Bragança	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha				indice+ficha
+2	43	124	135	Cabeça de Xara	Cabeça de xara	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	indice_regiao				indice+ficha
+2	44	126	137	Cacholeira Branca de Portalegre	Cacholeira branca dc Portalegre IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	45	130	141	Catalão de Barrancos	Cataláo de Barrancos	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha	freguesia de Barrancos			indice+ficha
+2	46	132	143	Chouriça de Bobe da Guarda	Chouriça de bofe da Guarda	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	47	134	145	Chouriça de Carne da Guarda	Chouriça de carne da Guarda	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	48	136	147	Chouriço de Barrancos	Chouriço de Barrancos	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	49	138	149	Chouriço de Carne	Chouriço de carne	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	50	140	151	Chouriço de Carne da Serra de Monchique	Chounço de carne da Serra de Monchique	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Algarve	ficha				indice+ficha
+2	51	142	153	Chouriço de Carne de	Chouriço de carne de Estremoz e Borba	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	52	146	157	Chouriço de Portalegre	Chouriço de Portalegre IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	53	150	161	Chouriço grosso de Estremoz e Borba	Chouriço grosso de Estremoz e Borba	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	54	154	165	Chouriço Mouro de Portalegre	Chouriço mouro de Portalegre 161'	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	55	158	169	Chouriço Mouro Açores	Chourtço mouro dos Açores	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Açores	ficha	concelho do Sabugai Manuel Leal Fregre Já dlZ• -Sobrta é a algmcntaçáo dos habitantes da Betra-- A carne de porco chega quase sempre á dona da casa, para todo o ano numa verdadeira maravilha de econo:nta			indice+ficha
+2	56	160	171	Chouriço Raiano	Chourjço ratano	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha	concelho do Sabugai Manuel Leal Fregre Já dlZ• -Sobrta é a algmcntaçáo dos habitantes da Betra-- A carne de porco chega quase sempre á dona da casa, para todo o ano numa verdadeira maravilha de econo:nta			indice+ficha
+2	57	162	173	Farinheira	Farinheira	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	58	164	175	Farinheira da Guarda	Fartnhetra da Guarda	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	59	166	177	Farinheira de Estretnoz e Borba	Farinheira de Estretnoz e Borba	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	60	170	181	Farinheira de Milho de Monchique	Farinheira de milho de Monchique	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Algarve	ficha	concelho de Monchique enchídoo			indice+ficha
+2	61	172	183	Farinheira de Portalegre	Farinheira de Portalegre JGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	62	176	187	Farinheira Raiana	Fartnhetra ratana	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha	concelhos de Figueira de Castelo Rodrtgo e de Altneida			indice+ficha
+2	63	178	189	Linguiça	Linguiça	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	64	180	191	Linguiça de Portalegre	Linguiça de Portalegre	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	65	184	195	Chouriça de Carne de Vinhais ou Linguiça de Vinhais	Linguiça dc Vinhais IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha			IGP	indice+ficha
+2	66	188	199	Lombo Branco de Portalegre	Lombo branco de Portalegre	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	67	192	203	Lombo enguitado de Portalegre	Lombo enguitado de Portalegre 161'	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	68	196	207	Maranhos da Sertã	Maranhos da Sertã	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	69	198	209	Molhos de Monchique	Molhos de Monchique	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Algarve	ficha				indice+ficha
+2	81	199	210	Paia de toucinho dc Estremoz e Borl)a 16	Paia de toucinho dc Estremoz e Borl)a 16	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne						so_indice
+2	70	200	211	Morcela	Morcela	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	71	202	213	Morcela da Guarda	Morcela da Guarda	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Algarve	indice_regiao				indice+ficha
+2	72	204	215	Morcela de assar de Portalegre	Morcela de assar de Portalegre IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	73	208	219	Morcela de Cozer de Portalegre	Morcela de cozer de Portalegre IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			IGP	indice+ficha
+2	74	212	223	Morcela de Estremoz e Borba IG	Morcela de Estremoz e Borba IG	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	75	216	227	Morcela Doce de Jarmelo	Morcela doce de Jarmelo	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	76	218	229	Morcela de Carne de Monchique	Morcela de carne de Monchgque	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Algarve	ficha	concelho de Monchique, sendo impossivel quantificar a produçao devido a dispersao dos produtores, enchida, enoaeadoo, e ourr04 produt04 á bade de carne Morcela6 de S			indice+ficha
+2	77	220	231	Morcelas de S Miguel	Morcelas de S Miguel	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Açores	ficha				indice+ficha
+2	78	222	233	Morcilha de Barrancos	Morcilha de Barrancos	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	79	224	235	Moura de Vila Real	Moura de Vila Real	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha	concelhos de Vila Real			indice+ficha
+2	80	226	237	Paia de Lombo de estremoz	Paia de lombo de Estremoz e Borba IG	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	indice_regiao				indice+ficha
+2	82	233	244	Patnho	Patnho	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne						so_indice
+2	83	234	245	Paínho	Painho de Portalegre 161)	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2		236	247	2mvVrtÜl								so_ficha
+2	84	240	251	Paio Branco	Paio branco	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	85	242	253	Paio de Barrancos	Pau» de Barrancos	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha	concelho de Barrancos			indice+ficha
+2	87	248	259	Paio de Lombinho	Pato de lombinho	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	88	250	261	Paio de Lombo de Barrancos	Pato de lombo de	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	89	252	263	Paio Raiano	Pato raiano	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Centro	ficha				indice+ficha
+2	90	254	265	Presunto de Barrancos	Presunto dc Barrancos	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha			DOP	indice+ficha
+2	91	257	268	Presunto de Barroso	Presunto de Barroso IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne					IGP	so_indice
+2	92	262	273	Presunto de Lamego	Presunto de Lamego	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha				indice+ficha
+2	93	264	275	Presunto do Marào Padrela	Presunto do	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha	Concelho de Atarra Retollro:, puru a Sua IfiBtcna			indice+ficha
+2	94	266	277	Presuntos de Fl,ñes e de Castro Laboreiro - Melgaço	Presuntos de Fl,ñes e de Castro Laboreiro - Melgaço	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	ficha				indice+ficha
+2	96	272	283	Salsichào de Barrancos	Salsichào de Barrancos	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Alentejo	ficha				indice+ficha
+2	97	275	286	Abacate	Abacate	Frutos Frescos	Madeira	ficha				indice+ficha
+2	98	277	288	Ameixa D'81vas	Ameixa d'Elvas 1)01'	Frutos Frescos	Alentejo	ficha			DOP	indice+ficha
+2	99	281	292	Ananás doo Açores São Miguel	Ananas dos Açores Sáo Miguel l)Cli	Frutos Frescos	Açores	ficha			DOP	indice+ficha
+2	100	285	296	Anona da Madeira	Anona da Madeira	Frutos Frescos	Madeira	ficha			DOP	indice+ficha
+2	101	289	300	Banana da Madeira	Banana da Madeira	Frutos Frescos	Madeira	ficha				indice+ficha
+2	102	291	302	Capucho	Capucho	Frutos Frescos	Açores	ficha				indice+ficha
+2	103	293	304	Cereja da Cova da Beira	Cereja da Cova da Betra	Frutos Frescos	Centro	ficha	freguesia de Orvalho profere, ao Inaugurar a sua nova Igreja		IGP	indice+ficha
+2	104	297	308	Cereja de Penajóia	Cereja de Penajota	Frutos Frescos	Norte	ficha	concelho de Lamego			indice+ficha
+2	105	299	310	Cereja de S. Julião Portalegre	Cereja de S. Juliáo — Ponalegre	Frutos Frescos	Alentejo	ficha			DOP	indice+ficha
+2	106	303	314	Citrinos do Algarve	Citrtnos do Atearvc IGP	Frutos Frescos	Algarve	ficha			IGP	indice+ficha
+2	107	307	318	Figo fresco de Torres Novas	Figo fresco de Torres Novas	Frutos Frescos	Lisboa e Vale do Tejo	ficha	concelho de Braga			indice+ficha
+2	108	309	320	Laranga de Amares	Laranga de Amares	Frutos Frescos	Norte	ficha	concelho de Braga			indice+ficha
+2	109	311	322	Laranja de ermelo	Lararya de Ermeio	Frutos Frescos	Norte	ficha	freguesia de Errnelo 1762 larantelras cie acordo com om reg			indice+ficha
+2	110	313	324	Laranja do Douro	Laranja do Douro	Frutos Frescos	Norte	ficha				indice+ficha
+2	111	317	328	Maçd Bravo de eomolbe	Maça Bravo de Esmolfe 1)01'	Frutos Frescos	Norte	ficha	concelhos de Mantetgas		DOP	indice+ficha
+2	112	321	332	Maçã da Beira Alta	Maçá da Beira Alta IGP	Frutos Frescos	Centro	ficha			IGP	indice+ficha
+2	113	325	336	Maçd da Cova	Maçá da Cova da Beira IGP	Frutos Frescos	Centro	ficha			IGP	indice+ficha
+2	114	329	340	Maçã de Alcobaça	Maça de Alcobaça IGP	Frutos Frescos	Lisboa e Vale do Tejo	ficha			IGP	indice+ficha
+2	115	333	344	Maçã de Portalegre	Maçá de Portalegre l(iP	Frutos Frescos	Alentejo	ficha			IGP	indice+ficha
+2	116	337	348	Maçã Porta da Loja	Maçá Porta da Lola	Frutos Frescos	Norte	ficha				indice+ficha
+2	117	339	350	Maracujá de São Miguel Açores	Maracuja de Sao Miguel/Açores I)CP	Frutos Frescos	Açores	ficha			DOP	indice+ficha
+2	118	343	354	Mclao „Casca de Carvalho	Mclao „Casca de Carvalho	Frutos Frescos	Norte	ficha				indice+ficha
+2	119	345	356	Melão da Amareleja	Meláo da Amareleja	Frutos Frescos	Alentejo	ficha				indice+ficha
+2	120	347	358	Melão da Vilariça	Meláo (la Vilartça	Frutos Frescos	Norte	ficha				indice+ficha
+2	121	351	362	Melão de Campo Maior e Clvas	Meláo de Campo Mator e Elvas	Frutos Frescos	Alentejo	ficha				indice+ficha
+2	122	353	364	Péra Rocha do Oeste	Péra Rocha do Oeste	Frutos Frescos	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	124	361	372	Pésseeo Maracotão	Pésseeo Maracotão	Frutos Frescos	Lisboa e Vale do Tejo	ficha				indice+ficha
+2	125	363	374	Tabaibo	Tabagbo	Frutos Frescos	Madeira	ficha				indice+ficha
+2	86			Paio de Estremoz c Borba	Paio de Estremoz c Borba	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne						so_indice
+2	95			Salpicáo de Vinhais	Salpicáo de Vinhais IGP	Enchidos, Ensacados, Presuntos E Outros Produtos À Base De Carne	Norte	indice_regiao			IGP	so_indice
+2	123			Péssego da Cova da Beira 161'	Péssego da Cova da Beira 161'	Frutos Frescos	Algarve	indice_regiao				so_indice
+3	1	6	16	Albarroba	Alfarroba	Frutos Secos, Secados E Produtos Similares	Algarve	ficha				indice+ficha
+3	2	8	18	Amêndoa do Algarve	Amêndoa do Algarve	Frutos Secos, Secados E Produtos Similares	Algarve	ficha				indice+ficha
+3	3	10	20	Amêndoa Douro	Améndoa Douro DCP	Frutos Secos, Secados E Produtos Similares	Norte	ficha			DOP	indice+ficha
+3	4	14	24	Bolota	Bolota	Frutos Secos, Secados E Produtos Similares	Alentejo	ficha				indice+ficha
+3	5	16	26	Caotanha da Padrela	Castanha da Padrela I)OP	Frutos Secos, Secados E Produtos Similares	Norte	ficha			DOP	indice+ficha
+3	6	20	30	Castanha da Terra Fria	Castanha da Terra Fria DOTE	Frutos Secos, Secados E Produtos Similares	Norte	ficha			DOP	indice+ficha
+3	7	24	34	Cctstanha de Marvào	Castanha de Marváo DOP	Frutos Secos, Secados E Produtos Similares	Alentejo	ficha			DOP	indice+ficha
+3	8	28	38	Castanha dos Soutos da Lapa	Castanha dos Soutos da Lapa	Frutos Secos, Secados E Produtos Similares	Norte	ficha			DOP	indice+ficha
+3	9	32	42	Estrelas dc figo	Estrelas dc figo	Frutos Secos, Secados E Produtos Similares	Algarve	ficha				indice+ficha
+3	10	34	44	Figo seco de Torres Novas	Figo seco de Torres Novas	Frutos Secos, Secados E Produtos Similares	Lisboa e Vale do Tejo	indice_regiao				indice+ficha
+3	11	36	46	Figo Seco do Douro	Figo seco do Douro	Frutos Secos, Secados E Produtos Similares	Norte	ficha				indice+ficha
+3	12	38	48	Figos cheaos de Olhao	Figos cheaos de Olhao	Frutos Secos, Secados E Produtos Similares	Algarve	ficha				indice+ficha
+3	13	40	50	Figos do Algarve	Figos do Algarve	Frutos Secos, Secados E Produtos Similares	Algarve	ficha				indice+ficha
+3	14	42	52	Passas de uva da Amareleja	Passas de uva da Amareleja	Frutos Secos, Secados E Produtos Similares	Alentejo	ficha				indice+ficha
+3	15	44	54	Pêra de S	Péra de S. Bartolomeu	Frutos Secos, Secados E Produtos Similares	Centro	ficha	concelhos de Viseu			indice+ficha
+3	16	46	56	Pevida de Abóbora e Mogango	Pevides de abóbora é mogango	Frutos Secos, Secados E Produtos Similares	Açores	ficha				indice+ficha
+3	17	48	58	Pinhão de Alcácer do Sal	Pinhào de Alcacer do Sal	Frutos Secos, Secados E Produtos Similares	Lisboa	ficha				indice+ficha
+3	18	51	61	Mel da Serra da Lotisd	Mel da Serra da Lousá DCI'	Mel	Centro	ficha			DOP	indice+ficha
+3	19	55	65	Mel da Serra de Monchique	Mel da Serra de Monchique DC!'	Mel	Algarve	ficha			DOP	indice+ficha
+3	20	59	69	Mel da Terra Quente	Mel da Terra Quente I)OP_	Mel			concelhos de Miranda do Douro, Mogadouro e Torre de Moncorvo		DOP	indice+ficha
+3	21	63	73	Mel dao Terras Altas do Minho	Mel das Terras Altas do Minho I)CP	Mel	Norte	ficha			DOP	indice+ficha
+3	22	67	77	Mel de Barroso	Mel de Barroso I)CP	Mel	Norte	ficha	freguesias de Barroso, nonw•adarnente no de Vila de Boticas e na topommlii da rcgyao, comprovando a exjsténcia		DOP	indice+ficha
+3	23	71	81	Mel do Alentejo	Mel do Alentejo DOP	Mel	Alentejo	ficha			DOP	indice+ficha
+3	24	75	85	Mel do Parque de Montesinho	Mel do Parque de Montesinho DOP	Mel	Norte	ficha			DOP	indice+ficha
+3	26	78	88	Mel dos Açores	Mel dos Açores DC'P	Mel					DOP	so_indice
+3	25	79	89	Mel do Ribatejo Norte	Mel do Ribatejo Norte	Mel	Algarve	indice_regiao	freguesias de Serra de Santo Antonio e Minde, do concelho de Alcanena		DOP	indice+ficha
+3	27	88	98	Arrubada de Coimbra	Arrufada de Cotmbra	Pão, Bolas, Broas E Folares						indice+ficha
+3	28	90	100	Bola com Torreomos	Bola com torresmos	Pão, Bolas, Broas E Folares	Alentejo	ficha				indice+ficha
+3	29	92	102	Bola de Centeio de Barroso	Bola de centeio de Barroso	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	30	94	104	Bola de Lamego	Bola (le Larnego	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	31	96	106	BOIO da sertd	BOIO da sertã	Pão, Bolas, Broas E Folares	Açores	ficha				indice+ficha
+3	32	98	108	Bolo do Caco	BOIO do caco	Pão, Bolas, Broas E Folares	Madeira	ficha				indice+ficha
+3	33	100	110	Bolo Folar da Guarda	Bolo folar da Guarda	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	34	102	112	Broa	Broa	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	35	104	114	Broa de Avinte6	Broa de AVIt1tes	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	36	106	116	Broa de Milho da Beira Alta	Broa de tnilho da Beira Alta	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	37	108	118	Broa de Vil Moinhos	Broa de Vil Moinhos	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	38	110	120	Fogaça da Feira	Fogaça da Ferra	Pão, Bolas, Broas E Folares	Norte	ficha	concelho de Santa Maria cla Feira			indice+ficha
+3	39	112	122	Folar de Trás-os-Montes	Folar de Trás-os-Montes	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	40	114	124	Folar de Vouzela	Folar de Vouzela	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	42	118	128	Pão de Albarroba	Páo de alfarroba	Pão, Bolas, Broas E Folares						indice+ficha
+3	43	120	130	Pão de Caoa	Pão de casa	Pão, Bolas, Broas E Folares						indice+ficha
+3	44	122	132	Pão de Centeio da Guarda	Páo de centeto da Guarda	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	45	124	134	Pão de centeio de Barroso	Pão de centeio de Barroso	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	46	126	136	Pão de Centeio de Caotro Laboreiro	Pão de centeio de Castro Laboreiro	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	47	128	138	Pão de Centeio do Sabugueiro	Pao de centeio do Sabugueiro	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	48	130	140	Pdo de Ocalhdo	Pao de Escalhao	Pão, Bolas, Broas E Folares	Centro	ficha	freguesia do concelho de Atnarante onde			indice+ficha
+3	49	132	142	Pão de Padronelo	Pão de Padronelo	Pão, Bolas, Broas E Folares	Norte	ficha	freguesia do concelho de Atnarante onde			indice+ficha
+3	50	134	144	Pão de Trigo do Alentejo	Pão de trigo do Alent€J0	Pão, Bolas, Broas E Folares	Alentejo	ficha				indice+ficha
+3	51	136	146	Pão de Trigo em «Padas»	PáO de trigo aetn padas»	Pão, Bolas, Broas E Folares	Centro	ficha				indice+ficha
+3	52	138	148	Pão Doce 24 Horas	Pao doce das 24 horas	Pão, Bolas, Broas E Folares	Centro	ficha	concelho do Sabugal Pão			indice+ficha
+3	53	140	150	Pão Santoro de Pêga	Pão Santoro de Péga	Pão, Bolas, Broas E Folares	Centro	ficha	concelho do Sabugal Pão			indice+ficha
+3	54	142	152	Pão Sovado	Pão sovado	Pão, Bolas, Broas E Folares	Norte	ficha				indice+ficha
+3	55	144	154	Pàozinho	Pãozinho	Pão, Bolas, Broas E Folares						indice+ficha
+3	56	147	157	Algas agarófltas	Algas agarófltas	Peixes E Outros Produtos Do Mar	Centro	ficha				indice+ficha
+3	57	149	159	Anchova	Anchova	Peixes E Outros Produtos Do Mar						indice+ficha
+3	58	151	161	Atum (Portuguê6) em Conserva	Atum (portugués) em conserva „	Peixes E Outros Produtos Do Mar	Centro; Norte; Beira Litoral	ficha				indice+ficha
+3	59	153	163	Bacalhau Salgado	Bacalhau salgado	Peixes E Outros Produtos Do Mar	Centro	ficha				indice+ficha
+3	60	155	165	Cascarra	Cascarra	Peixes E Outros Produtos Do Mar	Norte	ficha				indice+ficha
+3	61	157	167	Cavacos	Cavacos	Peixes E Outros Produtos Do Mar	Açores	ficha				indice+ficha
+3	62	159	169	Cracas	Cracas	Peixes E Outros Produtos Do Mar	Açores	ficha				indice+ficha
+3	63	161	171	Enguias de escabeche da Murtosa	Enguias de escabeche da Murtosa	Peixes E Outros Produtos Do Mar	Centro	ficha				indice+ficha
+3	64	163	173	Estopeta de atum	Estopeta de atum	Peixes E Outros Produtos Do Mar	Algarve	ficha				indice+ficha
+3	65	165	175	Lapctb	Lapas	Peixes E Outros Produtos Do Mar	Açores	ficha				indice+ficha
+3	66	167	177	Muxama	Muxarna	Peixes E Outros Produtos Do Mar	Algarve	ficha				indice+ficha
+3	67	169	179	Ovad Salgadas	Ovas salgadas	Peixes E Outros Produtos Do Mar	Algarve	ficha				indice+ficha
+3	68	171	181	Pctsta de Peixe	Pasta de peixe	Peixes E Outros Produtos Do Mar	Algarve	ficha				indice+ficha
+3	69	173	183	Polvo Seco	Polvo seco	Peixes E Outros Produtos Do Mar						indice+ficha
+3	70	175	185	Sardinha (Portuguesa) em Conserva	Sardinha (portuguesa) em conserva	Peixes E Outros Produtos Do Mar	Lisboa; Centro; Norte	ficha				indice+ficha
+3	71	178	188	Albenim	Alfenirn	Produtos De Confeitaria	Açores	ficha				indice+ficha
+3	72	180	190	Amêndoas Cobertas de Moncorvo	Amêndoas cobertas de Moncorvo	Produtos De Confeitaria	Norte	ficha				indice+ficha
+3	73	182	192	Conbeitos de Pinhão	Confeitos de Pitlhao	Produtos De Confeitaria	Lisboa e Vale do Tejo	ficha				indice+ficha
+3	74	184	194	Pau de Abóbora	Pau de abóbora	Produtos De Confeitaria	Lisboa e Vale do Tejo	ficha				indice+ficha
+3	75	186	196	Pinhoada	pinhoada	Produtos De Confeitaria	Alentejo	ficha				indice+ficha
+3	76	188	198	Rebuçados de Funcho	Rebuçados de funcho	Produtos De Confeitaria	Madeira	ficha				indice+ficha
+3	77	191	201	Batata de IG	Batata de Tras-os•Montes IG	Produtos Vegetais Diversos	Norte	ficha				indice+ficha
+3	78	195	205	Batata-Doce de Aljezur	Batata-doce de Aljezur	Produtos Vegetais Diversos	Algarve	ficha				indice+ficha
+3	79	197	207	Batata-Doce dos Açores	Batata-doce dos Açores	Produtos Vegetais Diversos	Açores	ficha				indice+ficha
+3	80	199	209	Cana Sacarina	Cana sacarina	Produtos Vegetais Diversos	Madeira	indice_regiao				indice+ficha
+3	81	201	211	Chá	Cha	Produtos Vegetais Diversos	Açores	ficha				indice+ficha
+3	82	203	213	Couve penca de Chaves	Couve penca de Chaves	Produtos Vegetais Diversos						indice+ficha
+3	83	205	215	Cuscuz	Cuscuz	Produtos Vegetais Diversos	Madeira	ficha				indice+ficha
+3	84	207	217	Ervas aromáticas do Alentejo	Ervas aromáticas do Alentejo	Produtos Vegetais Diversos	Alentejo	ficha				indice+ficha
+3	85	211	221	Funcho dos Açores	Funcho dos Açores	Produtos Vegetais Diversos	Açores	ficha				indice+ficha
+3	86	213	223	Grão de Bico	Grào de bico	Produtos Vegetais Diversos	Alentejo	ficha				indice+ficha
+3	87	215	225	Inhame da Madeira	Inhame da Madetra....„	Produtos Vegetais Diversos	Madeira	ficha				indice+ficha
+3	88	217	227	Inhame dos Açores	Inhame dos Açores	Produtos Vegetais Diversos	Açores	indice_regiao				indice+ficha
+3	89	219	229	Maua de Pimentão	Massa de pimentáo	Produtos Vegetais Diversos	Alentejo	ficha				indice+ficha
+3	90	221	231	Mel-de-Cana	Mel-de-cana	Produtos Vegetais Diversos	Madeira	ficha				indice+ficha
+3	91	223	233	Orégão	Orégão	Produtos Vegetais Diversos	Algarve	ficha				indice+ficha
+3	92	225	235	Pasta de Pimenta	Pasta de ptmenta	Produtos Vegetais Diversos	Açores	ficha				indice+ficha
+3	93	227	237	Tremoço	Tremoço	Produtos Vegetais Diversos	Alentejo	ficha				indice+ficha
+3	94	230	240	Manteiga de Ovelha de Azeitào	Manteiga de ovelha de Azeitáo	Queijos E Outros Produtos Lácteos	Lisboa e Vale do Tejo	ficha				indice+ficha
+3	95	232	242	Queijo de Azeitào	Queijo de Azeitào 001'	Queijos E Outros Produtos Lácteos	Lisboa e Vale do Tejo	ficha			DOP	indice+ficha
+3	96	236	246	Queijo de Cabra das Beira6	Oue1JO de cabra das Beiras	Queijos E Outros Produtos Lácteos	Centro	ficha				indice+ficha
+3	97	238	248	Queijo de Cabra do Algarve	Queijo de cabra do Algarve	Queijos E Outros Produtos Lácteos						indice+ficha
+3	98	240	250	Queijo de Cabra do Guadiana	Queijo de cabra do Guadiana	Queijos E Outros Produtos Lácteos	Alentejo	ficha				indice+ficha
+3	99	244	254	Queijo de Cabra do Pinhal Maior	Queijo de cabra do Pinhal Maior	Queijos E Outros Produtos Lácteos	Algarve	indice_regiao				indice+ficha
+3	100	248	258	Queijo de cabra Tranomontano z Dop	Queijo de cabra Transmontano DOP	Queijos E Outros Produtos Lácteos					DOP	indice+ficha
+3	101	252	262	Queijo de Évora	Queijo de Évora DOP	Queijos E Outros Produtos Lácteos	Alentejo	ficha			DOP	indice+ficha
+3	102	256	266	Queijo de Nisa	Queijo de Nisa [)CP	Queijos E Outros Produtos Lácteos	Alentejo	ficha			DOP	indice+ficha
+3	103	260	270	Queijo de Tomar	Queijo de Tomar	Queijos E Outros Produtos Lácteos	Lisboa e Vale do Tejo	ficha				indice+ficha
+3	104	262	272	Queijo do Pico	Queijo do Pico DOP	Queijos E Outros Produtos Lácteos					DOP	indice+ficha
+3	105	266	276	Queijo Mestiço da Tolooa	Queijo Mestiço de Tolosa IGP	Queijos E Outros Produtos Lácteos	Alentejo	ficha			IGP	indice+ficha
+3	106	270	280	Queijo Rabaçal	Queijo Rabaçal DCI'	Queijos E Outros Produtos Lácteos					DOP	indice+ficha
+3	107	274	284	Queijo São Jorge	Queijo São Jorge DOP	Queijos E Outros Produtos Lácteos					DOP	indice+ficha
+3	108	278	288	Queijo Serpa	Queijo Serpa I)CP	Queijos E Outros Produtos Lácteos					DOP	indice+ficha
+3	109	282	292	Queijo Serra da Estrela	Queijo Serra da Estrela DCP	Queijos E Outros Produtos Lácteos	Centro	ficha			DOP	indice+ficha
+3	110	286	296	Queijo Terrincho	Queijo Terrincho 001'	Queijos E Outros Produtos Lácteos	Norte	indice_regiao			DOP	indice+ficha
+3	111	290	300	Queijo da Beira Baixa Queijo de Caotelo Branco Queijo Amarelo da Beira Baixa	Queijos da Beira Baixa I)CP	Queijos E Outros Produtos Lácteos	Centro	ficha			DOP	indice+ficha
+3	112	294	304	Requeijão Serpa	Requcljao Serpa	Queijos E Outros Produtos Lácteos	Alentejo	ficha	concelhos de Mertola, Bela, Casu•o Verde, Algnodovar, Cuba, Ourtque, Moura, Serpa			indice+ficha
+3	113	296	306	Requeijao Serra (Ia Estrela	Requeijao Serra (Ia Estrela	Queijos E Outros Produtos Lácteos	Centro	ficha	concelhos de Carregal do Sal			indice+ficha
+3	114	299	309	Covilhetes de Vila Real	Covilhetes de Vila Real	Salgados	Norte	ficha				indice+ficha
+3	115	302	312	Empadas de galinha	Empadas de galinha	Salgados	Alentejo	indice_regiao				so_indice
+3	41			Massa sovada	Massa sovada	Pão, Bolas, Broas E Folares	Açores	indice_regiao				so_indice
+3	116			Pastéis de Chaves	Pastéis de Chaves	Salgados						so_indice
