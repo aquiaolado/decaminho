@@ -7,9 +7,9 @@ a versão muda. Correr sempre que o locais.js mudar:  python3 ferramentas/versao
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos'):  # artigos.js desde 15 nov 2026  # series.js desde 15 nov 2026 (séries e kit da vila)  # historias.js desde 15 nov 2026  # ruas.js desde 15 nov 2026  # genericas.js desde 15 nov 2026 (notas genéricas)  # porque.js desde 14 nov 2026  # extras.js (camada 2 do OSM) desde 13 nov 2026  # lendas.js desde 12 nov 2026, notas.js desde 13 nov (ferramentas/*_site.py)
+for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'colecoes'):  # colecoes.js desde 16 nov 2026 (passaporte/)  # artigos.js desde 15 nov 2026  # series.js desde 15 nov 2026 (séries e kit da vila)  # historias.js desde 15 nov 2026  # ruas.js desde 15 nov 2026  # genericas.js desde 15 nov 2026 (notas genéricas)  # porque.js desde 14 nov 2026  # extras.js (camada 2 do OSM) desde 13 nov 2026  # lendas.js desde 12 nov 2026, notas.js desde 13 nov (ferramentas/*_site.py)
     v = hashlib.sha1((raiz / (js + '.js')).read_bytes()).hexdigest()[:10]
-    for nome in ('index.html', 'sw.js'):
+    for nome in ('index.html', 'sw.js', 'passaporte/index.html'):
         f = raiz / nome
         s = f.read_text(encoding='utf-8')
         s2 = re.sub(js + r'\.js\?v=[0-9a-z]+', js + '.js?v=' + v, s)

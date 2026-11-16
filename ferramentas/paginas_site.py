@@ -271,8 +271,12 @@ def series_paginas(M, PORQUE):
     # caminhos laicos (15 nov 2026): página feita à mão em caminho-da-liberdade/, não gerada aqui
     corpo.append('</ul><h3>Caminhos laicos</h3><ul>')
     corpo.append('<li><a href="../caminho-da-liberdade/">Caminho da Liberdade</a> <span class="note">· Santarém → Largo do Carmo, 5 etapas a pé, com passaporte</span></li>')
+    corpo.append('</ul><h3>Passaporte de coleções</h3><ul>')
+    # passaporte de coleções (16 nov 2026): página feita à mão em passaporte/, dados em colecoes.js (ferramentas/colecoes_site.py)
+    corpo.append('<li><a href="../passaporte/">Faróis, praias, castelos, antas e mais</a> <span class="note">· 18 coleções com percurso, carimbos e certificado</span></li>')
     corpo.append('</ul>')
     urls.append('caminho-da-liberdade/')
+    urls.append('passaporte/')
     (raiz / 'series' / 'index.html').write_text(pagina('../', 'Séries de monumentos', 'Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, marcos miliários, pontes antigas, moinhos: séries para seguir pelo país.', '\n'.join(corpo), 'series/'), encoding='utf-8')
     print(f'Séries: {len(lista)} páginas e a das vilas.')
     return urls
