@@ -51,21 +51,31 @@ def overpass():
 
 
 def ue():
-    tentativas = [
-        'https://ec.europa.eu/agriculture/eambrosia/api/v1/geographical-indications?countryCode=PT',
-        'https://ec.europa.eu/agriculture/eambrosia/api/geographical-indications?country=PT',
-        'https://www.tmdn.org/giview/api/gi/search?countries=PT&pageSize=1000',
-    ]
-    for url in tentativas:
-        try:
-            req = urllib.request.Request(url, headers={**UA, 'Accept': 'application/json'})
-            with urllib.request.urlopen(req, timeout=120) as r: corpo = r.read()
-            json.loads(corpo)
-            (SAIDA / 'ue_ig_pt.json.gz').write_bytes(gzip.compress(corpo))
-            print('UE: gravado de', url, len(corpo), 'bytes'); return
-        except Exception as ex:
-            print('UE falhou', url, ex)
-    print('UE: nenhum endereço respondeu; ver à mão no navegador (GIview ou eAmbrosia) e exportar a lista de Portugal')
+    """API pública do eAmbrosia (a que a página do registo usa): POST gi-applications/filter com countryId=pt
+    (alimentos, vinhos, bebidas espirituosas; DOP, IGP, IG) e GET tsgs (ETG, filtradas para Portugal)."""
+    base = 'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/'
+    K = ['id', 'appUniqueId', 'fileName', 'protectedName', 'geographicalIndicatorTypeCode', 'geographicalIndicatorType',
+         'qualityProductType', 'productCategory', 'status', 'statusDate', 'applicationType', 'cnText', 'cnLabel']
+    try:
+        crit = {'cnCode': [], 'cnCodes': [], 'filters': [{'fieldName': 'countryId', 'fieldValue': ['pt']}],
+                'first': 0, 'lang': 'pt', 'sortField': 'statusDate', 'sortOrder': -1, 'rows': 2000}
+        req = urllib.request.Request(base + 'gi-applications/filter', data=json.dumps(crit).encode(),
+                                     headers={**UA, 'Content-Type': 'application/json', 'Accept': 'application/json'})
+        with urllib.request.urlopen(req, timeout=180) as r: d = json.load(r)
+        lst = d['results']
+        if d.get('count', len(lst)) > len(lst): print('UE: atenção, a API tem', d['count'], 'e vieram', len(lst))
+        req = urllib.request.Request(base + 'tsgs?lang=pt', headers={**UA, 'Accept': 'application/json'})
+        with urllib.request.urlopen(req, timeout=180) as r: lst += [x for x in json.load(r) if x.get('countryId') == 'pt']
+        el = []
+        for x in lst:
+            e = {k: x.get(k) for k in K}; e['protectedName'] = (e['protectedName'] or '').strip()
+            e['ligacao'] = 'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/' + e['appUniqueId']
+            el.append(e)
+        with gzip.open(SAIDA / 'ue_ig_pt.json.gz', 'wt', encoding='utf-8') as f:
+            json.dump({'data': time.strftime('%Y-%m-%d'), 'fonte': 'eAmbrosia (Comissão Europeia), API pública', 'elementos': el}, f, ensure_ascii=False)
+        print('UE:', len(el), 'indicações')
+    except Exception as ex:
+        print('UE falhou:', ex)
 
 
 if __name__ == '__main__':
