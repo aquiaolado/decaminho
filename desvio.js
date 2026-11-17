@@ -139,19 +139,21 @@
   }
 
   // caminho completo de carro (para «a ida toda»), com o mesmo plano B
-  async function rota(A, B) {
-    const c = p => (+p.lon).toFixed(5) + ',' + (+p.lat).toFixed(5), q = c(A) + ';' + c(B) + '?overview=simplified&geometries=geojson';
+  async function rota(A, B) { return (await rotas(A, B, false))[0]; }
+  // várias maneiras de ir (17 nov 2026, «se eu for assim ou assado» da viagem de ensaio): alternativas do OSRM, com o resumo das estradas
+  async function rotas(A, B, alt) {
+    const c = p => (+p.lon).toFixed(5) + ',' + (+p.lat).toFixed(5), q = c(A) + ';' + c(B) + '?overview=simplified&geometries=geojson' + (alt === false ? '' : '&alternatives=true&steps=true');
     const bases = ['https://router.project-osrm.org/route/v1/driving/', 'https://routing.openstreetmap.de/routed-car/route/v1/driving/'];
     if ((emBaixo[SERV.carro] || 0) > Date.now()) bases.reverse();
     let erro;
     for (const b of bases) {
       const ctl = typeof AbortController !== 'undefined' ? new AbortController() : null, t = ctl && setTimeout(() => ctl.abort(), 12000);
-      try { const r = await fetch(b + q, ctl ? { signal: ctl.signal } : {}); if (!r.ok) throw new Error('OSRM respondeu ' + r.status); const j = await r.json(); if (j.code !== 'Ok' || !j.routes || !j.routes[0]) throw new Error('OSRM: ' + (j.message || j.code)); return j.routes[0]; }
+      try { const r = await fetch(b + q, ctl ? { signal: ctl.signal } : {}); if (!r.ok) throw new Error('OSRM respondeu ' + r.status); const j = await r.json(); if (j.code !== 'Ok' || !j.routes || !j.routes[0]) throw new Error('OSRM: ' + (j.message || j.code)); return j.routes; }
       catch (e) { erro = e; if (b === bases[0] && /project-osrm/.test(b)) emBaixo[SERV.carro] = Date.now() + PAUSA; }
       finally { if (t) clearTimeout(t); }
     }
     throw erro;
   }
 
-  g.Desvio = { distancias, desvios, matriz, linhaReta, rota, MAX_PONTOS, atribuicao: 'Percursos: OSRM / FOSSGIS, dados © OpenStreetMap' };
+  g.Desvio = { distancias, desvios, matriz, linhaReta, rota, rotas, MAX_PONTOS, atribuicao: 'Percursos: OSRM / FOSSGIS, dados © OpenStreetMap' };
 })(typeof window !== 'undefined' ? window : globalThis);
