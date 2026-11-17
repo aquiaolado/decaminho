@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7a2e1f">
 <title>Ler um monumento · De Caminho</title>
-<meta name="description" content="67 esquemas para ler uma igreja, um castelo, uma quinta, uma fábrica, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
+<meta name="description" content="75 esquemas para ler uma igreja, um castelo, uma quinta, uma fábrica, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
 <link rel="canonical" href="https://decaminho.pt/ler/">
 <meta property="og:title" content="Ler um monumento"><meta property="og:description" content="Aprende a ler uma igreja, um castelo ou uma ponte romana, e joga com os estilos e as pedras."><meta property="og:type" content="website">
 <link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
@@ -63,17 +63,18 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 <footer>Esquemas, desenhos e textos próprios do De Caminho (CC BY 4.0); as palavras partiram da lista do glossário do vol. IX da coleção «Portugal Património». As tuas fotografias, números e estrelas ficam só neste aparelho. · <a href="../privacidade/">Privacidade</a></footer>
 <script src="../visita.js?v=f7c1e99a34"></script>
 <script src="../voz.js?v=80c466bba3"></script>
-<script src="../palavras.js?v=9d213be29b"></script>
+<script src="../palavras.js?v=491afc6f86"></script>
 <script src="../ler.js?v=e031bce0f2"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const FAM=[['igrejas','Igrejas e conventos',['igreja','fachada','retabulo','capela','se','claustro','convento','santuario','orgao','azulejo','romanico','manuelina','sinos']],
- ['defesa','Castelos, defesa e memória',['castelo','muralha','forte','brasao','padrao','estatua']],
- ['antigos','Antes de Portugal',['anta','castro','rupestre','villa','via','necropole','mosaico']],
- ['agua','Água, pontes, campo e indústria',['ponte','aqueduto','chafariz','mergulho','moinho-vento','moinho-agua','farol','espigueiro','pombal','quinta','lagar','forno','barragem','ponte-ferro','fabrica','termas']],
- ['vilas','Vilas e cidades',['pelourinho','pacos','solar','casa','cruzeiro','alminhas','escola','estacao','tribunal','teatro','mercado','jardim','coreto','centro','museu','correios','touros','brasileiro','artenova','cemiterio']],
- ['arte','Pormenores de arte',['coluna','abobada','talha','teto','tumulo']]];
+ ['defesa','Castelos, defesa e memória',['castelo','muralha','forte','brasao','padrao','estatua','atalaia','guarda-fiscal']],
+ ['antigos','Antes de Portugal',['anta','castro','rupestre','villa','via','necropole','mosaico','menir','cromeleque']],
+ ['agua','Água, pontes, campo e indústria',['ponte','aqueduto','chafariz','mergulho','moinho-vento','moinho-agua','farol','espigueiro','pombal','quinta','lagar','forno','barragem','ponte-ferro','fabrica','termas','mina']],
+ ['vilas','Vilas e cidades',['pelourinho','pacos','solar','casa','cruzeiro','alminhas','escola','estacao','tribunal','teatro','mercado','jardim','coreto','centro','museu','correios','touros','brasileiro','artenova','cemiterio','hospital']],
+ ['arte','Pormenores de arte',['coluna','abobada','talha','teto','tumulo']],
+ ['natureza','Grutas e árvores',['gruta','arvore']]];
 const EID=new Map(P.e.map(e=>[e[0],e])), curto=t=>t.replace(/^Ler (um|uma|uns|umas) /,'');
 const JOGOS=[['estilo','Adivinha o estilo','Só por um pormenor, um portal, uma janela ou o alto da fachada: românico, gótico, manuelino, renascimento ou barroco?'],
  ['diferencas','Encontra as diferenças','A mesma igreja em dois estilos seguidos. Toca no que mudou e fica a saber porquê.'],
