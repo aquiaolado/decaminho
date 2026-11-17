@@ -635,7 +635,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=57023c6eb1',companhia:'companhia.js?v=2f217cd9f1'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=57023c6eb1',companhia:'companhia.js?v=ec0a49ed5e'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -2453,7 +2453,7 @@ function renderIda(){
     <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button><button type="button" id="idax">Fechar</button></div>
     <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div></div>
     ${typeof JOGO!=='undefined'?JOGO.altsHtml(I):''}
-    <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
+    ${pausasHtml(I)}<h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${typeof MAIS!=='undefined'?MAIS.lado(R.line,x.m):''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+chaoIdaHtml(typeof CHAO!=='undefined'&&I.ch===undefined?(I.ch=chaoNoCaminho(R.line)):I.ch,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
@@ -2467,6 +2467,30 @@ function renderIda(){
   $('idaens').onclick=()=>{ if(typeof JOGO!=='undefined') JOGO.ensaio(); else toast('Um momento, a viagem de ensaio ainda está a carregar.'); };
   if(typeof JOGO!=='undefined') JOGO.ligarIda(I);
 }
+// Pausa com sentido (17 nov 2026, ideia 1.2 do relatório): a ANSR recomenda parar a cada 2 horas de condução; em vez de
+// uma área de serviço, propomos um sítio que valha a pena, de preferência com miradouro, jardim ou doces da terra ao pé.
+function valorPausa(m){ let v=scoreOf(m); if(typeof xPerto==='function'&&XT.length){ const vista=xPerto(m.lat,m.lon,['miradouro','jardim','praia_fluvial'],1); if(vista) v+=2;
+  const doce=xPerto(m.lat,m.lon,null,0.6); if(doce&&!vista&&doce!==vista) v+=1; } return v; }
+function extraPausa(m){ if(typeof xPerto!=='function'||!XT.length) return ''; const x=xPerto(m.lat,m.lon,['miradouro','jardim','praia_fluvial','doce_conventual'],1); return x?(XICO[x.t]||'')+' '+x.nome:''; }
+function pausaPerto(p,hd,raio){ let best=null,bv=-1; for(const m of M){ if(Math.abs(m.lat-p.lat)>raio/90||Math.abs(m.lon-p.lon)>raio/70) continue; const d=dist(p.lat,p.lon,m.lat,m.lon); if(d>raio||d<2) continue;
+  if(hd!=null){ const df=Math.abs(((bearing(p.lat,p.lon,m.lat,m.lon)-hd+540)%360)-180); if(df>50) continue; } const v=valorPausa(m)-d/10; if(v>bv){bv=v;best={m,d};} } return best; }
+function pausasIda(I){
+  const R=I.R; if(!R||!R.line||R.line.length<2) return []; const RM=R.real&&R.min?R.min:R.km*1.25/75*60; if(RM<130) return [];  // sem estrada: estimativa a 75 km/h com 25 % a mais de caminho
+  const cum=[0]; for(let i=1;i<R.line.length;i++) cum.push(cum[i-1]+dist(R.line[i-1].lat,R.line[i-1].lon,R.line[i].lat,R.line[i].lon));
+  const kmh=R.km/RM, out=[];
+  for(let t=110;t<RM-20;t+=110){ const alvo=t*kmh, lo=alvo-20*kmh, hi=alvo+5*kmh;
+    let best=null,bv=-1;
+    for(const x of I.stops){ if(x.at>=lo&&x.at<=hi){ const v=valorPausa(x.m)+3; if(v>bv){bv=v;best={m:x.m,at:x.at};} } }
+    if(!best){ // ponto do caminho ao km «alvo» (interpolado) e o melhor sítio até 6 km dele
+      let j=1; while(j<cum.length-1&&cum[j]<alvo) j++; const f=Math.min(1,Math.max(0,(alvo-cum[j-1])/((cum[j]-cum[j-1])||1))), A=R.line[j-1], B=R.line[j], q={lat:A.lat+(B.lat-A.lat)*f,lon:A.lon+(B.lon-A.lon)*f};
+      for(const m of M){ if(Math.abs(m.lat-q.lat)>.07||Math.abs(m.lon-q.lon)>.09) continue; const d=dist(q.lat,q.lon,m.lat,m.lon); if(d>6) continue; const v=valorPausa(m)-d/3; if(v>bv){bv=v;best={m,at:alvo};} } }
+    if(best) out.push({...best,min:Math.round(best.at/kmh)}); }
+  return out;
+}
+function pausasHtml(I){ const L=pausasIda(I); if(!L.length) return '';
+  return '<div class="lenda pq"><div class="lk">☕ Pausa com sentido</div><div>Quem conduz deve parar a cada duas horas. Em vez de uma área de serviço, propomos:</div><ul>'+
+    L.map(p=>`<li><b>${esc(nomeVis(p.m))}</b> · ao fim de cerca de ${hmin(p.min)} de estrada (km ${Math.round(p.at)})${extraPausa(p.m)?'<br><small>Ao pé: '+esc(extraPausa(p.m))+'</small>':''}</li>`).join('')+
+    '</ul><div class="lf">Recomendação da ANSR: uma pausa de 15 a 20 minutos a cada 2 horas de condução.</div></div>'; }
 function drawIda(){
   if(!map||!ida||!ida.R) return;
   if(!ida.layer) ida.layer=L.layerGroup().addTo(map); ida.layer.clearLayers(); if(allLayer&&map.hasLayer(allLayer)) map.removeLayer(allLayer);

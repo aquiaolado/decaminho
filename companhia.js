@@ -10,7 +10,7 @@
   const NOMES={off:'Desligada',pouco:'Pouco (de 10 em 10 min)',vez:'De vez em quando (5 min)',muito:'Muito (2 min)'};
   const ler=(k,d)=>{ try{ return localStorage.getItem(k)||d; }catch(e){ return d; } };
   const gravar=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
-  let modo=ler('dc_comp','off'), pausa=false, ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false;
+  let modo=ler('dc_comp','off'), pausa=false, ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false, ultT=0, conducao=0, avisoPausa=0;
   const usados={}, passou=[], ditos=new Set();
   try{ JSON.parse(sessionStorage.getItem('dc_comp_ditos')||'[]').forEach(k=>ditos.add(k)); }catch(e){}
   const guardarDitos=()=>{ try{ sessionStorage.setItem('dc_comp_ditos',JSON.stringify([...ditos].slice(-400))); }catch(e){} };
@@ -88,7 +88,16 @@
     // fim da viagem: fecha o que ficou em aberto
     if(emGps&&!gps&&modo!=='off'&&pend){ const r=pend; pend=null; dizer('Antes de acabar: '+r.txt.replace(/^Lembras-te da pergunta\? /,'lembras-te da pergunta? ')); }
     emGps=gps;
-    if(p){ if(!ultPos||dist(ultPos.lat,ultPos.lon,p.lat,p.lon)>0.05){ ultPos={lat:p.lat,lon:p.lon}; ultMov=t; } }
+    if(p){ if(!ultPos||dist(ultPos.lat,ultPos.lon,p.lat,p.lon)>0.05){
+        // Pausa com sentido: conta só o tempo a conduzir (mais de 15 km/h) com o GPS ligado
+        if(gps&&ultPos&&ultT){ const dt=t-ultT, v=dist(ultPos.lat,ultPos.lon,p.lat,p.lon)/(dt/3600); if(dt<120&&v>15) conducao+=dt; }
+        ultPos={lat:p.lat,lon:p.lon}; ultMov=t; ultT=t; }
+      else if(t-ultMov>600){ conducao=0; avisoPausa=0; } }
+    if(gps&&p&&conducao>=110*60&&t-avisoPausa>1800&&typeof pausaPerto==='function'&&!(window.Voz&&Voz.aFalar())){
+      avisoPausa=t; const b=pausaPerto(p,typeof heading!=='undefined'?heading:null,15);
+      const vozOn=!document.getElementById('voz')||document.getElementById('voz').checked;
+      const txt='Já vais há quase duas horas ao volante. Que tal uma pausa'+(b?' em '+(curto(b.m)==='um dos sítios daqui'?short(b.m.nome):curto(b.m))+', daqui a uns '+Math.round(b.d)+' quilómetros'+(typeof extraPausa==='function'&&extraPausa(b.m)?', com '+extraPausa(b.m).replace(/^\S+\s/,'')+' ao pé':''):'')+'? Quinze minutos chegam para esticar as pernas.';
+      if(typeof toast==='function') toast('☕ '+txt); if(vozOn) dizer(txt); return; }
     if(modo==='off'||!p) return;
     if(pausa){ // guarda por onde passou, para contar numa frase quando voltar
       for(const {m,d} of perto(p,0.8)) if(d<0.8&&scoreOf(m)>=3&&!passou.includes(m)) passou.push(m);
