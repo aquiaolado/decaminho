@@ -61,13 +61,13 @@
 
   // ---------- desenho e fotografia ----------
   function svg(e, feitos){
-    feitos = feitos || {};
+    prep(); feitos = feitos || {};
     return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${e[8].map(([x, y], i) =>
       `<g class="esqn${feitos[e[5][i]] ? ' feito' : ''}" data-el="${e[5][i]}" tabindex="0" role="button" aria-label="${i + 1}: ${esc(nome(e[5][i]))}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y + 3.6}" text-anchor="middle">${i + 1}</text></g>`).join('')}</svg>`;
   }
   // a fotografia a mostrar: a tua marcação (por chave) ou uma das fotografias do esquema (comum/esquemas.json, campo fotos)
   function fotoDe(e, o){
-    if(o.img && o.chave && typeof DCV !== 'undefined'){ const m = o.chave.startsWith('foto:') ? o.m : DCV.marcas()[o.chave]; if(m && m.e === e[0]) return {src: o.img, pts: m.pts, tua: true}; }
+    if(o.img && o.chave && typeof DCV !== 'undefined'){ const m = o.chave.startsWith('foto:') ? o.m : (DCV.marcas ? DCV.marcas() : {})[o.chave]; if(m && m.e === e[0]) return {src: o.img, pts: m.pts, tua: true}; }
     const f = (e[9] || [])[0]; if(f) return {src: thumb(f.f), pts: f.pts, cred: f.f};
     return null;
   }
@@ -120,7 +120,7 @@
     else { q.erro = true; g.classList.add('mal'); setTimeout(() => g.classList.remove('mal'), 600); w.querySelectorAll(`.esqn[data-el="${certo}"]`).forEach(x => { x.classList.add('on'); setTimeout(() => x.classList.remove('on'), 900); }); }
   }
   function fimQuiz(w){ const s = EST.get(w), q = s.quiz, n = q.fila.length, tudo = q.certos === n; s.quiz = null; w.classList.remove('quiz');
-    let ganhou = false; if(tudo && typeof DCV !== 'undefined') ganhou = DCV.acertou(s.e[0]);
+    let ganhou = false; if(tudo && typeof DCV !== 'undefined' && DCV.acertou) ganhou = DCV.acertou(s.e[0]);
     caixa(w, `<p><b>${q.certos} de ${n} à primeira.</b> ${tudo ? 'Sem um erro! ' + (ganhou ? '⭐ Ganhaste a estrela deste esquema.' : '⭐') : q.certos >= n * .7 ? 'Muito bem.' : 'Mais uma vez?'}</p><p><button type="button" data-lerq>Outra vez</button></p>`);
     setTimeout(() => desenha(w), 1200); document.dispatchEvent(new CustomEvent('ler:acertos')); }
   // marcar os números numa fotografia
@@ -129,7 +129,7 @@
   function passoMarca(w){ const s = EST.get(w), k = s.marca; if(k.i >= s.e[5].length){ fimMarca(w); return; }
     caixa(w, `<p>Toca na fotografia onde está <b>${k.i + 1}. ${esc(nome(s.e[5][k.i]))}</b>.</p><p class="note">${esc((PID.get(s.e[5][k.i]) || [, , ''])[2])}</p><p><button type="button" data-lers>Não se vê, saltar</button> <button type="button" data-lerf>Acabar</button></p>`); }
   async function fimMarca(w){ const s = EST.get(w), pts = s.marca.pts.map(p => p && [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]); s.marca = null;
-    if(typeof DCV !== 'undefined'){ if(s.o.chave.startsWith('foto:')){ await DCV.marcaFoto(+s.o.chave.slice(5), s.e[0], pts); s.o.m = {e: s.e[0], pts}; } else DCV.marca(s.o.chave, s.e[0], pts); }
+    if(typeof DCV !== 'undefined' && DCV.marca){ if(s.o.chave.startsWith('foto:')){ await DCV.marcaFoto(+s.o.chave.slice(5), s.e[0], pts); s.o.m = {e: s.e[0], pts}; } else DCV.marca(s.o.chave, s.e[0], pts); }
     s.modo = pts.some(Boolean) ? 'foto' : 'desenho'; desenha(w);
     caixa(w, pts.some(Boolean) ? `<p><b>Guardado neste aparelho.</b> Marcaste ${pts.filter(Boolean).length} de ${pts.length} partes. Toca num número para rever.</p>` : '<p>Não marcaste nenhuma parte.</p>');
     const k = w.querySelector('[data-lerk]'); if(k) k.textContent = 'Marcar de novo'; document.dispatchEvent(new CustomEvent('ler:marcou')); }

@@ -92,6 +92,8 @@ def main():
             n = norm(nome)
             ditos = [p for p in cand if any(len(w) > 4 and w in n for w in re.findall(r'\w+', norm(p['nome'])))]
             cand = ditos or cand
+        # os próprios da terra (até 8 concelhos) antes dos de uma região inteira (17 nov 2026)
+        cand.sort(key=lambda p: len(p['concelhos']) > 8)
         x = {'id': e['id'], 'tipo': 'produtos', 'tipo_lugar': cat, 'nome': nome, 'lat': round(e['lat'], 6), 'lon': round(e['lon'], 6),
              'concelho': conc, 'produtos': [p['id'] for p in cand][:6]}
         for a, b in (('opening_hours', 'horario'), ('website', 'site'), ('contact:website', 'site'), ('wikidata', 'wikidata')):

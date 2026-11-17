@@ -539,6 +539,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
   <span class="st" id="st" role="status" aria-live="polite">GPS desligado</span>
   <button type="button" class="jogb inib" id="inib" title="Voltar à entrada: menu, perfis e tudo o que há">Início</button>
   <button type="button" class="jogb" id="jogb" title="Jogar em casa: viagem de ensaio, professor, aluno, visitante">Jogar</button>
+  <a class="jogb" id="lerb" href="ler/" style="text-decoration:none" title="Ler um monumento: 43 esquemas para tocar, ouvir e jogar">Ler</a>
   <button class="pri" id="go">Começar viagem</button>
 </header>
 <div id="map" role="region" aria-label="Mapa"></div>
@@ -608,12 +609,12 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script src="locais.js?v=34a37f218f"></script>
 <script src="porque.js?v=ed4ee01537"></script>
 <script src="desvio.js"></script>
-<script src="voz.js?v=1"></script>
-<script src="visita.js"></script>
+<script src="voz.js?v=80c466bba3"></script>
+<script src="visita.js?v=f7c1e99a34"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=fe9768b050'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1180,8 +1181,9 @@ function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(
   return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
-  const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,2); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
-  return nov.map(id=>{ const p=PID.get(id); return 'Palavra nova: '+p[1]+'. '+p[2]; }).join(' '); }
+  const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,1); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
+  // dita como conversa, sem anunciar «palavra nova» (soava a «palavra do Senhor», 17 nov 2026); só uma por sítio
+  return nov.map(id=>{ const p=PID.get(id); return 'Já agora, sabes o que quer dizer «'+p[1].replace(/^[A-ZÀ-Ý](?=[a-zà-ÿ])/,c=>c.toLowerCase())+'»? '+p[2]; }).join(' '); }
 // folha que abre ao tocar numa palavra
 function palFolha(id,m){ const p=PID.get(id); if(!p) return; const k=m?rkey(m):'', antes=DCV.onde(id).filter(x=>x[0]&&x[0]!==k&&x[1]), nova=DCV.aprende(id,k,m?nomeVis(m):'');
   const n=Object.keys(DCV.palavras()).length, es=PALAVRAS.e.filter(e=>e[5].includes(id));
@@ -2339,7 +2341,13 @@ function prodCard(m){
     (perto.length?`<div class="gs"><b>Onde provar e comprar aqui perto:</b> ${perto.map(o=>`${XICO[o.x.t]} ${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)} <small>(${km(o.d)})</small>`).join(' · ')}</div>`:'')+
     `<div class="lf">Falta um doce, um produto ou um ofício desta terra? <a href="${mailProd(m)}">Diz-nos</a>. Selos do registo europeu (eAmbrosia); inventário Produtos Tradicionais Portugueses (DGADR); sítios do OpenStreetMap.</div></div>`;
 }
-function prodVoz(m){ const l=produtosDe(m).filter(p=>p[1]!=='artesanato'), p=l.find(p=>p[1]==='doce')||l[0]; return p?'Já que estás em '+m.conc+', prova '+p[0].replace(/^(.)/,c=>c.toLowerCase())+'. '+frases(p[3],1):''; }
+// na voz, só o que é mesmo desta terra (até 8 concelhos; na terra, a doçaria primeiro); se só houver produtos de uma região
+// inteira, diz-se que é da região, para não sugerir o mesmo em dezenas de terras (17 nov 2026)
+let PRN=null;
+function prodVoz(m){ if(!prepProd()) return ''; if(!PRN){ PRN=new Map(); for(const l of Object.values(PRODUTOS.t)) for(const i of l) PRN.set(PRODUTOS.p[i],(PRN.get(PRODUTOS.p[i])||0)+1); }
+  const l=produtosDe(m).filter(p=>p[1]!=='artesanato'), prop=l.filter(p=>PRN.get(p)<=8), p=prop.find(p=>p[1]==='doce')||prop[0], min=t=>t.replace(/^(.)/,c=>c.toLowerCase());
+  if(p) return 'Já que estás em '+m.conc+', prova '+min(p[0])+'. '+frases(p[3],1);
+  return l[0]?'Por estas terras, prova-se '+min(l[0][0])+'. '+frases(l[0][3],1):''; }
 // na ida: as terras por onde passa o caminho (o local de património mais perto, de 8 em 8 km) e um produto de cada
 let PGR=null;
 function prodNoCaminho(line){
