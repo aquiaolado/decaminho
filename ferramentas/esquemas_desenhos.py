@@ -1,4 +1,4 @@
-"""Desenhos dos esquemas «Ler um monumento» acrescentados a 17 nov 2026 (lotes A e B).
+"""Desenhos dos esquemas «Ler um monumento» acrescentados a 17 nov 2026 (lotes A a F).
 
 Cada entrada: id → (viewBox, svg só com traço, [posição de cada número], pela ordem dos elementos em comum/esquemas.json).
 Desenhos próprios do De Caminho (CC BY 4.0), no mesmo estilo de traço dos sete primeiros (palavras_site.py).
@@ -473,3 +473,294 @@ D['convento'] = ('0 0 300 290', g(
     p('M200 130H244V172H200z'), p('M84 64H204V100H84z'), p(''.join(f'M{x} 64v36' for x in range(99, 204, 15)), 'stroke-width="1.3"'),
     p('M256 30v240M270 30v240M284 30v240', 'stroke-dasharray="2 6" stroke-width="3" opacity=".6"'), ''.join(f'<circle cx="263" cy="{y}" r="4"/>' for y in (60, 120, 180))),
     [(50, 150), (140, 160), (100, 238), (160, 241), (222, 241), (144, 82), (222, 151), (277, 210)])
+
+# ---------- Lote D (tipos de edifício mais representados, 17 nov 2026) ----------
+# quinta: solar, capela-privativa, portao, adega, lagar, eira, pombal
+D['quinta'] = ('0 0 340 270', g(
+    p('M10 256H330', 'opacity=".5"'),
+    p('M110 110H230V180H110z'), p('M104 110L170 84L236 110'), p('M126 124h16v20h-16zM162 124h16v20h-16zM198 124h16v20h-16zM126 152h16v20h-16zM198 152h16v20h-16z', 'stroke-width="1.4"'), p('M162 180v-24h16v24'),
+    p('M40 130H90V180H40z'), p('M36 130L65 108L94 130'), p('M65 108v-16M59 98h12'), p('M57 180v-18a8 8 0 0 1 16 0v18'),
+    p('M10 240H150M190 240H330'), p('M10 228H150M190 228H330', 'opacity=".5"'), p('M146 244V200h8v44M186 244V200h8v44'), p('M154 210a16 16 0 0 1 32 0'), p('M160 240V214M166 240V210M172 240V210M178 240V214', 'stroke-width="1.3"'),
+    p('M244 140H320V180H244z'), p('M240 140L282 124L324 140'), '<circle cx="262" cy="166" r="8"/><circle cx="282" cy="166" r="8"/><circle cx="302" cy="166" r="8"/>',
+    p('M250 196H310V226H250z'), p('M246 196L280 184L314 196'), p('M256 206h48M300 200v22', 'stroke-width="1.4"'),
+    '<ellipse cx="80" cy="210" rx="46" ry="13"/>', p('M42 210h76M80 199v22', 'stroke-width="1.2" opacity=".6"'),
+    p('M290 124V68M318 124V68'), '<ellipse cx="304" cy="68" rx="14" ry="5"/>', p('M288 68L304 48L320 68'), p('M296 84h4M308 84h4M296 98h4M308 98h4M302 112h4', 'stroke-width="2.4"')),
+    [(170, 100), (50, 118), (170, 256), (282, 148), (230, 212), (80, 232), (276, 60)])
+
+# centro (planta): cerca, porta-vila, rua-direita, rossio, igreja-matriz, misericordia, pacos-concelho, pelourinho, judiaria
+_jud = ''.join(f'M{x} {y}h{w}v14h-{w}z' for x, y, w in ((222, 182, 18), (244, 182, 22), (270, 184, 16), (224, 200, 26), (254, 200, 14), (272, 202, 16), (228, 218, 20), (252, 218, 24)))
+D['centro'] = ('0 0 320 290', g(
+    p('M160 14C260 14 306 80 306 150C306 220 250 266 160 266C70 266 14 220 14 150C14 80 60 14 160 14Z', 'stroke-width="4" opacity=".75"'),
+    ''.join(f'<circle cx="{x}" cy="{y}" r="6"/>' for x, y in ((60, 50), (260, 50), (300, 150), (20, 150), (64, 246), (256, 246))),
+    p('M136 258h12v22h-12zM172 258h12v22h-12z'), p('M148 268h24', 'stroke-dasharray="3 3"'),
+    p('M152 258L146 162M168 258L162 162'),
+    p('M116 112H204V162H116z', 'stroke-dasharray="5 4"'),
+    p('M150 40h20v20h22v14h-22v30h-20v-30h-22v-14h22z'),
+    p('M82 120h30v28h-30z'), p('M97 126v12M92 131h10', 'stroke-width="1.5"'),
+    p('M208 118h34v30h-34z'), p('M218 118v-10h14v10'),
+    '<circle cx="160" cy="137" r="8"/>', f'<circle cx="160" cy="137" r="2.5" {F}/>',
+    p(_jud, 'stroke-width="1.4"'),
+    p('M40 120h30v20h-30zM44 160h34v18h-34zM70 196h30v18h-30zM110 196h28v16h-28zM190 70h30v20h-30zM96 70h30v20h-30z', 'stroke-width="1.2" opacity=".5"')),
+    [(46, 84), (196, 270), (134, 214), (128, 176), (196, 52), (97, 106), (225, 104), (182, 130), (256, 166)])
+
+# museu (planta): bilheteira, percurso, sala-exposicao, vitrina, legenda-peca, reserva, restauro
+D['museu'] = ('0 0 320 240', g(
+    p('M10 10H310V230H10z'), p('M10 230h0M40 230h34', 'stroke="#fff" stroke-width="5"'), p('M40 222v8M74 222v8', 'stroke-width="1.2"'),
+    p('M84 10V170M84 200V230'), p('M236 10V110M236 130V230', 'stroke-dasharray="6 4"'),
+    p('M22 184h44v12h-44z'), '<circle cx="44" cy="204" r="5"/>',
+    p('M57 222C57 170 100 190 112 150S170 40 190 100S210 190 150 206S100 220 98 222', 'stroke-dasharray="2 6" stroke-width="3"'), p('M104 218l-6 4 7 3', 'stroke-width="2.4"'),
+    p('M130 60h44v40h-44z'), p('M146 94q-6-10 0-22h12q6 12 0 22z', 'stroke-width="1.4"'),
+    p('M178 104h22v12h-22z'), p('M182 108h14M182 112h10', 'stroke-width="1"'),
+    p('M90 140h20v60h-20zM210 30h16v60h-16z', 'opacity=".6"'),
+    p('M246 24h54M246 46h54M246 68h54M246 90h54'), p('M256 18v6M276 18v6M262 40v6M288 40v6M252 62v6M282 62v6', 'stroke-width="3"'),
+    p('M250 170h46v26h-46z'), p('M254 196v14M292 196v14'), p('M286 170V146l-14-6'), p('M266 140l12 6-6 6z', 'stroke-width="1.5"')),
+    [(44, 174), (74, 160), (150, 130), (152, 48), (214, 124), (268, 104), (272, 214)])
+
+# estatua: estatua, alegoria, pedestal, baixo-relevo, epigrafe, gradeamento
+D['estatua'] = ('0 0 260 320', g(
+    '<circle cx="130" cy="58" r="9"/>', p('M122 70h16l5 50h-26z'), p('M124 120l-2 20M136 120l2 20'), p('M138 76l18-24M122 76l-8 28'), p('M112 140h36'),
+    p('M44 222q-10 18-6 40h24q6-20-6-40z'), '<circle cx="50" cy="212" r="7"/>', p('M56 222l18-14'), '<circle cx="78" cy="202" r="6"/>',
+    p('M90 150H170V250H90z'), p('M84 140h92v10h-92z'), p('M76 250h108v14H76z'), p('M60 264h140v12H60z'),
+    p('M98 160h64v32h-64z'), '<circle cx="114" cy="170" r="3.5"/><circle cx="130" cy="168" r="3.5"/><circle cx="146" cy="170" r="3.5"/>', p('M114 174v12M130 172v14M146 174v12M110 180h8M140 180h12', 'stroke-width="1.4"'),
+    p('M102 208h56M106 218h48M112 228h36', 'stroke-width="1.4"'),
+    p('M20 304H240M20 284H240'), p(''.join(f'M{x} 304V276l-3 5M{x} 276l3 5' for x in range(28, 240, 16)), 'stroke-width="1.4"')),
+    [(160, 46), (28, 236), (182, 236), (176, 176), (130, 242), (230, 294)])
+
+# barragem: albufeira, paredao, coroamento, descarregador, comporta, central, escada-peixe
+D['barragem'] = ('0 0 320 245', g(
+    p('M0 70L60 70L110 206M320 70L260 70L210 206', 'opacity=".55"'),
+    p(ondas(0, 320, 28, 3, 24), 'opacity=".6"'), p(ondas(10, 310, 42, 3, 30), 'opacity=".5"'), p(ondas(20, 300, 56, 3, 26), 'opacity=".4"'),
+    p('M60 72Q160 112 260 72'), p('M60 72L110 204Q160 218 210 204L260 72'), p('M90 120Q160 150 230 120M100 160Q160 186 220 160', 'opacity=".4"'),
+    p('M58 64Q160 104 262 64'),
+    p('M244 82L282 208M258 78L298 208'), p('M252 110h16M262 140h16M272 170h16', 'stroke-width="1.4"'),
+    p('M150 92h20v16h-20z'), p('M146 92V80h28v12', 'stroke-width="1.4"'),
+    p('M130 210h60v26h-60z'), p('M126 210l34-12 34 12'), p('M140 220h8v8h-8zM172 220h8v8h-8z', 'stroke-width="1.3"'),
+    p('M68 92h10v12h10v12h10v12h10v12h10v12h10v12h10', 'stroke-width="1.6"'), p(ondas(196, 320, 230, 3, 22), 'opacity=".6"')),
+    [(160, 20), (184, 150), (82, 54), (300, 120), (184, 98), (210, 230), (66, 128)])
+
+# correios: letreiro, marco-correio, balcao, apartados, telegrafo, relogio
+D['correios'] = ('0 0 330 250', g(
+    p('M10 236H320', 'opacity=".5"'),
+    p('M60 72H260V236H60z'), p('M50 72L160 34L270 72'),
+    p('M84 82H236V102H84z'), p('M100 92h20M128 92h64M200 92h20', 'stroke-width="3"'),
+    p('M286 236V178a12 12 0 0 1 24 0V236z'), p('M292 188h12', 'stroke-width="2.6"'), p('M286 204h24', 'stroke-width="1.2"'),
+    p('M74 120h56v84H74z'), p('M78 176h48v12h-48zM84 188v16M120 188v16', 'stroke-width="1.6"'), '<circle cx="96" cy="166" r="5"/>',
+    p('M190 120h56v84h-56z'), p(grelha(190, 120, 246, 204, 12), 'stroke-width="1.2"'),
+    p('M144 236V176a16 16 0 0 1 32 0V236'),
+    p('M28 236V60M18 70h20M18 82h20'), p('M38 70Q50 80 60 76M38 82Q50 92 60 88', 'stroke-width="1.2"'), p('M18 70Q4 90 0 96M18 82Q6 98 0 106', 'stroke-width="1.2"'),
+    '<circle cx="160" cy="56" r="13"/>', p('M160 56V48M160 56l6 4', 'stroke-width="1.6"')),
+    [(160, 112), (298, 162), (102, 212), (218, 212), (28, 46), (186, 46)])
+
+# fabrica: chamine-fabrica, shed, casa-maquinas, caldeira-vapor, levada, armazem, bairro-operario
+_shed = 'M128 210V120' + 'l20-26v26' * 7
+D['fabrica'] = ('0 0 350 250', g(
+    p('M34 214L42 30h18l8 184'), p('M40 70h22M38 120h26M37 170h28', 'stroke-width="1.4"'), p('M40 30h22', 'stroke-width="4"'),
+    p(_shed + 'V210'), p(''.join(f'M{148 + 20 * i} 96v18' for i in range(7)), 'stroke-width="1.2" opacity=".6"'),
+    p('M72 120H128V214H72z'), p('M72 120l28-16 28 16'), p('M86 170V140a14 14 0 0 1 28 0v30', 'stroke-width="1.4"'),
+    p('M84 186h32a8 8 0 0 1 0 16h-32a8 8 0 0 1 0-16z'), p('M84 194H66', 'stroke-width="2.4"'),
+    p(ondas(0, 350, 230, 3, 22), 'opacity=".7"'), p(ondas(10, 340, 242, 3, 26), 'opacity=".4"'),
+    p('M270 130H336V214H270z'), p('M266 130l37-20 37 20'), p('M290 214v-30h26v30'),
+    p(''.join(f'M{x} 90V72l11-10 11 10V90' for x in range(200, 330, 26)), 'stroke-width="1.4" opacity=".7"'),
+    p('M10 214H340', 'opacity=".6"')),
+    [(22, 60), (198, 140), (100, 104), (100, 176), (300, 236), (312, 196), (240, 54)])
+
+# termas: nascente, buvete, balneario-termal, grande-hotel, parque-termal, coreto
+D['termas'] = ('0 0 340 260', g(
+    p('M150 34H322V124H150z'), p('M146 34l12-14h156l12 14'), p(grelha(150, 34, 322, 124, 22), 'stroke-width="1" opacity=".55"'), p('M222 124v-20h28v20'),
+    p('M18 84H140V144H18z'), p('M14 84h130'), p(''.join(f'M{x} 144v-28a10 10 0 0 1 20 0v28' for x in (26, 54, 82, 110)), 'stroke-width="1.5"'),
+    p('M62 220V180h56v40'), p('M56 180q34-34 68 0z'), p('M90 146v-6'), p('M84 200h12v-8', 'stroke-width="1.6"'), p('M82 210h8v6h-8z', 'stroke-width="1.3"'),
+    p('M14 246q20-14 40 0'), p('M26 236q-4-8 0-14q4-8 0-14M38 236q-4-8 0-14q4-8 0-14', 'stroke-width="1.4"'), p(ondas(10, 70, 246, 2, 14), 'opacity=".6"'),
+    ''.join(f'<circle cx="{x}" cy="{y}" r="11"/><path d="M{x} {y + 11}v14"/>' for x, y in ((156, 160), (178, 196), (150, 220), (310, 160))),
+    p('M130 252Q200 230 330 250', 'stroke-dasharray="4 4" opacity=".6"'),
+    p('M220 230V190M290 230V190M244 230V190M266 230V190', 'stroke-width="1.5"'), p('M214 230h82'), p('M210 190L255 164L300 190z'), p('M255 164v-8')),
+    [(46, 214), (90, 130), (40, 70), (236, 22), (190, 170), (255, 210)])
+
+# ---------- Lote E (pormenores) ----------
+# coluna: base-coluna, fuste, capitel, dorica, jonica, corintia, entablamento, arquitrave, friso, cornija
+_fl = lambda cx: ''.join(f'M{cx + d} 102V248' for d in (-10, -4, 4, 10))
+D['coluna'] = ('0 0 320 310', g(
+    p('M14 28H306V44H14z'), p('M26 44H294V62H26z'), p(''.join(f'M{x} 44v18M{x + 6} 44v18' for x in range(40, 290, 30)), 'stroke-width="1.3"'), p('M26 62H294V80H26z'), p('M26 71H294', 'stroke-width="1.2"'),
+    p('M50 248V102h40V248'), p('M44 80h52v10H44zM48 90q22 14 44 0'), p(_fl(70), 'stroke-width="1.1" opacity=".7"'),
+    p('M142 248V102h36V248'), p('M136 82h48v8h-48z'), p(arco(140, 94, 8, 0, 359)), p(arco(180, 94, 8, 0, 359)), '<circle cx="140" cy="94" r="3"/><circle cx="180" cy="94" r="3"/>', p(_fl(160), 'stroke-width="1.1" opacity=".7"'),
+    p('M136 248h48v8h-48zM132 256h56v10h-56z'),
+    p('M232 248V102h36V248'), p('M226 80h48l-6 22h-36z'), p('M234 102q-6-8 0-16M266 102q6-8 0-16M250 102q-6-10 0-20q6 10 0 20M240 92q4-6 10-8M260 92q-4-6-10-8', 'stroke-width="1.4"'), p(_fl(250), 'stroke-width="1.1" opacity=".7"'),
+    p('M226 248h48v8h-48zM222 256h56v10h-56z'),
+    p('M10 266H310V280H10z')),
+    [(196, 262), (160, 176), (200, 92), (70, 296), (160, 296), (250, 296), (300, 16), (110, 71), (110, 53), (80, 16)])
+
+# abobada: abobada, berco, aresta, nervuras, fecho, misula, tramo
+_bay = ''.join(f'M{x} 206Q{x} 162 {x + 50} 152Q{x + 100} 162 {x + 100} 206' for x in (20, 120, 220))
+D['abobada'] = ('0 0 340 260', g(
+    p('M20 110V90a40 40 0 0 1 80 0V110'), p('M42 98V82a26 26 0 0 1 52 0V98'), p('M20 90L42 82M100 90L94 82M60 50L68 56', 'stroke-width="1.4"'),
+    p('M130 30H210V110H130z'), p('M130 30L210 110M210 30L130 110', 'stroke-width="1.2"'),
+    p('M240 30H320V110H240z'), p('M240 30L320 110M320 30L240 110', 'stroke-width="6" opacity=".3"'), p('M240 30L320 110M320 30L240 110'), '<circle cx="280" cy="70" r="7"/>',
+    p('M10 146H330M10 240H330'), p(_bay), p(''.join(f'M{x - 8} 206h16l-4 10h-8z' for x in (20, 120, 220, 320))), p('M120 226v6h100v-6', 'stroke-width="1.6"')),
+    [(70, 174), (60, 124), (170, 124), (256, 50), (300, 90), (136, 222), (170, 250)])
+
+# tumulo: arcossolio, arca, jacente, animal-pes, epitafio, brasao
+D['tumulo'] = ('0 0 320 260', g(
+    p('M40 244V120Q160 20 280 120V244'), p('M56 244V126Q160 44 264 126V244'),
+    p('M70 170H250V244H70z'), p('M64 160H256V170H64z'),
+    p('M76 150h20v10h-20z'), '<circle cx="92" cy="144" r="8"/>', p('M100 142Q170 132 228 146L230 160H100z'), p('M146 140l4-10 4 10', 'stroke-width="1.5"'),
+    p('M232 160q2-20 18-18l6-8 3 10q6 6-2 16z'),
+    p('M84 188h70M84 200h70M84 212h54', 'stroke-width="1.4"'),
+    p(escudo(208, 206, 30, 38)), p('M193 198h30', 'stroke-width="1.4"'),
+    p('M20 244H300', 'opacity=".5"')),
+    [(160, 60), (160, 230), (150, 120), (268, 140), (100, 226), (236, 224)])
+
+# talha: talha, folha-ouro, coluna-torsa, parras, putti, trono, dossel, sanefa
+_tor = lambda x: f'M{x} 110V280M{x + 20} 110V280' + ''.join(f'M{x} {y}L{x + 20} {y + 12}' for y in range(114, 270, 12))
+D['talha'] = ('0 0 280 320', g(
+    p('M30 300V90Q140 10 250 90V300'),
+    p(_tor(46)), p(_tor(214)),
+    ''.join(f'<circle cx="{x}" cy="{y}" r="3.5"/>' for x in (44, 70, 212, 238) for y in (140, 180, 220, 260)),
+    p('M80 280V120Q140 52 200 120V280'),
+    p('M100 280h80M106 266h68M112 252h56M118 238h44M124 224h32M130 210h20'), p('M100 280L130 210M180 280L150 210', 'stroke-width="1.3"'), '<circle cx="140" cy="198" r="8"/>', p(raios(140, 198, 10, 16, range(0, 360, 30)), 'stroke-width="1.2"'),
+    p('M110 62h60l-6 14h-48z'), p('M114 76v8M140 76v8M166 76v8', 'stroke-width="1.4"'),
+    p('M86 112q14 14 27 0q14 14 27 0q14 14 27 0q14 14 27 0'),
+    '<circle cx="56" cy="78" r="6"/><circle cx="224" cy="78" r="6"/>', p('M48 82q-10-8-12 4M64 82q10-8 12 4M216 82q-10-8-12 4M232 82q10-8 12 4', 'stroke-width="1.4"'),
+    p('M100 40l3 6 6 3-6 3-3 6-3-6-6-3 6-3zM186 300l3 6 6 3-6 3-3 6-3-6-6-3 6-3z', 'stroke-width="1.2"'),
+    p('M20 300H260', 'opacity=".5"')),
+    [(140, 26), (88, 40), (36, 200), (82, 160), (56, 98), (140, 246), (140, 50), (196, 132)])
+
+# teto: masseira, caixotoes, florao, sanca, quadratura, estuque
+D['teto'] = ('0 0 340 245', g(
+    p('M20 130V84M100 130V84'), p('M20 84L42 52H78L100 84'), p('M28 72L44 52M36 72L50 52M46 84V52M74 84V52', 'stroke-width="1.1" opacity=".6"'), p('M14 130H106', 'opacity=".5"'),
+    p('M120 30H220V130H120z'), p(grelha(120, 30, 220, 130, 33), 'stroke-width="1.6"'),
+    p(''.join(f'M{x + 6} {y + 6}h21v21h-21z' for x in (120, 153, 186) for y in (30, 63, 96)), 'stroke-width="1"'),
+    '<circle cx="170" cy="80" r="5"/>', p(raios(170, 80, 6, 10, range(0, 360, 45)), 'stroke-width="1.3"'),
+    p('M230 30H330V130H230z'), p('M254 54H306V106H254z'), p('M230 30L254 54M330 30L306 54M230 130L254 106M330 130L306 106'),
+    '<circle cx="280" cy="80" r="14"/>', p('M272 84q4-8 10-4q6-6 10 2', 'stroke-width="1.3"'), p('M242 38v86M318 38v86', 'stroke-width="1" opacity=".5"'),
+    p('M10 160H330'), p('M10 236V210Q10 160 60 160M330 236V210Q330 160 280 160'),
+    p('M90 162q20 18 40 0q20 18 40 0q20 18 40 0q20 18 40 0', 'stroke-width="1.5"'), '<circle cx="170" cy="166" r="6"/>', p('M84 162l-6 10M256 162l6 10', 'stroke-width="1.4"')),
+    [(60, 108), (206, 120), (186, 98), (30, 188), (300, 118), (210, 194)])
+
+# mosaico: mosaico, tesselas, emblema, orla, entrancado, no-salomao
+_no = lambda cx, cy: (f'<ellipse cx="{cx}" cy="{cy}" rx="16" ry="6" transform="rotate(45 {cx} {cy})"/>'
+                      f'<ellipse cx="{cx}" cy="{cy}" rx="16" ry="6" transform="rotate(-45 {cx} {cy})"/>')
+D['mosaico'] = ('0 0 300 260', g(
+    p('M20 20H280V240H20z'), p('M36 36H264V224H36z'),
+    p(''.join(f'M{x} 20l10 16l10-16' for x in range(20, 280, 20)) + ''.join(f'M{x} 240l10-16l10 16' for x in range(20, 280, 20)), 'stroke-width="1.2"'),
+    p('M52 52H248V208H52z'), p('M64 64H236V196H64z'),
+    p(ondas(52, 244, 58, 4, 16) + ondas(52, 244, 202, 4, 16), 'stroke-width="1.4"'),
+    p('M60 58' + ''.join('q4 4 8 0t8 0' for _ in range(12)) + 'M60 202' + ''.join('q4 4 8 0t8 0' for _ in range(12)), 'stroke-width="1.2" opacity=".6"'),
+    p('M110 90H190V170H110z'), p('M126 130q24-22 48 0q-24 22-48 0zM174 130l10-8v16z', 'stroke-width="1.6"'), '<circle cx="138" cy="127" r="2"/>',
+    _no(88, 96), _no(212, 96), _no(88, 164), _no(212, 164),
+    p(grelha(130, 176, 170, 194, 5), 'stroke-width=".9"'), p('M130 176H170V194H130z', 'stroke-width="1.2"')),
+    [(150, 252), (184, 185), (150, 78), (28, 130), (58, 130), (88, 124)])
+
+# sinos: corucheu, cata-vento, ventana, sino, badalo, relogio, escada-caracol
+D['sinos'] = ('0 0 240 320', g(
+    p('M70 304V140H170V304'), p('M66 140V80H174V140'), p('M62 80L120 34L178 80'),
+    p('M120 34V10'), p('M106 18h28l-6-5M134 18l-6 5M106 18l-6-5v10z', 'stroke-width="1.6"'),
+    p('M84 136V100a14 14 0 0 1 28 0V136'), p('M128 136V100a14 14 0 0 1 28 0V136'),
+    p('M88 110q10-8 20 0l4 18h-28z'), p('M132 110q10-8 20 0l4 18h-28z', 'opacity=".55"'),
+    p('M98 128v5'), '<circle cx="98" cy="136" r="3"/>',
+    '<circle cx="120" cy="176" r="16"/>', p('M120 176V166M120 176l7 4', 'stroke-width="1.6"'),
+    p('M170 304V156M196 304V156'), p('M166 156L183 132L200 156'), p(''.join(f'M170 {y}L196 {y - 12}' for y in range(180, 304, 24)), 'stroke-width="1.3"'),
+    p('M108 304v-36a12 12 0 0 1 24 0v36'), p('M20 304H220', 'opacity=".5"')),
+    [(92, 58), (150, 12), (148, 94), (78, 112), (100, 152), (148, 186), (214, 230)])
+
+# ponte-ferro: arco-metalico, trelica, tabuleiro, pilar, rebites, encontro, guarda
+D['ponte-ferro'] = ('0 0 340 235', g(
+    p(ondas(0, 340, 206, 3, 24), 'opacity=".6"'), p(ondas(10, 330, 218, 3, 30), 'opacity=".35"'),
+    p('M8 204V118H48V204'), p('M292 204V118H332V204'), p('M8 140H48M8 162H48M8 184H48M292 140H332M292 162H332M292 184H332', 'stroke-width="1.1" opacity=".6"'),
+    p('M48 104H292M48 116H292'),
+    p('M48 96H292'), p(''.join(f'M{x} 96v8' for x in range(56, 292, 16)) + ''.join(f'M{x} 96l8 8M{x + 8} 96l-8 8' for x in range(56, 284, 16)), 'stroke-width="1.1"'),
+    p('M86 200Q170 90 254 200'), p('M100 200Q170 110 240 200'),
+    p('M100 156L112 116L124 136L136 116L148 126L160 116L172 122L184 116L196 126L208 116L220 136L232 116L242 156', 'stroke-width="1.3"'),
+    p('M74 204V116M86 204V116M254 204V116M266 204V116'), p('M74 140h12M74 170h12M254 140h12M254 170h12', 'stroke-width="1.2"'),
+    ''.join(f'<circle cx="80" cy="{y}" r="1.8" {F}/>' for y in range(124, 200, 10)),
+    '<circle cx="300" cy="66" r="22" stroke-dasharray="3 3"/>', p('M288 56h24v20h-24z', 'stroke-width="1.3"'), ''.join(f'<circle cx="{x}" cy="{y}" r="2.6" {F}/>' for x in (294, 306) for y in (61, 71)), p('M284 82L268 104', 'stroke-dasharray="2 3" stroke-width="1.2"')),
+    [(170, 160), (130, 140), (160, 92), (60, 180), (300, 30), (28, 108), (90, 84)])
+
+# ---------- Lote F (extra) ----------
+# lagar: pio, galgas, capachos, prensa, vara-lagar, tarefas, fornalha
+D['lagar'] = ('0 0 340 245', g(
+    p('M10 226H330', 'opacity=".5"'),
+    '<ellipse cx="80" cy="194" rx="52" ry="14"/>', p('M28 194v20q52 22 104 0v-20'),
+    '<ellipse cx="68" cy="166" rx="9" ry="28"/><ellipse cx="96" cy="166" rx="9" ry="28"/>', p('M82 126V194M68 166h28M82 130L150 112', 'stroke-width="1.6"'),
+    ''.join(f'<ellipse cx="190" cy="{y}" rx="28" ry="5"/>' for y in (172, 180, 188, 196, 204)),
+    p('M152 210V108M228 210V108'), p('M158 164h64', 'stroke-width="3"'),
+    p('M140 116L320 142'), p('M138 108v16', 'stroke-width="3"'), p('M310 142V196'), p('M306 150l8 4M306 160l8 4M306 170l8 4M306 180l8 4', 'stroke-width="1.2"'), p('M294 196h32v24h-32z'),
+    p('M228 214h14M244 206h22v18h-22zM270 206h20v18h-20z'), p(ondas(246, 290, 214, 1.5, 10), 'stroke-width="1.2"'),
+    p('M20 100V56a24 24 0 0 1 48 0V100z'), p('M34 98q-4-10 4-16q0 8 6 4q4 6-2 12', 'stroke-width="1.4"'), p('M30 70h28', 'stroke-width="1.2"'), p('M44 32V10', 'stroke-width="3"')),
+    [(40, 216), (82, 152), (190, 160), (152, 94), (272, 124), (256, 234), (78, 64)])
+
+# forno: forno-comunitario, boca-forno, abobada, chamine, pa-forno, amassadeira
+D['forno'] = ('0 0 320 245', g(
+    p('M10 226H310', 'opacity=".5"'),
+    p('M30 226V100H232V226'), p('M22 100L131 50L240 100'),
+    p('M60 226V164H190V226'), p('M70 164Q125 84 180 164'), p(grelha(60, 164, 190, 226, 16), 'stroke-width=".9" opacity=".45"'),
+    p('M110 164V148a15 15 0 0 1 30 0V164'), p('M116 160q4-8 8-2q4-8 8 2', 'stroke-width="1.3"'),
+    p('M190 78V36h20v46'), p('M196 30q4-6 0-12q-4-6 0-12', 'stroke-width="1.3" opacity=".6"'),
+    p('M206 224L218 112'), p('M212 118l-6-14h24l-6 14z'),
+    p('M246 176l6 20h52l6-20z'), p('M252 196v28M304 196v28'), p('M260 186h36', 'stroke-width="1.3"')),
+    [(70, 120), (150, 176), (98, 132), (226, 48), (230, 150), (278, 166)])
+
+# mergulho: fonte-mergulho, arco, cantaria, degraus, tanque, nicho
+D['mergulho'] = ('0 0 300 260', g(
+    p('M40 236V116L150 44L260 116V236'),
+    p('M80 236V146Q150 72 220 146V236'),
+    p('M40 140H80M220 140H260M40 166H80M220 166H260M40 192H80M220 192H260M40 218H80M220 218H260M60 116V140M240 116V140M60 166V192M240 166V192M70 140V166M230 140V166', 'stroke-width="1.1" opacity=".7"'),
+    p('M86 176h128M92 186h116M98 196h104'),
+    p(ondas(100, 200, 214, 3, 20)), p(ondas(104, 196, 226, 2, 16), 'opacity=".5"'),
+    p('M138 96V80a12 12 0 0 1 24 0V96z'), p('M150 90V78M145 82h10', 'stroke-width="1.4"'),
+    p('M20 236H280', 'opacity=".5"')),
+    [(150, 30), (106, 132), (60, 204), (232, 184), (150, 246), (184, 84)])
+
+# touros (planta): arena, barreira, trincheira, bancadas, presidencia, toril, curros
+D['touros'] = ('0 0 340 300', g(
+    '<circle cx="170" cy="140" r="68"/>', '<circle cx="170" cy="140" r="74" stroke-width="4"/>', '<circle cx="170" cy="140" r="84" stroke-dasharray="4 4"/>',
+    '<circle cx="170" cy="140" r="126"/>', p(raios(170, 140, 88, 124, range(0, 360, 15)), 'stroke-width="1.1" opacity=".6"'),
+    p(''.join(arco(170, 140, r, 0, 359.9) for r in (98, 110)), 'stroke-width="1" opacity=".45"'),
+    p('M150 6h40v20h-40z'), p('M146 6l24-6 24 6', 'stroke-width="1.5"'),
+    p('M160 212h20v14h-20z'), p('M170 212v14', 'stroke-width="1.2"'),
+    p('M132 270h76v24h-76z'), p('M157 270v24M182 270v24'), p('M170 226V270', 'stroke-dasharray="3 3"')),
+    [(140, 120), (232, 120), (100, 72), (270, 50), (210, 16), (196, 226), (226, 282)])
+
+# brasileiro: torna-viagem, mirante, platibanda, fogareu, azulejo, gradeamento, palmeira
+D['brasileiro'] = ('0 0 320 280', g(
+    p('M10 264H310', 'opacity=".5"'),
+    p('M60 264V112H240V264'),
+    p('M54 112H246V96H54z'), p(''.join(f'M{x} 98v12' for x in range(66, 240, 10)), 'stroke-width="1.1"'),
+    p('M126 96V54H174V96'), p('M120 54h60l-30-18z'), p('M136 66h10v18h-10zM154 66h10v18h-10z', 'stroke-width="1.3"'),
+    ''.join(f'<path d="M{x - 6} 96v-6h12v6M{x - 4} 90q-4-10 4-14q8 4 4 14"/><path d="M{x} 76q-3-6 0-10q3 4 0 10" stroke-width="1.3"/>' for x in (58, 242)),
+    p(''.join(f'M{x} {y}l7 7l-7 7l-7-7z' for x in range(76, 230, 14) for y in (124, 210, 238) if not (110 < x < 190 and y > 200)), 'stroke-width=".9" opacity=".7"'),
+    p('M82 150h28v46h-28zM190 150h28v46h-28z'), p('M132 264V170a18 18 0 0 1 36 0V264'),
+    p('M76 196h40M184 196h40'), p(''.join(f'M{x} 196v-14' for x in list(range(80, 116, 6)) + list(range(188, 224, 6))), 'stroke-width="1.2"'), p('M76 182h40M184 182h40', 'stroke-width="1.2"'),
+    p('M284 264Q278 200 290 140'), p('M290 140q-26-6-36 10M290 140q-20-18-36-10M290 140q6-24 22-28M290 140q20-6 28 10M290 140q4 20-6 30', 'stroke-width="1.6"')),
+    [(150, 250), (194, 50), (110, 82), (42, 76), (68, 138), (100, 214), (306, 190)])
+
+# artenova: arte-nova, linha-curva, ferro-forjado, vitral, azulejo, carranca
+D['artenova'] = ('0 0 260 320', g(
+    p('M40 300V70Q70 40 100 52Q130 10 160 52Q190 40 220 70V300'),
+    p('M100 52Q130 30 160 52', 'stroke-width="1.3"'), p('M54 90Q80 60 110 80M206 90Q180 60 150 80', 'stroke-width="1.4"'),
+    p('M84 210V120Q130 80 176 120V210z'), p('M130 100V210M84 160H176M130 150q-26-24-20-46M130 150q26-24 20-46M110 190q20-20 40 0', 'stroke-width="1.2"'), '<circle cx="130" cy="150" r="10" stroke-width="1.4"/>',
+    p('M76 214h108'), p('M80 214v20M180 214v20M76 234h108'), p('M96 234q-4-14 8-14q8 2 4 10M124 234q-6-16 6-18q12 2 6 12M156 234q-4-14 8-14q8 2 4 10', 'stroke-width="1.4"'),
+    p('M50 246H210V262H50z'), p(''.join(f'M{x} 262q-6-10 0-16q6 6 0 16' for x in range(62, 210, 20)), 'stroke-width="1.1"'),
+    p('M108 300V280q22-24 44 0v20'),
+    '<circle cx="130" cy="96" r="9"/>', p('M126 94h1M133 94h1M126 100q4 3 8 0', 'stroke-width="1.6"'),
+    p('M20 300H240', 'opacity=".5"')),
+    [(220, 300), (70, 46), (196, 226), (150, 180), (220, 254), (152, 92)])
+
+# padrao: padrao, cruz-cristo, esfera, brasao, epigrafe, fuste, plinto
+D['padrao'] = ('0 0 220 320', g(
+    p('M86 280V146h28v134'), p('M76 146V94h48v52z'), p('M72 94h56M72 146h56'),
+    p(escudo(100, 120, 30, 36)), quinas(100, 117, 5),
+    p('M100 90V30'), p('M92 30h16l-4 8 14-4v12l-14-4 4 8h-16l4-8-14 4V34l14 4z', 'stroke-width="1.6"'),
+    '<circle cx="100" cy="206" r="13"/>', '<ellipse cx="100" cy="206" rx="13" ry="5"/>', p('M90 198L110 214M100 193v26', 'stroke-width="1.2"'),
+    p('M58 280h84v14H58zM44 294h112v14H44z'), p('M66 286h68', 'stroke-width="1"'), p('M52 300h96', 'stroke-width="1"'),
+    p('M10 308H210', 'opacity=".5"')),
+    [(150, 70), (126, 36), (126, 206), (140, 120), (172, 300), (126, 252), (30, 290)])
+
+# cemiterio: portao, cipreste, capela-cemiterio, jazigo, campa, epitafio, ossario
+D['cemiterio'] = ('0 0 340 260', g(
+    p('M10 62H330', 'opacity=".55"'),
+    p('M144 120V60H196V120'), p('M140 60L170 36L200 60'), p('M170 36V20M164 26h12'), p('M160 120v-24a10 10 0 0 1 20 0v24'),
+    p('M240 62H320V122H240z'), p(grelha(240, 62, 320, 122, 15), 'stroke-width="1.2"'),
+    p('M30 144V106L48 92L66 106V144z'), p('M80 144V106L98 92L116 106V144z'), p('M42 144v-22h12v22M92 144v-22h12v22', 'stroke-width="1.3"'), p('M48 92v-8M98 92v-8', 'stroke-width="1.4"'),
+    p('M126 150q-12-40 0-90q12 50 0 90zM214 150q-12-40 0-90q12 50 0 90z'),
+    p('M232 214h44l10 16h-44zM280 180h36l8 14h-36z'), p('M238 214V194a10 10 0 0 1 20 0v20'), p('M243 202h10M243 208h8', 'stroke-width="1.1"'), p('M296 180v-14M291 172h10', 'stroke-width="1.6"'),
+    p('M10 244H138M202 244H330'), p('M138 250V186h12v64M190 250V186h12v64'), p('M150 200q20-14 40 0'), p('M156 244V198M164 244V194M172 244V192M180 244V194M186 244V198', 'stroke-width="1.3"')),
+    [(170, 230), (106, 60), (170, 104), (48, 160), (260, 238), (232, 184), (280, 50)])
