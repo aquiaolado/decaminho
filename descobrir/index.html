@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Mapa por descobrir · De Caminho</title>
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<meta name="description" content="O mapa de Portugal começa em branco e cada concelho e freguesia ganha cor quando passas por lá e paras. Fica tudo só no teu aparelho.">
+<link rel="canonical" href="https://decaminho.pt/descobrir/">
+<meta property="og:title" content="Mapa por descobrir"><meta property="og:description" content="Cada concelho ganha cor quando passas por lá e paras."><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/descobrir/"><meta property="og:image" content="https://decaminho.pt/marca/partilha.png"><meta name="twitter:card" content="summary">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+</header>
+<main>
+  <h2>Mapa por descobrir</h2>
+  <p class="lead" id="dres">O mapa começa em branco. Cada concelho ganha cor quando passas por lá com a viagem ligada, e mais cor quando paras e carimbas um sítio no passaporte.</p>
+  <div class="dleg"><span class="l0">por descobrir</span><span class="l1">passei</span><span class="l2">parei</span></div>
+  <div id="dmapa" class="dmapa" role="application" aria-label="Mapa dos concelhos de Portugal"></div>
+  <div class="card" id="dconc">
+    <p><b>O meu concelho.</b> <select id="dmeu" aria-label="O meu concelho"><option value="">escolhe…</option></select></p>
+    <div id="dfreg"><p class="note">Escolhe o teu concelho para veres as freguesias que já conheces e as que te faltam.</p></div>
+  </div>
+  <p class="note">Também podes tocar num concelho e marcar «Já lá estive», para as viagens de antes do De Caminho. Fica tudo guardado só neste aparelho: a tua posição não vai para nenhum servidor. Limites: OpenStreetMap (ODbL).</p>
+</main>
+<style>
+.dmapa{height:min(70vh,560px);border-radius:12px;border:1px solid var(--line);margin:10px 0}
+.dleg{display:flex;gap:10px;font-size:14px;flex-wrap:wrap}.dleg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.dleg .l0::before{background:#d9d3c7}.dleg .l1::before{background:#e3b27a}.dleg .l2::before{background:#7a2e1f}
+.dbtn{border:0;background:var(--acc);color:var(--on);border-radius:999px;padding:6px 12px;font:inherit;font-weight:600;cursor:pointer;margin-top:6px}
+.dfl{columns:2;font-size:14px;padding-left:1.1em}.dfl li.ok{font-weight:600}.dfl li.p1{color:#a0612a}
+select{font:inherit;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+</style>
+<script src="../concelhos.js?v=937faa6fbd"></script>
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="descobrir.js?v=1"></script>
+<footer><a href="../sobre/">Sobre</a> · <a href="../contacto/">Contacto</a> · <a href="../privacidade/">Privacidade</a><br>Limites dos concelhos e das freguesias: © OpenStreetMap (ODbL). Mapa: © OpenStreetMap.</footer>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

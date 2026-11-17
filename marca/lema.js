@@ -29,5 +29,5 @@
 (function () {
   var me = document.currentScript && document.currentScript.src;
   if (!me || window.DCMENU || document.querySelector('script[src*="menu.js"]')) return;
-  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'menu.js?v=4'); s.async = false; document.body.appendChild(s);
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'menu.js?v=5'); s.async = false; document.body.appendChild(s);
 })();

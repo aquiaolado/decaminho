@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Jogos do dia · De Caminho</title>
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<meta name="description" content="Todos os dias: adivinha onde fica um monumento, vai de um concelho a outro só por vizinhos, e vai a pé fotografar o monumento do dia perto de ti.">
+<link rel="canonical" href="https://decaminho.pt/dia/">
+<meta property="og:title" content="Jogos do dia"><meta property="og:description" content="Onde é isto?, de concelho em concelho e o monumento do dia, a pé."><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/dia/"><meta property="og:image" content="https://decaminho.pt/marca/partilha.png"><meta name="twitter:card" content="summary">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+</header>
+<main>
+  <h2>Jogos do dia</h2>
+  <p class="lead">Três coisas novas todos os dias, iguais para toda a gente. Curtas, sem castigo: há sempre uma pista, e no fim fica-se a saber mais um sítio.</p>
+  <nav class="dtabs" aria-label="Jogos"><a href="#onde">Onde é isto?</a><a href="#viz">De concelho em concelho</a><a href="#ape">O monumento do dia, a pé</a></nav>
+
+  <section id="onde" class="card">
+    <h3>Onde é isto?</h3>
+    <p class="note" id="odata"></p>
+    <figure class="ofig"><img id="oimg" alt="Fotografia do monumento do dia"><figcaption id="ocred" class="note"></figcaption></figure>
+    <p id="oinst">Toca no mapa onde achas que fica. Tens cinco tentativas e, a cada uma, uma pista nova.</p>
+    <div id="omapa" class="omapa" role="application" aria-label="Mapa de Portugal para o palpite"></div>
+    <p id="omsg" aria-live="polite"></p>
+    <div id="ofim" hidden></div>
+  </section>
+
+  <section id="viz" class="card">
+    <h3>De concelho em concelho</h3>
+    <div id="vjogo"><p class="note">A preparar o mapa dos concelhos…</p></div>
+  </section>
+
+  <section id="ape" class="card">
+    <h3>O monumento do dia, a pé</h3>
+    <p>Todos os dias propomos um sítio a uma distância a pé de onde estás, para ires lá e o fotografares. A posição fica no aparelho.</p>
+    <div class="actl"><span>Até</span> <button type="button" data-r="1">1 km</button><button type="button" data-r="3" class="on">3 km</button><button type="button" data-r="5">5 km</button>
+      <button type="button" id="aaqui" class="btn">Perto de mim</button></div>
+    <p class="note" id="aest" aria-live="polite"></p>
+    <div id="ares"></div>
+    <p class="note" id="aseq"></p>
+  </section>
+</main>
+<style>
+.dtabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.dtabs a{background:var(--soft);padding:6px 12px;border-radius:999px;text-decoration:none;font-size:14px}
+.ofig{margin:10px 0}.ofig img{width:100%;max-height:340px;object-fit:cover;border-radius:12px;background:var(--soft)}
+.omapa{height:340px;border-radius:12px;border:1px solid var(--line);margin:8px 0}
+.dica{background:var(--soft);border-radius:10px;padding:8px 12px;margin:6px 0}
+.actl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.actl button:not(.btn){border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;cursor:pointer}
+.actl button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}.actl .btn{border:0;margin:0 0 0 6px;cursor:pointer;font:inherit;font-weight:600}
+.vai{font:400 18px/1.55 Fraunces,serif}.miss{border-left:4px solid var(--acc);padding:6px 12px;margin:10px 0;background:var(--soft);border-radius:0 10px 10px 0}
+.vrow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}.vrow input{flex:1;min-width:180px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit}
+.vrow button,.vbtn{border:0;background:var(--acc);color:var(--on);border-radius:999px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+.vbtn.sec{background:var(--soft);color:var(--acc)}
+.vcad{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vcad span{background:var(--soft);border-radius:999px;padding:4px 10px;font-size:14px}.vcad span.ok{background:#2f6b3f;color:#fff}.vcad span.lado{background:#b88a2b;color:#fff}
+.vtt{background:transparent;border:0;box-shadow:none;color:#fff;font-weight:700;text-shadow:0 1px 2px #000}.vmapa{height:320px;border-radius:12px;border:1px solid var(--line);margin:8px 0}
+</style>
+<script src="../locais.js?v=34a37f218f"></script>
+<script src="../porque.js?v=17d5cd94f8"></script>
+<script src="../concelhos.js?v=937faa6fbd"></script>
+<script src="../voz.js?v=80c466bba3"></script>
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="dia.js?v=1"></script>
+<footer><a href="../sobre/">Sobre</a> · <a href="../contacto/">Contacto</a> · <a href="../privacidade/">Privacidade</a><br>Dados: Ulysses / Património Cultural, I.P. e Wikidata (CC0). Imagens: Wikimedia Commons. Mapa e limites: © OpenStreetMap (ODbL).</footer>
+<script src="../marca/lema.js"></script>
+</body>
+</html>
