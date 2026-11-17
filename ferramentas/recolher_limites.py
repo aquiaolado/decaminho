@@ -74,7 +74,7 @@ def aneis(vias):
 
 
 def nivel(lv, tol):
-    q = f'[out:json][timeout:1100];area["ISO3166-1"="PT"][admin_level=2]->.pt;rel(area.pt)[boundary=administrative][admin_level={lv}];out tags geom;'
+    q = f'[out:json][timeout:1100];area["ISO3166-1"="PT"][admin_level=2]->.pt;rel(area.pt)[boundary=administrative][admin_level={lv}];out geom;'
     el, url = pedir(q)
     uniao = defaultdict(set); res = []
     for r in el:
@@ -89,7 +89,7 @@ def nivel(lv, tol):
         an = [dp(a, tol) for a in aneis(fora)]
         an = [[[round(la, 5), round(lo, 5)] for la, lo in a] for a in an if len(a) >= 4]
         if not an: continue
-        res.append({'id': r['id'], 'nome': t.get('name', ''), 'dicofre': t.get('dicofre') or t.get('ref:INE') or t.get('ref') or '',
+        res.append({'id': r['id'], 'nome': t.get('name', ''), 'dicofre': t.get('dicofre') or t.get('ref:INE') or t.get('ref:ine') or t.get('ref') or '',
                     'wikidata': t.get('wikidata', ''), 'aneis': an})
     viz = defaultdict(set)
     for w, rs in uniao.items():

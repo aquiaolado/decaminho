@@ -44,7 +44,7 @@ function popup(i,p){ const nome=CONCELHOS.c[i][0], v=nivel(i), man=!!MAN.c[nome]
   p.bindPopup(div).openPopup(); }
 // freguesias: só se carregam quando são precisas (ficheiro maior)
 let F=null, FL=null, camF=null;
-function carregarF(){ FL=FL||new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='../freguesias.js?v=deb7aaaad4'; s.onload=()=>{ F=prep(FREGUESIAS.f,5); ok(); }; s.onerror=ko; document.head.appendChild(s); }); return FL; }
+function carregarF(){ FL=FL||new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='../freguesias.js?v=f94dea9322'; s.onload=()=>{ F=prep(FREGUESIAS.f,5); ok(); }; s.onerror=ko; document.head.appendChild(s); }); return FL; }
 function freguesias(nome,zoom){
   gravar('dc_meu_conc',nome); const ci=CONCELHOS.c.findIndex(c=>c[0]===nome); if(ci<0) return;
   $('dfreg').innerHTML='<p class="note">A carregar as freguesias…</p>';

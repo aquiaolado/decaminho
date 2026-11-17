@@ -7,13 +7,13 @@ a versão muda. Correr sempre que o locais.js mudar:  python3 ferramentas/versao
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'epocas', 'colecoes', 'palavras', 'produtos', 'saber', 'chao', 'jogo', 'ler', 'visita', 'voz', 'mais', 'antes', 'acesso', 'companhia', 'saidas', 'sair', 'concelhos', 'freguesias', 'hora'):  # saidas.js e sair.js desde 17 nov 2026 («Sair na próxima»)
+for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'epocas', 'colecoes', 'palavras', 'produtos', 'saber', 'chao', 'jogo', 'ler', 'visita', 'voz', 'mais', 'antes', 'acesso', 'companhia', 'saidas', 'sair', 'concelhos', 'freguesias', 'hora', 'carregadores', 'carregar'):  # saidas.js e sair.js desde 17 nov 2026 («Sair na próxima»)
     #  # companhia.js desde 17 nov 2026 (companhia de viagem)
      # mais.js, antes.js e acesso.js desde 17 nov 2026 (ideias de outros sites)  # visita.js e voz.js versionados desde 17 nov 2026 (cache do navegador servia a versão velha)  # ler.js desde 17 nov 2026 («Ler um monumento»)  # chao.js desde 16 nov 2026 («O chão que pisas»)  # saber.js desde 16 nov 2026 («Para saber mais»)  # produtos.js desde 16 nov 2026 (doçaria e produtos da terra)  # palavras.js desde 16 nov 2026 (Palavras do caminho)  # colecoes.js desde 16 nov 2026 (passaporte/)  # epocas.js desde 16 nov 2026 («Aqui ainda é…»)  # artigos.js desde 15 nov 2026  # series.js desde 15 nov 2026 (séries e kit da vila)  # historias.js desde 15 nov 2026  # ruas.js desde 15 nov 2026  # genericas.js desde 15 nov 2026 (notas genéricas)  # porque.js desde 14 nov 2026  # extras.js (camada 2 do OSM) desde 13 nov 2026  # lendas.js desde 12 nov 2026, notas.js desde 13 nov (ferramentas/*_site.py)
     if not (raiz / (js + '.js')).exists():
         continue
     v = hashlib.sha1((raiz / (js + '.js')).read_bytes()).hexdigest()[:10]
-    for nome in ('index.html', 'sw.js', 'passaporte/index.html', 'palavras/index.html', 'ler/index.html', 'fotografar/index.html', 'dia/index.html', 'descobrir/index.html', 'descobrir/descobrir.js'):
+    for nome in ('index.html', 'sw.js', 'passaporte/index.html', 'palavras/index.html', 'ler/index.html', 'fotografar/index.html', 'dia/index.html', 'descobrir/index.html', 'descobrir/descobrir.js', 'carregar.js'):
         f = raiz / nome
         if not f.exists():
             continue
