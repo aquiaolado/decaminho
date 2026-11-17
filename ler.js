@@ -17,9 +17,11 @@
   const nome = id => (PID.get(id) || [, id])[1];
   const temVoz = typeof window !== 'undefined' && 'speechSynthesis' in window;
   let FB = null;
-  function cala(){ if(temVoz) speechSynthesis.cancel(); if(FB){ FB.textContent = FB.dataset.t || '▶ Ouvir'; FB = null; } }
+  const V = () => typeof window !== 'undefined' && window.Voz && window.Voz.disponivel ? window.Voz : null; // voz.js (romanos, abreviaturas, melhor voz pt-PT)
+  function cala(){ if(V()) V().calar(); else if(temVoz) speechSynthesis.cancel(); if(FB){ FB.textContent = FB.dataset.t || '▶ Ouvir'; FB = null; } }
   function fala(t, b){
     if(!temVoz) return; if(b && FB === b){ cala(); return; } cala();
+    if(V()){ if(b){ FB = b; b.dataset.t = b.dataset.t || b.textContent; b.textContent = '■ Parar'; } V().falar(t, {aoAcabar: () => { if(b && FB === b){ b.textContent = b.dataset.t; FB = null; } }}); return; }
     const u = new SpeechSynthesisUtterance(t.replace(/\bséc\.\s*/g, 'século ')); u.lang = 'pt-PT'; u.rate = .97;
     const v = speechSynthesis.getVoices().find(v => v.lang === 'pt-PT') || speechSynthesis.getVoices().find(v => /^pt/.test(v.lang)); if(v) u.voice = v;
     if(b){ FB = b; b.dataset.t = b.dataset.t || b.textContent; b.textContent = '■ Parar'; u.onend = u.onerror = () => { if(FB === b) cala(); }; }
