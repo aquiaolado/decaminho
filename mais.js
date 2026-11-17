@@ -194,7 +194,7 @@
 
   // ---------- 8. Acessibilidade ----------
   const CR={yes:['♿ Acessível em cadeira de rodas','ab'],limited:['♿ Acesso limitado em cadeira de rodas',''],no:['♿ Sem acesso em cadeira de rodas','fe']};
-  function acessivel(m){ if(typeof ACESSO==='undefined') return ''; const a=ACESSO[m.lat+','+m.lon]; if(!a||!CR[a[0]]) return '';
+  function acessivel(m){ if(typeof CADEIRA==='undefined') return ''; const a=CADEIRA[m.lat+','+m.lon]; if(!a||!CR[a[0]]) return '';
     return `<div class="mais acs"><b class="${CR[a[0]][1]}">${CR[a[0]][0]}</b>${a[1]?' · '+h(a[1]):''}${a[2]==='yes'?' · casa de banho adaptada':''} <span class="meta">(OpenStreetMap: confirma antes de ir; <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/${{n:'node',w:'way',r:'relation'}[a[3][0]]}/${a[3].slice(1)}">corrigir</a>)</span></div>`; }
 
   // ---------- na ficha ----------
