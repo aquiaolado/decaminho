@@ -140,13 +140,23 @@
       .replace(/\s{2,}/g, ' ').trim();
   }
 
+  // pronúncia: as vozes aprenderam com a grafia antiga e leem «teto» como «têto»; a consoante antiga abre a vogal
+  const PRON = {teto:'tecto',tetos:'tectos',arquiteto:'arquitecto',arquitetos:'arquitectos',arquiteta:'arquitecta',arquitetura:'arquitectura',arquitetónico:'arquitectónico',arquitetónica:'arquitectónica',arquitetónicos:'arquitectónicos',
+    direção:'direcção',direções:'direcções',coleção:'colecção',coleções:'colecções',proteção:'protecção',correção:'correcção',seleção:'selecção',receção:'recepção',adoção:'adopção',
+    espetáculo:'espectáculo',espetáculos:'espectáculos',espetacular:'espectacular',batismo:'baptismo',batistério:'baptistério',batizado:'baptizado',batizou:'baptizou',Egito:'Egipto',
+    objeto:'objecto',objetos:'objectos',projeto:'projecto',projetos:'projectos',projetou:'projectou',projetado:'projectado',projetada:'projectada',dialeto:'dialecto',aspeto:'aspecto',aspetos:'aspectos',
+    afeto:'afecto',infeção:'infecção',reflete:'reflecte',refletem:'reflectem',inspeção:'inspecção',coletivo:'colectivo',coletiva:'colectiva',seletivo:'selectivo',
+    ótimo:'óptimo',ótima:'óptima',exceção:'excepção',excecional:'excepcional',conceção:'concepção',perceção:'percepção'};
+  const PRON_RE = new RegExp('(^|[^' + MINUS + MAIUS + '])(' + Object.keys(PRON).join('|') + ')(?![' + MINUS + MAIUS + '])', 'gi');
+  function pronuncia(t){ return t.replace(PRON_RE, (m, a, w) => { const r = PRON[w.toLowerCase()] || PRON[w]; if(!r) return m; return a + (w[0] === w[0].toUpperCase() ? r[0].toUpperCase() + r.slice(1) : r); }); }
+
   function normalizar(txt){
     if(!txt) return '';
     let t = String(txt).replace(/<[^>]+>/g, ' ');
     t = romanos(t);           // antes das abreviaturas, para «séc. XVI» e «D. João V» ficarem certos
     t = abreviaturas(t);
     t = romanos(t);           // «século XVI» que só apareceu depois de expandir «séc.»
-    return pontuacao(t);
+    return pronuncia(pontuacao(t));
   }
 
   // frases curtas: corta por frase, e as muito longas por «;», «:» ou pela vírgula mais perto do meio
@@ -193,12 +203,24 @@
 
   // ---------- falar ----------
   let geracao = 0, ativo = false;
-  function calar(){ geracao++; ativo = false; if(S) S.cancel(); }
+  let AUD = null;
+  function calar(){ geracao++; ativo = false; if(S) S.cancel(); if(AUD){ try{ AUD.pause(); }catch(e){} AUD = null; } }
+  // voz fraca: o aparelho não tem nenhuma voz boa de Portugal (para o site sugerir instalar uma)
+  function fraca(){ const v = melhorVoz(); return !v || pontos(v) < 1300; }
   // true enquanto houver texto a ler (também nas pausas entre frases)
   function aFalar(){ return ativo || !!(S && S.speaking); }
   // falar(texto, {aoAcabar, rate}) — devolve false se o aparelho não tiver voz
   function falar(txt, op){
     op = op || {};
+    // voz gravada (ficheiro de áudio gerado com uma voz neural livre): se falhar, lê com a voz do aparelho
+    if(op.audio && typeof Audio !== 'undefined'){
+      calar(); const g = geracao, a = new Audio(op.audio); AUD = a; ativo = true;
+      const fim = () => { if(g !== geracao) return; ativo = false; AUD = null; if(op.aoAcabar) op.aoAcabar(); };
+      a.onended = fim;
+      a.onerror = () => { if(g !== geracao) return; AUD = null; falar(txt, Object.assign({}, op, {audio: null})); };
+      const p = a.play(); if(p && p.catch) p.catch(a.onerror);
+      return true;
+    }
     if(!S){ if(op.aoAcabar) setTimeout(op.aoAcabar, 0); return false; }
     calar();
     const g = geracao, v = melhorVoz(), boa = v && pontos(v) >= 1300;
@@ -210,9 +232,9 @@
       if(i >= lista.length){ ativo = false; if(op.aoAcabar) op.aoAcabar(); return; }
       const u = new SpeechSynthesisUtterance(lista[i++]);
       u.lang = v ? v.lang : 'pt-PT'; if(v) u.voice = v;
-      u.rate = op.rate || (boa ? 1 : .95); u.pitch = 1;
+      u.rate = op.rate || (boa ? .95 : .9); u.pitch = 1;
       let feito = false;
-      const fim = () => { if(feito) return; feito = true; clearTimeout(guarda); if(g !== geracao) return; setTimeout(seguinte, /[,;:]$/.test(u.text) ? 120 : 260); };
+      const fim = () => { if(feito) return; feito = true; clearTimeout(guarda); if(g !== geracao) return; setTimeout(seguinte, /[,;:]$/.test(u.text) ? 180 : 380); };
       u.onend = fim; u.onerror = fim;
       // há aparelhos que nunca disparam «onend»: segue ao fim de um tempo razoável
       const guarda = setTimeout(fim, 2500 + u.text.length * 110);
@@ -220,13 +242,14 @@
       // Chrome no computador: retoma se ficar em pausa sozinho
       if(S.paused) S.resume();
     };
-    seguinte();
+    // pausa de entrada: muitas vozes comem o início se se começa logo a seguir a calar a anterior
+    setTimeout(seguinte, 350);
     return true;
   }
   // desbloquear a voz no telemóvel (tem de ser dentro de um toque)
   function acordar(){ if(S) try{ S.speak(new SpeechSynthesisUtterance('')); }catch(e){} }
 
-  const Voz = { normalizar, frases, falar, calar, aFalar, acordar, vozes, melhorVoz, escolher, guardada, pontos, aoMudar: null, disponivel: !!S };
+  const Voz = { normalizar, frases, falar, calar, aFalar, fraca, acordar, vozes, melhorVoz, escolher, guardada, pontos, aoMudar: null, disponivel: !!S };
   if(typeof window !== 'undefined') window.Voz = Voz;
   if(typeof module !== 'undefined') module.exports = Voz;
 })();
