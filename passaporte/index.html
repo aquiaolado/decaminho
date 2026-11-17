@@ -115,6 +115,9 @@ function entrada(){
   const fams=[...new Set(C.map(c=>c.fam))];
   fams.forEach(f=>{h+=`<h3 class="fam">${esc(F[f]||f)}</h3><div class="cols">`+C.filter(c=>c.fam===f).map(c=>{const n=feitos(c),nv=nivel(c,n);
     return `<a class="col" href="#${c.id}"><b>${esc(c.t)}${badge(nv)}</b><small>${fmt(c.m.length)} ${esc(c.varios)} · percurso de ${fmt(c.km)} km</small>${n?`<small>${n} ${n===1?'carimbo':'carimbos'}</small>`+barra(n,c.m.length):''}</a>`;}).join('')+'</div>';});
+  // 17 nov 2026: selos dos «Desafios no local» (perguntas que só se respondem estando lá; guardados na ficha do mapa em dc_desafios)
+  const DES=(()=>{try{return JSON.parse(localStorage.getItem('dc_desafios')||'{}');}catch(e){return {};}})(), dl=Object.values(DES).sort((a,b)=>b.t.localeCompare(a.t));
+  h+=`<h3 class="fam" id="desafios">Desafios no local</h3><div class="card"><p>${dl.length?`<b>${dl.length}</b> ${dl.length===1?'selo ganho':'selos ganhos'} a responder, no próprio sítio, a perguntas que só se respondem de olhos abertos.`:'Ainda sem selos. Abre a ficha de um monumento quando lá estiveres e responde ao «🎯 Desafio no local».'}</p>${dl.length?'<ul>'+dl.slice(0,60).map(d=>`<li>🏅 ${esc(d.nome)}${d.conc?' · '+esc(d.conc):''} <small>(${esc(d.t)})</small></li>`).join('')+'</ul>':''}</div>`;
   h+=`<h3 class="fam">Caminhos a pé</h3><div class="cols"><a class="col" href="../caminho-da-liberdade/#passaporte"><b>Caminho da Liberdade</b><small>Santarém → Largo do Carmo, 5 etapas</small>${cam?`<small>${cam} carimbos</small>`:''}</a></div>
 <h3>Porquê estas coleções</h3>
 <p>Escolhemo-las a partir do índice remissivo da coleção «Portugal Património», que reúne cerca de 9600 entradas dos dez volumes: contámos que tipos de sítio aparecem mais, em quantas regiões, e cruzámos com o que temos no mapa com coordenadas. Ficaram as que se podem visitar por fora, a qualquer hora, estão espalhadas pelo país e dão um número que se consegue completar. Igrejas, capelas e casas são muitíssimas (mais de 1700 no índice) e ficam para os selos das terras, no <a href="../">passaporte do mapa</a>.</p>
@@ -129,14 +132,14 @@ function entrada(){
   $('apagar').onclick=()=>{if(!confirm('Apagar deste aparelho todos os carimbos das coleções?'))return;EST={};guarda();desenha();};
 }
 function exportar(){
-  let base={};try{base={decaminho:'passaporte',v:2,colecoes:EST,caminhos:JSON.parse(localStorage.getItem('dc_caminhos')||'{}')};}catch(e){base={decaminho:'passaporte',v:2,colecoes:EST};}
+  let base={};try{base={decaminho:'passaporte',v:2,colecoes:EST,caminhos:JSON.parse(localStorage.getItem('dc_caminhos')||'{}'),desafios:JSON.parse(localStorage.getItem('dc_desafios')||'{}')};}catch(e){base={decaminho:'passaporte',v:2,colecoes:EST};}
   const b=new Blob([JSON.stringify(base)],{type:'application/json'}),a=document.createElement('a');
   a.href=URL.createObjectURL(b);a.download='passaporte-colecoes-'+hoje()+'.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);
 }
 async function importar(ev){
   const f=ev.target.files[0];if(!f)return;
   try{const j=JSON.parse(await f.text());if(j.decaminho!=='passaporte')throw 0;
-    for(const [c,v] of Object.entries(j.colecoes||{}))EST[c]=Object.assign({},EST[c]||{},v);guarda();
+    for(const [c,v] of Object.entries(j.colecoes||{}))EST[c]=Object.assign({},EST[c]||{},v);try{if(j.desafios)localStorage.setItem('dc_desafios',JSON.stringify(Object.assign(j.desafios,JSON.parse(localStorage.getItem('dc_desafios')||'{}'))));}catch(e){}guarda();
     if(j.caminhos&&typeof j.caminhos==='object'){const o=JSON.parse(localStorage.getItem('dc_caminhos')||'{}')||{};for(const [x,y] of Object.entries(j.caminhos))o[x]=Object.assign({},o[x]||{},y);localStorage.setItem('dc_caminhos',JSON.stringify(o));}
     desenha();estado('Cópia reposta.');}catch(e){alert('Este ficheiro não é uma cópia do passaporte De Caminho.');}
 }
