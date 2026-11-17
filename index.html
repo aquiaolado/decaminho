@@ -109,6 +109,7 @@ main{flex:1;overflow:auto;padding:14px 16px calc(16px + env(safe-area-inset-bott
 h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:4px 0 6px}
 .item{display:flex;gap:12px;padding:10px;margin:0 -10px;border-radius:12px;cursor:pointer;align-items:flex-start}
 .item:hover{background:var(--card)}
+.item .d .mini{display:block;margin:6px 0 0 auto;padding:4px 10px;font-size:12px;min-width:0}
 .item img,.item .ph{width:60px;height:60px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft)}
 .item .n{font-weight:600;line-height:1.3}
 .item .d{color:var(--acc);font-weight:600;white-space:nowrap;margin-left:auto;padding-left:8px;font-variant-numeric:tabular-nums}
@@ -814,6 +815,15 @@ function buildAll(){
   if(first && !plan.on && !ida) allLayer.addTo(map);
   drawAll();
 }
+// o que se diz de cada sítio da camada 2: o nome, o que é (uma frase por tipo), o que sabemos dele e, na natureza, o chão que se pisa
+const XDIZ={miradouro:'Um miradouro: vale a pena parar e olhar à volta.',cascata:'Uma cascata: a água cai da rocha, mais forte no inverno e na primavera.',praia_fluvial:'Uma praia fluvial, para um mergulho em água doce.',arvore_notavel:'Uma árvore notável, protegida pela idade, pelo tamanho ou pela história.',museu:'Um museu.',jardim:'Um jardim, para uma pausa à sombra.',doce_conventual:'Doces conventuais, feitos com as receitas antigas dos conventos.',percurso:'Um percurso pedestre marcado.',area_protegida:'Uma área protegida, pela natureza e pela paisagem.',estrada_panoramica:'Uma estrada com vista: vai devagar e aproveita.',praia:'Uma praia.',geossitio:'Património geológico: aqui as rochas contam a história da Terra.',geoparque:'Um geoparque: território onde as rochas e a paisagem contam a história da Terra.'};
+function xTexto(x){
+  const nat=/geossitio|geoparque|cascata|miradouro|area_protegida|arvore|percurso/.test(x.t), g=nat&&typeof CHAO!=='undefined'&&chaoDe(x.lat,x.lon), c=g&&CHAO.g[g];
+  const info=(x.info||'').replace(/\s·\s/g,', ').replace(/^da terra:/,'Da terra:').replace(/\blinear\b/,'só de ida').replace(/\bcircular\b/,'de volta ao início');
+  return [(x.nome||XNOME[x.t]||'')+'.',XDIZ[x.t]||'',info?info+'.':'',c?'O chão que pisas: '+c[0].toLowerCase()+'. '+c[2]:''].filter(Boolean).join(' ');
+}
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-ouvir-x]'); if(!b) return; const x=XT[+b.dataset.ouvirX]; if(!x) return;
+  if(FALA===b){ calar(); return; } falar(xTexto(x),b); conta('ouvir'); });
 // camada 2 no mapa: só de perto (zoom 13 ou mais), no máximo 250 de cada vez
 let xLayer=null;
 function drawX(){
@@ -822,12 +832,12 @@ function drawX(){
   // áreas protegidas: o contorno, de longe (zoom 9 ou mais)
   if(z>=9) for(const x of XA){ const [a,c,bb,d]=x.bb; if(!b.intersects([[a,c],[bb,d]])) continue;
     L.polygon(x.an,{color:'#4f7a3a',weight:1.5,dashArray:'4 4',fillColor:'#4f7a3a',fillOpacity:.06,interactive:false}).addTo(xLayer); }
-  let n=0;
+  let n=0; if(XT[0]&&XT[0]._i==null) XT.forEach((x,i)=>x._i=i);
   for(const x of XT){ if(z<(XZOOM[x.t]||13)||!b.contains([x.lat,x.lon])) continue; if(++n>300) break;
     const tip=(x.nome||XNOME[x.t])+' · '+XNOME[x.t].toLowerCase()+(x.info?' · '+x.info:'');
     const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
       .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
-    if(x.url||x.info) mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+(x.t==='percurso'?'Ver o traçado':'Saber mais')+'</a>':''));
+    mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+(x.t==='percurso'?'Ver o traçado':'Saber mais')+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':''),{maxWidth:280});
     mk.addTo(xLayer); }
 }
 function drawAll(){
@@ -952,8 +962,8 @@ function render(list){
   $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i+1}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
-      <div class="d"><span class="sr">${roadDest?'desvio de ':'a '}</span>${distTxt(x).d}${distTxt(x).u?`<small>${distTxt(x).u}</small>`:''}</div></div>`).join('');
-  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
+      <div class="d"><span class="sr">${roadDest?'desvio de ':'a '}</span>${distTxt(x).d}${distTxt(x).u?`<small>${distTxt(x).u}</small>`:''}${'speechSynthesis' in window?`<button type="button" class="ouvir mini" data-ouvir="${M.indexOf(x.m)}" aria-pressed="false" aria-label="Ouvir: ${esc(nomeVis(x.m))}">▶</button>`:''}</div></div>`).join('');
+  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=e=>{ if(e&&e.target.closest('[data-ouvir]')) return; const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   // à espera da estrada: o aviso sai quando chegar (para não avisar de um e logo a seguir de outro)
   if(!plan.on && !ROAD.wait && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
@@ -1257,7 +1267,7 @@ function frases(t,n){ return String(t||'').split(/(?<=[.!?])\s+/).slice(0,n).joi
 // o que se diz em voz alta quando já se está no sítio: o porquê (ou a Wikipédia), a lenda e o «Sabias que…»
 async function historia(m,longa){
   const nm=nomeVis(m).replace('…',''), p=porqueDe(m), out=[], g=genDe(m)||{}, gt=(g.tipo||[])[0];
-  out.push(p||frases(await wpTexto(m),longa?3:2)||(gt?frases(gt.n[3],2):''));
+  out.push(p||frases(await wpTexto(m),longa?3:2)||(gt?frases(gt.n[3],2):'')||semTexto(m));
   if(longa){
     if(gt) out.push(((p?gt.n[3]:'')+(gt.n[4]?' E mais: '+gt.n[4]:'')).trim());
     const gs=(g.santo||[])[0]; if(gs) out.push(frases(gs.n[3],2));
@@ -1270,11 +1280,17 @@ async function historia(m,longa){
   const t=out.filter(Boolean).join(' ');
   return longa?nm+'. '+(t||'Ainda não temos a história deste sítio. Se a souberes, conta-nos.'):t;
 }
+// sem texto nosso, da Wikipédia ou genérico: diz o que se sabe pelos dados (tipo, terra, proteção e o chão que se pisa)
+function semTexto(m){
+  const t=/^patrim[oó]nio cultural$/i.test(m.tipo||'')?'':cap(m.tipo), terra=(m.conc||(m.local||'').split(',').pop()||'').trim();
+  const g=typeof CHAO!=='undefined'&&chaoDe(m.lat,m.lon), c=g&&CHAO.g[g];
+  return [(t?t+(terra?', em '+terra:'')+'.':(terra?'Fica em '+terra+'.':'')),classifExpl(m),c?'Repara: '+c[2]:''].filter(Boolean).join(' ');
+}
 let FALA=null;
 // a voz (voz.js, 17 nov 2026): lê romanos, abreviaturas e datas como em Portugal, frase a frase, com a melhor voz pt-PT do aparelho
-function calar(){ if(window.Voz) Voz.calar(); else if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent='▶ Ouvir'; FALA=null; } }
+function calar(){ if(window.Voz) Voz.calar(); else if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent=FALA.classList.contains('mini')?'▶':'▶ Ouvir'; FALA=null; } }
 function falar(txt,b,depois){ calar();
-  if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent='■ Parar'; }
+  if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent=b.classList.contains('mini')?'■':'■ Parar'; }
   Voz.falar(txt,{aoAcabar:()=>{ if(b&&FALA===b) calar(); if(depois) depois(); }}); }
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
   if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
