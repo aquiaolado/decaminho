@@ -217,7 +217,8 @@
   function abrir(vista){
     painel(); J.hidden = false; document.documentElement.style.overflow = 'hidden'; pinta(); (vista || inicio)(); conta('jogar');
   }
-  function fechar(){
+  function fechar(paraMapa){
+    if(paraMapa === true) dispatchEvent(new Event('dc-mapa'));
     if(!J) return; J.hidden = true; document.documentElement.style.overflow = ''; try{ calar(); }catch(e){}
     if(/^#(jogar|jogo=)/.test(location.hash)) try{ history.replaceState(null, '', location.pathname); }catch(e){}
     if(typeof map !== 'undefined' && map) setTimeout(() => map.invalidateSize(), 0);
@@ -258,7 +259,7 @@
     attachSuggest($j('jea'), it => pick.a = it); attachSuggest($j('jeb'), it => pick.b = it);
     let f = 2; $j('jtm').onclick = e => { const b = e.target.closest('[data-f]'); if(!b) return; f = +b.dataset.f; $j('jtm').querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b)); };
     const ponto = (inp, k) => { const q = inp.value.trim(); if(pick[k] && pick[k].label === q) return pick[k].go(); return q.length >= 2 ? findPlace(norm(q)) : null; };
-    const ir = (A, B, la, lb) => { fechar(); querEnsaio = true; abrirIda(A, B, la, lb, f); };
+    const ir = (A, B, la, lb) => { fechar(true); querEnsaio = true; abrirIda(A, B, la, lb, f); };
     $j('jab').onsubmit = e => { e.preventDefault(); const er = $j('jerr'); er.hidden = true;
       const la = $j('jea').value.trim(), lb = $j('jeb').value.trim(); if(!la) return $j('jea').focus(); if(!lb) return $j('jeb').focus();
       const A = ponto($j('jea'), 'a'), B = ponto($j('jeb'), 'b');
@@ -464,7 +465,7 @@
     };
     mostra();
   }
-  function irAoMapa(m){ fechar(); if(typeof goTo === 'function') goTo({lat: m.lat, lon: m.lon, focus: m}, nomeVis(m)); }
+  function irAoMapa(m){ fechar(true); if(typeof goTo === 'function') goTo({lat: m.lat, lon: m.lon, focus: m}, nomeVis(m)); }
 
   // ---------- vou visitar ----------
   function guardarParaVer(m, l){ const p = LS.ler('dc_paraver', {}); p[rkey(m)] = {l, t: DCV.hoje ? DCV.hoje() : ''}; LS.pôr('dc_paraver', p); }
@@ -513,13 +514,16 @@
   // ---------- ligações: #jogar e #jogo=lat,lon|ano|conceitos|pedidos ----------
   function doEndereco(){
     if(location.hash === '#jogar'){ abrir(); return true; }
+    // menu comum (17 nov 2026): #jogar=ensaio|professor|aluno|visitar|brincar abre logo esse papel
+    const pj = location.hash.match(/^#jogar=(\w+)$/);
+    if(pj){ abrir(); const b = $j({ensaio: 'jvi', professor: 'jpr', aluno: 'jal', visitar: 'jvs', brincar: 'jbr'}[pj[1]]); if(b) b.click(); return true; }
     const h = location.hash.match(/^#jogo=(.+)$/); if(!h) return false;
     let p; try{ p = decodeURIComponent(h[1]).split('|'); }catch(e){ return false; }
     const [la, lo] = (p[0] || '').split(',').map(Number), m = M.find(x => x.lat === la && x.lon === lo); if(!m) return false;
     const o = {ano: +p[1] || 2, c: (p[2] || '').split('~').filter(Boolean), x: (p[3] || '').split('~').filter(Boolean)};
     abrir(() => jogar(m, o, () => jogoPronto(m, o))); return true;
   }
-  addEventListener('hashchange', () => { if(/^#(jogar$|jogo=)/.test(location.hash)) doEndereco(); });
+  addEventListener('hashchange', () => { if(/^#(jogar$|jogar=|jogo=)/.test(location.hash)) doEndereco(); });
 
   window.JOGO = {abrir, fechar, ensaio, sairEnsaio, altsHtml, ligarIda, paraVer, missoes, conceitos, doEndereco};
   // ligação aberta antes de o jogo.js chegar; e uma ida já aberta ganha as maneiras de ir

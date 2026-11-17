@@ -24,3 +24,10 @@
     document.querySelectorAll('.brand h1').forEach(function (h) { ro.observe(h); });
   }
 })();
+
+// Menu comum (17 nov 2026): todas as páginas já carregam este ficheiro, por isso é ele que traz o menu.js, da raiz do site.
+(function () {
+  var me = document.currentScript && document.currentScript.src;
+  if (!me || window.DCMENU || document.querySelector('script[src*="menu.js"]')) return;
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'menu.js?v=1'); s.async = false; document.body.appendChild(s);
+})();

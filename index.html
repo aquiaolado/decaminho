@@ -32,6 +32,8 @@ a{color:inherit}
 header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:var(--card);z-index:500}
 .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
 .brand svg{flex:none}
+.inib{background:var(--soft)!important;color:var(--ink)!important}
+@media (max-width:760px){.inib{display:none}}
 .jogb{flex:none;background:#c9962e;color:#1d1408;border:0;border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 .jogb:hover{filter:brightness(1.06)}
 @media (max-width:420px){header .st{display:none}}
@@ -439,6 +441,8 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
       <nav aria-label="Páginas"><a href="#ecomo" class="ex">Como funciona</a><a href="ler/">Ler um monumento</a><a href="sobre/">Sobre</a><a href="contacto/">Contacto</a><a href="privacidade/">Privacidade</a></nav>
     </div>
 
+    <div class="eperf" id="eperf"></div>
+    <div class="ephero" id="ephero" hidden></div>
     <div class="ehero">
       <div class="etxt">
         <p class="kick">Património de Portugal, no teu caminho</p>
@@ -491,6 +495,9 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
       </div>
     </div>
 
+    <div class="epara" id="epara"></div>
+    <div class="etudo" id="etudo"></div>
+
     <div class="ecomo so-pc" id="ecomo">
       <h3>Como funciona</h3>
       <div class="card"><div class="n">1</div><h4>Na estrada</h4><p>Liga o GPS e vamos avisando-te do que vais encontrando, à tua frente e não para trás, com o desvio real pela estrada. Se quiseres, em voz alta.</p></div>
@@ -522,7 +529,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
   </div>
 </section>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo)=|^#jogar$/.test(location.hash)&&Date.now()-v>7*864e5){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
   <div class="brand">
@@ -530,6 +537,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </div>
   <span class="st" id="st" role="status" aria-live="polite">GPS desligado</span>
+  <button type="button" class="jogb inib" id="inib" title="Voltar à entrada: menu, perfis e tudo o que há">Início</button>
   <button type="button" class="jogb" id="jogb" title="Jogar em casa: viagem de ensaio, professor, aluno, visitante">Jogar</button>
   <a class="jogb" id="lerb" href="ler/" style="text-decoration:none" title="Ler um monumento: 43 esquemas para tocar, ouvir e jogar">Ler</a>
   <button class="pri" id="go">Começar viagem</button>
@@ -606,7 +614,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=18eaed7e92',ler:'ler.js?v=e031bce0f2'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -2459,14 +2467,28 @@ function idaDoEndereco(){
   E.addEventListener('click',e=>{ if(e.target.closest('[data-jogar]')){ fechar(); jogar(); } });
   $('jogb').onclick=jogar;
   // os modos (telemóvel) e «Planeia uma tarde a pé» (PC)
-  E.addEventListener('click',e=>{ const b=e.target.closest('[data-modo]'); if(!b) return; const m=b.dataset.modo;
+  E.addEventListener('click',e=>{ const b=e.target.closest('[data-modo]'); if(b) modo(b.dataset.modo); });
+  function modo(m){
+    if(m==='ab'&&pc()){ mostrar(); const f=$('eab'); if(f){ f.scrollIntoView({block:'center'}); setTimeout(()=>$('ea').focus({preventScroll:true}),60); } return; }
+    if(m==='pe') m='plan';
     if(m==='ab'){ fechar(); $('filt').open=true; $('dest').focus(); toast('Escreve para onde vais em «Para onde vais» e começa a viagem: avisamos-te do que fica no caminho.'); return; }
     fechar();
     if(m==='gps'){ if(watch==null) $('go').click(); return; }
     document.querySelector('.tabs [data-tab=plan]').click();
     if(m==='surp') toast('Escolhe onde começas (escreve uma localidade, usa o GPS ou toca no mapa) e carrega em «Surpreende-me».');
     else setTimeout(()=>$('q').focus({preventScroll:true}),50);
-  });
+  }
+  // menu comum (menu.js, 17 nov 2026): #ir=ab|gps|pe|surp, #mapa (navegar a brincar), #inicio, #ponto=lat,lon,nome
+  const limpa=()=>{ try{ history.replaceState(null,'',location.pathname); }catch(e){} };
+  function rota(){ const h=location.hash; let r;
+    if(h==='#mapa'){ fechar(); limpa(); return; }
+    if(h==='#inicio'){ limpa(); mostrar(); return; }
+    if((r=h.match(/^#ir=(ab|gps|pe|surp)$/))){ limpa(); modo(r[1]); return; }
+    if((r=h.match(/^#ponto=(-?[\d.]+),(-?[\d.]+)(?:,(.*))?$/))){ fechar(); let n=''; try{ n=decodeURIComponent(r[3]||''); }catch(e){} goTo({lat:+r[1],lon:+r[2],focus:true},n||'Aqui'); return; }
+  }
+  addEventListener('hashchange',rota);
+  // o Jogar avisa quando passa para o mapa (viagem de ensaio, «ver no mapa»)
+  addEventListener('dc-mapa',fechar);
   // passeios a pé prontos: abre logo o passeio dessa terra
   E.addEventListener('click',e=>{ const b=e.target.closest('[data-epe]'); if(!b) return; fechar(); document.querySelector('.tabs [data-tab=plan]').click(); $('q').value=b.dataset.epe; const P=findPlace(norm(b.dataset.epe)); if(P) goTo(P,b.dataset.epe); });
   // PC: De / Para
@@ -2531,6 +2553,7 @@ function idaDoEndereco(){
   if(/^#pe=/.test(location.hash)){ fechar(); if(!passeioDoEndereco()) toast('Não consegui abrir este passeio. Escreve a cidade ou vila onde queres passear.'); }
   if(/^#ver=/.test(location.hash)){ fechar(); if(!verDoEndereco()) toast('Não encontrei este local no mapa.'); }
   if(/^#santo=/.test(location.hash)){ fechar(); if(!santoDoEndereco()) toast('Não encontrei este santo.'); }
+  rota();
 })();
 if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 </script>
