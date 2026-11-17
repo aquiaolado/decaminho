@@ -380,6 +380,8 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .enum b{display:block;font:600 30px/1.1 Fraunces,serif;color:var(--acc)}
 #entrada .enum span{font-size:14px;color:var(--mut)}
 #entrada .efim{text-align:center;padding:10px 0 30px}
+#entrada .eler{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:36px 0;border-bottom:1px solid var(--line);margin-bottom:24px}
+#entrada .eler[hidden]{display:none}#entrada .eler h3{font:600 30px/1.15 Fraunces,serif;margin:0 0 10px;color:var(--ink)}#entrada .eler .lead{margin-bottom:16px}#entrada .eler a.ebig{display:inline-flex;text-decoration:none;background:var(--acc);color:var(--on);border-radius:999px;padding:12px 22px;font-weight:600}
 #entrada .efim h3{font:600 26px/1.2 Fraunces,serif;margin-bottom:14px}
 #entrada .efim .chips{margin-top:0}
 #entrada .econtrib{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--soft);border-radius:18px;padding:20px 22px;margin:0 0 28px}
@@ -393,7 +395,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 @media (max-width:860px){
   #entrada .ehero{grid-template-columns:1fr;gap:28px;padding:22px 0 36px}
   #entrada .eex{max-width:560px}
-  #entrada .ecomo,#entrada .enum{grid-template-columns:1fr}
+  #entrada .ecomo,#entrada .enum,#entrada .eler{grid-template-columns:1fr}
   #entrada .enum{gap:14px}
   #entrada .etop nav .ex{display:none}
   #entrada .lead{font-size:16px}
@@ -434,7 +436,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
         <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
         <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
       </div>
-      <nav aria-label="Páginas"><a href="#ecomo" class="ex">Como funciona</a><a href="sobre/">Sobre</a><a href="contacto/">Contacto</a><a href="privacidade/">Privacidade</a></nav>
+      <nav aria-label="Páginas"><a href="#ecomo" class="ex">Como funciona</a><a href="ler/">Ler um monumento</a><a href="sobre/">Sobre</a><a href="contacto/">Contacto</a><a href="privacidade/">Privacidade</a></nav>
     </div>
 
     <div class="ehero">
@@ -501,6 +503,8 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
       <div><b id="encls">9 mil</b><span>classificados ou em vias de classificação pelo Estado</span></div>
       <div><b>Fontes abertas</b><span>Património Cultural, I.P., Wikidata, Wikipédia e OpenStreetMap, sempre identificadas</span></div>
     </div>
+
+    <div class="eler" id="eler" hidden></div>
 
     <div class="efim">
       <h3>Passeios a pé prontos</h3>
@@ -586,7 +590,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
     <div id="psug"></div>
   </div>
   <footer>
-    <nav class="fl"><a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="privacidade/">Privacidade</a></nav>
+    <nav class="fl"><a href="ler/">Ler um monumento</a> · <a href="palavras/">Palavras do caminho</a> · <a href="sobre/">Sobre o De Caminho</a> · <a href="contacto/">Contacto</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="privacidade/">Privacidade</a></nav>
     Dados: <a href="https://imovel.patrimoniocultural.gov.pt/" target="_blank" rel="noopener">Ulysses, sistema de informação do património classificado / Património Cultural, I.P.</a> e <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0). Textos: Wikipédia (CC BY-SA). Imagens: Wikimedia Commons, com autor e licença na ficha de cada local. Mapa © OpenStreetMap. Percursos: <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> e <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS</a>, dados © OpenStreetMap. Natureza e percursos: OpenStreetMap (ODbL), <a href="https://dados.gov.pt/pt/datasets/rede-nacional-de-areas-protegidas/" target="_blank" rel="noopener">ICNF</a> e <a href="https://dadosabertos.turismodeportugal.pt/" target="_blank" rel="noopener">Turismo de Portugal</a> (CC BY 4.0). Produtos da terra: selos do <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" target="_blank" rel="noopener">registo europeu das indicações geográficas</a> (Comissão Europeia); onde provar e comprar: OpenStreetMap (ODbL). Património geológico: <a href="https://geoportal.lneg.pt/pt/bds/geossitios/" target="_blank" rel="noopener">LNEG, Inventário Nacional de Património Geológico</a> (CC BY 4.0), ICNF, Inventário Nacional do Património Geológico (16/11/2026), Governo dos Açores, Geossítios (CC BY 4.0), Câmara Municipal de Lisboa, Geomonumentos (CC0).
     <br><span id="cnt"></span>
   </footer>
@@ -601,7 +605,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=7288a020a2',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=2933a1e019',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=124d1f65e7'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=18eaed7e92',ler:'ler.js?v=fe9768b050'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1144,12 +1148,12 @@ function sublinha(html,ja){ if(!prepPal()||!html) return html; let salta=false;
 function noNa(n){ const w=normG(String(n||'').split(/\s/)[0]), pl=/s$/.test(w)&&!/^(pais|cais|mes)$/.test(w);
   const f=/a$|^(se|ponte|fonte|torre|cruz|estacao|ruinas|antas|citania|villa|igreja|casa|ermida|capela|igrejas|muralhas|termas|portas?)$/.test(w)&&!/^(aqueduto|mosteiro|convento|castelo|paco|palacio|solar|chafariz|pelourinho|cruzeiro|santuario|museu|forte|padrao|marco|teatro)$/.test(w);
   return (f?(pl?'nas ':'na '):(pl?'nos ':'no '))+n; }
-function esqDe(m){ if(!prepPal()) return []; const t=normG(m.nome+' | '+m.tipo); return PALAVRAS.e.filter(e=>new RegExp(e[4]).test(t)); }
+function esqDe(m){ if(!prepPal()) return []; const t=normG(m.nome+' | '+m.tipo); return PALAVRAS.e.filter(e=>new RegExp(e[4]).test(t)).slice(0,5); }
 function svgEsq(e){ return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${e[8].map(([x,y],i)=>`<g class="esqn" data-el="${e[5][i]}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y+3.6}" text-anchor="middle">${i+1}</text></g>`).join('')}</svg>`; }
 const fotoIn=(p,txt)=>`<label class="fot" title="Fotografar">${txt||'📷'}<input type="file" accept="image/*" capture="environment" data-fotop="${p||''}"></label>`;
 function esqCard(m){ const es=esqDe(m); if(!es.length) return '';
   return `<details class="lenda esq" data-mvi="${M.indexOf(m)}"><summary>${es.map(e=>esc(e[1])).join(' · ')}</summary>${es.length>1?`<div class="esqt">${es.map((e,i)=>`<button type="button" data-esqt="${i}" aria-pressed="${!i}">${esc(e[1].replace(/^Ler um[a]? /,''))}</button>`).join('')}</div>`:''}
-    ${es.map((e,i)=>`<div class="esqp" data-esq="${e[0]}"${i?' hidden':''}>${svgEsq(e)}<p>${esc(e[3])}</p><p class="lk">Procura isto quando entrares</p><ol>${e[5].map(id=>{ const p=PID.get(id); return `<li data-el="${id}"><button type="button" class="pal${DCV.conhece(id)?' sab':''}" data-pal="${id}">${esc(p[1])}</button> <span class="ok" hidden>✓</span> ${fotoIn(id)}</li>`; }).join('')}</ol><p class="note esqc"></p></div>`).join('')}
+    ${es.map((e,i)=>`<div class="esqp" data-esq="${e[0]}"${i?' hidden':''}>${typeof LER!=='undefined'?LER.widget(e,{img:m.img?thumb(m.img,900):'',chave:m.img?'img:'+m.img:'',frase:false,lista:false}):svgEsq(e)}<p>${esc(e[3])} <a href="ler/#${e[0]}">Ver em grande e jogar</a></p><p class="lk">Procura isto quando entrares</p><ol>${e[5].map(id=>{ const p=PID.get(id); return `<li data-el="${id}"><button type="button" class="pal${DCV.conhece(id)?' sab':''}" data-pal="${id}">${esc(p[1])}</button> <span class="ok" hidden>✓</span> ${fotoIn(id)}</li>`; }).join('')}</ol><p class="note esqc"></p></div>`).join('')}
     <p class="note">Fotografa cada parte que encontrares: fica no teu álbum, presa à palavra e a este sítio. Com todas, ganhas o carimbo «${esc(es[0][2])}».</p></details>`; }
 function santoDe(m){ const g=(genDe(m)||{}).santo; const s=g&&g[0]&&prepPal()&&PSA.get(g[0].n[0]); return s||null; }
 function mvCard(m){ if(typeof DCV==='undefined') return ''; const k=rkey(m), s=santoDe(m), es=esqDe(m), op=new Map();
@@ -1165,7 +1169,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
   return (m._pal||[]).length?`<div class="jav">Toca nas palavras sublinhadas para saber o que são: ficam guardadas nas <a href="palavras/">tuas palavras</a>.</div>`:''; }
 // os textos da ficha com as palavras sublinhadas, a linha «palavras que já conheces», os esquemas e «A minha visita»
 function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
-  return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+mvCard(m):''); }
+  return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
   const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,2); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
@@ -1531,8 +1535,11 @@ let HERO_X=null;
 function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarDN(x.m); imgCredit(x.m); }
 
 // camadas que chegam depois (ver DEPOIS, no início)
+// 17 nov 2026: «Esquema do dia» na entrada (ler.js + palavras.js, os dois chegam depois)
+function enchEler(){ const el=$('eler'); if(!el||typeof LER==='undefined'||typeof PALAVRAS==='undefined'||el.dataset.ok) return; el.dataset.ok=1; const e=LER.doDia(), n=PALAVRAS.e.length;
+  el.innerHTML=`<div><p class="kick">Novo · Ler um monumento · esquema do dia</p><h3>${esc(e[1])}</h3><p>${esc(e[3])}</p><p class="lead">Toca nos números para saber o que é cada parte e ouvir a explicação, ou joga ao «Onde está?». Há ${n} esquemas, de igrejas e castelos a pontes romanas, faróis e estações, e jogos com os estilos e as pedras.</p><a class="pri ebig" href="ler/">Ver os ${n} esquemas e os jogos</a></div><div>${LER.widget(e,{frase:false,lista:false})}</div>`; el.hidden=false; }
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='ler'||k==='palavras') enchEler(); if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 

@@ -493,6 +493,11 @@
       <button type="button" class="big" data-b="pal"><b>O que quer dizer?</b><span>Ameia, gárgula, púlpito, foral…</span></button>
       <button type="button" class="big" data-b="serv"><b>Para que servia?</b><span>Pelourinhos, chafarizes, antas, cruzeiros…</span></button>
       <button type="button" class="big" data-b="santo"><b>Quem é este santo?</b><span>Descobre-o pelos atributos</span></button>
+      <a class="big" href="ler/#estilo" style="text-decoration:none;color:inherit"><b>Adivinha o estilo</b><span>Românico, gótico, manuelino ou barroco?</span></a>
+      <a class="big" href="ler/#diferencas" style="text-decoration:none;color:inherit"><b>Encontra as diferenças</b><span>A mesma igreja em dois estilos</span></a>
+      <a class="big" href="ler/#linha" style="text-decoration:none;color:inherit"><b>Linha do tempo</b><span>Põe por ordem a história de um monumento</span></a>
+      <a class="big" href="ler/#pedra" style="text-decoration:none;color:inherit"><b>Ler uma pedra</b><span>Números romanos e lápides antigas</span></a>
+      <a class="big" href="ler/" style="text-decoration:none;color:inherit"><b>Ler um monumento</b><span>${typeof PALAVRAS!=='undefined'?PALAVRAS.e.length:43} esquemas para tocar, ouvir e jogar</span></a>
       <a class="big" href="palavras/" style="text-decoration:none;color:inherit"><b>As minhas palavras e cartas</b><span>O teu álbum, as cartas dos santos e o jogo «Quantos santos há?»</span></a></div>`, inicio);
     J.querySelectorAll('[data-b]').forEach(b => b.onclick = () => curto(b.dataset.b));
   }

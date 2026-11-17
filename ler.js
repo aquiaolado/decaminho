@@ -1,0 +1,278 @@
+// De Caminho: «Ler um monumento» (17 nov 2026). Esquemas interativos e jogos, sem servidor.
+// - Esquema interativo (widget): tocar num número mostra a palavra, a explicação e ▶ Ouvir; «Onde está?» (diz a palavra,
+//   tocas no número); «Na fotografia»: os mesmos números por cima de uma fotografia real; «Marcar na fotografia»: és tu
+//   que pões os números na fotografia do monumento ou na tua (fica só neste aparelho, em visita.js).
+// - Jogos: «Adivinha o estilo» (por um pormenor), «Encontra as diferenças» (a mesma fachada em dois estilos),
+//   «Linha do tempo» (põe por ordem a história de um monumento), «Ler uma pedra» (números romanos, a Era de César,
+//   abreviaturas das lápides) e «Desenha na tua fotografia».
+// Dados: palavras.js (PALAVRAS.e esquemas com desenhos e fotos, .p palavras, .l linhas do tempo, .pd abreviaturas), gerado por
+// ferramentas/palavras_site.py a partir de comum/esquemas.json e comum/notas_genericas.json. Usado pelo index.html, ler/ e palavras/.
+(function(){
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const baralha = a => { a = a.slice(); for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const thumb = (f, w = 900) => 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=' + w;
+  let PID = null, EID = null;
+  const prep = () => { if(PID || typeof PALAVRAS === 'undefined') return !!PID; PID = new Map(PALAVRAS.p.map(p => [p[0], p])); EID = new Map(PALAVRAS.e.map(e => [e[0], e])); return true; };
+  const nome = id => (PID.get(id) || [, id])[1];
+  const temVoz = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  let FB = null;
+  const V = () => typeof window !== 'undefined' && window.Voz && window.Voz.disponivel ? window.Voz : null; // voz.js (romanos, abreviaturas, melhor voz pt-PT)
+  function cala(){ if(V()) V().calar(); else if(temVoz) speechSynthesis.cancel(); if(FB){ FB.textContent = FB.dataset.t || '▶ Ouvir'; FB = null; } }
+  function fala(t, b){
+    if(!temVoz) return; if(b && FB === b){ cala(); return; } cala();
+    if(V()){ if(b){ FB = b; b.dataset.t = b.dataset.t || b.textContent; b.textContent = '■ Parar'; } V().falar(t, {aoAcabar: () => { if(b && FB === b){ b.textContent = b.dataset.t; FB = null; } }}); return; }
+    const u = new SpeechSynthesisUtterance(t.replace(/\bséc\.\s*/g, 'século ')); u.lang = 'pt-PT'; u.rate = .97;
+    const v = speechSynthesis.getVoices().find(v => v.lang === 'pt-PT') || speechSynthesis.getVoices().find(v => /^pt/.test(v.lang)); if(v) u.voice = v;
+    if(b){ FB = b; b.dataset.t = b.dataset.t || b.textContent; b.textContent = '■ Parar'; u.onend = u.onerror = () => { if(FB === b) cala(); }; }
+    speechSynthesis.speak(u);
+  }
+
+  // ---------- estilo (uma vez por página) ----------
+  const CSS = `.lerw{--ok:var(--okc,#2f6b2f)}.lerw .esqs{width:100%;max-width:420px;display:block;margin:6px auto;color:var(--ink)}
+.lerw .esqn{cursor:pointer}.lerw .esqn circle{fill:var(--card);stroke:var(--acc);stroke-width:1.6}.lerw .esqn text{font:700 10px Inter,sans-serif;fill:var(--acc);pointer-events:none}
+.lerw .esqn.on circle{fill:var(--acc)}.lerw .esqn.on text{fill:var(--card)}.lerw .esqn.feito circle{fill:var(--ok);stroke:var(--ok)}.lerw .esqn.feito text{fill:#fff}
+.lerw .esqn.mal circle{fill:#a33;stroke:#a33}.lerw .esqn.mal text{fill:#fff}
+.lerw .esqn:hover circle,.lerw .esqn:focus circle{stroke-width:3}
+.lerb{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:6px 0}
+.lerb button,.lerj button,.lerx button{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--card);color:var(--ink);cursor:pointer}
+.lerb button[aria-pressed=true],.lerj button.p{background:var(--acc);color:var(--card,#fff);border-color:var(--acc)}
+.lerx{min-height:44px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin:6px 0;font-size:15px}
+.lerx b{color:var(--acc)}.lerx p{margin:4px 0}.lerx .note{color:var(--mut);font-size:14px}
+.lerf{position:relative;max-width:520px;margin:6px auto;line-height:0;touch-action:manipulation}.lerf img{width:100%;border-radius:12px;display:block}
+.lerf .lerp{position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--card);border:2px solid var(--acc);color:var(--acc);font:700 12px/20px Inter,sans-serif;text-align:center;box-shadow:0 1px 4px #0006}
+.lerf .lerp.on{background:var(--acc);color:var(--card)}.lerf .lerp.feito{background:var(--ok);border-color:var(--ok);color:#fff}
+.lerf.marca{cursor:crosshair;outline:3px dashed var(--acc);outline-offset:3px;border-radius:12px}.lerf .cred{position:absolute;right:6px;bottom:6px;font:11px/1.3 Inter,sans-serif;background:#000a;color:#fff;padding:2px 6px;border-radius:6px}
+.lerf .cred a{color:#fff}
+.lerl{columns:2 150px;padding-left:22px;font-size:15px;margin:6px 0}.lerl li{break-inside:avoid}.lerl button{background:none;border:0;padding:2px 0;font:inherit;color:var(--ink);cursor:pointer;text-align:left;text-decoration:underline dotted var(--mut)}
+.lerl li.on button{color:var(--acc);font-weight:600}
+.lerj{text-align:center}.lerj .q{font:600 19px/1.3 Fraunces,serif;margin:8px 0}.lerj .big{font:600 34px/1.2 Fraunces,serif;letter-spacing:.06em;color:var(--acc);margin:8px 0}
+.lerj .ops{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}.lerj .ops button{border-radius:14px;padding:10px}
+.lerj .ops button.certo{background:var(--okc,#2f6b2f);color:#fff;border-color:var(--okc,#2f6b2f)}.lerj .ops button.errado{background:#a33;color:#fff;border-color:#a33}
+.lerj .fb{min-height:22px;font-size:15px;margin:6px 0;text-align:left}.lerj .pt{font-size:13px;color:var(--mut)}
+.lerj svg.fach{width:100%;max-width:220px;max-height:230px;color:var(--ink)}.lerj .par{display:grid;grid-template-columns:1fr 1fr;gap:10px}.lerj .par figure{margin:0}.lerj .par figcaption{font-weight:600}
+.lerj .zona{fill:transparent;cursor:pointer}.lerj .achou{fill:none;stroke:var(--okc,#2f6b2f);stroke-width:3}
+.lerj .tl{list-style:none;padding:0;text-align:left;margin:8px 0}.lerj .tl li{border-left:3px solid var(--acc);padding:4px 10px;margin:0 0 6px}.lerj .tl b{color:var(--acc)}
+.lerj .cartas{display:grid;gap:6px}.lerj .cartas button{border-radius:12px;text-align:left;padding:8px 12px}.lerj .cartas button.mal{animation:lerabana .3s}
+@keyframes lerabana{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.lerj .sig{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;color:var(--acc)}.lerj .sig svg{width:42px;height:42px}
+@media print{.lerb,.lerx{display:none}}`;
+  function estilo(){ if(typeof document === 'undefined' || document.getElementById('lercss')) return; const s = document.createElement('style'); s.id = 'lercss'; s.textContent = CSS; document.head.appendChild(s); }
+
+  // ---------- desenho e fotografia ----------
+  function svg(e, feitos){
+    feitos = feitos || {};
+    return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${e[8].map(([x, y], i) =>
+      `<g class="esqn${feitos[e[5][i]] ? ' feito' : ''}" data-el="${e[5][i]}" tabindex="0" role="button" aria-label="${i + 1}: ${esc(nome(e[5][i]))}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y + 3.6}" text-anchor="middle">${i + 1}</text></g>`).join('')}</svg>`;
+  }
+  // a fotografia a mostrar: a tua marcação (por chave) ou uma das fotografias do esquema (comum/esquemas.json, campo fotos)
+  function fotoDe(e, o){
+    if(o.img && o.chave && typeof DCV !== 'undefined'){ const m = o.chave.startsWith('foto:') ? o.m : DCV.marcas()[o.chave]; if(m && m.e === e[0]) return {src: o.img, pts: m.pts, tua: true}; }
+    const f = (e[9] || [])[0]; if(f) return {src: thumb(f.f), pts: f.pts, cred: f.f};
+    return null;
+  }
+  function fotoHtml(e, F, marca){
+    return `<div class="lerf${marca ? ' marca' : ''}"><img src="${esc(F.src)}" alt="${esc(e[1])}: fotografia" draggable="false">${(F.pts || []).map((p, i) => p ?
+      `<span class="esqn lerp" data-el="${e[5][i]}" style="left:${p[0]}%;top:${p[1]}%" role="button" tabindex="0">${i + 1}</span>` : '').join('')}${F.cred ?
+      `<span class="cred"><a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(F.cred)}">foto Wikimedia Commons</a></span>` : ''}</div>`;
+  }
+
+  // ---------- widget ----------
+  const EST = new WeakMap();
+  // o: {img: endereço de uma fotografia que se pode marcar, chave: onde guardar ('img:ficheiro' ou 'foto:id'), m: marcação já feita (fotos tuas),
+  //     titulo: mostrar o título, lista: mostrar a lista das partes, frase: mostrar a frase}
+  function widget(e, o){
+    if(!prep()) return ''; o = o || {}; estilo();
+    const F = fotoDe(e, o);
+    const id = 'lw' + Math.random().toString(36).slice(2, 8);
+    setTimeout(() => { const w = document.getElementById(id); if(!w) return; EST.set(w, {e, o, modo: o.modo === 'foto' && F ? 'foto' : 'desenho'}); if(o.modo === 'marcar') marcar(w); else if(o.modo === 'foto' && F) desenha(w); }, 0);
+    return `<div class="lerw" id="${id}" data-esq="${e[0]}" data-img="${esc(o.img || '')}" data-chave="${esc(o.chave || '')}">${o.titulo ? `<h3>${esc(e[1])}</h3>` : ''}
+      <div class="lerv">${svg(e)}</div>
+      <div class="lerb">${F || o.img ? `<button type="button" data-lerm="desenho" aria-pressed="true">Desenho</button><button type="button" data-lerm="foto" aria-pressed="false"${F ? '' : ' hidden'}>Na fotografia</button>` : ''}<button type="button" data-lerq>Onde está?</button>${o.img ? `<button type="button" data-lerk>${F && F.tua ? 'Marcar de novo' : 'Marcar na fotografia'}</button>` : ''}${temVoz ? '<button type="button" data-lero>▶ Ouvir tudo</button>' : ''}</div>
+      <div class="lerx" aria-live="polite">${o.frase === false ? '' : `<p>${esc(e[3])}</p>`}<p class="note">Toca num número para saber o que é.</p></div>
+      ${o.lista === false ? '' : `<ol class="lerl">${e[5].map(x => `<li data-el="${x}"><button type="button" data-lerli="${x}">${esc(nome(x))}</button></li>`).join('')}</ol>`}</div>`;
+  }
+  function desenha(w){
+    const s = EST.get(w); if(!s) return; const v = w.querySelector('.lerv');
+    if(s.modo === 'foto' || s.marca){ const F = s.marca ? {src: s.o.img, pts: s.marca.pts} : fotoDe(s.e, s.o); v.innerHTML = F ? fotoHtml(s.e, F, !!s.marca) : svg(s.e); }
+    else v.innerHTML = svg(s.e);
+    w.querySelectorAll('[data-lerm]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lerm === (s.marca ? 'foto' : s.modo))));
+    const fb = w.querySelector('[data-lerm="foto"]'); if(fb) fb.hidden = !fotoDe(s.e, s.o);
+  }
+  // estado do widget (criado ao primeiro toque, se o HTML chegou à página mais tarde)
+  function est(w){ let s = EST.get(w); if(!s){ const e = EID.get(w.dataset.esq); if(!e) return null; s = {e, o: {img: w.dataset.img || '', chave: w.dataset.chave || ''}, modo: 'desenho'}; EST.set(w, s); } return s; }
+  const caixa = (w, h) => { const x = w.querySelector('.lerx'); if(x) x.innerHTML = h; };
+  function acende(w, id){ w.querySelectorAll('.esqn,.lerl li').forEach(g => g.classList.toggle('on', g.dataset.el === id)); }
+  function explica(w, id){
+    const p = PID.get(id); if(!p) return; const s = EST.get(w), i = s ? s.e[5].indexOf(id) : -1;
+    acende(w, id);
+    caixa(w, `<p><b>${i >= 0 ? (i + 1) + '. ' : ''}${esc(p[1])}</b></p><p>${esc(p[2])}</p><p>${temVoz ? '<button type="button" data-lerv>▶ Ouvir</button> ' : ''}<a href="${base()}palavras/#p=${id}">Nas palavras</a></p>`);
+    if(typeof DCV !== 'undefined') DCV.aprende(id, '', '');
+  }
+  function base(){ return /\/(ler|palavras|passaporte|terras|sobre)\//.test(location.pathname) ? '../' : ''; }
+  // «Onde está?»
+  function pergunta(w){ const s = EST.get(w), q = s.quiz; if(q.i >= q.fila.length){ fimQuiz(w); return; }
+    caixa(w, `<p class="note">${q.i + 1} de ${q.fila.length} · ${q.certos} certas</p><p>Onde está <b>${esc(nome(q.fila[q.i]))}</b>? Toca no número.</p><p><button type="button" data-lerqx>Parar</button></p>`);
+    if(temVoz && s.quiz.voz) fala('Onde está ' + nome(q.fila[q.i]) + '?'); }
+  function responde(w, id, g){
+    const s = EST.get(w), q = s.quiz, certo = q.fila[q.i];
+    if(id === certo){ q.certos += q.erro ? 0 : 1; g.classList.add('feito'); q.i++; q.erro = false; setTimeout(() => pergunta(w), 450); }
+    else { q.erro = true; g.classList.add('mal'); setTimeout(() => g.classList.remove('mal'), 600); w.querySelectorAll(`.esqn[data-el="${certo}"]`).forEach(x => { x.classList.add('on'); setTimeout(() => x.classList.remove('on'), 900); }); }
+  }
+  function fimQuiz(w){ const s = EST.get(w), q = s.quiz, n = q.fila.length, tudo = q.certos === n; s.quiz = null; w.classList.remove('quiz');
+    let ganhou = false; if(tudo && typeof DCV !== 'undefined') ganhou = DCV.acertou(s.e[0]);
+    caixa(w, `<p><b>${q.certos} de ${n} à primeira.</b> ${tudo ? 'Sem um erro! ' + (ganhou ? '⭐ Ganhaste a estrela deste esquema.' : '⭐') : q.certos >= n * .7 ? 'Muito bem.' : 'Mais uma vez?'}</p><p><button type="button" data-lerq>Outra vez</button></p>`);
+    setTimeout(() => desenha(w), 1200); document.dispatchEvent(new CustomEvent('ler:acertos')); }
+  // marcar os números numa fotografia
+  function marcar(w){ const s = EST.get(w); if(!s || !s.o.img) return; const F = fotoDe(s.e, s.o);
+    s.marca = {pts: s.e[5].map((_, i) => F && F.tua && F.pts[i] || null), i: 0}; s.quiz = null; desenha(w); passoMarca(w); }
+  function passoMarca(w){ const s = EST.get(w), k = s.marca; if(k.i >= s.e[5].length){ fimMarca(w); return; }
+    caixa(w, `<p>Toca na fotografia onde está <b>${k.i + 1}. ${esc(nome(s.e[5][k.i]))}</b>.</p><p class="note">${esc((PID.get(s.e[5][k.i]) || [, , ''])[2])}</p><p><button type="button" data-lers>Não se vê, saltar</button> <button type="button" data-lerf>Acabar</button></p>`); }
+  async function fimMarca(w){ const s = EST.get(w), pts = s.marca.pts.map(p => p && [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10]); s.marca = null;
+    if(typeof DCV !== 'undefined'){ if(s.o.chave.startsWith('foto:')){ await DCV.marcaFoto(+s.o.chave.slice(5), s.e[0], pts); s.o.m = {e: s.e[0], pts}; } else DCV.marca(s.o.chave, s.e[0], pts); }
+    s.modo = pts.some(Boolean) ? 'foto' : 'desenho'; desenha(w);
+    caixa(w, pts.some(Boolean) ? `<p><b>Guardado neste aparelho.</b> Marcaste ${pts.filter(Boolean).length} de ${pts.length} partes. Toca num número para rever.</p>` : '<p>Não marcaste nenhuma parte.</p>');
+    const k = w.querySelector('[data-lerk]'); if(k) k.textContent = 'Marcar de novo'; document.dispatchEvent(new CustomEvent('ler:marcou')); }
+
+  if(typeof document !== 'undefined') document.addEventListener('click', ev => {
+    const w = ev.target.closest('.lerw'); if(!w || !prep()) return; const s = est(w); if(!s) return; const t = ev.target;
+    const st = () => { ev.stopPropagation(); ev.preventDefault(); };
+    if(s.marca){ const f = t.closest('.lerf'); if(f && !t.closest('a')){ st(); const r = f.getBoundingClientRect(); s.marca.pts[s.marca.i] = [(ev.clientX - r.left) / r.width * 100, (ev.clientY - r.top) / r.height * 100]; s.marca.i++; desenha(w); passoMarca(w); return; }
+      if(t.closest('[data-lers]')){ st(); s.marca.i++; passoMarca(w); return; } if(t.closest('[data-lerf]')){ st(); fimMarca(w); return; } }
+    let b;
+    if((b = t.closest('[data-lerm]'))){ st(); s.modo = b.dataset.lerm; s.marca = null; desenha(w); return; }
+    if(t.closest('[data-lerq]')){ st(); s.marca = null; desenha(w); w.querySelectorAll('.esqn').forEach(g => g.classList.remove('feito', 'on'));
+      s.quiz = {fila: baralha(s.e[5]).slice(0, Math.min(8, s.e[5].length)), i: 0, certos: 0}; w.classList.add('quiz'); pergunta(w); return; }
+    if(t.closest('[data-lerqx]')){ st(); s.quiz = null; w.classList.remove('quiz'); desenha(w); caixa(w, '<p class="note">Toca num número para saber o que é.</p>'); return; }
+    if(t.closest('[data-lerk]')){ st(); marcar(w); return; }
+    if((b = t.closest('[data-lero]'))){ st(); fala(s.e[1] + '. ' + s.e[3] + ' ' + s.e[5].map((x, i) => (i + 1) + ', ' + nome(x) + '. ' + (PID.get(x) || [, , ''])[2]).join(' '), b); return; }
+    if((b = t.closest('[data-lerv]'))){ st(); const id = (w.querySelector('.esqn.on') || {}).dataset; if(id && PID.get(id.el)) fala(nome(id.el) + '. ' + PID.get(id.el)[2], b); return; }
+    if((b = t.closest('[data-lerli]'))){ st(); if(s.quiz) return; explica(w, b.dataset.lerli); return; }
+    const g = t.closest('.esqn'); if(g){ st(); if(s.quiz) responde(w, g.dataset.el, g); else explica(w, g.dataset.el); }
+  }, true);
+  if(typeof document !== 'undefined') document.addEventListener('keydown', ev => { if((ev.key === 'Enter' || ev.key === ' ') && ev.target.closest && ev.target.closest('.lerw .esqn')){ ev.preventDefault(); ev.target.dispatchEvent(new MouseEvent('click', {bubbles: true})); } });
+
+  // ---------- esquemas para um monumento e esquema do dia ----------
+  function para(m){ if(!prep()) return []; const t = norm((m.nome || '') + ' | ' + (m.tipo || '')); return PALAVRAS.e.filter(e => new RegExp(e[4]).test(t)); }
+  function doDia(d){ if(!prep()) return null; d = d || new Date(); const n = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5) + d.getFullYear() * 7; return PALAVRAS.e[n % PALAVRAS.e.length]; }
+  function linhasDe(m){ if(!prep() || !PALAVRAS.l) return []; const t = norm(m.nome || ''); return PALAVRAS.l.filter(l => new RegExp(l[2]).test(t)); }
+
+  // ---------- fachadas em cinco estilos (para «Adivinha o estilo» e «Encontra as diferenças») ----------
+  const ESTILOS = [['romanico', 'Românico', 'séculos XII e XIII'], ['gotico', 'Gótico', 'séculos XIII a XV'], ['manuelino', 'Manuelino', 'cerca de 1490 a 1530'],
+                   ['renascimento', 'Renascimento', 'século XVI'], ['barroco', 'Barroco', 'séculos XVII e XVIII']];
+  const PARTES = {topo: ['O alto da fachada', [28, 18, 144, 90]], janela: ['A janela', [76, 96, 48, 46]], portal: ['O portal', [62, 142, 76, 92]], cantos: ['Os cantos', [24, 60, 34, 174]]};
+  const cord = (d) => `<path d="${d}" stroke-dasharray="3 2" stroke-width="3.2"/>`;
+  const FX = {
+    romanico: {topo: '<path d="M36 95L100 52L164 95"/><path d="M100 52V38M94 44h12"/>' + [48, 64, 80, 120, 136, 152].map(x => `<path d="M${x} ${95 - (Math.abs(x - 100) < 60 ? (60 - Math.abs(x - 100)) * .72 : 0)}v6h5v-6"/>`).join(''),
+      janela: '<path d="M96 134V110a4 4 0 0 1 8 0V134z"/>',
+      portal: '<path d="M84 230V184a16 16 0 0 1 32 0V230"/><path d="M76 230V184a24 24 0 0 1 48 0V230"/><path d="M68 230V184a32 32 0 0 1 64 0V230"/><path d="M84 184H116" opacity=".6"/>',
+      cantos: '<path d="M30 230V112h10M170 230V112h-10"/><path d="M30 112l10-8M170 112l-10-8"/>'},
+    gotico: {topo: '<path d="M40 95L100 28L160 95"/><path d="M58 75l-4-4M76 55l-4-4M124 55l4-4M142 75l4-4"/><path d="M100 28V16M96 20h8"/>',
+      janela: '<circle cx="100" cy="119" r="17"/><circle cx="100" cy="119" r="5"/>' + [0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M${(100 + 5 * Math.cos(a * Math.PI / 180)).toFixed(1)} ${(119 + 5 * Math.sin(a * Math.PI / 180)).toFixed(1)}L${(100 + 17 * Math.cos(a * Math.PI / 180)).toFixed(1)} ${(119 + 17 * Math.sin(a * Math.PI / 180)).toFixed(1)}"/>`).join(''),
+      portal: '<path d="M84 230V188Q84 164 100 152Q116 164 116 188V230"/><path d="M76 230V188Q76 156 100 142Q124 156 124 188V230"/><path d="M68 230V188Q68 148 100 132Q132 148 132 188V230"/>',
+      cantos: '<path d="M30 230V96h10V230M160 230V96h10V230"/><path d="M30 96l5-22 5 22M160 96l5-22 5 22"/>'},
+    manuelino: {topo: '<path d="M40 95L100 52L160 95"/>' + cord('M46 92L100 58L154 92') + '<circle cx="100" cy="40" r="9"/><ellipse cx="100" cy="40" rx="9" ry="3.5"/><path d="M100 31v18"/>',
+      janela: '<path d="M88 136V106H112V136z"/>' + cord('M83 140V101H117V140') + '<path d="M94 99c-4-6 6-10 6-3 0-7 10-3 6 3-3 3-9 3-12 0z"/>',
+      portal: '<path d="M80 230V184c0-10 8-14 13-14 1-8 5-12 7-12s6 4 7 12c5 0 13 4 13 14V230"/>' + cord('M72 230V182c0-14 12-20 18-20 2-10 6-14 10-14s8 4 10 14c6 0 18 6 18 20V230') + '<path d="M96 140h8l-1 6h5v-4l5 2v6l-5 2v-4h-5l1 6h-8l1-6h-5v4l-5-2v-6l5-2v4h5z" stroke-width="1.4"/>',
+      cantos: '<path d="M34 230c6-8-6-16 0-24s-6-16 0-24 -6-16 0-24-6-16 0-24-6-16 0-24 -6-16 0-24M166 230c-6-8 6-16 0-24s6-16 0-24 6-16 0-24 6-16 0-24 6-16 0-24 6-16 0-24"/><path d="M34 86l-4 6h8zM34 86V74M166 86l-4 6h8zM166 86V74"/>'},
+    renascimento: {topo: '<path d="M32 95H168M32 90H168"/><path d="M40 90L100 62L160 90Z"/><circle cx="100" cy="80" r="5"/>',
+      janela: '<path d="M88 136V110H112V136z"/><path d="M84 108L100 99L116 108Z"/>',
+      portal: '<path d="M86 230V190a14 14 0 0 1 28 0V230"/><path d="M72 230V174h7V230M121 230V174h7V230"/><path d="M68 174H132V166H68z"/>',
+      cantos: '<path d="M40 230V95h10V230M150 230V95h10V230"/><path d="M38 100h14M148 100h14M38 226h14M148 226h14"/>'},
+    barroco: {topo: '<path d="M36 95c4-20 26-18 34-30 8-14 52-14 60 0 8 12 30 10 34 30"/><path d="M36 95c-6-2-6-10 0-10s6 6 2 8M164 95c6-2 6-10 0-10s-6 6-2 8"/><path d="M100 56V40M94 46h12"/><path d="M50 74v-6c-4-4 0-10 0-12 0 2 4 8 0 12M150 74v-6c-4-4 0-10 0-12 0 2 4 8 0 12"/>',
+      janela: '<ellipse cx="100" cy="120" rx="11" ry="15"/><path d="M84 104c4-6 10-8 16-8s12 2 16 8M86 136c0 4 4 6 6 6M114 136c0 4-4 6-6 6"/>',
+      portal: '<path d="M86 230V186H114V230"/><path d="M76 182c0-12 12-14 18-8M124 182c0-12-12-14-18-8"/><path d="M94 172v-14a6 6 0 0 1 12 0v14z"/><path d="M80 186H120"/>',
+      cantos: '<path d="M40 230V95h8V230M152 230V95h8V230"/><path d="M44 95v-8c-4-4 0-10 0-12 0 2 4 8 0 12M156 95v-8c-4-4 0-10 0-12 0 2 4 8 0 12"/>'}
+  };
+  const EXP = {
+    romanico: {topo: 'empena simples, com cachorros por baixo do beiral e uma cruz', janela: 'uma fresta estreita de arco redondo: paredes grossas, pouca luz', portal: 'arcos redondos uns dentro dos outros (arquivoltas)', cantos: 'contrafortes baixos e lisos'},
+    gotico: {topo: 'empena alta e pontiaguda, a puxar para o céu', janela: 'uma rosácea redonda, com raios de pedra e vitrais', portal: 'arcos em bico (ogivais) uns dentro dos outros', cantos: 'botaréus altos acabados em pináculos'},
+    manuelino: {topo: 'cordas de pedra e a esfera armilar de D. Manuel no alto', janela: 'moldura de corda torcida com um nó por cima', portal: 'arco recortado e cheio de curvas, rodeado de cordas, com a cruz de Cristo', cantos: 'colunas torcidas como cordas, com pináculos'},
+    renascimento: {topo: 'frontão triangular baixo, à maneira dos templos antigos, com cornija', janela: 'janela direita com um pequeno frontão por cima', portal: 'arco redondo entre pilastras, com entablamento clássico', cantos: 'pilastras lisas com base e capitel'},
+    barroco: {topo: 'frontão em curvas e contracurvas, com volutas e fogaréus', janela: 'óculo oval com moldura recortada', portal: 'frontão curvo e partido, com um nicho no meio', cantos: 'pilastras acabadas em fogaréus de pedra'}
+  };
+  function fach(est, cls, vb){ const f = FX[est]; return `<svg class="fach ${cls || ''}" viewBox="${vb || '0 0 200 240'}" role="img" aria-label="Fachada"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M40 230V95H160V230M20 232H180" opacity=".9"/>${f.topo}${f.janela}${f.portal}${f.cantos}</g></svg>`; }
+  const nomeE = id => (ESTILOS.find(x => x[0] === id) || [, id])[1];
+
+  // ---------- jogos ----------
+  const J = {};
+  function placar(el, txt){ const p = el.querySelector('.pt'); if(p) p.textContent = txt; }
+  // Adivinha o estilo
+  J.estilo = el => { let n = 0, certos = 0;
+    const ronda = () => { if(n >= 8){ el.innerHTML = `<div class="lerj"><p class="q">${certos} de 8 certas.</p><p>${certos >= 7 ? 'Olho de especialista!' : certos >= 4 ? 'Bom olho.' : 'Os estilos aprendem-se a ver: tenta outra vez.'}</p><div class="par">${ESTILOS.map(s => `<figure>${fach(s[0])}<figcaption>${s[1]}</figcaption><small>${s[2]}</small></figure>`).join('')}</div><p><button type="button" class="p" data-de>Jogar outra vez</button></p></div>`; el.querySelector('[data-de]').onclick = () => J.estilo(el); return; }
+      const s = ESTILOS[Math.floor(Math.random() * 5)], pk = baralha(Object.keys(PARTES))[0], [px, py, pw, ph] = PARTES[pk][1];
+      const ops = baralha([s, ...baralha(ESTILOS.filter(x => x !== s)).slice(0, 3)]);
+      el.innerHTML = `<div class="lerj"><p class="pt">${n + 1} de 8 · ${certos} certas</p><p class="q">${PARTES[pk][0]} de uma igreja. De que estilo é?</p>${fach(s[0], '', `${px} ${py} ${pw} ${ph}`)}<div class="ops">${ops.map(o => `<button type="button" data-o="${o[0]}">${o[1]}</button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`;
+      el.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { if(el.querySelector('.ops').dataset.r) return; el.querySelector('.ops').dataset.r = 1; const ok = b.dataset.o === s[0]; if(ok) certos++;
+        b.classList.add(ok ? 'certo' : 'errado'); el.querySelector(`[data-o="${s[0]}"]`).classList.add('certo');
+        el.querySelector('.fb').innerHTML = `${ok ? '✓ Certo!' : '✗ Era ' + s[1] + '.'} No ${s[1].toLowerCase()} (${s[2]}): ${EXP[s[0]][pk]}.<br><button type="button" class="p" data-s>Seguinte</button>`;
+        el.querySelector('[data-s]').onclick = () => { n++; ronda(); }; }); };
+    ronda(); };
+  // Encontra as diferenças
+  J.diferencas = el => { const i = Math.floor(Math.random() * 4), a = ESTILOS[i], b = ESTILOS[i + 1], achou = new Set();
+    const zonas = Object.entries(PARTES).map(([k, v]) => `<rect class="zona" data-z="${k}" x="${v[1][0]}" y="${v[1][1]}" width="${v[1][2]}" height="${v[1][3]}"/>`).join('');
+    el.innerHTML = `<div class="lerj"><p class="q">A mesma igreja, em ${a[1].toLowerCase()} e em ${b[1].toLowerCase()}. Toca nas 4 diferenças do lado direito.</p>
+      <div class="par"><figure>${fach(a[0])}<figcaption>${a[1]}</figcaption><small>${a[2]}</small></figure><figure class="dir">${fach(b[0]).replace('</g></svg>', `</g><g class="ach"></g>${zonas}</svg>`)}<figcaption>${b[1]}</figcaption><small>${b[2]}</small></figure></div>
+      <p class="pt">Encontraste 0 de 4.</p><div class="fb" aria-live="polite"></div><p><button type="button" data-de>Outro par de estilos</button></p></div>`;
+    el.querySelector('[data-de]').onclick = () => J.diferencas(el);
+    el.querySelectorAll('.zona').forEach(z => z.onclick = () => { const k = z.dataset.z; if(achou.has(k)) return; achou.add(k); const [x, y, w, h] = PARTES[k][1];
+      el.querySelector('.ach').insertAdjacentHTML('beforeend', `<ellipse class="achou" cx="${x + w / 2}" cy="${y + h / 2}" rx="${w / 2 + 2}" ry="${h / 2 + 2}"/>`);
+      placar(el, `Encontraste ${achou.size} de 4.`);
+      el.querySelector('.fb').innerHTML = `<b>${PARTES[k][0]}.</b> No ${a[1].toLowerCase()}: ${EXP[a[0]][k]}. No ${b[1].toLowerCase()}: ${EXP[b[0]][k]}.${achou.size === 4 ? '<br>🎉 Encontraste todas!' : ''}`; });
+    el.querySelector('.dir svg').addEventListener('click', ev => { if(!ev.target.classList.contains('zona')) el.querySelector('.fb').textContent = 'Aí as duas são iguais. Procura no alto, na janela, no portal e nos cantos.'; }); };
+  // Linha do tempo
+  J.linha = (el, id) => { if(!prep() || !PALAVRAS.l) return; const L = PALAVRAS.l, l = L.find(x => x[0] === id) || L[Math.floor(Math.random() * L.length)];
+    const ano = a => a < 0 ? (-a) + ' a.C.' : a < 1000 && a > 1 ? 'ano ' + a : a === 1 ? 'século I' : String(a);
+    const fs = l[3].slice().sort((x, y) => x[0] - y[0]); let feitos = 0, erros = 0;
+    el.innerHTML = `<div class="lerj"><p class="q">${esc(l[1])}: põe a história por ordem, do mais antigo para o mais recente.</p>${id ? '' : `<p><select aria-label="Outro monumento">${L.map(x => `<option value="${x[0]}"${x === l ? ' selected' : ''}>${esc(x[1])}</option>`).join('')}</select></p>`}
+      <ol class="tl"></ol><div class="cartas">${baralha(fs).map(f => `<button type="button" data-a="${f[0]}">${esc(f[1])}</button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`;
+    const sel = el.querySelector('select'); if(sel) sel.onchange = () => J.linha(el, sel.value) || (el.dataset.livre = 1);
+    el.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { const a = +b.dataset.a;
+      if(a === fs[feitos][0]){ el.querySelector('.tl').insertAdjacentHTML('beforeend', `<li><b>${ano(a)}</b> · ${esc(b.textContent)}</li>`); b.remove(); feitos++;
+        if(feitos === fs.length) el.querySelector('.fb').innerHTML = `🎉 ${erros ? 'Conseguiste, com ' + erros + (erros === 1 ? ' engano.' : ' enganos.') : 'Tudo à primeira!'} <button type="button" data-de>Outro monumento</button>`;
+        const d = el.querySelector('[data-de]'); if(d) d.onclick = () => J.linha(el, id && !sel ? id : undefined); }
+      else { erros++; b.classList.remove('mal'); void b.offsetWidth; b.classList.add('mal'); el.querySelector('.fb').textContent = 'Ainda não: há outra coisa que aconteceu antes.'; } }); };
+  // Ler uma pedra
+  const ROM = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+  const romano = n => ROM.reduce((s, [v, l]) => { while(n >= v){ s += l; n -= v; } return s; }, '');
+  const parte = n => ROM.reduce((s, [v, l]) => { let c = 0; while(n >= v){ c++; n -= v; } return c ? s.concat(l.repeat(c) + ' = ' + v * c) : s; }, []).join(', ');
+  const SIGLAS = ['M8 34L20 6l12 28M12 24h16', 'M20 4v32M8 16h24M8 16l-4 6M32 16l4 6', 'M6 34L34 6M6 6l28 28', 'M8 32h24L20 8z', 'M20 4v24M12 28h16M14 10l6-6 6 6', 'M8 8h24v24H8zM8 8l24 24'];
+  J.pedra = el => { if(!prep()) return; let n = 0, certos = 0; const PD = PALAVRAS.pd || [];
+    const q = () => { const t = n % 3, r = Math.random;
+      if(t === 0){ const y = 1100 + Math.floor(r() * 800); const ops = baralha([y, y + 10, y - 50, y + 100].map(String)); return {big: romano(y), q: 'Que ano está gravado nesta pedra?', ops, c: String(y), x: `${romano(y)}: ${parte(y)}. Somam ${y}. Um número pequeno antes de um grande tira-se (IV = 4, XC = 90).`}; }
+      if(t === 1){ const era = 1180 + Math.floor(r() * 250); const ops = baralha([era - 38, era, era + 38, era - 28].map(String)); return {big: 'ERA DE ' + romano(era), q: 'Numa lápide medieval está isto. Em que ano foi?', ops, c: String(era - 38), x: `${romano(era)} é ${era}, mas na Era de César, que se usou em Portugal até 1422. Tira-se 38: foi em ${era - 38}.`}; }
+      const s = PD[Math.floor(r() * PD.length)], um = x => x[2].split(/[.:] /)[0].replace(/\.$/, ''); const ops = baralha([s, ...baralha(PD.filter(x => x !== s)).slice(0, 3)]).map(um);
+      return {big: s[0], q: 'O que quer dizer?', ops, c: um(s), x: `${s[0]}: «${s[1]}». ${s[2]}`}; };
+    const ronda = () => { if(n >= 9){ el.innerHTML = `<div class="lerj"><p class="q">${certos} de 9 certas.</p><p>${certos >= 8 ? 'Já lês pedras como um arqueólogo.' : 'Da próxima vez que vires uma lápide, para e tenta ler.'}</p>
+        <p class="q" style="font-size:16px">Procura também as siglas de canteiro</p><div class="sig">${SIGLAS.map(d => `<svg viewBox="0 0 40 40" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>`).join('')}</div>
+        <p style="text-align:left">Os canteiros gravavam o seu sinal em cada pedra que talhavam, para receberem o pagamento. Estão nas paredes de castelos, igrejas, mosteiros e pontes, quase sempre à altura dos olhos.</p><p><button type="button" class="p" data-de>Jogar outra vez</button></p></div>`; el.querySelector('[data-de]').onclick = () => J.pedra(el); return; }
+      const Q = q(); el.innerHTML = `<div class="lerj"><p class="pt">${n + 1} de 9 · ${certos} certas</p><p class="q">${esc(Q.q)}</p><div class="big">${esc(Q.big)}</div><div class="ops">${Q.ops.map(o => `<button type="button">${esc(o)}</button>`).join('')}</div><div class="fb" aria-live="polite"></div></div>`;
+      el.querySelectorAll('.ops button').forEach(b => b.onclick = () => { const o = el.querySelector('.ops'); if(o.dataset.r) return; o.dataset.r = 1; const ok = b.textContent === Q.c; if(ok) certos++;
+        b.classList.add(ok ? 'certo' : 'errado'); o.querySelectorAll('button').forEach(x => { if(x.textContent === Q.c) x.classList.add('certo'); });
+        el.querySelector('.fb').innerHTML = `${ok ? '✓ Certo!' : '✗ Não era.'} ${esc(Q.x)}<br><button type="button" class="p" data-s>Seguinte</button>`; el.querySelector('[data-s]').onclick = () => { n++; ronda(); }; }); };
+    ronda(); };
+  // Desenha na tua fotografia
+  J.foto = async el => { if(!prep() || typeof DCV === 'undefined') return; estilo();
+    const ord = PALAVRAS.e.slice().sort((a, b) => a[1].localeCompare(b[1], 'pt'));
+    el.innerHTML = `<div class="lerj">
+      <p><select aria-label="Que esquema"><option value="">Que monumento é?</option>${ord.map(e => `<option value="${e[0]}">${esc(e[1].replace(/^Ler (um|uma|uns|umas) /, ''))}</option>`).join('')}</select>
+      <label class="bt" style="display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer">📷 Fotografia<input type="file" accept="image/*" capture="environment" style="position:absolute;width:1px;height:1px;opacity:0"></label></p>
+      <div class="novo"></div><h4 style="margin:14px 0 4px">As tuas fotografias com números</h4><div class="minhas"><p class="note">Ainda não marcaste nenhuma.</p></div></div>`;
+    const sel = el.querySelector('select'), inp = el.querySelector('input[type=file]'), novo = el.querySelector('.novo');
+    inp.onchange = async () => { const f = inp.files && inp.files[0]; if(!f) return; const e = EID.get(sel.value); if(!e){ novo.innerHTML = '<p class="fb">Escolhe primeiro que monumento é, na lista.</p>'; inp.value = ''; return; }
+      let id; try{ id = await DCV.junta(f, 'ler:' + e[0], e[1].replace(/^Ler (um|uma|uns|umas) /, ''), ''); }catch(err){ novo.innerHTML = '<p class="fb">Não consegui guardar a fotografia neste aparelho.</p>'; return; }
+      inp.value = ''; const fo = (await DCV.fotos(x => x.id === id))[0]; novo.innerHTML = widget(e, {img: DCV.url(fo), chave: 'foto:' + id, modo: 'marcar', frase: false}); };
+    const minhas = async () => { const fs = (await DCV.fotos(f => f.m && f.m.e && EID.has(f.m.e))).slice(-12).reverse(); if(!fs.length) return;
+      el.querySelector('.minhas').innerHTML = fs.map(f => widget(EID.get(f.m.e), {img: DCV.url(f), chave: 'foto:' + f.id, m: f.m, modo: 'foto', titulo: true, frase: false, lista: false})).join(''); };
+    document.addEventListener('ler:marcou', minhas); minhas(); };
+  function montar(el){ const j = el.dataset.jogo; if(J[j]) J[j](el, el.dataset.id); }
+
+  // na ficha do monumento: a linha do tempo abre-se dentro de um <details class="lerlt">
+  function linhaCard(m){ const l = linhasDe(m)[0]; if(!l) return '';
+    return `<details class="lenda lerlt"><summary>Linha do tempo: põe a história por ordem</summary><div class="lerj0" data-jogo="linha" data-id="${l[0]}"></div></details>`; }
+  if(typeof document !== 'undefined') document.addEventListener('toggle', ev => { const d = ev.target; if(d.open && d.classList && d.classList.contains('lerlt')){ estilo(); const j = d.querySelector('[data-jogo]'); if(j && !j.dataset.ok){ j.dataset.ok = 1; montar(j); } } }, true);
+
+  const API = {svg, widget, para, doDia, linhasDe, linhaCard, montar, fach, ESTILOS, jogos: J, estilo, romano, thumb};
+  if(typeof window !== 'undefined') window.LER = API;
+  if(typeof module !== 'undefined') module.exports = API;
+})();
