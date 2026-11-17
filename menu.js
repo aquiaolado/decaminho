@@ -18,7 +18,9 @@
       ['A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'],
       ['Da terra', 'da-terra/', 'Doces, queijos, enchidos e vinhos de cada terra.'],
       ['Natureza e percursos', 'natureza/', 'Áreas protegidas, percursos, cascatas, árvores notáveis.'],
-      ['Terras', 'terras/', 'Uma página por concelho, com o que lá há.'] ] },
+      ['Terras', 'terras/', 'Uma página por concelho, com o que lá há.'],
+      ['Portugal em 100 paragens', 'paragens/', 'A história do país, do distrito ou da tua terra, por ordem do tempo.'],
+      ['Viagem às raízes', 'raizes/', 'A terra da família: a igreja, os registos e o que ver perto. Também em francês e inglês.'] ] },
     { id: 'ir', t: 'Ir', d: 'Aqui o mapa aparece, porque é preciso.', itens: [
       ['A ida toda, de A a B', '#ir=ab', 'Paragens ao longo do caminho, com o desvio real.', 1],
       ['Na estrada, com GPS', '#ir=gps', 'Avisamos do que vem à frente, em voz alta se quiseres.', 1],
@@ -33,6 +35,7 @@
       ['Prepara a minha visita', '#jogar=professor', 'Para professores: jogo pronto, QR e ficha para imprimir.'],
       ['Sou aluno', '#jogar=aluno', 'O jogo de um monumento antes de lá ir.'],
       ['Jogos curtos', '#jogar=brincar', 'Partes de um castelo, palavras, para que servia, santos.'],
+      ['Que estilo é isto?', 'estilos/', 'Quatro perguntas com desenhos: românico, gótico, manuelino, barroco…'],
       ['Jogos dos esquemas', 'ler/#jogos', 'Onde está?, adivinha o estilo, linha do tempo.'],
       ['Quem é este santo?', 'palavras/#jogo', 'O jogo das cartas dos santos.'],
       ['Navegar a brincar', '#mapa', 'O mapa todo, livre, para explorar.', 1] ] },
@@ -40,7 +43,8 @@
       ['Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'],
       ['Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina; o que já viste.'],
       ['A minha visita', 'palavras/#minhas', 'Palavras, santos e esquemas guardados para levar.'],
-      ['Álbum de fotos', 'palavras/#album', 'As tuas fotos, guardadas no aparelho.'] ] },
+      ['Álbum de fotos', 'palavras/#album', 'As tuas fotos, guardadas no aparelho.'],
+      ['O teu ano', 'ano/', 'O resumo do teu ano no De Caminho, para guardar ou partilhar.'] ] },
     { id: 'mais', t: 'Mais', itens: [
       ['Contribuir com dados', 'contribuir/', 'Câmaras, juntas, museus, associações ou particulares.'],
       ['Sobre', 'sobre/', 'O que é o De Caminho e de onde vêm os dados.'],
