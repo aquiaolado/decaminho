@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Ler um monumento · De Caminho</title>
+<meta name="description" content="43 esquemas para ler uma igreja, um castelo, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
+<link rel="canonical" href="https://decaminho.pt/ler/">
+<meta property="og:title" content="Ler um monumento"><meta property="og:description" content="Aprende a ler uma igreja, um castelo ou uma ponte romana, e joga com os estilos e as pedras."><meta property="og:type" content="website">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<style>
+:root{--okc:#2f6b2f}
+@media (prefers-color-scheme:dark){:root{--okc:#86c98a}}
+main{max-width:980px}
+.idx{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;margin:14px 0 6px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+.idx a,.fam button{flex:none;font:inherit;font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--card);color:var(--ink);cursor:pointer}
+.fam{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.fam button[aria-pressed=true]{background:var(--acc);color:var(--on,#fff);border-color:var(--acc)}
+section{margin-top:30px;scroll-margin-top:60px}
+h2.t{font:600 30px/1.15 Fraunces,serif;margin:18px 0 6px;color:var(--ink)}
+h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
+.note{font-size:14px;color:var(--mut)}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:14px 0}
+.resumo div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:center}
+.resumo b{display:block;font:600 26px/1.1 Fraunces,serif;color:var(--acc)}
+.dia{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.dia .k{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2,var(--acc))}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cart{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px 10px;cursor:pointer;text-align:left;font:inherit;color:var(--ink);position:relative}
+.cart:hover{border-color:var(--acc)}.cart svg{width:100%;height:110px;color:var(--ink);display:block}
+.cart .esqn circle{fill:var(--card);stroke:var(--acc);stroke-width:1.6}.cart .esqn text{font:700 10px Inter,sans-serif;fill:var(--acc)}
+.cart b{display:block;font-size:14px;line-height:1.25}.cart small{color:var(--mut);font-size:12px}
+.cart .sel{position:absolute;top:6px;right:8px;font-size:13px}
+.jogos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.jogo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;scroll-margin-top:60px}
+.jogo h3{margin-bottom:4px}.jogo>p{margin:0 0 8px;font-size:15px}
+.bt{font:inherit;border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:var(--bg);color:var(--ink);cursor:pointer}
+.bt.p{background:var(--acc);color:var(--on,#fff);border-color:var(--acc)}
+.folha{position:fixed;inset:0;background:#0007;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.folha[hidden]{display:none}
+.folha .in{background:var(--bg);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:14px 16px calc(16px + env(safe-area-inset-bottom))}
+.folha .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.folha .top button{font:inherit;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--card);color:var(--ink);cursor:pointer}
+.imp{display:none}
+@media (max-width:720px){.dia{grid-template-columns:1fr}}
+@media print{.idx,header nav,.btns,#jogos,.fam,.folha,#dia,.resumo{display:none}.grade{display:none}.imp{display:block}.imp>div{break-inside:avoid;margin-bottom:18px}.imp svg{max-width:340px;display:block}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../passaporte/">Passaporte</a><a href="../palavras/">Palavras</a><a href="./" aria-current="page">Ler</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main id="main"><p>A carregar os esquemas…</p></main>
+<div class="folha" id="folha" hidden role="dialog" aria-modal="true" aria-label="Esquema"><div class="in"><div class="top"><span class="note" id="folhan"></span><button type="button" id="folhax">Fechar</button></div><div id="folhac"></div></div></div>
+<footer>Esquemas, desenhos e textos próprios do De Caminho (CC BY 4.0); as palavras partiram da lista do glossário do vol. IX da coleção «Portugal Património». As tuas fotografias, números e estrelas ficam só neste aparelho. · <a href="../privacidade/">Privacidade</a></footer>
+<script src="../visita.js"></script>
+<script src="../palavras.js?v=b750f05334"></script>
+<script src="../ler.js?v=e8c463a3e1"></script>
+<script>
+const P=PALAVRAS, $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FAM=[['igrejas','Igrejas e conventos',['igreja','fachada','retabulo','capela','se','claustro','convento','santuario','orgao','azulejo','romanico','manuelina']],
+ ['defesa','Castelos e defesa',['castelo','muralha','forte','brasao']],
+ ['antigos','Antes de Portugal',['anta','castro','rupestre','villa','via','necropole']],
+ ['agua','Água, pontes e engenhos',['ponte','aqueduto','chafariz','moinho-vento','moinho-agua','farol','espigueiro','pombal']],
+ ['vilas','Vilas e cidades',['pelourinho','pacos','solar','casa','cruzeiro','alminhas','escola','estacao','tribunal','teatro','mercado','jardim','coreto']]];
+const EID=new Map(P.e.map(e=>[e[0],e])), curto=t=>t.replace(/^Ler (um|uma|uns|umas) /,'');
+const JOGOS=[['estilo','Adivinha o estilo','Só por um pormenor, um portal, uma janela ou o alto da fachada: românico, gótico, manuelino, renascimento ou barroco?'],
+ ['diferencas','Encontra as diferenças','A mesma igreja em dois estilos seguidos. Toca no que mudou e fica a saber porquê.'],
+ ['linha','Linha do tempo','Põe por ordem a história da Batalha, de Conímbriga, dos Jerónimos, de Tomar e de mais seis monumentos.'],
+ ['pedra','Ler uma pedra','Números romanos, a Era de César e as abreviaturas das lápides: lê o que está gravado.'],
+ ['foto','Desenha na tua fotografia','Fotografa um monumento e põe tu os números do esquema por cima. Fica no teu álbum.']];
+let fam='';
+function cartao(e){ const C=DCV.esquemas(), A=DCV.acertos();
+  return `<button type="button" class="cart" data-abre="${e[0]}"><span class="sel">${A[e[0]]?'⭐':''}${C[e[0]]?'🏅':''}</span>${LER.svg(e).replace('class="esqs"','')}<b>${esc(curto(e[1]))}</b><small>${e[5].length} partes</small></button>`; }
+function grade(){ const ids=fam?FAM.find(f=>f[0]===fam)[2]:P.e.map(e=>e[0]); $('grade').innerHTML=ids.map(i=>EID.get(i)).filter(Boolean).map(cartao).join(''); }
+function resumo(){ const C=DCV.esquemas(), A=DCV.acertos(); $('resumo').innerHTML=`<div><b>${P.e.length}</b>esquemas</div><div><b>${Object.keys(A).filter(k=>EID.has(k)).length}</b>estrelas ⭐ no «Onde está?»</div><div><b>${Object.keys(C).filter(k=>EID.has(k)).length}</b>carimbos 🏅 com fotografias</div>`; }
+function abre(id){ const e=EID.get(id); if(!e) return; $('folhan').textContent=FAM.find(f=>f[2].includes(id))?.[1]||''; $('folhac').innerHTML=LER.widget(e,{titulo:true});
+  $('folha').hidden=false; try{ history.replaceState(null,'','#'+id); }catch(x){} }
+function fecha(){ $('folha').hidden=true; if(window.speechSynthesis) speechSynthesis.cancel(); try{ history.replaceState(null,'',location.pathname); }catch(x){} resumo(); grade(); }
+function render(){ LER.estilo(); const d=LER.doDia();
+  $('main').innerHTML=`<h2 class="t">Ler um monumento</h2><p>Cada tipo de monumento tem as suas partes e os seus nomes. Com estes esquemas, uma igreja, um castelo, uma ponte ou uma estação deixam de ser só pedras: toca num número para saber o que é e ouvir a explicação, joga ao «Onde está?» e, na visita, aponta as partes na fotografia.</p>
+  <nav class="idx"><a href="#dia">Esquema do dia</a><a href="#todos">Os ${P.e.length} esquemas</a>${JOGOS.map(j=>`<a href="#${j[0]}">${j[1]}</a>`).join('')}</nav>
+  <div class="resumo" id="resumo"></div>
+  <section id="dia"><div class="dia"><div><div class="k">Esquema do dia</div><h3>${esc(d[1])}</h3><p>${esc(d[3])}</p><p class="note">Toca nos números, ou carrega em «Onde está?» e acerta em todos à primeira para ganhar a estrela ⭐.</p></div><div>${LER.widget(d,{frase:false,lista:false})}</div></div></section>
+  <section id="todos"><h3>Os ${P.e.length} esquemas</h3><div class="fam"><button type="button" data-fam="" aria-pressed="true">Todos</button>${FAM.map(f=>`<button type="button" data-fam="${f[0]}" aria-pressed="false">${f[1]} · ${f[2].length}</button>`).join('')}</div><div class="grade" id="grade"></div>
+    <p class="btns"><button type="button" class="bt" onclick="print()">Imprimir todos os esquemas</button></p></section>
+  <section id="jogos"><h3>Jogos</h3><div class="jogos">${JOGOS.map(j=>`<div class="jogo" id="${j[0]}"><h3>${j[1]}</h3><p>${j[2]}</p><div data-jogo="${j[0]}"><button type="button" class="bt p" data-joga>Jogar</button></div></div>`).join('')}</div></section>
+  <div class="imp">${P.e.map(e=>`<div><h3>${esc(e[1])}</h3>${LER.svg(e)}<ol>${e[5].map(id=>`<li><b>${esc((P.p.find(p=>p[0]===id)||[,id])[1])}</b>: ${esc((P.p.find(p=>p[0]===id)||['','',''])[2])}</li>`).join('')}</ol></div>`).join('')}</div>`;
+  resumo(); grade();
+  const h=location.hash.slice(1); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); LER.montar(el); setTimeout(()=>$(h).scrollIntoView(),50); }
+}
+document.addEventListener('click',ev=>{ const t=ev.target; let b;
+  if((b=t.closest('[data-abre]'))){ abre(b.dataset.abre); return; }
+  if((b=t.closest('[data-fam]'))){ fam=b.dataset.fam; document.querySelectorAll('[data-fam]').forEach(x=>x.setAttribute('aria-pressed',x===b)); grade(); return; }
+  if((b=t.closest('[data-joga]'))){ LER.montar(b.closest('[data-jogo]')); return; }
+  if(t.id==='folhax'||t.id==='folha') fecha(); });
+document.addEventListener('keydown',ev=>{ if(ev.key==='Escape'&&!$('folha').hidden) fecha(); });
+document.addEventListener('ler:acertos',()=>resumo());
+window.addEventListener('hashchange',()=>{ const h=location.hash.slice(1); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); if(el&&el.querySelector('[data-joga]')) LER.montar(el); } });
+render();
+</script>
+</body>
+</html>

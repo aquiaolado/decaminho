@@ -18,6 +18,7 @@ from collections import Counter
 raiz = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(raiz / 'ferramentas'))
 import genericas_site as GS  # noqa: E402
+import esquemas_desenhos as ED  # noqa: E402
 
 CAB = ('// Palavras do caminho, esquemas «Ler um monumento» e cartas dos santos do De Caminho. Gerado por '
        'ferramentas/palavras_site.py a partir de comum/notas_genericas.json e comum/esquemas.json (base comum): não editar à mão. '
@@ -27,7 +28,7 @@ GRUPOS = {'igreja': 'Igreja por dentro', 'fachada': 'Fachadas, portas e janelas'
           'claustro': 'Mosteiros e claustros', 'pelourinho': 'Pelourinhos', 'arqueologia': 'Pré-história e arqueologia',
           'romano': 'Romanos', 'historia': 'História e instituições', 'estilo': 'Estilos', 'popular': 'Casas, água e campo',
           'materiais': 'Pedras e materiais', 'iconografia': 'Quem é quem nos altares', 'natureza': 'Natureza',
-          'classificacao': 'Classificação do património'}
+          'classificacao': 'Classificação do património', 'engenhos': 'Pontes, faróis e engenhos', 'heraldica': 'Brasões'}
 
 # Ícones dos atributos dos santos (40×40, só traço). Desenhos simples, feitos para o De Caminho.
 ICONES = {
@@ -169,10 +170,10 @@ def main():
     ids = {p[0] for p in P}
     E = []
     for e in esq:
-        vb, svg, pos = DESENHOS[e['id']]
+        vb, svg, pos = DESENHOS.get(e['id']) or ED.D[e['id']]
         assert len(pos) == len(e['elementos']), e['id']
         assert all(x in ids for x in e['elementos'])
-        E.append([e['id'], e['titulo'], e['carimbo'], e['frase'], e['aplica'], e['elementos'], vb, svg, pos])
+        E.append([e['id'], e['titulo'], e['carimbo'], e['frase'], e['aplica'], e['elementos'], vb, svg, pos, e.get('fotos', [])])
     # santos: cartas e locais de cada um (mesma deteção do genericas_site.py)
     G = GS.carregar(asf)
     G['n'] = [x for x in G['n'] if x[1] == 'santo']  # só os santos: mais rápido
@@ -220,7 +221,10 @@ def main():
                       onde.get(n['id'], [])])
     Q = {'n': len(inv), 'tot': sum(inv.values()), 'top': inv.most_common(40),
          'um': sorted([[k, terra[k]] for k, v in inv.items() if v == 1])}
-    out = {'g': GRUPOS, 'p': P, 'e': E, 's': S, 'i': ICONES, 'q': Q}
+    esqj = json.load(open(asf / 'comum' / 'esquemas.json', encoding='utf-8'))
+    LN = [[l['id'], l['nome'], l['aplica'], [[f['ano'], f['texto']] for f in l['factos']]] for l in esqj.get('linhas', [])]
+    PD = [[x['sigla'], x['latim'], x['texto']] for x in esqj.get('pedra', [])]
+    out = {'g': GRUPOS, 'p': P, 'e': E, 's': S, 'i': ICONES, 'q': Q, 'l': LN, 'pd': PD}
     corpo = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
     (raiz / 'palavras.js').write_text(CAB + corpo + ';\n', encoding='utf-8')
     print(f'palavras.js: {len(P)} palavras, {len(E)} esquemas, {len(S)} cartas de santos '
