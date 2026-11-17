@@ -103,8 +103,8 @@ label.bt{position:relative}label.bt input{position:absolute;width:1px;height:1px
 </header>
 <main id="main"><p>A carregar as palavras…</p></main>
 <footer>Palavras escolhidas a partir da lista do glossário do vol. IX da coleção «Portugal Património»; explicações, esquemas e desenhos próprios do De Caminho (CC BY 4.0). As tuas palavras, fotografias, notas e cartas ficam só neste aparelho. · <a href="../privacidade/">Privacidade</a></footer>
-<script src="../visita.js"></script>
-<script src="../ler.js?v=6c3e9379b1"></script>
+<script src="../visita.js?v=f7c1e99a34"></script>
+<script src="../ler.js?v=e031bce0f2"></script>
 <script src="../palavras.js?v=105669a039"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
@@ -155,7 +155,7 @@ async function render(){
   h+=`<section id="todas"><h3>Todas as palavras (${P.p.length})</h3><input type="search" id="pq" placeholder="Procurar uma palavra (ex.: ameia, talha, lapiás)" aria-label="Procurar uma palavra">
     ${Object.keys(P.g).filter(g=>grupos[g]).map(g=>`<div class="grupo" data-g><h4>${esc(P.g[g])} · ${grupos[g].length}</h4>${grupos[g].sort((a,b)=>a[1].localeCompare(b[1],'pt')).map(p=>`<details class="w${(PAL[p[0]]||[]).length?' ok':''}" id="p=${p[0]}" data-t="${esc((p[1]+' '+p[2]).toLowerCase())}"><summary><b>${esc(p[1])}</b><span class="nv">${NIV[p[4]]||''}</span></summary><p>${esc(p[2])}</p>${p[5].length?`<p class="note">Está no esquema ${p[5].map(e=>`<a href="#${e}">${esc((P.e.find(x=>x[0]===e)||[,e])[1])}</a>`).join(', ')}.</p>`:''}${fotosHtml(cf[p[0]]||[])}</details>`).join('')}</div>`).join('')}</section>`;
   // esquemas: a página própria é ler/ (17 nov 2026); aqui fica o resumo dos carimbos e estrelas
-  const LQ=DCV.acertos();
+  const LQ=(DCV.acertos?DCV.acertos():{});
   h+=`<section id="ler"><h3>Ler um monumento</h3><p>Há ${P.e.length} esquemas, de igrejas e castelos a pontes romanas, faróis e estações, com jogos: <a href="../ler/">abre a página «Ler um monumento»</a>. Fotografa cada parte que encontrares (na ficha do monumento, em «A minha visita» ou no 📷 ao lado de cada palavra): com todas, ganhas o carimbo 🏅. Acerta em todas à primeira no «Onde está?» e ganhas a estrela ⭐.</p>
     <div class="esqg">${P.e.map(e=>{ const n=e[5].filter(x=>cf[x]).length; return `<a class="esqc" id="${e[0]}" href="../ler/#${e[0]}" style="text-decoration:none;color:inherit">${LER.svg(e).replace('class="esqs"','class="esqs" style="max-height:120px"')}<b>${esc(e[1])}</b> ${LQ[e[0]]?'⭐':''}<br>${ESQ[e[0]]?`<span class="carimbo">✓ ${esc(e[2])} · ${esc(ESQ[e[0]])}</span>`:`<span class="note">Fotografaste ${n} de ${e[5].length}.</span>`}</a>`; }).join('')}</div></section>`;
   // santos

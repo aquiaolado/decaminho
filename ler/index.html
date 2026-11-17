@@ -61,10 +61,10 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 <main id="main"><p>A carregar os esquemas…</p></main>
 <div class="folha" id="folha" hidden role="dialog" aria-modal="true" aria-label="Esquema"><div class="in"><div class="top"><span class="note" id="folhan"></span><button type="button" id="folhax">Fechar</button></div><div id="folhac"></div></div></div>
 <footer>Esquemas, desenhos e textos próprios do De Caminho (CC BY 4.0); as palavras partiram da lista do glossário do vol. IX da coleção «Portugal Património». As tuas fotografias, números e estrelas ficam só neste aparelho. · <a href="../privacidade/">Privacidade</a></footer>
-<script src="../visita.js"></script>
-<script src="../voz.js?v=1"></script>
+<script src="../visita.js?v=f7c1e99a34"></script>
+<script src="../voz.js?v=80c466bba3"></script>
 <script src="../palavras.js?v=105669a039"></script>
-<script src="../ler.js?v=6c3e9379b1"></script>
+<script src="../ler.js?v=e031bce0f2"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -80,10 +80,10 @@ const JOGOS=[['estilo','Adivinha o estilo','Só por um pormenor, um portal, uma 
  ['pedra','Ler uma pedra','Números romanos, a Era de César e as abreviaturas das lápides: lê o que está gravado.'],
  ['foto','Desenha na tua fotografia','Fotografa um monumento e põe tu os números do esquema por cima. Fica no teu álbum.']];
 let fam='';
-function cartao(e){ const C=DCV.esquemas(), A=DCV.acertos();
+function cartao(e){ const C=DCV.esquemas(), A=(DCV.acertos?DCV.acertos():{});
   return `<button type="button" class="cart" data-abre="${e[0]}"><span class="sel">${A[e[0]]?'⭐':''}${C[e[0]]?'🏅':''}</span>${LER.svg(e).replace('class="esqs"','')}<b>${esc(curto(e[1]))}</b><small>${e[5].length} partes</small></button>`; }
 function grade(){ const ids=fam?FAM.find(f=>f[0]===fam)[2]:P.e.map(e=>e[0]); $('grade').innerHTML=ids.map(i=>EID.get(i)).filter(Boolean).map(cartao).join(''); }
-function resumo(){ const C=DCV.esquemas(), A=DCV.acertos(); $('resumo').innerHTML=`<div><b>${P.e.length}</b>esquemas</div><div><b>${Object.keys(A).filter(k=>EID.has(k)).length}</b>estrelas ⭐ no «Onde está?»</div><div><b>${Object.keys(C).filter(k=>EID.has(k)).length}</b>carimbos 🏅 com fotografias</div>`; }
+function resumo(){ const C=DCV.esquemas(), A=(DCV.acertos?DCV.acertos():{}); $('resumo').innerHTML=`<div><b>${P.e.length}</b>esquemas</div><div><b>${Object.keys(A).filter(k=>EID.has(k)).length}</b>estrelas ⭐ no «Onde está?»</div><div><b>${Object.keys(C).filter(k=>EID.has(k)).length}</b>carimbos 🏅 com fotografias</div>`; }
 function abre(id){ const e=EID.get(id); if(!e) return; $('folhan').textContent=FAM.find(f=>f[2].includes(id))?.[1]||''; $('folhac').innerHTML=LER.widget(e,{titulo:true});
   $('folha').hidden=false; try{ history.replaceState(null,'','#'+id); }catch(x){} }
 function fecha(){ $('folha').hidden=true; if(window.speechSynthesis) speechSynthesis.cancel(); try{ history.replaceState(null,'',location.pathname); }catch(x){} resumo(); grade(); }
