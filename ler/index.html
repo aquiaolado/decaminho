@@ -109,5 +109,6 @@ document.addEventListener('ler:acertos',()=>resumo());
 window.addEventListener('hashchange',()=>{ const h=location.hash.slice(1); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); if(el&&el.querySelector('[data-joga]')) LER.montar(el); } });
 render();
 </script>
+<script src="../marca/lema.js"></script>
 </body>
 </html>
