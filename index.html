@@ -1230,8 +1230,12 @@ document.addEventListener('click',async e=>{ const b=e.target.closest('[data-fde
 function cartaSanto(m){ const s=santoDe(m); if(s&&DCV.ganhaSanto(s[0],rkey(m),nomeVis(m))) toast('🃏 Ganhaste a carta de '+s[1]+'! Vê as tuas cartas em Palavras do caminho.'); }
 // #santo=<id>: as igrejas e capelas desse santo mais perto (vem da página palavras/)
 function santoDoEndereco(){ const h=location.hash.match(/^#santo=([\w-]+)/); if(!h) return false; if(!prepPal()){ setTimeout(santoDoEndereco,400); return true; }
-  const s=PSA.get(h[1]); if(!s) return false; const byK=new Map(M.map(m=>[rkey(m),m])), c=pos||(map?{lat:map.getCenter().lat,lon:map.getCenter().lng}:{lat:39.6,lon:-8.2});
-  const l=s[9].map(k=>byK.get(k)).filter(Boolean).map(m=>({m,d:dist(c.lat,c.lon,m.lat,m.lon)})).sort((a,b)=>a.d-b.d).slice(0,15);
+  const s=PSA.get(h[1]); if(!s) return false; const byK=new Map(); M.forEach(m=>{ const k=rkey(m); (byK.get(k)||byK.set(k,[]).get(k)).push(m); }), c=pos||(map?{lat:map.getCenter().lat,lon:map.getCenter().lng}:{lat:39.6,lon:-8.2});
+  // vários locais podem ter as mesmas coordenadas (uma capela e o edifício ao lado): escolhe o que é deste santo
+  const nuc=normG(s[1].replace(/^(São|Santo|Santa|Senhora|Senhor|Rainha Santa)\s+(d[aoe]s?\s+)?/,'')), rel=/\b(igreja|capela|ermida|santuario|convento|mosteiro|nicho|alminhas?|cruzeiro|oratorio|se|basilica|matriz|imperio)\b/;
+  const daqui=k=>{ const c=byK.get(k)||[];
+    return c.find(m=>{ const x=santoDe(m); return x&&x[0]===s[0]&&rel.test(normG(m.nome+' '+(m.tipo||''))); })||c.find(m=>{ const n=normG(m.nome+' '+(m.tipo||'')); return n.includes(nuc)&&rel.test(n); })||c.find(m=>rel.test(normG(m.nome+' '+(m.tipo||'')))); };
+  const l=[...new Set(s[9].map(daqui).filter(Boolean))].map(m=>({m,d:dist(c.lat,c.lon,m.lat,m.lon)})).sort((a,b)=>a.d-b.d).slice(0,15);
   if(!plan.on) document.querySelector('.tabs [data-tab=plan]').click(); // a lista vive no painel «A pé»
   // no mapa, só as igrejas e capelas deste santo (as 15 mais perto), e o mapa encosta-se a elas
   if(window.SANTO_L&&map) map.removeLayer(SANTO_L); window.SANTO_L=null;
