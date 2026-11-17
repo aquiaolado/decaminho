@@ -531,6 +531,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
   </div>
   <span class="st" id="st" role="status" aria-live="polite">GPS desligado</span>
   <button type="button" class="jogb" id="jogb" title="Jogar em casa: viagem de ensaio, professor, aluno, visitante">Jogar</button>
+  <a class="jogb" id="lerb" href="ler/" style="text-decoration:none" title="Ler um monumento: 43 esquemas para tocar, ouvir e jogar">Ler</a>
   <button class="pri" id="go">Começar viagem</button>
 </header>
 <div id="map" role="region" aria-label="Mapa"></div>
@@ -605,7 +606,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=18eaed7e92',ler:'ler.js?v=fe9768b050'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=e1ea206ae5',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=105669a039',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=18eaed7e92',ler:'ler.js?v=6c3e9379b1'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)

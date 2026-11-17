@@ -61,7 +61,7 @@
 
   // ---------- desenho e fotografia ----------
   function svg(e, feitos){
-    feitos = feitos || {};
+    prep(); feitos = feitos || {};
     return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${e[8].map(([x, y], i) =>
       `<g class="esqn${feitos[e[5][i]] ? ' feito' : ''}" data-el="${e[5][i]}" tabindex="0" role="button" aria-label="${i + 1}: ${esc(nome(e[5][i]))}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y + 3.6}" text-anchor="middle">${i + 1}</text></g>`).join('')}</svg>`;
   }
