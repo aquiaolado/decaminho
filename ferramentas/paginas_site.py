@@ -182,7 +182,7 @@ def caminhos(M, PORQUE):
             pth = raiz / ux_; pth.mkdir(parents=True, exist_ok=True)
             (pth / 'index.html').write_text(pagina('../../', f'O que ver entre {x} e {y}', d2, '\n'.join(c2), ux_, ld2), encoding='utf-8')
             urls.append(ux_); lista.append((x, y, ux_, len(esc)))
-    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais.</p>', '<ul>'] + \
+    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais. Vais por autoestrada? Vê as <a href="../estradas/">estradas, saída a saída</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(x)} → {e(y)}</a> <span class="note">· {n} sítios</span></li>' for x, y, u, n in sorted(lista, key=lambda r: (norm(r[0]), norm(r[1])))] + ['</ul>']
     (raiz / 'caminhos').mkdir(exist_ok=True)
     (raiz / 'caminhos' / 'index.html').write_text(pagina('../', 'Caminhos', 'O que ver entre duas terras de Portugal: património classificado perto do caminho, pela ordem em que o encontras.', '\n'.join(corpo), 'caminhos/'), encoding='utf-8')
@@ -289,6 +289,94 @@ def series_paginas(M, PORQUE):
     return urls
 
 
+# «Sair na próxima» (17 nov 2026): uma página por autoestrada ou via rápida, «A1, saída a saída», a partir do saidas.js
+# (ferramentas/saidas_site.py). O valor de cada sítio é o mesmo do mapa (scoreOf do index.html); o tempo é uma estimativa:
+# caminho 35 % mais longo do que a linha reta, a uns 45 km/h, e um minuto para sair (como no sair.js).
+PESO_TIPO = {"igreja": 1.12, "capela": 1.13, "casa": 1.13, "muralha": 1.12, "convento": 1.16, "pelourinho": 1.03, "arqueo": 1.18, "ponte": 1.22, "cruzeiro": 1.17, "chafariz": 1.12}
+TIPOS = [('pelourinho', r'pelourinho'), ('chafariz', r'chafariz|fonte|fontanario'), ('cruzeiro', r'cruzeiro|cruz '), ('muralha', r'muralha|cerca|torre|\bporta\b|castelo|fortaleza|baluarte'),
+         ('convento', r'mosteiro|convento'), ('igreja', r'igreja|se |catedral|basilica|matriz'), ('capela', r'capela|ermida|santuario'), ('ponte', r'ponte|aqueduto'),
+         ('casa', r'casa|edificio|predio|imovel|moradia|solar|palacete|palacio|habitacao'), ('arqueo', r'anta|dolmen|menir|castro|villa|romano|ruinas|necropole')]
+
+
+def valor(m):
+    c = norm(m['classif'])
+    s = 12 if 'mundial' in c else 10 if 'monumento nacional' in c else 2.5 if 'vias' in c else 6 if 'interesse publico' in c else 4 if 'municipal' in c else 3
+    if m['img']: s += 2
+    if m['wp']: s += 2.5
+    if re.match(r'(casa|edificio|predio|imovel|moradia|edificios)', norm(m['nome'])): s -= 1.5
+    if m.get('idx'): s += .8 + .4 * min(m['idx'], 4)
+    t = ' ' + norm(m['nome'] + ' ' + m['tipo']) + ' '
+    for k, r in TIPOS:
+        if re.search(r, t): s *= PESO_TIPO.get(k, 1); break
+    return max(s, .5)
+
+
+def estradas_paginas(M, PORQUE):
+    import math
+    try: S = ler('saidas.js', None)
+    except (OSError, ValueError): return []
+    shutil.rmtree(raiz / 'estradas', ignore_errors=True)
+    pq, nomes = PORQUE.get('q', {}), PORQUE.get('n', {})
+    nome = lambda m: nomes.get(m['qid']) or curto(m['nome'])
+    def d(a, b, c, e_): return math.hypot((a - c) * 111.2, (b - e_) * 111.2 * math.cos(math.radians((a + c) / 2)))
+    bons = [m for m in M if valor(m) >= 7]
+    grade = defaultdict(list)
+    for m in bons: grade[(int(m['lat'] * 10), int(m['lon'] * 10))].append(m)
+    def sitios(la, lo):
+        out = []
+        for a in (-1, 0, 1):
+            for b in (-1, 0, 1):
+                for m in grade.get((int(la * 10) + a, int(lo * 10) + b), []):
+                    x = d(la, lo, m['lat'], m['lon'])
+                    if x <= 7: out.append((valor(m) - x * .7, x, m))
+        out.sort(key=lambda r: -r[0]); return out[:3]
+    minutos = lambda x: max(2, round(x * 1.35 / 45 * 60 + 1))
+    por = defaultdict(dict)
+    for e_, la, lo, ref, dest, ordem in S['s']:
+        k = ref or dest or f'{la},{lo}'
+        if k not in por[e_]: por[e_][k] = (ordem, ref, dest, la, lo)
+    urls, lista = [], []
+    for e_, (ref_e, hw) in enumerate(S['e']):
+        if not re.match(r'(A|IC|IP|VR|VCI|CRIL|CREL)', ref_e): continue  # as estradas nacionais com um ou outro nó não têm página
+        L = sorted(por[e_].values())
+        linhas, n_bons, usados = [], 0, set()
+        for ordem, ref, dest, la, lo in L:
+            st = sitios(la, lo)
+            rot = (f'Saída {e(ref)}' + (f', {e(dest)}' if dest else '')) if ref else (f'Saída para {e(dest)}' if dest else 'Saída')
+            if not st:
+                linhas.append(f'<li class="note">{rot}</li>'); continue
+            n_bons += 1
+            itens = []
+            for v, x, m in st:
+                ln = f'<a href="../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else e(nome(m))
+                itens.append(f'{ln} <span class="note">· {e(m["conc"])} · {e(m["classif"])} · a {f"{x:.1f}".replace(".", ",")} km da saída (uns {minutos(x)} min)</span>')
+            m0 = st[0][2]
+            linhas.append(f'<li><b>{rot}</b><br>' + '<br>'.join(itens) + (f'<br><i>{e(pq[m0["qid"]])}</i>' if pq.get(m0['qid']) else '') + '</li>')
+        if n_bons < 2: continue
+        tipo = 'autoestrada' if ref_e.startswith('A') else 'via rápida'
+        u = f'estradas/{slug(ref_e)}/'
+        tit = f'{ref_e}, saída a saída'
+        desc = f'O que ver em cada saída da {ref_e}: {n_bons} saídas com património classificado a poucos minutos, e quanto tempo se perde em cada paragem.'
+        corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">O que vale a pena a menos de 7 km de cada saída da {e(ref_e)} ({tipo}), e a quantos minutos fica. '
+                 f'{n_bons} das {len(L)} saídas têm um sítio que merece o desvio.</p>', '<ol class="saidas">'] + linhas + ['</ol>',
+                 '<p class="note">Tempos aproximados, pela estrada a partir da saída. Para uma paragem conte com ida e volta e uns 20 minutos lá. '
+                 'No mapa, ao planear a ida, a caixa «Sair na próxima» mostra as saídas do seu caminho; de carro, com o GPS ligado, avisamos uns 4 km antes. '
+                 'Saídas e números: OpenStreetMap (ODbL).</p>', '<p><a href="../">Outras estradas</a> · <a href="../../caminhos/">Caminhos</a> · <a href="../../">Abrir o mapa</a></p>']
+        ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': tit, 'url': SITE + u}
+        pth = raiz / u; pth.mkdir(parents=True, exist_ok=True)
+        (pth / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), u, ld), encoding='utf-8')
+        urls.append(u); lista.append((ref_e, u, n_bons, tipo))
+    if not lista: return []
+    ordem = lambda r: (r[0][:1] != 'A', re.sub(r'\d+', '', r[0]), int(re.sub(r'\D', '', r[0]) or 0))
+    corpo = ['<h2>Estradas, saída a saída</h2>', '<p class="lead">Vai por autoestrada ou via rápida? Em cada saída, o que vale a pena a poucos minutos, e quanto tempo se perde. '
+             'Para ver com calma em casa, ou para levar na viagem.</p>', '<ul>'] + \
+            [f'<li><a href="../{u}">{e(r)}</a> <span class="note">· {t} · {n} saídas que valem a pena</span></li>' for r, u, n, t in sorted(lista, key=ordem)] + ['</ul>']
+    (raiz / 'estradas').mkdir(exist_ok=True)
+    (raiz / 'estradas' / 'index.html').write_text(pagina('../', 'Estradas, saída a saída', 'O que ver em cada saída das autoestradas e vias rápidas de Portugal: património classificado a poucos minutos de cada saída.', '\n'.join(corpo), 'estradas/'), encoding='utf-8')
+    print(f'Estradas: {len(lista)} páginas.')
+    return ['estradas/'] + urls
+
+
 def main():
     R = ler('locais.js', 'd')
     try: LENDAS = ler('lendas.js', None)
@@ -305,7 +393,7 @@ def main():
         r = list(r) + [''] * (20 - len(r))
         M.append({'nome': r[0], 'lat': r[1], 'lon': r[2], 'tipo': r[3], 'conc': r[4], 'classif': r[5], 'img': r[6],
                   'wp': r[7], 'qid': r[8], 'code': r[9], 'freg': r[11], 'alt': r[12], 'hor': r[14],
-                  'forn': r[17], 'lic': r[18], 'noite': r[19]})
+                  'forn': r[17], 'lic': r[18], 'noite': r[19], 'idx': int(r[20] or 0) if len(r) > 20 and str(r[20]).isdigit() else 0})
     for d in ('terras', 'locais', 'caminhos'):
         shutil.rmtree(raiz / d, ignore_errors=True)
     por_conc = defaultdict(list)
@@ -408,7 +496,8 @@ def main():
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
     urls += caminhos(M, PORQUE)
     urls += series_paginas(M, PORQUE)
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + sorted(set(urls) - {'caminhos/', 'series/'})
+    urls += estradas_paginas(M, PORQUE)
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + (['estradas/'] if 'estradas/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
