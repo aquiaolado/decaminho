@@ -7,6 +7,8 @@ Escreve em dados/ideias-2026-11-17/:
   dgt_servicos.json   serviços WMS da DGT com cartografia antiga (para «Mapa antigo»), com o texto das condições de uso
 Grava a meio (pode parar-se e voltar a correr: continua de onde ficou)."""
 import json, os, re, sys, time, html, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+ERROS = [0]
 UA = {'User-Agent': 'decaminho-recolha/1.0 (projeto pessoal, sem fins comerciais)'}
 D = 'dados/ideias-2026-11-17/'
 HORAS = float(sys.argv[sys.argv.index('--horas') + 1]) if '--horas' in sys.argv else 2.0
@@ -18,7 +20,9 @@ def get(url, data=None, t=60):
             req = urllib.request.Request(url, data=data, headers=UA)
             return urllib.request.urlopen(req, timeout=t).read()
         except Exception as e:
-            print('  repetir', url[:80], e); time.sleep(3 * (i + 1))
+            ERROS[0] += 1
+            if '404' in str(e): return b''
+            time.sleep(1 + i)
     return b''
 
 def limpa(s, n=300):
@@ -54,12 +58,20 @@ def fotos_antigas():
     saida = D + 'fotos_antigas.json'
     res = json.load(open(saida, encoding='utf-8')) if os.path.exists(saida) else {'feitos': [], 'fotos': {}}
     feitos = set(res['feitos'])
-    for n, (q, cat) in enumerate(sorted(cats.items())):
-        if q in feitos: continue
-        if time.time() > FIM: print('tempo esgotado: volta a correr para continuar'); break
-        pags = ficheiros(cat)
+    src = open('locais.js', encoding='utf-8').read(); raw = json.loads(src[src.index('{'):src.rindex('}') + 1])['d']
+    peso = {}
+    for r in raw:
+        c = (r[5] or '').lower(); w = 0 if 'mundial' in c else 1 if 'monumento nacional' in c else 2 if 'interesse p' in c else 3 if 'sem prote' not in c else 4
+        if r[8]: peso[r[8]] = min(w, peso.get(r[8], 9))
+    fila = [(q, c) for q, c in sorted(cats.items(), key=lambda x: (peso.get(x[0], 9), x[0])) if q not in feitos]
+    def busca(qc):
+        q, cat = qc; pags = ficheiros(cat)
         for sc in subcats(cat):
             if VELHA.search(sc): pags += ficheiros(sc)
+        return q, pags
+    ex = ThreadPoolExecutor(4)
+    for n, (q, pags) in enumerate(ex.map(busca, fila)):
+        if time.time() > FIM: print('tempo esgotado: volta a correr para continuar'); ex.shutdown(cancel_futures=True); break
         boas = []
         for p in pags:
             ii = (p.get('imageinfo') or [{}])[0]; me = ii.get('extmetadata', {})
@@ -79,8 +91,7 @@ def fotos_antigas():
         res['feitos'].append(q); feitos.add(q)
         if n % 50 == 0:
             json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False)
-            print(f'{len(feitos)}/{len(cats)} categorias, {len(res["fotos"])} locais com foto antiga')
-        time.sleep(0.15)
+            print(f'{len(feitos)}/{len(cats)} categorias, {len(res["fotos"])} locais com foto antiga, {ERROS[0]} falhas')
     json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False)
     print('fotos antigas:', len(res['fotos']), 'locais;', len(feitos), 'de', len(cats), 'categorias vistas')
 
@@ -116,9 +127,27 @@ def dgt():
     json.dump(res, open(D + 'dgt_servicos.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('DGT:', len(res['servicos']), 'serviços lidos')
 
+# ---------- 3b. mapas antigos no catálogo nacional (SNIG, GeoNetwork): serviços WMS e licença ----------
+def mapas():
+    res = {}
+    for termo in ('cartografia histórica', 'Carta Corográfica', 'Carta Militar antiga', 'cartografia antiga', 'planta histórica'):
+        u = 'https://snig.dgterritorio.gov.pt/rndg/srv/por/q?_content_type=json&fast=index&from=1&to=40&any=' + urllib.parse.quote(termo)
+        t = get(u, t=60).decode('utf-8', 'replace')
+        try:
+            j = json.loads(t); md = j.get('metadata', [])
+            md = md if isinstance(md, list) else [md]
+            res[termo] = [{'titulo': m.get('title') or m.get('defaultTitle'), 'uuid': (m.get('geonet:info') or {}).get('uuid'),
+                           'links': [l for l in (m.get('link') if isinstance(m.get('link'), list) else [m.get('link')]) if l and ('wms' in str(l).lower() or 'wmts' in str(l).lower())],
+                           'licenca': m.get('legalConstraints') or m.get('useLimitation') or m.get('licence')} for m in md]
+        except Exception as e:
+            res[termo] = {'erro': str(e), 'inicio': t[:800]}
+    json.dump(res, open(D + 'mapas_snig.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('SNIG:', {k: (len(v) if isinstance(v, list) else 'erro') for k, v in res.items()})
+
 if __name__ == '__main__':
     os.makedirs(D, exist_ok=True)
     so = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else ''
     if so in ('', 'dgt'): dgt()
+    if so in ('', 'mapas'): mapas()
     if so in ('', 'acesso'): acesso()
     if so in ('', 'fotos'): fotos_antigas()
