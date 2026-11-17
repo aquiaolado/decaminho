@@ -546,6 +546,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
     <label class="dest">Para onde vais <input id="dest" placeholder="opcional" aria-label="Para onde vais (opcional): mostramos o desvio real pela estrada"></label>
     <label><input type="checkbox" id="frente" checked> À minha frente</label>
     <label><input type="checkbox" id="voz" checked> Voz</label>
+    <label id="vozesc" hidden>Que voz <select id="vozsel" aria-label="Escolher a voz que lê em voz alta"></select></label>
   </div>
   </details>
   <div id="hero" aria-live="polite"></div>
@@ -595,6 +596,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script src="locais.js?v=34a37f218f"></script>
 <script src="porque.js?v=ed4ee01537"></script>
 <script src="desvio.js"></script>
+<script src="voz.js?v=1"></script>
 <script src="visita.js"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
@@ -1237,11 +1239,11 @@ async function historia(m,longa){
   return longa?nm+'. '+(t||'Ainda não temos a história deste sítio. Se a souberes, conta-nos.'):t;
 }
 let FALA=null;
-function calar(){ if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent='▶ Ouvir'; FALA=null; } }
-function falar(txt,b){ calar(); const u=new SpeechSynthesisUtterance(txt.replace(/(\d+),(\d+) km/g,'$1 vírgula $2 quilómetros').replace(/\bséc\.\s*/g,'século ')); u.lang='pt-PT'; u.rate=.97;
-  const v=speechSynthesis.getVoices().find(v=>v.lang==='pt-PT')||speechSynthesis.getVoices().find(v=>/^pt/.test(v.lang)); if(v) u.voice=v;
-  if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent='■ Parar'; u.onend=u.onerror=()=>{ if(FALA===b) calar(); }; }
-  speechSynthesis.speak(u); }
+// a voz (voz.js, 17 nov 2026): lê romanos, abreviaturas e datas como em Portugal, frase a frase, com a melhor voz pt-PT do aparelho
+function calar(){ if(window.Voz) Voz.calar(); else if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent='▶ Ouvir'; FALA=null; } }
+function falar(txt,b,depois){ calar();
+  if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent='■ Parar'; }
+  Voz.falar(txt,{aoAcabar:()=>{ if(b&&FALA===b) calar(); if(depois) depois(); }}); }
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
   if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
 // Séries de monumentos e kit da vila medieval (series.js, 15 nov 2026; ferramentas/series_site.py a partir de comum/series.json).
@@ -1361,7 +1363,7 @@ function ruasTick(lat,lon,vel){
   // só conta quando se está mesmo na rua (duas leituras seguidas), para não falar de cada rua que se cruza
   if(r!==ruCand){ ruCand=r; ruVez=1; return; } ruVez++;
   if(!r||ruVez<2||ruDitas.has(r.n)) return;
-  if('speechSynthesis' in window && speechSynthesis.speaking) return; // espera que acabe o que se está a dizer
+  if(window.Voz && Voz.aFalar()) return; // espera que acabe o que se está a dizer
   ruDitas.add(r.n); conta('rua');
   if(!carro){ $('toast').innerHTML='<b>'+esc(r.n)+'</b><br><span style="font-weight:400">'+esc(r.t)+'</span>'; $('toast').style.display='block';
     clearTimeout(toastT); clearTimeout(ruToastT); ruToastT=setTimeout(()=>$('toast').style.display='none',20000); }
@@ -1398,7 +1400,7 @@ function histTick(lat,lon,vel){
   if(!HI.length||watch==null) return false; const carro=(vel||0)>5, h=histEm(lat,lon,carro);
   if(h!==hiCand){ hiCand=h; hiVez=1; return false; } hiVez++;
   if(!h||hiVez<2||hiDitas.has(h)) return false;
-  if('speechSynthesis' in window && speechSynthesis.speaking) return false;
+  if(window.Voz && Voz.aFalar()) return false;
   hiDitas.add(h); conta('rua'); const txt=hiTexto(h);
   if(!carro){ $('toast').innerHTML='<b>'+HICO[h.p]+' '+esc(h.t)+'</b><br><span style="font-weight:400">'+esc(txt)+'</span>'; $('toast').style.display='block';
     clearTimeout(toastT); clearTimeout(ruToastT); ruToastT=setTimeout(()=>$('toast').style.display='none',20000); }
@@ -1435,7 +1437,7 @@ function epocasTick(lat,lon,vel){
   if(z!==epCand){ epCand=z; epVez=1; return false; } epVez++;
   if(epVez<2||z===epAtual) return false; epAtual=z;
   if(!z||epDitas.has(z)) return false;
-  if('speechSynthesis' in window && speechSynthesis.speaking) { epAtual=null; return false; } // tenta outra vez na leitura seguinte
+  if(window.Voz && Voz.aFalar()) { epAtual=null; return false; } // tenta outra vez na leitura seguinte
   epDitas.add(z); conta('epoca');
   if(!carro){ $('toast').innerHTML='<b>🕰️ '+esc(z.f)+'</b><br><span style="font-weight:400">'+esc(z.t)+'</span>'; $('toast').style.display='block';
     clearTimeout(toastT); clearTimeout(ruToastT); ruToastT=setTimeout(()=>$('toast').style.display='none',22000); }
@@ -1538,9 +1540,7 @@ function alertUser(x){
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
   if(navigator.vibrate) navigator.vibrate([150,80,150]);
   if($('voz').checked && 'speechSynthesis' in window && watch!=null){
-    const u=new SpeechSynthesisUtterance(msg.replace(/(\d+),(\d+) km/,'$1 vírgula $2 quilómetros'));
-    u.lang='pt-PT'; const v=speechSynthesis.getVoices().find(v=>v.lang==='pt-PT'); if(v) u.voice=v;
-    speechSynthesis.speak(u);
+    Voz.falar(msg);
   }
 }
 
@@ -1565,7 +1565,7 @@ $('go').onclick=async()=>{
   if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null;$('go').textContent='Começar viagem';$('st').className='st';$('st').textContent='GPS desligado';if(lock){lock.release();lock=null;}return;}
   if(!navigator.geolocation){alert('Este browser não tem GPS disponível.');return;}
   $('st').textContent='A procurar GPS…';
-  if('speechSynthesis' in window) speechSynthesis.speak(new SpeechSynthesisUtterance(''));
+  if(window.Voz) Voz.acordar();
   try{ if('wakeLock' in navigator) lock=await navigator.wakeLock.request('screen'); }catch(e){}
   let first=true;
   conta('viagem');
@@ -1693,6 +1693,12 @@ attachSuggest($('dest'),it=>setDest(it.go(),it.label));
 $('dest').addEventListener('keydown',e=>{ if(e.key==='Enter'&&$('dest').getAttribute('aria-expanded')!=='true'){ e.preventDefault(); const q=$('dest').value.trim(); setDest(q.length>=2?findPlace(norm(q)):null,q); } });
 $('dest').addEventListener('input',()=>{ if(!$('dest').value.trim()&&roadDest) setDest(null); });
 $('voz').addEventListener('change',fsum); fsum();
+// escolher a voz: só as portuguesas do aparelho, a melhor primeiro; ao mudar, ouve-se um exemplo
+function vozesMenu(){ if(!window.Voz||!Voz.disponivel) return; const vs=Voz.vozes(), sel=$('vozsel'); if(!vs.length) return;
+  const g=Voz.guardada(); sel.innerHTML='<option value="">Automática ('+esc(vs[0].name.replace(/^(Microsoft|Google)\s+/,'').replace(/\s*-\s*Portuguese.*$/,''))+')</option>'+vs.map(v=>'<option value="'+esc(v.name)+'"'+(v.name===g?' selected':'')+'>'+esc(v.name)+'</option>').join('');
+  $('vozesc').hidden=false; }
+if(window.Voz){ Voz.aoMudar=vozesMenu; vozesMenu(); setTimeout(vozesMenu,1200);
+  $('vozsel').addEventListener('change',e=>{ Voz.escolher(e.target.value); falar('Olá! No séc. XVI, D. João III mandou fazer este claustro. Fica a 2,5 km, na EN 125.'); }); }
 if(matchMedia('(min-width:960px)').matches) $('filt').open=true;
 document.addEventListener('visibilitychange',async()=>{ if(document.visibilityState==='visible' && watch!=null && 'wakeLock' in navigator){ try{lock=await navigator.wakeLock.request('screen');}catch(e){} }});
 
@@ -1897,7 +1903,7 @@ function drawPlan(fit){
   if(plan.end) L.circleMarker([plan.end.lat,plan.end.lon],{radius:7,color:'#fff',weight:3,fillColor:'#7a2e1f',fillOpacity:1}).bindPopup('<b>Destino</b><br>'+esc(plan.endLabel||'')).addTo(plan.layer);
   if(fit && pts.length>1) map.fitBounds(L.latLngBounds(pts).pad(.15));
 }
-function speak(msg){ if($('voz').checked && 'speechSynthesis' in window){ const u=new SpeechSynthesisUtterance(msg); u.lang='pt-PT'; const v=speechSynthesis.getVoices().find(v=>v.lang==='pt-PT'); if(v) u.voice=v; speechSynthesis.speak(u);} }
+function speak(msg){ if($('voz').checked && window.Voz && Voz.disponivel) Voz.falar(msg); }
 function startRun(){
   plan.run=true; const shift=nowMin()-plan.startMin;
   if(Math.abs(shift)>15){ plan.startMin=nowMin(); plan.endMin+=shift; schedule(); }

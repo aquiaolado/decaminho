@@ -45,3 +45,7 @@ A fonte é `comum/notas_genericas.json` do asfeiras (estilos de cada local no ca
 ## Histórias à volta (15 nov 2026)
 
 `historias.js` traz 434 histórias com ponto e raio: o que já não existe, quem viveu aqui, aqui aconteceu (com «faz hoje N anos»), sons e palavras, paisagem pela janela do carro, filmes e livros. Gera-se com `python3 ferramentas/historias_site.py ../asfeiras/comum/historias_lugar.json`, depois `versao_locais.py`. Calcula-se no aparelho (`histTick` no `index.html`), antes da rua: a pé, cartão e voz; de carro, só as marcadas para o carro, por voz. No mapa, ícones por programa. Regras: `docs/decaminho/historias-a-volta.md` no asfeiras.
+
+## Voz (17 nov 2026)
+
+`voz.js` lê em voz alta com a voz do próprio aparelho (Web Speech API, gratuita). Antes de ler, prepara o texto como se diz em Portugal: números romanos (séc. XVI → século dezasseis, D. João V → Dom João Quinto, D. Maria II → Dona Maria Segunda, volume IX → volume nove, II Guerra Mundial → Segunda Guerra Mundial), abreviaturas (S., Sta., N.ª Sr.ª, Pe., n.º, c., a.C., EN 125), ordinais, datas, intervalos de anos e unidades. Escolhe a melhor voz pt-PT do aparelho (neurais do Edge, melhoradas da Apple, Google no Android; nunca brasileira se houver portuguesa) e lê frase a frase, com pausas curtas. Nas opções da viagem há «Que voz» para escolher outra (fica guardada no aparelho). Não depende do resto do site: pode servir no asfeiras e na Lagenda. Testar a leitura de um texto: `node -e "console.log(require('./voz.js').normalizar('séc. XVI, D. João V'))"`.
