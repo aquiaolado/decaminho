@@ -6,6 +6,7 @@ Gera, a partir do locais.js (que vem da base comum) e do lendas.js:
   locais/<local>/index.html      uma página por monumento nacional, de interesse público ou património mundial
   terras/index.html               lista de todos os concelhos
   caminhos/<a>-<b>/index.html     «o que ver entre A e B» para as idas mais procuradas (14 nov 2026)
+  paragens/…/index.html          «Portugal em 100 paragens», distritos em 30 e concelhos em 10/25/50 (17 nov 2026; precisa do anos.js)
   series/<série>/index.html       séries de monumentos (pelourinhos, Misericórdias…) e series/vilas/, o kit da vila medieval (15 nov 2026)
   sitemap.xml                     todas as páginas, com endereços https://decaminho.pt/...
 Correr depois de mudar os locais:   python3 ferramentas/paginas_site.py
@@ -182,7 +183,7 @@ def caminhos(M, PORQUE):
             pth = raiz / ux_; pth.mkdir(parents=True, exist_ok=True)
             (pth / 'index.html').write_text(pagina('../../', f'O que ver entre {x} e {y}', d2, '\n'.join(c2), ux_, ld2), encoding='utf-8')
             urls.append(ux_); lista.append((x, y, ux_, len(esc)))
-    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais.</p>', '<ul>'] + \
+    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais. Vais por autoestrada? Vê as <a href="../estradas/">estradas, saída a saída</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(x)} → {e(y)}</a> <span class="note">· {n} sítios</span></li>' for x, y, u, n in sorted(lista, key=lambda r: (norm(r[0]), norm(r[1])))] + ['</ul>']
     (raiz / 'caminhos').mkdir(exist_ok=True)
     (raiz / 'caminhos' / 'index.html').write_text(pagina('../', 'Caminhos', 'O que ver entre duas terras de Portugal: património classificado perto do caminho, pela ordem em que o encontras.', '\n'.join(corpo), 'caminhos/'), encoding='utf-8')
@@ -289,6 +290,285 @@ def series_paginas(M, PORQUE):
     return urls
 
 
+# «Sair na próxima» (17 nov 2026): uma página por autoestrada ou via rápida, «A1, saída a saída», a partir do saidas.js
+# (ferramentas/saidas_site.py). O valor de cada sítio é o mesmo do mapa (scoreOf do index.html); o tempo é uma estimativa:
+# caminho 35 % mais longo do que a linha reta, a uns 45 km/h, e um minuto para sair (como no sair.js).
+PESO_TIPO = {"igreja": 1.12, "capela": 1.13, "casa": 1.13, "muralha": 1.12, "convento": 1.16, "pelourinho": 1.03, "arqueo": 1.18, "ponte": 1.22, "cruzeiro": 1.17, "chafariz": 1.12}
+TIPOS = [('pelourinho', r'pelourinho'), ('chafariz', r'chafariz|fonte|fontanario'), ('cruzeiro', r'cruzeiro|cruz '), ('muralha', r'muralha|cerca|torre|\bporta\b|castelo|fortaleza|baluarte'),
+         ('convento', r'mosteiro|convento'), ('igreja', r'igreja|se |catedral|basilica|matriz'), ('capela', r'capela|ermida|santuario'), ('ponte', r'ponte|aqueduto'),
+         ('casa', r'casa|edificio|predio|imovel|moradia|solar|palacete|palacio|habitacao'), ('arqueo', r'anta|dolmen|menir|castro|villa|romano|ruinas|necropole')]
+
+
+def valor(m):
+    c = norm(m['classif'])
+    s = 12 if 'mundial' in c else 10 if 'monumento nacional' in c else 2.5 if 'vias' in c else 6 if 'interesse publico' in c else 4 if 'municipal' in c else 3
+    if m['img']: s += 2
+    if m['wp']: s += 2.5
+    if re.match(r'(casa|edificio|predio|imovel|moradia|edificios)', norm(m['nome'])): s -= 1.5
+    if m.get('idx'): s += .8 + .4 * min(m['idx'], 4)
+    t = ' ' + norm(m['nome'] + ' ' + m['tipo']) + ' '
+    for k, r in TIPOS:
+        if re.search(r, t): s *= PESO_TIPO.get(k, 1); break
+    return max(s, .5)
+
+
+def estradas_paginas(M, PORQUE):
+    import math
+    try: S = ler('saidas.js', None)
+    except (OSError, ValueError): return []
+    shutil.rmtree(raiz / 'estradas', ignore_errors=True)
+    pq, nomes = PORQUE.get('q', {}), PORQUE.get('n', {})
+    nome = lambda m: nomes.get(m['qid']) or curto(m['nome'])
+    def d(a, b, c, e_): return math.hypot((a - c) * 111.2, (b - e_) * 111.2 * math.cos(math.radians((a + c) / 2)))
+    bons = [m for m in M if valor(m) >= 7]
+    grade = defaultdict(list)
+    for m in bons: grade[(int(m['lat'] * 10), int(m['lon'] * 10))].append(m)
+    def sitios(la, lo):
+        out = []
+        for a in (-1, 0, 1):
+            for b in (-1, 0, 1):
+                for m in grade.get((int(la * 10) + a, int(lo * 10) + b), []):
+                    x = d(la, lo, m['lat'], m['lon'])
+                    if x <= 7: out.append((valor(m) - x * .7, x, m))
+        out.sort(key=lambda r: -r[0]); return out[:3]
+    minutos = lambda x: max(2, round(x * 1.35 / 45 * 60 + 1))
+    por = defaultdict(dict)
+    for e_, la, lo, ref, dest, ordem in S['s']:
+        k = ref or dest or f'{la},{lo}'
+        if k not in por[e_]: por[e_][k] = (ordem, ref, dest, la, lo)
+    urls, lista = [], []
+    for e_, (ref_e, hw) in enumerate(S['e']):
+        if not re.match(r'(A|IC|IP|VR|VCI|CRIL|CREL)', ref_e): continue  # as estradas nacionais com um ou outro nó não têm página
+        L = sorted(por[e_].values())
+        linhas, n_bons, usados = [], 0, set()
+        for ordem, ref, dest, la, lo in L:
+            st = sitios(la, lo)
+            rot = (f'Saída {e(ref)}' + (f', {e(dest)}' if dest else '')) if ref else (f'Saída para {e(dest)}' if dest else 'Saída')
+            if not st:
+                linhas.append(f'<li class="note">{rot}</li>'); continue
+            n_bons += 1
+            itens = []
+            for v, x, m in st:
+                ln = f'<a href="../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else e(nome(m))
+                itens.append(f'{ln} <span class="note">· {e(m["conc"])} · {e(m["classif"])} · a {f"{x:.1f}".replace(".", ",")} km da saída (uns {minutos(x)} min)</span>')
+            m0 = st[0][2]
+            linhas.append(f'<li><b>{rot}</b><br>' + '<br>'.join(itens) + (f'<br><i>{e(pq[m0["qid"]])}</i>' if pq.get(m0['qid']) else '') + '</li>')
+        if n_bons < 2: continue
+        tipo = 'autoestrada' if ref_e.startswith('A') else 'via rápida'
+        u = f'estradas/{slug(ref_e)}/'
+        tit = f'{ref_e}, saída a saída'
+        desc = f'O que ver em cada saída da {ref_e}: {n_bons} saídas com património classificado a poucos minutos, e quanto tempo se perde em cada paragem.'
+        corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">O que vale a pena a menos de 7 km de cada saída da {e(ref_e)} ({tipo}), e a quantos minutos fica. '
+                 f'{n_bons} das {len(L)} saídas têm um sítio que merece o desvio.</p>', '<ol class="saidas">'] + linhas + ['</ol>',
+                 '<p class="note">Tempos aproximados, pela estrada a partir da saída. Para uma paragem conte com ida e volta e uns 20 minutos lá. '
+                 'No mapa, ao planear a ida, a caixa «Sair na próxima» mostra as saídas do seu caminho; de carro, com o GPS ligado, avisamos uns 4 km antes. '
+                 'Saídas e números: OpenStreetMap (ODbL).</p>', '<p><a href="../">Outras estradas</a> · <a href="../../caminhos/">Caminhos</a> · <a href="../../">Abrir o mapa</a></p>']
+        ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': tit, 'url': SITE + u}
+        pth = raiz / u; pth.mkdir(parents=True, exist_ok=True)
+        (pth / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), u, ld), encoding='utf-8')
+        urls.append(u); lista.append((ref_e, u, n_bons, tipo))
+    if not lista: return []
+    ordem = lambda r: (r[0][:1] != 'A', re.sub(r'\d+', '', r[0]), int(re.sub(r'\D', '', r[0]) or 0))
+    corpo = ['<h2>Estradas, saída a saída</h2>', '<p class="lead">Vai por autoestrada ou via rápida? Em cada saída, o que vale a pena a poucos minutos, e quanto tempo se perde. '
+             'Para ver com calma em casa, ou para levar na viagem.</p>', '<ul>'] + \
+            [f'<li><a href="../{u}">{e(r)}</a> <span class="note">· {t} · {n} saídas que valem a pena</span></li>' for r, u, n, t in sorted(lista, key=ordem)] + ['</ul>']
+    (raiz / 'estradas').mkdir(exist_ok=True)
+    (raiz / 'estradas' / 'index.html').write_text(pagina('../', 'Estradas, saída a saída', 'O que ver em cada saída das autoestradas e vias rápidas de Portugal: património classificado a poucos minutos de cada saída.', '\n'.join(corpo), 'estradas/'), encoding='utf-8')
+    print(f'Estradas: {len(lista)} páginas.')
+    return ['estradas/'] + urls
+
+
+
+# «Portugal em 100 paragens» e «<concelho> em N paragens» (17 nov 2026, ideia 3.3 do relatório «ideias de outros mundos»):
+# as paragens que contam a história do país, de cada distrito/região (30) e de cada concelho (10, 25 ou 50, conforme o
+# património que tem), por ordem do tempo. Lista automática (classificação, fotografia, «porquê parar», variedade de tipos e
+# épocas); afina-se à mão depois em PARAGENS_FIXAS. Anos: anos.js (Wikidata P571; «e» = estimado). Também gera o paragens.js,
+# que a ficha do mapa usa para dizer «Paragem 3 de "Tomar em 25 paragens"» e o passaporte para os selos.
+PARAGENS_FIXAS = {}  # slug -> [nomes por ordem], para afinar à mão (vazio: tudo automático)
+ROMANOS = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI']
+
+
+def _seculo(a):
+    if a <= 0: return f'século {ROMANOS[min((-a) // 100 + 1, 21)]} a.C.' if a > -2100 else f'há uns {round((2026 - a) / 1000)} mil anos'
+    return f'século {ROMANOS[min((a - 1) // 100 + 1, 21)]}'
+
+
+def _quando(v):
+    """texto da época: «1160», «século XII», «por volta do século XVI» (estimado)."""
+    if v is None: return ''
+    a, k = (v[0], v[1]) if isinstance(v, list) else (v, '')
+    if k == 'e': return ('por volta do ' + _seculo(a)) if a > -2100 else _seculo(a)
+    if k == 's': return _seculo(a)
+    return str(a) if a > 0 else _seculo(a)
+
+
+def _familia(m):
+    t = ' ' + norm(m['nome'] + ' ' + m['tipo']) + ' '
+    for k, r in TIPOS:
+        if re.search(r, t): return k
+    return norm(m['tipo']) or 'outro'
+
+
+def paragens_paginas(M, PORQUE, terras_ok):
+    import math
+    try: ANOS = ler('anos.js', 'a')
+    except (OSError, ValueError): return []
+    shutil.rmtree(raiz / 'paragens', ignore_errors=True)
+    pq, nomes = PORQUE.get('q', {}), PORQUE.get('n', {})
+    nome = lambda m: nomes.get(m['qid']) or curto(m['nome'])
+    try:  # distritos e regiões autónomas, como no passaporte do index.html
+        s = (raiz / 'index.html').read_text(encoding='utf-8'); i = s.index('const DISTRITOS=') + len('const DISTRITOS=')
+        DIST = {c: d for d, cs in json.JSONDecoder().raw_decode(s[i:])[0].items() for c in cs}
+    except (OSError, ValueError): DIST = {}
+
+    def ano(m):
+        v = ANOS.get(m['qid']) if m['qid'] else None
+        if v is not None: return (v[0] if isinstance(v, list) else v), v
+        return 9999, None  # sem data: ficam no fim, «data por confirmar»
+
+    def pontos(m):
+        s = valor(m) + (1.2 if m['qid'] in pq else 0)
+        v = ANOS.get(m['qid']) if m['qid'] else None
+        if v is not None: s += .4 if isinstance(v, list) and v[1] == 'e' else 1
+        if not m['img']: s -= 2.5
+        return s
+
+    def escolher(cands, n, por_conc=None, por_seculo=None):
+        cands = sorted(cands, key=lambda m: -pontos(m))[:max(n * 8, 60)]
+        esc_, fam, conc, sec = [], defaultdict(int), defaultdict(int), defaultdict(int)
+        while len(esc_) < n and cands:
+            def sc(m):
+                a = ano(m)[0]; s = pontos(m) * (0.72 ** fam[_familia(m)])
+                if por_seculo: s *= 0.8 ** max(0, sec[a // 100] - por_seculo)
+                if a == 9999: s *= .6
+                return s
+            ok = [m for m in cands if not (por_conc and conc[m['conc']] >= por_conc)
+                  and not any((abs(m['lat'] - x['lat']) < .0015 and abs(m['lon'] - x['lon']) < .002) or nome(m) == nome(x) for x in esc_)]
+            if not ok: break
+            m = max(ok, key=sc); cands.remove(m); esc_.append(m)
+            fam[_familia(m)] += 1; conc[m['conc']] += 1; sec[ano(m)[0] // 100] += 1
+        return sorted(esc_, key=lambda m: (ano(m)[0], -pontos(m)))
+
+    listas = []  # (slug, título, terra, descrição, [m])
+    bons = [m for m in M if m['g'] is not None and m['g'] < 3]
+    # Portugal em 100: monumentos nacionais e património mundial com fotografia; no máximo 3 por concelho
+    nac = [m for m in M if m['g'] == 0 and m['img'] and (ano(m)[1] is not None or 'mundial' in norm(m['classif']))]
+    mundial = [m for m in nac if 'mundial' in norm(m['classif'])]
+    sel = escolher(nac, 100, por_conc=3, por_seculo=10)
+    for m in mundial:  # o património mundial entra sempre (troca pelo de menos pontos que não seja mundial)
+        if m in sel or any(abs(m['lat'] - x['lat']) < .01 and abs(m['lon'] - x['lon']) < .01 for x in sel): continue
+        fora = min((x for x in sel if 'mundial' not in norm(x['classif'])), key=pontos)
+        sel.remove(fora); sel.append(m)
+    sel.sort(key=lambda m: (ano(m)[0], -pontos(m)))
+    listas.append(('portugal', 'Portugal em 100 paragens', 'Portugal', 'A história de Portugal contada por 100 sítios, do mais antigo ao mais recente: das antas aos edifícios do século XX.', sel))
+    # distritos e regiões: 30, no máximo 3 por concelho
+    por_d = defaultdict(list)
+    for m in bons:
+        d = DIST.get(m['conc'].lower())
+        if d: por_d[d].append(m)
+    for d, ms in sorted(por_d.items(), key=lambda kv: norm(kv[0])):
+        t = 'A Madeira' if d == 'Madeira' else 'Os Açores' if d == 'Açores' else 'O distrito de ' + d
+        sel = escolher(ms, 30, por_conc=3, por_seculo=6)
+        if len(sel) >= 15:
+            de = 'da Madeira' if d == 'Madeira' else 'dos Açores' if d == 'Açores' else 'do distrito de ' + d
+            listas.append(('distrito-' + slug(d), f'{t} em {len(sel)} paragens', t,
+                           f'A história {de} contada por {len(sel)} sítios, do mais antigo ao mais recente, com no máximo três por concelho.', sel))
+    # concelhos: 10, 25 ou 50
+    por_c = defaultdict(list)
+    for m in bons: por_c[m['conc']].append(m)
+    for c, ms in sorted(por_c.items(), key=lambda kv: norm(kv[0])):
+        n = 50 if len(ms) >= 250 else 25 if len(ms) >= 80 else 10
+        extra = [m for m in M if m['conc'] == c and m['g'] == 3] if len(ms) < n else []
+        sel = escolher(ms + extra, n)
+        if len(sel) < 5: continue
+        listas.append((slug(c), f'{c} em {len(sel)} paragens', c, '', sel))
+    # páginas
+    urls, idx = [], {}
+    def li(i, m):
+        k = f'{m["nome"]}|{m["lat"]}'
+        _, v = ano(m); q = _quando(v)
+        ln = f'<a href="../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else f'<a href="../../#ponto={m["lat"]},{m["lon"]},{e(quote(nome(m)))}">{e(nome(m))}</a>'
+        foto = f'<img src="{thumb(m["img"], 160)}" alt="" loading="lazy" width="72" height="72">' if m['img'] else '<span class="sf" aria-hidden="true"></span>'
+        txt = pq.get(m['qid'], '') if m['qid'] else ''
+        return (f'<li data-k="{e(k)}">{foto}<div><span class="pn">{i}</span> <span class="pq">{e(q) if q else "data por confirmar"}</span>'
+                f'<br><b>{ln}</b> <span class="note">· {e(", ".join(dict.fromkeys(x for x in (m["freg"], m["conc"]) if x)))}</span>'
+                f'{"<br>" + e(txt) if txt else ""}</div></li>')
+    js_l, js_k = [], {}
+    for li_i, (sl, tit, terra, desc, ms) in enumerate(listas):
+        u = 'paragens/' + ('' if sl == 'portugal' else sl + '/')
+        pre = '../' if sl == 'portugal' else '../../'
+        anos_txt = [q for q in (_quando(ano(m)[1]) for m in ms) if q]
+        lead = desc or f'A história de {terra} contada por {len(ms)} sítios, do mais antigo ao mais recente.'
+        corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">{e(lead)}</p>',
+                 f'<p><button type="button" class="btn" id="pouvir">▶ Ouvir a história</button> <span class="note" id="pprog" aria-live="polite"></span></p>',
+                 '<ol class="parag">' + ''.join(li(i + 1, m).replace('../../', pre) for i, m in enumerate(ms)) + '</ol>',
+                 '<p class="note">Lista feita automaticamente a partir do património classificado (importância, fotografia, «porquê parar», variedade de tipos e de épocas) e afinada aos poucos. '
+                 'Datas da Wikidata; «por volta do…» quer dizer que a data é estimada pelo estilo ou pelo texto. Marca cada sítio como visto no mapa (ou na ficha) e, com todos, ganhas o selo desta lista no passaporte. '
+                 'Falta alguma paragem? <a href="mailto:estamos@decaminho.pt?subject=' + quote('Paragens: ' + tit) + '">Diz-nos</a>.</p>']
+        if sl == 'portugal':
+            ds = [x for x in listas if x[0].startswith('distrito-')]; cs = [x for x in listas if x[0] != 'portugal' and not x[0].startswith('distrito-')]
+            corpo.append('<h3>Por distrito e região</h3><p>' + ' · '.join(f'<a href="{x[0]}/">{e(x[2][0].upper() + x[2][1:])}</a>' for x in ds) + '</p>')
+            corpo.append('<h3>Por concelho</h3><p class="note">Escreve o nome da tua terra:</p><p><input id="pbusca" list="pcs" placeholder="Ex.: Freixo de Espada à Cinta" style="width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:999px;font:inherit;background:var(--card);color:var(--ink)"></p>'
+                         '<datalist id="pcs">' + ''.join(f'<option value="{e(x[2])}">' for x in cs) + '</datalist>'
+                         '<details><summary>Ver todos os concelhos</summary><p>' + ' · '.join(f'<a href="{x[0]}/">{e(x[1])}</a>' for x in cs) + '</p></details>')
+        else:
+            mais = [f'<a href="../">Portugal em 100 paragens</a>']
+            if not sl.startswith('distrito-'):
+                d = DIST.get(terra.lower())
+                if d and any(x[0] == 'distrito-' + slug(d) for x in listas): mais.append(f'<a href="../distrito-{slug(d)}/">{"A Madeira" if d == "Madeira" else "Os Açores" if d == "Açores" else "O distrito de " + e(d)} em 30</a>')
+                if slug(terra) in terras_ok: mais.append(f'<a href="../../terras/{slug(terra)}/">Tudo o que ver em {e(terra)}</a>')
+                mais.append(f'<a href="../../#pe={e(terra)};120">Passear a pé em {e(terra)}</a>')
+            corpo.append('<p>' + ' · '.join(mais) + '</p>')
+        corpo.append(f'<script>window.PARAGENS_LISTA={json.dumps({"s": sl, "t": tit}, ensure_ascii=False)};</script><script src="{pre}paragens/paragens.js"></script>')
+        p = raiz / u; p.mkdir(parents=True, exist_ok=True)
+        ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': tit, 'numberOfItems': len(ms),
+              'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': nome(m)} for i, m in enumerate(ms)]}
+        (p / 'index.html').write_text(pagina(pre, tit, lead, '\n'.join(corpo), u, ld).replace('</head>', PARAGENS_CSS + '</head>'), encoding='utf-8')
+        urls.append(u)
+        js_l.append([sl, tit, len(ms)])
+        for i, m in enumerate(ms): js_k.setdefault(f'{m["nome"]}|{m["lat"]}', []).append([li_i, i + 1])
+    (raiz / 'paragens.js').write_text('// «Portugal em N paragens» (listas e posições). Gerado por ferramentas/paginas_site.py: não editar à mão.\n'
+                                      'const PARAGENS = ' + json.dumps({'l': js_l, 'k': js_k}, ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
+    (raiz / 'paragens' / 'paragens.js').write_text(PARAGENS_JS, encoding='utf-8')
+    print(f'Paragens: {len(listas)} listas ({sum(len(x[4]) for x in listas)} paragens).')
+    return urls, {x[0] for x in listas}
+
+
+PARAGENS_CSS = '''<style>
+.parag{list-style:none;padding:0}.parag li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.parag img,.parag .sf{flex:none;width:72px;height:72px;border-radius:10px;object-fit:cover;background:var(--soft)}
+.parag .pn{display:inline-block;min-width:26px;text-align:center;background:var(--acc);color:var(--on);border-radius:999px;font-weight:700;font-size:13px;padding:1px 7px}
+.parag .pq{font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}.parag li.ja .pn{background:#2f6b3f}.parag li.ja b::after{content:" ✓";color:#2f6b3f}
+.parag li.agora{background:var(--soft);border-radius:10px}
+</style>
+'''
+# o que as páginas das paragens fazem no aparelho: «já viste» (dc_known, do mapa), selo quando se veem todas (dc_paragens),
+# ouvir a história com a voz do aparelho (voz.js, carregado só quando se carrega no botão), procurar o concelho
+PARAGENS_JS = r'''// Páginas «… em N paragens» (17 nov 2026). Gerado por ferramentas/paginas_site.py. Tudo fica neste aparelho.
+(function(){
+  var L=window.PARAGENS_LISTA||{}, $=function(i){return document.getElementById(i);};
+  var ler=function(k,d){ try{ var v=JSON.parse(localStorage.getItem(k)); return v==null?d:v; }catch(e){ return d; } };
+  var vistos=new Set(ler('dc_known',[])), lis=[].slice.call(document.querySelectorAll('.parag li')), n=0;
+  lis.forEach(function(li){ if(vistos.has(li.dataset.k)){ li.classList.add('ja'); n++; } });
+  var P=ler('dc_paragens',{}), pr=$('pprog');
+  if(n===lis.length&&lis.length&&!P[L.s]){ P[L.s]=new Date().toISOString().slice(0,10); try{ localStorage.setItem('dc_paragens',JSON.stringify(P)); }catch(e){} }
+  if(pr) pr.textContent=P[L.s]?'🏅 Viste as '+lis.length+' paragens! O selo está no teu passaporte.':n?'Já viste '+n+' de '+lis.length+'.':'';
+  var b=$('pbusca'); if(b) b.addEventListener('change',function(){ var o=[].slice.call(document.querySelectorAll('#pcs option')).filter(function(x){return x.value.toLowerCase()===b.value.trim().toLowerCase();})[0];
+    if(o){ var s=b.value.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); location.href=s+'/'; } });
+  var bt=$('pouvir'); if(!bt||!('speechSynthesis' in window)){ if(bt) bt.hidden=true; return; }
+  var a=false, i=0;
+  function frase(li){ var t=li.querySelector('.pq').textContent, nm=li.querySelector('b a').textContent, d=li.querySelector('div').lastChild;
+    var txt=d&&d.nodeType===3?d.textContent:''; return 'Paragem '+li.querySelector('.pn').textContent+'. '+(t==='data por confirmar'?'':t.charAt(0).toUpperCase()+t.slice(1)+'. ')+nm+'. '+txt; }
+  function seguinte(){ lis.forEach(function(x){x.classList.remove('agora');}); if(!a||i>=lis.length){ a=false; bt.textContent='▶ Ouvir a história'; return; }
+    var li=lis[i++]; li.classList.add('agora'); li.scrollIntoView({block:'center',behavior:'smooth'});
+    window.Voz.falar(frase(li),{aoAcabar:function(){ setTimeout(seguinte,1400); }}); }
+  bt.onclick=function(){ if(a){ a=false; window.Voz.calar(); seguinte(); return; }
+    var go=function(){ a=true; bt.textContent='⏸ Parar'; window.Voz.acordar(); window.Voz.falar(L.t+'. Do mais antigo ao mais recente.',{aoAcabar:function(){ setTimeout(seguinte,900); }}); };
+    if(window.Voz) return go(); var s=document.createElement('script'); s.src=bt.ownerDocument.querySelector('script[src$="paragens.js"]').src.replace(/paragens\/paragens\.js.*$/,'voz.js'); s.onload=go; document.head.appendChild(s); };
+})();
+'''
+
+
 def main():
     R = ler('locais.js', 'd')
     try: LENDAS = ler('lendas.js', None)
@@ -305,7 +585,7 @@ def main():
         r = list(r) + [''] * (20 - len(r))
         M.append({'nome': r[0], 'lat': r[1], 'lon': r[2], 'tipo': r[3], 'conc': r[4], 'classif': r[5], 'img': r[6],
                   'wp': r[7], 'qid': r[8], 'code': r[9], 'freg': r[11], 'alt': r[12], 'hor': r[14],
-                  'forn': r[17], 'lic': r[18], 'noite': r[19]})
+                  'forn': r[17], 'lic': r[18], 'noite': r[19], 'idx': int(r[20] or 0) if len(r) > 20 and str(r[20]).isdigit() else 0})
     for d in ('terras', 'locais', 'caminhos'):
         shutil.rmtree(raiz / d, ignore_errors=True)
     por_conc = defaultdict(list)
@@ -321,6 +601,8 @@ def main():
             while s in usados: s, i = f'{b}-{i}', i + 1
             usados.add(s); m['url'] = f'locais/{s}/'
     urls = []
+    terras_ok = {slug(c) for c, ms in por_conc.items() if any(m['g'] is not None for m in ms)}
+    u_par, com_paragens = paragens_paginas(M, PORQUE, terras_ok) if (raiz / 'anos.js').exists() else ([], set())
     # páginas dos locais
     for m in M:
         if 'url' not in m: continue
@@ -384,6 +666,8 @@ def main():
         corpo = [f'<h2>O que ver em {e(conc)}</h2>',
                  f'<p class="lead">{len(cls)} sítios de património classificado ou em vias de classificação, por ordem de importância.</p>',
                  f'<p><a class="btn" href="../../#pe={e(conc)};120"><b>Passear a pé em {e(conc)}</b></a> · <a href="../../#mapa">Abrir o mapa</a></p>']
+        if slug(conc) in com_paragens:
+            corpo.append(f'<p>📜 <a href="../../paragens/{slug(conc)}/">A história de {e(conc)} em poucas paragens</a>, do mais antigo ao mais recente.</p>')
         for i, (t, _) in enumerate(GRUPOS):
             g = sorted((m for m in cls if m['g'] == i), key=lambda m: (not m['img'], not m['wp'], norm(m['nome'])))
             if not g: continue
@@ -408,7 +692,9 @@ def main():
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
     urls += caminhos(M, PORQUE)
     urls += series_paginas(M, PORQUE)
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + sorted(set(urls) - {'caminhos/', 'series/'})
+    urls += estradas_paginas(M, PORQUE)
+    urls += u_par
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + (['estradas/'] if 'estradas/' in urls else []) + (['paragens/'] if 'paragens/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))

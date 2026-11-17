@@ -218,6 +218,10 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .acts button.vis.on,.known.on{background:var(--acc);border-color:var(--acc);color:var(--on)}
 /* Visto de cima (15 nov 2026) */
 .acts button.cimab{font-size:13px;padding:6px 12px}
+/* postal, estilos e paragens (17 nov 2026) */
+.acts button.postb{font-size:13px;padding:6px 12px}
+.ek-ficha{margin:8px 0}.estb{font:inherit;font-size:14px;font-weight:600;color:var(--acc);background:var(--soft);border:0;border-radius:999px;padding:7px 14px;cursor:pointer}
+.parf{font-size:14px;margin:8px 0;padding:6px 10px;border-left:3px solid var(--acc);background:var(--soft);border-radius:0 8px 8px 0}
 .acts button.cimab[aria-expanded=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
 .cima{margin-top:12px}
 .cima .cw{position:relative;aspect-ratio:3/2;border-radius:12px;overflow:hidden;background:var(--soft);touch-action:pan-y}
@@ -630,12 +634,12 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="locais.js?v=34a37f218f"></script>
 <script src="porque.js?v=17d5cd94f8"></script>
 <script src="desvio.js"></script>
-<script src="voz.js?v=80c466bba3"></script>
+<script src="voz.js?v=04d6c89665"></script>
 <script src="visita.js?v=f7c1e99a34"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=2f77286760',acesso:'acesso.js?v=c2c01cf7c0'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=2f77286760',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=0b3377e781',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1041,6 +1045,9 @@ function card(x){
     ${lendasCard(m)}
     ${notaCard(m)}
     ${typeof MAIS!=='undefined'?MAIS.ficha(m):''}
+    ${typeof HORA!=='undefined'?HORA.ficha(m):''}
+    ${paragensFicha(m)}
+    ${typeof ESTILOS!=='undefined'?ESTILOS.ficha(m):''}
     <div id="cima" class="cima" hidden></div>
     <div class="wpd" id="wpd">${m.wp?'':'Ainda não temos texto sobre este sítio.'}</div>
     ${m.forn?`<div class="forn">Dados fornecidos por <b>${esc(m.forn)}</b>${m.lic?' · '+esc(m.lic):''}</div>`:''}
@@ -1052,9 +1059,14 @@ function card(x){
       ${m.code?`<a target="_blank" rel="noopener" href="${fichaUrl(m)}">Ficha oficial</a>`:m.qid?`<a target="_blank" rel="noopener" href="${wdUrl(m)}">Mais dados</a>`:''}
       ${m.wp?`<a target="_blank" rel="noopener" href="https://pt.wikipedia.org/wiki/${m.wp}">Wikipédia</a>`:''}
       ${cimaTem(m)?`<button type="button" class="cimab" data-cima="${M.indexOf(m)}" aria-expanded="false" aria-controls="cima">Visto de cima</button>`:''}
+      ${typeof POSTAL!=='undefined'?POSTAL.ficha(m):''}
       <a class="fix" href="${mailFix(m)}">Sugerir correção</a>
     </div></div></div>`;
 }
+// «Portugal em N paragens» (17 nov 2026, paragens.js gerado por ferramentas/paginas_site.py): diz se o sítio é uma paragem
+// de «Portugal em 100», do distrito ou do concelho, com ligação para a página da lista; e quando foi feito (anos.js)
+function paragensFicha(m){ if(typeof PARAGENS==='undefined') return ''; const ps=PARAGENS.k[key(m)]; if(!ps) return '';
+  return '<div class="parf">📜 '+ps.map(([l,i])=>{ const [sl,t]=PARAGENS.l[l]; return `Paragem ${i} de <a href="paragens/${sl==='portugal'?'':sl+'/'}">${esc(t)}</a>`; }).join(' · ')+'</div>'; }
 // «Visto de cima» (15 nov 2026): fotografias aéreas da Direção-Geral do Território (WMS abertos e gratuitos, sem chave;
 // dados abertos da DGT em CC BY 4.0), com uma barra para passar do «antes» ao «agora». Nada se pede antes de se carregar
 // no botão: são só duas imagens pequenas (GetMap), sem mapa nem biblioteca. Só no continente (os serviços não cobrem as ilhas).
@@ -1310,11 +1322,15 @@ function semTexto(m){
 let FALA=null;
 // a voz (voz.js, 17 nov 2026): lê romanos, abreviaturas e datas como em Portugal, frase a frase, com a melhor voz pt-PT do aparelho
 function calar(){ if(window.Voz) Voz.calar(); else if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent=FALA.classList.contains('mini')?'▶':'▶ Ouvir'; FALA=null; } }
-function falar(txt,b,depois){ calar();
+function falar(txt,b,depois,audio){ calar();
   if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent=b.classList.contains('mini')?'■':'■ Parar'; }
-  Voz.falar(txt,{aoAcabar:()=>{ if(b&&FALA===b) calar(); if(depois) depois(); }}); }
+  Voz.falar(txt,{audio,aoAcabar:()=>{ if(b&&FALA===b) calar(); if(depois) depois(); }}); }
+// voz gravada (audio/, 17 nov 2026, teste): a história lida por uma voz neural livre de Portugal, gerada com ferramentas/audio_voz.py
+const AUDIO_VOZ={};
+fetch('audio/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_VOZ,j)).catch(()=>{});
+const audioDe=m=>m&&m.qid&&AUDIO_VOZ[m.qid]?'audio/'+m.qid+'.mp3?v='+AUDIO_VOZ[m.qid]:null;
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
-  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b,null,audioDe(m)); conta('ouvir'); });
 // Séries de monumentos e kit da vila medieval (series.js, 15 nov 2026; ferramentas/series_site.py a partir de comum/series.json).
 // Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, miliários, pontes antigas, moinhos…: cada local
 // diz de que séries faz parte e em que vila está; a ida conta as séries que tem pelo caminho («a caderneta da ida»).
@@ -1595,7 +1611,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 function enchEler(){ const el=$('eler'); if(!el||typeof LER==='undefined'||typeof PALAVRAS==='undefined'||el.dataset.ok) return; el.dataset.ok=1; const e=LER.doDia(), n=PALAVRAS.e.length;
   el.innerHTML=`<div><p class="kick">Novo · Ler um monumento · esquema do dia</p><h3>${esc(e[1])}</h3><p>${esc(e[3])}</p><p class="lead">Toca nos números para saber o que é cada parte e ouvir a explicação, ou joga ao «Onde está?». Há ${n} esquemas, de igrejas e castelos a pontes romanas, faróis e estações, e jogos com os estilos e as pedras.</p><a class="pri ebig" href="ler/">Ver os ${n} esquemas e os jogos</a></div><div>${LER.widget(e,{frase:false,lista:false})}</div>`; el.hidden=false; }
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='ler'||k==='palavras') enchEler(); if(k==='mais'&&window.MAIS) MAIS.encherEpoca(); if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='ler'||k==='palavras') enchEler(); if(k==='mais'&&window.MAIS) MAIS.encherEpoca(); if(k==='carregar'&&ida&&ida.R) renderIda(); if((k==='sair'||k==='saidas')&&window.SAIR&&typeof SAIDAS!=='undefined'){ SAIR.desenhar(); if(ida&&ida.R) renderIda(); } if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));
 
@@ -1628,12 +1644,18 @@ function setPos(lat,lon,hd){
     else meMarker.setLatLng([lat,lon]);
   }
   update();
+  if(typeof SAIR!=='undefined') SAIR.tick(lat,lon,heading); // «Sair na próxima» numa autoestrada (sair.js)
   if($('pstart')) $('pstart').textContent=startLabel||'a tua localização';
   medirRitmo(lat,lon);
   if(plan.run) planTick();
   else if(plan.on && !plan.stops.length && (!sugAt||dist(sugAt.lat,sugAt.lon,lat,lon)>1)) sugPasseios();
 }
 
+// «Mapa por descobrir» (17 nov 2026, descobrir/): por onde se passou com o GPS ligado, em quadrículas de ~1 km, só neste aparelho
+// (localStorage dc_rasto: {"lat*100,lon*100": "aaaa-mm-dd"}). A página descobrir/ pinta os concelhos e as freguesias a partir daqui.
+let RASTO=null;
+function rasto(lat,lon){ try{ if(!RASTO) RASTO=JSON.parse(localStorage.getItem('dc_rasto')||'{}')||{}; const k=Math.round(lat*100)+','+Math.round(lon*100); if(RASTO[k]) return;
+  RASTO[k]=new Date().toISOString().slice(0,10); const ks=Object.keys(RASTO); if(ks.length>20000) delete RASTO[ks[0]]; localStorage.setItem('dc_rasto',JSON.stringify(RASTO)); }catch(e){} }
 $('go').onclick=async()=>{
   if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null;$('go').textContent='Começar viagem';$('st').className='st';$('st').textContent='GPS desligado';if(lock){lock.release();lock=null;}return;}
   if(!navigator.geolocation){alert('Este browser não tem GPS disponível.');return;}
@@ -1647,6 +1669,7 @@ $('go').onclick=async()=>{
     setPos(c.latitude,c.longitude,(c.speed>2&&c.heading!=null)?c.heading:null);
     if(!epocasTick(c.latitude,c.longitude,c.speed) && !histTick(c.latitude,c.longitude,c.speed)) ruasTick(c.latitude,c.longitude,c.speed);
     if(typeof MAIS!=='undefined') MAIS.janela(c.latitude,c.longitude,c.heading,c.speed);
+    rasto(c.latitude,c.longitude);
     if(map){ if(first) map.setView([c.latitude,c.longitude],11); else map.panTo([c.latitude,c.longitude]); }
     first=false;
   },e=>{$('st').textContent='GPS indisponível';alert('Não foi possível obter a localização: '+e.message+'\nPodes escrever uma localidade para ver o que há por perto.');},
@@ -1770,7 +1793,8 @@ $('voz').addEventListener('change',fsum); fsum();
 // escolher a voz: só as portuguesas do aparelho, a melhor primeiro; ao mudar, ouve-se um exemplo
 function vozesMenu(){ if(!window.Voz||!Voz.disponivel) return; const vs=Voz.vozes(), sel=$('vozsel'); if(!vs.length) return;
   const g=Voz.guardada(); sel.innerHTML='<option value="">Automática ('+esc(vs[0].name.replace(/^(Microsoft|Google)\s+/,'').replace(/\s*-\s*Portuguese.*$/,''))+')</option>'+vs.map(v=>'<option value="'+esc(v.name)+'"'+(v.name===g?' selected':'')+'>'+esc(v.name)+'</option>').join('');
-  $('vozesc').hidden=false; }
+  $('vozesc').hidden=false;
+  if(Voz.fraca()&&!$('vozdica')) $('vozesc').insertAdjacentHTML('afterend','<small id="vozdica" style="display:block;color:var(--mut);max-width:34em">A voz deste aparelho soa mal? Instala uma melhor, é grátis. iPhone: Definições › Acessibilidade › Conteúdo falado › Vozes › Português (Portugal) › Joana (melhorada). Android: Definições › Idioma › Saída de texto para voz › Motor da Google › Português (Portugal), e descarrega a voz. No computador, o Edge tem as melhores (Raquel e Duarte).</small>'); }
 if(window.Voz){ Voz.aoMudar=vozesMenu; vozesMenu(); setTimeout(vozesMenu,1200);
   $('vozsel').addEventListener('change',e=>{ Voz.escolher(e.target.value); falar('Olá! No séc. XVI, D. João III mandou fazer este claustro. Fica a 2,5 km, na EN 125.'); }); }
 if(matchMedia('(min-width:960px)').matches) $('filt').open=true;
@@ -2453,7 +2477,7 @@ function renderIda(){
     <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button><button type="button" id="idax">Fechar</button></div>
     <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div></div>
     ${typeof JOGO!=='undefined'?JOGO.altsHtml(I):''}
-    <h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
+    ${pausasHtml(I)}${typeof SAIR!=='undefined'&&typeof SAIDAS!=='undefined'?SAIR.idaHtml(I):''}${typeof CARREGAR!=='undefined'?CARREGAR.idaHtml(I):''}<h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${typeof MAIS!=='undefined'?MAIS.lado(R.line,x.m):''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+chaoIdaHtml(typeof CHAO!=='undefined'&&I.ch===undefined?(I.ch=chaoNoCaminho(R.line)):I.ch,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
@@ -2467,6 +2491,30 @@ function renderIda(){
   $('idaens').onclick=()=>{ if(typeof JOGO!=='undefined') JOGO.ensaio(); else toast('Um momento, a viagem de ensaio ainda está a carregar.'); };
   if(typeof JOGO!=='undefined') JOGO.ligarIda(I);
 }
+// Pausa com sentido (17 nov 2026, ideia 1.2 do relatório): a ANSR recomenda parar a cada 2 horas de condução; em vez de
+// uma área de serviço, propomos um sítio que valha a pena, de preferência com miradouro, jardim ou doces da terra ao pé.
+function valorPausa(m){ let v=scoreOf(m); if(typeof xPerto==='function'&&XT.length){ const vista=xPerto(m.lat,m.lon,['miradouro','jardim','praia_fluvial'],1); if(vista) v+=2;
+  const doce=xPerto(m.lat,m.lon,null,0.6); if(doce&&!vista&&doce!==vista) v+=1; } return v; }
+function extraPausa(m){ if(typeof xPerto!=='function'||!XT.length) return ''; const x=xPerto(m.lat,m.lon,['miradouro','jardim','praia_fluvial','doce_conventual'],1); return x?(XICO[x.t]||'')+' '+x.nome:''; }
+function pausaPerto(p,hd,raio){ let best=null,bv=-1; for(const m of M){ if(Math.abs(m.lat-p.lat)>raio/90||Math.abs(m.lon-p.lon)>raio/70) continue; const d=dist(p.lat,p.lon,m.lat,m.lon); if(d>raio||d<2) continue;
+  if(hd!=null){ const df=Math.abs(((bearing(p.lat,p.lon,m.lat,m.lon)-hd+540)%360)-180); if(df>50) continue; } const v=valorPausa(m)-d/10; if(v>bv){bv=v;best={m,d};} } return best; }
+function pausasIda(I){
+  const R=I.R; if(!R||!R.line||R.line.length<2) return []; const RM=R.real&&R.min?R.min:R.km*1.25/75*60; if(RM<130) return [];  // sem estrada: estimativa a 75 km/h com 25 % a mais de caminho
+  const cum=[0]; for(let i=1;i<R.line.length;i++) cum.push(cum[i-1]+dist(R.line[i-1].lat,R.line[i-1].lon,R.line[i].lat,R.line[i].lon));
+  const kmh=R.km/RM, out=[];
+  for(let t=110;t<RM-20;t+=110){ const alvo=t*kmh, lo=alvo-20*kmh, hi=alvo+5*kmh;
+    let best=null,bv=-1;
+    for(const x of I.stops){ if(x.at>=lo&&x.at<=hi){ const v=valorPausa(x.m)+3; if(v>bv){bv=v;best={m:x.m,at:x.at};} } }
+    if(!best){ // ponto do caminho ao km «alvo» (interpolado) e o melhor sítio até 6 km dele
+      let j=1; while(j<cum.length-1&&cum[j]<alvo) j++; const f=Math.min(1,Math.max(0,(alvo-cum[j-1])/((cum[j]-cum[j-1])||1))), A=R.line[j-1], B=R.line[j], q={lat:A.lat+(B.lat-A.lat)*f,lon:A.lon+(B.lon-A.lon)*f};
+      for(const m of M){ if(Math.abs(m.lat-q.lat)>.07||Math.abs(m.lon-q.lon)>.09) continue; const d=dist(q.lat,q.lon,m.lat,m.lon); if(d>6) continue; const v=valorPausa(m)-d/3; if(v>bv){bv=v;best={m,at:alvo};} } }
+    if(best) out.push({...best,min:Math.round(best.at/kmh)}); }
+  return out;
+}
+function pausasHtml(I){ const L=pausasIda(I); if(!L.length) return '';
+  return '<div class="lenda pq"><div class="lk">☕ Pausa com sentido</div><div>Quem conduz deve parar a cada duas horas. Em vez de uma área de serviço, propomos:</div><ul>'+
+    L.map(p=>`<li><b>${esc(nomeVis(p.m))}</b> · ao fim de cerca de ${hmin(p.min)} de estrada (km ${Math.round(p.at)})${extraPausa(p.m)?'<br><small>Ao pé: '+esc(extraPausa(p.m))+'</small>':''}</li>`).join('')+
+    '</ul><div class="lf">Recomendação da ANSR: uma pausa de 15 a 20 minutos a cada 2 horas de condução.</div></div>'; }
 function drawIda(){
   if(!map||!ida||!ida.R) return;
   if(!ida.layer) ida.layer=L.layerGroup().addTo(map); ida.layer.clearLayers(); if(allLayer&&map.hasLayer(allLayer)) map.removeLayer(allLayer);

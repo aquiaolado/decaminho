@@ -1,0 +1,143 @@
+// Companhia de viagem (17 nov 2026, «o espírito inicial do De Caminho», Paulo): ouvir coisas ao longo da viagem,
+// uma de cada vez, com silêncios pelo meio, poder pausar e voltar quando apetece, e às vezes uma pergunta para ir
+// pensando, respondida só mais tarde. Não repete os avisos dos monumentos (esses continuam no aviso da estrada):
+// fala da terra, da paisagem, das lendas, das palavras, dos produtos, do chão que se pisa e do «para que servia».
+// Também serve em casa: «Diz-me alguma coisa» fala do sítio escolhido no mapa ou da viagem de ensaio (Jogar).
+// Tudo corre no aparelho, com textos que o site já tem; a posição não sai do telemóvel.
+(function(){
+  if(typeof M==='undefined') return;
+  const RIT={pouco:600,vez:300,muito:120};        // segundos entre falas
+  const NOMES={off:'Desligada',pouco:'Pouco (de 10 em 10 min)',vez:'De vez em quando (5 min)',muito:'Muito (2 min)'};
+  const ler=(k,d)=>{ try{ return localStorage.getItem(k)||d; }catch(e){ return d; } };
+  const gravar=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
+  let modo=ler('dc_comp','off'), pausa=false, ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false, ultT=0, conducao=0, avisoPausa=0;
+  const usados={}, passou=[], ditos=new Set();
+  try{ JSON.parse(sessionStorage.getItem('dc_comp_ditos')||'[]').forEach(k=>ditos.add(k)); }catch(e){}
+  const guardarDitos=()=>{ try{ sessionStorage.setItem('dc_comp_ditos',JSON.stringify([...ditos].slice(-400))); }catch(e){} };
+  const agora=()=>Date.now()/1000;
+  const minus=t=>String(t||'').replace(/^[A-ZÀ-Ý](?=[a-zà-ÿ])/,c=>c.toLowerCase());
+
+  // onde estamos: o GPS ou a viagem de ensaio; em casa, o centro do mapa
+  function ondeEstou(casa){
+    if(typeof pos!=='undefined'&&pos) return pos;
+    if(casa&&typeof map!=='undefined'&&map&&map.getCenter){ const c=map.getCenter(); return {lat:c.lat,lng:c.lng,lon:c.lng}; }
+    return null;
+  }
+  function perto(p,km){
+    const out=[], hd=typeof heading!=='undefined'?heading:null;
+    for(const m of M){
+      if(Math.abs(m.lat-p.lat)>km/90||Math.abs(m.lon-p.lon)>km/70) continue;
+      const d=dist(p.lat,p.lon,m.lat,m.lon); if(d>km) continue;
+      let w=d; if(hd!=null&&d>0.5){ const df=Math.abs(((bearing(p.lat,p.lon,m.lat,m.lon)-hd+540)%360)-180); if(df>90) w=d*2.5; }
+      out.push({m,d,w});
+    }
+    return out.sort((a,b)=>a.w-b.w).slice(0,30);
+  }
+  // o artigo tira-se do próprio texto genérico («Uma fonte é…», «O pelourinho era…», «Os castros eram…»)
+  function artigo(t,txt){ const a=(String(txt||'').match(/^(Uma|Um|As|Os|A|O)\s/)||[])[1]||'';
+    const k={Uma:'uma ',A:'uma ',Um:'um ',O:'um ',As:'as ',Os:'os '}[a]; if(k) return k+minus(t);
+    const w=minus(t).split(/\s+/)[0]; if(/s$/.test(w)) return (/as$/.test(w)?'as ':'os ')+minus(t);
+    return (/(a|ção|dade|gem|fonte|ponte|torre)$/.test(w)?'uma ':'um ')+minus(t); }
+  const curto=m=>{ const n=nomeVis(m).replace('…',''); return n.length>45?'um dos sítios daqui':n; };
+
+  // tudo o que se pode dizer aqui, cada coisa com uma chave para não se repetir na viagem
+  function candidatos(p){
+    const L=[], terras=new Set();
+    const add=(tipo,chave,txt)=>{ if(!ditos.has(chave)) L.push({tipo,chave,txt}); };
+    if(typeof CHAO!=='undefined'&&typeof chaoDe==='function'){ const g=chaoDe(p.lat,p.lon);
+      if(g&&g!==ultChao&&CHAO.g[g]) add('chao','chao:'+g+':'+Math.round(p.lat*10),()=>{ ultChao=g; const n=CHAO.g[g]; return 'O chão que pisas, por aqui, é '+minus(n[0])+'. '+frases(n[1],2)+' Repara: '+n[2]; }); }
+    for(const {m} of perto(p,8)){
+      const conc=m.conc||'', g=typeof genDe==='function'?(genDe(m)||{}):{};
+      for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
+        add(fam,'g:'+x.n[0],()=>(fam==='toponimo'||fam==='historia'?'Sabias que… ':'')+frases(x.n[3],3));
+      const gt=(g.tipo||[])[0];
+      if(gt&&!pend&&!/^(capela|igreja|ermida|casa|edif|solar|pal[aá]cio|quinta|museu|est[aá]tua|praia|jardim|miradouro|serra|lagoa)/i.test(gt.n[2])) add('pergunta','p:'+gt.n[0],()=>{ const t=gt.n[2], pl=/^(As|Os)\s/.test(gt.n[3])||/s$/.test(minus(t).split(/\s+/)[0]);
+        pend={chave:'r:'+gt.n[0],at:agora()+Math.max(90,(RIT[modo]||300)*0.6),txt:'Lembras-te da pergunta? Aqui vai a resposta. '+gt.n[3]+(gt.n[4]?' '+frases(gt.n[4],1):'')};
+        return 'Uma pergunta para ires pensando: para que '+(pl?'serviam ':'servia ')+artigo(t,gt.n[3])+'? Daqui a pouco conto-te.'; });
+      if(conc&&!terras.has(conc)){ terras.add(conc);
+        const lt=typeof lendasDe==='function'?lendasDe(m).terra[0]:null;
+        if(lt) add('lenda','l:'+lt.t,()=>'Por estas terras de '+conc+' há uma lenda. '+contaSe(lt.r));
+        const n=typeof notaDe==='function'?notaDe(m):null;
+        if(n&&n[1]) add('nota','n:'+n[0],()=>'Sabias que '+n[0]+' recebeu foral de '+n[1]+' em '+n[2]+'?'+(n[3]?' No fim do século dezanove tinha '+n[3].toLocaleString('pt-PT')+' fogos, quer dizer, casas habitadas.':''));
+        if(typeof prodVoz==='function') add('produto','pr:'+conc,()=>prodVoz(m));
+      }
+      if(typeof palavrasVoz==='function'&&typeof DCV!=='undefined') add('palavra','w:'+m.qid+m.nome,()=>palavrasVoz(m));
+      const lp=typeof lendasDe==='function'?lendasDe(m).proprias[0]:null;
+      if(lp&&typeof announced!=='undefined'&&!announced.has(m.nome+m.lat)) add('lenda','l:'+lp.t,()=>{ const n=curto(m); return (n==='um dos sítios daqui'?'Num dos sítios aqui perto há uma lenda. ':'Ali perto, '+n+' tem uma lenda. ')+contaSe(lp.r); });
+    }
+    return L;
+  }
+  // uma de cada vez, a variar: nunca o mesmo tipo duas vezes seguidas, e primeiro os tipos menos ouvidos
+  function escolher(p){
+    const L=candidatos(p); if(!L.length) return null;
+    const pool=L.filter(c=>c.tipo!==ultTipo), base=pool.length?pool:L;
+    const min=Math.min(...base.map(c=>usados[c.tipo]||0)), melhores=base.filter(c=>(usados[c.tipo]||0)===min);
+    const tipos=[...new Set(melhores.map(c=>c.tipo))], t=tipos[Math.floor(Math.random()*tipos.length)];
+    return melhores.find(c=>c.tipo===t);
+  }
+  function dizer(txt,depois){ if(!txt||!window.Voz||!Voz.disponivel) return false; Voz.falar(txt,{aoAcabar:()=>{ ultOcup=agora(); if(depois) depois(); }}); ultFala=agora(); ultOcup=agora(); mostrar(txt); return true; }
+  function falarUma(p){
+    for(let i=0;i<6;i++){ const c=escolher(p); if(!c) return false; ditos.add(c.chave); guardarDitos();
+      const t=String(c.txt()||'').trim(); if(!t) continue; usados[c.tipo]=(usados[c.tipo]||0)+1; ultTipo=c.tipo; return dizer(t); }
+    return false;
+  }
+
+  function tick(){
+    const p=ondeEstou(false), t=agora();
+    const gps=typeof watch!=='undefined'&&watch!=null;
+    // fim da viagem: fecha o que ficou em aberto
+    if(emGps&&!gps&&modo!=='off'&&pend){ const r=pend; pend=null; dizer('Antes de acabar: '+r.txt.replace(/^Lembras-te da pergunta\? /,'lembras-te da pergunta? ')); }
+    emGps=gps;
+    if(p){ if(!ultPos||dist(ultPos.lat,ultPos.lon,p.lat,p.lon)>0.05){
+        // Pausa com sentido: conta só o tempo a conduzir (mais de 15 km/h) com o GPS ligado
+        if(gps&&ultPos&&ultT){ const dt=t-ultT, v=dist(ultPos.lat,ultPos.lon,p.lat,p.lon)/(dt/3600); if(dt<120&&v>15) conducao+=dt; }
+        ultPos={lat:p.lat,lon:p.lon}; ultMov=t; ultT=t; }
+      else if(t-ultMov>600){ conducao=0; avisoPausa=0; } }
+    if(gps&&p&&conducao>=110*60&&t-avisoPausa>1800&&typeof pausaPerto==='function'&&!(window.Voz&&Voz.aFalar())){
+      avisoPausa=t; const b=pausaPerto(p,typeof heading!=='undefined'?heading:null,15);
+      const vozOn=!document.getElementById('voz')||document.getElementById('voz').checked;
+      const txt='Já vais há quase duas horas ao volante. Que tal uma pausa'+(b?' em '+(curto(b.m)==='um dos sítios daqui'?short(b.m.nome):curto(b.m))+', daqui a uns '+Math.round(b.d)+' quilómetros'+(typeof extraPausa==='function'&&extraPausa(b.m)?', com '+extraPausa(b.m).replace(/^\S+\s/,'')+' ao pé':''):'')+'? Quinze minutos chegam para esticar as pernas.';
+      if(typeof toast==='function') toast('☕ '+txt); if(vozOn) dizer(txt); return; }
+    if(modo==='off'||!p) return;
+    if(pausa){ // guarda por onde passou, para contar numa frase quando voltar
+      for(const {m,d} of perto(p,0.8)) if(d<0.8&&scoreOf(m)>=3&&!passou.includes(m)) passou.push(m);
+      return; }
+    if(t-ultMov>600) return;                      // parado há mais de 10 min: fica calada
+    if(window.Voz&&Voz.aFalar()){ ultOcup=t; return; }
+    if(t-ultOcup<40) return;                      // silêncio depois de qualquer fala (também dos avisos)
+    if(pend&&t>=pend.at){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
+    if(t-ultFala<(RIT[modo]||300)) return;
+    falarUma(p);
+  }
+  setInterval(tick,10000);
+
+  // ---------- no ecrã ----------
+  const css=document.createElement('style');
+  css.textContent='.comp{margin:8px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-wrap:wrap;gap:8px;align-items:center}'+
+    '.comp b{font-weight:600}.comp select,.comp button{font:inherit;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}'+
+    '.comp button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}.comp .ct{flex-basis:100%;font-size:13px;color:var(--mut);margin:0}';
+  document.head.appendChild(css);
+  const box=document.createElement('div'); box.className='comp'; box.id='comp';
+  box.innerHTML='<b>🎧 Companhia de viagem</b> <label><span class="sr">Quanto falar</span><select id="compm" aria-label="Quanto deve falar a companhia de viagem">'+
+    Object.entries(NOMES).map(([k,v])=>'<option value="'+k+'"'+(k===modo?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
+    '<button type="button" id="compp" hidden>⏸ Pausar</button><button type="button" id="compj">Diz-me alguma coisa</button>'+
+    '<p class="ct" id="compt">Vai contando coisas da terra, da paisagem, das lendas e do chão que pisas, com silêncios pelo meio. Em casa, fala do sítio que tens no mapa.</p>';
+  const ancora=document.getElementById('hero'); if(ancora&&ancora.parentNode) ancora.parentNode.insertBefore(box,ancora);
+  const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
+  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; }
+  function estado(){ bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa); }
+  sel.onchange=()=>{ modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-(RIT[modo]||300)+20; estado(); if(typeof conta==='function') conta('companhia'); };
+  bp.onclick=()=>{
+    if(!pausa){ pausa=true; passou.length=0; if(window.Voz) Voz.calar(); estado(); return; }
+    pausa=false; estado(); ultFala=agora();
+    const nomes=passou.slice(0,3).map(curto).filter(n=>n!=='um dos sítios daqui'); passou.length=0;
+    if(nomes.length) dizer('Enquanto estiveste em silêncio, passaste por '+(nomes.length>1?nomes.slice(0,-1).join(', ')+' e '+nomes[nomes.length-1]:nomes[0])+'. Vamos lá.');
+    else if(pend&&agora()>=pend.at){ const r=pend; pend=null; dizer(r.txt); }
+  };
+  bj.onclick=()=>{ if(window.Voz) Voz.acordar(); const p=ondeEstou(true);
+    if(!p){ mostrar('Escolhe um sítio no mapa, começa uma viagem ou joga uma viagem de ensaio, e eu conto-te coisas de lá.'); return; }
+    if(pend){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
+    if(!falarUma(p)) mostrar('Por aqui já te contei tudo o que sei. Experimenta noutro sítio do mapa.'); };
+  estado();
+  window.Companhia={tick,dizer,escolher:p=>escolher(p||ondeEstou(true)),candidatos:p=>candidatos(p||ondeEstou(true))};
+})();
