@@ -22,7 +22,7 @@ def get(url, data=None, t=60):
         except Exception as e:
             ERROS[0] += 1
             if '404' in str(e): return b''
-            time.sleep(1 + i)
+            time.sleep(30 if '429' in str(e) else 2 * (i + 1))  # 429: o Commons pede para abrandar
     return b''
 
 def limpa(s, n=300):
@@ -69,7 +69,7 @@ def fotos_antigas():
         for sc in subcats(cat):
             if VELHA.search(sc): pags += ficheiros(sc)
         return q, pags
-    ex = ThreadPoolExecutor(4)
+    ex = ThreadPoolExecutor(2)  # 4 dava muitas recusas do Commons
     for n, (q, pags) in enumerate(ex.map(busca, fila)):
         if time.time() > FIM: print('tempo esgotado: volta a correr para continuar'); ex.shutdown(cancel_futures=True); break
         boas = []
@@ -89,11 +89,19 @@ def fotos_antigas():
             boas.sort(key=lambda b: (b['ano'] or 1955))
             res['fotos'][q] = boas[:4]
         res['feitos'].append(q); feitos.add(q)
+        if n % 500 == 499 and '--push' in sys.argv: json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False); envia()
         if n % 50 == 0:
             json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False)
             print(f'{len(feitos)}/{len(cats)} categorias, {len(res["fotos"])} locais com foto antiga, {ERROS[0]} falhas')
     json.dump(res, open(saida, 'w', encoding='utf-8'), ensure_ascii=False)
     print('fotos antigas:', len(res['fotos']), 'locais;', len(feitos), 'de', len(cats), 'categorias vistas')
+
+def envia():
+    """Com --push: junta e envia os dados para o ramo dados/ideias-2026-11-17 (nunca para o main)."""
+    import subprocess
+    r = lambda *a: subprocess.run(['git', *a], capture_output=True, text=True)
+    r('add', D); r('commit', '-m', 'Recolha de fotos antigas (portátil)')
+    r('pull', '--no-edit', '--no-rebase', 'origin', 'dados/ideias-2026-11-17'); print('push:', r('push', 'origin', 'HEAD:dados/ideias-2026-11-17').returncode)
 
 # ---------- 2. acessibilidade ----------
 def acesso():
@@ -151,3 +159,4 @@ if __name__ == '__main__':
     if so in ('', 'mapas'): mapas()
     if so in ('', 'acesso'): acesso()
     if so in ('', 'fotos'): fotos_antigas()
+    if '--push' in sys.argv: envia()
