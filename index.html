@@ -630,7 +630,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="locais.js?v=34a37f218f"></script>
 <script src="porque.js?v=17d5cd94f8"></script>
 <script src="desvio.js"></script>
-<script src="voz.js?v=80c466bba3"></script>
+<script src="voz.js?v=04d6c89665"></script>
 <script src="visita.js?v=f7c1e99a34"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
@@ -1311,11 +1311,15 @@ function semTexto(m){
 let FALA=null;
 // a voz (voz.js, 17 nov 2026): lê romanos, abreviaturas e datas como em Portugal, frase a frase, com a melhor voz pt-PT do aparelho
 function calar(){ if(window.Voz) Voz.calar(); else if('speechSynthesis' in window) speechSynthesis.cancel(); if(FALA){ FALA.setAttribute('aria-pressed','false'); FALA.textContent=FALA.classList.contains('mini')?'▶':'▶ Ouvir'; FALA=null; } }
-function falar(txt,b,depois){ calar();
+function falar(txt,b,depois,audio){ calar();
   if(b){ FALA=b; b.setAttribute('aria-pressed','true'); b.textContent=b.classList.contains('mini')?'■':'■ Parar'; }
-  Voz.falar(txt,{aoAcabar:()=>{ if(b&&FALA===b) calar(); if(depois) depois(); }}); }
+  Voz.falar(txt,{audio,aoAcabar:()=>{ if(b&&FALA===b) calar(); if(depois) depois(); }}); }
+// voz gravada (audio/, 17 nov 2026, teste): a história lida por uma voz neural livre de Portugal, gerada com ferramentas/audio_voz.py
+const AUDIO_VOZ={};
+fetch('audio/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_VOZ,j)).catch(()=>{});
+const audioDe=m=>m&&m.qid&&AUDIO_VOZ[m.qid]?'audio/'+m.qid+'.mp3?v='+AUDIO_VOZ[m.qid]:null;
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
-  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b); conta('ouvir'); });
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b,null,audioDe(m)); conta('ouvir'); });
 // Séries de monumentos e kit da vila medieval (series.js, 15 nov 2026; ferramentas/series_site.py a partir de comum/series.json).
 // Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, miliários, pontes antigas, moinhos…: cada local
 // diz de que séries faz parte e em que vila está; a ida conta as séries que tem pelo caminho («a caderneta da ida»).
@@ -1778,7 +1782,8 @@ $('voz').addEventListener('change',fsum); fsum();
 // escolher a voz: só as portuguesas do aparelho, a melhor primeiro; ao mudar, ouve-se um exemplo
 function vozesMenu(){ if(!window.Voz||!Voz.disponivel) return; const vs=Voz.vozes(), sel=$('vozsel'); if(!vs.length) return;
   const g=Voz.guardada(); sel.innerHTML='<option value="">Automática ('+esc(vs[0].name.replace(/^(Microsoft|Google)\s+/,'').replace(/\s*-\s*Portuguese.*$/,''))+')</option>'+vs.map(v=>'<option value="'+esc(v.name)+'"'+(v.name===g?' selected':'')+'>'+esc(v.name)+'</option>').join('');
-  $('vozesc').hidden=false; }
+  $('vozesc').hidden=false;
+  if(Voz.fraca()&&!$('vozdica')) $('vozesc').insertAdjacentHTML('afterend','<small id="vozdica" style="display:block;color:var(--mut);max-width:34em">A voz deste aparelho soa mal? Instala uma melhor, é grátis. iPhone: Definições › Acessibilidade › Conteúdo falado › Vozes › Português (Portugal) › Joana (melhorada). Android: Definições › Idioma › Saída de texto para voz › Motor da Google › Português (Portugal), e descarrega a voz. No computador, o Edge tem as melhores (Raquel e Duarte).</small>'); }
 if(window.Voz){ Voz.aoMudar=vozesMenu; vozesMenu(); setTimeout(vozesMenu,1200);
   $('vozsel').addEventListener('change',e=>{ Voz.escolher(e.target.value); falar('Olá! No séc. XVI, D. João III mandou fazer este claustro. Fica a 2,5 km, na EN 125.'); }); }
 if(matchMedia('(min-width:960px)').matches) $('filt').open=true;
