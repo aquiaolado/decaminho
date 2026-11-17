@@ -67,3 +67,11 @@ Voz gravada (17 nov 2026, teste): `audio/<QID>.mp3` e `audio/indice.json`, gerad
 ## Enquanto carrega (17 nov 2026)
 
 Quem toca em «⚡ Tenho carro elétrico» na ida (fica no aparelho, `dc_ev`) vê a caixa «Enquanto carrega»: um posto rápido por troço de ~60 km, com o que há para ver a menos de 800 m a pé; no mapa, os postos ⚡ a partir do zoom 11, com o passeio no popup. `carregar.js` só descarrega os dados (`carregadores.js`) quando é preciso. Dados: `python3 ferramentas/carregadores_site.py dados/carregadores/carregadores_osm.json.gz` (recolha do OSM no portátil com `ferramentas/recolher_carregadores.py`, ramo `dados/carregadores`; só os postos de 50 kW ou mais, ou com CCS/CHAdeMO); depois `versao_locais.py`.
+
+## Raízes, estilos, postal, o teu ano e paragens (17 nov 2026)
+
+- `raizes/` (Viagem às raízes): escolhe-se a freguesia da família (também pelo nome antigo, de antes de 2013) e a página mostra a igreja paroquial, o arquivo que guarda os registos paroquiais (por distrito; endereços da Wikidata), como era a terra no fim do séc. XIX (Pinho Leal, `notas.js`) e o que ver perto. Português, francês e inglês; `?f=<DICOFRE>` para mandar à família; as terras guardadas ficam em `dc_raizes`.
+- `estilos.js` e `estilos/` («Que estilo é isto?»): 3 a 5 perguntas com desenhos até ao estilo (14 estilos), pista ao fim de 12 s, e a opção certa brilha quando o estilo é conhecido (Wikidata e textos). Selos em `dc_estilos`. Na ficha do mapa, botão nos edifícios.
+- `postal.js` (Postal do caminho): botão «✉️ Enviar postal» na ficha; a imagem (foto, nome, «porquê parar», carimbo, QR) faz-se no aparelho e partilha-se com `navigator.share`.
+- `ano/` (O teu ano): resumo a partir do passaporte (`dc_known`, `dc_hist`, `dc_rasto`, selos, estilos, carimbos, jogos), com imagem para partilhar. Sem dados, mostra um exemplo.
+- `paragens/` (Portugal em 100 paragens, distritos em 30, concelhos em 10/25/50), geradas por `paginas_site.py` com os anos de `anos.js` (`python3 ferramentas/anos_site.py`: Wikidata P571 e estimativas pelo texto, estilo e nome). `paragens.js` diz na ficha «Paragem N de…»; os selos das listas completas ficam em `dc_paragens`. Para afinar à mão: `PARAGENS_FIXAS` no `paginas_site.py`.
