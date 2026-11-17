@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7a2e1f">
 <title>Palavras do caminho · De Caminho</title>
-<meta name="description" content="Retábulo, ameia, mamoa, púlpito: as palavras que ajudam a ler os monumentos, esquemas para ler uma igreja, um castelo ou uma anta, o teu álbum de fotografias e o jogo «Quem é este santo?».">
+<meta name="description" content="Retábulo, ameia, mamoa, púlpito: as palavras que ajudam a ler os monumentos, esquemas para ler uma igreja, um castelo, uma ponte ou uma estação, o teu álbum de fotografias e o jogo «Quem é este santo?».">
 <link rel="canonical" href="https://decaminho.pt/palavras/">
 <meta property="og:title" content="Palavras do caminho"><meta property="og:description" content="Aprende a ler uma igreja, um castelo ou uma anta, e coleciona as palavras de terra em terra."><meta property="og:type" content="website">
 <link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
@@ -40,7 +40,7 @@ input[type=search]{font:inherit;width:100%;padding:9px 14px;border-radius:999px;
 .esqs{width:100%;max-width:380px;display:block;margin:8px auto;color:var(--ink)}
 .esqn circle{fill:var(--card);stroke:var(--acc);stroke-width:1.6}.esqn text{font:700 10px Inter,sans-serif;fill:var(--acc)}
 .esqn.feito circle{fill:var(--okc);stroke:var(--okc)}.esqn.feito text{fill:var(--card)}
-.esqg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.esqg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .esqc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;scroll-margin-top:60px}
 .esqc ol{padding-left:22px;font-size:15px}.esqc li.feito{color:var(--okc)}.esqc li.feito::after{content:" ✓";font-weight:700}
 .carimbo{display:inline-block;border:2px dashed var(--acc);color:var(--acc);border-radius:10px;padding:2px 10px;font-weight:600;transform:rotate(-2deg);margin-top:6px}
@@ -76,12 +76,12 @@ label.bt{position:relative}label.bt input{position:absolute;width:1px;height:1px
     <img src="../marca/simbolo.svg" width="34" height="34" alt="">
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </a>
-  <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../passaporte/">Passaporte</a><a href="./" aria-current="page">Palavras</a><a href="../sobre/">Sobre</a></nav>
+  <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../passaporte/">Passaporte</a><a href="./" aria-current="page">Palavras</a><a href="../ler/">Ler</a><a href="../sobre/">Sobre</a></nav>
 </header>
 <main id="main"><p>A carregar as palavras…</p></main>
 <footer>Palavras escolhidas a partir da lista do glossário do vol. IX da coleção «Portugal Património»; explicações, esquemas e desenhos próprios do De Caminho (CC BY 4.0). As tuas palavras, fotografias, notas e cartas ficam só neste aparelho. · <a href="../privacidade/">Privacidade</a></footer>
 <script src="../visita.js"></script>
-<script src="../palavras.js?v=e6bed889f2"></script>
+<script src="../palavras.js?v=b750f05334"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -106,9 +106,10 @@ async function render(){
   const grupos={}; P.p.forEach(p=>(grupos[p[3]]=grupos[p[3]]||[]).push(p));
   h+=`<section id="todas"><h3>Todas as palavras (${P.p.length})</h3><input type="search" id="pq" placeholder="Procurar uma palavra (ex.: ameia, talha, lapiás)" aria-label="Procurar uma palavra">
     ${Object.keys(P.g).filter(g=>grupos[g]).map(g=>`<div class="grupo" data-g><h4>${esc(P.g[g])} · ${grupos[g].length}</h4>${grupos[g].sort((a,b)=>a[1].localeCompare(b[1],'pt')).map(p=>`<details class="w${(PAL[p[0]]||[]).length?' ok':''}" id="p=${p[0]}" data-t="${esc((p[1]+' '+p[2]).toLowerCase())}"><summary><b>${esc(p[1])}</b><span class="nv">${NIV[p[4]]||''}</span></summary><p>${esc(p[2])}</p>${p[5].length?`<p class="note">Está no esquema ${p[5].map(e=>`<a href="#${e}">${esc((P.e.find(x=>x[0]===e)||[,e])[1])}</a>`).join(', ')}.</p>`:''}${fotosHtml(cf[p[0]]||[])}</details>`).join('')}</div>`).join('')}</section>`;
-  // esquemas
-  h+=`<section id="ler"><h3>Ler um monumento</h3><p class="note">Esquemas para levar na visita. Fotografa cada parte que encontrares (na ficha do monumento, em «A minha visita» ou no 📷 ao lado de cada palavra): o número fica verde. Com todas, ganhas o carimbo.</p><div class="esqg">${P.e.map(e=>{ const n=e[5].filter(x=>cf[x]).length; return `<div class="esqc" id="${e[0]}"><h3>${esc(e[1])}</h3>${svgEsq(e,cf)}<p>${esc(e[3])}</p><ol>${e[5].map(id=>`<li class="${cf[id]?'feito':''}"><a href="#p=${id}">${esc(nomeDe(id))}</a></li>`).join('')}</ol>${ESQ[e[0]]?`<div class="carimbo">✓ ${esc(e[2])} · ${esc(ESQ[e[0]])}</div>`:`<p class="note">Fotografaste ${n} de ${e[5].length}.</p>`}</div>`; }).join('')}</div>
-    <p class="btns"><button type="button" class="bt" onclick="print()">Imprimir os esquemas e as palavras</button></p></section>`;
+  // esquemas: a página própria é ler/ (17 nov 2026); aqui fica o resumo dos carimbos e estrelas
+  const LQ=DCV.acertos();
+  h+=`<section id="ler"><h3>Ler um monumento</h3><p>Há ${P.e.length} esquemas, de igrejas e castelos a pontes romanas, faróis e estações, com jogos: <a href="../ler/">abre a página «Ler um monumento»</a>. Fotografa cada parte que encontrares (na ficha do monumento, em «A minha visita» ou no 📷 ao lado de cada palavra): com todas, ganhas o carimbo 🏅. Acerta em todas à primeira no «Onde está?» e ganhas a estrela ⭐.</p>
+    <div class="esqg">${P.e.map(e=>{ const n=e[5].filter(x=>cf[x]).length; return `<a class="esqc" id="${e[0]}" href="../ler/#${e[0]}" style="text-decoration:none;color:inherit"><b>${esc(e[1])}</b> ${LQ[e[0]]?'⭐':''}<br>${ESQ[e[0]]?`<span class="carimbo">✓ ${esc(e[2])} · ${esc(ESQ[e[0]])}</span>`:`<span class="note">Fotografaste ${n} de ${e[5].length}.</span>`}</a>`; }).join('')}</div></section>`;
   // santos
   h+=`<section id="santos"><h3>Quem é quem nos altares: as cartas dos santos</h3><p class="note">Os 40 santos e invocações mais frequentes nas igrejas e capelas dos nossos locais. Cada santo reconhece-se pelos seus atributos. Ganhas a carta quando marcas «visto» numa igreja ou capela desse santo, ou quando fotografas a imagem dele em «A minha visita».</p>
     <div class="cartas">${P.s.map(s=>{ const g=SAN[s[0]]; return `<div class="carta${g?'':' nao'}" id="${s[0]}">${g?`<span class="ganha">✓ ${esc(g.t)}</span>`:''}<div class="ics">${s[3].map(i=>ico(i)).join('')}</div><b>${esc(s[1])}</b><small>${esc(s[2])}.</small><p>${esc(s[7])}</p>${s[8]?`<p class="note"><b>Sabias que…</b> ${esc(s[8])}</p>`:''}<small>Padroeiro: ${esc(s[4])} · Festa: ${esc(s[5])}${s[6]?' · Viveu: '+esc(s[6]):''}</small><small>${s[9].length} igrejas e capelas nos nossos locais${g&&g.nome?' · ganha em '+esc(g.nome):''}</small>${s[9].length?`<a href="../#santo=${s[0]}">Onde há perto de mim</a>`:''}${fotosHtml(cf[s[0]]||[])}</div>`; }).join('')}</div></section>`;
