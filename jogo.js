@@ -218,7 +218,7 @@
     painel(); J.hidden = false; document.documentElement.style.overflow = 'hidden'; pinta(); (vista || inicio)(); conta('jogar');
   }
   function fechar(){
-    if(!J) return; J.hidden = true; document.documentElement.style.overflow = ''; try{ speechSynthesis.cancel(); }catch(e){}
+    if(!J) return; J.hidden = true; document.documentElement.style.overflow = ''; try{ calar(); }catch(e){}
     if(/^#(jogar|jogo=)/.test(location.hash)) try{ history.replaceState(null, '', location.pathname); }catch(e){}
     if(typeof map !== 'undefined' && map) setTimeout(() => map.invalidateSize(), 0);
   }
@@ -293,9 +293,7 @@
   // ---------- viagem de ensaio: paragem a paragem ----------
   let E = null;
   function fala(t, depois){
-    try{ calar(); const u = new SpeechSynthesisUtterance(t.replace(/(\d+),(\d+) km/g, '$1 vírgula $2 quilómetros').replace(/\bséc\.\s*/g, 'século ')); u.lang = 'pt-PT'; u.rate = .97;
-      const v = speechSynthesis.getVoices().find(v => v.lang === 'pt-PT') || speechSynthesis.getVoices().find(v => /^pt/.test(v.lang)); if(v) u.voice = v;
-      if(depois) u.onend = depois; speechSynthesis.speak(u); }catch(e){ if(depois) setTimeout(depois, 4000); }
+    try{ calar(); Voz.falar(t, { aoAcabar: depois }); }catch(e){ if(depois) setTimeout(depois, 4000); }
   }
   function ensaio(){
     if(!ida || !ida.R) return;
@@ -304,7 +302,7 @@
     let el = $j('ens'); if(!el){ el = document.createElement('section'); el.id = 'ens'; el.setAttribute('aria-label', 'Viagem de ensaio'); document.body.appendChild(el); }
     el.hidden = false; passo(); conta('ensaio');
   }
-  function sairEnsaio(){ if(E && E.t) clearTimeout(E.t); E = null; try{ speechSynthesis.cancel(); }catch(e){} const el = $j('ens'); if(el) el.hidden = true; }
+  function sairEnsaio(){ if(E && E.t) clearTimeout(E.t); E = null; try{ calar(); }catch(e){} const el = $j('ens'); if(el) el.hidden = true; }
   function pergunta(m, i){ const l = missoes(m, {ano: 3}).filter(x => !x.la && x.o && (x.id !== 'sv' || porqueDe(m))); return l.length ? l[i % l.length] : null; }
   function passo(){
     const el = $j('ens'); if(!E || !el) return;
@@ -334,7 +332,7 @@
     $j('ensx').onclick = sairEnsaio;
     const nx = $j('ensnx'); if(nx) nx.onclick = () => avança(1);
     const pv = $j('enspv'); if(pv) pv.onclick = () => avança(-1);
-    const au = $j('ensau'); if(au) au.onclick = () => { E.auto = !E.auto; if(E.auto){ if(E.i < 0) avança(1); else ouvir(); } else { if(E.t) clearTimeout(E.t); try{ speechSynthesis.cancel(); }catch(e){} passo(); } };
+    const au = $j('ensau'); if(au) au.onclick = () => { E.auto = !E.auto; if(E.auto){ if(E.i < 0) avança(1); else ouvir(); } else { if(E.t) clearTimeout(E.t); try{ calar(); }catch(e){} passo(); } };
     const ov = $j('ensov'); if(ov) ov.onclick = () => ouvir(true);
     const lv = $j('enslv'); if(lv) lv.onclick = () => { sairEnsaio(); const b = $j('idaqr'); if(b){ b.click(); b.scrollIntoView({block: 'center'}); } };
     const re = $j('ensre'); if(re) re.onclick = () => { E.i = -1; E.certas = 0; E.ouvidas.clear(); passo(); };
@@ -344,7 +342,7 @@
       fb.textContent = (ok ? 'Certo! ' : 'Quase. ') + (q.x || ''); });
   }
   function avança(d){
-    if(!E) return; if(E.t) clearTimeout(E.t); try{ speechSynthesis.cancel(); }catch(e){}
+    if(!E) return; if(E.t) clearTimeout(E.t); try{ calar(); }catch(e){}
     const n = E.I.stops.length; E.i = Math.max(-1, Math.min(n, E.i + d));
     if(E.i >= 0 && E.i < n){ const x = E.I.stops[E.i]; showHero(x); if(map) map.setView([x.m.lat, x.m.lon], 13); }
     else if(E.i >= n){ $j('hero').innerHTML = ''; if(map && E.I.B) map.setView([E.I.B.lat, E.I.B.lon], 11); if(E.auto){ E.auto = false; fala('Chegaste a ' + E.I.lb + '. Boa viagem!'); } }
