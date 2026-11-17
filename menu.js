@@ -10,7 +10,7 @@
 
   var GRUPOS = [
     { id: 'descobrir', t: 'Descobrir', d: 'Tudo o que fizemos, à vista, sem precisar de mapa.', itens: [
-      ['Ler um monumento', 'ler/', '43 esquemas interativos e o esquema do dia.'],
+      ['Ler um monumento', 'ler/', '67 esquemas interativos e o esquema do dia.'],
       ['Palavras e santos', 'palavras/', '412 palavras e 60 cartas dos santos com fotos reais.'],
       ['Séries de monumentos', 'series/', 'Vilas medievais, castelos da raia, pontes, moinhos…'],
       ['Lendas', 'lendas/', 'As lendas que se contam em cada terra, com a fonte.'],
@@ -51,7 +51,7 @@
     { id: 'residente', n: 'Residente', h: ['Nem vais reconhecer a tua cidade.', 'O que tens à porta e nunca reparaste: ruas com história, lendas, o que já não existe e o chão que pisas.', 'Escolher a minha terra', 'terras/'],
       para: [['Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já lá não está.'], ['Lendas da tua terra', 'lendas/', 'As histórias que se contam por aí.'], ['Passeio a pé de 2 horas', '#ir=pe', 'Em círculo, pelo centro, sem repetir o que já viste.'], ['A terra por baixo', 'terra/', 'Pedras, grutas e fósseis perto de ti.']] },
     { id: 'visitar', n: 'Vou visitar', h: ['Prepara a visita antes de lá chegar.', 'Escolhe o monumento ou a terra. Aprende a ler o que vais ver, ensaia a visita e leva a lista no telemóvel.', 'Preparar a visita', '#jogar=visitar'],
-      para: [['Ler um monumento', 'ler/', '43 esquemas: igreja, castelo, retábulo, claustro…'], ['A minha visita', 'palavras/#minhas', 'Guarda palavras, santos e esquemas para levar.'], ['Passeio a pé pronto', '#ir=pe', 'Évora, Guimarães, Tomar e muitas mais.'], ['Séries de monumentos', 'series/', 'O kit da vila medieval, os castelos da raia…']] },
+      para: [['Ler um monumento', 'ler/', '67 esquemas: igreja, castelo, quinta, fábrica…'], ['A minha visita', 'palavras/#minhas', 'Guarda palavras, santos e esquemas para levar.'], ['Passeio a pé pronto', '#ir=pe', 'Évora, Guimarães, Tomar e muitas mais.'], ['Séries de monumentos', 'series/', 'O kit da vila medieval, os castelos da raia…']] },
     { id: 'professor', n: 'Professor', h: ['Prepara uma visita de estudo em minutos.', 'Monumento, ano e conceitos: fazemos o jogo, uma ligação e um QR para a turma, e a ficha para imprimir.', 'Preparar a minha visita', '#jogar=professor'],
       para: [['Viagem de ensaio', '#jogar=ensaio', 'Percorre a ida na aula, etapa a etapa.'], ['Ler um monumento', 'ler/', 'Esquemas para projetar e explicar.'], ['Palavras do caminho', 'palavras/', '412 palavras com explicação simples.'], ['Jogos dos esquemas', 'ler/#jogos', 'Para a turma jogar em conjunto.']] },
     { id: 'aluno', n: 'Aluno', h: ['Joga com os monumentos.', 'Descobre onde está cada parte, adivinha o santo e junta selos no passaporte.', 'Começar a jogar', '#jogar=aluno'],
