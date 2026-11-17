@@ -84,6 +84,23 @@
       let n = 0; for(const f of j.fotos || []){ const b = await (await fetch(f.b)).blob(); if(ja.has(f.k + '|' + f.t + '|' + b.size)) continue; const s = await loja('readwrite'); await pedido(s.add({k: f.k, nome: f.nome, p: f.p, t: f.t, b})); n++; }
       return n;
     },
+    // ---- enviar uma fotografia ao De Caminho (17 nov 2026: fotografias das imagens dos santos nas cartas). Sem servidor:
+    // no telemóvel abre o «Partilhar» com a fotografia (escolhe-se o email); no computador descarrega-a e abre o email.
+    // Só sai do aparelho quando a pessoa carrega no botão e envia.
+    async enviar(id, assunto, texto){
+      const f = (await DCV.fotos(x => x.id === id))[0]; if(!f) return '';
+      const nome = 'decaminho-' + String(f.p || 'foto').replace(/[^\w-]/g, '') + '-' + f.t + '.jpg', fich = new File([f.b], nome, {type: 'image/jpeg'});
+      const corpo = texto + '\n\nSítio: ' + (f.nome || '') + ' (' + f.k + ')\nData da fotografia: ' + f.t +
+        '\nO meu nome, para o crédito da fotografia: \n\nAutorizo o De Caminho a publicar esta fotografia, tirada por mim, com a licença CC BY 4.0.';
+      if(navigator.canShare && navigator.canShare({files: [fich]})){
+        try{ await navigator.share({files: [fich], title: assunto, text: 'Para: estamos@decaminho.pt\n' + assunto + '\n' + corpo}); return 'partilha'; }
+        catch(e){ if(e && e.name === 'AbortError') return ''; }
+      }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(f.b); a.download = nome; document.body.appendChild(a); a.click();
+      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+      location.href = 'mailto:estamos@decaminho.pt?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(corpo + '\n\n(Junta a fotografia que foi descarregada agora: ' + nome + ')');
+      return 'email';
+    },
     // para a cópia do passaporte (sem as fotografias, que vão no álbum)
     copia(){ return {palavras: DCV.palavras(), visita: DCV.notas(), santos: DCV.santos(), esquemas: DCV.esquemas()}; },
     repoe(j){ if(!j) return; for(const [k, d] of [['dc_palavras', j.palavras], ['dc_visita', j.visita], ['dc_santos', j.santos], ['dc_esquemas', j.esquemas]]) if(d && typeof d === 'object') LS.pôr(k, Object.assign(d, LS.ler(k, {}))); },

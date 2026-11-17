@@ -601,7 +601,7 @@ label.fot input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=d35c752cb8',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=e6bed889f2',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=e76e6af014'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=7288a020a2',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=2933a1e019',produtos:'produtos.js?v=f7ec278ca3',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=124d1f65e7'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1159,7 +1159,7 @@ function mvCard(m){ if(typeof DCV==='undefined') return ''; const k=rkey(m), s=s
   return `<details class="lenda mv" data-mvi="${M.indexOf(m)}" data-mvk="${esc(k)}"><summary>A minha visita</summary><div class="mvf"></div>
     <div class="mvb"><select data-mvp aria-label="O que fotografaste"><option value="">O que vais fotografar? (opcional)</option>${[...op].map(([v,t])=>`<option value="${v}">${esc(t)}</option>`).join('')}</select>${fotoIn('','📷 Juntar fotografia')}</div>
     <textarea data-mvn rows="2" placeholder="Uma nota tua sobre esta visita">${esc(DCV.nota(k))}</textarea>
-    <p class="note">As fotografias e a nota ficam só neste telemóvel. ${s?`A fotografia da imagem de ${esc(s[1])} dá-te a carta do santo. `:''}Vê tudo em <a href="palavras/#album">O meu álbum</a>.</p></details>`; }
+    <p class="note">As fotografias e a nota ficam só neste telemóvel. ${s?`A fotografia da imagem de ${esc(s[1])} dá-te a carta do santo, e podes enviá-la para aparecer na carta. `:''}Vê tudo em <a href="palavras/#album">O meu álbum</a>.</p></details>`; }
 function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ const o=DCV.onde(id).filter(x=>x[0]&&x[0]!==k&&x[1]); if(o.length) it.push(`<button type="button" class="pal sab" data-pal="${id}">${esc(PID.get(id)[1].toLowerCase())}</button> (${esc(o[o.length-1][1])})`); if(it.length>=3) break; }
   if(it.length) return `<div class="jav">Palavras que já conheces: ${it.join(', ')}.</div>`;
   return (m._pal||[]).length?`<div class="jav">Toca nas palavras sublinhadas para saber o que são: ficam guardadas nas <a href="palavras/">tuas palavras</a>.</div>`:''; }
@@ -1188,7 +1188,7 @@ document.addEventListener('click',e=>{ const b=e.target.closest('.pal[data-pal]'
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ const f=$('palsh'); if(f&&!f.hidden){ f.hidden=true; calar(); } } });
 // encher os blocos com o que está no aparelho (fotografias e marcas ✓), quando se abrem
 async function encherMV(d){ const m=M[+d.dataset.mvi]; if(!m) return; const k=rkey(m), fs=await DCV.fotos(f=>f.k===k), box=d.querySelector('.mvf');
-  if(box){ box.querySelectorAll('img').forEach(i=>URL.revokeObjectURL(i.src)); box.innerHTML=fs.map(f=>`<figure><img src="${DCV.url(f)}" alt=""><figcaption>${esc(f.p&&(PID.get(f.p)||PSA.get(f.p))?(PID.get(f.p)||PSA.get(f.p))[1]:'')} <button type="button" data-fdel="${f.id}" aria-label="Apagar fotografia">✕</button></figcaption></figure>`).join('')||'<p class="note">Ainda não tens fotografias deste sítio.</p>'; } }
+  if(box){ box.querySelectorAll('img').forEach(i=>URL.revokeObjectURL(i.src)); box.innerHTML=fs.map(f=>`<figure><img src="${DCV.url(f)}" alt=""><figcaption>${esc(f.p&&(PID.get(f.p)||PSA.get(f.p))?(PID.get(f.p)||PSA.get(f.p))[1]:'')} <button type="button" data-fdel="${f.id}" aria-label="Apagar fotografia">✕</button>${f.p&&PSA.has(f.p)?` <button type="button" data-fenv="${f.id}">Enviar para a carta</button>`:''}</figcaption></figure>`).join('')||'<p class="note">Ainda não tens fotografias deste sítio.</p>'; } }
 async function encherEsq(d){ const cf=await DCV.comFoto();
   d.querySelectorAll('.esqp').forEach(p=>{ const els=[...p.querySelectorAll('li[data-el]')]; let n=0;
     els.forEach(li=>{ const ok=!!cf[li.dataset.el]; if(ok) n++; li.querySelector('.ok').hidden=!ok; li.classList.toggle('feito',ok); });
@@ -1207,6 +1207,10 @@ document.addEventListener('change',async e=>{ const i=e.target;
   const cf=await DCV.comFoto(); for(const e of PALAVRAS.e) if(e[5].includes(p)&&e[5].every(x=>cf[x])&&DCV.completaEsquema(e[0])) msg='🏅 Carimbo: '+e[2]+'!';
   toast(msg); const f2=$('palsh'); if(f2&&d.closest('#palsh')) f2.hidden=true;
   document.querySelectorAll('#hero details.mv').forEach(x=>{ if(x.open) encherMV(x); }); document.querySelectorAll('#hero details.esq').forEach(x=>{ if(x.open) encherEsq(x); }); });
+// enviar a fotografia da imagem do santo para a carta (visita.js: partilhar ou email; só sai do aparelho se a pessoa enviar)
+document.addEventListener('click',async e=>{ const b=e.target.closest('[data-fenv]'); if(!b) return; const f=(await DCV.fotos(x=>x.id===+b.dataset.fenv))[0], s=f&&PSA.get(f.p);
+  const r=await DCV.enviar(+b.dataset.fenv,'Fotografia da imagem de '+(s?s[1]:'um santo')+' para o De Caminho','Olá! Envio uma fotografia da imagem de '+(s?s[1]:'um santo')+' para a carta do santo no De Caminho.');
+  if(r==='partilha') toast('Escolhe o email e envia para estamos@decaminho.pt. Obrigado!'); else if(r==='email') toast('A fotografia foi descarregada: junta-a ao email que abriu. Obrigado!'); });
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-fdel]'); if(!b) return; if(!confirm('Apagar esta fotografia deste aparelho?')) return; await DCV.apaga(+b.dataset.fdel); const d=b.closest('details.mv'); if(d) encherMV(d); });
 // carta do santo: ganha-se ao marcar «visto» uma igreja ou capela desse santo
 function cartaSanto(m){ const s=santoDe(m); if(s&&DCV.ganhaSanto(s[0],rkey(m),nomeVis(m))) toast('🃏 Ganhaste a carta de '+s[1]+'! Vê as tuas cartas em Palavras do caminho.'); }
@@ -1214,7 +1218,12 @@ function cartaSanto(m){ const s=santoDe(m); if(s&&DCV.ganhaSanto(s[0],rkey(m),no
 function santoDoEndereco(){ const h=location.hash.match(/^#santo=([\w-]+)/); if(!h) return false; if(!prepPal()){ setTimeout(santoDoEndereco,400); return true; }
   const s=PSA.get(h[1]); if(!s) return false; const byK=new Map(M.map(m=>[rkey(m),m])), c=pos||(map?{lat:map.getCenter().lat,lon:map.getCenter().lng}:{lat:39.6,lon:-8.2});
   const l=s[9].map(k=>byK.get(k)).filter(Boolean).map(m=>({m,d:dist(c.lat,c.lon,m.lat,m.lon)})).sort((a,b)=>a.d-b.d).slice(0,15);
-  $('psug').hidden=true; $('pout').innerHTML=`<div class="pas"><h2>${esc(s[1])}</h2><p class="note" style="margin-top:0">${esc(s[2])}. ${s[9].length} igrejas e capelas nos nossos locais; estas são as mais perto ${pos?'de ti':'do centro do mapa'}. Marca «visto» numa delas para ganhar a carta.</p><ol class="nat">${l.map(o=>`<li>${serLink(o.m)} <small>· ${esc(o.m.local||o.m.conc||'')} · ${km(o.d)}</small></li>`).join('')}</ol><div class="btns"><a class="btn" href="palavras/#santos">As cartas dos santos</a><button type="button" id="santx">Fechar</button></div></div>`;
+  $('psug').hidden=true; const sf=(s[10]||[])[0], sfi=sf?`<figure style="margin:0 0 8px"><img src="${/^fotos\//.test(sf[0])?sf[0]:thumb(sf[0],480)}" alt="Imagem de ${esc(s[1])}${sf[1]?', '+esc(sf[1]):''}" style="width:100%;max-height:300px;object-fit:cover;border-radius:12px"><figcaption class="note">Imagem de ${esc(s[1])}${sf[1]?' · '+esc(sf[1]):''}<span id="santcred">${sf[3]?' · foto de um visitante: '+esc(sf[3])+' ('+esc(sf[4]||'CC BY 4.0')+')':''}</span> · <a href="palavras/#${s[0]}">mais fotografias</a></figcaption></figure>`:'';
+  if(sf&&!sf[3]) (async()=>{ try{ let c=IMC.get(sf[0]); if(c===undefined){ const r=await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName&titles='+encodeURIComponent('File:'+sf[0]));
+      const pg=Object.values(((await r.json()).query||{}).pages||{})[0]||{}, md=((pg.imageinfo||[])[0]||{}).extmetadata||{}, tmp=document.createElement('div'); tmp.innerHTML=(md.Artist||{}).value||'';
+      c={a:tmp.textContent.trim().slice(0,80),l:((md.LicenseShortName||{}).value||'').trim()}; IMC.set(sf[0],c); }
+    const el=$('santcred'); if(el) el.innerHTML=' · <a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(sf[0])+'">foto'+(c.a?' de '+esc(c.a):'')+'</a>'+(c.l?' ('+esc(c.l)+')':''); }catch(e){} })();
+  $('pout').innerHTML=`<div class="pas">${sfi}<h2>${esc(s[1])}</h2><p class="note" style="margin-top:0">${esc(s[2])}. ${s[9].length} igrejas e capelas nos nossos locais; estas são as mais perto ${pos?'de ti':'do centro do mapa'}. Marca «visto» numa delas para ganhar a carta.</p><ol class="nat">${l.map(o=>`<li>${serLink(o.m)} <small>· ${esc(o.m.local||o.m.conc||'')} · ${km(o.d)}</small></li>`).join('')}</ol><div class="btns"><a class="btn" href="palavras/#santos">As cartas dos santos</a><button type="button" id="santx">Fechar</button></div></div>`;
   $('santx').onclick=()=>{ $('psug').hidden=false; $('pout').innerHTML=''; }; try{ history.replaceState(null,'',location.pathname); }catch(e){} $('pout').scrollIntoView({block:'start'}); return true; }
 // no passaporte
 function palavrasPas(){ if(typeof DCV==='undefined') return ''; const n=Object.keys(DCV.palavras()).length, s=Object.keys(DCV.santos()).length, e=Object.keys(DCV.esquemas()).length, tot=typeof PALAVRAS!=='undefined'?PALAVRAS.p.length:0;

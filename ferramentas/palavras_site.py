@@ -5,8 +5,8 @@
   palavras partiu do glossário do vol. IX da coleção «Portugal Património»; as explicações são todas escritas de raiz.
 - Os esquemas «Ler uma igreja», «Ler um castelo»…: comum/esquemas.json (as partes) + os desenhos, que estão aqui (DESENHOS),
   com a posição de cada número no desenho, pela mesma ordem dos elementos.
-- As cartas dos santos: família «santo» com o campo «carta» (atributos, ícones, padroeiro, festa). Os ícones dos atributos
-  são desenhados aqui (ICONES). A lista dos locais de cada santo usa a mesma deteção do genericas_site.py.
+- As cartas dos santos: família «santo» com o campo «carta» (atributos, ícones, padroeiro, festa, fotografias reais). Os ícones
+  dos atributos são desenhados aqui (ICONES). As fotografias (carta.fotos, carta.commons) vêm do ferramentas/santos_fotos.py. A lista dos locais de cada santo usa a mesma deteção do genericas_site.py.
 - «Quantos santos há?»: invocações contadas nos nomes das igrejas, capelas e ermidas dos nossos locais.
 
 Correr: python3 ferramentas/palavras_site.py ../asfeiras   e depois python3 ferramentas/versao_locais.py
@@ -90,6 +90,13 @@ ICONES = {
  'tau': '<path d="M8 8h24M20 8v28" stroke-width="4"/>',
  'espinhos': '<circle cx="20" cy="20" r="10"/><circle cx="20" cy="20" r="6"/><path d="M20 8l-2-4M30 16l4-2M28 28l3 3M12 28l-3 3M10 16l-4-2M24 9l2-4M15 31l-1 4M26 31l1 4"/>',
  'menina': '<circle cx="20" cy="11" r="5"/><path d="M13 36l4-18h6l4 18z"/><path d="M15 11c0 4-2 7-4 8M25 11c0 4 2 7 4 8"/>',
+ # cartas novas (17 nov 2026)
+ 'esquadro': '<path d="M8 6v26h26"/><path d="M14 6v20h20"/><path d="M8 6h6M34 26v6"/><path d="M8 12h3M8 18h3M8 24h3M20 32v-3M26 32v-3"/>',
+ 'bolsas': '<path d="M7 22c-4 4-3 12 4 12s8-8 4-12z"/><path d="M8 22h6M9 19l2 3 2-3"/><path d="M16 12c-4 4-3 12 4 12s8-8 4-12z"/><path d="M17 12h6M18 9l2 3 2-3"/><path d="M25 22c-4 4-3 12 4 12s8-8 4-12z"/><path d="M26 22h6M27 19l2 3 2-3"/>',
+ 'ponte': '<path d="M3 18h34"/><path d="M3 22h34"/><path d="M6 34a14 12 0 0 1 28 0"/><path d="M6 22v12M34 22v12"/><path d="M3 34h3M34 34h3"/><path d="M8 18v-4M14 18v-4M20 18v-4M26 18v-4M32 18v-4"/>',
+ 'rosas': '<circle cx="13" cy="15" r="6"/><path d="M13 12a3 3 0 1 1-3 3"/><circle cx="27" cy="13" r="5"/><path d="M27 11a2 2 0 1 1-2 2"/><circle cx="20" cy="24" r="6"/><path d="M20 21a3 3 0 1 1-3 3"/><path d="M6 28c6 8 22 8 28 0"/>',
+ 'gravida': '<circle cx="18" cy="8" r="4"/><path d="M14 36l1-14c0-6 1-9 3-9s4 2 5 5"/><path d="M22 18c7 2 8 11 1 14"/><path d="M23 32l-1 4"/><path d="M18 21c2 1 3 3 4 4"/>',
+ 'ancora': '<circle cx="20" cy="7" r="3"/><path d="M20 10v25M13 15h14"/><path d="M7 24c1 7 6 11 13 11s12-4 13-11"/><path d="M7 24l-3 3M7 24l4 1M33 24l3 3M33 24l-4 1"/>',
 }
 
 # Desenhos dos esquemas (SVG próprio) e posição dos números, pela ordem dos elementos de comum/esquemas.json.
@@ -216,8 +223,12 @@ def main():
             c = n['carta']
             for ic in c['icones']:
                 assert ic in ICONES, ic
+            # 10: fotografias reais da imagem do santo em igrejas portuguesas (Wikimedia Commons; ferramentas/santos_fotos.py):
+            #     [[ficheiro, onde, tipo], …], ou [caminho em fotos/santos/, onde, tipo, autor, licença] se a enviou um visitante; 11: categoria do Commons onde publicar mais fotografias ('' se não houver)
             S.append([n['id'], c['nome'], c['atributos'], c['icones'], c['padroeiro'], c['festa'], c['viveu'], n['texto'], n.get('sabias', ''),
-                      onde.get(n['id'], [])])
+                      onde.get(n['id'], []), [[f['f'], f.get('onde', ''), f.get('tipo', '')] + ([f['autor'], f.get('licenca', 'CC BY 4.0')] if f.get('autor') else [])
+                       for f in c.get('fotos', [])],
+                      c.get('commons', '')])
     Q = {'n': len(inv), 'tot': sum(inv.values()), 'top': inv.most_common(40),
          'um': sorted([[k, terra[k]] for k, v in inv.items() if v == 1])}
     out = {'g': GRUPOS, 'p': P, 'e': E, 's': S, 'i': ICONES, 'q': Q}
