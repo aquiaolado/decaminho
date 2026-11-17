@@ -1333,7 +1333,11 @@ const AUDIO_VOZ={};
 fetch('audio/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_VOZ,j)).catch(()=>{});
 const audioDe=m=>m&&m.qid&&AUDIO_VOZ[m.qid]?'audio/'+m.qid+'.mp3?v='+AUDIO_VOZ[m.qid]:null;
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
-  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; falar(await historia(m,true),b,null,audioDe(m)); conta('ouvir'); });
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; const t=await historia(m,true), au=audioDe(m);
+  // com voz gravada: o ficheiro diz o nome e o «porquê parar»; o resto (lenda, notas, palavras) segue com a voz do aparelho
+  if(au){ const ini=nomeVis(m).replace('…','')+'. '+porqueDe(m), resto=t.startsWith(ini)?t.slice(ini.length).trim():'';
+    falar(ini,b,resto?()=>{ if(!FALA) falar(resto,b); }:null,au); }
+  else falar(t,b); conta('ouvir'); });
 // Séries de monumentos e kit da vila medieval (series.js, 15 nov 2026; ferramentas/series_site.py a partir de comum/series.json).
 // Pelourinhos, Misericórdias, castelos da raia, caminhos de Santiago e de Fátima, miliários, pontes antigas, moinhos…: cada local
 // diz de que séries faz parte e em que vila está; a ida conta as séries que tem pelo caminho («a caderneta da ida»).
