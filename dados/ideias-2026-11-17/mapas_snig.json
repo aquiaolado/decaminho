@@ -1,0 +1,464 @@
+{
+ "cartografia histórica": [
+  {
+   "titulo": "Cartografia topográfica vetorial à escala 1:1000 do Plano de Pormenor de Salvaguarda da Zona Histórica da Ribeira Grande (ilha de São Miguel) - Região Autónoma dos Açores (RAA)",
+   "uuid": "96adea1e9d344dbe921fe3297af9b14c",
+   "links": [],
+   "licenca": [
+    "Acesso público limitado de acordo com o Artigo 13(1)(e) da Diretiva INSPIRE",
+    "Limitações de Uso"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Salvaguarda e Reabilitação da Zona Histórica de Arouca",
+   "uuid": "96cb8626-d709-47ed-ad38-3e254a3cb3fc",
+   "links": [
+    "||https://servicos.dgterritorio.pt/sdisnitWMSPP6_0104_1185_1/wmservice.aspx||text/plain|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor da Zona Histórica da Cidade de Olhão",
+   "uuid": "F467EFE8-9A07-4803-A827-4674EE3E4DC1",
+   "links": [
+    "||https://servicos.dgterritorio.pt/sdisnitWMSPP6_0810_2912_1/wmservice.aspx||text/plain|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Cartografia Topográfica Vetorial  1:2000 para a Câmara Municipal de Caldas da Rainha",
+   "uuid": "7c4adc8a-b904-4162-9c69-2e9e47f33ec7",
+   "links": [],
+   "licenca": [
+    "Condições de acesso e utilização dos dados sob consulta",
+    "Com restrições"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor para a Zona Histórica de Bragança I",
+   "uuid": "9b8818fe-3875-48f2-9654-c7cfa33aa82f",
+   "links": [
+    "||https://servicos.dgterritorio.pt/sdisnitWMSPP6_0402_474_1/wmservice.aspx||text/plain|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Mapa Agrícola e Florestal de Portugal Continental 1951-1980 (MAF1951-80v1.0)",
+   "uuid": "45a0ecb4-186a-4a70-b1af-bd0ceffd4a0e",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/geoserver/maf/wms?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Carta Geológica de Lisboa (1940)",
+   "uuid": "14c57f4a-3014-408f-9474-c6f3efd27c56",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Carta Geológica de Portugal (1894)",
+   "uuid": "c71fbd61-a161-40e1-9f5f-b72391453abe",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Carta Geológica de Portugal (1876)",
+   "uuid": "a65bfbf5-22b2-495c-8e7a-0674edb0a4b5",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Carta Geológica de Portugal (1888)",
+   "uuid": "dd565b4e-e2f9-4950-ac68-a8e8e3c18d49",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Esboço do Terreno Quaternário da Parte Ocidental das Bacias do Tejo e do Sado (1875)",
+   "uuid": "f5395985-9325-4067-9a65-b500ffec4947",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Carta Hipsométrica de Portugal (1906)",
+   "uuid": "a640d325-0636-42e4-9197-8d369d6bd409",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Localização Histórica de Boias Marítimo-Turísticas em Santa Maria (PSOEM-Açores)",
+   "uuid": "4e91d9ec-68af-4a5e-b539-778c809c8007",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "A reprodução e cópia para usos não comerciais é autorizada nos termos de licença Creative Commons – Atribuição 4.0 Internacional (CC BY 4.0). O uso comercial sem consentimento por escrito da Direção Regional de Políticas Marítimas/Governo dos Açores é expressamente proibido. Sempre que o utilizador publique e/ou divulgue, por meio analógico ou digital, informação geográfica propriedade da Direção Regional de Políticas Marítimas (DRPM), ainda que parcialmente adaptada, deverá atribuir os respetivos créditos com inclusão do texto “Informação geográfica cedida pela Direção Regional de Políticas Marítimas/Governo dos Açores” ou “© DRPM/GRA” ou “Fonte: DRPM/GRA”. Termos da licença Creative Commons: [https://creativecommons.org/licenses/by/4.0/]"
+   ]
+  },
+  {
+   "titulo": "Carta Geológica dos Arredores de Lisboa (1935-1950)",
+   "uuid": "a5c6678b-a675-4591-a30e-67883c0a2bff",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Lista Vermelha da Flora Vascular de Portugal Continental",
+   "uuid": "59257c52-42cb-4bfc-996e-96bb7e3dce02",
+   "links": [
+    "||https://si.icnf.pt/wms/lv_flora10k?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Lista Vermelha da Flora Vascular de Portugal Continental WFS",
+   "uuid": "ae8b70c4-cfc5-41d3-b58f-c36dd04ae080",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Lista Vermelha da Flora Vascular de Portugal Continental WMS",
+   "uuid": "6a4e835f-f1b9-4f2c-b4c5-d7ab5c96c859",
+   "links": [
+    "||https://si.icnf.pt/wms/lv_flora10k?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Palma de Baixo",
+   "uuid": "692A5376-9883-4D24-9946-D16B7AD8DA1C",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPP6_1106_2051_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Salvaguarda e Reabilitação do Centro Histórico de Monção",
+   "uuid": "8ce840f7-8c04-48a1-a20d-da6047c498f4",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPP6_1604_1361_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Cartografia Numérica Vectorial à escala 1/1 000 (NdD1) de três zonas (Mosteiros, Sete Cidades e Cidades) no concelho de Ponta Delgada (ilha de São Miguel) - Região Autónoma dos Açores (RAA)",
+   "uuid": "4a7d57ef598a4575a6078ea123010941",
+   "links": [],
+   "licenca": [
+    "Acesso público limitado de acordo com o Artigo 13(1)(g) da Diretiva INSPIRE",
+    "Condições ao acesso e uso desconhecidas"
+   ]
+  },
+  {
+   "titulo": "Carta de Uso e Ocupação do Solo de Portugal Continental para 2021 (COS2021v1.0)",
+   "uuid": "78efa391-a678-4b1c-af78-3ddce5e5bda7",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Salvaguarda de Santo António de Vale de Poldros",
+   "uuid": "ec04dae7-85e7-420d-bc02-9b322a39230b",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPP6_1604_4113_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Linhas de Água - Região Autónoma dos Açores (RAA)",
+   "uuid": "34928d60-4f64-42bd-951c-84ac4fef6c64",
+   "links": [
+    "Visualizador Geográfico IDE.A – Serviço WMS do Sistema Regional de Informação sobre a Água||https://visualizador-idea.ambiente.azores.gov.pt/postgresql/idea/public/sria/cgi-bin/qgis_mapserv.fcgi?request=GetCapabilities&service=WMS&version=1.3.0|OGC:WMS|application/vnd.ogc.wms_xml|1",
+    "Diretiva INSPIRE - Serviço WMS relativo tema \"Hidrografia\"||https://wssig3.azores.gov.pt/geoserver/hy-p/wms?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)"
+   ]
+  },
+  {
+   "titulo": "Regime Florestal e outras áreas (REFLOA)",
+   "uuid": "8ced7113-3ca5-4263-afab-8d9f560ddf6d",
+   "links": [
+    "||https://si.icnf.pt/wms/refloa_rf?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Núcleos Urbanos Consolidados Tradicionalmente Existentes (NUCTE) - Região Autónoma da Madeira",
+   "uuid": "318e272d-a9a0-42c4-a5ab-ebdda2d5016e",
+   "links": [
+    "||https://irig-sig.madeira.gov.pt/ows/pg/qwc_config/TEM_DPM_DRAM?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities|OGC:WMS-1.3.0-http-get-capabilities|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso e uso sem condições",
+    "Acesso público sem restrições",
+    "No conditions apply"
+   ]
+  }
+ ],
+ "Carta Corográfica": [
+  {
+   "titulo": "Carta Corográfica de Portugal na escala 1:100 000",
+   "uuid": "87dbc94e-f4b9-4145-a4b0-7741650d0994",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/wms/scartograficas?service=WMS&REQUEST=GetCapabilities&VERSION=1.3.0|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público limitado de acordo com o Artigo 13(1)(e) da Diretiva INSPIRE",
+    "Serviço de visualização sem restrições. Cobrança de taxas para descarregamento de dados."
+   ]
+  },
+  {
+   "titulo": "Carta Hipsométrica de Portugal (1906)",
+   "uuid": "a640d325-0636-42e4-9197-8d369d6bd409",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "acesso e uso sem condições"
+   ]
+  },
+  {
+   "titulo": "Carta Corográfica de Portugal na escala 1:50 000",
+   "uuid": "35aedf3c899f48cbb5cfae6e1c6792fb",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/wms/scartograficas?service=WMS&REQUEST=GetCapabilities&VERSION=1.3.0|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público limitado de acordo com o Artigo 13(1)(e) da Diretiva INSPIRE",
+    "Serviço de visualização sem restrições. Cobrança de taxas para descarregamento dos dados."
+   ]
+  },
+  {
+   "titulo": "Arquivo de Lâminas e Superfícies Polidas – Laminoteca",
+   "uuid": "1f845b25-a0b4-43d3-9296-74b37b257147",
+   "links": [
+    "|Serviço de visualização WMS da Base de Dados Laminoteca|https://sig.lneg.pt/server/services/Laminoteca/MapServer/WMSServer?request=GetCapabilities&service=WMS|OGC:WMS-1.3.0-http-get-capabilities|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+   ]
+  }
+ ],
+ "Carta Militar antiga": [
+  {
+   "titulo": "Áreas de Jurisdição Portuária - Região Autónoma dos Açores (RAA)",
+   "uuid": "ea7747c6-d207-4618-b774-c069c8eaadc8",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)."
+   ]
+  }
+ ],
+ "cartografia antiga": [
+  {
+   "titulo": "Plano de Pormenor da Zona Mais Antiga de Castelo de Vide",
+   "uuid": "58ca53f8-cad9-41e2-9896-1238427153db",
+   "links": [
+    "||https://servicos.dgterritorio.pt/sdisnitWMSPP6_1205_958_1/wmservice.aspx||text/plain|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Carta de Portugal Continental na escala 1:500 000",
+   "uuid": "06f44e97-bf3a-4f35-bdb5-7e5eaf2bc02f",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/wms/sc500k?service=wms&request=getcapabilities&version=1.3.0|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Serviço de visualização sem restrições. Descarregamento de dados a pedido. Sempre que o utilizador publique e/ou divulgue, por meio analógico ou digital, informação geográfica propriedade da Direção-Geral do Território, ainda que parcialmente adaptada, deverá atribuir créditos com inclusão do texto \"Informação geográfica cedida pela Direção-Geral do Território\""
+   ]
+  },
+  {
+   "titulo": "Áreas de Jurisdição Portuária - Região Autónoma dos Açores (RAA)",
+   "uuid": "ea7747c6-d207-4618-b774-c069c8eaadc8",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)."
+   ]
+  },
+  {
+   "titulo": "Plano de Urbanização de Matosinhos/Sul",
+   "uuid": "d5326167-4d5b-4017-99c4-c9d2d1927679",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPU7_1308_1354_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Mapa Agrícola e Florestal de Portugal Continental 1951-1980 (MAF1951-80v1.0)",
+   "uuid": "45a0ecb4-186a-4a70-b1af-bd0ceffd4a0e",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/geoserver/maf/wms?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Carta de Uso e Ocupação do Solo de Portugal Continental para 2021 (COS2021v1.0)",
+   "uuid": "78efa391-a678-4b1c-af78-3ddce5e5bda7",
+   "links": [],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+   ]
+  },
+  {
+   "titulo": "Carta de Interface de Áreas Edificadas Estrutural 2018",
+   "uuid": "c1eae781-0812-43f0-96a5-ed67df9ca739",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/geoserver/AE/wms?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)  Sempre que o utilizador publique e/ou divulgue, por meio analógico ou digital, informação geográfica propriedade da Direção-Geral do Território, ainda que parcialmente adaptada, deverá atribuir créditos com inclusão do texto \"Informação geográfica cedida pela Direção-Geral do Território\""
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Reabilitação Urbana das Janelas Verdes",
+   "uuid": "29f1e43f-1db4-4dd2-8f82-9bc6f8c905cf",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPP6_1106_3032_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Carta de Uso e Ocupação do Solo (COS) - Série 1 -  (1995v2 - 2018v2)",
+   "uuid": "1eaaacee-4aaa-44c6-9c06-eda52c315524",
+   "links": [
+    "||https://geo2.dgterritorio.gov.pt/geoserver/COS-S1/wms?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+   ]
+  },
+  {
+   "titulo": "Plano de Gestão da Região Hidrográfica dos Açores (PGRH-Açores 2016-2021)- Região Autónoma dos Açores (RAA)",
+   "uuid": "9ce31570-893a-4ba7-81da-d6df0f7f35d2",
+   "links": [
+    "Visualizador Geográfico IDE.A - Serviço WMS do PGRH 2016-2021|Visualizador Geográfico IDE.A - Serviço WMS do PGRH 2016-2021|https://visualizador-idea.ambiente.azores.gov.pt/postgresql/idea/public/pgrh_2016_2021/cgi-bin/qgis_mapserv.fcgi?request=GetCapabilities&service=WMS&version=1.3.0|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+   ]
+  },
+  {
+   "titulo": "Carta de Uso e Ocupação do Solo (COS) - Série 2 -  (2018v3 - 2023v1)",
+   "uuid": "9a9c5548-eb27-48a2-b850-09d3c9069b2d",
+   "links": [
+    "|Serviço de visualização WMS|https://geo2.dgterritorio.gov.pt/geoserver/COS-S2/wms?service=wms&version=1.3.0&request=GetCapabilities|OGC:WMS-1.3.0-http-get-capabilities|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "Acesso público sem restrições",
+    "Licença de utilização - CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)"
+   ]
+  }
+ ],
+ "planta histórica": [
+  {
+   "titulo": "Plano de Pormenor de Salvaguarda e Reabilitação da Zona Histórica de Arouca",
+   "uuid": "96cb8626-d709-47ed-ad38-3e254a3cb3fc",
+   "links": [
+    "||https://servicos.dgterritorio.pt/sdisnitWMSPP6_0104_1185_1/wmservice.aspx||text/plain|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Palma de Baixo",
+   "uuid": "692A5376-9883-4D24-9946-D16B7AD8DA1C",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPP6_1106_2051_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  },
+  {
+   "titulo": "Plano de Pormenor de Salvaguarda e Reabilitação do Centro Histórico de Monção",
+   "uuid": "8ce840f7-8c04-48a1-a20d-da6047c498f4",
+   "links": [
+    "||https://servicos.dgterritorio.pt/SDISNITWMSPP6_1604_1361_1/wmservice.aspx?service=WMS&request=getcapabilities|OGC:WMS|application/vnd.ogc.wms_xml|1"
+   ],
+   "licenca": [
+    "A informação disponibilizada no SNIT destina-se à consulta e visualização, sendo interdita a sua comercialização. A informação obtida através do SNIT, nomeadamente utilizando a funcionalidade de impressão, não se destina a ser utilizada para a instrução de procedimentos administrativos, salvo autorização expressa por parte da entidade pública responsável pelo procedimento. A sua incorporação em documentos publicados implica sempre a indicação dos diplomas legais e regulamentares que lhe estão associados. A presente informação geográfica é disponibilizada em regime de dados abertos, ao abrigo da licença Creative Commons Attribution 4.0 International (CC BY 4.0). Nos termos desta licença, a utilização da informação é permitida, incluindo a sua reprodução, adaptação e reutilização, para os fins entendidos, desde que seja assegurada a devida atribuição da fonte, com referência clara à entidade disponibilizadora dos dados e à licença aplicável. Contacte a DGT para obter mais informações (https://www.dgterritorio.gov.pt).",
+    "Sem restrições"
+   ]
+  }
+ ]
+}
