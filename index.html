@@ -1712,6 +1712,7 @@ $('go').onclick=async()=>{
     if(!epocasTick(c.latitude,c.longitude,c.speed) && !histTick(c.latitude,c.longitude,c.speed)) ruasTick(c.latitude,c.longitude,c.speed);
     if(typeof MAIS!=='undefined') MAIS.janela(c.latitude,c.longitude,c.heading,c.speed);
     rasto(c.latitude,c.longitude);
+    pareiTick(c.latitude,c.longitude,c.speed);
     if(window.MEU){ const re=MEU.ESCONDIDOS.perto(c.latitude,c.longitude); if(re){ toast('🔎 Encontraste um selo escondido: '+re[0]+'! Está no teu diário.'); speak('Encontraste um selo escondido: '+re[0]+'.'); } } // selos escondidos (18 nov 2026, meu.js)
     if(map){ if(first) map.setView([c.latitude,c.longitude],11); else map.panTo([c.latitude,c.longitude]); }
     first=false;
@@ -1901,11 +1902,19 @@ conta('visita');
 // visitas agregadas por sítio (18 nov 2026): quando se chega mesmo a um sítio, soma 1 ao total desse sítio no servidor.
 // Só vai o código do sítio (QID ou S+SIPA), uma vez por dia e por sítio neste aparelho; nada da pessoa nem da posição.
 // Desliga-se na página Privacidade (localStorage dc_nao_contar).
-function contaLugar(m){ try{ if(location.protocol!=='https:'||localStorage.getItem('dc_nao_contar')==='1') return;
+function contaLugar(m,carro){ try{ if(location.protocol!=='https:'||localStorage.getItem('dc_nao_contar')==='1') return;
   const id=m.qid&&/^Q\d+$/.test(m.qid)?m.qid:(m.sipa&&/^\d+$/.test(m.sipa)?'S'+m.sipa:''); if(!id) return;
   const hoje=new Date().toISOString().slice(0,10), V=JSON.parse(localStorage.getItem('dc_cl')||'{}')||{}; if(V[id]===hoje) return;
   for(const k in V) if(V[k]!==hoje) delete V[k]; V[id]=hoje; localStorage.setItem('dc_cl',JSON.stringify(V));
-  const u='contar.php?l='+id; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
+  const u='contar.php?l='+(carro?'C':'')+id; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
+// «Parei aqui» de carro (18 nov 2026): com o GPS da estrada ligado, depois de andar de carro (mais de 25 km/h), parar 3 minutos
+// a menos de 100 m de um sítio conta como visita a esse sítio (contaLugar com C antes do código) e marca-o como visto.
+const PAREI={carro:0,parado:0,sitio:null,feito:new Set()};
+function pareiTick(la,lo,v){ const t=Date.now(); if(v!=null&&v>7){ PAREI.carro=t; PAREI.parado=0; PAREI.sitio=null; return; }
+  if(!PAREI.carro||t-PAREI.carro>20*60000||plan.run) return; if(v!=null&&v>1.2){ PAREI.parado=0; return; }
+  if(!PAREI.parado){ PAREI.parado=t; let best=null,bd=.1; for(const m of M){ if(Math.abs(m.lat-la)>.001||Math.abs(m.lon-lo)>.0013) continue; const d=dist(la,lo,m.lat,m.lon); if(d<bd){bd=d;best=m;} } PAREI.sitio=best; return; }
+  const m=PAREI.sitio; if(!m||t-PAREI.parado<3*60000||PAREI.feito.has(key(m))) return;
+  PAREI.feito.add(key(m)); viu(m); conta('paragem'); contaLugar(m,true); toast('Parei aqui: '+nomeVis(m)+' ficou no teu passaporte.'); }
 function viu(m){ const k=key(m); if(!KNOWN.has(k)){ KNOWN.add(k); HIST[k]=Date.now(); if(typeof DCV!=='undefined') cartaSanto(m); } saveKnown(); verSelos(); }
 // ritmo: só os troços a andar (entre 1,5 e 7 km/h, com fixações a menos de 2 min); a partir de 1,5 km medidos passa a valer
 let ultFix=null;
