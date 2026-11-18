@@ -166,6 +166,28 @@
     var ini = document.getElementById('inib'); if (ini) ini.onclick = function () { location.hash = '#inicio'; };
   } else {
     montar(document.querySelector('body > header nav'));
+    revista();
+  }
+
+  // ---------- estilo «Revista» nas páginas (18 nov 2026) ----------
+  // Uma fotografia grande no topo de cada secção (Wikimedia Commons, licenças livres) e as listas de ligações em cartões.
+  function revista() {
+    var seg = aqui.replace(B.replace(/^https?:\/\/[^/]+/, ''), '').split('/').filter(Boolean);
+    var FAIXA = {"ruas": "Castelo de Guimaraes (9).jpg", "terra": "Jazidas com pegadas de dinossáurios terópodes sitas em Vale de Meios e Algar dos Potes 25.jpg", "natureza": "Soajo - Espigueiros.JPG", "percurso": "Almourol 034.jpg", "missoes": "CastillodeMarvao.jpg", "paragens": "P1080406 Ruinas Conimbriga (Condeixa-a-Nova).jpg", "caminho-da-liberdade": "Largo do Carmo - fontana.jpg", "caminhos": "Alcobaça October 2021-1.jpg", "estradas": "Longroiva 02 by-dpc.jpg", "calendario": "Cromeleque dos Almendres1341.JPG", "raizes": "Igreja Senhor da Cruz Barcelos.jpg", "guia": "Sé Évora.JPG", "series": "CastillodeMarvao.jpg", "lendas": "Almourol 034.jpg", "da-terra": "Obidos April 2009-4b.jpg", "palavras": "1502 legte König Manuel I. den Grundstein für das Hieronymus Kloster in Lissabon. 06.jpg", "terras": "TaviraCastle-CCBY.jpg", "dia": "Evora-RomanTemple.jpg", "passaporte": "Castelo de Guimaraes (9).jpg", "meu": "Coimbra BW 2018-10-06 10-09-56.jpg", "estilos": "Sé Évora.JPG", "sobre": "Casa do Capítulo, Convento de Cristo 81.jpg", "contribuir": "Moinho da Pipa - Barrancos - Portugal (153252008).jpg", "ano": "Sintra - Palacio da Pena (20332995770).jpg", "cuidar": "Pelourinho de Ruivães (1).jpg"};
+    var main = document.querySelector('main'); if (!main) return;
+    if (seg.length === 1 && FAIXA[seg[0]] && !main.querySelector('.pfaixa')) {
+      var f = document.createElement('figure'); f.className = 'pfaixa'; f.setAttribute('aria-hidden', 'true');
+      var im = new Image(); im.alt = ''; im.decoding = 'async';
+      im.src = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(FAIXA[seg[0]]) + '?width=1600';
+      im.onerror = function () { f.remove(); };
+      f.appendChild(im); main.insertBefore(f, main.firstChild);
+    }
+    main.querySelectorAll('ul').forEach(function (u) {
+      var lis = u.children; if (lis.length < 2) return;
+      for (var i = 0; i < lis.length; i++) { var li = lis[i], a = li.querySelectorAll('a');
+        if (li.tagName !== 'LI' || a.length !== 1 || li.firstElementChild !== a[0] || li.textContent.length > 90) return; }
+      u.classList.add('lgrade');
+    });
   }
   window.DCMENU = { grupos: GRUPOS, perfis: PERFIS, perfil: perfil, escolher: escolher };
 })();
