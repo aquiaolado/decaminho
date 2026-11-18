@@ -73,10 +73,11 @@ main{max-width:980px}
 </header>
 <main id="main">
 <div id="vlista">
-  <h2>Percursos pedestres</h2>
-  <p class="lead">Mais de mil percursos marcados, cada um com o traçado no mapa, o que há pelo caminho e um modo para o fazer com o telemóvel, que te diz por onde vais e o que estás a ver, mesmo sem rede.</p>
+  <div class="chips" role="tablist" aria-label="Tipo de percurso"><button class="chip" type="button" data-tipo="tr" aria-pressed="true">🥾 Trilhos marcados</button><button class="chip" type="button" data-tipo="pe" aria-pressed="false">🏛️ Passeios na cidade</button></div>
+  <h2 id="ltit">Percursos pedestres</h2>
+  <p class="lead" id="llead">Mais de mil percursos marcados, cada um com o traçado no mapa, o que há pelo caminho e um modo para o fazer com o telemóvel, que te diz por onde vais e o que estás a ver, mesmo sem rede.</p>
   <div class="filtro"><input id="q" type="search" placeholder="Procura um percurso ou uma terra (ex.: Arouca, levada, PR3)" aria-label="Procurar percurso"><button class="b pri" type="button" id="perto">Perto de mim</button></div>
-  <div class="chips" role="group" aria-label="Filtros">
+  <div class="chips" role="group" aria-label="Filtros" id="filtros">
     <button class="chip" type="button" data-f="circ" aria-pressed="false">De volta ao início</button>
     <button class="chip" type="button" data-f="curto" aria-pressed="false">Até 2 horas</button>
     <button class="chip" type="button" data-f="facil" aria-pressed="false">Fáceis</button>
@@ -114,12 +115,27 @@ const temVoz=!!window.Voz&&'speechSynthesis' in window;
 function falar(t){ if(window.Voz) Voz.falar(t); }
 
 // ---------- lista ----------
-let IDX=null, AQUI=null, MOSTRA=60;
+let IDX=null, IDXP=null, AQUI=null, MOSTRA=60, TIPO='tr', USO={};
+// passeios na cidade (18 nov 2026): passeios prontos montados pelo algoritmo do site (ferramentas/passeios_prontos.js);
+// sobem os que mais gente acaba (contagem anónima, só totais: contar.php?ver=passeios)
+function carregarPasseios(){ if(IDXP) return Promise.resolve(IDXP);
+  fetch('../contar.php?ver=passeios',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{ USO=j.passeios||{}; if(TIPO==='pe') desenharLista(); }).catch(()=>{});
+  return fetch('../passeios/indice.json').then(r=>r.json()).then(j=>IDXP=j.d.map((r,i)=>({id:'pe-'+r[0],n:r[1],la:r[2],lo:r[3],dur:r[4],min:r[5],km:r[6],np:r[7],conc:r[8],dest:r[9],ord:i,_t:norm(r[1]+' '+r[8]+' '+r[9])}))); }
+function usoDe(id){ const u=USO[id]; return u?(u.f||0):0; }
+function linhaPe(p){ const f=usoDe(p.id); return `<li><a href="#${esc(p.id)}"><b>${esc(p.n)} · ${p.dur/60} h</b><small><span class="k">${p.np} paragens</span> · ${kmTxt(p.km)} a pé · cerca de ${durTxt(p.min)} com as visitas</small><small>${esc(p.dest)}</small><small>${[f>=5?'✓ '+f+' pessoas fizeram-no até ao fim':'',p.d!=null?'a '+kmTxt(p.d)+' de ti':''].filter(Boolean).map(esc).join(' · ')}</small></a></li>`; }
+function mudarTipo(t){ TIPO=t; document.querySelectorAll('[data-tipo]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tipo===t));
+  $('ltit').textContent=t==='pe'?'Passeios a pé na cidade':'Percursos pedestres';
+  $('llead').textContent=t==='pe'?'Passeios prontos de 1, 2 e 3 horas pelos centros históricos, com as paragens que valem a pena e o porquê de cada uma. Experimenta em casa ou faz no local com o GPS e a voz. Os que mais gente faz até ao fim sobem na lista.':'Mais de mil percursos marcados, cada um com o traçado no mapa, o que há pelo caminho e um modo para o fazer com o telemóvel, que te diz por onde vais e o que estás a ver, mesmo sem rede.';
+  $('q').placeholder=t==='pe'?'Procura uma cidade ou vila (ex.: Évora, Tomar, Guimarães)':'Procura um percurso ou uma terra (ex.: Arouca, levada, PR3)';
+  document.querySelectorAll('#filtros [data-f]').forEach(b=>b.hidden=t==='pe'&&b.dataset.f!=='curto');
+  MOSTRA=60; (t==='pe'?carregarPasseios():carregarIndice()).then(desenharLista).catch(()=>alertaTexto('Não consegui carregar a lista.')); }
+document.querySelectorAll('[data-tipo]').forEach(b=>b.addEventListener('click',()=>{ history.replaceState(null,'',b.dataset.tipo==='pe'?'#cidade':location.pathname); mudarTipo(b.dataset.tipo); }));
 const F={circ:false,curto:false,facil:false,pat:false};
 function carregarIndice(){ if(IDX) return Promise.resolve(IDX);
   return fetch('../percursos/indice.json').then(r=>r.json()).then(j=>IDX=j.d.map(r=>({id:r[0],n:r[1],la:r[2],lo:r[3],km:r[4],c:!!r[5],min:r[6],dif:r[7],pat:r[8],ref:r[9],conc:r[10]||'',_t:norm(r[1]+' '+r[9]+' '+(r[10]||''))}))); }
 function linha(p){ return `<li><a href="#${esc(p.id)}"><b>${esc(p.n)}</b><small><span class="k">${kmTxt(p.km)}</span> · ${p.c?'de volta ao início':'só de ida'} · cerca de ${durTxt(p.min)} · ${esc(p.dif)}</small><small>${[p.conc,p.pat?p.pat+(p.pat===1?' monumento':' monumentos')+' pelo caminho':'',p.d!=null?'a '+kmTxt(p.d)+' de ti':''].filter(Boolean).map(esc).join(' · ')}</small></a></li>`; }
 function desenharLista(){
+  if(TIPO==='pe') return desenharPasseios();
   if(!IDX) return;
   const q=norm($('q').value.trim());
   let L=IDX.filter(p=>(!q||p._t.includes(q))&&(!F.circ||p.c)&&(!F.curto||p.min<=120)&&(!F.facil||p.dif==='fácil')&&(!F.pat||p.pat>0));
@@ -129,6 +145,15 @@ function desenharLista(){
   $('semres').hidden=L.length>0; $('mais').hidden=L.length<=MOSTRA;
   const g=ls.get('dc_perc_guardados',[]);
   $('guard').innerHTML=g.length?'<div class="card"><b>Guardados neste aparelho, para usar sem rede</b><ul style="margin:6px 0 0">'+g.map(x=>`<li><a href="#${esc(x.id)}">${esc(x.n)}</a></li>`).join('')+'</ul></div>':'';
+}
+function desenharPasseios(){
+  if(!IDXP) return; const q=norm($('q').value.trim());
+  let L=IDXP.filter(p=>(!q||p._t.includes(q))&&(!F.curto||p.dur<=120));
+  if(AQUI){ L.forEach(p=>p.d=dist(AQUI[0],AQUI[1],p.la,p.lo)); L.sort((a,b)=>a.d-b.d||a.dur-b.dur); }
+  else { IDXP.forEach(p=>p.d=null); L.sort((a,b)=>usoDe(b.id)-usoDe(a.id)||a.ord-b.ord); }
+  $('conta').textContent=L.length.toLocaleString('pt-PT')+(L.length===1?' passeio':' passeios')+(AQUI?', do mais perto para o mais longe':' · primeiro os que mais gente acaba, depois os centros com mais património');
+  $('lista').innerHTML=L.slice(0,MOSTRA).map(linhaPe).join('');
+  $('semres').hidden=L.length>0; $('mais').hidden=L.length<=MOSTRA; $('guard').innerHTML='';
 }
 $('q').addEventListener('input',()=>{ MOSTRA=60; desenharLista(); });
 $('mais').addEventListener('click',()=>{ MOSTRA+=60; desenharLista(); });
@@ -184,6 +209,7 @@ function textoItem(o){ // o que se diz de cada coisa pelo caminho
 }
 function resumoFala(p){
   const m=(p.a||[]).filter(o=>o.g==='m').slice(0,4).map(o=>o.n);
+  if(p.pe) return p.n+'. Passeio a pé de '+p.km.toLocaleString('pt-PT')+' quilómetros, com '+(p.a||[]).length+' paragens; com as visitas, cerca de '+durFala(p.dur)+'. Acaba onde começa.'+(m.length?' Vais ver: '+m.join(', ')+'.':'');
   return p.n+'. Percurso '+(p.c?'circular, volta ao início':'só de ida')+', com '+p.km.toLocaleString('pt-PT')+' quilómetros. Leva cerca de '+durFala(p.dur)+' a passo calmo; exigência '+p.dif+'.'+(p.onde?' Começa em '+p.onde+'.':'')+(m.length?' Pelo caminho: '+m.join(', ')+'.':'');
 }
 function abrir(id){
@@ -191,20 +217,47 @@ function abrir(id){
   fetch('../percursos/t/'+encodeURIComponent(id)+'.json').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(p=>{ P=p; preparar(p); ficha(p); })
     .catch(()=>{ v.innerHTML='<p class="vazio">Não consegui abrir este percurso'+(navigator.onLine===false?' sem rede. Guarda-o antes de sair, com «Guardar para usar sem rede».':'.')+'</p><p><a class="btn sec" href="./">Ver todos os percursos</a></p>'; });
 }
+// passeio na cidade: as paragens vêm do ficheiro; o traçado pelas ruas pede-se ao FOSSGIS (a pé, gratuito, um pedido)
+// e fica guardado neste aparelho para funcionar sem rede; sem resposta, linhas retas entre as paragens
+async function tracoPe(f){
+  const pts=[f.ini].concat(f.s.map(x=>[x.la,x.lo])).concat([f.ini]), chave='dc_pe_traco_'+f.id, assin=pts.map(x=>x.join(',')).join(';');
+  const g=ls.get(chave,null); if(g&&g.a===assin) return g;
+  try{ const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),10000);
+    const r=await fetch('https://routing.openstreetmap.de/routed-foot/route/v1/driving/'+pts.map(x=>x[1].toFixed(5)+','+x[0].toFixed(5)).join(';')+'?overview=full&geometries=geojson&steps=false',{signal:ctl.signal});
+    clearTimeout(t); const j=await r.json(); if(j.code!=='Ok') throw 0;
+    const o={a:assin,l:[j.routes[0].geometry.coordinates.map(c=>[+c[1].toFixed(5),+c[0].toFixed(5)])],legs:j.routes[0].legs.map(x=>x.distance/1000)};
+    ls.set(chave,o); return o;
+  }catch(e){ return {l:[pts],legs:pts.slice(1).map((x,i)=>dist(pts[i][0],pts[i][1],x[0],x[1])),reta:true}; }
+}
+async function abrirPasseio(id){
+  $('vlista').hidden=true; const v=$('vficha'); v.hidden=false; v.innerHTML='<p class="vazio">A montar o passeio pelas ruas…</p>'; window.scrollTo(0,0);
+  let f; try{ const r=await fetch('../passeios/p/'+encodeURIComponent(id)+'.json'); if(!r.ok) throw 0; f=await r.json(); }
+  catch(e){ v.innerHTML='<p class="vazio">Não consegui abrir este passeio'+(navigator.onLine===false?' sem rede. Guarda-o antes de sair.':'.')+'</p><p><a class="btn sec" href="./#cidade">Ver todos os passeios</a></p>'; return; }
+  // paragens que quase todos saltam (com pelo menos 10 passeios acabados): saem do passeio e ficam como «também perto»
+  try{ const r=await fetch('../contar.php?ver=passeios',{cache:'no-store'}); if(r.ok){ const j=await r.json(); USO=j.passeios||USO; } }catch(e){}
+  const u=USO['pe-'+f.id]; f.fora=[];
+  if(u&&u.f>=10&&u.s){ const s=f.s.filter((x,i)=>!((u.s[i]||0)/u.f>=.7)); f.fora=f.s.filter(x=>!s.includes(x)); if(s.length>=3) f.s=s; else f.fora=[]; }
+  const t=await tracoPe(f); let acc=0;
+  const a=f.s.map((x,i)=>{ acc+=t.legs[i]||0; return Object.assign({g:'m',k:acc,idx:i},x); });
+  P={id:'pe-'+f.id, n:f.n+' a pé, '+(f.dur/60)+(f.dur===60?' hora':' horas'), km:Math.round(t.legs.reduce((x,y)=>x+y,0)*10)/10, c:true, dur:f.min, dif:'fácil', ini:f.ini,
+     onde:f.freg&&!norm(f.freg).includes(norm(f.conc))?f.freg+', '+f.conc:f.conc, l:t.l, a, pe:true, reta:!!t.reta, fora:f.fora, uso:u,
+     fonte:t.reta?'linhas retas entre as paragens (sem rede para o traçado pelas ruas)':'pelas ruas, FOSSGIS (routing.openstreetmap.de), dados © OpenStreetMap'};
+  preparar(P); ficha(P);
+}
 function ficha(p){
   document.title=p.n+' · Percursos · De Caminho';
   const guardado=ls.get('dc_perc_guardados',[]).some(x=>x.id===p.id);
   const ao=p.a||[], nM=ao.filter(o=>o.g==='m').length;
   const extra=[p.desc?`<p>${esc(p.desc)}</p>`:'', p.de?`<p class="note">De ${esc(p.de[0])} a ${esc(p.de[1])}.</p>`:'',
     p.op?`<p class="note">Responsável: ${esc(p.op)}.</p>`:''].join('');
-  $('vficha').innerHTML=`<p class="note"><a href="./">← Todos os percursos</a></p>
+  $('vficha').innerHTML=`<p class="note"><a href="./${p.pe?'#cidade':''}">← ${p.pe?'Todos os passeios na cidade':'Todos os percursos'}</a></p>
   <h2>${esc(p.n)}</h2>
-  <p class="lead">${p.c?'Percurso circular: acaba onde começa.':'Percurso só de ida: combina como voltas ao início.'}${p.onde?' Começa em '+esc(p.onde)+'.':''}</p>
-  <div class="dados"><div><b>${kmTxt(p.km)}</b>distância</div><div><b>${durTxt(p.dur)}</b>a passo calmo</div><div><b>${esc(p.dif[0].toUpperCase()+p.dif.slice(1))}</b>exigência</div>${p.sub?`<div><b>${p.sub} m</b>a subir</div>`:''}${p.ref?`<div><b>${esc(p.ref)}</b>marcação</div>`:''}<div><b>${nM}</b>${nM===1?'monumento':'monumentos'} pelo caminho</div></div>
+  <p class="lead">${p.pe?'Passeio a pé pelo centro histórico, com as paragens que valem a pena: acaba onde começa.':p.c?'Percurso circular: acaba onde começa.':'Percurso só de ida: combina como voltas ao início.'}${p.onde?' Começa em '+esc(p.onde)+'.':''}</p>
+  <div class="dados"><div><b>${kmTxt(p.km)}</b>${p.pe?'a pé':'distância'}</div><div><b>${durTxt(p.dur)}</b>${p.pe?'com as visitas':'a passo calmo'}</div>${p.pe?(p.uso&&p.uso.f>=5?`<div><b>${p.uso.f}</b>fizeram-no até ao fim</div>`:''):`<div><b>${esc(p.dif[0].toUpperCase()+p.dif.slice(1))}</b>exigência</div>`}${p.sub?`<div><b>${p.sub} m</b>a subir</div>`:''}${p.ref?`<div><b>${esc(p.ref)}</b>marcação</div>`:''}<div><b>${nM}</b>${p.pe?'paragens':nM===1?'monumento pelo caminho':'monumentos pelo caminho'}</div></div>
   <div class="acoes">
     <button class="b pri" type="button" id="fazer">▶ Fazer este percurso</button>
     <button class="b pri" type="button" id="ensaio">🏠 Experimentar em casa</button>
-    <a class="b" id="ir" href="https://www.google.com/maps/dir/?api=1&destination=${p.ini[0]},${p.ini[1]}" target="_blank" rel="noopener">Levar-me ao início</a>
+    ${p.pe?`<a class="b" href="./#cidade">Outros passeios</a>`:''}<a class="b" id="ir" href="https://www.google.com/maps/dir/?api=1&destination=${p.ini[0]},${p.ini[1]}" target="_blank" rel="noopener">Levar-me ao início</a>
     <button class="b" type="button" id="guardar">${guardado?'✓ Guardado sem rede':'Guardar para usar sem rede'}</button>
     ${temVoz?'<button class="b" type="button" id="ouvir">▶ Ouvir</button>':''}
     <button class="b" type="button" id="partilhar">Partilhar</button>
@@ -212,11 +265,13 @@ function ficha(p){
   <div id="vivo"></div>
   <div id="mapa" role="application" aria-label="Mapa com o traçado do percurso"></div>
   ${extra}
-  <h3>Pelo caminho</h3>
-  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do trilho':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:''}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}</div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
+  <h3>${p.pe?'As paragens':'Pelo caminho'}</h3>
+  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do trilho':''}${o.v?' · cerca de '+o.v+' min de visita':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:''}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}</div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
+  ${p.fora&&p.fora.length?`<details class="card"><summary>Também perto (quase toda a gente salta estas paragens)</summary><ul>${p.fora.map(x=>`<li><a href="../#ver=${x.la},${x.lo}">${esc(x.n)}</a></li>`).join('')}</ul></details>`:''}
   <h3>Antes de ir</h3>
-  <p class="note">A duração e a exigência são estimadas pela distância${p.sub?' e pela subida':''} (4 km/h a passo calmo). Segue sempre as marcas no terreno, leva água e diz a alguém por onde vais. ${p.c?'':'Como é só de ida, combina antes como voltas ao início (táxi, boleia ou o mesmo caminho para trás).'}</p>
-  <p class="note">Traçado: ${esc(p.fonte)}${p.osm?` · <a href="https://www.openstreetmap.org/relation/${p.osm}" target="_blank" rel="noopener">ver ou corrigir no OpenStreetMap</a>`:''}${p.site?` · <a href="${esc(p.site)}" target="_blank" rel="noopener">página oficial do percurso</a>`:''}.</p>`;
+  ${p.pe?`<p class="note">Passeio montado pelo De Caminho com o património oficial e o mesmo algoritmo dos passeios à medida (ritmo normal, tempo de visita de cada sítio). Confirma os horários antes de entrar. Quando o fazes até ao fim, conta como «feito» para ordenar os passeios: só sobe um total, nunca a tua posição.</p>`:''}
+  <p class="note"${p.pe?' hidden':''}>A duração e a exigência são estimadas pela distância${p.sub?' e pela subida':''} (4 km/h a passo calmo). Segue sempre as marcas no terreno, leva água e diz a alguém por onde vais. ${p.c?'':'Como é só de ida, combina antes como voltas ao início (táxi, boleia ou o mesmo caminho para trás).'}</p>
+  <p class="note">${p.pe?'Percurso':'Traçado'}: ${esc(p.fonte)}${p.osm?` · <a href="https://www.openstreetmap.org/relation/${p.osm}" target="_blank" rel="noopener">ver ou corrigir no OpenStreetMap</a>`:''}${p.site?` · <a href="${esc(p.site)}" target="_blank" rel="noopener">página oficial do percurso</a>`:''}.</p>`;
   desenharMapa(p);
   $('fazer').addEventListener('click',()=>seguir!=null&&!ENSAIO?parar():(parar(),comecar()));
   $('ensaio').addEventListener('click',()=>ENSAIO?parar():(parar(),comecarEnsaio()));
@@ -257,7 +312,7 @@ function comecar(){
   $('vivo').scrollIntoView({behavior:'smooth',block:'start'});
   if(temVoz&&vozOn) falar('Vamos a isso. '+P.n+'. Eu digo-te o que há pelo caminho e aviso se saíres do traçado.');
   seguir=navigator.geolocation.watchPosition(posicao,e=>{ $('v1').textContent=e.code===1?'Sem autorização para a posição.':'Sem sinal de GPS por agora.'; $('v2').textContent=e.code===1?'Autoriza a localização para este site nas definições do navegador.':'Continua: tento outra vez sozinho.'; },{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
-  conta('percurso');
+  conta('percurso'); contaPasseio('c');
 }
 // ---------- experimentar em casa (18 nov 2026): o percurso feito à secretária, sem GPS ----------
 // Um ponto anda sozinho pelo traçado; pára enquanto a voz conta o que há; pode-se mudar a velocidade, saltar para a
@@ -288,7 +343,7 @@ function comecarEnsaio(){
   $('vivo').scrollIntoView({behavior:'smooth',block:'start'});
   irPara(0);
   if(temVoz&&vozOn){ if(window.Voz) Voz.acordar(); falar('Vamos experimentar, sem sair de casa. '+resumoFala(P)); }
-  ESPERA=Date.now()+1500;
+  ESPERA=Date.now()+1500; contaPasseio('e');
   ERELOGIO=setInterval(()=>{
     if(EPAUSA||chegou) return;
     if(vozOn&&temVoz&&Voz.aFalar()){ ESPERA=Date.now()+900; return; } // espera que a voz acabe, e mais um bocadinho
@@ -348,6 +403,7 @@ function posicao(pos){
     if(ENSAIO){ $('v1').textContent='Fim do ensaio 🎉'; $('v2').textContent=P.total.toLocaleString('pt-PT',{maximumFractionDigits:1})+' km, a pé seriam cerca de '+durTxt(P.dur)+'. Quando lá fores, usa «Fazer este percurso».';
       if(vozOn&&temVoz) falar('Chegámos ao fim. A pé, seriam cerca de '+durFala(P.dur)+'. Quando lá fores, carrega em Fazer este percurso.'); return; }
     if(vozOn&&temVoz) falar('Chegaste ao fim do percurso. Andaste '+P.total.toLocaleString('pt-PT',{maximumFractionDigits:1})+' quilómetros. Bom trabalho.');
+    contaPasseio('f',P.pe?(P.a||[]).map((o,i)=>ditos.has(i)?-1:o.idx).filter(i=>i>=0):null);
     const feitos=ls.get('dc_perc_feitos',{}); feitos[P.id]=new Date().toISOString().slice(0,10); ls.set('dc_perc_feitos',feitos); }
 }
 
@@ -381,10 +437,15 @@ async function guardar(){
 // contagem anónima de utilização (a mesma do resto do site): só o nome da ação, sem posição
 function conta(e){ try{ if(location.protocol!=='https:') return; const u='../contar.php?e='+e; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
 
+// contagem dos percursos e passeios feitos (para os ordenar e «sedimentar»): só o id, se começou, acabou ou foi ensaio,
+// e no fim os números das paragens saltadas. Nunca a posição nem quem é. contar.php?p=<id>&a=c|f|e&s=1,4
+function contaPasseio(a,salt){ try{ if(location.protocol!=='https:'||!P||localStorage.getItem('dc_nao_contar')==='1') return; const u='../contar.php?p='+encodeURIComponent(P.id)+'&a='+a+(salt&&salt.length?'&s='+salt.join(','):'');
+  if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
 function rota(){ const h=decodeURIComponent(location.hash.slice(1));
-  if(seguir!=null) parar();
+  if(seguir!=null||ENSAIO) parar();
   if(/^(osm-r\d+|tdp-gr-\d+)$/.test(h)) abrir(h);
-  else { $('vficha').hidden=true; $('vlista').hidden=false; document.title='Percursos pedestres · De Caminho'; if(map){ map.remove(); map=null; } carregarIndice().then(desenharLista).catch(()=>alertaTexto('Não consegui carregar a lista de percursos.')); } }
+  else if(/^pe-[a-z0-9-]+$/.test(h)) abrirPasseio(h.slice(3));
+  else { $('vficha').hidden=true; $('vlista').hidden=false; document.title=(h==='cidade'?'Passeios a pé na cidade':'Percursos pedestres')+' · De Caminho'; if(map){ map.remove(); map=null; } mudarTipo(h==='cidade'?'pe':'tr'); } }
 window.addEventListener('hashchange',rota); rota();
 if('serviceWorker' in navigator && location.protocol==='https:') window.addEventListener('load',()=>navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(()=>{}));
 })();
