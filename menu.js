@@ -32,6 +32,7 @@
       ['Surpreende-me', '#ir=surp', 'Castelos, igrejas, antas, ou ao acaso.', 1] ] },
     { id: 'jogar', t: 'Jogar', d: 'Em casa, à secretária, sem GPS.', itens: [
       ['Jogos do dia', 'dia/', 'Onde é isto?, de concelho em concelho e o monumento do dia, a pé.'],
+      ['Missões de vila', 'missoes/', 'Cinco a oito paragens a pé, uma história e um enigma em cada uma.'],
       ['Viagem de ensaio', '#jogar=ensaio', 'Ensaia a ida, compara maneiras de ir, ouve cada sítio.', 1],
       ['Prepara a minha visita', '#jogar=professor', 'Para professores: jogo pronto, QR e ficha para imprimir.'],
       ['Sou aluno', '#jogar=aluno', 'O jogo de um monumento antes de lá ir.'],
@@ -41,12 +42,15 @@
       ['Quem é este santo?', 'palavras/#jogo', 'O jogo das cartas dos santos.'],
       ['Navegar a brincar', '#mapa', 'O mapa todo, livre, para explorar.', 1] ] },
     { id: 'meu', t: 'O meu passaporte', d: 'Fica só neste aparelho.', itens: [
+      ['O meu caminho', 'meu/', 'O teu diário, as tuas terras, favoritos, raros e selos escondidos.'],
       ['Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'],
       ['Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina; o que já viste.'],
       ['A minha visita', 'palavras/#minhas', 'Palavras, santos e esquemas guardados para levar.'],
       ['Álbum de fotos', 'palavras/#album', 'As tuas fotos, guardadas no aparelho.'],
       ['O teu ano', 'ano/', 'O resumo do teu ano no De Caminho, para guardar ou partilhar.'] ] },
     { id: 'mais', t: 'Mais', itens: [
+      ['Guia em papel', 'guia/', 'As paragens de uma vila ou concelho, para imprimir.'],
+      ['Dia de cuidar o património', 'cuidar/', 'Fotografar, confirmar, contar e avisar, no teu concelho.'],
       ['Contribuir com dados', 'contribuir/', 'Câmaras, juntas, museus, associações ou particulares.'],
       ['Sobre', 'sobre/', 'O que é o De Caminho e de onde vêm os dados.'],
       ['Contacto', 'contacto/', 'estamos@decaminho.pt'],
