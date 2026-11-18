@@ -50,6 +50,7 @@ button,label.btn{position:relative;font:inherit;border:1px solid var(--line);bac
 button.ouvir{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 button.ouvir[aria-pressed=true]{background:var(--card);color:var(--acc)}
 .lenda.pq{border-left-color:var(--acc)}
+.lenda.conto p{margin:8px 0 0}.lenda.conto .olha{font-weight:600}.lenda.conto .mini2{margin-top:8px}
 .lenda.art summary{cursor:pointer}.lenda.art p{margin:8px 0 0}.lenda.art .fon{font-size:12px;opacity:.75}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 .leaflet-control-attribution a{color:#7a2e1f}
@@ -710,7 +711,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=e53eada331',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1244,6 +1245,10 @@ const WPC=new Map();
 function porqueDe(m){ return (typeof PORQUE!=='undefined'&&m.qid&&PORQUE.q[m.qid])||''; }
 // Artigo do local (artigos.js, 15 nov 2026): 150–250 palavras nossas, fechado em «Ler o artigo»
 function artigoCard(m){ const a=(typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])); if(!a) return ''; return `<details class="lenda art"><summary class="lk">Ler o artigo</summary>${a[0].split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}${a[1]&&a[1].length?`<p class="fon">Fontes: ${esc(a[1].join(' · '))}</p>`:''}</details>`; }
+// História curta do monumento (contos.js, 18 nov 2026): guia ao lado, um episódio, algo para olhar; lendas marcadas
+const contoDe=m=>typeof CONTOS!=='undefined'&&m.qid&&(CONTOS[m.qid+'|'+m.nome]||CONTOS[m.qid]);
+function contoCard(m){ const c=contoDe(m); if(!c) return ''; const ps=c[1].split(/\n\s*\n/);
+  return `<div class="lenda conto"><div class="lk">${c[2]?'Uma lenda':'Uma história'} · ${esc(c[0])}</div>${ps.map((p,i)=>`<p${i===ps.length-1?' class="olha"':''}>${esc(p)}</p>`).join('')}${'speechSynthesis' in window?`<button type="button" class="mini2" data-conto="${M.indexOf(m)}">▶ Ouvir a história</button>`:''}</div>`; }
 function porqueCard(m){ const t=porqueDe(m); return t?`<div class="lenda pq"><div class="lk">Porquê parar</div><div>${esc(t)}</div></div>`:''; }
 // Notas genéricas (genericas.js, 15 nov 2026): «para que servia», estilo e época, santos, nome da terra, paisagem e ofícios,
 // momentos da história, à mesa e glossário, que acendem sozinhas em todos os locais de um tipo. A deteção é igual à de
@@ -1340,7 +1345,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
 // A lista completa só se recolhe no portátil (o portal não se alcança da nuvem); por agora, os que as notícias confirmam.
 const PC360=new Set(['Q174779','Q650037','Q599223','Q272781','Q736692','Q516573']);
 const pc360Card=m=>m.qid&&PC360.has(m.qid)?`<div class="lenda"><div class="lk">Ver por dentro</div><div>Tem visita virtual em 360° no <a target="_blank" rel="noopener" href="https://360.patrimoniocultural.gov.pt">Património Cultural 360</a>, o portal gratuito do Património Cultural: bom para ver antes de ir, ou em casa.</div></div>`:'';
-function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
+function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+contoCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
   return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+geoCtxCard(m)+saberCard(m)+pc360Card(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
@@ -1449,6 +1454,8 @@ function falar(txt,b,depois,audio){ calar();
 const AUDIO_VOZ={};
 fetch('audio/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_VOZ,j)).catch(()=>{});
 const audioDe=m=>m&&m.qid&&AUDIO_VOZ[m.qid]?'audio/'+m.qid+'.mp3?v='+AUDIO_VOZ[m.qid]:null;
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-conto]'); if(!b) return;
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.conto], c=m&&contoDe(m); if(!c) return; falar(c[0]+'. '+c[1].replace(/\n+/g,' '),b); conta('conto'); });
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
   if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; const t=await historia(m,true), au=audioDe(m);
   // com voz gravada: o ficheiro diz o nome e o «porquê parar»; o resto (lenda, notas, palavras) segue com a voz do aparelho
