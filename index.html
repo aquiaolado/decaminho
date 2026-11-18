@@ -118,6 +118,7 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 .welcome p{color:var(--mut);font-size:14px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 .empty{color:var(--mut);padding:20px 0;text-align:center}
+#oqe{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:900;border:0;border-radius:999px;padding:12px 18px;font:inherit;font-weight:700;background:var(--acc);color:var(--on);box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
 #toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:var(--on);padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
 #hero .hor{font-size:13px;margin:4px 0 2px;color:var(--mut)}
 #hero .hor a{color:var(--mut)}
@@ -568,6 +569,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   <a class="jogb" id="lerb" href="ler/" style="text-decoration:none" title="Ler um monumento: 84 esquemas para tocar, ouvir e jogar">Ler</a>
   <button class="pri" id="go">Começar viagem</button>
 </header>
+<button type="button" id="oqe" hidden title="Diz em voz o sítio mais importante à vista">👁 O que é isto?</button>
 <div id="map" role="region" aria-label="Mapa"></div>
 <main>
   <form class="search" id="sf"><input id="q" placeholder="Onde estás ou para onde vais? Ex.: Tomar" aria-label="Procurar localidade ou monumento"><button>Ver</button></form>
@@ -640,7 +642,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=e6b61dd4ad'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1266,8 +1268,12 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
   if(it.length) return `<div class="jav">Palavras que já conheces: ${it.join(', ')}.</div>`;
   return (m._pal||[]).length?`<div class="jav">Toca nas palavras sublinhadas para saber o que são: ficam guardadas nas <a href="palavras/">tuas palavras</a>.</div>`:''; }
 // os textos da ficha com as palavras sublinhadas, a linha «palavras que já conheces», os esquemas e «A minha visita»
+// Património Cultural 360 (portal do Governo, julho de 2026, 67 visitas virtuais a 90 espaços): «vê por dentro antes de ir».
+// A lista completa só se recolhe no portátil (o portal não se alcança da nuvem); por agora, os que as notícias confirmam.
+const PC360=new Set(['Q174779','Q650037','Q599223','Q272781','Q736692','Q516573']);
+const pc360Card=m=>m.qid&&PC360.has(m.qid)?`<div class="lenda"><div class="lk">Ver por dentro</div><div>Tem visita virtual em 360° no <a target="_blank" rel="noopener" href="https://360.patrimoniocultural.gov.pt">Património Cultural 360</a>, o portal gratuito do Património Cultural: bom para ver antes de ir, ou em casa.</div></div>`:'';
 function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
-  return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+geoCtxCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
+  return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+geoCtxCard(m)+saberCard(m)+pc360Card(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
   const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,1); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
@@ -1707,7 +1713,7 @@ let RASTO=null;
 function rasto(lat,lon){ try{ if(!RASTO) RASTO=JSON.parse(localStorage.getItem('dc_rasto')||'{}')||{}; const k=Math.round(lat*100)+','+Math.round(lon*100); if(RASTO[k]) return;
   RASTO[k]=new Date().toISOString().slice(0,10); const ks=Object.keys(RASTO); if(ks.length>20000) delete RASTO[ks[0]]; localStorage.setItem('dc_rasto',JSON.stringify(RASTO)); }catch(e){} }
 $('go').onclick=async()=>{
-  if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null;$('go').textContent='Começar viagem';$('st').className='st';$('st').textContent='GPS desligado';if(lock){lock.release();lock=null;}return;}
+  if(watch!=null){navigator.geolocation.clearWatch(watch);watch=null;$('oqe').hidden=true;$('go').textContent='Começar viagem';$('st').className='st';$('st').textContent='GPS desligado';if(lock){lock.release();lock=null;}return;}
   if(!navigator.geolocation){alert('Este browser não tem GPS disponível.');return;}
   $('st').textContent='A procurar GPS…';
   if(window.Voz) Voz.acordar();
@@ -1726,7 +1732,7 @@ $('go').onclick=async()=>{
     first=false;
   },e=>{$('st').textContent='GPS indisponível';alert('Não foi possível obter a localização: '+e.message+'\nPodes escrever uma localidade para ver o que há por perto.');},
   {enableHighAccuracy:true,maximumAge:5000,timeout:20000});
-  $('go').textContent='Parar';
+  $('go').textContent='Parar'; $('oqe').hidden=false;
 };
 
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -2241,6 +2247,7 @@ function passaporte(){
   $('pout').querySelectorAll('[data-pf]').forEach(b=>b.onclick=()=>{ const o=N[+b.dataset.pf]; $('pnorep').checked=true; $('pfoc').value='all'; $('psug').hidden=false; if($('pshape').value==='ab'){ $('pshape').value='loop'; modeUI(); } $('q').value=o.label; goTo({lat:o.lat,lon:o.lon},o.label); });
   document.querySelector('main').scrollTo({top:0}); }
 $('ppas').onclick=passaporte;
+$('oqe').onclick=oQueE;
 // fotografias dos selos: a da pessoa (reduzida e guardada só no aparelho) ou a oficial do monumento principal (Wikimedia Commons)
 let FOTOS={}; try{ FOTOS=JSON.parse(localStorage.getItem('dc_fotos')||'{}')||{}; }catch(e){}
 function fotoSelo(k){ if(FOTOS[k]) return FOTOS[k]; const i=infoSelo(k); const m=i&&i.ms.filter(m=>m.img).sort((a,b)=>scoreOf(b)-scoreOf(a))[0]; return m?thumb(m.img,800):''; }
@@ -2546,6 +2553,32 @@ async function abrirIda(A,B,la,lb,f,ens){
   if(R.real && typeof Desvio!=='undefined' && me.stops.length)
     Desvio.desvios(A,B,me.stops.map(x=>({lat:x.m.lat,lon:x.m.lon})),{perfil:'carro'}).then(r=>{ if(ida!==me) return; r.lista.forEach((v,i)=>{ if(v) me.stops[i].road=v; }); renderIda(); }).catch(()=>{});
 }
+// «O que é isto?» (18 nov 2026, relatório de posicionamento, 5.2): à maneira do Shazam, um toque e a voz diz o sítio mais
+// importante à vista (até 1,2 km; com o GPS em andamento, conta mais o que está à frente), com o porquê parar.
+function oQueE(){ const p=pos||(map&&{lat:map.getCenter().lat,lon:map.getCenter().lng}); if(!p){ toast('Liga o GPS ou escolhe um ponto no mapa.'); return; }
+  const hd=pos&&typeof heading!=="undefined"&&heading!=null&&watch!=null?heading:null; let best=null,bv=0,bd=0,bb=0;
+  for(const m of M){ if(Math.abs(m.lat-p.lat)>.012||Math.abs(m.lon-p.lon)>.016) continue; const d=dist(p.lat,p.lon,m.lat,m.lon); if(d>1.2) continue;
+    const b=bearing(p.lat,p.lon,m.lat,m.lon); let v=scoreOf(m)/(.25+d); if(hd!=null){ const df=Math.abs(((b-hd+540)%360)-180); v*=df<60?1.6:df>120?.5:1; } if(v>bv){ bv=v; best=m; bd=d; bb=b; } }
+  if(!best){ const x=typeof xPerto==='function'&&XT.length?xPerto(p.lat,p.lon,['miradouro','cascata','jardim','praia','praia_fluvial','arvore_notavel','museu'],1.2):null;
+    if(x){ const t=(x.nome||XNOME[x.t])+', '+XNOME[x.t].toLowerCase()+'.'; toast('👁 '+t); speak(t); } else { toast('Aqui à volta não temos nada registado. Diz-nos se há: estamos@decaminho.pt'); } return; }
+  let lado=''; if(hd!=null){ const df=((bb-hd+540)%360)-180; lado=Math.abs(df)<30?'À tua frente':df>0?'À tua direita':'À tua esquerda'; } else lado='Aqui perto';
+  const dtx=bd<1?Math.round(bd*1000/10)*10+' metros':String(Math.round(bd*10)/10).replace('.',',')+' quilómetros';
+  const t=lado+', a '+dtx+': '+nomeVis(best).replace('…','')+'. '+(porqueDe(best)||classifTxt(best)+'.');
+  toast('👁 '+t); speak(t); if(map) map.setView([best.lat,best.lon],Math.max(map.getZoom(),14)); conta('ouvir'); }
+// Postal da ida (5.4): o traçado de A para B desenhado à mão, com as três primeiras paragens, no postal do postal.js.
+function postalIda(I){ if(typeof POSTAL==='undefined'){ toast('Um momento, o postal ainda está a carregar.'); return; }
+  const W=1080,H=820,c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+  const g=x.createLinearGradient(0,0,W,H); g.addColorStop(0,'#f4e6cc'); g.addColorStop(1,'#e8d3ad'); x.fillStyle=g; x.fillRect(0,0,W,H);
+  const L=(I.R&&I.R.line&&I.R.line.length>1)?I.R.line:[[I.A.lat,I.A.lon],[I.B.lat,I.B.lon]];
+  let a=90,b=180,cc=-90,d=-180; for(const [la,lo] of L){ a=Math.min(a,la); cc=Math.max(cc,la); b=Math.min(b,lo); d=Math.max(d,lo); }
+  const k=Math.cos((a+cc)*Math.PI/360), sw=(d-b)*k||.01, sh=(cc-a)||.01, esc1=Math.min((W-200)/sw,(H-200)/sh), ox=(W-sw*esc1)/2, oy=(H-sh*esc1)/2;
+  const P=(la,lo)=>[ox+(lo-b)*k*esc1, H-oy-(la-a)*esc1];
+  x.strokeStyle='#7a2e1f'; x.lineWidth=9; x.lineCap='round'; x.lineJoin='round'; x.setLineDash([22,16]); x.beginPath(); L.forEach(([la,lo],i)=>{ const [px,py]=P(la,lo); i?x.lineTo(px,py):x.moveTo(px,py); }); x.stroke(); x.setLineDash([]);
+  const pt=(la,lo,r,cor,txt)=>{ const [px,py]=P(la,lo); x.fillStyle=cor; x.beginPath(); x.arc(px,py,r,0,7); x.fill(); x.strokeStyle='#fff8ea'; x.lineWidth=5; x.stroke();
+    if(txt){ x.font='600 30px Inter,sans-serif'; const w=x.measureText(txt).width; const tx=Math.min(Math.max(px+r+10,20),W-w-20); x.fillStyle='rgba(255,248,234,.85)'; x.fillRect(tx-6,py-26,w+12,38); x.fillStyle='#23201b'; x.fillText(txt,tx,py+2); } };
+  const tres=I.stops.slice(0,3); tres.forEach((s1,i)=>pt(s1.m.lat,s1.m.lon,14,'#d9913a',(i+1)+'. '+short(nomeVis(s1.m)).slice(0,26)));
+  pt(I.A.lat,I.A.lon,20,'#2a6df4',I.la.slice(0,22)); pt(I.B.lat,I.B.lon,20,'#7a2e1f',I.lb.slice(0,22));
+  POSTAL.abrir({imgEl:c,titulo:I.la+' → '+I.lb,frase:'Pelo caminho: '+tres.map(s1=>nomeVis(s1.m).replace('…','')).join(', ')+(I.stops.length>3?' e mais '+(I.stops.length-3)+'.':'.'),lugar:km(I.R.km)+(I.R.real?' pela estrada':''),terra:I.lb.slice(0,14),link:idaUrl()}); }
 function renderIda(){
   const I=ida, R=I.R, st=I.stops;
   const res=R.real?`${km(R.km)} pela estrada${R.min?', cerca de '+hmin(R.min)+' sem paragens':''}.`:`Cerca de ${km(R.km)} em linha reta (não conseguimos calcular o caminho pela estrada; os desvios são aproximados).`;
@@ -2553,7 +2586,7 @@ function renderIda(){
   $('list').innerHTML=`<div class="ida"><div class="kick">A tua ida</div><h2>${esc(I.la)} → ${esc(I.lb)}</h2>
     <p class="meta">${res} ${st.length?`Escolhemos ${st.length} paragens que valem a pena, repartidas pelo caminho. Toca numa para saberes mais.`:'Não encontrámos património classificado perto deste caminho. Experimenta dar mais tempo para paragens.'}</p>
     <div class="idaf" role="radiogroup" aria-label="Tempo para paragens">${[[1,'Pouco tempo'],[2,'Umas horas'],[3,'O dia todo']].map(([v,t])=>`<button type="button" role="radio" aria-checked="${v==I.f}" class="${v==I.f?'on':''}" data-f="${v}">${t}</button>`).join('')}</div>
-    <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button><button type="button" id="idax">Fechar</button></div>
+    <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button>${st.length?'<button type="button" id="idapostal">✉️ Postal da ida</button>':''}<button type="button" id="idax">Fechar</button></div>
     <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div></div>
     ${typeof JOGO!=='undefined'?JOGO.altsHtml(I):''}
     ${pausasHtml(I)}${typeof SAIR!=='undefined'&&typeof SAIDAS!=='undefined'?SAIR.idaHtml(I):''}${typeof CARREGAR!=='undefined'?CARREGAR.idaHtml(I):''}<h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
@@ -2567,6 +2600,7 @@ function renderIda(){
   $('idax').onclick=()=>{ sairIda(); if(pos) update(); };
   $('idaqr').onclick=()=>{ const b=$('idaqrb'); b.hidden=!b.hidden; if(!b.hidden) qrEm($('idaqrc'),idaUrl()); };
   $('idaurl').onfocus=e=>e.target.select();
+  if($('idapostal')) $('idapostal').onclick=()=>postalIda(I);
   $('idaens').onclick=()=>{ if(typeof JOGO!=='undefined') JOGO.ensaio(); else toast('Um momento, a viagem de ensaio ainda está a carregar.'); };
   if(typeof JOGO!=='undefined') JOGO.ligarIda(I);
 }

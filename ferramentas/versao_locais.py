@@ -15,7 +15,7 @@ for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas',
     if not (raiz / (js + '.js')).exists():
         continue
     v = hashlib.sha1((raiz / (js + '.js')).read_bytes()).hexdigest()[:10]
-    for nome in ('index.html', 'sw.js', 'passaporte/index.html', 'palavras/index.html', 'ler/index.html', 'fotografar/index.html', 'dia/index.html', 'descobrir/index.html', 'descobrir/descobrir.js', 'carregar.js', 'raizes/index.html', 'estilos/index.html', 'ano/index.html', 'meu/index.html', 'missoes/index.html', 'guia/index.html', 'cuidar/index.html'):
+    for nome in ('index.html', 'sw.js', 'passaporte/index.html', 'palavras/index.html', 'ler/index.html', 'fotografar/index.html', 'dia/index.html', 'descobrir/index.html', 'descobrir/descobrir.js', 'carregar.js', 'raizes/index.html', 'estilos/index.html', 'ano/index.html', 'meu/index.html', 'missoes/index.html', 'guia/index.html', 'cuidar/index.html', 'calendario/index.html', 'visitas/index.html'):
         f = raiz / nome
         if not f.exists():
             continue

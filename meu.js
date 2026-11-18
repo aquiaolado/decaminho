@@ -143,5 +143,25 @@ function esquema(r){ if(typeof PALAVRAS==='undefined') return null; if(!PIDM) PI
   const e=PALAVRAS.e.find(e=>new RegExp(e[4]).test(t)); if(!e) return null;
   return {id:e[0],nome:e[1],partes:e[5].map(id=>(PIDM.get(id)||[])[1]).filter(Boolean)}; }
 
-window.MEU={esquema,RARIDADE,ESCONDIDOS,TITULO,FAVORITO,CONVERSA,FIM,MISSAO,linha,chave,ler,grava,dist,esc};
+// ---------- série semanal gentil (5.5): 3 sítios novos por semana; uma semana falhada em cada quatro não parte a série ----------
+const segunda=t=>{ const d=new Date(t); d.setHours(0,0,0,0); d.setDate(d.getDate()-((d.getDay()+6)%7)); return d.getTime(); };
+function serie(){ const H=ler('dc_hist',{}), por={}; for(const t of Object.values(H)){ if(!t) continue; const w=segunda(t); por[w]=(por[w]||0)+1; }
+  const S=7*864e5, agora=segunda(Date.now()), esta=por[agora]||0; let n=0, folgas=[], w=agora-S;
+  if(esta>=3) n=1;
+  for(let i=0;i<520;i++,w-=S){ if((por[w]||0)>=3){ n++; continue; } folgas=folgas.filter(f=>f-w<4*S); if(n>0&&!folgas.length){ folgas.push(w); continue; } break; }
+  return {esta,meta:3,semanas:n,recorde:Math.max(n,ler('dc_serie_rec',0))}; }
+const SERIE={estado(){ const s=serie(); if(s.semanas>ler('dc_serie_rec',0)) grava('dc_serie_rec',s.semanas); return s; }};
+
+// ---------- anéis do concelho (5.6): o principal, um escondido (raro), e um da terra (conversa ou produto) ----------
+function aneis(conc){ const K=new Set(ler('dc_known',[])), rs=R().filter(r=>r[4]===conc); if(!rs.length) return null;
+  const top=rs.slice().sort((a,b)=>valor(b)-valor(a)).slice(0,3);
+  const principal=top.some(r=>K.has(chave(r)));
+  const ach=ler('dc_escondidos',{});
+  const escondido=rs.some(r=>K.has(chave(r))&&(raridade(r)>=2||ach[chave(r)]));
+  const terra=Object.keys((ler('dc_conversas',{})[conc])||{}).length>0;
+  return {principal,escondido,terra,top:top[0],n:[principal,escondido,terra].filter(Boolean).length}; }
+const ANEIS={de:aneis,svg(a){ const c=(on,r,cor)=>`<circle cx="18" cy="18" r="${r}" fill="none" stroke="${cor}" stroke-opacity="${on?1:.22}" stroke-width="4"/>`;
+  return `<svg width="36" height="36" viewBox="0 0 36 36" aria-label="${a.n} de 3 anéis" role="img">${c(a.principal,15,'#b4532a')}${c(a.escondido,10,'#7b4fa0')}${c(a.terra,5,'#3f8a4f')}</svg>`; }};
+
+window.MEU={SERIE,ANEIS,esquema,RARIDADE,ESCONDIDOS,TITULO,FAVORITO,CONVERSA,FIM,MISSAO,linha,chave,ler,grava,dist,esc};
 })();
