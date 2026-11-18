@@ -1884,6 +1884,14 @@ function saveHist(){ try{ localStorage.setItem('dc_hist',JSON.stringify(HIST)); 
 // contador próprio sem cookies (contar.php): só totais por dia; não envia posição, nem identificador
 function conta(e){ try{ if(location.protocol!=='https:') return; const u='contar.php?e='+e; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
 conta('visita');
+// visitas agregadas por sítio (18 nov 2026): quando se chega mesmo a um sítio, soma 1 ao total desse sítio no servidor.
+// Só vai o código do sítio (QID ou S+SIPA), uma vez por dia e por sítio neste aparelho; nada da pessoa nem da posição.
+// Desliga-se na página Privacidade (localStorage dc_nao_contar).
+function contaLugar(m){ try{ if(location.protocol!=='https:'||localStorage.getItem('dc_nao_contar')==='1') return;
+  const id=m.qid&&/^Q\d+$/.test(m.qid)?m.qid:(m.sipa&&/^\d+$/.test(m.sipa)?'S'+m.sipa:''); if(!id) return;
+  const hoje=new Date().toISOString().slice(0,10), V=JSON.parse(localStorage.getItem('dc_cl')||'{}')||{}; if(V[id]===hoje) return;
+  for(const k in V) if(V[k]!==hoje) delete V[k]; V[id]=hoje; localStorage.setItem('dc_cl',JSON.stringify(V));
+  const u='contar.php?l='+id; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
 function viu(m){ const k=key(m); if(!KNOWN.has(k)){ KNOWN.add(k); HIST[k]=Date.now(); if(typeof DCV!=='undefined') cartaSanto(m); } saveKnown(); verSelos(); }
 // ritmo: só os troços a andar (entre 1,5 e 7 km/h, com fixações a menos de 2 min); a partir de 1,5 km medidos passa a valer
 let ultFix=null;
@@ -2043,7 +2051,7 @@ async function planTick(){
   const next=plan.stops.find(s=>!s.done);
   if(!next){ el.innerHTML='<b>Percurso concluído!</b> Viste '+plan.stops.length+' locais. Obrigado por aproveitares o caminho.'; if(!plan.endSaid){plan.endSaid=1;saveHist();opRitmo();speak('Percurso concluído. Até à próxima!');} return; }
   const d=dist(pos.lat,pos.lon,next.lat,next.lon);
-  if(d<0.04){ next.done=true; viu(next.m); conta('paragem'); const i=plan.stops.indexOf(next);
+  if(d<0.04){ next.done=true; viu(next.m); conta('paragem'); contaLugar(next.m); const i=plan.stops.indexOf(next);
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
     let msg='Chegaste a '+nomeVis(next.m).replace('…','')+'.';
     { const h=await historia(next.m,false); if(h) msg+=' '+h; const l=lendasDe(next.m).proprias[0]; if(l) msg+=' '+contaSe(l.r); }
@@ -2277,7 +2285,7 @@ function renderDeriva(){
   if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
 }
 async function arriveDeriva(){
-  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); conta('paragem'); D.count++; D.target=null;
+  const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); conta('paragem'); contaLugar(t.m); D.count++; D.target=null;
   if(watch==null) setPos(t.m.lat,t.m.lon,null);
   let msg='Chegaste a '+nomeVis(t.m).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
   speak(msg); renderDeriva(); drawDeriva();
