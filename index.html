@@ -640,7 +640,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=d67b0af207'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1712,6 +1712,7 @@ $('go').onclick=async()=>{
     if(!epocasTick(c.latitude,c.longitude,c.speed) && !histTick(c.latitude,c.longitude,c.speed)) ruasTick(c.latitude,c.longitude,c.speed);
     if(typeof MAIS!=='undefined') MAIS.janela(c.latitude,c.longitude,c.heading,c.speed);
     rasto(c.latitude,c.longitude);
+    if(window.MEU){ const re=MEU.ESCONDIDOS.perto(c.latitude,c.longitude); if(re){ toast('🔎 Encontraste um selo escondido: '+re[0]+'! Está no teu diário.'); speak('Encontraste um selo escondido: '+re[0]+'.'); } } // selos escondidos (18 nov 2026, meu.js)
     if(map){ if(first) map.setView([c.latitude,c.longitude],11); else map.panTo([c.latitude,c.longitude]); }
     first=false;
   },e=>{$('st').textContent='GPS indisponível';alert('Não foi possível obter a localização: '+e.message+'\nPodes escrever uma localidade para ver o que há por perto.');},
@@ -2036,7 +2037,7 @@ function renderPlan(){
   const b=$('prun_b'); if(b) b.onclick=startRun;
   if($('pshare')) $('pshare').onclick=partilharPasseio;
   if($('preplan')) $('preplan').onclick=replan;
-  if($('pstop')) $('pstop').onclick=()=>{plan.run=false; saveHist(); opRitmo(); renderPlan();};
+  if($('pstop')) $('pstop').onclick=()=>{plan.run=false; saveHist(); opRitmo(); renderPlan(); if(window.MEU) MEU.FIM.acabar();}; // ecrã de fim do passeio (meu.js)
   $('pgm').onclick=()=>{ const rest=plan.stops.filter(s=>!s.done); const o=pos||plan.start; const dest=plan.loop?plan.start:(plan.end||rest[rest.length-1]); const wp=(plan.loop||plan.end?rest:rest.slice(0,-1)).slice(0,9).map(s=>s.lat+','+s.lon).join('|');
     window.open(`https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=${o.lat},${o.lon}&destination=${dest.lat},${dest.lon}&waypoints=${encodeURIComponent(wp)}`,'_blank'); };
   if(plan.run) planTick();
@@ -2053,7 +2054,7 @@ function drawPlan(fit){
 }
 function speak(msg){ if($('voz').checked && window.Voz && Voz.disponivel) Voz.falar(msg); }
 function startRun(){
-  plan.run=true; const shift=nowMin()-plan.startMin;
+  plan.run=true; if(window.MEU) MEU.FIM.comecar('passeio'); const shift=nowMin()-plan.startMin;
   if(Math.abs(shift)>15){ plan.startMin=nowMin(); plan.endMin+=shift; schedule(); }
   if(watch==null) $('go').click();
   renderPlan(); speak('Vamos a isso. Primeira paragem: '+nomeVis(plan.stops[0].m).replace('…','')+'.');
@@ -2145,6 +2146,7 @@ function sugPasseios(){
 }
 // ---------- passaporte De Caminho: o que já viste, cidade a cidade; pleno (todos os locais classificados de um núcleo) = selo ----------
 // fica só neste aparelho (localStorage), como a coleção
+const MEU_CHAVES=['dc_passeios','dc_favoritos','dc_escondidos','dc_conversas','dc_missoes','dc_cuidar']; // «O meu caminho» (meu.js), também na cópia do passaporte
 let SELOS={}; try{ SELOS=JSON.parse(localStorage.getItem('dc_selos')||'{}')||{}; }catch(e){}
 const vistosNuc=o=>{ let v=0; for(const m of o.ms) if(KNOWN.has(key(m))) v++; return v; };
 // ---------- níveis do passaporte (seguem a lei do património e o mapa administrativo) ----------
@@ -2214,9 +2216,9 @@ function passaporte(){
   $('pasx').onclick=()=>{ $('psug').hidden=false; if(plan.stops.length) renderPlan(); else { $('pout').innerHTML=''; sugPasseios(); } };
   $('pout').querySelectorAll('[data-foto]').forEach(inp=>inp.onchange=async()=>{ const f=inp.files&&inp.files[0]; if(!f) return; try{ FOTOS[ganhos[+inp.dataset.foto].k]=await reduzir(f); localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){ toast('Não consegui guardar a fotografia (pouco espaço no aparelho?).'); } passaporte(); });
   $('pasdel').onclick=()=>{ if(!confirm('Apagar deste aparelho tudo o que viste, os selos, as fotografias, as palavras e o teu ritmo? (As fotografias do álbum guardam-se à parte, na página Palavras do caminho.)')) return; KNOWN.clear(); HIST={}; RITMO={km:0,h:0}; SELOS={}; FOTOS={}; GOSTO=null; ['dc_known','dc_hist','dc_ritmo','dc_selos','dc_fotos'].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); if(typeof DCV!=='undefined') DCV.esquece(); opRitmo(); resumoPas(); passaporte(); };
-  $('pasexp').onclick=()=>{ const b=new Blob([JSON.stringify({decaminho:'passaporte',v:2,vistos:[...KNOWN],hist:HIST,ritmo:RITMO,selos:SELOS,fotos:FOTOS,colecoes:(()=>{try{return JSON.parse(localStorage.getItem('dc_colecoes')||'{}');}catch(e){return {};}})(),caminhos:(()=>{try{return JSON.parse(localStorage.getItem('dc_caminhos')||'{}');}catch(e){return {};}})(),palavras:typeof DCV!=='undefined'?DCV.copia():null})],{type:'application/json'}); const l=document.createElement('a'); l.href=URL.createObjectURL(b); l.download='passaporte-decaminho-'+new Date().toISOString().slice(0,10)+'.json'; document.body.appendChild(l); l.click(); setTimeout(()=>{URL.revokeObjectURL(l.href);l.remove();},1000); };
+  $('pasexp').onclick=()=>{ const b=new Blob([JSON.stringify({decaminho:'passaporte',v:2,vistos:[...KNOWN],hist:HIST,ritmo:RITMO,selos:SELOS,fotos:FOTOS,colecoes:(()=>{try{return JSON.parse(localStorage.getItem('dc_colecoes')||'{}');}catch(e){return {};}})(),caminhos:(()=>{try{return JSON.parse(localStorage.getItem('dc_caminhos')||'{}');}catch(e){return {};}})(),palavras:typeof DCV!=='undefined'?DCV.copia():null,meu:(()=>{ const o={}; for(const k of MEU_CHAVES){ try{ const v=localStorage.getItem(k); if(v) o[k]=JSON.parse(v); }catch(e){} } return o; })()})],{type:'application/json'}); const l=document.createElement('a'); l.href=URL.createObjectURL(b); l.download='passaporte-decaminho-'+new Date().toISOString().slice(0,10)+'.json'; document.body.appendChild(l); l.click(); setTimeout(()=>{URL.revokeObjectURL(l.href);l.remove();},1000); };
   $('pasimp').onchange=async()=>{ const f=$('pasimp').files[0]; if(!f) return; try{ const j=JSON.parse(await f.text()); if(j.decaminho!=='passaporte') throw 0;
-      (j.vistos||[]).forEach(k=>KNOWN.add(String(k))); Object.assign(HIST,j.hist||{}); if(j.ritmo&&j.ritmo.km>RITMO.km) RITMO=j.ritmo; Object.assign(SELOS,j.selos||{}); Object.assign(FOTOS,j.fotos||{}); for(const [ck,cv] of [['dc_colecoes',j.colecoes],['dc_caminhos',j.caminhos]]) if(cv&&typeof cv==='object'){ try{ const o=JSON.parse(localStorage.getItem(ck)||'{}')||{}; for(const [x,y] of Object.entries(cv)) o[x]=Object.assign({},o[x]||{},y); localStorage.setItem(ck,JSON.stringify(o)); }catch(e){} } if(typeof DCV!=='undefined') DCV.repoe(j.palavras); saveKnown(); opRitmo(); localStorage.setItem('dc_selos',JSON.stringify(SELOS)); try{ localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){} verSelos(); toast('Cópia reposta: '+KNOWN.size+' locais vistos.'); passaporte(); }catch(e){ toast('Este ficheiro não é uma cópia do passaporte De Caminho.'); } };
+      (j.vistos||[]).forEach(k=>KNOWN.add(String(k))); Object.assign(HIST,j.hist||{}); if(j.ritmo&&j.ritmo.km>RITMO.km) RITMO=j.ritmo; Object.assign(SELOS,j.selos||{}); Object.assign(FOTOS,j.fotos||{}); for(const [ck,cv] of [['dc_colecoes',j.colecoes],['dc_caminhos',j.caminhos]]) if(cv&&typeof cv==='object'){ try{ const o=JSON.parse(localStorage.getItem(ck)||'{}')||{}; for(const [x,y] of Object.entries(cv)) o[x]=Object.assign({},o[x]||{},y); localStorage.setItem(ck,JSON.stringify(o)); }catch(e){} } if(typeof DCV!=='undefined') DCV.repoe(j.palavras); if(j.meu&&typeof j.meu==='object') for(const k of MEU_CHAVES){ const v=j.meu[k]; if(v==null) continue; try{ const o=JSON.parse(localStorage.getItem(k)||'null'); localStorage.setItem(k,JSON.stringify(Array.isArray(v)?(Array.isArray(o)?o.concat(v.filter(x=>!o.some(y=>y.t0===x.t0))):v):Object.assign({},v,o||{}))); }catch(e){} } saveKnown(); opRitmo(); localStorage.setItem('dc_selos',JSON.stringify(SELOS)); try{ localStorage.setItem('dc_fotos',JSON.stringify(FOTOS)); }catch(e){} verSelos(); toast('Cópia reposta: '+KNOWN.size+' locais vistos.'); passaporte(); }catch(e){ toast('Este ficheiro não é uma cópia do passaporte De Caminho.'); } };
   $('pout').querySelectorAll('[data-sh]').forEach(b=>b.onclick=()=>{ const x=ganhos[+b.dataset.sh]; partilharSelo(x.k,x.d); });
   $('pout').querySelectorAll('[data-pf]').forEach(b=>b.onclick=()=>{ const o=N[+b.dataset.pf]; $('pnorep').checked=true; $('pfoc').value='all'; $('psug').hidden=false; if($('pshape').value==='ab'){ $('pshape').value='loop'; modeUI(); } $('q').value=o.label; goTo({lat:o.lat,lon:o.lon},o.label); });
   document.querySelector('main').scrollTo({top:0}); }
@@ -2262,7 +2264,7 @@ function collection(c){
 async function story(m){ return historia(m,false); }
 function startDeriva(){
   const [h,mi]=$('pt').value.split(':').map(Number);
-  plan.stops=[]; plan.pause=null; plan.run=true;
+  plan.stops=[]; plan.pause=null; plan.run=true; if(window.MEU) MEU.FIM.comecar('deriva');
   plan.deriva={target:null,seen:new Set(),start:{...plan.start},startMin:nowMin(),endMin:nowMin()+(+$('pd').value),saidBack:false,count:0};
   if(watch==null) $('go').click();
   speak('Deriva começada. Escolhe uma direção.'); renderDeriva(); drawDeriva();
@@ -2295,7 +2297,7 @@ function renderDeriva(){
   $('pout').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{ D.target=D.opts[+b.dataset.o]; speak('Segue para '+D.target.dir+'. '+nomeVis(D.target.m).replace('…','')+', a '+km(D.target.d)+'.'); renderDeriva(); drawDeriva(); });
   if($('dcheg')) $('dcheg').onclick=()=>arriveDeriva();
   if($('dmud')) $('dmud').onclick=()=>{ D.target=null; renderDeriva(); drawDeriva(); };
-  if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
+  if($('dfim')) $('dfim').onclick=()=>{ plan.deriva=null; plan.run=false; saveHist(); if(window.MEU) MEU.FIM.acabar(); $('pout').innerHTML=`<p class="empty">Deriva terminada: viste ${D.count} ${D.count===1?'local':'locais'}. Obrigado por aproveitares o caminho.</p>`+collection(pos); if(plan.layer) plan.layer.clearLayers(); };
 }
 async function arriveDeriva(){
   const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); conta('paragem'); contaLugar(t.m); D.count++; D.target=null;
