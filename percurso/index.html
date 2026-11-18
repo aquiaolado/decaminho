@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Percursos pedestres · De Caminho</title>
+<meta name="description" content="Percursos pedestres marcados de Portugal com o traçado no mapa, o que há pelo caminho e um modo para os fazer com o telemóvel, mesmo sem rede.">
+<link rel="canonical" href="https://decaminho.pt/percurso/">
+<meta property="og:title" content="Percursos pedestres"><meta property="og:description" content="O traçado no mapa, o que há pelo caminho e um modo para o fazer com o telemóvel."><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/percurso/"><meta property="og:image" content="https://decaminho.pt/marca/partilha.png"><meta name="twitter:card" content="summary">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+main{max-width:980px}
+.filtro{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.filtro input{flex:1 1 240px;font:inherit;font-size:16px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px}
+.chip,.b{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.b{text-decoration:none;display:inline-block}
+.b.pri{background:var(--acc);color:var(--on);border-color:var(--acc);font-weight:600}
+.b:disabled{opacity:.55;cursor:default}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.lista a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink);height:100%}
+.lista b{font:600 17px/1.25 Fraunces,serif;display:block;margin-bottom:4px}
+.lista small{color:var(--mut);font-size:13.5px;display:block}
+.lista .k{color:var(--acc);font-weight:600}
+.dados{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.dados div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;color:var(--mut);min-width:96px}
+.dados b{display:block;font:600 19px/1.15 Fraunces,serif;color:var(--ink)}
+#mapa{height:min(62vh,520px);border-radius:16px;border:1px solid var(--line);margin:12px 0;background:var(--soft)}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.ao{list-style:none;padding:0;margin:8px 0}
+.ao li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:8px 0;display:flex;gap:12px}
+.ao .km{flex:none;width:58px;text-align:right;font:600 15px/1.3 Fraunces,serif;color:var(--acc)}
+.ao .tx{flex:1;min-width:0}
+.ao b{font-weight:600}
+.ao p{margin:4px 0 0;font-size:14.5px}
+.ao small{color:var(--mut);font-size:13px}
+.ao img{float:right;width:84px;height:64px;object-fit:cover;border-radius:10px;margin:0 0 6px 10px}
+.ao details{margin-top:4px;font-size:14px}
+.ao .mini{font:inherit;font-size:13px;border:0;background:none;color:var(--acc);cursor:pointer;padding:2px 0;margin-right:12px}
+.ao li.ja{opacity:.6}
+.ao li.agora{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.vivo{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:900;background:var(--card);border:2px solid var(--acc);border-radius:16px;padding:12px 14px;margin:12px 0;box-shadow:var(--sh)}
+.vivo .l1{font:600 18px/1.3 Fraunces,serif}
+.vivo .l2{font-size:14px;color:var(--mut)}
+.barra{height:8px;border-radius:99px;background:var(--soft);margin:8px 0;overflow:hidden}.barra i{display:block;height:100%;background:var(--acc);width:0}
+.aviso{color:#a2401a;font-weight:600}
+.pin{font-size:18px;line-height:22px;text-align:center;filter:drop-shadow(0 1px 1px rgba(0,0,0,.35))}
+.eu{width:18px;height:18px;border-radius:50%;background:#1f6feb;border:3px solid #fff;box-shadow:0 0 0 2px rgba(31,111,235,.35)}
+.vazio{color:var(--mut);padding:20px 0}
+@media (prefers-color-scheme:dark){.aviso{color:#f0a57e}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../natureza/">Natureza</a><a href="./" aria-current="page">Percursos</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main id="main">
+<div id="vlista">
+  <h2>Percursos pedestres</h2>
+  <p class="lead">Mais de mil percursos marcados, cada um com o traçado no mapa, o que há pelo caminho e um modo para o fazer com o telemóvel, que te diz por onde vais e o que estás a ver, mesmo sem rede.</p>
+  <div class="filtro"><input id="q" type="search" placeholder="Procura um percurso ou uma terra (ex.: Arouca, levada, PR3)" aria-label="Procurar percurso"><button class="b pri" type="button" id="perto">Perto de mim</button></div>
+  <div class="chips" role="group" aria-label="Filtros">
+    <button class="chip" type="button" data-f="circ" aria-pressed="false">De volta ao início</button>
+    <button class="chip" type="button" data-f="curto" aria-pressed="false">Até 2 horas</button>
+    <button class="chip" type="button" data-f="facil" aria-pressed="false">Fáceis</button>
+    <button class="chip" type="button" data-f="pat" aria-pressed="false">Com património</button>
+  </div>
+  <div id="guard"></div>
+  <p class="note" id="conta"></p>
+  <ul class="lista" id="lista"></ul>
+  <p class="vazio" id="semres" hidden>Nenhum percurso com estes filtros. Tira um filtro ou procura outra terra.</p>
+  <p><button class="b" type="button" id="mais" hidden>Mostrar mais</button></p>
+</div>
+<div id="vficha" hidden></div>
+</main>
+<footer>Traçados: OpenStreetMap (ODbL, © contribuidores do OpenStreetMap) e Turismo de Portugal (CC BY 4.0). Património: Património Cultural, I.P., Wikidata (CC0). Mapa: OpenFreeMap, OpenMapTiles, © OpenStreetMap. · <a href="../privacidade/">Privacidade</a></footer>
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../voz.js?v=04d6c89665"></script>
+<script>
+// Percursos pedestres (18 nov 2026): cada percurso tem aqui a sua ficha, sem mandar para outro site.
+// Dados: percursos/indice.json e percursos/t/<id>.json (ferramentas/percursos_site.py). A posição nunca sai do aparelho.
+(function(){
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const R=6371, rad=d=>d*Math.PI/180, deg=r=>r*180/Math.PI;
+function dist(a,b,c,d){const x=rad(c-a),y=rad(d-b);const h=Math.sin(x/2)**2+Math.cos(rad(a))*Math.cos(rad(c))*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
+function rumo(a,b,c,d){const y=Math.sin(rad(d-b))*Math.cos(rad(c));const x=Math.cos(rad(a))*Math.sin(rad(c))-Math.sin(rad(a))*Math.cos(rad(c))*Math.cos(rad(d-b));return (deg(Math.atan2(y,x))+360)%360;}
+const kmTxt=d=>d<1?Math.round(d*1000/10)*10+' m':d.toLocaleString('pt-PT',{maximumFractionDigits:1})+' km';
+const durTxt=m=>m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+String(m%60).padStart(2,'0'):'');
+const durFala=m=>m<60?m+' minutos':(m%60?Math.floor(m/60)+' horas e '+m%60+' minutos':Math.floor(m/60)+(m<120?' hora':' horas'));
+const thumb=(f,w=200)=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width='+w;
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const ICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',geossitio:'🪨'};
+const NOMET={miradouro:'miradouro',cascata:'cascata',praia_fluvial:'praia fluvial',arvore_notavel:'árvore notável',museu:'museu',jardim:'jardim',geossitio:'património geológico'};
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const temVoz=!!window.Voz&&'speechSynthesis' in window;
+function falar(t){ if(window.Voz) Voz.falar(t); }
+
+// ---------- lista ----------
+let IDX=null, AQUI=null, MOSTRA=60;
+const F={circ:false,curto:false,facil:false,pat:false};
+function carregarIndice(){ if(IDX) return Promise.resolve(IDX);
+  return fetch('../percursos/indice.json').then(r=>r.json()).then(j=>IDX=j.d.map(r=>({id:r[0],n:r[1],la:r[2],lo:r[3],km:r[4],c:!!r[5],min:r[6],dif:r[7],pat:r[8],ref:r[9],conc:r[10]||'',_t:norm(r[1]+' '+r[9]+' '+(r[10]||''))}))); }
+function linha(p){ return `<li><a href="#${esc(p.id)}"><b>${esc(p.n)}</b><small><span class="k">${kmTxt(p.km)}</span> · ${p.c?'de volta ao início':'só de ida'} · cerca de ${durTxt(p.min)} · ${esc(p.dif)}</small><small>${[p.conc,p.pat?p.pat+(p.pat===1?' monumento':' monumentos')+' pelo caminho':'',p.d!=null?'a '+kmTxt(p.d)+' de ti':''].filter(Boolean).map(esc).join(' · ')}</small></a></li>`; }
+function desenharLista(){
+  if(!IDX) return;
+  const q=norm($('q').value.trim());
+  let L=IDX.filter(p=>(!q||p._t.includes(q))&&(!F.circ||p.c)&&(!F.curto||p.min<=120)&&(!F.facil||p.dif==='fácil')&&(!F.pat||p.pat>0));
+  if(AQUI){ L.forEach(p=>p.d=dist(AQUI[0],AQUI[1],p.la,p.lo)); L.sort((a,b)=>a.d-b.d); } else IDX.forEach(p=>p.d=null);
+  $('conta').textContent=L.length.toLocaleString('pt-PT')+(L.length===1?' percurso':' percursos')+(AQUI?', do mais perto para o mais longe':'');
+  $('lista').innerHTML=L.slice(0,MOSTRA).map(linha).join('');
+  $('semres').hidden=L.length>0; $('mais').hidden=L.length<=MOSTRA;
+  const g=ls.get('dc_perc_guardados',[]);
+  $('guard').innerHTML=g.length?'<div class="card"><b>Guardados neste aparelho, para usar sem rede</b><ul style="margin:6px 0 0">'+g.map(x=>`<li><a href="#${esc(x.id)}">${esc(x.n)}</a></li>`).join('')+'</ul></div>':'';
+}
+$('q').addEventListener('input',()=>{ MOSTRA=60; desenharLista(); });
+$('mais').addEventListener('click',()=>{ MOSTRA+=60; desenharLista(); });
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{ F[b.dataset.f]=!F[b.dataset.f]; b.setAttribute('aria-pressed',F[b.dataset.f]); MOSTRA=60; desenharLista(); }));
+$('perto').addEventListener('click',()=>{ if(!navigator.geolocation){ alertaTexto('Este aparelho não dá a posição.'); return; }
+  $('perto').disabled=true; $('perto').textContent='A procurar…';
+  navigator.geolocation.getCurrentPosition(p=>{ AQUI=[p.coords.latitude,p.coords.longitude]; $('perto').disabled=false; $('perto').textContent='Perto de mim ✓'; MOSTRA=60; desenharLista(); },
+    ()=>{ $('perto').disabled=false; $('perto').textContent='Perto de mim'; alertaTexto('Não consegui saber onde estás. Escreve o nome da terra.'); },{enableHighAccuracy:false,timeout:15000,maximumAge:300000}); });
+function alertaTexto(t){ $('conta').textContent=t; }
+
+// ---------- fundo do mapa: o mesmo do mapa principal (OpenFreeMap vetorial; sem WebGL, mosaicos do OSM) ----------
+let VETOR=null; // fonte dos mosaicos vetoriais, para guardar sem rede
+function fundoOSM(map){ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map); }
+function fundoMapa(map){
+  const gl=(()=>{ try{ const c=document.createElement('canvas'); return !!(c.getContext('webgl2')||c.getContext('webgl')); }catch(e){ return false; } })();
+  if(!gl){ fundoOSM(map); return; }
+  if(!document.querySelector('link[href$="maplibre-gl.css"]')){ const css=document.createElement('link'); css.rel='stylesheet'; css.href='../lib/maplibre/maplibre-gl.css'; document.head.appendChild(css); }
+  const carregar=src=>window.maplibregl&&/maplibre-gl\.js/.test(src)||window.L.maplibreGL&&/leaflet-maplibre/.test(src)?Promise.resolve():new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src=src; s.onload=ok; s.onerror=ko; document.head.appendChild(s); });
+  let feito=false, camada=null; const recurso=()=>{ if(feito) return; feito=true; if(camada){ try{ map.removeLayer(camada); }catch(e){} } VETOR=null; fundoOSM(map); };
+  const relogio=setTimeout(recurso,8000);
+  carregar('../lib/maplibre/maplibre-gl.js').then(()=>carregar('../lib/maplibre/leaflet-maplibre-gl.js')).then(()=>{
+    if(feito) return;
+    camada=L.maplibreGL({style:'https://tiles.openfreemap.org/styles/liberty',attribution:'<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a>, dados © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+    const m=camada.getMaplibreMap();
+    m.once('load',()=>{ if(!feito){ feito=true; clearTimeout(relogio); } try{ const s=m.getStyle().sources; for(const k in s){ const src=m.getSource(k); if(s[k].type==='vector'&&src&&src.tiles){ VETOR={tiles:src.tiles[0],max:src.maxzoom||14}; break; } } }catch(e){} });
+    m.on('error',e=>{ if(!feito && e && e.error && /style|Failed to fetch|NetworkError/i.test(String(e.error.message||e.error))){ clearTimeout(relogio); recurso(); } });
+  }).catch(()=>{ clearTimeout(relogio); recurso(); });
+}
+
+// ---------- ficha ----------
+let P=null, map=null, PTS=[], seguir=null;
+function preparar(p){ // pontos com o km acumulado, para saber onde estás no traçado
+  PTS=[]; let acc=0;
+  for(const parte of p.l){ for(let i=0;i<parte.length;i++){ const [la,lo]=parte[i]; if(i>0) acc+=dist(parte[i-1][0],parte[i-1][1],la,lo); PTS.push({la,lo,k:acc,novo:i===0}); } }
+  // os km do script são medidos no traçado simplificado em plano; acerta-os à escala deste
+  const f=p.l.length&&PTS.length?acc/(PTS[PTS.length-1].k||1):1; P.total=acc;
+  (p.a||[]).forEach(o=>o.k=Math.min(acc,o.k*f));
+}
+function noTracado(la,lo){ // distância ao traçado (km), km desde o início e rumo do traçado nesse ponto
+  const kx=111.32*Math.cos(rad(la)), ky=110.57; let md=1e9, mk=0, mr=0;
+  for(let i=1;i<PTS.length;i++){ const a=PTS[i-1], b=PTS[i]; if(b.novo) continue;
+    const x1=(a.lo-lo)*kx, y1=(a.la-la)*ky, x2=(b.lo-lo)*kx, y2=(b.la-la)*ky, vx=x2-x1, vy=y2-y1, q=vx*vx+vy*vy;
+    const t=q?Math.max(0,Math.min(1,-(x1*vx+y1*vy)/q)):0, d=Math.hypot(x1+t*vx,y1+t*vy);
+    if(d<md){ md=d; mk=a.k+t*(b.k-a.k); mr=rumo(a.la,a.lo,b.la,b.lo); } }
+  return {d:md,k:mk,r:mr};
+}
+function nomeTipo(o){ return o.g==='m'?(o.c&&!/sem prote/i.test(o.c)?o.c:'património'):o.g==='x'?NOMET[o.t]||'':'história do lugar'; }
+function icone(o){ return o.g==='m'?'🏛️':o.g==='x'?(ICO[o.t]||'📍'):'📖'; }
+function textoItem(o){ // o que se diz de cada coisa pelo caminho
+  if(o.g==='h') return o.n+'. '+o.r;
+  if(o.g==='x') return o.n+', '+(NOMET[o.t]||'')+'.'+(o.i?' '+o.i.replace(/\s·\s/g,', ')+'.':'');
+  return o.n+'.'+(o.p?' '+o.p:(o.c&&!/sem prote/i.test(o.c)?' '+o.c+'.':''))+(o.lg?' Conta-se uma lenda: '+o.lg[0][0]+'. '+o.lg[0][1]:'');
+}
+function resumoFala(p){
+  const m=(p.a||[]).filter(o=>o.g==='m').slice(0,4).map(o=>o.n);
+  return p.n+'. Percurso '+(p.c?'circular, volta ao início':'só de ida')+', com '+p.km.toLocaleString('pt-PT')+' quilómetros. Leva cerca de '+durFala(p.dur)+' a passo calmo; exigência '+p.dif+'.'+(p.onde?' Começa em '+p.onde+'.':'')+(m.length?' Pelo caminho: '+m.join(', ')+'.':'');
+}
+function abrir(id){
+  $('vlista').hidden=true; const v=$('vficha'); v.hidden=false; v.innerHTML='<p class="vazio">A abrir o percurso…</p>'; window.scrollTo(0,0);
+  fetch('../percursos/t/'+encodeURIComponent(id)+'.json').then(r=>{ if(!r.ok) throw 0; return r.json(); }).then(p=>{ P=p; preparar(p); ficha(p); })
+    .catch(()=>{ v.innerHTML='<p class="vazio">Não consegui abrir este percurso'+(navigator.onLine===false?' sem rede. Guarda-o antes de sair, com «Guardar para usar sem rede».':'.')+'</p><p><a class="btn sec" href="./">Ver todos os percursos</a></p>'; });
+}
+function ficha(p){
+  document.title=p.n+' · Percursos · De Caminho';
+  const guardado=ls.get('dc_perc_guardados',[]).some(x=>x.id===p.id);
+  const ao=p.a||[], nM=ao.filter(o=>o.g==='m').length;
+  const extra=[p.desc?`<p>${esc(p.desc)}</p>`:'', p.de?`<p class="note">De ${esc(p.de[0])} a ${esc(p.de[1])}.</p>`:'',
+    p.op?`<p class="note">Responsável: ${esc(p.op)}.</p>`:''].join('');
+  $('vficha').innerHTML=`<p class="note"><a href="./">← Todos os percursos</a></p>
+  <h2>${esc(p.n)}</h2>
+  <p class="lead">${p.c?'Percurso circular: acaba onde começa.':'Percurso só de ida: combina como voltas ao início.'}${p.onde?' Começa em '+esc(p.onde)+'.':''}</p>
+  <div class="dados"><div><b>${kmTxt(p.km)}</b>distância</div><div><b>${durTxt(p.dur)}</b>a passo calmo</div><div><b>${esc(p.dif[0].toUpperCase()+p.dif.slice(1))}</b>exigência</div>${p.sub?`<div><b>${p.sub} m</b>a subir</div>`:''}${p.ref?`<div><b>${esc(p.ref)}</b>marcação</div>`:''}<div><b>${nM}</b>${nM===1?'monumento':'monumentos'} pelo caminho</div></div>
+  <div class="acoes">
+    <button class="b pri" type="button" id="fazer">▶ Fazer este percurso</button>
+    <a class="b" id="ir" href="https://www.google.com/maps/dir/?api=1&destination=${p.ini[0]},${p.ini[1]}" target="_blank" rel="noopener">Levar-me ao início</a>
+    <button class="b" type="button" id="guardar">${guardado?'✓ Guardado sem rede':'Guardar para usar sem rede'}</button>
+    ${temVoz?'<button class="b" type="button" id="ouvir">▶ Ouvir</button>':''}
+    <button class="b" type="button" id="partilhar">Partilhar</button>
+  </div>
+  <div id="vivo"></div>
+  <div id="mapa" role="application" aria-label="Mapa com o traçado do percurso"></div>
+  ${extra}
+  <h3>Pelo caminho</h3>
+  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do trilho':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:''}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}</div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
+  <h3>Antes de ir</h3>
+  <p class="note">A duração e a exigência são estimadas pela distância${p.sub?' e pela subida':''} (4 km/h a passo calmo). Segue sempre as marcas no terreno, leva água e diz a alguém por onde vais. ${p.c?'':'Como é só de ida, combina antes como voltas ao início (táxi, boleia ou o mesmo caminho para trás).'}</p>
+  <p class="note">Traçado: ${esc(p.fonte)}${p.osm?` · <a href="https://www.openstreetmap.org/relation/${p.osm}" target="_blank" rel="noopener">ver ou corrigir no OpenStreetMap</a>`:''}${p.site?` · <a href="${esc(p.site)}" target="_blank" rel="noopener">página oficial do percurso</a>`:''}.</p>`;
+  desenharMapa(p);
+  $('fazer').addEventListener('click',()=>seguir?parar():comecar());
+  $('guardar').addEventListener('click',guardar);
+  if($('ouvir')) $('ouvir').addEventListener('click',()=>{ if(Voz.aFalar()){ Voz.calar(); return; } falar(resumoFala(p)); });
+  $('partilhar').addEventListener('click',()=>{ const u=location.href, t=p.n+' · percurso pedestre'; if(navigator.share) navigator.share({title:t,url:u}).catch(()=>{}); else if(navigator.clipboard) navigator.clipboard.writeText(u).then(()=>$('partilhar').textContent='Ligação copiada'); });
+  $('vficha').addEventListener('click',e=>{ const a=e.target.closest('[data-ouvir]'), b=e.target.closest('[data-ver]');
+    if(a){ if(Voz.aFalar()){ Voz.calar(); return; } falar(textoItem(ao[+a.dataset.ouvir])); }
+    if(b){ const o=ao[+b.dataset.ver]; map.setView([o.la,o.lo],16); MK[+b.dataset.ver]&&MK[+b.dataset.ver].openPopup(); $('mapa').scrollIntoView({behavior:'smooth',block:'center'}); } });
+}
+let MK=[], EU=null;
+function desenharMapa(p){
+  if(map){ map.remove(); map=null; }
+  map=L.map('mapa',{zoomControl:true,attributionControl:true}); fundoMapa(map);
+  const linhas=L.polyline(p.l,{color:'#fff',weight:8,opacity:.85}).addTo(map);
+  L.polyline(p.l,{color:'#c2410c',weight:4.5,opacity:1}).addTo(map);
+  map.fitBounds(linhas.getBounds(),{padding:[20,20]});
+  const pin=(h,t)=>L.divIcon({className:'pin',html:h,iconSize:[24,24]});
+  L.marker(p.ini,{icon:pin('🟢'),title:'Início',zIndexOffset:500}).bindPopup('<b>Início</b>'+(p.onde?'<br>'+esc(p.onde):'')).addTo(map);
+  if(!p.c){ const u=p.l[p.l.length-1], f=u[u.length-1]; L.marker(f,{icon:pin('🏁'),title:'Fim'}).bindPopup('<b>Fim</b>').addTo(map); }
+  // setas pelo traçado, a cada quinto do caminho, para se ver o sentido
+  for(let q=1;q<5;q++){ const alvo=P.total*q/5, i=PTS.findIndex(x=>x.k>=alvo); if(i<1) continue; const a=PTS[i-1], b=PTS[i], r=rumo(a.la,a.lo,b.la,b.lo);
+    L.marker([b.la,b.lo],{icon:L.divIcon({className:'',html:`<div style="transform:rotate(${r}deg);color:#c2410c;font:700 16px/16px sans-serif;text-shadow:0 0 3px #fff">▲</div>`,iconSize:[16,16]}),interactive:false,keyboard:false}).addTo(map); }
+  MK=(p.a||[]).map((o,i)=>L.marker([o.la,o.lo],{icon:pin(icone(o)),title:o.n}).bindPopup(`<b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))} · ${o.k<.05?'no início':'ao km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</small>${o.p?'<br>'+esc(o.p.split('. ')[0])+'.':''}`,{maxWidth:260}).addTo(map));
+}
+
+// ---------- fazer o percurso: GPS e voz ----------
+let lock=null, ditos=new Set(), ultimoFora=0, ultimoK=0, chegou=false, vozOn=true;
+async function pedirEcra(){ try{ if('wakeLock' in navigator) lock=await navigator.wakeLock.request('screen'); }catch(e){} }
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&seguir!=null) pedirEcra(); });
+function comecar(){
+  if(!navigator.geolocation){ $('vivo').innerHTML='<div class="vivo">Este aparelho não dá a posição. Podes seguir o traçado no mapa.</div>'; return; }
+  ditos=new Set(); ultimoFora=0; ultimoK=0; chegou=false;
+  $('fazer').textContent='■ Terminar'; pedirEcra();
+  $('vivo').innerHTML=`<div class="vivo" aria-live="polite"><div class="l1" id="v1">À procura da tua posição…</div><div class="barra"><i id="vb"></i></div><div class="l2" id="v2">A posição fica só neste aparelho.</div><div class="acoes">${temVoz?'<button class="b" type="button" id="vvoz">🔊 Voz ligada</button>':''}<button class="b" type="button" id="vcentrar">Centrar em mim</button></div></div>`;
+  if($('vvoz')) $('vvoz').addEventListener('click',()=>{ vozOn=!vozOn; $('vvoz').textContent=vozOn?'🔊 Voz ligada':'🔇 Voz desligada'; if(!vozOn) Voz.calar(); });
+  $('vcentrar').addEventListener('click',()=>{ if(EU) map.setView(EU.getLatLng(),17); });
+  $('vivo').scrollIntoView({behavior:'smooth',block:'start'});
+  if(temVoz&&vozOn) falar('Vamos a isso. '+P.n+'. Eu digo-te o que há pelo caminho e aviso se saíres do traçado.');
+  seguir=navigator.geolocation.watchPosition(posicao,e=>{ $('v1').textContent=e.code===1?'Sem autorização para a posição.':'Sem sinal de GPS por agora.'; $('v2').textContent=e.code===1?'Autoriza a localização para este site nas definições do navegador.':'Continua: tento outra vez sozinho.'; },{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
+  conta('percurso');
+}
+function parar(){
+  if(seguir!=null) navigator.geolocation.clearWatch(seguir); seguir=null;
+  try{ if(lock) lock.release(); }catch(e){} lock=null;
+  if(window.Voz) Voz.calar();
+  $('fazer').textContent='▶ Fazer este percurso'; $('vivo').innerHTML='';
+  if(EU){ map.removeLayer(EU); EU=null; }
+  document.querySelectorAll('.ao li').forEach(li=>li.classList.remove('ja','agora'));
+}
+function lado(r,la,lo,o){ const b=rumo(la,lo,o.la,o.lo); let d=((b-r+540)%360)-180;
+  return Math.abs(d)<35?'Em frente':Math.abs(d)>145?'Para trás':d<0?'À tua esquerda':'À tua direita'; }
+function posicao(pos){
+  const la=pos.coords.latitude, lo=pos.coords.longitude, ac=pos.coords.accuracy||50;
+  if(!EU){ EU=L.marker([la,lo],{icon:L.divIcon({className:'',html:'<div class="eu"></div>',iconSize:[18,18]}),zIndexOffset:1000,keyboard:false}).addTo(map); map.setView([la,lo],Math.max(map.getZoom(),16)); }
+  else { EU.setLatLng([la,lo]); if(!map.getBounds().pad(-.15).contains([la,lo])) map.panTo([la,lo]); }
+  const t=noTracado(la,lo), agora=Date.now();
+  const dIni=dist(la,lo,P.ini[0],P.ini[1]);
+  // ainda longe do traçado e do início: diz onde fica o início
+  if(t.d>.4 && ultimoK<.1){
+    $('v1').textContent='O início fica a '+kmTxt(dIni);
+    $('v2').innerHTML='Usa «Levar-me ao início» para chegar lá. Quando estiveres no traçado, começo a contar.';
+    return;
+  }
+  // a posição ao longo do caminho só anda para a frente (com folga), para não saltar entre troços que se cruzam
+  if(t.d<.08 && (t.k>=ultimoK-.15 || t.k<ultimoK-2)) ultimoK=t.k;
+  const falta=Math.max(0,P.total-ultimoK), min=Math.round(falta/4*60);
+  $('vb').style.width=Math.min(100,ultimoK/P.total*100).toFixed(1)+'%';
+  $('v1').textContent=ultimoK<.05?'Estás no início':'Já andaste '+kmTxt(ultimoK);
+  let l2='Faltam '+kmTxt(falta)+' · cerca de '+durTxt(Math.max(1,min));
+  // fora do traçado: avisa (no máximo uma vez por minuto), com a direção para voltar
+  if(t.d>Math.max(.05,ac/1000*1.5)){
+    l2='<span class="aviso">Saíste do traçado: está a '+Math.round(t.d*1000)+' m.</span> '+l2;
+    if(agora-ultimoFora>60000){ ultimoFora=agora; if(vozOn&&temVoz&&!Voz.aFalar()) falar('Atenção: saíste do traçado. O caminho fica a '+Math.round(t.d*1000/10)*10+' metros.'); }
+  }
+  $('v2').innerHTML=l2;
+  // o que há pelo caminho: avisa ao chegar perto (60 m, ou 120 m se estiver junto ao trilho)
+  (P.a||[]).forEach((o,i)=>{ const d=dist(la,lo,o.la,o.lo), li=$('a'+i);
+    if(li){ li.classList.toggle('agora',d<.08); if(o.k<ultimoK-.1) li.classList.add('ja'); }
+    if(ditos.has(i)) return;
+    if(d<.06||(d<.12&&Math.abs(o.k-ultimoK)<.08)){ ditos.add(i); if(vozOn&&temVoz) falar(lado(t.r,la,lo,o)+': '+textoItem(o)); } });
+  // chegada
+  if(!chegou && ((P.c&&ultimoK>P.total-.15&&dIni<.15&&P.total>.5)||(!P.c&&falta<.08))){ chegou=true;
+    $('v1').textContent='Chegaste ao fim! 🎉'; $('v2').textContent='Andaste '+kmTxt(P.total)+'.';
+    if(vozOn&&temVoz) falar('Chegaste ao fim do percurso. Andaste '+P.total.toLocaleString('pt-PT',{maximumFractionDigits:1})+' quilómetros. Bom trabalho.');
+    const feitos=ls.get('dc_perc_feitos',{}); feitos[P.id]=new Date().toISOString().slice(0,10); ls.set('dc_perc_feitos',feitos); }
+}
+
+// ---------- guardar para usar sem rede ----------
+function mosaicos(z){ // mosaicos tocados pelo traçado (com os vizinhos), nesse zoom
+  const n=2**z, S=new Set();
+  const xy=(la,lo)=>[Math.floor((lo+180)/360*n),Math.floor((1-Math.log(Math.tan(rad(la))+1/Math.cos(rad(la)))/Math.PI)/2*n)];
+  for(const p of PTS){ const [x,y]=xy(p.la,p.lo); for(let dx=-1;dx<=1;dx++) for(let dy=-1;dy<=1;dy++) S.add(z+'/'+(x+dx)+'/'+(y+dy)); }
+  return [...S];
+}
+async function guardar(){
+  const b=$('guardar'); b.disabled=true; b.textContent='A guardar…';
+  try{
+    if('serviceWorker' in navigator && !navigator.serviceWorker.controller){ try{ await navigator.serviceWorker.register('../sw.js',{scope:'../'}); await navigator.serviceWorker.ready; }catch(e){} }
+    const base=['./','../percursos/t/'+encodeURIComponent(P.id)+'.json','../lib/leaflet/leaflet.js','../lib/leaflet/leaflet.css','../voz.js?v=04d6c89665','../paginas.css','../fontes/fontes.css','../marca/simbolo.svg','../lib/maplibre/maplibre-gl.js','../lib/maplibre/maplibre-gl.css','../lib/maplibre/leaflet-maplibre-gl.js'];
+    for(const u of base){ try{ await fetch(u,{cache:'reload'}); }catch(e){} }
+    let ok=0, total=0;
+    if(VETOR){ // mapa vetorial do OpenFreeMap (pensado para uso público): os mosaicos à volta do traçado, até ao zoom 14
+      let lista=[]; for(let z=10;z<=Math.min(14,VETOR.max);z++) lista=lista.concat(mosaicos(z));
+      lista=lista.slice(0,1500); total=lista.length;
+      for(let i=0;i<lista.length;i+=6){ await Promise.all(lista.slice(i,i+6).map(k=>{ const [z,x,y]=k.split('/'); return fetch(VETOR.tiles.replace('{z}',z).replace('{x}',x).replace('{y}',y)).then(r=>{ if(r.ok) ok++; }).catch(()=>{}); }));
+        b.textContent='A guardar o mapa… '+Math.round((i+6)/lista.length*100)+'%'; }
+    }
+    const g=ls.get('dc_perc_guardados',[]).filter(x=>x.id!==P.id); g.unshift({id:P.id,n:P.n,d:new Date().toISOString().slice(0,10)}); ls.set('dc_perc_guardados',g.slice(0,30));
+    b.textContent='✓ Guardado sem rede';
+    $('vivo').innerHTML=`<div class="card">Guardado neste aparelho: o traçado, o que há pelo caminho${VETOR?' e o mapa à volta ('+ok+' de '+total+' partes)':' (o mapa fica guardado à medida que o vês: percorre o traçado no mapa antes de sair)'}. Sem rede, abre o De Caminho e vai a Percursos.</div>`;
+  }catch(e){ b.textContent='Não consegui guardar'; }
+  b.disabled=false;
+}
+
+// contagem anónima de utilização (a mesma do resto do site): só o nome da ação, sem posição
+function conta(e){ try{ if(location.protocol!=='https:') return; const u='../contar.php?e='+e; if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
+
+function rota(){ const h=decodeURIComponent(location.hash.slice(1));
+  if(seguir!=null) parar();
+  if(/^(osm-r\d+|tdp-gr-\d+)$/.test(h)) abrir(h);
+  else { $('vficha').hidden=true; $('vlista').hidden=false; document.title='Percursos pedestres · De Caminho'; if(map){ map.remove(); map=null; } carregarIndice().then(desenharLista).catch(()=>alertaTexto('Não consegui carregar a lista de percursos.')); } }
+window.addEventListener('hashchange',rota); rota();
+if('serviceWorker' in navigator && location.protocol==='https:') window.addEventListener('load',()=>navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(()=>{}));
+})();
+</script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

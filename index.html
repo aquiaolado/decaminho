@@ -640,7 +640,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -883,8 +883,21 @@ function drawX(){
     const tip=(x.nome||XNOME[x.t])+' · '+XNOME[x.t].toLowerCase()+(x.info?' · '+x.info:'');
     const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
       .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
-    mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">'+(x.t==='percurso'?'Ver o traçado':'Saber mais')+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':''),{maxWidth:280});
+    const perc=x.t==='percurso'&&/^percurso\/#/.test(x.url);
+    mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':''),{maxWidth:280});
+    if(perc) mk.on('popupopen',()=>tracoPercurso(x.url.split('#')[1])).on('popupclose',()=>tracoPercurso(null));
     mk.addTo(xLayer); }
+}
+// percursos (18 nov 2026): ao abrir um percurso no mapa, desenha-se o traçado (percursos/t/<id>.json, só quando se pede);
+// a ficha completa, com o que há pelo caminho e o modo «Fazer este percurso», está em percurso/#<id>
+let tracoLayer=null, tracoId=null;
+function tracoPercurso(id){
+  tracoId=id; if(tracoLayer){ map.removeLayer(tracoLayer); tracoLayer=null; }
+  if(!id) return;
+  fetch('percursos/t/'+encodeURIComponent(id)+'.json').then(r=>r.ok?r.json():null).then(p=>{
+    if(!p||tracoId!==id) return;
+    tracoLayer=L.layerGroup([L.polyline(p.l,{color:'#fff',weight:7,opacity:.8,interactive:false}),L.polyline(p.l,{color:'#c2410c',weight:4,interactive:false})]).addTo(map);
+  }).catch(()=>{});
 }
 function drawAll(){
   if(!SC||!allLayer||!map.hasLayer(allLayer)) return;

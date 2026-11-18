@@ -9,7 +9,7 @@
 // Os totais ficam em contagem/AAAA-MM-DD.json (pasta fechada ao público pelo .htaccess dela).
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
-$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos'];
+$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos', 'percurso'];  // percurso: «Fazer este percurso» (18 nov 2026)
 $PASTA = __DIR__ . '/contagem';
 
 if (isset($_GET['ver']) && $_GET['ver'] !== 'lugares') {
