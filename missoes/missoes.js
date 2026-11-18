@@ -55,7 +55,7 @@ function desenhar(){ const m=atual, P=m.paragens, n=P.length, f=(MISSAO.feitas()
     h+=`<div class="pg${ok?' feita':''}" id="pg${i}"><div class="cab">Página ${i+1} de ${n}${ok?' · encontrada ✓':''}</div><h3>${esc(nome(r))}</h3>`;
     if(!aberta){ h+=`<p class="note">Fica a ${Math.round(dist(P[Math.max(0,i-1)][1],P[Math.max(0,i-1)][2],r[1],r[2])*1300)} m da página anterior. Abre quando lá chegares (ou quando encontrares a anterior).</p></div>`; return; }
     h+=`<p style="font-style:italic">${esc(FIOS[Math.min(i,FIOS.length-1)])}</p>${r[6]?`<img loading="lazy" src="${thumb(r[6],700)}" alt="${esc(nome(r))}">`:''}<p>${esc(geraTexto(r))}</p>
-      <div class="en"><b>Enigma a olhar:</b> ${esc(ENIGMA[tipo(r)])}</div>
+      <div class="en"><b>Enigma a olhar:</b> ${esc(ENIGMA[tipo(r)])}${(()=>{ const q=MEU.esquema(r); return q?`<br>📐 Com o esquema <a href="../ler/#${q.id}">${esc(q.nome)}</a>, procura também: ${esc(q.partes.slice(0,4).join(', ').toLowerCase())}.`:''; })()}</div>
       <p>${ok?'':`<button type="button" class="btnp pri" data-ok="${i}">Encontrei</button> `}<a class="btnp" href="../#ponto=${r[1]},${r[2]},${encodeURIComponent(nome(r))}">Ver no mapa</a></p></div>`; });
   const fim=feitas>=n;
   h+=`<div class="pg${f.fim?' feita':''}"><div class="cab">A última página</div><h3>${fim?'O caderno está completo':'Falta encontrar '+(n-feitas)+(n-feitas===1?' página':' páginas')}</h3>
