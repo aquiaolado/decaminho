@@ -277,6 +277,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 .mc div{width:100%;height:100%;border-radius:50%;background:rgba(122,46,31,.88);color:#fff;display:flex;align-items:center;justify-content:center;font:600 11px Inter,sans-serif;box-shadow:0 0 0 3px rgba(122,46,31,.25)}
 .lgd{background:var(--card);color:var(--ink);border-radius:10px;padding:6px 10px;font-size:11px;line-height:1.6;box-shadow:var(--sh);max-width:230px}
 .lgd summary{cursor:pointer;font-weight:600}
+.lgc{margin-top:.5rem;padding-top:.4rem;border-top:1px solid var(--line,#ddd)}.lgc label{cursor:pointer}.lgn{color:var(--mut);margin:.1rem 0 .3rem;line-height:1.35}
 .lgd i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid #fff}
 @media (max-width:520px){.st{font-size:0;gap:0}.brand small{display:none}header .pri{padding:8px 12px}.brand h1{font-size:19px}#map{height:30vh}.hero .ph{height:160px}.welcome{padding:16px}.welcome h2{font-size:20px}}
 @media (min-width:960px){
@@ -639,7 +640,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=0b3377e781',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=57162be17a',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -649,9 +650,30 @@ let XT=[], XA=[], XP=[];
 function prepX(){ if(typeof EXTRAS==='undefined'||XT.length) return;
 XT=EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',qid:r[5]||'',info:r[6]||'',url:r[7]||''}));
 if(XP.length) XT.push(...XP);
+XT.forEach(x=>{ if(x.t==='geossitio') x.ctx=geoContexto(x); });
 XA=EXTRAS.a?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[]; }
 const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️',geossitio:'🪨',geoparque:'⛰️'};
 const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia',geossitio:'Património geológico',geoparque:'Geoparque'};
+// Mapa limpo (18 nov 2026): o mapa principal mostra só o que se visita; o que é contexto (geologia de estudo, histórias à volta,
+// «Aqui ainda é…», ruas com história, saídas sem nada de valor) sai do mapa e fica na ficha, na voz ao passar e na camada
+// «Contexto», que se liga na legenda (fica neste aparelho, localStorage dc_ctx). Critério em docs/decaminho/mapa-limpo.md (asfeiras).
+// Património geológico que fica no mapa: monumentos naturais, grutas, geoparques, os que têm página na Wikidata, os dos Açores
+// (paisagens com descrição) e os que pelo nome são um sítio onde se vai (praia, lagoa, caldeira, cascata, miradouro, fajã…).
+// O resto (afloramentos, cortes, jazidas, antigas minas e pedreiras, rochas) é contexto: diz-se, não se marca.
+const GEO_VAI=/\b(praias?|prainha|lagoas?|caldeiras?|cascatas?|miradouro|garganta|faj[ãa]s?|ilh[ée]us?|furnas?|termas|grutas?|ba[íi]a|cabo|penedo|canh[ãa]o|po[çc]o|pegadas|olhos? de [áa]gua)\b/i;
+const GEO_ESTUDO=/\b(afloramentos?|corte|jazida|fil[ãa]o|discord[âa]ncia|contacto|dobras?|perfil|sequ[êe]ncia|dep[óo]sitos?|sondagem|icnof[óo]sseis|dique|consolidadas?|granitos?|xistos?|micaxistos|sienitos|granulitos|conglomerados?|calc[áa]rios|m[áa]rmores|estrat[óo]tipo|sinclinal|anticlinal|falha|faixa|geotermia|banco)\b/i;
+function geoContexto(x){ const k=(x.info||'').split(' · ')[0];
+  if(k==='Monumento natural'||k==='Gruta') return false;
+  if(k==='Geomonumento') return true;
+  if(GEO_ESTUDO.test(x.nome||'')) return true;
+  if(x.qid) return false;
+  if(x.lat<40&&x.lon<-24) return false;
+  return !GEO_VAI.test(x.nome||''); }
+let CTX=(()=>{ try{ return localStorage.getItem('dc_ctx')==='1'; }catch(e){ return false; } })();
+function ligarCtx(v){ CTX=!!v; try{ localStorage.setItem('dc_ctx',CTX?'1':'0'); }catch(e){}
+  document.querySelectorAll('.ctxon').forEach(b=>b.checked=CTX);
+  if(typeof map!=='undefined'&&map){ drawX(); drawRuas(); drawHist(); drawEpocas(); }
+  document.dispatchEvent(new CustomEvent('dc-ctx')); }
 // de que zoom para cima aparece cada tipo no mapa
 const XZOOM={area_protegida:9,estrada_panoramica:11,percurso:12,praia:12,geossitio:11,geoparque:8};
 function naArea(lat,lon,x){ const [a,c,b,d]=x.bb; if(lat<a||lat>b||lon<c||lon>d) return false; let n=0; for(const r of x.an){ let k=false; for(let i=0,j=r.length-1;i<r.length;j=i++){ const [y1,x1]=r[i],[y2,x2]=r[j]; if((y1>lat)!==(y2>lat)&&lon<(x2-x1)*(lat-y1)/(y2-y1)+x1) k=!k; } if(k) n++; } return n%2===1; }
@@ -831,7 +853,7 @@ function buildAll(){
     allLayer=L.layerGroup();
     map.on('moveend',drawAll); map.on('moveend',drawX); map.on('moveend',drawRuas); map.on('moveend',drawHist); map.on('moveend',drawEpocas);
     const lg=L.control({position:'bottomleft'});
-    lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join('')+'<div style="margin-top:.4rem;font-weight:600">De perto</div>'+Object.keys(XICO).map(k=>`<div>${XICO[k]} ${XNOME[k]}</div>`).join('')+'<div><i style="background:transparent;border:1.5px dashed #4f7a3a"></i>Área protegida</div>'+'<div style="margin-top:.4rem;font-weight:600">🕰️ Aqui ainda é…</div>'+['Medieval','Séculos XVI e XVII','Depois do terramoto de 1755','Século XIX','Século XX'].map((n,i)=>`<div><i style="background:${['#6b4a2b','#b07a1f','#9e4622','#5f7a5a','#3f6e8c'][i]};opacity:.55"></i>${n}</div>`).join('')+'<div><i style="background:#4a3320"></i>Troço das cercas de Lisboa</div>'; L.DomEvent.disableClickPropagation(d); return d; };
+    lg.onAdd=()=>{ const d=L.DomUtil.create('details','lgd'); d.innerHTML='<summary>Legenda</summary>'+CATS.map(c=>`<div><i style="background:${c[1]}"></i>${c[0]}</div>`).join('')+'<div style="margin-top:.4rem;font-weight:600">Para visitar, de perto</div>'+Object.keys(XICO).map(k=>`<div>${XICO[k]} ${XNOME[k]}</div>`).join('')+'<div><i style="background:transparent;border:1.5px dashed #4f7a3a"></i>Área protegida</div>'+'<div class="lgc"><label><input type="checkbox" class="ctxon"'+(CTX?' checked':'')+'> <b>Mostrar o contexto</b></label>'+'<div class="lgn">O que não é para visitar mas ajuda a perceber o sítio. Fora do mapa continua na ficha e na voz, ao passar perto.</div>'+'<div>🪨 Geologia de estudo (afloramentos, cortes, jazidas)</div>'+Object.keys(HICO).map(k=>`<div>${HICO[k]} ${HINOME[k]}</div>`).join('')+'<div><i style="background:transparent;border:0;border-top:3px dotted #9e4622;border-radius:0"></i>Rua com história</div>'+'<div>Saídas de autoestrada sem nada de grande valor perto (cinzentas)</div>'+'<div style="margin-top:.3rem;font-weight:600">🕰️ Aqui ainda é…</div>'+['Medieval','Séculos XVI e XVII','Depois do terramoto de 1755','Século XIX','Século XX'].map((n,i)=>`<div><i style="background:${['#6b4a2b','#b07a1f','#9e4622','#5f7a5a','#3f6e8c'][i]};opacity:.55"></i>${n}</div>`).join('')+'<div><i style="background:#4a3320"></i>Troço das cercas de Lisboa</div></div>'; d.addEventListener('change',e=>{ if(e.target.classList.contains('ctxon')) ligarCtx(e.target.checked); }); L.DomEvent.disableClickPropagation(d); return d; };
     lg.addTo(map);
   }
   const pts=[]; for(let i=0;i<M.length;i++){ const m=M[i]; if(filt(m)) pts.push({type:'Feature',properties:{i},geometry:{type:'Point',coordinates:[m.lon,m.lat]}}); }
@@ -857,7 +879,7 @@ function drawX(){
   if(z>=9) for(const x of XA){ const [a,c,bb,d]=x.bb; if(!b.intersects([[a,c],[bb,d]])) continue;
     L.polygon(x.an,{color:'#4f7a3a',weight:1.5,dashArray:'4 4',fillColor:'#4f7a3a',fillOpacity:.06,interactive:false}).addTo(xLayer); }
   let n=0; if(XT[0]&&XT[0]._i==null) XT.forEach((x,i)=>x._i=i);
-  for(const x of XT){ if(z<(XZOOM[x.t]||13)||!b.contains([x.lat,x.lon])) continue; if(++n>300) break;
+  for(const x of XT){ if(x.ctx&&!CTX) continue; if(z<(XZOOM[x.t]||13)||!b.contains([x.lat,x.lon])) continue; if(++n>300) break;
     const tip=(x.nome||XNOME[x.t])+' · '+XNOME[x.t].toLowerCase()+(x.info?' · '+x.info:'');
     const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
       .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
@@ -1224,7 +1246,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
   return (m._pal||[]).length?`<div class="jav">Toca nas palavras sublinhadas para saber o que são: ficam guardadas nas <a href="palavras/">tuas palavras</a>.</div>`:''; }
 // os textos da ficha com as palavras sublinhadas, a linha «palavras que já conheces», os esquemas e «A minha visita»
 function fichaTextos(m){ const ja=new Set(), h=sublinha(porqueCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
-  return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
+  return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+geoCtxCard(m)+saberCard(m)+(prepPal()?jaViste(m)+esqCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
   const nov=m._pal.filter(id=>!DCV.conhece(id)).slice(0,1); nov.forEach(id=>DCV.aprende(id,rkey(m),nomeVis(m)));
@@ -1464,7 +1486,7 @@ function ruasTick(lat,lon,vel){
 // no mapa, de perto (zoom 15 ou mais): as ruas com história a tracejado, com o texto e o botão «Ouvir»
 function drawRuas(){
   if(!map||!RU.length) return; if(!ruLayer) ruLayer=L.layerGroup().addTo(map); ruLayer.clearLayers();
-  if(map.getZoom()<15) return; const b=map.getBounds().pad(.1);
+  if(!CTX||map.getZoom()<15) return; const b=map.getBounds().pad(.1);
   RU.forEach((r,i)=>{ const [a,c,bb,d]=r.bb; if(!b.intersects([[a,c],[bb,d]])) return;
     L.polyline(r.l,{color:'#9e4622',weight:5,opacity:.55,dashArray:'2 7',lineCap:'round'})
       .bindTooltip(esc(r.n)+' · rua com história',{sticky:true})
@@ -1502,7 +1524,7 @@ function histTick(lat,lon,vel){
 // no mapa: as de perto a partir do zoom 14, as do carro (terras, serras, batalhas) a partir do zoom 10
 function drawHist(){
   if(!map||!HI.length) return; if(!hiLayer) hiLayer=L.layerGroup().addTo(map); hiLayer.clearLayers();
-  const z=map.getZoom(), b=map.getBounds().pad(.1); let n=0;
+  if(!CTX) return; const z=map.getZoom(), b=map.getBounds().pad(.1); let n=0;
   HI.forEach((h,i)=>{ if(z<(h.r>=1000?10:14)||!b.contains([h.lat,h.lon])||++n>200) return;
     L.marker([h.lat,h.lon],{icon:L.divIcon({className:'xi',html:'<span>'+HICO[h.p]+'</span>',iconSize:[22,22]}),keyboard:false,title:HINOME[h.p]+': '+h.t})
       .bindTooltip(esc(h.t)+' · '+HINOME[h.p].toLowerCase(),{direction:'top',offset:[0,-8]})
@@ -1543,7 +1565,7 @@ function epPopup(z,i){ return '<div class="lk" style="color:'+EPCOR[z.p]+'">'+EP
 // o 🕰️ no meio abre o texto. Os troços das cercas de Lisboa aparecem de perto (zoom 15).
 function drawEpocas(){
   if(!map||!EP.length) return; if(!epLayer) epLayer=L.layerGroup().addTo(map); epLayer.clearLayers();
-  const zm=map.getZoom(); if(zm<12) return; const b=map.getBounds().pad(.1);
+  const zm=map.getZoom(); if(!CTX||zm<12) return; const b=map.getBounds().pad(.1);
   EP.forEach((z,i)=>{ const [a,c,bb,d]=z.bb; if(!b.intersects([[a,c],[bb,d]])) return; if(z.km>5&&zm>14) return;
     L.polygon(z.a,{color:EPCOR[z.p],weight:1.5,opacity:.7,dashArray:z.ap?'5 5':null,fillColor:EPCOR[z.p],fillOpacity:.1,interactive:false}).addTo(epLayer);
     if(zm>=13||z.km>2) L.marker(z.c,{icon:L.divIcon({className:'xi',html:'<span style="border-color:'+EPCOR[z.p]+'">🕰️</span>',iconSize:[22,22]}),keyboard:false,title:z.f})
@@ -2376,6 +2398,15 @@ function chaoDe(lat,lon){
   if(!CHR) CHR=new Array(nl);
   if(!CHR[i]){ const r=[]; for(const t of CHAO.r[i].match(/[a-z_]\d*/g)) r.push(...Array(+(t.slice(1)||1)).fill(t[0])); CHR[i]=r; }
   const c=CHR[i][j]; return c&&c!=='_'?CHAO.k[c.charCodeAt(0)-97]:null;
+}
+// mapa limpo: a geologia que saiu do mapa aparece na ficha do local mais perto (até 1,5 km), no máximo duas
+function geoCtxCard(m){
+  if(!XT.length||!m||m.lat==null) return ''; const l=[];
+  for(const x of XT){ if(!x.ctx||Math.abs(x.lat-m.lat)>.015||Math.abs(x.lon-m.lon)>.02) continue; const d=dist(m.lat,m.lon,x.lat,x.lon); if(d<=1.5) l.push({x,d}); }
+  if(!l.length) return ''; l.sort((a,b)=>a.d-b.d);
+  return `<details class="lenda gen"><summary class="lk">🪨 A terra por baixo, aqui perto</summary>`+l.slice(0,2).map(o=>{ const t=(o.x.info||'').split(' · ').slice(1).join(', ');
+    return `<div class="gi"><div><b>${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)}</b> · a ${km(o.d)}${t?'<br><small>Geossítio: '+esc(t)+'</small>':''}</div></div>`; }).join('')+
+    `<div class="lf">Sítios de estudo da geologia: contam a história do chão, mesmo quando não há muito para ver de perto.</div></details>`;
 }
 function chaoCard(m){
   const g=chaoDe(m.lat,m.lon); if(!g) return ''; const n=CHAO.g[g];

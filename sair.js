@@ -111,14 +111,14 @@
     if(typeof map==='undefined'||!map||!prep()) return; if(!camada) camada=L.layerGroup().addTo(map); camada.clearLayers();
     if(map.getZoom()<10||(typeof ida!=='undefined'&&ida)) return;
     const bb=map.getBounds().pad(.05), vis=new Set(); let n=0;
-    for(const s of P.S){ if(!bb.contains([s.lat,s.lon])) continue; const k=s.e+'|'+(s.ref||s.dest); if(vis.has(k)) continue; vis.add(k); if(++n>150) break;
-      const st=sitios(s);
+    for(const s of P.S){ if(!bb.contains([s.lat,s.lon])) continue; const k=s.e+'|'+(s.ref||s.dest); if(vis.has(k)) continue; vis.add(k);
+      const st=sitios(s); if(!st.length&&!(typeof CTX!=='undefined'&&CTX)) continue; if(++n>150) break; // sem nada de valor: só com o contexto ligado
       L.marker([s.lat,s.lon],{icon:L.divIcon({className:'sairi'+(st.length?' bom':''),html:'<span>'+esc(s.ref||'↗')+'</span>',iconSize:[24,18]}),keyboard:false,title:rotulo(s)})
         .bindPopup(()=>'<b>'+esc(nomeE(s.e))+' · '+esc(rotulo(s))+'</b>'+(st.length?'<ul class="sairp">'+st.map(x=>`<li><a href="#" data-sair-m="${M.indexOf(x.m)}">${esc(nomeVis(x.m))}</a> · uns ${x.min} min</li>`).join('')+'</ul>':'<br>Nada classificado de grande valor a menos de '+RAIO+' km.')+
           `<br><a href="estradas/${slugE(nomeE(s.e))}/">${esc(nomeE(s.e))}, saída a saída</a>`,{maxWidth:280}).addTo(camada); }
   }
   const slugE=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  function ligarMapa(){ if(typeof map==='undefined'||!map){ setTimeout(ligarMapa,1500); return; } if(map._sair) return; map._sair=1; map.on('moveend',desenhar); desenhar(); }
+  function ligarMapa(){ if(typeof map==='undefined'||!map){ setTimeout(ligarMapa,1500); return; } if(map._sair) return; map._sair=1; map.on('moveend',desenhar); document.addEventListener('dc-ctx',desenhar); desenhar(); }
   document.addEventListener('click',ev=>{ const a=ev.target.closest&&ev.target.closest('[data-sair-m]'); if(!a) return; ev.preventDefault();
     const m=M[+a.dataset.sairM]; if(!m) return; if(typeof map!=='undefined'&&map) map.setView([m.lat,m.lon],14);
     if(typeof showHero==='function'){ showHero({m,d:pos?dist(pos.lat,pos.lon,m.lat,m.lon):0}); window.scrollTo(0,0); const mn=document.querySelector('main'); if(mn) mn.scrollTo(0,0); } });
