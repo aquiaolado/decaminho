@@ -18,6 +18,7 @@
       ['A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'],
       ['Da terra', 'da-terra/', 'Doces, queijos, enchidos e vinhos de cada terra.'],
       ['Natureza e percursos', 'natureza/', 'Áreas protegidas, percursos, cascatas, árvores notáveis.'],
+      ['Percursos pedestres', 'percurso/', 'Mais de mil trilhos com o traçado, o que há pelo caminho e GPS com voz.'],
       ['Terras', 'terras/', 'Uma página por concelho, com o que lá há.'],
       ['Portugal em 100 paragens', 'paragens/', 'A história do país, do distrito ou da tua terra, por ordem do tempo.'],
       ['Viagem às raízes', 'raizes/', 'A terra da família: a igreja, os registos e o que ver perto. Também em francês e inglês.'] ] },

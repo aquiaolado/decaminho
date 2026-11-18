@@ -62,7 +62,7 @@ def main():
             if t == 'percurso':
                 if x.get('ref') and x['ref'].lower() not in x['nome'].lower(): info.append(x['ref'])
                 info.append(f"{x['km']:.1f} km".replace('.', ',')); info.append('circular' if x.get('circular') else 'linear')
-                if x['id'].startswith('osm-r'): url = 'https://hiking.waymarkedtrails.org/#route?id=' + x['id'][5:]
+                url = 'percurso/#' + x['id']  # ficha própria com o traçado (18 nov 2026, ferramentas/percursos_site.py)
             elif t == 'area_protegida':
                 info.append(x.get('classe', 'Área protegida'))
                 if x.get('km2'): info.append(f"{x['km2']:,.0f} km²".replace(',', ' ') if x['km2'] >= 10 else f"{x['km2']:.1f} km²".replace('.', ','))

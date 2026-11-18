@@ -202,6 +202,10 @@ def lista(E, tipo, mostrar_desc=True):
     for x in xs:
         d = x[6] if mostrar_desc and len(x) > 6 and x[6] else ''
         u = x[7] if len(x) > 7 and x[7] else ''
+        # percursos (18 nov 2026): o nome abre a ficha do percurso no próprio site, com o traçado
+        if u.startswith('percurso/'):
+            li.append(f'<li data-f><a href="{P}{e(u)}">{e(x[0])}</a>' + (f' <small>{e(d)}</small>' if d else '') + '</li>')
+            continue
         extra = (f' <small>{e(d)}</small>' if d else '') + (f' · <a href="{e(u)}" rel="noopener">fonte</a>' if u else '')
         li.append(f'<li data-f><a href="{e(mapa(x[1], x[2], x[0]))}">{e(x[0])}</a>{extra}</li>')
     return xs, '<ul class="lst">' + ''.join(li) + '</ul>'
@@ -242,7 +246,7 @@ def natureza():
         partes.append(f'<details class="g" id="{k}"{" open" if k == "area_protegida" else ""}><summary>{e(n)} <small>{len(xs)}</small></summary>{ul}</details>')
     corpo = ['<h2>Natureza e percursos</h2><p class="lead">O que vale a pena ver lá fora: parques e reservas, percursos marcados, cascatas, árvores com história, miradouros e praias de rio.</p>',
              '<div class="resumo">' + ''.join(resumo) + '</div>',
-             '<p class="note">Toca num nome para o ver no mapa. Na ida, mostramos a natureza que fica no caminho.</p>',
+             '<p class="note">Toca num nome para o ver no mapa; nos percursos, abre a ficha com o traçado, o que há pelo caminho e o modo «Fazer este percurso». Na ida, mostramos a natureza que fica no caminho.</p>',
              filtro('Procurar um parque, um percurso, uma cascata…')] + partes
     corpo.append('<p class="note">OpenStreetMap (ODbL); ICNF e Turismo de Portugal (CC BY 4.0); Wikidata (CC0).</p>')
     escrever('natureza', 'Natureza e percursos', 'Áreas protegidas, percursos pedestres, cascatas, árvores notáveis, miradouros e praias fluviais de Portugal.', ''.join(corpo))
