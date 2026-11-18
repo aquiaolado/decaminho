@@ -12,6 +12,35 @@ header('X-Robots-Tag: noindex');
 $PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos', 'percurso'];  // percurso: «Fazer este percurso» (18 nov 2026)
 $PASTA = __DIR__ . '/contagem';
 
+// passeios e percursos feitos (18 nov 2026, pedido do Paulo: «sedimentar» os passeios pelo uso). Só totais, nunca a pessoa:
+//   POST/GET contar.php?p=<id>&a=c|f|e[&s=1,4] -> começou (c), acabou (f, com os números das paragens saltadas) ou ensaio em casa (e)
+//   GET      contar.php?ver=passeios           -> {passeios: {id: {c, f, e, s: {paragem: vezes saltada}}}}
+if (($_GET['ver'] ?? '') === 'passeios') {
+    header('Content-Type: application/json; charset=utf-8');
+    $f = "$PASTA/passeios.json"; $j = is_file($f) ? json_decode((string)file_get_contents($f), true) : [];
+    echo json_encode(['passeios' => (object)($j ?: [])], JSON_UNESCAPED_UNICODE); exit;
+}
+$pid = $_GET['p'] ?? '';
+if ($pid !== '') {
+    $a = $_GET['a'] ?? '';
+    if (!preg_match('/^(pe-[a-z0-9-]{2,70}|osm-r\d{1,12}|tdp-gr-\d{1,6})$/', $pid) || !in_array($a, ['c', 'f', 'e'], true)) { http_response_code(400); exit; }
+    $salt = [];
+    if ($a === 'f' && isset($_GET['s']) && preg_match('/^\d{1,2}(,\d{1,2}){0,39}$/', $_GET['s'])) $salt = array_unique(explode(',', $_GET['s']));
+    if (!is_dir($PASTA)) @mkdir($PASTA, 0755, true);
+    $h = @fopen("$PASTA/passeios.json", 'c+');
+    if ($h && flock($h, LOCK_EX)) {
+        $j = json_decode((string)stream_get_contents($h), true); if (!is_array($j)) $j = [];
+        if (isset($j[$pid]) || count($j) < 5000) {
+            $r = $j[$pid] ?? []; $r[$a] = ($r[$a] ?? 0) + 1;
+            foreach ($salt as $i) { $r['s'][$i] = ($r['s'][$i] ?? 0) + 1; }
+            $j[$pid] = $r;
+        }
+        ftruncate($h, 0); rewind($h); fwrite($h, json_encode($j)); fflush($h); flock($h, LOCK_UN);
+    }
+    if ($h) fclose($h);
+    http_response_code(204); exit;
+}
+
 if (isset($_GET['ver']) && $_GET['ver'] !== 'lugares') {
     header('Content-Type: application/json; charset=utf-8');
     $dias = [];
