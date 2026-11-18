@@ -50,6 +50,7 @@
       ['Álbum de fotos', 'palavras/#album', 'As tuas fotos, guardadas no aparelho.'],
       ['O teu ano', 'ano/', 'O resumo do teu ano no De Caminho, para guardar ou partilhar.'] ] },
     { id: 'mais', t: 'Mais', itens: [
+      ['Calendário do caminho', 'calendario/', 'Os dias do património e as épocas, mês a mês.'],
       ['Guia em papel', 'guia/', 'As paragens de uma vila ou concelho, para imprimir.'],
       ['Dia de cuidar o património', 'cuidar/', 'Fotografar, confirmar, contar e avisar, no teu concelho.'],
       ['Contribuir com dados', 'contribuir/', 'Câmaras, juntas, museus, associações ou particulares.'],

@@ -25,9 +25,9 @@ const dataPt=t=>t?new Date(t).toLocaleDateString('pt-PT',{weekday:'long',day:'nu
 // ---------- números ----------
 const concs={}; for(const x of ITENS){ const c=x.r[4]; if(c) (concs[c]=concs[c]||[]).push(x); }
 const totalConc={}; for(const r of RAW.d) if(r[4]) totalConc[r[4]]=(totalConc[r[4]]||0)+1;
-const PAS=FIM.passeios(), ACH=ESCONDIDOS.achados();
+const PAS=FIM.passeios(), ACH=ESCONDIDOS.achados(), SER=MEU.SERIE.estado();
 $('mnum').innerHTML=[[ITENS.length,ITENS.length===1?'sítio no diário':'sítios no diário'],[Object.keys(concs).length,'concelhos onde paraste'],
-  [RIT.km>=1?Math.round(RIT.km)+' km':'—','a pé, medidos pelo GPS'],[PAS.length,PAS.length===1?'passeio terminado':'passeios terminados'],[Object.keys(ACH).length,'selos escondidos']]
+  [RIT.km>=1?Math.round(RIT.km)+' km':'—','a pé, medidos pelo GPS'],[SER.esta+' de 3','sítios novos esta semana'],[SER.semanas,SER.semanas===1?'semana seguida (falhar uma não conta)':'semanas seguidas (falhar uma não conta)'],[PAS.length,PAS.length===1?'passeio terminado':'passeios terminados'],[Object.keys(ACH).length,'selos escondidos']]
   .map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
 
 // ---------- diário ----------
@@ -67,7 +67,7 @@ verDiario();
 (function(){ const L=Object.entries(concs).sort((a,b)=>b[1].length-a[1].length);
   if(!L.length){ $('mterras').innerHTML='<p class="note">A primeira paragem dá-te logo o título «De passagem».</p>'; return; }
   $('mterras').innerHTML=L.slice(0,40).map(([c,xs])=>{ const n=xs.length, T=TITULO.de(n,totalConc[c]); const prox=T.prox?`faltam ${T.prox.m-n} para «${T.prox.nome}»`:'o título mais alto';
-    return `<div class="it"><div class="x"><div class="n">${esc(c)}: ${esc(T.t||'')}</div><div class="w">${n} de ${totalConc[c]||n} sítios · ${prox}</div>${T.prox?`<div class="bar"><i style="width:${Math.round(100*n/T.prox.m)}%"></i></div>`:''}</div></div>`; }).join('')
+    const A=MEU.ANEIS.de(c); return `<div class="it">${A?MEU.ANEIS.svg(A):''}<div class="x"><div class="n">${esc(c)}: ${esc(T.t||'')}</div><div class="w">${n} de ${totalConc[c]||n} sítios · ${prox}</div>${T.prox?`<div class="bar"><i style="width:${Math.round(100*n/T.prox.m)}%"></i></div>`:''}</div></div>`; }).join('')
     +(L.length>40?`<p class="note">E mais ${L.length-40} terras.</p>`:''); })();
 
 // ---------- favoritos ----------
