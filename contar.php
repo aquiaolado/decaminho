@@ -5,7 +5,9 @@
 //   GET      contar.php?ver=1         -> totais dos últimos 90 dias, em JSON (são só números, podem ser públicos)
 //   POST/GET contar.php?l=Q123456     -> soma 1 às visitas desse sítio neste mês (18 nov 2026, pedido do Paulo: dados agregados
 //            de visitas para relatórios às câmaras e ao turismo). Só o código do sítio (QID da Wikidata ou S+SIPA), nunca a pessoa.
+//   POST/GET contar.php?l=CQ123456    -> o mesmo, mas parou de carro ao lado (3 min, «Parei aqui», 18 nov 2026).
 //   GET      contar.php?ver=lugares&mes=AAAA-MM -> visitas por sítio nesse mês; valores abaixo de 10 aparecem como "<10".
+//            O relatório legível (nomes, concelho, a pé e de carro) está em visitas/.
 // Os totais ficam em contagem/AAAA-MM-DD.json (pasta fechada ao público pelo .htaccess dela).
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
@@ -65,7 +67,8 @@ if (($_GET['ver'] ?? '') === 'lugares') {
 
 $l = $_GET['l'] ?? '';
 if ($l !== '') {
-    if (!preg_match('/^(Q\d{1,10}|S\d{1,7})$/', $l)) { http_response_code(400); exit; }
+    // C antes do código (CQ123): paragem de carro, «Parei aqui» (18 nov 2026); sem C: chegada a pé
+    if (!preg_match('/^C?(Q\d{1,10}|S\d{1,7})$/', $l)) { http_response_code(400); exit; }
     if (!is_dir($PASTA)) @mkdir($PASTA, 0755, true);
     $f = $PASTA . '/lugares-' . gmdate('Y-m') . '.json';
     $h = @fopen($f, 'c+');

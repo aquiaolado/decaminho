@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Visitas por sítio · De Caminho</title>
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<meta name="description" content="Visitas por sítio e por mês, somadas de todos: só totais, nunca dados de pessoas. Para câmaras, juntas e turismo.">
+<link rel="canonical" href="https://decaminho.pt/visitas/">
+<meta property="og:title" content="Visitas por sítio · De Caminho"><meta property="og:description" content="Visitas por sítio e por mês, somadas de todos: só totais, nunca dados de pessoas. Para câmaras, juntas e turismo."><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/visitas/"><meta property="og:image" content="https://decaminho.pt/marca/partilha.png"><meta name="twitter:card" content="summary">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+</header>
+<main>
+  <h2>Visitas por sítio</h2>
+  <p class="lead">Quantas visitas teve cada sítio, somadas de todas as pessoas que usam o De Caminho: chegadas a pé (passeio ou deriva) e paragens de carro ao lado (3 minutos). Não há aqui nenhum dado de pessoas: só totais por sítio e por mês, e os totais abaixo de 10 aparecem como «menos de 10».</p>
+  <p class="ctl"><label>Mês <select id="vmes"></select></label> <label>Concelho <select id="vconc"><option value="">todos</option></select></label> <button type="button" class="btnp" id="vcsv">⬇️ Folha de cálculo (CSV)</button> <button type="button" class="btnp" onclick="print()">🖨️ Imprimir</button></p>
+  <p id="vest" class="note" aria-live="polite">A carregar…</p>
+  <div id="vresumo"></div>
+  <div style="overflow-x:auto"><table id="vtab"></table></div>
+<style>
+select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);max-width:100%}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.btnp{border:0;cursor:pointer;font:inherit;font-weight:600;background:var(--soft);color:var(--acc);border-radius:999px;padding:7px 12px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px;background:var(--card)}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}td.n{text-align:right;white-space:nowrap}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}.res div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}.res b{display:block;font:600 26px Fraunces,serif;color:var(--acc)}
+@media print{header,footer,.dcm,.ctl button{display:none!important}body{background:#fff}}
+</style>
+
+</main>
+<script src="../locais.js?v=0"></script>
+<script src="visitas.js?v=1"></script>
+
+<footer><a href="../sobre/">Sobre</a> · <a href="../contacto/">Contacto</a> · <a href="../privacidade/">Privacidade</a><br>Totais anónimos do contador próprio do De Caminho (sem cookies). Dados do património: Património Cultural, I.P., SIPA e Wikidata.</footer>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

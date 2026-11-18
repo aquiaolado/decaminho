@@ -136,5 +136,12 @@ function vilas(){ if(VILAS) return VILAS; const A=.004,B=.005,G=new Map();
 const MISSAO={gerar,vilas,valor,feitas:()=>ler('dc_missoes',{}),
   marcar(id,i,total){ const m=ler('dc_missoes',{}); const o=m[id]||(m[id]={p:{}}); o.p[i]=hoje(); if(Object.keys(o.p).length>=total&&!o.fim) o.fim=hoje(); grava('dc_missoes',m); return o; }};
 
-window.MEU={RARIDADE,ESCONDIDOS,TITULO,FAVORITO,CONVERSA,FIM,MISSAO,linha,chave,ler,grava,dist,esc};
+// ---------- esquema de «Ler um monumento» para um sítio (precisa de palavras.js) ----------
+let PIDM=null;
+function esquema(r){ if(typeof PALAVRAS==='undefined') return null; if(!PIDM) PIDM=new Map(PALAVRAS.p.map(p=>[p[0],p]));
+  const t=String(r[0]+' | '+r[3]).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+  const e=PALAVRAS.e.find(e=>new RegExp(e[4]).test(t)); if(!e) return null;
+  return {id:e[0],nome:e[1],partes:e[5].map(id=>(PIDM.get(id)||[])[1]).filter(Boolean)}; }
+
+window.MEU={esquema,RARIDADE,ESCONDIDOS,TITULO,FAVORITO,CONVERSA,FIM,MISSAO,linha,chave,ler,grava,dist,esc};
 })();
