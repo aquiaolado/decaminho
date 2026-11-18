@@ -640,7 +640,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=d67b0af207'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=e6b61dd4ad'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -652,6 +652,9 @@ XT=EXTRAS.d.map(r=>({nome:r[0],lat:r[1],lon:r[2],t:EXTRAS.t[r[3]],hor:r[4]||'',q
 if(XP.length) XT.push(...XP);
 XT.forEach(x=>{ if(x.t==='geossitio') x.ctx=geoContexto(x); });
 XA=EXTRAS.a?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180; for(const r of an) for(const [la,lo] of r){a=Math.min(a,la);b=Math.max(b,la);c=Math.min(c,lo);d=Math.max(d,lo);} x.an=an; x.bb=[a,c,b,d]; return x; }):[]; }
+// esquema de «Ler um monumento» para os sítios da natureza e da camada 2 (18 nov 2026, pedido do Paulo)
+const XESQ={miradouro:['miradouro','Ler um miradouro'],praia:['praia','Ler uma praia'],praia_fluvial:['praia','Ler uma praia'],jardim:['jardim','Ler um jardim histórico'],arvore_notavel:['arvore','Ler uma árvore notável'],museu:['museu','Ler um museu']};
+const esqX=x=>XESQ[x.t]||(x.t==='geossitio'&&/gruta|algar|lapa/i.test(x.nome||'')?['gruta','Ler uma gruta']:x.t==='area_protegida'&&/serra/i.test(x.nome||'')?['serra','Ler uma serra']:/lagoa/i.test(x.nome||'')?['lagoa','Ler uma lagoa']:null);
 const XICO={miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️',geossitio:'🪨',geoparque:'⛰️'};
 const XNOME={miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia',geossitio:'Património geológico',geoparque:'Geoparque'};
 // Mapa limpo (18 nov 2026): o mapa principal mostra só o que se visita; o que é contexto (geologia de estudo, histórias à volta,
@@ -884,7 +887,7 @@ function drawX(){
     const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
       .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
     const perc=x.t==='percurso'&&/^percurso\/#/.test(x.url);
-    mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':''),{maxWidth:280});
+    mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+(esqX(x)?'<br><a href="ler/#'+esqX(x)[0]+'">📐 '+esc(esqX(x)[1])+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':''),{maxWidth:280});
     if(perc) mk.on('popupopen',()=>tracoPercurso(x.url.split('#')[1])).on('popupclose',()=>tracoPercurso(null));
     mk.addTo(xLayer); }
 }
@@ -1241,8 +1244,13 @@ function noNa(n){ const w=normG(String(n||'').split(/\s/)[0]), pl=/s$/.test(w)&&
 function esqDe(m){ if(!prepPal()) return []; const t=normG(m.nome+' | '+m.tipo); return PALAVRAS.e.filter(e=>new RegExp(e[4]).test(t)).slice(0,5); }
 function svgEsq(e){ return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${e[8].map(([x,y],i)=>`<g class="esqn" data-el="${e[5][i]}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y+3.6}" text-anchor="middle">${i+1}</text></g>`).join('')}</svg>`; }
 const fotoIn=(p,txt)=>`<label class="fot" title="Fotografar">${txt||'📷'}<input type="file" accept="image/*" capture="environment" data-fotop="${p||''}"></label>`;
+// 18 nov 2026 (pedido do Paulo): ao chegar a um sítio (passeio, deriva, «Parei aqui»), o esquema do tipo dele abre logo na ficha
+// e a voz diz o que procurar (esqVoz). ESQ_ABRIR guarda a chave do sítio onde se acabou de chegar.
+let ESQ_ABRIR=null;
+function esqVoz(m){ const es=esqDe(m); if(!es.length) return ''; ESQ_ABRIR=key(m); const e=es[0], ps=e[5].slice(0,3).map(id=>(PID.get(id)||[])[1]).filter(Boolean).map(x=>x.toLowerCase());
+  return ' Na ficha tens o esquema para '+e[1].replace(/^Ler /,'ler ')+(ps.length?': procura '+(ps.length>1?ps.slice(0,-1).join(', ')+' e '+ps[ps.length-1]:ps[0])+'.':'.'); }
 function esqCard(m){ const es=esqDe(m); if(!es.length) return '';
-  return `<details class="lenda esq" data-mvi="${M.indexOf(m)}"><summary>${es.map(e=>esc(e[1])).join(' · ')}</summary>${es.length>1?`<div class="esqt">${es.map((e,i)=>`<button type="button" data-esqt="${i}" aria-pressed="${!i}">${esc(e[1].replace(/^Ler um[a]? /,''))}</button>`).join('')}</div>`:''}
+  return `<details class="lenda esq" data-mvi="${M.indexOf(m)}"${ESQ_ABRIR===key(m)?' open':''}><summary>${es.map(e=>esc(e[1])).join(' · ')}</summary>${es.length>1?`<div class="esqt">${es.map((e,i)=>`<button type="button" data-esqt="${i}" aria-pressed="${!i}">${esc(e[1].replace(/^Ler um[a]? /,''))}</button>`).join('')}</div>`:''}
     ${es.map((e,i)=>`<div class="esqp" data-esq="${e[0]}"${i?' hidden':''}>${typeof LER!=='undefined'?LER.widget(e,{img:m.img?thumb(m.img,900):'',chave:m.img?'img:'+m.img:'',frase:false,lista:false}):svgEsq(e)}<p>${esc(e[3])} <a href="ler/#${e[0]}">Ver em grande e jogar</a></p><p class="lk">Procura isto quando entrares</p><ol>${e[5].map(id=>{ const p=PID.get(id); return `<li data-el="${id}"><button type="button" class="pal${DCV.conhece(id)?' sab':''}" data-pal="${id}">${esc(p[1])}</button> <span class="ok" hidden>✓</span> ${fotoIn(id)}</li>`; }).join('')}</ol><p class="note esqc"></p></div>`).join('')}
     <p class="note">Fotografa cada parte que encontrares: fica no teu álbum, presa à palavra e a este sítio. Com todas, ganhas o carimbo «${esc(es[0][2])}».</p></details>`; }
 function santoDe(m){ const g=(genDe(m)||{}).santo; const s=g&&g[0]&&prepPal()&&PSA.get(g[0].n[0]); return s||null; }
@@ -1914,7 +1922,7 @@ function pareiTick(la,lo,v){ const t=Date.now(); if(v!=null&&v>7){ PAREI.carro=t
   if(!PAREI.carro||t-PAREI.carro>20*60000||plan.run) return; if(v!=null&&v>1.2){ PAREI.parado=0; return; }
   if(!PAREI.parado){ PAREI.parado=t; let best=null,bd=.1; for(const m of M){ if(Math.abs(m.lat-la)>.001||Math.abs(m.lon-lo)>.0013) continue; const d=dist(la,lo,m.lat,m.lon); if(d<bd){bd=d;best=m;} } PAREI.sitio=best; return; }
   const m=PAREI.sitio; if(!m||t-PAREI.parado<3*60000||PAREI.feito.has(key(m))) return;
-  PAREI.feito.add(key(m)); viu(m); conta('paragem'); contaLugar(m,true); toast('Parei aqui: '+nomeVis(m)+' ficou no teu passaporte.'); }
+  PAREI.feito.add(key(m)); viu(m); conta('paragem'); contaLugar(m,true); toast('Parei aqui: '+nomeVis(m)+' ficou no teu passaporte.'); const ev=esqVoz(m); if(ev) speak(nomeVis(m)+'.'+ev); }
 function viu(m){ const k=key(m); if(!KNOWN.has(k)){ KNOWN.add(k); HIST[k]=Date.now(); if(typeof DCV!=='undefined') cartaSanto(m); } saveKnown(); verSelos(); }
 // ritmo: só os troços a andar (entre 1,5 e 7 km/h, com fixações a menos de 2 min); a partir de 1,5 km medidos passa a valer
 let ultFix=null;
@@ -2078,6 +2086,7 @@ async function planTick(){
     if(plan.pause&&plan.pause.after===i){ plan.pauseDone=true; }
     let msg='Chegaste a '+nomeVis(next.m).replace('…','')+'.';
     { const h=await historia(next.m,false); if(h) msg+=' '+h; const l=lendasDe(next.m).proprias[0]; if(l) msg+=' '+contaSe(l.r); }
+    msg+=esqVoz(next.m);
     if(plan.pause&&plan.pause.after===i) msg+=' A seguir, é hora da pausa.';
     speak(msg); renderPlan(); drawPlan(false); return; }
   const w=walkMin(pos,next), late=Math.round(nowMin()+w-next.arr);
@@ -2311,7 +2320,7 @@ function renderDeriva(){
 async function arriveDeriva(){
   const D=plan.deriva; const t=D.target; if(!t) return; D.seen.add(key(t.m)); viu(t.m); conta('paragem'); contaLugar(t.m); D.count++; D.target=null;
   if(watch==null) setPos(t.m.lat,t.m.lon,null);
-  let msg='Chegaste a '+nomeVis(t.m).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s;
+  let msg='Chegaste a '+nomeVis(t.m).replace('…','')+'. '+HINT[typeOf(t.m)]; const s=await story(t.m); if(s) msg+=' '+s; msg+=esqVoz(t.m);
   speak(msg); renderDeriva(); drawDeriva();
 }
 function derivaTick(){
