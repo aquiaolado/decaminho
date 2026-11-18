@@ -2,6 +2,8 @@
 // e freguesia ganha cor quando se passa por lá (GPS ligado, localStorage dc_rasto, gravado pelo index.html) e mais cor
 // quando se para (carimbos do passaporte, dc_colecoes) ou se marca «Já lá estive» (dc_descobrir). Tudo neste aparelho.
 // Em casa também serve: marcar as viagens de antes, escolher o concelho onde se vive e ver as freguesias que faltam.
+// 18 nov 2026 (modelo do mapa dos estados do Atlas Obscura): um toque marca ou tira o concelho, total sempre à vista,
+// imagem do mapa pintado para partilhar (canvas, feito no aparelho).
 (function(){
 const $=id=>document.getElementById(id), esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
@@ -25,23 +27,30 @@ for(const [la,lo] of paragens){ const i=onde(C,la,lo); if(i>=0) nivC[i]=2; }
 const nivel=i=>MAN.c[CONCELHOS.c[i][0]]?2:nivC[i];
 const COR=['#d9d3c7','#e3b27a','#7a2e1f'];
 
-const map=L.map('dmapa',{zoomControl:true}).setView([39.6,-8.0],7);
+const map=L.map('dmapa',{zoomControl:true,keyboard:false}).setView([39.6,-8.0],7);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:15,opacity:.5,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
 const camC=L.layerGroup().addTo(map), formas=[];
-function resumo(){ let n2=0,n1=0; for(let i=0;i<C.length;i++){ const v=nivel(i); if(v===2) n2++; else if(v===1) n1++; }
-  $('dres').innerHTML=n2||n1?`Conheces <b>${n2}</b> de ${C.length} concelhos${n1?` e já passaste por mais <b>${n1}</b>`:''}. ${n2+n1<C.length/10?'Há muito por descobrir!':n2+n1<C.length/2?'Bom caminho!':'Já conheces bem o país!'}`:
-    `Ainda não conheces nenhum concelho no De Caminho. Liga a viagem, carimba sítios no passaporte, ou toca num concelho e marca «Já lá estive».`; }
+function contas(){ let n2=0,n1=0; for(let i=0;i<C.length;i++){ const v=nivel(i); if(v===2) n2++; else if(v===1) n1++; } return [n2,n1]; }
+function resumo(){ const [n2,n1]=contas();
+  $('dnum').innerHTML=`<b>${n2}</b><span> de ${C.length}</span>`;
+  $('dres').innerHTML=n2||n1?`Já conheces <b>${n2}</b> dos ${C.length} concelhos${n1?` e passaste por mais <b>${n1}</b>`:''}. ${n2+n1<C.length/10?'Há muito por descobrir!':n2+n1<C.length/2?'Bom caminho!':'Já conheces bem o país!'}`:
+    `Toca nos concelhos onde já estiveste.`;
+  $('dpart').style.visibility=n2?'visible':'hidden'; info(); }
 function pintar(){ camC.clearLayers(); formas.length=0;
   C.forEach((c,i)=>{ const v=nivel(i), p=L.polygon(c.an,{color:'#fff',weight:.7,fillColor:COR[v],fillOpacity:v?.75:.55});
-    p.bindTooltip(esc(c.r[0]),{sticky:true}); p.on('click',()=>popup(i,p)); p.addTo(camC); formas[i]=p; });
+    p.bindTooltip(esc(c.r[0]),{sticky:true}); p.on('click',()=>popup(i)); p.addTo(camC); formas[i]=p; });
   resumo(); }
-function popup(i,p){ const nome=CONCELHOS.c[i][0], v=nivel(i), man=!!MAN.c[nome];
-  const div=document.createElement('div');
-  div.innerHTML=`<b>${esc(nome)}</b><br>${v===2?(man&&!nivC[i]?'Marcaste que já lá estiveste.':'Já paraste aqui.'):v===1?'Já passaste por aqui.':'Por descobrir.'}<br>
-    <button type="button" class="dbtn" data-m>${man?'Tirar a marca':'Já lá estive'}</button> <button type="button" class="dbtn" data-f>Freguesias</button><br><a href="../terras/${slug(nome)}/">O que ver em ${esc(nome)}</a>`;
-  div.querySelector('[data-m]').onclick=()=>{ if(man) delete MAN.c[nome]; else MAN.c[nome]=new Date().toISOString().slice(0,10); gravar('dc_descobrir',MAN); map.closePopup(); pintar(); };
-  div.querySelector('[data-f]').onclick=()=>{ map.closePopup(); $('dmeu').value=nome; freguesias(nome,true); };
-  p.bindPopup(div).openPopup(); }
+// um toque: marca ou tira «Já lá estive»; por baixo do mapa fica o concelho tocado, com ligações e «Desfazer»
+let ultimo=null;
+function popup(i,p){ const nome=CONCELHOS.c[i][0];
+  if(nivC[i]<2){ if(MAN.c[nome]) delete MAN.c[nome]; else MAN.c[nome]=new Date().toISOString().slice(0,10); gravar('dc_descobrir',MAN); }
+  ultimo=i; pintar(); }
+function info(){ const box=$('dtoque'); if(ultimo==null){ box.hidden=true; return; } const i=ultimo, nome=CONCELHOS.c[i][0], v=nivel(i), man=!!MAN.c[nome];
+  box.hidden=false;
+  box.innerHTML=`<b>${esc(nome)}</b>: ${nivC[i]===2?'já paraste aqui.':man?'marcado, já lá estiveste.':v===1?'já passaste por aqui.':'por descobrir.'}
+    ${nivC[i]<2?`<button type="button" class="dlink" data-m>${man?'Desfazer':'Marcar'}</button>`:''} · <a href="../terras/${slug(nome)}/">O que ver em ${esc(nome)}</a> · <button type="button" class="dlink" data-f>Freguesias</button>`;
+  const m=box.querySelector('[data-m]'); if(m) m.onclick=()=>popup(i);
+  box.querySelector('[data-f]').onclick=()=>{ $('dmeu').value=nome; freguesias(nome,true); $('dconc').scrollIntoView({behavior:'smooth'}); }; }
 // freguesias: só se carregam quando são precisas (ficheiro maior)
 let F=null, FL=null, camF=null;
 function carregarF(){ FL=FL||new Promise((ok,ko)=>{ const s=document.createElement('script'); s.src='../freguesias.js?v=f94dea9322'; s.onload=()=>{ F=prep(FREGUESIAS.f,5); ok(); }; s.onerror=ko; document.head.appendChild(s); }); return FL; }
@@ -64,6 +73,27 @@ function freguesias(nome,zoom){
     if(zoom) map.fitBounds(L.latLngBounds([[C[ci].bb[0],C[ci].bb[1]],[C[ci].bb[2],C[ci].bb[3]]]),{padding:[20,20]});
   }).catch(()=>{ $('dfreg').innerHTML='<p class="note">As freguesias não carregaram. Tenta mais tarde.</p>'; });
 }
+
+// imagem para partilhar: o continente grande, Madeira e Açores em caixas pequenas, e o total
+function imagem(){ const W=1080,H=1350,c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+  x.fillStyle='#f4efe4'; x.fillRect(0,0,W,H);
+  const caixas=[{bb:[36.9,-9.6,42.2,-6.15],r:[470,190,560,1000]},{bb:[32.35,-17.35,33.15,-16.2],r:[60,1000,260,150]},{bb:[36.9,-31.4,39.8,-24.9],r:[60,720,370,220]}];
+  for(const k of caixas){ const [a,b,cc,d]=k.bb, [rx,ry,rw,rh]=k.r, kx=Math.min(rw/(d-b),rh/(cc-a)/1.25);
+    const px=lo=>rx+(lo-b)*kx, py=la=>ry+(cc-la)*kx*1.25;
+    if(k!==caixas[0]){ x.strokeStyle='#d9cdb8'; x.lineWidth=2; x.strokeRect(rx-8,ry-8,(d-b)*kx+16,(cc-a)*kx*1.25+16); }
+    C.forEach((cn,i)=>{ const [la0,lo0,la1,lo1]=cn.bb; if(la1<a||la0>cc||lo1<b||lo0>d) return;
+      x.beginPath(); for(const anel of cn.an){ anel.forEach(([la,lo],j)=>j?x.lineTo(px(lo),py(la)):x.moveTo(px(lo),py(la))); x.closePath(); }
+      x.fillStyle=COR[nivel(i)]; x.fill('evenodd'); x.strokeStyle='#fff'; x.lineWidth=1; x.stroke(); }); }
+  const [n2]=contas();
+  x.fillStyle='#7a2e1f'; x.font='600 64px "Familjen Grotesk",Inter,sans-serif'; x.fillText('Já conheço '+n2+' dos '+C.length,60,100);
+  x.fillStyle='#665e52'; x.font='36px Inter,sans-serif'; x.fillText('concelhos de Portugal',60,150);
+  x.fillStyle='#23201b'; x.font='600 34px Inter,sans-serif'; x.fillText('Quantos conheces tu?',60,H-110);
+  x.fillStyle='#7a2e1f'; x.font='32px Inter,sans-serif'; x.fillText('decaminho.pt/descobrir',60,H-60);
+  return c; }
+$('dpart').onclick=async()=>{ const c=imagem(), [n2]=contas(), txt=`Já conheço ${n2} dos ${C.length} concelhos de Portugal. Quantos conheces tu? https://decaminho.pt/descobrir/`;
+  const blob=await new Promise(ok=>c.toBlob(ok,'image/png')); const f=new File([blob],'o-meu-mapa-de-caminho.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){ try{ await navigator.share({files:[f],text:txt}); return; }catch(e){ if(e&&e.name==='AbortError') return; } }
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=f.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),5000); };
 CONCELHOS.c.map(c=>c[0]).sort((a,b)=>a.localeCompare(b,'pt')).forEach(n=>{ const o=document.createElement('option'); o.value=o.textContent=n; $('dmeu').appendChild(o); });
 $('dmeu').onchange=()=>{ if($('dmeu').value) freguesias($('dmeu').value,true); };
 pintar();
