@@ -47,15 +47,15 @@ nav.menu a:hover{background:var(--bg2)}nav.menu a.mapa{box-shadow:inset 0 0 0 1.
 
 /* 1. hoje: uma paragem por dia, grande */
 .hoje{padding:28px 0 8px}
-.hoje .g{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.hoje .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:40px;align-items:center}
 .hoje .grande{position:relative;display:block;border-radius:var(--rad);overflow:hidden;min-height:540px;color:#fff;text-decoration:none;box-shadow:var(--sh)}
 .hoje .grande .foto{position:absolute;inset:0}.hoje .grande .alt{display:none}
 .hoje .grande::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.78))}
 .hoje .grande .t{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:32px 36px}
-.hoje .grande .k{color:#ffd7a8}.hoje .grande h1{font-size:clamp(34px,4.6vw,64px);line-height:1.02;margin:10px 0 12px;color:#fff}
+.hoje .grande .k{color:#ffd7a8}.hoje .grande h2{font-size:clamp(34px,4.6vw,64px);line-height:1.02;margin:10px 0 12px;color:#fff}
 .hoje .grande p{max-width:36em;font-size:17px;line-height:1.5;margin:0 0 18px;color:#f3eee6}
 .hoje .grande .btn.sec{color:#fff}
-.lado{display:flex;flex-direction:column;gap:18px}
+.lado{display:flex;flex-direction:column;gap:14px}.perg{font-size:clamp(44px,6vw,84px);line-height:.98;margin:6px 0 0}.lema{font:500 20px/1.35 var(--f-tit);color:var(--mut);margin:0 0 10px}.ida{display:flex;flex-direction:column;gap:10px}.ida label{display:flex;align-items:center;gap:12px;height:56px;padding:0 18px;border-radius:calc(var(--rad) + 4px);background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}.ida label span{font:600 13px var(--f-txt);color:var(--mut);width:34px}.ida input{flex:1;border:0;background:none;font:400 17px var(--f-txt);color:var(--ink);outline:none;min-width:0}.ida .btn{min-height:54px;font-size:16.5px;justify-content:center}.ou{color:var(--mut);font-size:15px;margin:6px 0 0}.ou a{color:var(--ink);font-weight:500}[data-estilo=guia] .ida label{border:2px solid var(--ink)}
 .lado .intro h2{font-size:clamp(28px,2.6vw,38px);line-height:1.08}.lado .intro p{color:var(--mut);margin:10px 0 0}
 .portas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .porta{display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:132px;padding:16px;border-radius:var(--rad);background:var(--card);border:1px solid var(--line);text-decoration:none;box-shadow:var(--sh)}
@@ -128,7 +128,7 @@ footer{margin-top:70px;padding:50px 0 40px;background:var(--bg2);border-top:1px 
 
 /* telemóvel: o mesmo conteúdo, primeiro o que serve em viagem */
 @media (max-width:900px){
-  .hoje .g{grid-template-columns:1fr}.hoje .grande{min-height:440px}.lado{order:-1}
+  .hoje .g{grid-template-columns:1fr}.hoje .grande{min-height:440px}
   .dia{grid-template-columns:1fr 1fr}.lendas{grid-template-columns:1fr}.ld:first-child{grid-row:auto}
   .terra{grid-template-columns:1fr 1fr}.ler,.mapa-b{grid-template-columns:1fr;padding:24px}.pass{grid-template-columns:1fr}
   .mapa-site{grid-template-columns:1fr 1fr}nav.menu a:not(.mapa){display:none}.busca{display:none}
@@ -156,17 +156,18 @@ footer{margin-top:70px;padding:50px 0 40px;background:var(--bg2);border-top:1px 
 <div class="w">
   <section class="hoje" aria-label="A paragem de hoje">
     <div class="g">
-      <a class="grande" id="hoje" href="#"></a>
       <div class="lado">
-        <div class="intro"><div class="k">Património de Portugal</div><h2>O que vale a pena ver no teu caminho. E em casa, também.</h2><p>Mais de 18 mil lugares, com a história de cada um contada em voz alta. Para levar na viagem ou para descobrir daqui.</p></div>
-        <div class="portas" id="ir">
-          <a class="porta" href="#"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8 16.5c4-1 2-6 8-8.5"/></svg><span><b>Vou de A a B</b><small>O que há no caminho e quanto desvia</small></span></a>
-          <a class="porta" href="#"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg><span><b>Perto de mim</b><small>Agora, com o GPS, em voz alta</small></span></a>
-          <a class="porta" href="#"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="m9 21 2.5-6 2.5 2v4M7 12l3-4 4 1 3 3"/></svg><span><b>Passear a pé</b><small>1 a 3 horas pelo centro histórico</small></span></a>
-          <a class="porta" href="#jogar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg><span><b>Jogar em casa</b><small>Sem GPS: ensaios, jogos e esquemas</small></span></a>
-        </div>
-        <div><div class="k" style="margin-bottom:10px">Nos próximos dias</div><div class="amanha" id="amanha"></div></div>
+        <div class="k">Património de Portugal, em voz alta</div>
+        <h1 class="perg">Para onde vais?</h1>
+        <p class="lema">Tudo o que vale a pena ver no caminho, e porquê.</p>
+        <form class="ida" onsubmit="return false">
+          <label><span>De</span><input placeholder="Aqui, onde estou" aria-label="De onde partes"></label>
+          <label><span>Para</span><input placeholder="Porto, Tomar, Serra da Estrela…" aria-label="Para onde vais"></label>
+          <button class="btn">Ver o que há no caminho</button>
+        </form>
+        <p class="ou">Ou então: <a href="#">perto de mim, agora</a> · <a href="#">passear a pé</a> · <a href="#jogar">jogar em casa</a> · <a href="#mapa">abrir o mapa</a></p>
       </div>
+      <a class="grande" id="hoje" href="#"></a>
     </div>
     <div class="nums" id="nums"></div>
   </section>
@@ -257,10 +258,10 @@ try { const e = localStorage.getItem('dc_prop_estilo') || new URLSearchParams(lo
 // hoje: muda todos os dias
 const dia = Math.floor(Date.now() / 864e5), H = P.hoje, h = H[dia % H.length];
 $('#hoje').innerHTML = foto(h.img, 1600, h.n).replace('class="foto"', 'class="foto" style="position:absolute;inset:0"') +
-  '<div class="t"><div class="k">A paragem de hoje · ' + esc(h.c) + '</div><h1>' + esc(h.n) + '</h1><p>' + esc(h.p) + '</p>' +
+  '<div class="t"><div class="k">A paragem de hoje · ' + esc(h.c) + '</div><h2>' + esc(h.n) + '</h2><p>' + esc(h.p) + '</p>' +
   '<span style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="btn" id="ouvir">▶ Ouvir a história</button><span class="btn sec">Como lá chegar</span></span></div>';
 let au; $('#ouvir').onclick = e => { e.preventDefault(); if (au && !au.paused) { au.pause(); e.target.textContent = '▶ Ouvir a história'; return; } au = au || new Audio('../audio/' + h.q + '.mp3'); au.play(); e.target.textContent = '❚❚ Pausa'; };
-$('#amanha').innerHTML = [1, 2, 3].map(i => { const x = H[(dia + i) % H.length]; return '<a href="#">' + foto(x.img, 300, x.n) + '<small>' + esc(x.n) + '</small></a>'; }).join('');
+if ($('#amanha')) $('#amanha').innerHTML = [1, 2, 3].map(i => { const x = H[(dia + i) % H.length]; return '<a href="#">' + foto(x.img, 300, x.n) + '<small>' + esc(x.n) + '</small></a>'; }).join('');
 const N = P.n;
 $('#nums').innerHTML = [[N.locais, 'lugares de património'], [N.voz, 'histórias em voz alta'], [N.lendas, 'lendas'], [N.esquemas, 'esquemas para ler monumentos'], [N.produtos, 'produtos da terra']].map(x => '<div><b>' + n(x[0]) + '</b><span>' + x[1] + '</span></div>').join('');
 // diário
