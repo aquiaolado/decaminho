@@ -24,17 +24,23 @@
   </a>
 </header>
 <main>
-  <h2>Mapa por descobrir</h2>
-  <p class="lead" id="dres">O mapa começa em branco. Cada concelho ganha cor quando passas por lá com a viagem ligada, e mais cor quando paras e carimbas um sítio no passaporte.</p>
+  <h2>Quantos dos 308 concelhos já conheces?</h2>
+  <p class="lead">Toca nos concelhos onde já estiveste e vê o teu total. Com a viagem ligada, o mapa também se pinta sozinho quando passas e quando paras.</p>
+  <div class="dtot"><div id="dnum" class="dnum" aria-live="polite"><b>0</b><span> de 308</span></div><p id="dres"></p><button type="button" class="dbtn" id="dpart" style="visibility:hidden">Partilhar o meu mapa</button></div>
   <div class="dleg"><span class="l0">por descobrir</span><span class="l1">passei</span><span class="l2">parei</span></div>
-  <div id="dmapa" class="dmapa" role="application" aria-label="Mapa dos concelhos de Portugal"></div>
+  <div id="dmapa" class="dmapa" role="application" aria-label="Mapa dos concelhos de Portugal: toca num concelho para o marcar"></div>
+  <p id="dtoque" class="dtoque" hidden></p>
   <div class="card" id="dconc">
     <p><b>O meu concelho.</b> <select id="dmeu" aria-label="O meu concelho"><option value="">escolhe…</option></select></p>
     <div id="dfreg"><p class="note">Escolhe o teu concelho para veres as freguesias que já conheces e as que te faltam.</p></div>
   </div>
-  <p class="note">Também podes tocar num concelho e marcar «Já lá estive», para as viagens de antes do De Caminho. Fica tudo guardado só neste aparelho: a tua posição não vai para nenhum servidor. Limites: OpenStreetMap (ODbL).</p>
+  <p class="note">Um toque marca um concelho como «já lá estive» (serve para as viagens de antes do De Caminho); outro toque tira a marca. Fica tudo guardado só neste aparelho: a tua posição não vai para nenhum servidor. Limites: OpenStreetMap (ODbL).</p>
 </main>
 <style>
+.dtot{position:sticky;top:0;z-index:500;background:var(--bg);display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line)}
+.dtot p{margin:0;flex:1;min-width:180px;min-height:3.2em}
+.dnum{font:600 40px/1 'Familjen Grotesk',Inter,sans-serif;color:var(--acc)}.dnum span{font-size:18px;color:var(--mut)}
+.dtoque{font-size:15px;margin:0 0 10px}.dlink{border:0;background:none;color:var(--acc);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
 .dmapa{height:min(70vh,560px);border-radius:12px;border:1px solid var(--line);margin:10px 0}
 .dleg{display:flex;gap:10px;font-size:14px;flex-wrap:wrap}.dleg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
 .dleg .l0::before{background:#d9d3c7}.dleg .l1::before{background:#e3b27a}.dleg .l2::before{background:#7a2e1f}
@@ -44,7 +50,7 @@ select{font:inherit;padding:6px 10px;border-radius:999px;border:1px solid var(--
 </style>
 <script src="../concelhos.js?v=f82297e1a7"></script>
 <script src="../lib/leaflet/leaflet.js"></script>
-<script src="descobrir.js?v=1"></script>
+<script src="descobrir.js?v=2"></script>
 <footer><a href="../sobre/">Sobre</a> · <a href="../contacto/">Contacto</a> · <a href="../privacidade/">Privacidade</a><br>Limites dos concelhos e das freguesias: © OpenStreetMap (ODbL). Mapa: © OpenStreetMap.</footer>
 <script src="../marca/lema.js"></script>
 </body>
