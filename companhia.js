@@ -90,6 +90,7 @@
   }
 
   function tick(){
+    if(window.RADIO&&RADIO.aTocar()) return;   // com a Rádio do caminho a tocar, a companhia fica calada
     const p=ondeEstou(false), t=agora();
     const gps=typeof watch!=='undefined'&&watch!=null;
     // fim da viagem: fecha o que ficou em aberto
@@ -133,10 +134,11 @@
   const box=document.createElement('div'); box.className='comp'; box.id='comp';
   box.innerHTML='<b>🎧 Companhia de viagem</b> <label><span class="sr">Quanto falar</span><select id="compm" aria-label="Quanto deve falar a companhia de viagem">'+
     Object.entries(NOMES).map(([k,v])=>'<option value="'+k+'"'+(k===modo?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
-    '<button type="button" id="compp" hidden>⏸ Pausar</button><button type="button" id="compj">Diz-me alguma coisa</button>'+
+    '<button type="button" id="compp" hidden>⏸ Pausar</button><button type="button" id="compj">Diz-me alguma coisa</button><button type="button" id="compr" title="As histórias gravadas, como música: no carro, o botão «seguinte» do volante passa à próxima">📻 Rádio do caminho</button>'+
     '<p class="ct" id="compt">Vai contando as histórias dos monumentos por onde passas (e a do sítio onde paras), coisas da terra, das lendas e do chão que pisas, com silêncios pelo meio. Em casa, fala do sítio que tens no mapa.</p>';
   const ancora=document.getElementById('hero'); if(ancora&&ancora.parentNode) ancora.parentNode.insertBefore(box,ancora);
   const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
+  document.getElementById('compr').onclick=()=>{ if(window.RADIO) RADIO.tocar(); else if(typeof toast==='function') toast('Um momento, a rádio ainda está a carregar.'); };
   function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; }
   function estado(){ bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa); }
   sel.onchange=()=>{ modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-(RIT[modo]||300)+20; estado(); if(typeof conta==='function') conta('companhia'); };

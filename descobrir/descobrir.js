@@ -26,6 +26,32 @@ for(const [la,lo] of rasto){ const i=onde(C,la,lo); if(i>=0&&nivC[i]<1) nivC[i]=
 for(const [la,lo] of paragens){ const i=onde(C,la,lo); if(i>=0) nivC[i]=2; }
 const nivel=i=>MAN.c[CONCELHOS.c[i][0]]?2:nivC[i];
 const COR=['#d9d3c7','#e3b27a','#7a2e1f'];
+// Desafiar um amigo (19 nov 2026, «ideias para um site incontornável», 5): os concelhos conhecidos vão dentro da própria
+// ligação (um bit por concelho, ~52 letras); quem a abre vê o mapa dos dois. Nada passa por um servidor.
+const b64=u=>btoa(String.fromCharCode(...u)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const deb64=t=>{ try{ const s=atob(t.replace(/-/g,'+').replace(/_/g,'/')); return Uint8Array.from(s,c=>c.charCodeAt(0)); }catch(e){ return null; } };
+const COR_D={ambos:'#7a2e1f',amigo:'#3b6ea5',eu:'#e3b27a',nada:'#d9d3c7'};
+let AMIGO=null, AMIGO_N='';
+{ const h=location.hash.match(/^#d=([\w-]+)(?:&n=([^&]*))?/); if(h){ const u=deb64(h[1]); if(u){ AMIGO=CONCELHOS.c.map((_,i)=>!!(u[i>>3]&(1<<(i&7)))); try{ AMIGO_N=decodeURIComponent(h[2]||'').slice(0,30); }catch(e){} } } }
+function corDesafio(i){ const eu=nivel(i)===2, ele=AMIGO[i]; return eu&&ele?COR_D.ambos:ele?COR_D.amigo:eu?COR_D.eu:COR_D.nada; }
+function comparar(){ const box=$('ddes'); let a=0,e=0,c=0; const soEle=[];
+  for(let i=0;i<C.length;i++){ const eu=nivel(i)===2, ele=AMIGO[i]; if(ele) a++; if(eu) e++; if(eu&&ele) c++; if(ele&&!eu) soEle.push(CONCELHOS.c[i][0]); }
+  const quem=AMIGO_N?esc(AMIGO_N):'O teu amigo';
+  box.hidden=false;
+  box.innerHTML=`<p><b>${quem} conhece ${a} concelhos; tu conheces ${e}.</b> ${c?`Têm ${c} em comum.`:'Ainda não têm nenhum em comum.'} ${e>a?'Vais à frente!':e===a?'Estão empatados.':`Falta${a-e>1?'m':''}-te ${a-e} para ${AMIGO_N?'apanhares '+esc(AMIGO_N):'o apanhares'}.`}</p>
+    ${soEle.length?`<p>Onde ${AMIGO_N?esc(AMIGO_N):'ele ou ela'} já esteve e tu não: ${soEle.slice(0,8).map(n=>`<a href="../terras/${slug(n)}/">${esc(n)}</a>`).join(', ')}${soEle.length>8?` e mais ${soEle.length-8}`:''}.</p>`:''}
+    <p class="lg"><span><i style="background:${COR_D.ambos}"></i>os dois</span><span><i style="background:${COR_D.amigo}"></i>só ${quem.toLowerCase()==='o teu amigo'?'o amigo':quem}</span><span><i style="background:${COR_D.eu}"></i>só tu</span></p>
+    <p><button type="button" class="dbtn" id="ddesv">Responder com o meu mapa</button> <button type="button" class="dlink" id="ddesx">Ver só o meu</button></p>`;
+  $('ddesv').onclick=desafiar; $('ddesx').onclick=()=>{ AMIGO=null; box.hidden=true; try{ history.replaceState(null,'',location.pathname); }catch(e){} pintar(); }; }
+function desafiar(){ const b=$('dtoque'); let nome=''; try{ nome=(localStorage.getItem('dc_desafio_nome')||''); }catch(e){}
+  b.hidden=false; b.innerHTML='<label>O teu nome, para o amigo saber quem o desafia (podes deixar em branco): <input id="ddesn" maxlength="30" style="padding:6px 8px;border:1px solid var(--line);border-radius:6px;font:inherit"></label> <button type="button" class="dbtn" id="ddesgo">Enviar desafio</button>';
+  $('ddesn').value=nome; $('ddesgo').onclick=()=>enviarDesafio($('ddesn').value); }
+async function enviarDesafio(n){ const u=new Uint8Array(Math.ceil(C.length/8)); for(let i=0;i<C.length;i++) if(nivel(i)===2) u[i>>3]|=1<<(i&7);
+  const nome=String(n||'').trim().slice(0,30); try{ localStorage.setItem('dc_desafio_nome',nome); }catch(e){}
+  const url='https://decaminho.pt/descobrir/#d='+b64(u)+(nome?'&n='+encodeURIComponent(nome):''), [n2]=contas(), txt=`Conheço ${n2} dos ${C.length} concelhos de Portugal. E tu? Vê os nossos mapas lado a lado:`;
+  try{ if(navigator.share){ await navigator.share({title:'De Caminho',text:txt,url}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
+  try{ await navigator.clipboard.writeText(txt+' '+url); alertar('Ligação copiada. Cola-a numa mensagem ao teu amigo.'); }catch(e){ alertar(url); } }
+function alertar(t){ const b=$('dtoque'); b.hidden=false; b.textContent=t; }
 
 const map=L.map('dmapa',{zoomControl:true,keyboard:false}).setView([39.6,-8.0],7);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:15,opacity:.5,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
@@ -35,9 +61,9 @@ function resumo(){ const [n2,n1]=contas();
   $('dnum').innerHTML=`<b>${n2}</b><span> de ${C.length}</span>`;
   $('dres').innerHTML=n2||n1?`Já conheces <b>${n2}</b> dos ${C.length} concelhos${n1?` e passaste por mais <b>${n1}</b>`:''}. ${n2+n1<C.length/10?'Há muito por descobrir!':n2+n1<C.length/2?'Bom caminho!':'Já conheces bem o país!'}`:
     `Toca nos concelhos onde já estiveste.`;
-  $('dpart').style.visibility=n2?'visible':'hidden'; info(); }
+  $('dpart').style.visibility=$('ddesb').style.visibility=n2?'visible':'hidden'; info(); if(AMIGO) comparar(); }
 function pintar(){ camC.clearLayers(); formas.length=0;
-  C.forEach((c,i)=>{ const v=nivel(i), p=L.polygon(c.an,{color:'#fff',weight:.7,fillColor:COR[v],fillOpacity:v?.75:.55});
+  C.forEach((c,i)=>{ const v=nivel(i), cor=AMIGO?corDesafio(i):COR[v], p=L.polygon(c.an,{color:'#fff',weight:.7,fillColor:cor,fillOpacity:v||(AMIGO&&AMIGO[i])?.75:.55});
     p.bindTooltip(esc(c.r[0]),{sticky:true}); p.on('click',()=>popup(i)); p.addTo(camC); formas[i]=p; });
   resumo(); }
 // um toque: marca ou tira «Já lá estive»; por baixo do mapa fica o concelho tocado, com ligações e «Desfazer»
@@ -90,6 +116,7 @@ function imagem(){ const W=1080,H=1350,c=document.createElement('canvas'); c.wid
   x.fillStyle='#23201b'; x.font='600 34px Inter,sans-serif'; x.fillText('Quantos conheces tu?',60,H-110);
   x.fillStyle='#7a2e1f'; x.font='32px Inter,sans-serif'; x.fillText('decaminho.pt/descobrir',60,H-60);
   return c; }
+$('ddesb').onclick=desafiar;
 $('dpart').onclick=async()=>{ const c=imagem(), [n2]=contas(), txt=`Já conheço ${n2} dos ${C.length} concelhos de Portugal. Quantos conheces tu? https://decaminho.pt/descobrir/`;
   const blob=await new Promise(ok=>c.toBlob(ok,'image/png')); const f=new File([blob],'o-meu-mapa-de-caminho.png',{type:'image/png'});
   if(navigator.canShare&&navigator.canShare({files:[f]})){ try{ await navigator.share({files:[f],text:txt}); return; }catch(e){ if(e&&e.name==='AbortError') return; } }

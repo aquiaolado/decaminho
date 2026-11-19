@@ -412,6 +412,9 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .emapa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding:44px;border-radius:8px;background:#17252a;color:#eef3f2}
 #entrada .emapa h2{font:600 clamp(28px,3vw,42px)/1.05 Fraunces,serif;color:#fff;margin:8px 0 10px}#entrada .emapa p{color:#bcd0cf;margin-bottom:18px}#entrada .emapa .k{color:#f0a24a}#entrada .emapa svg{width:100%;max-width:300px;height:auto;justify-self:center}
 #entrada .emapa .ebtn{background:#f0a24a;color:#1a1206}
+#entrada .eagora .esh{flex-wrap:wrap}#entrada .eagb{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#entrada .eagb form{display:flex;gap:6px}#entrada .eagb input{padding:9px 12px;border:1px solid var(--line);border-radius:6px;font:inherit;width:11em;background:var(--card);color:inherit}#entrada .eag{min-height:0}#entrada .eagv{color:var(--mut);grid-column:1/-1}
+.navl{display:flex;flex-direction:column;gap:4px;max-height:220px;overflow:auto;margin:6px 0;font-size:14px}.idanav{margin-top:10px}
+.radio{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:3100;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 12px;border-radius:14px;background:var(--ink);color:var(--bg);box-shadow:0 6px 24px rgba(0,0,0,.3)}.radio .rk{font-size:12px;opacity:.8}.radio .rt{flex:1;min-width:0;text-align:left;background:none;border:0;color:inherit;font:600 15px/1.2 Inter,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.radio .rt small{font-weight:400;opacity:.75}.radio .rb{display:flex;gap:4px}.radio .rb button{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:inherit;font-size:17px;cursor:pointer}.radio .rn{flex-basis:100%;opacity:.8}@media(min-width:761px){.radio{left:auto;right:24px;width:460px}}
 #entrada .epass{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#entrada .epass .ecd{min-height:0}
 #entrada .eler[hidden],#entrada .eepoca[hidden]{display:none}
 #entrada .eler{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:36px 0}#entrada .eler h3{font:600 30px/1.15 Fraunces,serif;margin:0 0 10px}
@@ -515,10 +518,16 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
           <form id="esf" role="search"><input id="eq" placeholder="Uma terra ou um monumento" aria-label="Para onde vais" autocomplete="off"><button class="ebtn">Ver</button></form>
           <button type="button" class="ebtn sec" id="ego"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg> Ver o que há perto de mim</button>
         </div>
-        <p class="eou">Ou então: <button type="button" class="elnk" data-modo="gps">na estrada, com GPS</button> · <button type="button" class="elnk" data-modo="pe">passear a pé</button> · <button type="button" class="elnk" data-jogar>jogar em casa</button> · <button type="button" class="elnk" id="emap">explorar o mapa</button></p>
+        <p class="eou">Ou então: <button type="button" class="elnk" data-modo="gps">na estrada, com GPS</button> · <button type="button" class="elnk" data-modo="pe">passear a pé</button> · <button type="button" class="elnk" data-jogar>jogar em casa</button> · <button type="button" class="elnk" data-sabado>o meu sábado</button> · <button type="button" class="elnk" data-radio>ouvir a rádio do caminho</button> · <button type="button" class="elnk" id="emap">explorar o mapa</button></p>
       </div>
       <a class="ehoje" id="ehoje" href="#mapa"><div class="t"><div class="k">A paragem de hoje</div><h2>…</h2></div></a>
     </div>
+
+    <section class="es eagora" id="eagora" aria-labelledby="t-ago" hidden>
+      <div class="esh"><div><div class="k">Só hoje, só agora</div><h2 id="t-ago">Agora perto de ti</h2><p id="eagp"></p></div>
+        <div class="eagb"><button type="button" class="ebtn sec" id="eaggps">📍 Perto de mim</button><form id="eagf" autocomplete="off"><input id="eagq" placeholder="Ou a tua terra" aria-label="A tua terra"><button class="ebtn sec">Ver</button></form></div></div>
+      <div class="edia" id="eagl"></div>
+    </section>
 
     <div class="enum">
       <div><b id="encnt">18 mil</b><span>lugares de património</span></div>
@@ -711,7 +720,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=02e22b14bd',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=6010dad3ef',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=332954f171',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=02e22b14bd',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=6010dad3ef',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=730dc71f1a',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=9402fb6822',radio:'radio.js?v=fd9940b29c',sabado:'sabado.js?v=fe4a963458'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -2667,8 +2676,8 @@ function renderIda(){
   $('list').innerHTML=`<div class="ida"><div class="kick">A tua ida</div><h2>${esc(I.la)} → ${esc(I.lb)}</h2>
     <p class="meta">${res} ${st.length?`Escolhemos ${st.length} paragens que valem a pena, repartidas pelo caminho. Toca numa para saberes mais.`:'Não encontrámos património classificado perto deste caminho. Experimenta dar mais tempo para paragens.'}</p>
     <div class="idaf" role="radiogroup" aria-label="Tempo para paragens">${[[1,'Pouco tempo'],[2,'Umas horas'],[3,'O dia todo']].map(([v,t])=>`<button type="button" role="radio" aria-checked="${v==I.f}" class="${v==I.f?'on':''}" data-f="${v}">${t}</button>`).join('')}</div>
-    <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button>${st.length?'<button type="button" id="idapostal">✉️ Postal da ida</button>':''}<button type="button" id="idax">Fechar</button></div>
-    <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div></div>
+    <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button>${st.length?'<button type="button" id="idapostal">✉️ Postal da ida</button>':''}<button type="button" id="idanav">🧭 Levar para o GPS</button><button type="button" id="idaradio">📻 Ouvir a ida</button><button type="button" id="idax">Fechar</button></div>
+    <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div><div class="idanav" id="idanavb" hidden></div></div>
     ${typeof JOGO!=='undefined'?JOGO.altsHtml(I):''}
     ${pausasHtml(I)}${typeof SAIR!=='undefined'&&typeof SAIDAS!=='undefined'?SAIR.idaHtml(I):''}${typeof CARREGAR!=='undefined'?CARREGAR.idaHtml(I):''}<h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
@@ -2682,6 +2691,8 @@ function renderIda(){
   $('idaqr').onclick=()=>{ const b=$('idaqrb'); b.hidden=!b.hidden; if(!b.hidden) qrEm($('idaqrc'),idaUrl()); };
   $('idaurl').onfocus=e=>e.target.select();
   if($('idapostal')) $('idapostal').onclick=()=>postalIda(I);
+  $('idaradio').onclick=()=>{ if(typeof RADIO!=='undefined') RADIO.tocar({ida:I}); else toast('Um momento, ainda está a carregar.'); };
+  $('idanav').onclick=()=>{ if(typeof AGORA!=='undefined') AGORA.navIda(I,$('idanavb')); else toast('Um momento, ainda está a carregar.'); };
   $('idaens').onclick=()=>{ if(typeof JOGO!=='undefined') JOGO.ensaio(); else toast('Um momento, a viagem de ensaio ainda está a carregar.'); };
   if(typeof JOGO!=='undefined') JOGO.ligarIda(I);
 }
@@ -2773,6 +2784,7 @@ function idaDoEndereco(){
   function rota(){ const h=location.hash; let r;
     if(h==='#mapa'){ fechar(); limpa(); return; }
     if(h==='#inicio'){ limpa(); mostrar(); return; }
+    if(h==='#agora'){ limpa(); mostrar(); setTimeout(()=>{ const a=$('eagora'); if(a&&!a.hidden) a.scrollIntoView({block:'start'}); },400); return; }
     if((r=h.match(/^#ir=(ab|gps|pe|surp)$/))){ limpa(); modo(r[1]); return; }
     if((r=h.match(/^#ponto=(-?[\d.]+),(-?[\d.]+)(?:,(.*))?$/))){ fechar(); let n=''; try{ n=decodeURIComponent(r[3]||''); }catch(e){} goTo({lat:+r[1],lon:+r[2],focus:true},n||'Aqui'); return; }
   }
