@@ -94,7 +94,7 @@
   function pecas(f){ const out = []; for(const k of Object.keys(PECA)) if(f.has(k)) out.push(k); if(!f.has('ftri') && !f.has('fcur')) out.unshift('emp'); return out; }
   const CSS = `.desmc .desm{max-width:420px;width:100%;display:block;margin:6px auto}.desmc .dmk{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
 .desmc .dmk button{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--card);color:var(--ink);cursor:pointer}.desmc .dmk button.on{background:var(--acc);color:var(--card,#fff);border-color:var(--acc)}
-.desmc .dmx{min-height:20px;font-size:14px}
+.desmc .dmx{min-height:20px;font-size:14px}.desmc .desp{max-width:420px;width:100%;display:block;margin:6px auto;border-radius:8px}
 .desmc .dme fieldset{border:1px solid var(--line);border-radius:10px;margin:6px 0;padding:4px 10px}.desmc .dme legend{font-size:13px;color:var(--mut)}.desmc .dme label{display:inline-flex;gap:4px;align-items:center;margin:3px 10px 3px 0;font-size:14px}`;
   function estilo(){ if(typeof document === 'undefined' || document.getElementById('desmcss')) return; if(window.LER && LER.estilo) LER.estilo(); const s = document.createElement('style'); s.id = 'desmcss'; s.textContent = CSS; document.head.appendChild(s); }
   function legenda(f){ return pecas(f).map(k => `<button type="button" data-dmk="${PECA[k === 'emp' ? 'emp' : k][0]}">${esc(PECA[k][1])}</button>`).join(''); }
@@ -136,9 +136,28 @@
         location.href = 'mailto:estamos@decaminho.pt?subject=' + encodeURIComponent('Desenho: ' + c.dataset.nome) + '&body=' + encodeURIComponent(corpo); } });
     document.addEventListener('change', ev => { const c = ev.target.closest && ev.target.closest('.desmc'); if(!c || !ev.target.closest('.dme')) return; const f = lerEditor(c); guarda(c.dataset.q, codigo(f)); redesenha(c, f); });
   }
+
+  // planta vista de cima: o contorno do edifício no OpenStreetMap (plantas/N.json, ferramentas/plantas_site.py); só se carrega ao abrir
+  const EDIF = /igreja|capela|ermida|mosteiro|convento|castelo|pal[aá]cio|forte|fortaleza|\btorre|solar|pa[cç]o|santu[aá]rio|bas[ií]lica|matriz|\bs[ée]\b|teatro|mercado|esta[cç][aã]o|farol|c[aâ]mara|museu|hospital|quartel|cadeia|casa|edif[ií]cio|biblioteca|escola|moinho|aqueduto|templo|termas/i;
+  const PCACHE = {};
+  const parte = q => { const i = +q.slice(1) % 16; return PCACHE[i] || (PCACHE[i] = fetch((window.DC_RAIZ || (location.pathname.split('/').length > 2 ? '../' : '')) + 'plantas/' + i + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))); };
+  function plantaSvg(pl){ const ps = pl.p; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; ps.forEach(p => p.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }));
+    const W = 320, H = 240, pad = 26, k = Math.min((W - 2 * pad) / Math.max(x1 - x0, 1), (H - 2 * pad - 10) / Math.max(y1 - y0, 1)), ox = W / 2 - (x0 + x1) / 2 * k, oy = (H - 10) / 2 + (y0 + y1) / 2 * k;
+    const d = p => 'M' + p.map(([x, y]) => (ox + x * k).toFixed(1) + ' ' + (oy - y * k).toFixed(1)).join('L') + 'Z';
+    const larg = (x1 - x0), alvo = larg / 4, nice = [2, 5, 10, 20, 25, 50, 100, 200, 500].find(n => n >= alvo) || 500, bl = nice * k;
+    return `<svg class="esqs cor desp" viewBox="0 0 ${W} ${H}" role="img" aria-label="Planta do edifício vista de cima"><rect width="${W}" height="${H}" fill="var(--m-chao)"/>
+      ${ps.slice(1).map(p => `<path d="${d(p)}" fill="var(--m-piso)" stroke="var(--m-gra2)" stroke-width="1"/>`).join('')}<path d="${d(ps[0])}" fill="var(--m-cal)" stroke="var(--m-poche)" stroke-width="2.4" stroke-linejoin="round"/>
+      <g transform="translate(${W - 22} 26)"><path d="M0 -14L6 6L0 2L-6 6Z" fill="var(--m-poche)"/><text y="-17" font-size="10" text-anchor="middle" fill="var(--m-poche)" font-family="Inter,sans-serif">N</text></g>
+      <g transform="translate(14 ${H - 14})"><rect width="${(bl / 2).toFixed(1)}" height="4" fill="var(--m-poche)"/><rect x="${(bl / 2).toFixed(1)}" width="${(bl / 2).toFixed(1)}" height="4" fill="var(--m-cal)" stroke="var(--m-poche)" stroke-width=".8"/><text x="${bl.toFixed(1)}" y="-3" font-size="9" text-anchor="end" fill="var(--m-poche)" font-family="Inter,sans-serif">${nice} m</text></g></svg>`; }
+  function plantaCard(m){ if(!m || !m.qid || !EDIF.test((m.nome || '') + ' ' + (m.tipo || ''))) return ''; estilo();
+    return `<details class="lenda desmc despc" data-q="${esc(m.qid)}"><summary>Planta vista de cima</summary><div class="dpl"><p class="note">A carregar…</p></div></details>`; }
+  if(typeof document !== 'undefined') document.addEventListener('toggle', ev => { const c = ev.target; if(!c.classList || !c.classList.contains('despc') || !c.open || c.dataset.ok) return; c.dataset.ok = 1;
+    parte(c.dataset.q).then(o => { const pl = o[c.dataset.q], el = c.querySelector('.dpl');
+      el.innerHTML = pl ? plantaSvg(pl) + `<p class="note">O contorno de fora do edifício, visto de cima, com cerca de ${Math.round(pl.m)} m de ponta a ponta${pl.p.length > 1 ? '; a cinzento, os edifícios colados a ele' : ''}. As paredes de dentro não aparecem. Contorno © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contribuidores OpenStreetMap</a> (ODbL).</p>`
+        : '<p class="note">Ainda não temos a planta deste edifício: o OpenStreetMap ainda não tem o contorno.</p>'; }); }, true);
   function colorir(s, nome){ const j = window.open('', '_blank'); if(!j) return; const t = s.outerHTML.replace(/url\(#[^)]+\)/g, '#fff');
     j.document.write(`<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Para colorir · De Caminho</title><style>@page{size:A4;margin:14mm}body{margin:0;font:12pt Georgia,serif;text-align:center}
 svg{width:100%;max-width:180mm;--ink:#000}svg *{fill:#fff!important;opacity:1!important}svg .ln,svg path,svg rect,svg circle,svg ellipse{stroke:#000!important;stroke-width:1!important}svg>rect{stroke:none!important}
 .bar{padding:10px}@media print{.bar{display:none}}</style></head><body><div class="bar"><button onclick="print()">🖨 Imprimir ou guardar em PDF</button></div><h1>${esc(nome || 'A minha igreja')}</h1>${t}<p style="font-size:9pt;color:#555">Pinta a fachada como a vês. Desenho aproximado De Caminho · decaminho.pt · CC BY 4.0</p></body></html>`); j.document.close(); }
-  if(typeof window !== 'undefined') window.Desenho = {svg, card, de, pecas, codigo, VALIDOS};
+  if(typeof window !== 'undefined') window.Desenho = {svg, card, de, pecas, codigo, VALIDOS, plantaCard};
 })();
