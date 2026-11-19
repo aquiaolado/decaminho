@@ -711,7 +711,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=02e22b14bd',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=ec0a49ed5e',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=02e22b14bd',series:'series.js?v=2d30a6026c',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=874f1b749a',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=e031bce0f2',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=332954f171',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -1454,8 +1454,14 @@ function falar(txt,b,depois,audio){ calar();
 const AUDIO_VOZ={};
 fetch('audio/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_VOZ,j)).catch(()=>{});
 const audioDe=m=>m&&m.qid&&AUDIO_VOZ[m.qid]?'audio/'+m.qid+'.mp3?v='+AUDIO_VOZ[m.qid]:null;
+// histórias curtas gravadas com a voz Raquel (audio/contos/, 19 nov 2026): o ficheiro diz o nome, o título e a história
+const AUDIO_CONTOS={};
+fetch('audio/contos/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_CONTOS,j)).catch(()=>{});
+const contoChave=m=>typeof CONTOS==='undefined'||!m||!m.qid?null:CONTOS[m.qid+'|'+m.nome]?m.qid+'|'+m.nome:CONTOS[m.qid]?m.qid:null;
+const audioConto=m=>{ const k=contoChave(m), f=k&&k.replace(/[^\w-]/g,'_'); return f&&AUDIO_CONTOS[f]?'audio/contos/'+f+'.mp3?v='+AUDIO_CONTOS[f]:null; };
+const contoTexto=m=>{ const c=contoDe(m); return c?nomeVis(m).replace('…','')+'. '+c[0]+'. '+c[1].replace(/\n+/g,' '):''; };
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-conto]'); if(!b) return;
-  if(FALA===b){ calar(); return; } const m=M[+b.dataset.conto], c=m&&contoDe(m); if(!c) return; falar(c[0]+'. '+c[1].replace(/\n+/g,' '),b); conta('conto'); });
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.conto]; if(!m||!contoDe(m)) return; falar(contoTexto(m),b,null,audioConto(m)); conta('conto'); });
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
   if(FALA===b){ calar(); return; } const m=M[+b.dataset.ouvir]; if(!m) return; const t=await historia(m,true), au=audioDe(m);
   // com voz gravada: o ficheiro diz o nome e o «porquê parar»; o resto (lenda, notas, palavras) segue com a voz do aparelho
