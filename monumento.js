@@ -12,7 +12,14 @@
     gal: ['glossario-galile', 'Galilé ou alpendre'], n3: ['glossario-naves-laterais', 'Três naves'], pin: ['glossario-pinaculo', 'Pináculos'], azu: ['glossario-azulejo', 'Azulejo na fachada'],
     pil: ['glossario-pilastra', 'Pilastras e cunhais'], nic: ['glossario-nicho', 'Nicho'], jan: ['glossario-janelas-altas', 'Janelas']};
   const ESTILO = {rom: 'românico', got: 'gótico', man: 'manuelino', ren: 'renascimento ou maneirismo', bar: 'barroco'};
-  const de = m => typeof DESENHOS !== 'undefined' && m && m.qid && DESENHOS[m.qid] ? new Set(DESENHOS[m.qid].split('.')) : null;
+  // a correção feita neste telemóvel («Está diferente?») vale mais do que a das descrições
+  const LS = 'dc_desenho', meus = () => { try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch(e){ return {}; } };
+  const guarda = (q, c) => { try { const o = meus(); if(c) o[q] = c; else delete o[q]; localStorage.setItem(LS, JSON.stringify(o)); } catch(e){} };
+  const original = m => typeof DESENHOS !== 'undefined' && m && m.qid && DESENHOS[m.qid] ? DESENHOS[m.qid] : null;
+  const de = m => { const c = m && m.qid && (meus()[m.qid] || original(m)); return c ? new Set(c.split('.')) : null; };
+  // igrejas e capelas sem desenho: quem lá está pode desenhá-las
+  const TEMPLO = /igreja|capela|ermida|mosteiro|convento|santu[aá]rio|\bs[ée]\b|basílica|matriz/i;
+  const base = m => (/capela|ermida/i.test((m.nome || '') + ' ' + (m.tipo || '')) ? 'cap.sin.apl' : 'igr.t1.ftri.apl.jan');
   const g = (el, h) => `<g class="esqp" data-el="${el}">${h}</g>`;
   const ln = 'class="ln"';
 
@@ -87,22 +94,51 @@
   function pecas(f){ const out = []; for(const k of Object.keys(PECA)) if(f.has(k)) out.push(k); if(!f.has('ftri') && !f.has('fcur')) out.unshift('emp'); return out; }
   const CSS = `.desmc .desm{max-width:420px;width:100%;display:block;margin:6px auto}.desmc .dmk{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
 .desmc .dmk button{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--card);color:var(--ink);cursor:pointer}.desmc .dmk button.on{background:var(--acc);color:var(--card,#fff);border-color:var(--acc)}
-.desmc .dmx{min-height:20px;font-size:14px}`;
+.desmc .dmx{min-height:20px;font-size:14px}
+.desmc .dme fieldset{border:1px solid var(--line);border-radius:10px;margin:6px 0;padding:4px 10px}.desmc .dme legend{font-size:13px;color:var(--mut)}.desmc .dme label{display:inline-flex;gap:4px;align-items:center;margin:3px 10px 3px 0;font-size:14px}`;
   function estilo(){ if(typeof document === 'undefined' || document.getElementById('desmcss')) return; if(window.LER && LER.estilo) LER.estilo(); const s = document.createElement('style'); s.id = 'desmcss'; s.textContent = CSS; document.head.appendChild(s); }
-  function card(m){ const f = de(m); if(!f) return ''; estilo(); const ks = pecas(f), est = Object.keys(ESTILO).filter(k => f.has(k)).map(k => ESTILO[k]);
-    return `<details class="lenda desmc" data-nome="${esc(m.nome)}"><summary>O desenho deste monumento · aproximado</summary>${svg(f)}
-      <p class="note">Desenhado por computador a partir do que as descrições dizem deste ${f.has('cap') ? 'templo' : 'monumento'}${est.length ? ' (fala-se de ' + est.join(', ') + ')' : ''}. Não é a fachada exata: quando chegares, compara. O que está igual? O que muda?</p>
-      <div class="dmk">${ks.map(k => `<button type="button" data-dmk="${PECA[k === 'emp' ? 'emp' : k][0]}">${esc(PECA[k][1])}</button>`).join('')}<button type="button" data-dmcol>🖍 Para colorir</button></div><div class="dmx" aria-live="polite"></div></details>`; }
-  // toca numa peça da legenda: acende no desenho e diz o que é
-  if(typeof document !== 'undefined') document.addEventListener('click', ev => { const b = ev.target.closest && ev.target.closest('[data-dmk],[data-dmcol]'); if(!b) return; const c = b.closest('.desmc'); if(!c) return;
-    const s = c.querySelector('.desm');
-    if(b.dataset.dmcol != null){ colorir(s, c.dataset.nome); return; }
-    const id = b.dataset.dmk, on = !b.classList.contains('on'); c.querySelectorAll('[data-dmk]').forEach(x => x.classList.toggle('on', on && x === b));
-    s.classList.toggle('foco', on); s.querySelectorAll('.esqp').forEach(p => p.classList.toggle('on', on && p.dataset.el === id));
-    const p = typeof PALAVRAS !== 'undefined' && PALAVRAS.p.find(x => x[0] === id); c.querySelector('.dmx').innerHTML = on && p ? `<b>${esc(p[1])}</b>: ${esc(p[2])}` : ''; });
+  function legenda(f){ return pecas(f).map(k => `<button type="button" data-dmk="${PECA[k === 'emp' ? 'emp' : k][0]}">${esc(PECA[k][1])}</button>`).join(''); }
+  function card(m){ let f = de(m); const sem = !f; if(sem){ if(!m || !m.qid || !TEMPLO.test((m.nome || '') + ' ' + (m.tipo || ''))) return ''; f = new Set(base(m).split('.')); }
+    estilo(); const est = Object.keys(ESTILO).filter(k => f.has(k)).map(k => ESTILO[k]), meu = !!meus()[m.qid];
+    return `<details class="lenda desmc" data-nome="${esc(m.nome)}" data-q="${esc(m.qid)}" data-sem="${sem ? 1 : ''}"><summary>${sem ? 'Desenha esta igreja' : 'O desenho deste monumento · ' + (meu ? 'corrigido por ti' : f.has('foto') ? 'acertado com fotografias' : 'aproximado')}</summary>${svg(f)}
+      <p class="note">${sem ? 'Ainda não temos o desenho desta fachada. Este é um modelo: quando lá estiveres, toca em «Está diferente?» e põe-no igual ao que vês.'
+        : f.has('foto') ? 'Desenhado por computador e acertado por quem lá esteve, a partir de fotografias da fachada. Ainda assim é um desenho simples: compara com o que vês.'
+        : `Desenhado por computador a partir do que as descrições dizem deste ${f.has('cap') ? 'templo' : 'monumento'}${est.length ? ' (fala-se de ' + est.join(', ') + ')' : ''}. Não é a fachada exata: quando chegares, compara. O que está igual? O que muda?`}</p>
+      <div class="dmk">${sem ? '' : legenda(f)}<button type="button" data-dmed>✏️ Está diferente?</button><button type="button" data-dmcol>🖍 Para colorir</button></div><div class="dmx" aria-live="polite"></div><div class="dme" hidden></div></details>`; }
+
+  // «Está diferente?»: escolher as peças como se veem; o desenho muda logo, fica neste telemóvel e pode ir para o De Caminho
+  const GRUPOS = [['Tipo', [['igr', 'Igreja'], ['cap', 'Capela']]], ['Torres', [['', 'Nenhuma'], ['sin', 'Sineira na parede'], ['t1', 'Uma torre'], ['t2', 'Duas torres']]],
+    ['Em cima', [['', 'Empena simples'], ['ftri', 'Frontão triangular'], ['fcur', 'Frontão de curvas']]], ['Porta', [['apl', 'Arco redondo'], ['aogi', 'Arco em bico']]],
+    ['Janela redonda', [['', 'Nenhuma'], ['ocu', 'Óculo'], ['ros', 'Rosácea']]], ['Paredes', [['cal', 'Caiadas'], ['gra', 'Pedra à vista']]]];
+  const SOLTAS = ['arq', 'gal', 'n3', 'pin', 'pil', 'nic', 'jan', 'azu'];
+  const LIVRES = new Set(['te', 'rom', 'got', 'man', 'ren', 'bar', 'foto']); // posição da torre e estilo: ficam como as descrições dizem
+  const VALIDOS = new Set([...GRUPOS.flatMap(g => g[1].map(o => o[0])), ...SOLTAS, ...LIVRES].filter(Boolean));
+  function codigo(f){ const ord = ['igr', 'cap', 't2', 't1', 'sin', 'ftri', 'fcur', 'ros', 'ocu', 'aogi', 'apl', ...SOLTAS, 'te', 'rom', 'got', 'man', 'ren', 'bar', 'gra', 'cal', 'foto']; return ord.filter(k => f.has(k)).join('.'); }
+  function editor(c){ const q = c.dataset.q, f = de({qid: q}) || new Set(base({nome: c.dataset.nome}).split('.')), e = c.querySelector('.dme');
+    const pedra = f.has('gra') && !f.has('cal');
+    const val = (g, o) => o.map(x => x[0]).find(k => k && (k === 'gra' ? pedra : k === 'cal' ? !pedra : f.has(k))) || '';
+    e.innerHTML = `<p class="note">Põe o desenho igual ao que vês. Fica guardado neste telemóvel.</p>${GRUPOS.map(([t, o], i) => `<fieldset><legend>${t}</legend>${o.map(([k, n]) => `<label><input type="radio" name="dme${q}${i}" value="${k}"${val(t, o) === k ? ' checked' : ''}> ${n}</label>`).join('')}</fieldset>`).join('')}
+      <fieldset><legend>Também tem</legend>${SOLTAS.map(k => `<label><input type="checkbox" value="${k}"${f.has(k) ? ' checked' : ''}> ${esc(PECA[k][1])}</label>`).join('')}</fieldset>
+      <div class="dmk"><button type="button" data-dmenv>✉️ Enviar ao De Caminho</button><button type="button" data-dmrep>Repor o original</button></div>
+      <p class="note">Ao enviar abre-se um email já escrito. Se puderes, junta uma fotografia da fachada: ajuda a acertar o desenho para toda a gente.</p>`;
+    e.hidden = false; }
+  function lerEditor(c){ const q = c.dataset.q, e = c.querySelector('.dme'), velho = de({qid: q}) || new Set(), f = new Set([...velho].filter(k => LIVRES.has(k)));
+    e.querySelectorAll('input:checked').forEach(i => { if(i.value) f.add(i.value); }); return f; }
+  function redesenha(c, f){ c.querySelector('.desm').outerHTML = svg(f); const k = c.querySelector('.dmk'); k.querySelectorAll('[data-dmk]').forEach(b => b.remove()); k.insertAdjacentHTML('afterbegin', legenda(f));
+    const s = c.querySelector('summary'); if(s && !c.dataset.sem) s.textContent = 'O desenho deste monumento · corrigido por ti'; }
+  if(typeof document !== 'undefined'){
+    document.addEventListener('click', ev => { const b = ev.target.closest && ev.target.closest('[data-dmed],[data-dmenv],[data-dmrep]'); if(!b) return; const c = b.closest('.desmc'); if(!c) return;
+      if(b.dataset.dmed != null){ const e = c.querySelector('.dme'); if(e.hidden) editor(c); else e.hidden = true; return; }
+      if(b.dataset.dmrep != null){ guarda(c.dataset.q, null); const o = original({qid: c.dataset.q}), f = new Set((o || base({nome: c.dataset.nome})).split('.')); redesenha(c, f);
+        const s = c.querySelector('summary'); if(s && !c.dataset.sem) s.textContent = 'O desenho deste monumento · aproximado'; editor(c); return; }
+      if(b.dataset.dmenv != null){ const f = lerEditor(c), cod = codigo(f), q = c.dataset.q;
+        const corpo = `Olá! Estive na ${c.dataset.nome} e o desenho da fachada estava diferente. Assim fica como a vi:\n\n${[...f].filter(k => PECA[k]).map(k => '- ' + PECA[k][1]).join('\n') || '- (só a parede)'}\n\n(Se puderes, junta uma fotografia da fachada a este email.)\n\nNão apagues a linha seguinte, é para o computador:\nDESENHO ${q} ${cod}\n`;
+        location.href = 'mailto:estamos@decaminho.pt?subject=' + encodeURIComponent('Desenho: ' + c.dataset.nome) + '&body=' + encodeURIComponent(corpo); } });
+    document.addEventListener('change', ev => { const c = ev.target.closest && ev.target.closest('.desmc'); if(!c || !ev.target.closest('.dme')) return; const f = lerEditor(c); guarda(c.dataset.q, codigo(f)); redesenha(c, f); });
+  }
   function colorir(s, nome){ const j = window.open('', '_blank'); if(!j) return; const t = s.outerHTML.replace(/url\(#[^)]+\)/g, '#fff');
     j.document.write(`<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Para colorir · De Caminho</title><style>@page{size:A4;margin:14mm}body{margin:0;font:12pt Georgia,serif;text-align:center}
 svg{width:100%;max-width:180mm;--ink:#000}svg *{fill:#fff!important;opacity:1!important}svg .ln,svg path,svg rect,svg circle,svg ellipse{stroke:#000!important;stroke-width:1!important}svg>rect{stroke:none!important}
 .bar{padding:10px}@media print{.bar{display:none}}</style></head><body><div class="bar"><button onclick="print()">🖨 Imprimir ou guardar em PDF</button></div><h1>${esc(nome || 'A minha igreja')}</h1>${t}<p style="font-size:9pt;color:#555">Pinta a fachada como a vês. Desenho aproximado De Caminho · decaminho.pt · CC BY 4.0</p></body></html>`); j.document.close(); }
-  if(typeof window !== 'undefined') window.Desenho = {svg, card, de, pecas};
+  if(typeof window !== 'undefined') window.Desenho = {svg, card, de, pecas, codigo, VALIDOS};
 })();
