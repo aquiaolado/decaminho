@@ -26,7 +26,8 @@
 <main>
   <h2>Quantos dos 308 concelhos já conheces?</h2>
   <p class="lead">Toca nos concelhos onde já estiveste e vê o teu total. Com a viagem ligada, o mapa também se pinta sozinho quando passas e quando paras.</p>
-  <div class="dtot"><div id="dnum" class="dnum" aria-live="polite"><b>0</b><span> de 308</span></div><p id="dres"></p><button type="button" class="dbtn" id="dpart" style="visibility:hidden">Partilhar o meu mapa</button></div>
+  <div class="dtot"><div id="dnum" class="dnum" aria-live="polite"><b>0</b><span> de 308</span></div><p id="dres"></p><button type="button" class="dbtn" id="dpart" style="visibility:hidden">Partilhar o meu mapa</button> <button type="button" class="dbtn" id="ddesb" style="visibility:hidden">Desafiar um amigo</button></div>
+  <div id="ddes" class="ddes" hidden></div>
   <div class="dleg"><span class="l0">por descobrir</span><span class="l1">passei</span><span class="l2">parei</span></div>
   <div id="dmapa" class="dmapa" role="application" aria-label="Mapa dos concelhos de Portugal: toca num concelho para o marcar"></div>
   <p id="dtoque" class="dtoque" hidden></p>
@@ -40,6 +41,7 @@
 .dtot{position:sticky;top:0;z-index:500;background:var(--bg);display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line)}
 .dtot p{margin:0;flex:1;min-width:180px;min-height:3.2em}
 .dnum{font:600 40px/1 'Familjen Grotesk',Inter,sans-serif;color:var(--acc)}.dnum span{font-size:18px;color:var(--mut)}
+.ddes{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:0 0 12px;font-size:15px}.ddes p{margin:4px 0}.ddes .lg span{display:inline-block;margin-right:12px;font-size:13px}.ddes .lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .dtoque{font-size:15px;margin:0 0 10px}.dlink{border:0;background:none;color:var(--acc);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
 .dmapa{height:min(70vh,560px);border-radius:12px;border:1px solid var(--line);margin:10px 0}
 .dleg{display:flex;gap:10px;font-size:14px;flex-wrap:wrap}.dleg span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}

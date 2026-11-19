@@ -24,6 +24,8 @@
       ['Portugal em 100 paragens', 'paragens/', 'A história do país, do distrito ou da tua terra, por ordem do tempo.'],
       ['Viagem às raízes', 'raizes/', 'A terra da família: a igreja, os registos e o que ver perto. Também em francês e inglês.'] ] },
     { id: 'ir', t: 'Ir', d: 'Aqui o mapa aparece, porque é preciso.', itens: [
+      ['O meu sábado', '#sabado', 'Quanto tempo tens e com quem vais: o dia fica pronto, da manhã ao pôr do sol.'],
+      ['Agora perto de ti', '#agora', 'Só hoje, só agora: o pôr do sol, o que ainda está aberto, as feiras.'],
       ['A ida toda, de A a B', '#ir=ab', 'Paragens ao longo do caminho, com o desvio real.', 1],
       ['Na estrada, com GPS', '#ir=gps', 'Avisamos do que vem à frente, em voz alta se quiseres.', 1],
       ['Passeios a pé', '#ir=pe', '1 a 3 horas, em círculo, pelo centro histórico.', 1],

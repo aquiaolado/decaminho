@@ -63,7 +63,13 @@ def thumb(img, w=640):
     return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + e(img.replace(' ', '_')) + f'?width={w}'
 
 
-def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None):
+def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None, imagem=None):
+    # imagem de partilha (19 nov 2026): a fotografia do sítio no WhatsApp e nas redes, em vez do logótipo genérico
+    if not imagem and jsonld and isinstance(jsonld.get('image'), str): imagem = jsonld['image']
+    if imagem and not imagem.startswith('http'): imagem = thumb(imagem, 1200).replace('&amp;', '&')
+    elif imagem and 'Special:FilePath' in imagem and '?width=' not in imagem: imagem += '?width=1200'
+    og_img = e(imagem) if imagem else SITE + 'marca/partilha.png'
+    cartao = 'summary_large_image' if imagem else 'summary'
     robots = '' if PUBLICO else '<meta name="robots" content="noindex">\n'
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n' if jsonld else ''
     return f'''<!doctype html>
@@ -76,7 +82,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None):
 <meta name="description" content="{e(descricao)}">
 <link rel="canonical" href="{SITE}{endereco}">
 <meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(descricao)}"><meta property="og:locale" content="pt_PT">
-<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="{SITE}{endereco}"><meta property="og:image" content="{SITE}marca/partilha.png"><meta name="twitter:card" content="summary">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="{SITE}{endereco}"><meta property="og:image" content="{og_img}"><meta name="twitter:card" content="{cartao}">
 <link rel="icon" href="{prefixo}marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{prefixo}marca/icone-180.png">
 <link href="{prefixo}fontes/fontes.css" rel="stylesheet">
@@ -181,7 +187,7 @@ def caminhos(M, PORQUE):
             d2 = desc if x == a else f'O que ver entre {b} e {a}: {len(esc)} sítios classificados perto do caminho, de {nome(esc[-1][1])} a {nome(esc[0][1])}, com o desvio pela estrada no mapa.'
             ld2 = dict(ld, name=f'O que ver entre {x} e {y}', url=SITE + ux_)
             pth = raiz / ux_; pth.mkdir(parents=True, exist_ok=True)
-            (pth / 'index.html').write_text(pagina('../../', f'O que ver entre {x} e {y}', d2, '\n'.join(c2), ux_, ld2), encoding='utf-8')
+            (pth / 'index.html').write_text(pagina('../../', f'O que ver entre {x} e {y}', d2, '\n'.join(c2), ux_, ld2, next((m['img'] for _, m in esc if m.get('img')), None)), encoding='utf-8')
             urls.append(ux_); lista.append((x, y, ux_, len(esc)))
     corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais. Vais por autoestrada? Vê as <a href="../estradas/">estradas, saída a saída</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(x)} → {e(y)}</a> <span class="note">· {n} sítios</span></li>' for x, y, u, n in sorted(lista, key=lambda r: (norm(r[0]), norm(r[1])))] + ['</ul>']
@@ -246,7 +252,7 @@ def series_paginas(M, PORQUE):
         corpo.append('<p><a href="../">Todas as séries</a> · <a href="../vilas/">O kit da vila medieval</a></p>')
         ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': tit, 'url': SITE + u, 'numberOfItems': tot}
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
-        (p / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), u, ld), encoding='utf-8')
+        (p / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), u, ld, next((m['img'] for m, _ in ms if m.get('img')), None)), encoding='utf-8')
         urls.append(u); lista.append((S['f'].get(fam, fam), tit, u, tot))
     # o kit da vila medieval: todas as vilas, por concelho
     P = [('foral', 'foral'), ('pelourinho', 'pelourinho'), ('camara', 'câmara e cadeia'), ('matriz', 'matriz'), ('misericordia', 'Misericórdia'), ('feira', 'rossio e feira')]
@@ -523,7 +529,7 @@ def paragens_paginas(M, PORQUE, terras_ok):
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
         ld = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': tit, 'numberOfItems': len(ms),
               'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': nome(m)} for i, m in enumerate(ms)]}
-        (p / 'index.html').write_text(pagina(pre, tit, lead, '\n'.join(corpo), u, ld).replace('</head>', PARAGENS_CSS + '</head>'), encoding='utf-8')
+        (p / 'index.html').write_text(pagina(pre, tit, lead, '\n'.join(corpo), u, ld, next((m['img'] for m in ms if m.get('img')), None)).replace('</head>', PARAGENS_CSS + '</head>'), encoding='utf-8')
         urls.append(u)
         js_l.append([sl, tit, len(ms)])
         for i, m in enumerate(ms): js_k.setdefault(f'{m["nome"]}|{m["lat"]}', []).append([li_i, i + 1])
@@ -685,7 +691,7 @@ def main():
         ld = {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': conc, 'url': SITE + u,
               'containedInPlace': {'@type': 'Country', 'name': 'Portugal'}}
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
-        (p / 'index.html').write_text(pagina('../../', f'O que ver em {conc}', desc, '\n'.join(corpo), u, ld), encoding='utf-8')
+        (p / 'index.html').write_text(pagina('../../', f'O que ver em {conc}', desc, '\n'.join(corpo), u, ld, next((m['img'] for i in range(len(GRUPOS)) for m in cls if m['g'] == i and m['img']), None)), encoding='utf-8')
         urls.append(u); lista.append((conc, u, len(cls)))
     corpo = ['<h2>Terras</h2>', '<p class="lead">O património de cada concelho de Portugal, por ordem de importância. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
