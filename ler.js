@@ -292,7 +292,7 @@
 
   // esqcor.js (desenhos a cores): se a página não o trouxe, vem a seguir ao ler.js e redesenha os esquemas já abertos
   if(typeof document !== 'undefined' && typeof ESQCOR === 'undefined' && document.currentScript && document.currentScript.src){
-    const sc = document.createElement('script'); sc.src = document.currentScript.src.replace(/ler\.js(\?[^#]*)?$/, 'esqcor.js?v=ead41af5e6');
+    const sc = document.createElement('script'); sc.src = document.currentScript.src.replace(/ler\.js(\?[^#]*)?$/, 'esqcor.js?v=cf0b301093');
     sc.onload = () => { document.querySelectorAll('.lerw').forEach(w => { const s = est(w); if(s && !s.quiz && !s.marca) desenha(w); }); document.dispatchEvent(new CustomEvent('ler:cor')); };
     document.head.appendChild(sc);
   }
