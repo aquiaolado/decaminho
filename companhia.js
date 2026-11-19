@@ -66,6 +66,8 @@
         if(n&&n[1]) add('nota','n:'+n[0],()=>'Sabias que '+n[0]+' recebeu foral de '+n[1]+' em '+n[2]+'?'+(n[3]?' No fim do século dezanove tinha '+n[3].toLocaleString('pt-PT')+' fogos, quer dizer, casas habitadas.':''));
         if(typeof prodVoz==='function') add('produto','pr:'+conc,()=>prodVoz(m));
       }
+      if(typeof esqDe==='function'&&window.LER&&LER.procurar){ const e=esqDe(m)[0], q=e&&LER.procurar(e), n=curto(m);
+        if(q&&n!=='um dos sítios daqui') add('esquema','e:'+key(m),()=>{ botaoEsq(m,e); return 'Se parares em '+n+', procura '+q.n+'. '+q.f; },{ecra:()=>'📐 '+nomeVis(m).replace('…','')+': procura '+q.n+'. '+q.f}); }
       if(typeof palavrasVoz==='function'&&typeof DCV!=='undefined') add('palavra','w:'+m.qid+m.nome,()=>palavrasVoz(m));
       const lp=typeof lendasDe==='function'?lendasDe(m).proprias[0]:null;
       if(lp&&typeof announced!=='undefined'&&!announced.has(m.nome+m.lat)) add('lenda','l:'+lp.t,()=>{ const n=curto(m); return (n==='um dos sítios daqui'?'Num dos sítios aqui perto há uma lenda. ':'Ali perto, '+n+' tem uma lenda. ')+contaSe(lp.r); });
@@ -118,6 +120,13 @@
       const c=o&&candidatos(p).find(c=>c.chave==='c:'+contoChave(o.m));
       if(c){ ditos.add(c.chave); guardarDitos(); usados.conto=(usados.conto||0)+1; ultTipo='conto';
         dizer('Já que paraste aqui, conto-te uma coisa. '+c.txt(),null,c.audio(),c.ecra()); return; } }
+    // 19 nov 2026: parado ao pé de um monumento com esquema «Ler um monumento»: propõe-no uma vez, com o «Já viste…?»
+    // da parte que ainda não viste, e deixa no ecrã o botão para abrir a ficha com o esquema aberto
+    if(t-ultMov>=60&&t-ultMov<1800&&typeof esqDe==='function'&&window.LER&&LER.jaViste){
+      const o=perto(p,0.15).filter(o=>!ditos.has('e:'+key(o.m))&&esqDe(o.m).length).sort((a,b)=>a.d-b.d)[0];
+      if(o){ const m=o.m, e=esqDe(m)[0], jv=LER.jaViste(e); ditos.add('e:'+key(m)); guardarDitos(); (window.ESQ_DITO=window.ESQ_DITO||new Set()).add(key(m)); if(typeof esqVoz==='function') esqVoz(m);
+        dizer('Já que estás aqui, tens o esquema para '+e[1].replace(/^Ler /,'ler ')+'. '+jv,null,null,'📐 '+e[1]+(jv?'. '+jv:''));
+        botaoEsq(m,e); return; } }
     if(t-ultMov>600) return;                      // parado há mais de 10 min: fica calada
     if(pend&&t>=pend.at){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
     if(t-ultFala<(RIT[modo]||300)) return;
@@ -139,7 +148,11 @@
   const ancora=document.getElementById('hero'); if(ancora&&ancora.parentNode) ancora.parentNode.insertBefore(box,ancora);
   const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
   document.getElementById('compr').onclick=()=>{ if(window.RADIO) RADIO.tocar(); else if(typeof toast==='function') toast('Um momento, a rádio ainda está a carregar.'); };
-  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; }
+  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; const b=document.getElementById('compe'); if(b) b.remove(); }
+  // botão para abrir a ficha do sítio com o esquema já aberto (fica até à fala seguinte)
+  function botaoEsq(m,e){ setTimeout(()=>{ if(!ct||document.getElementById('compe')) return; const b=document.createElement('button'); b.type='button'; b.id='compe'; b.textContent='📐 Abrir «'+e[1]+'»';
+    b.onclick=()=>{ if(typeof esqVoz==='function') esqVoz(m); if(typeof showHero==='function'){ showHero({m,d:0,b:0}); const h=document.getElementById('hero'); if(h&&h.scrollIntoView) h.scrollIntoView({behavior:'smooth'}); } };
+    ct.parentNode.insertBefore(b,ct); },0); }
   function estado(){ bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa); }
   sel.onchange=()=>{ modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-(RIT[modo]||300)+20; estado(); if(typeof conta==='function') conta('companhia'); };
   bp.onclick=()=>{

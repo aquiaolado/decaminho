@@ -44,6 +44,7 @@ main{max-width:980px}
 .ao small{color:var(--mut);font-size:13px}
 .ao img{float:right;width:84px;height:64px;object-fit:cover;border-radius:10px;margin:0 0 6px 10px}
 .ao details{margin-top:4px;font-size:14px}
+.esqw:empty{display:none}.esqw{margin:8px 0;line-height:1.4}
 .ao .mini{font:inherit;font-size:13px;border:0;background:none;color:var(--acc);cursor:pointer;padding:2px 0;margin-right:12px}
 .ao li.ja{opacity:.6}
 .ao li.agora{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
@@ -266,13 +267,14 @@ function ficha(p){
   <div id="mapa" role="application" aria-label="Mapa com o traçado do percurso"></div>
   ${extra}
   <h3>${p.pe?'As paragens':'Pelo caminho'}</h3>
-  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do trilho':''}${o.v?' · cerca de '+o.v+' min de visita':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:''}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}</div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
+  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do trilho':''}${o.v?' · cerca de '+o.v+' min de visita':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:''}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}<span class="esqb" data-esqi="${i}"></span></div><div class="esqw" id="esqw${i}"></div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
   ${p.fora&&p.fora.length?`<details class="card"><summary>Também perto (quase toda a gente salta estas paragens)</summary><ul>${p.fora.map(x=>`<li><a href="../#ver=${x.la},${x.lo}">${esc(x.n)}</a></li>`).join('')}</ul></details>`:''}
   <h3>Antes de ir</h3>
   ${p.pe?`<p class="note">Passeio montado pelo De Caminho com o património oficial e o mesmo algoritmo dos passeios à medida (ritmo normal, tempo de visita de cada sítio). Confirma os horários antes de entrar. Quando o fazes até ao fim, conta como «feito» para ordenar os passeios: só sobe um total, nunca a tua posição.</p>`:''}
   <p class="note"${p.pe?' hidden':''}>A duração e a exigência são estimadas pela distância${p.sub?' e pela subida':''} (4 km/h a passo calmo). Segue sempre as marcas no terreno, leva água e diz a alguém por onde vais. ${p.c?'':'Como é só de ida, combina antes como voltas ao início (táxi, boleia ou o mesmo caminho para trás).'}</p>
   <p class="note">${p.pe?'Percurso':'Traçado'}: ${esc(p.fonte)}${p.osm?` · <a href="https://www.openstreetmap.org/relation/${p.osm}" target="_blank" rel="noopener">ver ou corrigir no OpenStreetMap</a>`:''}${p.site?` · <a href="${esc(p.site)}" target="_blank" rel="noopener">página oficial do percurso</a>`:''}.</p>`;
   desenharMapa(p);
+  if(p.pe) setTimeout(()=>esqCarregar().then(esqMarcar),1500); else if(ESQ_ON) ESQ_ON.then(esqMarcar);
   $('fazer').addEventListener('click',()=>seguir!=null&&!ENSAIO?parar():(parar(),comecar()));
   $('ensaio').addEventListener('click',()=>ENSAIO?parar():(parar(),comecarEnsaio()));
   $('guardar').addEventListener('click',guardar);
@@ -282,6 +284,16 @@ function ficha(p){
     if(a){ if(Voz.aFalar()){ Voz.calar(); return; } falar(textoItem(ao[+a.dataset.ouvir])); }
     if(b){ const o=ao[+b.dataset.ver]; map.setView([o.la,o.lo],16); MK[+b.dataset.ver]&&MK[+b.dataset.ver].openPopup(); $('mapa').scrollIntoView({behavior:'smooth',block:'center'}); } });
 }
+// 19 nov 2026: esquemas «Ler um monumento» nas paragens. palavras.js e ler.js (que traz os desenhos a cores) só se carregam
+// nos passeios a pé (passado um instante) ou ao começar um percurso; ao chegar a uma paragem, a voz diz o que procurar.
+let ESQ_ON=null;
+function esqCarregar(){ if(ESQ_ON) return ESQ_ON; const js=src=>new Promise(ok=>{ const s=document.createElement('script'); s.src=src; s.onload=ok; s.onerror=ok; document.head.appendChild(s); });
+  ESQ_ON=js('../visita.js?v=f7c1e99a34').then(()=>js('../palavras.js?v=0945bc6c6f')).then(()=>js('../ler.js?v=b63150e800')); return ESQ_ON; }
+function esqDeO(o){ return window.LER&&typeof PALAVRAS!=='undefined'&&o&&o.g!=='h'?LER.para({nome:o.n,tipo:o.g==='x'?(NOMET[o.t]||''):''})[0]||null:null; }
+function esqFala(o){ const e=esqDeO(o), q=e&&LER.procurar(e); return q?' Procura '+q.n+'. '+q.f:''; }
+function esqMarcar(){ if(!window.LER||!P) return; document.querySelectorAll('[data-esqi]').forEach(el=>{ const e=esqDeO((P.a||[])[+el.dataset.esqi]); if(e) el.innerHTML=`<button class="mini" type="button" data-esqv="${el.dataset.esqi}">📐 ${esc(e[1])}</button>`; }); }
+function esqAbrir(i){ const o=(P.a||[])[i], e=esqDeO(o), w=$('esqw'+i); if(!e||!w) return; if(w.innerHTML){ w.innerHTML=''; return; } w.innerHTML=LER.widget(e,{frase:false}); if(i!=null&&$('a'+i)&&!$('a'+i).contains(document.activeElement)) w.scrollIntoView({behavior:'smooth',block:'nearest'}); }
+document.addEventListener('click',ev=>{ const b=ev.target.closest('[data-esqv]'); if(b) esqAbrir(+b.dataset.esqv); });
 let MK=[], EU=null;
 function desenharMapa(p){
   if(map){ map.remove(); map=null; }
@@ -305,6 +317,7 @@ document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==
 function comecar(){
   if(!navigator.geolocation){ $('vivo').innerHTML='<div class="vivo">Este aparelho não dá a posição. Podes seguir o traçado no mapa.</div>'; return; }
   ditos=new Set(); ultimoFora=0; ultimoK=0; chegou=false;
+  esqCarregar().then(esqMarcar);
   $('fazer').textContent='■ Terminar'; pedirEcra();
   $('vivo').innerHTML=`<div class="vivo" aria-live="polite"><div class="l1" id="v1">À procura da tua posição…</div><div class="barra"><i id="vb"></i></div><div class="l2" id="v2">A posição fica só neste aparelho.</div><div class="acoes">${temVoz?'<button class="b" type="button" id="vvoz">🔊 Voz ligada</button>':''}<button class="b" type="button" id="vcentrar">Centrar em mim</button></div></div>`;
   if($('vvoz')) $('vvoz').addEventListener('click',()=>{ vozOn=!vozOn; $('vvoz').textContent=vozOn?'🔊 Voz ligada':'🔇 Voz desligada'; if(!vozOn) Voz.calar(); });
@@ -328,7 +341,7 @@ function saltarPara(k){ // salto: o que fica para trás já não se diz; o que f
   if(window.Voz) Voz.calar(); chegou=false; ditos=new Set((P.a||[]).map((o,i)=>o.k<k-.03?i:-1).filter(i=>i>=0));
   document.querySelectorAll('.ao li').forEach(li=>li.classList.remove('ja')); irPara(k); }
 function comecarEnsaio(){
-  ENSAIO=true; ditos=new Set(); ultimoFora=0; ultimoK=0; chegou=false; EK=0; EPAUSA=false; ESPERA=0;
+  esqCarregar().then(esqMarcar); ENSAIO=true; ditos=new Set(); ultimoFora=0; ultimoK=0; chegou=false; EK=0; EPAUSA=false; ESPERA=0;
   $('ensaio').textContent='■ Terminar o ensaio';
   $('vivo').innerHTML=`<div class="vivo" aria-live="polite"><div class="l1" id="v1">No início</div><div class="barra"><i id="vb"></i></div><div class="l2" id="v2"></div>
     <div class="vel" role="group" aria-label="Velocidade">Andar:${VELS.map(([v,n])=>`<button class="chip" type="button" data-vel="${v}" aria-pressed="${v===EVEL}">${n}</button>`).join('')}</div>
@@ -354,8 +367,8 @@ function comecarEnsaio(){
   },250);
 }
 function tocarMapa(e){ if(!ENSAIO) return; const t=noTracado(e.latlng.lat,e.latlng.lng); if(t.d<.3) saltarPara(t.k); }
-function mostrarItem(o){ const c=$('vcard'); if(!c) return;
-  c.innerHTML=`<div class="vcard">${o.img?`<img src="${esc(thumb(o.img,320))}" alt="">`:''}<div>${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}</small>${o.p?'<br>'+esc(o.p):o.g==='h'?'<br>'+esc(o.r):o.i?'<br>'+esc(o.i):''}</div></div>`; }
+function mostrarItem(o,i){ const c=$('vcard'); if(!c) return; const e=esqDeO(o);
+  c.innerHTML=(e&&i!=null?`<p><button class="b" type="button" data-esqv="${i}">📐 ${esc(e[1])}: o que procurar</button></p>`:'')+`<div class="vcard">${o.img?`<img src="${esc(thumb(o.img,320))}" alt="">`:''}<div>${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}</small>${o.p?'<br>'+esc(o.p):o.g==='h'?'<br>'+esc(o.r):o.i?'<br>'+esc(o.i):''}</div></div>`; }
 function parar(){
   if(ERELOGIO){ clearInterval(ERELOGIO); ERELOGIO=null; } if(ENSAIO&&map) map.off('click',tocarMapa);
   if(ENSAIO){ ENSAIO=false; const b=$('ensaio'); if(b) b.textContent='🏠 Experimentar em casa'; }
@@ -396,7 +409,7 @@ function posicao(pos){
   (P.a||[]).forEach((o,i)=>{ const d=dist(la,lo,o.la,o.lo), li=$('a'+i);
     if(li){ li.classList.toggle('agora',d<.08); if(o.k<ultimoK-.1) li.classList.add('ja'); }
     if(ditos.has(i)) return;
-    if(d<.06||(d<.12&&Math.abs(o.k-ultimoK)<.08)||(ENSAIO&&o.k<=ultimoK+.01)){ ditos.add(i); mostrarItem(o); if(vozOn&&temVoz) falar(lado(t.r,la,lo,o)+': '+textoItem(o)); } });
+    if(d<.06||(d<.12&&Math.abs(o.k-ultimoK)<.08)||(ENSAIO&&o.k<=ultimoK+.01)){ ditos.add(i); mostrarItem(o,i); if(vozOn&&temVoz) falar(lado(t.r,la,lo,o)+': '+textoItem(o)+esqFala(o)); } });
   // chegada
   if(!chegou && ((P.c&&ultimoK>P.total-.15&&dIni<.15&&P.total>.5)||(!P.c&&falta<.08))){ chegou=true;
     $('v1').textContent='Chegaste ao fim! 🎉'; $('v2').textContent='Andaste '+kmTxt(P.total)+'.';

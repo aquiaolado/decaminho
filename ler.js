@@ -62,6 +62,11 @@
 .esqs.cor .esqp{transition:opacity .25s}.esqs.cor.foco .esqp:not(.on){opacity:.22}.esqs.cor.foco .esqp.on{filter:drop-shadow(0 0 3px var(--acc))}
 .esqs.cor.foco .esqn:not(.on):not(.feito){opacity:.4}.esqs .chm{stroke:var(--acc);stroke-width:.8;opacity:.7}.esqs .chm circle{fill:var(--acc);stroke:none}
 .lerw .esqs.cor{max-width:460px}
+.lercam{position:relative;line-height:0;overflow:hidden;border-radius:12px;max-width:560px;margin:6px auto;touch-action:none;background:#000}.lercam video{width:100%;display:block}
+.lerov{position:absolute;transform:translate(-50%,-50%);cursor:move}.lerov .esqs{max-width:none;margin:0;color:#fff;filter:drop-shadow(0 0 1.5px #000) drop-shadow(0 0 1px #000)}.lerw .lerov .esqs{max-width:none}
+.lerrg label{display:inline-flex;gap:6px;align-items:center;margin-right:10px}.lerpc{list-style:none;padding:0;columns:2 170px;margin:6px 0}.lerpc li{break-inside:avoid;display:flex;align-items:center;gap:6px;justify-content:space-between}
+.esqs.lerico,.lerw .esqs.lerico,.lerw .esqs.cor.lerico{display:inline-block;width:30px;height:30px;max-width:none;margin:0 4px;vertical-align:middle;background:var(--m-ceu2);border-radius:6px}
+.esqs.lerico.g,.lerw .esqs.lerico.g{width:64px;height:64px}
 @media print{.lerb,.lerx{display:none}}`;
   function estilo(){ if(typeof document === 'undefined' || document.getElementById('lercss')) return; const s = document.createElement('style'); s.id = 'lercss'; s.textContent = CSS; document.head.appendChild(s); }
 
@@ -104,12 +109,13 @@
     setTimeout(() => { const w = document.getElementById(id); if(!w) return; EST.set(w, {e, o, modo: o.modo === 'foto' && F ? 'foto' : 'desenho'}); if(o.modo === 'marcar') marcar(w); else if(o.modo === 'foto' && F) desenha(w); }, 0);
     return `<div class="lerw" id="${id}" data-esq="${e[0]}" data-img="${esc(o.img || '')}" data-chave="${esc(o.chave || '')}">${o.titulo ? `<h3>${esc(e[1])}</h3>` : ''}
       <div class="lerv">${svg(e)}</div>
-      <div class="lerb">${F || o.img ? `<button type="button" data-lerm="desenho" aria-pressed="true">Desenho</button><button type="button" data-lerm="foto" aria-pressed="false"${F ? '' : ' hidden'}>Na fotografia</button>` : ''}<button type="button" data-lerq>Onde está?</button><button type="button" data-lert${COR(e[0]) ? '' : ' hidden'}>Só o traço</button>${o.img ? `<button type="button" data-lerk>${F && F.tua ? 'Marcar de novo' : 'Marcar na fotografia'}</button>` : ''}${temVoz ? '<button type="button" data-lero>▶ Ouvir tudo</button>' : ''}</div>
+      <div class="lerb">${F || o.img ? `<button type="button" data-lerm="desenho" aria-pressed="true">Desenho</button><button type="button" data-lerm="foto" aria-pressed="false"${F ? '' : ' hidden'}>Na fotografia</button>` : ''}<button type="button" data-lerq>Onde está?</button><button type="button" data-lert${COR(e[0]) ? '' : ' hidden'}>Só o traço</button>${o.img ? `<button type="button" data-lerk>${F && F.tua ? 'Marcar de novo' : 'Marcar na fotografia'}</button>` : ''}<button type="button" data-lerg>${temVoz ? '▶ Visita guiada' : '▶ Visita peça a peça'}</button><button type="button" data-lerc>🔎 O que procurar</button>${temCam() ? '<button type="button" data-lercam>📷 Na câmara</button>' : ''}<button type="button" data-lercol>🖍 Para colorir</button></div>
       <div class="lerx" aria-live="polite">${o.frase === false ? '' : `<p>${esc(e[3])}</p>`}<p class="note">Toca num número para saber o que é.</p></div>
       ${o.lista === false ? '' : `<ol class="lerl">${e[5].map(x => `<li data-el="${x}"><button type="button" data-lerli="${x}">${esc(nome(x))}</button></li>`).join('')}</ol>`}</div>`;
   }
   function desenha(w){
     const s = EST.get(w); if(!s) return; const v = w.querySelector('.lerv');
+    fechaCam(w);
     if(s.modo === 'foto' || s.marca){ const F = s.marca ? {src: s.o.img, pts: s.marca.pts} : fotoDe(s.e, s.o); v.innerHTML = F ? fotoHtml(s.e, F, !!s.marca) : svg(s.e, null, s.traco); }
     else v.innerHTML = svg(s.e, null, s.traco);
     const tb = w.querySelector('[data-lert]'); if(tb){ tb.hidden = !COR(s.e[0]) || s.modo === 'foto' || !!s.marca; tb.textContent = s.traco ? 'A cores' : 'Só o traço'; }
@@ -123,7 +129,7 @@
   function explica(w, id){
     const p = PID.get(id); if(!p) return; const s = EST.get(w), i = s ? s.e[5].indexOf(id) : -1;
     acende(w, id);
-    caixa(w, `<p><b>${i >= 0 ? (i + 1) + '. ' : ''}${esc(p[1])}</b></p><p>${esc(p[2])}</p><p>${temVoz ? '<button type="button" data-lerv>▶ Ouvir</button> ' : ''}<a href="${base()}palavras/#p=${id}">Nas palavras</a></p>`);
+    caixa(w, `<p><b>${i >= 0 ? (i + 1) + '. ' : ''}${esc(p[1])}</b>${icone(id)}</p><p>${esc(p[2])}</p><p>${temVoz ? '<button type="button" data-lerv>▶ Ouvir</button> ' : ''}<a href="${base()}palavras/#p=${id}">Nas palavras</a></p>`);
     if(typeof DCV !== 'undefined') DCV.aprende(id, '', '');
   }
   function base(){ return /\/(ler|palavras|passaporte|terras|sobre)\//.test(location.pathname) ? '../' : ''; }
@@ -163,12 +169,101 @@
     if(t.closest('[data-lerqx]')){ st(); s.quiz = null; w.classList.remove('quiz'); desenha(w); caixa(w, '<p class="note">Toca num número para saber o que é.</p>'); return; }
     if(t.closest('[data-lerk]')){ st(); marcar(w); return; }
     if(t.closest('[data-lert]')){ st(); s.traco = !s.traco; desenha(w); return; }
+    if(t.closest('[data-lerg]')){ st(); cala(); s.quiz = null; s.marca = null; w.classList.remove('quiz'); if(s.cam) desenha(w); s.guia = {tok: Math.random(), i: 0}; guia(w, 0); return; }
+    if(t.closest('[data-lergn]')){ st(); if(s.guia){ const i = s.guia.i + 1; cala(); guia(w, i); } return; }
+    if(t.closest('[data-lergp]')){ st(); if(s.guia){ const i = Math.max(0, s.guia.i - 1); cala(); guia(w, i); } return; }
+    if(t.closest('[data-lergx]')){ st(); s.guia = null; cala(); acende(w, null); caixa(w, '<p class="note">Toca num número para saber o que é.</p>'); return; }
+    if(t.closest('[data-lerc]')){ st(); s.guia = null; cala(); procura(w); return; }
+    if((b = t.closest('[data-lerpc]'))){ ev.stopPropagation(); const id = b.dataset.lerpc; setTimeout(() => { marcaVisto(s.e[0], id, b.checked); acende(w, id); if(b.checked && typeof DCV !== 'undefined') DCV.aprende(id, '', ''); procura(w); }, 0); return; }
+    if(t.closest('[data-lercam]')){ st(); camara(w); return; }
+    if(t.closest('[data-lercg]')){ st(); guardaCam(w); return; }
+    if(t.closest('[data-lercx]')){ st(); fechaCam(w); s.modo = 'desenho'; desenha(w); caixa(w, '<p class="note">Toca num número para saber o que é.</p>'); return; }
+    if(t.closest('[data-lercol]')){ st(); colorir(s.e); return; }
     if((b = t.closest('[data-lero]'))){ st(); fala(s.e[1] + '. ' + s.e[3] + ' ' + s.e[5].map((x, i) => (i + 1) + ', ' + nome(x) + '. ' + (PID.get(x) || [, , ''])[2]).join(' '), b); return; }
     if((b = t.closest('[data-lerv]'))){ st(); const id = (w.querySelector('.esqn.on') || {}).dataset; if(id && PID.get(id.el)) fala(nome(id.el) + '. ' + PID.get(id.el)[2], b); return; }
     if((b = t.closest('[data-lerli]'))){ st(); if(s.quiz) return; explica(w, b.dataset.lerli); return; }
-    const g = t.closest('.esqn'); if(g){ st(); if(s.quiz) responde(w, g.dataset.el, g); else explica(w, g.dataset.el); }
+    const g = t.closest('.esqn'); if(g){ st(); if(s.guia){ s.guia = null; cala(); } if(s.quiz) responde(w, g.dataset.el, g); else explica(w, g.dataset.el); }
   }, true);
   if(typeof document !== 'undefined') document.addEventListener('keydown', ev => { if((ev.key === 'Enter' || ev.key === ' ') && ev.target.closest && ev.target.closest('.lerw .esqn')){ ev.preventDefault(); ev.target.dispatchEvent(new MouseEvent('click', {bubbles: true})); } });
+
+  // ---------- 19 nov 2026 (2.ª parte): visita guiada, o que procurar, câmara, colorir, ícones ----------
+  const ls = {get(k, d){ try{ return JSON.parse(localStorage.getItem(k)) || d; }catch(x){ return d; } }, set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(x){} }};
+  const expl = id => (PID.get(id) || [, , ''])[2];
+  const frase1 = t => (String(t || '').match(/^.*?[.!?](?=\s|$)/) || [String(t || '')])[0].trim();
+  const minus = t => String(t || '').replace(/^[A-ZÀ-Ý](?=[a-zà-ÿ])/, c => c.toLowerCase());
+  // «a capela-mor», «o púlpito», «as ameias»: o artigo pela terminação da primeira palavra (chega para as palavras do glossário)
+  function comArtigo(n){ const w = norm(n).split(/[\s-]+/)[0];
+    const fem = /(a|cao|dade|gem|ie|ice|ade|ude)$/.test(w.replace(/s$/, '')) && !/^(mapa|sistema|tema|dia|clima|cinema|planeta|programa|guarda)$/.test(w.replace(/s$/, '')) || /^(torre|ponte|fonte|parede|sede|nave|abside|cruz|chave|base|grade|pele|imagem|mae|lapide|ogiva|rosacea|cabeceira|fachada)s?$/.test(w);
+    return (/s$/.test(w) && !/(ais|eis|ois|uis|is|us|as)$/.test(w) || /oes$|aes$|ais$/.test(w) ? (fem ? 'as ' : 'os ') : (fem ? 'a ' : 'o ')) + minus(n); }
+  // a próxima parte que ainda não marcaste como vista: para a Companhia, os passeios e o «Já viste…?»
+  function procurar(e){ if(!prep() || !e) return null; const f = new Set(ls.get('dc_procura', {})[e[0]] || []);
+    const id = e[5].find(x => !f.has(x) && !(typeof DCV !== 'undefined' && DCV.conhece && DCV.conhece(x))) || e[5].find(x => !f.has(x)); if(!id) return null;
+    return {id, n: comArtigo(nome(id)), f: frase1(expl(id))}; }
+  function jaViste(e){ const p = procurar(e); return p ? 'Já viste ' + p.n + '? ' + p.f : ''; }
+
+  // fala e chama depois() no fim (com voz) ou passados uns segundos (sem voz, para ler)
+  function falaE(t, depois){ let feito = false; const fim = () => { if(!feito){ feito = true; depois(); } };
+    if(V()){ V().falar(t, {aoAcabar: fim}); return; }
+    if(temVoz){ const u = new SpeechSynthesisUtterance(t.replace(/\bséc\.\s*/g, 'século ')); u.lang = 'pt-PT'; u.onend = u.onerror = fim; speechSynthesis.speak(u); return; }
+    setTimeout(fim, Math.max(4500, t.length * 60)); }
+  // Visita guiada desenhada: a voz lê o esquema peça a peça e cada parte acende no desenho
+  function guia(w, i){ const s = EST.get(w); if(!s || !s.guia) return; const ids = s.e[5];
+    if(i >= ids.length){ s.guia = null; acende(w, null); caixa(w, `<p><b>Fim da visita.</b> Já conheces as ${ids.length} partes. Agora experimenta encontrá-las.</p><p><button type="button" data-lerq>Onde está?</button> <button type="button" data-lerc>🔎 O que procurar</button></p>`); return; }
+    const id = ids[i], tok = s.guia.tok; s.guia.i = i; explica(w, id);
+    caixa(w, `<p class="note">Visita guiada · ${i + 1} de ${ids.length}</p><p><b>${i + 1}. ${esc(nome(id))}</b>${icone(id)}</p><p>${esc(expl(id))}</p><p><button type="button" data-lergx>■ Parar</button> ${i ? '<button type="button" data-lergp>‹ Anterior</button> ' : ''}<button type="button" data-lergn>Seguinte ›</button></p>`);
+    const vivo = () => s.guia && s.guia.tok === tok && s.guia.i === i;
+    falaE((i ? '' : s.e[1] + '. ' + s.e[3] + ' ') + (i + 1) + '. ' + nome(id) + '. ' + expl(id), () => { if(vivo()) setTimeout(() => { if(vivo()) guia(w, i + 1); }, 800); }); }
+  // O que procurar: a lista das partes para ir marcando no local (fica neste aparelho, dc_procura)
+  function procura(w){ const s = EST.get(w), f = new Set(ls.get('dc_procura', {})[s.e[0]] || []), n = s.e[5].length;
+    caixa(w, `<p><b>O que procurar</b> · ${f.size} de ${n}</p><p class="note">Quando encontrares cada parte no monumento, marca-a. Fica guardado neste aparelho.</p><ul class="lerpc">${s.e[5].map((id, i) => `<li><label><input type="checkbox" data-lerpc="${id}"${f.has(id) ? ' checked' : ''}> ${i + 1}. ${esc(nome(id))}</label>${icone(id)}</li>`).join('')}</ul>${f.size === n ? '<p>🎉 Encontraste tudo! Já sabes ler este monumento.</p>' : `<p class="note">${esc(jaViste(s.e))}</p>`}`); }
+  function marcaVisto(e, id, sim){ const o = ls.get('dc_procura', {}), f = new Set(o[e] || []); if(sim) f.add(id); else f.delete(id); o[e] = [...f]; ls.set('dc_procura', o); }
+
+  // Números sobre a câmara: o desenho (só o traço) por cima da imagem da câmara, para encaixar no monumento verdadeiro
+  const temCam = () => typeof navigator !== 'undefined' && navigator.mediaDevices && navigator.mediaDevices.getUserMedia;
+  async function camara(w){ const s = EST.get(w); if(!temCam()) return; fechaCam(w); s.quiz = null; s.marca = null; s.guia = null;
+    let st; try{ st = await navigator.mediaDevices.getUserMedia({video: {facingMode: 'environment'}, audio: false}); }
+    catch(x){ caixa(w, '<p>Não consegui abrir a câmara. Dá licença ao navegador, ou usa «Marcar na fotografia».</p>'); return; }
+    s.cam = {st, k: 75, x: 50, y: 50, op: .8}; CAMS.add(w); const v = w.querySelector('.lerv');
+    v.innerHTML = `<div class="lercam"><video playsinline autoplay muted></video><div class="lerov">${svg(s.e, null, true)}</div></div>`;
+    v.querySelector('video').srcObject = st; poeCam(w);
+    caixa(w, `<p>Aponta para o monumento e encaixa o desenho por cima: arrasta-o com o dedo e acerta o tamanho. Toca num número para saber o que é.</p><p class="lerrg"><label>Tamanho <input type="range" min="25" max="160" value="75" data-lerck></label> <label>Desenho <input type="range" min="15" max="100" value="80" data-lerco></label></p><p><button type="button" data-lercg>📸 Guardar com os números</button> <button type="button" data-lercx>Fechar a câmara</button></p>`); }
+  function poeCam(w){ const s = EST.get(w), c = s && s.cam, o = w.querySelector('.lerov'); if(!c || !o) return; Object.assign(o.style, {width: c.k + '%', left: c.x + '%', top: c.y + '%', opacity: c.op}); }
+  // se o esquema sair da página (ficha fechada) com a câmara aberta, desliga-a
+  const CAMS = new Set(); if(typeof setInterval !== 'undefined') setInterval(() => { CAMS.forEach(w => { if(!document.contains(w)){ fechaCam(w); CAMS.delete(w); } }); }, 2000);
+  function fechaCam(w){ const s = EST.get(w); if(s && s.cam){ s.cam.st.getTracks().forEach(t => t.stop()); s.cam = null; } }
+  async function guardaCam(w){ const s = EST.get(w), cam = w.querySelector('.lercam'), vid = cam && cam.querySelector('video'); if(!vid || !vid.videoWidth) return;
+    const cv = document.createElement('canvas'); cv.width = vid.videoWidth; cv.height = vid.videoHeight; cv.getContext('2d').drawImage(vid, 0, 0);
+    const r = vid.getBoundingClientRect(), pts = s.e[5].map(id => { const g = cam.querySelector(`.lerov .esqn[data-el="${id}"] circle`); if(!g) return null; const b = g.getBoundingClientRect();
+      const x = (b.left + b.width / 2 - r.left) / r.width * 100, y = (b.top + b.height / 2 - r.top) / r.height * 100; return x >= 0 && x <= 100 && y >= 0 && y <= 100 ? [Math.round(x * 10) / 10, Math.round(y * 10) / 10] : null; });
+    if(typeof DCV === 'undefined' || !DCV.junta){ caixa(w, '<p>Nesta página não consigo guardar fotografias.</p>'); return; }
+    try{ const blob = await new Promise(ok => cv.toBlob(ok, 'image/jpeg', .88)); const id = await DCV.junta(blob, 'ler:' + s.e[0], s.e[1].replace(/^Ler (um|uma|uns|umas) /, ''), ''); await DCV.marcaFoto(id, s.e[0], pts);
+      caixa(w, `<p><b>📸 Guardada no teu álbum, com ${pts.filter(Boolean).length} números.</b> Podes tirar outra ou fechar a câmara.</p><p><button type="button" data-lercg>📸 Outra</button> <button type="button" data-lercx>Fechar a câmara</button></p>`); document.dispatchEvent(new CustomEvent('ler:marcou')); }
+    catch(x){ caixa(w, '<p>Não consegui guardar a fotografia neste aparelho.</p>'); } }
+  if(typeof document !== 'undefined'){
+    document.addEventListener('input', ev => { const t = ev.target, w = t.closest && t.closest('.lerw'), s = w && EST.get(w); if(!s || !s.cam) return;
+      if(t.matches('[data-lerck]')) s.cam.k = +t.value; else if(t.matches('[data-lerco]')) s.cam.op = t.value / 100; poeCam(w); });
+    let arr = null;
+    document.addEventListener('pointerdown', ev => { const o = ev.target.closest && ev.target.closest('.lerov'); if(!o || ev.target.closest('.esqn')) return; const w = o.closest('.lerw'), s = EST.get(w); if(!s || !s.cam) return;
+      const r = o.parentNode.getBoundingClientRect(); arr = {w, s, r, x0: ev.clientX, y0: ev.clientY, cx: s.cam.x, cy: s.cam.y}; ev.preventDefault(); });
+    document.addEventListener('pointermove', ev => { if(!arr) return; arr.s.cam.x = arr.cx + (ev.clientX - arr.x0) / arr.r.width * 100; arr.s.cam.y = arr.cy + (ev.clientY - arr.y0) / arr.r.height * 100; poeCam(arr.w); });
+    document.addEventListener('pointerup', () => { arr = null; });
+  }
+
+  // Páginas para colorir em A4: o traço do esquema, com a lista das partes por baixo (uma folha por esquema)
+  function folhas(es){ prep(); return es.map(e => `<section><h1>${esc(e[1])}</h1><div class="d">${svg(e, null, true)}</div><ol>${e[5].map(id => `<li>${esc(nome(id))}</li>`).join('')}</ol><p class="pe">Pinta cada parte da cor que quiseres. Desenho De Caminho · decaminho.pt · CC BY 4.0</p></section>`).join(''); }
+  function colorir(es){ es = [].concat(es).filter(Boolean); if(!es.length) return; const j = window.open('', '_blank'); if(!j) return;
+    j.document.write(`<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Para colorir · ${esc(es.length === 1 ? es[0][1] : es.length + ' esquemas')}</title><style>
+@page{size:A4;margin:12mm}body{font:12pt Georgia,serif;color:#000;background:#fff;margin:0}
+section{break-after:page;height:268mm;display:flex;flex-direction:column}section:last-child{break-after:auto}h1{font-size:20pt;margin:0 0 4mm}
+.d{flex:1;display:flex;align-items:center;justify-content:center;min-height:0}.d svg{width:100%;height:100%;max-height:200mm;color:#000}
+.esqn circle{fill:#fff;stroke:#000;stroke-width:1}.esqn text{font:700 9px sans-serif;fill:#000}ol{columns:3;font-size:10pt;margin:3mm 0;padding-left:6mm}.pe{font-size:9pt;color:#555;margin:0}
+@media screen{body{background:#e9e6df}section{background:#fff;max-width:186mm;margin:8mm auto;padding:10mm;box-shadow:0 1px 6px #0003;height:auto;min-height:240mm}.bar{text-align:center;padding:12px;font:15px sans-serif}.bar button{font:inherit;padding:8px 16px}}
+@media print{.bar{display:none}}</style></head><body><div class="bar"><button onclick="print()">🖨 Imprimir ou guardar em PDF</button></div>${folhas(es)}</body></html>`); j.document.close(); }
+
+  // Ícone por palavra do glossário: a peça desenhada no esquema a cores, recortada (icones.js: ICONES[palavra] = [esquema, x, y, largura, altura])
+  function icone(id, cls){ if(typeof ICONES === 'undefined' || !ICONES[id]) return ''; const [q, x, y, wd, h] = ICONES[id], C = COR(q); if(!C || !C.p[id]) return '';
+    const m = Math.max(wd, h) * .08, l = Math.max(wd, h) + 2 * m; estilo();
+    return `<svg class="esqs cor lerico ${cls || ''}" viewBox="${(x + wd / 2 - l / 2).toFixed(1)} ${(y + h / 2 - l / 2).toFixed(1)} ${l.toFixed(1)} ${l.toFixed(1)}" aria-hidden="true">${C.p[id]}</svg>`; }
 
   // ---------- esquemas para um monumento e esquema do dia ----------
   function para(m){ if(!prep()) return []; const t = norm((m.nome || '') + ' | ' + (m.tipo || '')); return PALAVRAS.e.filter(e => new RegExp(e[4]).test(t)); }
@@ -296,7 +391,11 @@
     sc.onload = () => { document.querySelectorAll('.lerw').forEach(w => { const s = est(w); if(s && !s.quiz && !s.marca) desenha(w); }); document.dispatchEvent(new CustomEvent('ler:cor')); };
     document.head.appendChild(sc);
   }
-  const API = {svg, widget, para, doDia, linhasDe, linhaCard, montar, fach, ESTILOS, jogos: J, estilo, romano, thumb};
+  // icones.js (ferramentas/icones_site.js): os ícones das palavras; vem a seguir ao ler.js em qualquer página
+  if(typeof document !== 'undefined' && typeof ICONES === 'undefined' && document.currentScript && document.currentScript.src){
+    const si = document.createElement('script'); si.src = document.currentScript.src.replace(/ler\.js(\?[^#]*)?$/, 'icones.js?v=0535f4481c'); si.onload = () => document.dispatchEvent(new CustomEvent('ler:icones')); document.head.appendChild(si);
+  }
+  const API = {procurar, jaViste, colorir, folhas, icone, svg, widget, para, doDia, linhasDe, linhaCard, montar, fach, ESTILOS, jogos: J, estilo, romano, thumb};
   if(typeof window !== 'undefined') window.LER = API;
   if(typeof module !== 'undefined') module.exports = API;
 })();
