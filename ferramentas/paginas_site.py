@@ -227,6 +227,7 @@ def series_paginas(M, PORQUE):
             if k in por: ms.append((por[k], ex))
         if not ms and not osm: continue
         u = f'series/{sid}/'
+        if fam == 'igrejas': tit = f'{S["f"][fam]}: {tit}'  # «Curiosidades» sozinho não diz nada (19 nov 2026)
         tot = len(ms) + len(osm)
         desc = f'{tit}: {tot} {varios if tot != 1 else um} em Portugal, ' + ('pela ordem do caminho.' if ordem == 'caminho' else 'de norte para sul.') + ' ' + txt[:160].rsplit(' ', 1)[0] + '…'
         corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">{e(txt)}</p>']
@@ -235,7 +236,7 @@ def series_paginas(M, PORQUE):
                      + ' Vais de um sítio a outro? No mapa, a <a href="../../#mapa">caderneta da ida</a> diz quantos tens pelo caminho.</p>')
         corpo.append('<ol>')
         for m, ex in ms:
-            extra = f'km {ex} · ' if ordem == 'caminho' and ex is not None else (f'foral de {ex} · ' if sid == 'forais-manuelinos' and ex else '')
+            extra = f'km {ex} · ' if ordem == 'caminho' and ex is not None else (f'foral de {ex} · ' if sid == 'forais-manuelinos' and ex else (f'{ex} · ' if isinstance(ex, str) else ''))
             corpo.append(f'<li>{lig(m)} <span class="note">· {extra}{e(", ".join(x for x in (m["freg"], m["conc"]) if x))}</span></li>')
         corpo.append('</ol>')
         if osm:
