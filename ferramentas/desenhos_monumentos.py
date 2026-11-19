@@ -77,6 +77,12 @@ def main():
         if len(ARQ.intersection(c)) >= 2:
             k = 'cap' if re.search(r'capela|ermida', tipo.get(q, ''), re.I) else 'igr'
             out[q] = '.'.join([k] + c)
+    # correções de quem esteve no local («Está diferente?», ferramentas/desenhos_correcoes.py): valem mais do que as descrições
+    cc = raiz / 'dados' / 'desenhos-correcoes.csv'
+    if cc.exists():
+        import csv
+        for r in csv.DictReader(cc.open(encoding='utf-8', newline='')):
+            out[r['qid']] = r['codigo'] + '.foto'
     (raiz / 'desenhos.js').write_text('// Peças da fachada de cada igreja e capela, tiradas das descrições (só códigos). Gerado por ferramentas/desenhos_monumentos.py: não editar à mão.\nconst DESENHOS = '
                                       + json.dumps(dict(sorted(out.items())), ensure_ascii=False, separators=(',', ':')) + ';\n', encoding='utf-8')
     print('desenhos.js:', len(out), 'monumentos com desenho próprio')
