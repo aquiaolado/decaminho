@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7a2e1f">
 <title>Ler um monumento · De Caminho</title>
-<meta name="description" content="84 esquemas e 57 formas lado a lado para ler uma igreja, um castelo, uma quinta, uma fábrica, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
+<meta name="description" content="92 esquemas e 57 formas lado a lado para ler uma igreja, um castelo, uma quinta, uma fábrica, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
 <link rel="canonical" href="https://decaminho.pt/ler/">
 <meta property="og:title" content="Ler um monumento"><meta property="og:description" content="Aprende a ler uma igreja, um castelo ou uma ponte romana, e joga com os estilos e as pedras."><meta property="og:type" content="website">
 <link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
@@ -63,19 +63,20 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 <footer>Esquemas, desenhos e textos próprios do De Caminho (CC BY 4.0); as palavras partiram da lista do glossário do vol. IX da coleção «Portugal Património». As tuas fotografias, números e estrelas ficam só neste aparelho. · <a href="../privacidade/">Privacidade</a></footer>
 <script src="../visita.js?v=f7c1e99a34"></script>
 <script src="../voz.js?v=04d6c89665"></script>
-<script src="../palavras.js?v=874f1b749a"></script>
-<script src="../esqcor.js?v=8b4efa3232"></script>
-<script src="../ler.js?v=6010dad3ef"></script>
+<script src="../palavras.js?v=0945bc6c6f"></script>
+<script src="../esqcor.js?v=69bdbe2fb7"></script>
+<script src="../ler.js?v=2835257864"></script>
 <script src="../formas.js?v=16c71451f4"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const FAM=[['igrejas','Igrejas e conventos',['igreja','fachada','retabulo','capela','se','claustro','convento','santuario','orgao','azulejo','romanico','manuelina','sinos','imperio']],
+const FAM=[['igrejas','Igrejas e conventos',['igreja','fachada','retabulo','capela','se','claustro','convento','santuario','orgao','azulejo','romanico','manuelina','sinos','imperio','frontaria','ermida','cenas']],
  ['defesa','Castelos, defesa e memória',['castelo','muralha','forte','brasao','padrao','estatua','atalaia','guarda-fiscal']],
- ['antigos','Antes de Portugal',['anta','castro','rupestre','villa','via','necropole','mosaico','menir','cromeleque']],
+ ['antigos','Antes de Portugal',['anta','castro','rupestre','villa','via','necropole','mosaico','menir','cromeleque','cidade-romana']],
  ['agua','Água, pontes, campo e indústria',['ponte','aqueduto','chafariz','mergulho','moinho-vento','moinho-agua','farol','espigueiro','pombal','quinta','lagar','forno','barragem','ponte-ferro','fabrica','termas','mina']],
  ['vilas','Vilas e cidades',['pelourinho','pacos','solar','casa','cruzeiro','alminhas','escola','estacao','tribunal','teatro','mercado','jardim','coreto','centro','museu','correios','touros','brasileiro','artenova','cemiterio','hospital','metro','quiosque','prisao','biblioteca']],
  ['arte','Pormenores de arte',['coluna','abobada','talha','teto','tumulo']],
+ ['terra','A terra e quem mandava',['parede','aldeia','poderes','placa']],
  ['natureza','Natureza e paisagem',['praia','miradouro','serra','lagoa','gruta','arvore']]];
 const TEMF=typeof FORMAS!=='undefined', NF=TEMF?FORMAS.reduce((n,f)=>n+f.c.length,0):0;
 const EID=new Map(P.e.map(e=>[e[0],e])), curto=t=>t.replace(/^Ler (um|uma|uns|umas) /,'');
@@ -103,7 +104,8 @@ function render(){ LER.estilo(); const d=LER.doDia();
   <section id="jogos"><h3>Jogos</h3><div class="jogos"><div class="jogo" id="queforma"><h3>Que forma é esta?</h3><p>Vês o desenho, escolhes o nome: remates, torres, portais, arcos, plantas, abóbadas, janelas e azulejo.</p><div id="jforma"><button type="button" class="bt p" data-jforma>Jogar</button></div></div>${JOGOS.map(j=>`<div class="jogo" id="${j[0]}"><h3>${j[1]}</h3><p>${j[2]}</p><div data-jogo="${j[0]}"><button type="button" class="bt p" data-joga>Jogar</button></div></div>`).join('')}</div></section>
   <div class="imp">${P.e.map(e=>`<div><h3>${esc(e[1])}</h3>${LER.svg(e,null,true)}<ol>${e[5].map(id=>`<li><b>${esc((P.p.find(p=>p[0]===id)||[,id])[1])}</b>: ${esc((P.p.find(p=>p[0]===id)||['','',''])[2])}</li>`).join('')}</ol></div>`).join('')}</div>`;
   resumo(); grade();
-  if(window.Formas) Formas.prancha($('prancha'));
+  if(window.Formas){ const fh=location.hash.match(/^#forma-([a-z]+)-(.+)$/), fv=fh&&Formas.TODAS.find(v=>v.fam===fh[1]&&v.id===fh[2]); Formas.prancha($('prancha'),fv?fv.fam:undefined);
+    if(fv){ const b=$('prancha').querySelector(`[data-fv="${fv.id}"]`); if(b) b.click(); setTimeout(()=>$('formas').scrollIntoView(),50); } }
   const h=location.hash.slice(1);
   if(h==='queforma'&&window.Formas){ Formas.jogo($('jforma')); setTimeout(()=>$('queforma').scrollIntoView(),50); }
   if(h==='formas') setTimeout(()=>$('formas').scrollIntoView(),50); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); LER.montar(el); setTimeout(()=>$(h).scrollIntoView(),50); }

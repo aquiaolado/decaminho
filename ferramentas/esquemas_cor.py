@@ -1594,6 +1594,279 @@ esquema('biblioteca', '0 0 340 262', None,
         })
 
 
+# ================================================================ LOTE 8 (19 nov 2026): esquemas novos pela contagem de termos
+# (ferramentas/esquemas_novos_2026_11_19.py): frontaria, parede, poderes, cenas, aldeia, placa, cidade romana, ermida
+def figura(x, y, cor, s=1.0, aur=False, cab='cpd'):
+    """figura de pé, de túnica: x ao centro, y nos pés"""
+    t = P(f'M{x - 9 * s:g} {y:g}L{x - 5 * s:g} {y - 24 * s:g}Q{x:g} {y - 27 * s:g} {x + 5 * s:g} {y - 24 * s:g}L{x + 9 * s:g} {y:g}Z', cor)
+    a = C(x, y - 29 * s, 6.5 * s, 'none', False, 'stroke="var(--m-ouro)" stroke-width="1.6"') if aur else ''
+    return t + a + C(x, y - 29 * s, 4.6 * s, cab)
+
+
+def ajoelhada(x, y, cor, s=1.0, aur=False):
+    """figura de joelhos, virada para a direita"""
+    t = P(f'M{x - 8 * s:g} {y:g}Q{x - 9 * s:g} {y - 14 * s:g} {x - 3 * s:g} {y - 18 * s:g}L{x + 4 * s:g} {y - 17 * s:g}L{x + 3 * s:g} {y - 8 * s:g}L{x + 9 * s:g} {y:g}Z', cor)
+    a = C(x, y - 23 * s, 6 * s, 'none', False, 'stroke="var(--m-ouro)" stroke-width="1.4"') if aur else ''
+    return t + a + C(x, y - 23 * s, 4.2 * s, 'cpd')
+
+
+def coroa(x, y, w=10):
+    return P(f'M{x - w / 2:g} {y:g}l-1 -{w * .6:g}l{w * .3:g} {w * .3:g}l{w * .2:g}-{w * .45:g}l{w * .2:g} {w * .45:g}l{w * .3:g}-{w * .3:g}l-1 {w * .6:g}Z', 'ouro')
+
+
+def casa(x, y, w, h, tel='telha', parede='cal'):
+    """casinha de frente: x, y do canto de baixo à esquerda"""
+    return R(x, y - h, w, h, parede) + P(f'M{x - 2:g} {y - h:g}L{x + w / 2:g} {y - h - w * .4:g}L{x + w + 2:g} {y - h:g}Z', tel) + R(x + w / 2 - 2.5, y - 7, 5, 7, 'mad', False)
+
+
+def _rnd(i):
+    """números pseudo-aleatórios fixos (o desenho sai sempre igual)"""
+    return (math.sin(i * 12.9898 + 78.233) * 43758.5453) % 1
+
+
+# ---------- frontaria (9): frontaria de igreja com galilé
+_arco3 = [(108, 232, 34), (153, 232, 34), (198, 232, 34)]
+esquema('frontaria', '0 0 340 330', 300,
+        n=[[26, 176], [116, 40], [26, 104], [314, 140], [314, 206], [314, 262], [26, 232], [26, 286], [314, 172]],
+        a=[[72, 176], [140, 86], [74, 114], [258, 136], [234, 208], [240, 262], [160, 244], [156, 260], [192, 164]],
+        h=[290, 300, 14],
+        p={
+            'frontaria': R(70, 124, 200, 176, 'cal') + cantaria(70, 130, 10, 170) + cantaria(260, 130, 10, 170) + R(64, 124, 212, 6, 'gra'),
+            'empena': P('M64 124L170 56L276 124Z', 'cal') + T('M64 124L170 56L276 124', 'gra', 5) + C(170, 98, 9, 'vidro', False, 'stroke="var(--m-gra)" stroke-width="3"') + cruz(170, 56, 18),
+            'voluta': ''.join(C(x, 112, 7, 'gra') + T(f'M{x} 112m-3.5 0a3.5 3.5 0 1 1 3.5 3.5', 'gra2', 1.3) for x in (78, 262))
+                      + T('M84 106Q98 102 100 92M256 106Q242 102 240 92', 'gra', 3.4),
+            'modilhao': ''.join(P(f'M{x} 130h6v4q-3 5 -6 0Z', 'gra') for x in range(84, 258, 14)),
+            'balaustrada': R(100, 210, 140, 4, 'gra') + R(100, 198, 140, 3, 'gra') + ''.join(P(f'M{x} 210q-2 -3 0 -5q2 -2 0 -4h4q-2 2 0 4q2 2 0 5Z', 'gra') for x in range(104, 238, 8)),
+            'galile': R(100, 214, 140, 86, 'gra') + juntas(100, 214, 140, 86, 12) + ''.join(P(arcoq(x, y, w, 68), 'gra2') for x, y, w in _arco3),
+            'ogiva': P(arcoq(153, 232, 34, 68), 'poche', False, 'opacity=".55"') + P(arcoq(153, 232, 34, 68), 'none', False, 'stroke="var(--m-verm)" stroke-width="2.6"'),
+            'lintel': R(158, 262, 24, 38, 'mad') + T('M170 262v38', 'ferro', .8) + R(155, 256, 30, 7, 'gra'),
+            'janela-geminada': R(148, 144, 44, 4, 'gra') + P(arcoporta(152, 150, 16, 34), 'vidro') + P(arcoporta(172, 150, 16, 34), 'vidro')
+                               + R(168, 152, 4, 32, 'gra') + R(148, 184, 44, 4, 'gra'),
+        })
+
+# ---------- parede (9): nove amostras de parede
+_PX, _PY = (14, 122, 230), (16, 110, 204)
+
+
+def _painel(k):
+    return _PX[k % 3], _PY[k // 3]
+
+
+def _alvenaria(x, y):
+    s = R(x, y, 96, 84, 'cal')
+    i = 0
+    for yy in range(0, 84, 14):
+        xx = -(_rnd(yy) * 10)
+        while xx < 96:
+            w = 12 + _rnd(i) * 16; i += 1
+            x0, x1 = max(0, xx + 1.5), min(96, xx + w - 1.5)
+            if x1 - x0 > 4:
+                s += P(f'M{x + x0:.1f} {y + yy + 2 + _rnd(i) * 2:.1f}L{x + x1:.1f} {y + yy + 1.5:.1f}L{x + x1 - 1:.1f} {y + yy + 12.5:.1f}L{x + x0 + 1:.1f} {y + yy + 12:.1f}Z',
+                       ['gra', 'gra2', 'cpd'][i % 3], False)
+            xx += w
+    return s
+
+
+def _blocos(x, y, cor, h, w, junta='cal', fino=1.2):
+    s = R(x, y, 96, 84, junta)
+    for j, yy in enumerate(frange(0, 84, h)):
+        off = (w / 2) if j % 2 else 0
+        for xx in frange(-off, 96, w):
+            x0, x1 = max(0, xx + fino / 2), min(96, xx + w - fino / 2)
+            s += R(x + x0, y + yy + fino / 2, x1 - x0, min(h, 84 - yy) - fino, cor, False)
+    return s
+
+
+def _taipa(x, y):
+    s = R(x, y, 96, 84, 'terra') + T(''.join(f'M{x} {y + yy}h96' for yy in (21, 42, 63)), 'mad', .9, 'opacity=".55"')
+    s += T(''.join(f'M{x + 2} {y + yy}q12 -1 24 0t24 0t24 0t22 0' for yy in (7, 14, 28, 35, 49, 56, 70, 77)), 'cpd', .6, 'opacity=".7"')
+    return s + ''.join(R(x + xx, y + yy - 2, 4, 3, 'poche', False) for xx in (14, 46, 78) for yy in (21, 63))
+
+
+def _xisto(x, y):
+    s = R(x, y, 96, 84, 'ferro')
+    for j, yy in enumerate(frange(0, 84, 5)):
+        xx = -_rnd(j) * 20
+        while xx < 96:
+            w = 14 + _rnd(j * 7 + int(xx + 30)) * 22
+            s += R(x + max(0, xx + .8), y + yy + .6, min(96, xx + w) - max(0, xx + .8) - .8, 3.8, ['gra2', 'vidro', 'terra'][int(_rnd(j + int(xx + 40)) * 3)], False)
+            xx += w
+    return s
+
+
+def _basalto(x, y):
+    s = _blocos(x, y, 'poche', 21, 32, 'cal', 2.4)
+    return s + ''.join(C(x + 6 + _rnd(i) * 84, y + 4 + _rnd(i + 99) * 76, .9, 'ferro', False) for i in range(30))
+
+
+def _granito(x, y):
+    s = _blocos(x, y, 'gra', 28, 48, 'gra2', 1.6)
+    return s + ''.join(C(x + 3 + _rnd(i) * 90, y + 3 + _rnd(i + 50) * 78, .8, ['ferro', 'cal'][i % 2], False) for i in range(70))
+
+
+def _anca(x, y):
+    s = R(x, y, 96, 84, 'cal') + T(f'M{x} {y + 42}h96', 'gra', .6)
+    return s + C(x + 48, y + 42, 22, 'piso') + ''.join(E(x + 48 + 12 * math.cos(math.radians(a)), y + 42 + 12 * math.sin(math.radians(a)), 9, 4, 'cpd', True,
+                                                       f'transform="rotate({a} {x + 48 + 12 * math.cos(math.radians(a)):.1f} {y + 42 + 12 * math.sin(math.radians(a)):.1f})"') for a in range(0, 360, 45)) + C(x + 48, y + 42, 5, 'gra')
+
+
+_PAREDES = {
+    'alvenaria': _alvenaria, 'cantaria': lambda x, y: _blocos(x, y, 'gra', 21, 40, 'gra2', 1.4),
+    'taipa': _taipa, 'adobe': lambda x, y: _blocos(x, y, 'terra', 14, 30, 'cpd', 2.2),
+    'xisto': _xisto, 'granito': _granito, 'calcario': lambda x, y: _blocos(x, y, 'cpd', 21, 48, 'cal', .9),
+    'anca': _anca, 'basalto': _basalto,
+}
+esquema('parede', '0 0 340 304', None,
+        n=[[_painel(k)[0] + 10, _painel(k)[1] + 10] for k in range(9)],
+        b=R(0, 0, 340, 304, 'piso', False),
+        p={k: f(*_painel(i)) + R(*_painel(i), 96, 84, 'none', True) for i, (k, f) in enumerate(_PAREDES.items())})
+
+# ---------- poderes (9): quem mandava na terra, em mapa
+esquema('poderes', '0 0 340 300', None,
+        n=[[124, 22], [124, 74], [26, 268], [26, 160], [314, 126], [314, 286], [314, 20], [314, 84], [26, 60]],
+        a=[[156, 30], [158, 76], [56, 236], [78, 196], [234, 140], [270, 262], [278, 46], [292, 96], [56, 74]],
+        b=R(0, 0, 340, 300, 'verde', False, 'opacity=".22"') + T('M14 296Q90 250 170 256T330 236', 'agua', 5, 'opacity=".7"')
+          + T('M170 74L80 200M170 74L210 160M170 74L262 222M170 74L274 70M170 74L66 96', 'gra2', 1.2, 'stroke-dasharray="3 3"')
+          + R(40, 70, 44, 40, 'gra') + merloes(40, 84, 70, 6, 6, 4) + R(52, 54, 18, 16, 'gra') + merloes(52, 70, 54, 5, 5, 1.5)
+          + P(vao(56, 68, 100, 110), 'mad'),
+        p={
+            'rei': P('M150 52h40l-3 -8h-34z', 'mad') + figura(170, 52, 'verm', .9) + coroa(170, 22, 12),
+            'foral': R(150, 60, 40, 26, 'cpd') + T('M155 67h30M155 72h30M155 77h22', 'mad', .8) + C(186, 86, 4.5, 'verm') + T('M150 60q-4 2 0 4M190 60q4 2 0 4', 'cpd', 2),
+            'concelho': P('M40 250L50 196L120 194L128 252Z', 'chao', True, 'stroke-dasharray="3 2"') + casa(54, 214, 18, 14) + casa(98, 212, 16, 13) + casa(60, 246, 16, 12) + casa(100, 248, 18, 14),
+            'pelourinho': R(80, 232, 10, 4, 'gra') + R(83, 206, 4, 26, 'gra') + C(85, 202, 4.5, 'gra'),
+            'senhorio': R(200, 128, 22, 40, 'gra') + merloes(200, 222, 128, 5, 5, 3.5) + T('M211 123v-16', 'ferro', 1.2) + P('M211 107h12l-3 4 3 4h-12z', 'azul') + casa(224, 168, 22, 14, 'telha', 'cal'),
+            'couto': P('M232 214L292 196L330 236L300 290L226 280Z', 'cpd', False, 'opacity=".5"') + T('M232 214L292 196L330 236L300 290L226 280Z', 'mad', 1.4, 'stroke-dasharray="5 3"')
+                     + ''.join(R(x - 2.5, y - 6, 5, 7, 'gra') for x, y in ((232, 214), (292, 196), (330, 236), (300, 290), (226, 280)))
+                     + R(250, 230, 40, 22, 'cal') + P('M248 230L270 216L292 230Z', 'telha') + R(286, 214, 10, 38, 'cal') + P('M285 214L291 204L297 214Z', 'telha') + cruz(270, 216, 8),
+            'ordens': P(escudo_pt(278, 30, 22, 26), 'cal') + T('M278 32v20M270 40h16', 'verm', 4),
+            'comenda': P('M236 50Q300 34 334 60L330 118Q280 126 242 108Z', 'ouro', False, 'opacity=".28"') + T('M236 50Q300 34 334 60L330 118Q280 126 242 108Z', 'verm', 1.2, 'stroke-dasharray="4 3"')
+                       + T(''.join(f'M{x} 86l6 -10l6 10' for x in (252, 300)), 'verde', 2) + R(270, 70, 26, 24, 'gra') + merloes(270, 296, 70, 4, 4, 2.6),
+            'alcaide': T('M76 54v-26', 'ferro', 1.2) + P('M76 28l-3 6h6z', 'ferro') + figura(70, 54, 'azul', .55) + P('M66.5 36.5a3.5 4 0 0 1 7 0Z', 'ferro'),
+        })
+
+# ---------- cenas (8): retábulo com as cenas que mais se repetem
+_cx, _cy = (46, 130, 214), (52, 136)
+
+
+def _quadro(i, j):
+    return R(_cx[i], _cy[j], 80, 76, 'piso') + R(_cx[i], _cy[j] + 62, 80, 14, 'chao', False)
+
+
+esquema('cenas', '0 0 340 320', None,
+        n=[[56, 62], [140, 62], [224, 62], [56, 146], [140, 146], [224, 146], [56, 230], [34, 18]],
+        a=[None] * 7 + [[88, 30]],
+        b=R(0, 0, 340, 320, 'cal', False) + P('M30 48Q170 -14 310 48Z', 'ouro') + R(30, 46, 280, 230, 'ouro') + R(36, 278, 268, 12, 'ouro')
+          + coluna_torsa(38, 52, 210, 10) + coluna_torsa(302, 52, 210, 10)
+          + ''.join(_quadro(i, j) for i in range(3) for j in range(2)) + R(46, 220, 248, 50, 'piso'),
+        p={
+            'anunciacao': figura(68, 124, 'cal', .95) + P('M60 104q-12 -8 -10 -24q8 8 12 18Z', 'cal') + ajoelhada(106, 124, 'azul', .95, True)
+                          + R(84, 116, 6, 8, 'bronze') + T('M87 116v-16', 'verde', 1.2) + C(87, 98, 2.6, 'cal') + C(86, 64, 3, 'cal') + T('M86 67l8 22M86 67l14 18', 'ouro', .8),
+            'visitacao': P('M136 178h18v-22h-18z', 'gra', True, 'opacity=".5"') + P('M190 178h14v-26h-14z', 'gra', True, 'opacity=".5"') + figura(162, 124, 'azul', .95, True) + figura(176, 124, 'verm', .95, True),
+            'natividade': P('M220 84L254 64L288 84', 'none', False, 'stroke="var(--m-mad)" stroke-width="3"') + T('M224 84v40M284 84v40', 'mad', 2)
+                          + ajoelhada(232, 124, 'azul', .85, True) + ajoelhada(278, 124, 'mad', .85, True)
+                          + P('M246 124l4 -12h12l4 12Z', 'mad') + E(256, 110, 7, 3.4, 'cal') + C(251, 109, 2.6, 'cpd') + P('M256 58l2 4 4 0-3 3 1 4-4-2-4 2 1-4-3-3 4 0z', 'ouro', False),
+            'adoracao-magos': P('M52 208h26v-14h-26z', 'mad') + figura(64, 196, 'azul', .9, True) + C(72, 182, 3.2, 'cpd') + figura(92, 208, 'verm', .8) + coroa(92, 182, 8)
+                              + figura(106, 208, 'verde', .8) + coroa(106, 182, 8) + figura(119, 208, 'ouro', .8, False, 'mad') + coroa(119, 182, 8)
+                              + P('M100 146l2 4 4 0-3 3 1 4-4-2-4 2 1-4-3-3 4 0z', 'ouro', False),
+            'calvario': P('M130 212Q170 176 210 212Z', 'terra', False) + T('M170 200v-58M160 158h20M148 204v-36M142 176h12M192 204v-36M186 176h12', 'mad', 3)
+                        + figura(156, 212, 'azul', .62, True) + figura(184, 212, 'verm', .62, True),
+            'pieta': P('M226 212q0 -40 30 -44q30 4 30 44Z', 'azul') + C(256, 164, 5, 'cpd') + C(256, 164, 7.4, 'none', False, 'stroke="var(--m-ouro)" stroke-width="1.6"')
+                     + P('M232 192q24 -10 48 -2l-2 6q-22 -6 -44 2Z', 'cal') + C(232, 192, 3.6, 'cpd'),
+            'ultima-ceia': R(64, 250, 212, 10, 'mad') + R(70, 260, 4, 8, 'mad') + R(266, 260, 4, 8, 'mad')
+                           + ''.join(P(f'M{x - 6} 250l2 -10h8l2 10Z', ['verm', 'azul', 'verde', 'ouro'][k % 4]) + C(x, 236, 3.6, 'cpd') for k, x in enumerate(list(range(76, 166, 15)) + list(range(184, 274, 15))))
+                           + P('M164 250l2 -12h8l2 12Z', 'verm') + C(170, 234, 4, 'cpd') + C(170, 234, 6.4, 'none', False, 'stroke="var(--m-ouro)" stroke-width="1.6"'),
+            'evangelistas': ''.join(C(x, 30, 9, 'azul') for x in (110, 146, 194, 230))
+                            + P('M106 34q4 -9 8 0Z', 'cal') + C(110, 26, 2.6, 'cpd') + T('M104 28l-4 -4M116 28l4 -4', 'cal', 1.4)
+                            + C(146, 30, 5, 'ouro') + C(146, 30, 3, 'bronze')
+                            + P('M189 32q5 -6 10 0v3h-10z', 'terra') + T('M189 27l-3 -3M199 27l3 -3', 'cal', 1.4)
+                            + P('M222 30q8 -6 8 -1q0 -5 8 1q-8 2 -8 6q0 -4 -8 -6Z', 'cpd'),
+        })
+
+# ---------- aldeia (8): a paisagem à volta de uma aldeia da serra
+esquema('aldeia', '0 0 340 282', 112,
+        n=[[18, 120], [18, 262], [324, 150], [92, 268], [26, 196], [250, 250], [170, 22], [314, 30]],
+        a=[[44, 138], [56, 252], [300, 168], [110, 236], [64, 200], [222, 220], [170, 70], [282, 66]],
+        h=[150, 228, 3.4],
+        b=P('M0 112L0 90Q60 60 120 84Q180 30 250 70Q300 50 340 70V112Z', 'terra', False, 'opacity=".5"') + R(0, 112, 340, 170, 'verde', False, 'opacity=".25"')
+          + casa(120, 222, 18, 14, 'gra2', 'gra') + casa(142, 218, 16, 13, 'gra2', 'gra') + casa(164, 222, 18, 15, 'gra2', 'gra') + casa(186, 214, 15, 12, 'gra2', 'gra')
+          + casa(132, 200, 14, 11, 'gra2', 'gra') + casa(170, 198, 14, 11, 'gra2', 'gra') + T('M120 230q60 6 120 -2', 'chao', 4),
+        p={
+            'souto': ''.join(arvore(x, y, 11) + C(x - 4, y - 16, 1.4, 'mad', False) + C(x + 3, y - 13, 1.4, 'mad', False) for x, y in ((38, 152), (62, 146), (86, 156), (50, 172), (78, 176), (104, 170))),
+            'lameiro': P('M0 282V236Q60 224 120 240Q170 252 200 282Z', 'verde', False, 'opacity=".7"') + T('M0 262Q70 246 120 262T200 282', 'agua', 3)
+                       + ''.join(E(x, y, 6, 3.4, 'mad', True) + C(x + 6, y - 2, 2, 'mad', False) for x, y in ((40, 246), (70, 252))) + erva(10, 180, 274, 14),
+            'socalcos': ''.join(P(f'M{230 + k * 6} {130 + k * 16}H340V{146 + k * 16}H{236 + k * 6}Z', 'verde', False, 'opacity=".6"') + T(f'M{230 + k * 6} {146 + k * 16}H340', 'gra2', 2.6) for k in range(5)),
+            'eira': E(112, 236, 20, 6, 'gra') + T('M96 236h32M104 232l16 8M120 232l-16 8', 'gra2', .7) + P('M106 234l6 -10l6 10Z', 'cpd'),
+            'espigueiro': R(56, 188, 34, 12, 'gra') + R(60, 200, 4, 10, 'gra') + R(82, 200, 4, 10, 'gra') + R(58, 199, 8, 2, 'gra2') + R(80, 199, 8, 2, 'gra2')
+                          + T(''.join(f'M{x} 188v12' for x in range(60, 90, 4)), 'gra2', .8) + P('M54 188L73 180L92 188Z', 'gra2') + cruz(73, 180, 8),
+            'forno-comunitario': R(208, 214, 30, 14, 'gra') + P('M208 214q15 -16 30 0Z', 'gra') + P(vao(219, 227, 222, 228), 'poche') + T('M232 204q-4 -6 0 -12q4 -6 0 -12', 'gra2', 1.4, 'opacity=".7"'),
+            'baldio': P('M100 84Q180 30 250 70L250 100Q180 96 110 100Z', 'terra', False, 'opacity=".55"') + T(''.join(f'M{x} {90 - (x % 13)}l3 -5l3 5' for x in range(120, 240, 11)), 'verm', 1, 'opacity=".7"')
+                      + ''.join(E(x, 88, 4, 2.2, 'cal', True) for x in (150, 162, 200)),
+            'branda': P('M250 70Q300 50 340 70V100H250Z', 'verde', False, 'opacity=".35"') + ''.join(R(x, 72, 9, 7, 'gra') + P(f'M{x - 1} 72l5.5 -5l5.5 5Z', 'gra2') for x in (270, 284, 296)),
+        })
+
+# ---------- placa (7): o que quer dizer a classificação
+_PL = [('mn', 'MN', 'ouro'), ('iip', 'IIP', 'azul'), ('iim', 'IIM', 'verde'), ('em-vias', 'EV', 'gra2'), ('inventariado', 'Inv.', 'cal')]
+esquema('placa', '0 0 340 290', None,
+        n=[[200, 38 + 50 * i] for i in range(5)] + [[22, 22], [22, 270]],
+        a=[[216, 38 + 50 * i] for i in range(5)] + [[44, 52], [70, 210]],
+        b=R(0, 0, 186, 290, 'chao', False) + T('M0 150H186M110 0V290', 'cal', 10) + casinhas([(14, 20), (30, 30), (140, 18), (160, 34), (16, 250), (140, 250), (160, 232)], 12, 9)
+          + R(78, 128, 24, 46, 'poche', False) + R(70, 142, 40, 12, 'poche', False) + C(90, 128, 12, 'poche', False) + TX(90, 196, 'monumento', 8, 'var(--ink)')
+          + R(196, 0, 144, 290, 'piso', False),
+        p={**{k: R(222, 22 + 50 * i, 106, 32, c, True, 'rx="5"' + (' stroke-dasharray="4 3"' if k == 'em-vias' else '')) + TX(275, 43 + 50 * i, t, 13, 'var(--ink)' if c in ('cal', 'gra2') else 'var(--m-cal)')
+              for i, (k, t, c) in enumerate(_PL)},
+           'zep': P('M20 60Q60 28 130 40Q176 70 170 150Q174 236 120 262Q50 270 22 220Q6 150 20 60Z', 'verde', False, 'opacity=".25"')
+                  + T('M20 60Q60 28 130 40Q176 70 170 150Q174 236 120 262Q50 270 22 220Q6 150 20 60Z', 'verde', 2.4, 'stroke-dasharray="7 4"'),
+           'zona-geral': C(90, 150, 60, 'ouro', False, 'opacity=".15"') + C(90, 150, 60, 'none', False, 'stroke="var(--m-ouro)" stroke-width="2" stroke-dasharray="3 3"') + T('M90 150h60', 'bronze', 1) + TX(120, 146, '50 m', 8, 'var(--ink)'),
+           })
+
+# ---------- cidade romana (8): planta de uma cidade romana à beira-mar
+_ins = ''.join(R(x, y, 34, 30, 'gra2', False, 'opacity=".45"') for x in range(30, 270, 42) for y in range(26, 270, 38) if not (130 < x < 220 and 60 < y < 170))
+esquema('cidade-romana', '0 0 340 300', None,
+        n=[[124, 132], [124, 92], [20, 152], [26, 286], [210, 286], [326, 286], [210, 120], [20, 18]],
+        a=[[150, 130], [158, 98], [36, 150], [52, 252], [236, 254], [312, 252], [196, 140], [40, 30]],
+        b=R(0, 0, 340, 300, 'terra', False, 'opacity=".35"') + P('M300 0Q284 150 304 300H340V0Z', 'agua', False) + ondas(306, 340, 60) + ondas(300, 340, 180)
+          + _ins + P('M22 18H286L296 284H22Z', 'none', False, 'stroke="var(--m-poche)" stroke-width="3"'),
+        p={
+            'forum': R(144, 108, 52, 46, 'piso') + T(''.join(f'M{x} 112v38' for x in range(150, 194, 8)), 'gra2', 1.6, 'stroke-dasharray="1.6 4"'),
+            'templo-romano': R(156, 70, 28, 34, 'cal') + R(160, 74, 20, 22, 'gra') + ''.join(C(x, 101, 1.6, 'gra2', False) for x in range(158, 184, 5)) + R(156, 104, 28, 4, 'gra'),
+            'cardo-decumano': T('M170 18V284', 'cpd', 6) + T('M22 160H296', 'cpd', 6) + T('M170 18V284M22 160H296', 'mad', .6, 'opacity=".5"'),
+            'calcada': C(52, 236, 26, 'gra2') + ''.join(P(polig(52 + dx, 236 + dy, 6.5, 6, 12 * k), 'gra', True) for k, (dx, dy) in enumerate(
+                ((-13, -10), (0, -12), (13, -10), (-16, 3), (-3, 0), (10, 2), (-10, 15), (4, 14), (17, 14), (20, -2)))) + T('M70 218L120 166', 'gra2', 1, 'stroke-dasharray="2 2"'),
+            'termas': R(214, 196, 60, 44, 'cal') + R(220, 202, 22, 16, 'agua') + C(258, 210, 9, 'agua') + R(220, 222, 48, 12, 'agua', True, 'opacity=".7"'),
+            'cetaria': ''.join(R(306, y, 14, 12, 'agua', True, 'fill-opacity=".9"') + R(322, y, 12, 12, 'agua', True) for y in (200, 216, 232)) + R(304, 198, 32, 48, 'none', True),
+            'criptoportico': T('M140 104V158H200V104', 'poche', 3, 'stroke-dasharray="6 3"') + T('M140 104h60', 'poche', 3, 'stroke-dasharray="6 3"'),
+            'aqueduto': T('M4 4L24 18L140 26', 'agua', 3) + T(''.join(f'M{x} {22 + (x - 24) * .07:.1f}v8' for x in range(30, 140, 10)), 'gra2', 1.4) + T('M4 4L24 18', 'gra2', 1.4),
+        })
+
+# ---------- ermida (8): ermida no monte, em dia de romaria
+esquema('ermida', '0 0 340 270', 232,
+        n=[[170, 104], [40, 146], [120, 92], [20, 256], [24, 168], [96, 256], [320, 150], [270, 140]],
+        a=[[180, 160], [96, 178], [128, 124], [56, 240], [50, 196], [110, 200], [300, 200], [282, 172]],
+        h=[226, 232, 11],
+        b=P('M0 232Q120 210 220 220Q290 226 340 232V270H0Z', 'chao', False) + arvore(240, 226, 14) + arvore(330, 226, 12),
+        p={
+            'ermida': R(126, 158, 92, 74, 'cal') + P('M122 158L170 128L222 158Z', 'telha') + R(196, 182, 8, 14, 'vidro', False)
+                      + cantaria(126, 158, 6, 74) + cantaria(212, 158, 6, 74),
+            'alpendre': P('M80 176L126 168V178L80 186Z', 'telha') + R(84, 186, 4, 46, 'mad') + R(110, 182, 4, 50, 'mad') + R(80, 228, 46, 4, 'gra') + P(arcoporta(116, 190, 10, 42), 'mad'),
+            'sineira': R(118, 120, 16, 24, 'cal') + P('M116 120l10 -8l10 8Z', 'gra') + P(arcoporta(121, 124, 10, 14), 'poche', False, 'opacity=".25"') + sino(126, 126, 8) + R(118, 144, 16, 14, 'cal'),
+            'adro': R(0, 232, 126, 8, 'gra') + lajes(0, 126, 232, 240, 18) + R(0, 226, 6, 6, 'gra'),
+            'cruzeiro': R(38, 222, 26, 5, 'gra') + R(42, 217, 18, 5, 'gra') + R(49, 182, 4, 35, 'gra') + R(43, 190, 16, 4, 'gra'),
+            'ex-voto': ''.join(R(x, y, 5, 6, c, True) for x, y, c in ((92, 196, 'cpd'), (100, 192, 'ouro'), (98, 202, 'cal'), (92, 206, 'cpd'))),
+            'casa-romeiros': R(254, 198, 72, 34, 'cal') + P('M250 198L290 186L330 198Z', 'telha') + ''.join(R(x, 214, 7, 18, 'mad', False) for x in (262, 282, 302)) + ''.join(R(x, 204, 6, 6, 'vidro', False) for x in (272, 292, 314)),
+            'romaria': T('M236 170V226M332 168V226', 'mad', 1.6) + T('M236 172Q284 190 332 170', 'ferro', .6)
+                       + ''.join(P(f'M{x} {172 + 18 * (1 - ((x - 284) / 48) ** 2):.1f}l4 7l4 -7Z', ['verm', 'azul', 'ouro', 'verde'][k % 4], False) for k, x in enumerate(range(240, 328, 9))),
+        })
+
+
+def traco(id_):
+    """desenho «só o traço» (palavras.js, campo 7) feito a partir do desenho a cores, para os esquemas que não têm traço
+    próprio no esquemas_desenhos.py (lote 8 em diante): tira as cores e deixa as linhas"""
+    e = ESQ[id_]
+    corpo = e['b'] + ''.join(e['p'].values()) + e['f']
+    corpo = re.sub(r'<(?!text)(\w+)([^>]*)>', lambda m: '<' + m.group(1) + re.sub(r' (fill|stroke|class|fill-opacity)="[^"]*"', '', m.group(2)) + '>', corpo)
+    return (e['v'], f'<g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">{corpo}</g>',
+            [tuple(x) for x in e['n']])
+
 # ---------------------------------------------------------------- saída
 def main():
     corpo = json.dumps(ESQ, ensure_ascii=False, separators=(',', ':'))

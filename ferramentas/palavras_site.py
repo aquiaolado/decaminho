@@ -19,6 +19,7 @@ raiz = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(raiz / 'ferramentas'))
 import genericas_site as GS  # noqa: E402
 import esquemas_desenhos as ED  # noqa: E402
+import esquemas_cor as EC  # noqa: E402  (traço tirado do desenho a cores, lote 8 em diante)
 
 CAB = ('// Palavras do caminho, esquemas «Ler um monumento» e cartas dos santos do De Caminho. Gerado por '
        'ferramentas/palavras_site.py a partir de comum/notas_genericas.json e comum/esquemas.json (base comum): não editar à mão. '
@@ -177,7 +178,7 @@ def main():
     ids = {p[0] for p in P}
     E = []
     for e in esq:
-        vb, svg, pos = DESENHOS.get(e['id']) or ED.D[e['id']]
+        vb, svg, pos = DESENHOS.get(e['id']) or ED.D.get(e['id']) or EC.traco(e['id'])
         assert len(pos) == len(e['elementos']), e['id']
         assert all(x in ids for x in e['elementos'])
         E.append([e['id'], e['titulo'], e['carimbo'], e['frase'], e['aplica'], e['elementos'], vb, svg, pos, e.get('fotos', [])])
