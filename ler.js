@@ -56,14 +56,30 @@
 .lerj .cartas{display:grid;gap:6px}.lerj .cartas button{border-radius:12px;text-align:left;padding:8px 12px}.lerj .cartas button.mal{animation:lerabana .3s}
 @keyframes lerabana{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 .lerj .sig{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;color:var(--acc)}.lerj .sig svg{width:42px;height:42px}
+.esqs.cor{--m-ceu1:#e6edf0;--m-ceu2:#f6f2e9;--m-chao:#e2d8c6;--m-cal:#fdfbf6;--m-gra:#cfc4b1;--m-gra2:#a39680;--m-cpd:#e3d3a8;--m-telha:#b5553a;--m-bronze:#b08432;--m-ouro:#c9a13b;--m-mad:#7a4b2e;--m-vidro:#3d5560;--m-azul:#2f5d8a;--m-verde:#6f8f4e;--m-agua:#7fa7b8;--m-terra:#b89a74;--m-ferro:#3b3936;--m-poche:#2a2622;--m-piso:#f4efe4;--m-verm:#a8382f}
+@media (prefers-color-scheme:dark){.esqs.cor{--m-ceu1:#1c2326;--m-ceu2:#201d19;--m-chao:#3a342b;--m-cal:#d9d2c4;--m-gra:#8f8573;--m-gra2:#6b6252;--m-cpd:#a8996f;--m-telha:#a2533c;--m-bronze:#c99a45;--m-ouro:#c9a13b;--m-mad:#5e3b25;--m-vidro:#22333a;--m-azul:#3f6f9e;--m-verde:#5d7a41;--m-agua:#4f7383;--m-terra:#8a7356;--m-ferro:#9a958c;--m-poche:#e9e2d4;--m-piso:#26231f;--m-verm:#c0564b}}
+.esqs.cor .ln{stroke:var(--ink);stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round}
+.esqs.cor .esqp{transition:opacity .25s}.esqs.cor.foco .esqp:not(.on){opacity:.22}.esqs.cor.foco .esqp.on{filter:drop-shadow(0 0 3px var(--acc))}
+.esqs.cor.foco .esqn:not(.on):not(.feito){opacity:.4}.esqs .chm{stroke:var(--acc);stroke-width:.8;opacity:.7}.esqs .chm circle{fill:var(--acc);stroke:none}
+.lerw .esqs.cor{max-width:460px}
 @media print{.lerb,.lerx{display:none}}`;
   function estilo(){ if(typeof document === 'undefined' || document.getElementById('lercss')) return; const s = document.createElement('style'); s.id = 'lercss'; s.textContent = CSS; document.head.appendChild(s); }
 
   // ---------- desenho e fotografia ----------
-  function svg(e, feitos){
-    prep(); feitos = feitos || {};
-    return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${e[8].map(([x, y], i) =>
-      `<g class="esqn${feitos[e[5][i]] ? ' feito' : ''}" data-el="${e[5][i]}" tabindex="0" role="button" aria-label="${i + 1}: ${esc(nome(e[5][i]))}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y + 3.6}" text-anchor="middle">${i + 1}</text></g>`).join('')}</svg>`;
+  // ESQCOR (esqcor.js, ferramentas/esquemas_cor.py, 19 nov 2026): desenhos a cores, peça a peça.
+  // ESQCOR[id] = {v: viewBox, c: altura do chão (céu por cima) ou null, b: fundo do desenho (SVG), f: por cima das peças (paredes da planta…), p: {palavra: SVG da peça}, n: [[x, y]] números, a: [[x, y]] pontas das linhas de chamada, h: [x, y do chão, px por metro] pessoa para a escala}
+  const COR = id => typeof ESQCOR !== 'undefined' && ESQCOR[id] ? ESQCOR[id] : null;
+  function pessoa(h){ const [x, y, m] = h, a = 1.7 * m, k = a / 27; return `<g aria-hidden="true" transform="translate(${x} ${y}) scale(${k.toFixed(3)})"><circle cx="0" cy="-23.4" r="3.6" fill="var(--ink)"/><path d="M0 -19.5v11M0 -8.5l-4 8.5M0 -8.5l4 8.5M0 -16l-5.5 6M0 -16l5.5 6" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" fill="none"/></g>`; }
+  function svg(e, feitos, traco){
+    prep(); estilo(); feitos = feitos || {}; const C = traco ? null : COR(e[0]);
+    const nums = (pos) => pos.map(([x, y], i) =>
+      `<g class="esqn${feitos[e[5][i]] ? ' feito' : ''}" data-el="${e[5][i]}" tabindex="0" role="button" aria-label="${i + 1}: ${esc(nome(e[5][i]))}"><circle cx="${x}" cy="${y}" r="9"/><text x="${x}" y="${y + 3.6}" text-anchor="middle">${i + 1}</text></g>`).join('');
+    if(!C) return `<svg class="esqs" viewBox="${e[6]}" role="img" aria-label="${esc(e[1])}">${e[7]}${nums(e[8])}</svg>`;
+    const vb = C.v.split(' ').map(Number), g = 'cg' + e[0].replace(/\W/g, '');
+    const fundo = C.c == null ? '' : `<defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--m-ceu1)"/><stop offset="1" stop-color="var(--m-ceu2)"/></linearGradient></defs><rect x="${vb[0]}" y="${vb[1]}" width="${vb[2]}" height="${C.c - vb[1]}" fill="url(#${g})"/><rect x="${vb[0]}" y="${C.c}" width="${vb[2]}" height="${vb[1] + vb[3] - C.c}" fill="var(--m-chao)"/>`;
+    const pecas = Object.keys(C.p).map(id => C.p[id] ? `<g class="esqp" data-el="${id}">${C.p[id]}</g>` : '').join('');
+    const chm = C.a ? `<g class="chm" aria-hidden="true">${C.a.map((a, i) => a ? `<path d="M${C.n[i][0]} ${C.n[i][1]}L${a[0]} ${a[1]}"/><circle cx="${a[0]}" cy="${a[1]}" r="1.6"/>` : '').join('')}</g>` : '';
+    return `<svg class="esqs cor" viewBox="${C.v}" role="img" aria-label="${esc(e[1])}">${fundo}${C.b || ''}${pecas}${C.f || ''}${C.h ? pessoa(C.h) : ''}${chm}${nums(C.n)}</svg>`;
   }
   // a fotografia a mostrar: a tua marcação (por chave) ou uma das fotografias do esquema (comum/esquemas.json, campo fotos)
   function fotoDe(e, o){
@@ -88,21 +104,22 @@
     setTimeout(() => { const w = document.getElementById(id); if(!w) return; EST.set(w, {e, o, modo: o.modo === 'foto' && F ? 'foto' : 'desenho'}); if(o.modo === 'marcar') marcar(w); else if(o.modo === 'foto' && F) desenha(w); }, 0);
     return `<div class="lerw" id="${id}" data-esq="${e[0]}" data-img="${esc(o.img || '')}" data-chave="${esc(o.chave || '')}">${o.titulo ? `<h3>${esc(e[1])}</h3>` : ''}
       <div class="lerv">${svg(e)}</div>
-      <div class="lerb">${F || o.img ? `<button type="button" data-lerm="desenho" aria-pressed="true">Desenho</button><button type="button" data-lerm="foto" aria-pressed="false"${F ? '' : ' hidden'}>Na fotografia</button>` : ''}<button type="button" data-lerq>Onde está?</button>${o.img ? `<button type="button" data-lerk>${F && F.tua ? 'Marcar de novo' : 'Marcar na fotografia'}</button>` : ''}${temVoz ? '<button type="button" data-lero>▶ Ouvir tudo</button>' : ''}</div>
+      <div class="lerb">${F || o.img ? `<button type="button" data-lerm="desenho" aria-pressed="true">Desenho</button><button type="button" data-lerm="foto" aria-pressed="false"${F ? '' : ' hidden'}>Na fotografia</button>` : ''}<button type="button" data-lerq>Onde está?</button><button type="button" data-lert${COR(e[0]) ? '' : ' hidden'}>Só o traço</button>${o.img ? `<button type="button" data-lerk>${F && F.tua ? 'Marcar de novo' : 'Marcar na fotografia'}</button>` : ''}${temVoz ? '<button type="button" data-lero>▶ Ouvir tudo</button>' : ''}</div>
       <div class="lerx" aria-live="polite">${o.frase === false ? '' : `<p>${esc(e[3])}</p>`}<p class="note">Toca num número para saber o que é.</p></div>
       ${o.lista === false ? '' : `<ol class="lerl">${e[5].map(x => `<li data-el="${x}"><button type="button" data-lerli="${x}">${esc(nome(x))}</button></li>`).join('')}</ol>`}</div>`;
   }
   function desenha(w){
     const s = EST.get(w); if(!s) return; const v = w.querySelector('.lerv');
-    if(s.modo === 'foto' || s.marca){ const F = s.marca ? {src: s.o.img, pts: s.marca.pts} : fotoDe(s.e, s.o); v.innerHTML = F ? fotoHtml(s.e, F, !!s.marca) : svg(s.e); }
-    else v.innerHTML = svg(s.e);
+    if(s.modo === 'foto' || s.marca){ const F = s.marca ? {src: s.o.img, pts: s.marca.pts} : fotoDe(s.e, s.o); v.innerHTML = F ? fotoHtml(s.e, F, !!s.marca) : svg(s.e, null, s.traco); }
+    else v.innerHTML = svg(s.e, null, s.traco);
+    const tb = w.querySelector('[data-lert]'); if(tb){ tb.hidden = !COR(s.e[0]) || s.modo === 'foto' || !!s.marca; tb.textContent = s.traco ? 'A cores' : 'Só o traço'; }
     w.querySelectorAll('[data-lerm]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lerm === (s.marca ? 'foto' : s.modo))));
     const fb = w.querySelector('[data-lerm="foto"]'); if(fb) fb.hidden = !fotoDe(s.e, s.o);
   }
   // estado do widget (criado ao primeiro toque, se o HTML chegou à página mais tarde)
   function est(w){ let s = EST.get(w); if(!s){ const e = EID.get(w.dataset.esq); if(!e) return null; s = {e, o: {img: w.dataset.img || '', chave: w.dataset.chave || ''}, modo: 'desenho'}; EST.set(w, s); } return s; }
   const caixa = (w, h) => { const x = w.querySelector('.lerx'); if(x) x.innerHTML = h; };
-  function acende(w, id){ w.querySelectorAll('.esqn,.lerl li').forEach(g => g.classList.toggle('on', g.dataset.el === id)); }
+  function acende(w, id){ w.querySelectorAll('.esqn,.esqp,.lerl li').forEach(g => g.classList.toggle('on', g.dataset.el === id)); const v = w.querySelector('.esqs.cor'); if(v) v.classList.toggle('foco', !!id); }
   function explica(w, id){
     const p = PID.get(id); if(!p) return; const s = EST.get(w), i = s ? s.e[5].indexOf(id) : -1;
     acende(w, id);
@@ -145,6 +162,7 @@
       s.quiz = {fila: baralha(s.e[5]).slice(0, Math.min(8, s.e[5].length)), i: 0, certos: 0}; w.classList.add('quiz'); pergunta(w); return; }
     if(t.closest('[data-lerqx]')){ st(); s.quiz = null; w.classList.remove('quiz'); desenha(w); caixa(w, '<p class="note">Toca num número para saber o que é.</p>'); return; }
     if(t.closest('[data-lerk]')){ st(); marcar(w); return; }
+    if(t.closest('[data-lert]')){ st(); s.traco = !s.traco; desenha(w); return; }
     if((b = t.closest('[data-lero]'))){ st(); fala(s.e[1] + '. ' + s.e[3] + ' ' + s.e[5].map((x, i) => (i + 1) + ', ' + nome(x) + '. ' + (PID.get(x) || [, , ''])[2]).join(' '), b); return; }
     if((b = t.closest('[data-lerv]'))){ st(); const id = (w.querySelector('.esqn.on') || {}).dataset; if(id && PID.get(id.el)) fala(nome(id.el) + '. ' + PID.get(id.el)[2], b); return; }
     if((b = t.closest('[data-lerli]'))){ st(); if(s.quiz) return; explica(w, b.dataset.lerli); return; }
@@ -272,6 +290,12 @@
     return `<details class="lenda lerlt"><summary>Linha do tempo: põe a história por ordem</summary><div class="lerj0" data-jogo="linha" data-id="${l[0]}"></div></details>`; }
   if(typeof document !== 'undefined') document.addEventListener('toggle', ev => { const d = ev.target; if(d.open && d.classList && d.classList.contains('lerlt')){ estilo(); const j = d.querySelector('[data-jogo]'); if(j && !j.dataset.ok){ j.dataset.ok = 1; montar(j); } } }, true);
 
+  // esqcor.js (desenhos a cores): se a página não o trouxe, vem a seguir ao ler.js e redesenha os esquemas já abertos
+  if(typeof document !== 'undefined' && typeof ESQCOR === 'undefined' && document.currentScript && document.currentScript.src){
+    const sc = document.createElement('script'); sc.src = document.currentScript.src.replace(/ler\.js(\?[^#]*)?$/, 'esqcor.js?v=ead41af5e6');
+    sc.onload = () => { document.querySelectorAll('.lerw').forEach(w => { const s = est(w); if(s && !s.quiz && !s.marca) desenha(w); }); document.dispatchEvent(new CustomEvent('ler:cor')); };
+    document.head.appendChild(sc);
+  }
   const API = {svg, widget, para, doDia, linhasDe, linhaCard, montar, fach, ESTILOS, jogos: J, estilo, romano, thumb};
   if(typeof window !== 'undefined') window.LER = API;
   if(typeof module !== 'undefined') module.exports = API;
