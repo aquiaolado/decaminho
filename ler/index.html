@@ -64,7 +64,8 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 <script src="../visita.js?v=f7c1e99a34"></script>
 <script src="../voz.js?v=04d6c89665"></script>
 <script src="../palavras.js?v=874f1b749a"></script>
-<script src="../ler.js?v=e031bce0f2"></script>
+<script src="../esqcor.js?v=ead41af5e6"></script>
+<script src="../ler.js?v=2eacb980b2"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -97,7 +98,7 @@ function render(){ LER.estilo(); const d=LER.doDia();
   <section id="todos"><h3>Os ${P.e.length} esquemas</h3><div class="fam"><button type="button" data-fam="" aria-pressed="true">Todos</button>${FAM.map(f=>`<button type="button" data-fam="${f[0]}" aria-pressed="false">${f[1]} · ${f[2].length}</button>`).join('')}</div><div class="grade" id="grade"></div>
     <p class="btns"><button type="button" class="bt" onclick="print()">Imprimir todos os esquemas</button></p></section>
   <section id="jogos"><h3>Jogos</h3><div class="jogos">${JOGOS.map(j=>`<div class="jogo" id="${j[0]}"><h3>${j[1]}</h3><p>${j[2]}</p><div data-jogo="${j[0]}"><button type="button" class="bt p" data-joga>Jogar</button></div></div>`).join('')}</div></section>
-  <div class="imp">${P.e.map(e=>`<div><h3>${esc(e[1])}</h3>${LER.svg(e)}<ol>${e[5].map(id=>`<li><b>${esc((P.p.find(p=>p[0]===id)||[,id])[1])}</b>: ${esc((P.p.find(p=>p[0]===id)||['','',''])[2])}</li>`).join('')}</ol></div>`).join('')}</div>`;
+  <div class="imp">${P.e.map(e=>`<div><h3>${esc(e[1])}</h3>${LER.svg(e,null,true)}<ol>${e[5].map(id=>`<li><b>${esc((P.p.find(p=>p[0]===id)||[,id])[1])}</b>: ${esc((P.p.find(p=>p[0]===id)||['','',''])[2])}</li>`).join('')}</ol></div>`).join('')}</div>`;
   resumo(); grade();
   const h=location.hash.slice(1); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); LER.montar(el); setTimeout(()=>$(h).scrollIntoView(),50); }
 }
