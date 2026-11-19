@@ -23,4 +23,4 @@ Locais de tipos que não são edifícios (fonte, cruzeiro, pelourinho, anta, pon
 
 Igrejas, capelas, castelos, mosteiros, conventos, palácios e fortes que não têm contorno no OSM, ou que só têm um retângulo grosseiro (4 vértices num edifício com mais de 300 m²). Estão ordenados assim: Monumento Nacional, depois IIP, depois o resto.
 
-A última coluna é uma ligação para uma imagem de 200 m × 200 m do ortofotomapa da DGT de 2021, que cobre só o continente.
+A última coluna é uma ligação para uma imagem de 200 m × 200 m do ortofotomapa de satélite da DGT de 2023 (o de 2021 sai em branco em Lisboa), só continente.
