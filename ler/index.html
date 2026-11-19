@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7a2e1f">
 <title>Ler um monumento · De Caminho</title>
-<meta name="description" content="84 esquemas para ler uma igreja, um castelo, uma quinta, uma fábrica, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
+<meta name="description" content="84 esquemas e 57 formas lado a lado para ler uma igreja, um castelo, uma quinta, uma fábrica, uma ponte romana, um chafariz, um farol ou uma estação: toca nos números, ouve, aponta na fotografia. E jogos: adivinha o estilo, encontra as diferenças, linha do tempo e ler uma pedra.">
 <link rel="canonical" href="https://decaminho.pt/ler/">
 <meta property="og:title" content="Ler um monumento"><meta property="og:description" content="Aprende a ler uma igreja, um castelo ou uma ponte romana, e joga com os estilos e as pedras."><meta property="og:type" content="website">
 <link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
@@ -64,8 +64,9 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 <script src="../visita.js?v=f7c1e99a34"></script>
 <script src="../voz.js?v=04d6c89665"></script>
 <script src="../palavras.js?v=874f1b749a"></script>
-<script src="../esqcor.js?v=cf0b301093"></script>
-<script src="../ler.js?v=e61d2f2dcd"></script>
+<script src="../esqcor.js?v=8b4efa3232"></script>
+<script src="../ler.js?v=6010dad3ef"></script>
+<script src="../formas.js?v=16c71451f4"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -76,6 +77,7 @@ const FAM=[['igrejas','Igrejas e conventos',['igreja','fachada','retabulo','cape
  ['vilas','Vilas e cidades',['pelourinho','pacos','solar','casa','cruzeiro','alminhas','escola','estacao','tribunal','teatro','mercado','jardim','coreto','centro','museu','correios','touros','brasileiro','artenova','cemiterio','hospital','metro','quiosque','prisao','biblioteca']],
  ['arte','Pormenores de arte',['coluna','abobada','talha','teto','tumulo']],
  ['natureza','Natureza e paisagem',['praia','miradouro','serra','lagoa','gruta','arvore']]];
+const TEMF=typeof FORMAS!=='undefined', NF=TEMF?FORMAS.reduce((n,f)=>n+f.c.length,0):0;
 const EID=new Map(P.e.map(e=>[e[0],e])), curto=t=>t.replace(/^Ler (um|uma|uns|umas) /,'');
 const JOGOS=[['estilo','Adivinha o estilo','Só por um pormenor, um portal, uma janela ou o alto da fachada: românico, gótico, manuelino, renascimento ou barroco?'],
  ['diferencas','Encontra as diferenças','A mesma igreja em dois estilos seguidos. Toca no que mudou e fica a saber porquê.'],
@@ -86,29 +88,35 @@ let fam='';
 function cartao(e){ const C=DCV.esquemas(), A=(DCV.acertos?DCV.acertos():{});
   return `<button type="button" class="cart" data-abre="${e[0]}"><span class="sel">${A[e[0]]?'⭐':''}${C[e[0]]?'🏅':''}</span>${LER.svg(e).replace('class="esqs"','')}<b>${esc(curto(e[1]))}</b><small>${e[5].length} partes</small></button>`; }
 function grade(){ const ids=fam?FAM.find(f=>f[0]===fam)[2]:P.e.map(e=>e[0]); $('grade').innerHTML=ids.map(i=>EID.get(i)).filter(Boolean).map(cartao).join(''); }
-function resumo(){ const C=DCV.esquemas(), A=(DCV.acertos?DCV.acertos():{}); $('resumo').innerHTML=`<div><b>${P.e.length}</b>esquemas</div><div><b>${Object.keys(A).filter(k=>EID.has(k)).length}</b>estrelas ⭐ no «Onde está?»</div><div><b>${Object.keys(C).filter(k=>EID.has(k)).length}</b>carimbos 🏅 com fotografias</div>`; }
+function resumo(){ const C=DCV.esquemas(), A=(DCV.acertos?DCV.acertos():{}); $('resumo').innerHTML=`<div><b>${P.e.length}</b>esquemas</div>${TEMF?`<div><b>${NF}</b>formas para comparar</div><div><b>${Object.keys((()=>{try{return JSON.parse(localStorage.getItem('dc_formas'))||{}}catch(x){return {}}})()).length} de ${FORMAS.length}</b>estrelas ⭐ das formas</div>`:''}<div><b>${Object.keys(A).filter(k=>EID.has(k)).length}</b>estrelas ⭐ no «Onde está?»</div><div><b>${Object.keys(C).filter(k=>EID.has(k)).length}</b>carimbos 🏅 com fotografias</div>`; }
 function abre(id){ const e=EID.get(id); if(!e) return; $('folhan').textContent=FAM.find(f=>f[2].includes(id))?.[1]||''; $('folhac').innerHTML=LER.widget(e,{titulo:true});
   $('folha').hidden=false; try{ history.replaceState(null,'','#'+id); }catch(x){} }
 function fecha(){ $('folha').hidden=true; if(window.speechSynthesis) speechSynthesis.cancel(); try{ history.replaceState(null,'',location.pathname); }catch(x){} resumo(); grade(); }
 function render(){ LER.estilo(); const d=LER.doDia();
   $('main').innerHTML=`<h2 class="t">Ler um monumento</h2><p>Cada tipo de monumento tem as suas partes e os seus nomes. Com estes esquemas, uma igreja, um castelo, uma ponte ou uma estação deixam de ser só pedras: toca num número para saber o que é e ouvir a explicação, joga ao «Onde está?» e, na visita, aponta as partes na fotografia.</p>
-  <nav class="idx"><a href="#dia">Esquema do dia</a><a href="#todos">Os ${P.e.length} esquemas</a>${JOGOS.map(j=>`<a href="#${j[0]}">${j[1]}</a>`).join('')}</nav>
+  <nav class="idx"><a href="#dia">Esquema do dia</a><a href="#todos">Os ${P.e.length} esquemas</a><a href="#formas">Formas</a><a href="#queforma">Que forma é esta?</a>${JOGOS.map(j=>`<a href="#${j[0]}">${j[1]}</a>`).join('')}</nav>
   <div class="resumo" id="resumo"></div>
   <section id="dia"><div class="dia"><div><div class="k">Esquema do dia</div><h3>${esc(d[1])}</h3><p>${esc(d[3])}</p><p class="note">Toca nos números, ou carrega em «Onde está?» e acerta em todos à primeira para ganhar a estrela ⭐.</p></div><div>${LER.widget(d,{frase:false,lista:false})}</div></div></section>
   <section id="todos"><h3>Os ${P.e.length} esquemas</h3><div class="fam"><button type="button" data-fam="" aria-pressed="true">Todos</button>${FAM.map(f=>`<button type="button" data-fam="${f[0]}" aria-pressed="false">${f[1]} · ${f[2].length}</button>`).join('')}</div><div class="grade" id="grade"></div>
     <p class="btns"><button type="button" class="bt" onclick="print()">Imprimir todos os esquemas</button></p></section>
-  <section id="jogos"><h3>Jogos</h3><div class="jogos">${JOGOS.map(j=>`<div class="jogo" id="${j[0]}"><h3>${j[1]}</h3><p>${j[2]}</p><div data-jogo="${j[0]}"><button type="button" class="bt p" data-joga>Jogar</button></div></div>`).join('')}</div></section>
+  <section id="formas"><h3>Formas: ${NF} lado a lado</h3><p>Pináculo ou coruchéu? Arco quebrado ou abatido? Nave única ou três naves? São as palavras que os livros mais usam para descrever um monumento. Compara as formas de cada família e toca numa para saber o que é, de quando é e onde a ver.</p><div id="prancha"></div></section>
+  <section id="jogos"><h3>Jogos</h3><div class="jogos"><div class="jogo" id="queforma"><h3>Que forma é esta?</h3><p>Vês o desenho, escolhes o nome: remates, torres, portais, arcos, plantas, abóbadas, janelas e azulejo.</p><div id="jforma"><button type="button" class="bt p" data-jforma>Jogar</button></div></div>${JOGOS.map(j=>`<div class="jogo" id="${j[0]}"><h3>${j[1]}</h3><p>${j[2]}</p><div data-jogo="${j[0]}"><button type="button" class="bt p" data-joga>Jogar</button></div></div>`).join('')}</div></section>
   <div class="imp">${P.e.map(e=>`<div><h3>${esc(e[1])}</h3>${LER.svg(e,null,true)}<ol>${e[5].map(id=>`<li><b>${esc((P.p.find(p=>p[0]===id)||[,id])[1])}</b>: ${esc((P.p.find(p=>p[0]===id)||['','',''])[2])}</li>`).join('')}</ol></div>`).join('')}</div>`;
   resumo(); grade();
-  const h=location.hash.slice(1); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); LER.montar(el); setTimeout(()=>$(h).scrollIntoView(),50); }
+  if(window.Formas) Formas.prancha($('prancha'));
+  const h=location.hash.slice(1);
+  if(h==='queforma'&&window.Formas){ Formas.jogo($('jforma')); setTimeout(()=>$('queforma').scrollIntoView(),50); }
+  if(h==='formas') setTimeout(()=>$('formas').scrollIntoView(),50); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); LER.montar(el); setTimeout(()=>$(h).scrollIntoView(),50); }
 }
 document.addEventListener('click',ev=>{ const t=ev.target; let b;
   if((b=t.closest('[data-abre]'))){ abre(b.dataset.abre); return; }
   if((b=t.closest('[data-fam]'))){ fam=b.dataset.fam; document.querySelectorAll('[data-fam]').forEach(x=>x.setAttribute('aria-pressed',x===b)); grade(); return; }
+  if((b=t.closest('[data-jforma]'))){ Formas.jogo($('jforma')); return; }
   if((b=t.closest('[data-joga]'))){ LER.montar(b.closest('[data-jogo]')); return; }
   if(t.id==='folhax'||t.id==='folha') fecha(); });
 document.addEventListener('keydown',ev=>{ if(ev.key==='Escape'&&!$('folha').hidden) fecha(); });
 document.addEventListener('ler:acertos',()=>resumo());
+document.addEventListener('formas:estrela',()=>resumo());
 window.addEventListener('hashchange',()=>{ const h=location.hash.slice(1); if(EID.has(h)) abre(h); else if(JOGOS.some(j=>j[0]===h)){ const el=document.querySelector(`#${h} [data-jogo]`); if(el&&el.querySelector('[data-joga]')) LER.montar(el); } });
 render();
 </script>

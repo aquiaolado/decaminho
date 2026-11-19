@@ -7,7 +7,7 @@ a versão muda. Correr sempre que o locais.js mudar:  python3 ferramentas/versao
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'contos', 'epocas', 'colecoes', 'palavras', 'produtos', 'saber', 'chao', 'jogo', 'esqcor', 'ler', 'visita', 'voz', 'mais', 'antes', 'acesso', 'companhia', 'saidas', 'sair', 'concelhos', 'freguesias', 'hora', 'carregadores', 'carregar', 'estilos', 'postal', 'paragens', 'anos', 'meu', 'agora', 'radio', 'sabado'):  # meu.js desde 18 nov 2026 (O meu caminho)
+for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'contos', 'epocas', 'colecoes', 'palavras', 'produtos', 'saber', 'chao', 'jogo', 'esqcor', 'formas', 'ler', 'visita', 'voz', 'mais', 'antes', 'acesso', 'companhia', 'saidas', 'sair', 'concelhos', 'freguesias', 'hora', 'carregadores', 'carregar', 'estilos', 'postal', 'paragens', 'anos', 'meu', 'agora', 'radio', 'sabado'):  # meu.js desde 18 nov 2026 (O meu caminho)
      # estilos, postal, paragens e anos desde 17 nov 2026 (lote 3 das ideias)
      # saidas.js e sair.js desde 17 nov 2026 («Sair na próxima»)
     #  # companhia.js desde 17 nov 2026 (companhia de viagem)
