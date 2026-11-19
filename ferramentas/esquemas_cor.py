@@ -1673,7 +1673,8 @@ def _blocos(x, y, cor, h, w, junta='cal', fino=1.2):
         off = (w / 2) if j % 2 else 0
         for xx in frange(-off, 96, w):
             x0, x1 = max(0, xx + fino / 2), min(96, xx + w - fino / 2)
-            s += R(x + x0, y + yy + fino / 2, x1 - x0, min(h, 84 - yy) - fino, cor, False)
+            if x1 - x0 > 0 and min(h, 84 - yy) - fino > 0:  # sem retângulos de largura negativa nas pontas
+                s += R(x + x0, y + yy + fino / 2, x1 - x0, min(h, 84 - yy) - fino, cor, False)
     return s
 
 
@@ -1689,7 +1690,9 @@ def _xisto(x, y):
         xx = -_rnd(j) * 20
         while xx < 96:
             w = 14 + _rnd(j * 7 + int(xx + 30)) * 22
-            s += R(x + max(0, xx + .8), y + yy + .6, min(96, xx + w) - max(0, xx + .8) - .8, 3.8, ['gra2', 'vidro', 'terra'][int(_rnd(j + int(xx + 40)) * 3)], False)
+            lw = min(96, xx + w) - max(0, xx + .8) - .8
+            if lw > 0:
+                s += R(x + max(0, xx + .8), y + yy + .6, lw, 3.8, ['gra2', 'vidro', 'terra'][int(_rnd(j + int(xx + 40)) * 3)], False)
             xx += w
     return s
 

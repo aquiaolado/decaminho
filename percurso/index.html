@@ -288,7 +288,7 @@ function ficha(p){
 // nos passeios a pé (passado um instante) ou ao começar um percurso; ao chegar a uma paragem, a voz diz o que procurar.
 let ESQ_ON=null;
 function esqCarregar(){ if(ESQ_ON) return ESQ_ON; const js=src=>new Promise(ok=>{ const s=document.createElement('script'); s.src=src; s.onload=ok; s.onerror=ok; document.head.appendChild(s); });
-  ESQ_ON=js('../visita.js?v=f7c1e99a34').then(()=>js('../palavras.js?v=0945bc6c6f')).then(()=>js('../ler.js?v=b63150e800')); return ESQ_ON; }
+  ESQ_ON=js('../visita.js?v=f7c1e99a34').then(()=>js('../palavras.js?v=0945bc6c6f')).then(()=>js('../ler.js?v=12aafc3d86')); return ESQ_ON; }
 function esqDeO(o){ return window.LER&&typeof PALAVRAS!=='undefined'&&o&&o.g!=='h'?LER.para({nome:o.n,tipo:o.g==='x'?(NOMET[o.t]||''):''})[0]||null:null; }
 function esqFala(o){ const e=esqDeO(o), q=e&&LER.procurar(e); return q?' Procura '+q.n+'. '+q.f:''; }
 function esqMarcar(){ if(!window.LER||!P) return; document.querySelectorAll('[data-esqi]').forEach(el=>{ const e=esqDeO((P.a||[])[+el.dataset.esqi]); if(e) el.innerHTML=`<button class="mini" type="button" data-esqv="${el.dataset.esqi}">📐 ${esc(e[1])}</button>`; }); }

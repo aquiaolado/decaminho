@@ -6,7 +6,8 @@ cada variante: {id, n, s (subtítulo), ep (época), t (o que é), ver (onde se v
                re (expressão que encontra a forma numa descrição), d (desenho SVG), k (construção, só nos arcos)}
 
 A ordem das famílias segue a contagem de termos nos livros (/mnt/project-files/propostas/esquemas-termos-fontes.md):
-remates e coberturas, torres, portais e frontões, arcos, plantas, abóbadas, janelas, azulejo.
+remates e coberturas, torres, portais e frontões, arcos, plantas, abóbadas, janelas, azulejo;
+depois (19 nov 2026, tarde) colunas e capitéis, cruzeiros e pelourinhos, motivos manuelinos.
 Desenhos e textos próprios do De Caminho (CC BY 4.0). Cores dos materiais: var(--m-…), as mesmas dos esquemas (ler.js).
 O código da página (prancha, ficha, jogo «Que forma é esta?») está em ferramentas/formas_ui.js e vai junto no formas.js.
 
@@ -637,6 +638,349 @@ AZULEJOS = [
          d=lambda: ladrilhos(t_fachada) + grelha()),
 ]
 
+# ================================================================ 9. colunas e capitéis (19 nov 2026, tarde)
+CX, FW = 60, 22  # eixo e largura do fuste
+
+
+def entabl():
+    return R(30, 4, 60, 6, 'gra') + R(34, 10, 52, 4, 'gra2')
+
+
+def fuste(tipo='liso', top=34, base=98, w=FW):
+    x = CX - w / 2
+    if tipo == 'salom':
+        esq, dir_ = [], []
+        for i in range(17):
+            y = top + (base - top) * i / 16
+            o = 4 * math.sin(i * math.pi / 4)
+            esq.append((x + 2 + o, y)); dir_.append((x + w - 2 + o, y))
+        s = poly(esq + dir_[::-1], 'ouro')
+        for i in range(8):  # parras da talha
+            y = top + 4 + i * (base - top - 8) / 7
+            s += E(CX + 4 * math.sin((i * 2 + 1) * math.pi / 4), y, 5, 2.4, 'verde', False, f'transform="rotate(-30 {g(CX)} {g(y)})"')
+        return s
+    s = R(x, top, w, base - top, 'gra') + R(x + w - 5, top, 4, base - top, 'gra2', False)
+    if tipo == 'canelado':
+        s += T(''.join(f'M{g(x + i * w / 6)} {top + 2}V{base - 2}' for i in range(1, 6)), 'gra2', 1.2)
+    if tipo == 'torso':
+        s += T(''.join(f'M{g(x)} {g(y)}L{g(x + w)} {g(y - 9)}' for y in frange(top + 10, base + .1, 6)), 'gra2', 1.6)
+    return s
+
+
+def base_atica(y=98, w=FW):
+    return R(CX - w / 2 - 4, y, w + 8, 4, 'gra') + R(CX - w / 2 - 2, y - 3, w + 4, 3, 'gra') + R(CX - w / 2 - 7, y + 4, w + 14, 8, 'gra')
+
+
+def coluna(cap, tipo='liso', base=True, cor_fundo='cal'):
+    s = R(0, 0, 120, 120, cor_fundo, False) + R(0, CHAO, 120, 8, 'piso', False) + entabl()
+    s += fuste(tipo, 34, 98 if base else CHAO)
+    if base:
+        s += base_atica()
+    return s + cap
+
+
+def cap_toscano():
+    return (R(46, 14, 28, 6, 'gra') + P('M48 20H72Q72 28 68 29H52Q48 28 48 20Z', 'gra') + R(50, 30, 20, 3, 'gra2'))
+
+
+def voluta(cx, cy, r, lado):
+    d = f'M{g(cx)} {g(cy - r)}'
+    for i in range(1, 15):
+        a = -math.pi / 2 + lado * i * math.pi / 4
+        rr = r * (1 - i / 17)
+        d += f'L{g(cx + rr * math.cos(a))} {g(cy + rr * math.sin(a))}'
+    return C(cx, cy, r, 'gra') + T(d, 'gra2', 1.2)
+
+
+def acanto(y, n=4, h=10, w=24):
+    s = ''
+    for i in range(n):
+        x = CX - w / 2 + (i + .5) * w / n
+        s += P(f'M{g(x - w / n / 2)} {g(y)}Q{g(x - w / n / 2)} {g(y - h)} {g(x)} {g(y - h - 2)}Q{g(x + w / n / 2)} {g(y - h)} {g(x + w / n / 2)} {g(y)}Z', 'verde')
+        s += T(f'M{g(x)} {g(y)}V{g(y - h + 1)}', 'gra2', .8)
+    return s
+
+
+def cap_jonico():
+    return (R(44, 14, 32, 4, 'gra') + R(46, 18, 28, 8, 'gra') + ''.join(E(x, 24, 2.2, 3, 'gra2', False) for x in (54, 60, 66))
+            + voluta(45, 24, 7, -1) + voluta(75, 24, 7, 1) + R(50, 30, 20, 3, 'gra2'))
+
+
+def cap_corintio(volutas=False):
+    s = P('M50 34L46 16H74L70 34Z', 'gra') + acanto(34, 4, 9, 22) + acanto(26, 3, 8, 26)
+    s += P('M40 12H80L76 16H44Z', 'gra')
+    if volutas:
+        s += voluta(46, 21, 6, -1) + voluta(74, 21, 6, 1) + ''.join(E(x, 21, 2, 2.6, 'gra2', False) for x in (54, 60, 66))
+    else:
+        s += P('M46 17Q42 18 41 14', 'none') + T('M47 18Q42 19 42 13M73 18Q78 19 78 13', 'gra2', 1.6) + C(60, 14, 2.2, 'verde', False)
+    return s
+
+
+def cap_romanico():
+    s = P('M42 14H78L70 34H50Z', 'gra') + R(40, 10, 40, 5, 'gra2')
+    s += P('M50 33Q52 22 60 20Q68 22 70 33', 'none') + T('M50 33Q52 22 60 20Q68 22 70 33M46 16L54 32M74 16L66 32', 'gra2', 1.4)
+    s += C(60, 26, 3.5, 'cal') + C(58.7, 25.5, .6, 'poche', False) + C(61.3, 25.5, .6, 'poche', False)  # a cara que espreita
+    return s
+
+
+def pilastra_d():
+    s = cantaria(0, 0, 120, CHAO, 12) + R(0, CHAO, 120, 8, 'piso', False)
+    s += R(48, 22, 24, 76, 'cal') + R(70, 22, 3, 76, 'gra2', False) + R(44, 14, 32, 8, 'cal') + R(46, 98, 28, 14, 'cal')
+    s += T('M48 22h24M48 98h24', 'gra2', 1) + R(0, 4, 120, 6, 'gra2')
+    return s
+
+
+COLUNAS = [
+    dict(id='toscana', n='Toscana', s='a mais simples', pal='glossario-coluna', re=r'toscan',
+         ep='Renascimento e maneirismo (séc. XVI–XVII); depois em todo o lado.',
+         t='Fuste liso, base simples e capitel de três peças lisas: a almofada redonda (equino), a placa quadrada por cima (ábaco) e um anel por baixo.',
+         ver='Nos claustros e alpendres maneiristas e nas igrejas «chãs» do séc. XVII.',
+         d=lambda: coluna(cap_toscano())),
+    dict(id='dorica', n='Dórica', s='forte e canelada', pal='glossario-dorica', re=r'\bdoric',
+         ep='Grécia antiga; volta no Renascimento e no neoclássico (séc. XVIII–XIX).',
+         t='Parecida com a toscana, mas com o fuste cortado por caneluras, sulcos ao alto. Na grega nem tem base: assenta direta no chão.',
+         ver='Em fachadas neoclássicas, tribunais e teatros do séc. XIX.',
+         d=lambda: coluna(cap_toscano() + ''.join(R(x, 4, 4, 6, 'gra2', False) for x in (36, 50, 64, 78)), 'canelado', False)),
+    dict(id='jonica', n='Jónica', s='os caracóis', pal='glossario-jonica', re=r'\bjonic',
+         ep='Grécia antiga; Renascimento e neoclássico.',
+         t='Reconhece-se pelas duas volutas, como caracóis enrolados de cada lado do capitel, com uma fiada de óvulos no meio.',
+         ver='Nos portais renascentistas e nas fachadas neoclássicas.',
+         d=lambda: coluna(cap_jonico(), 'canelado')),
+    dict(id='corintia', n='Coríntia', s='folhas de acanto', pal='glossario-corintia', re=r'corinti',
+         ep='Roma antiga; muito no Renascimento, barroco e neoclássico.',
+         t='O capitel é um cesto coberto por duas fiadas de folhas de acanto, com pequenas volutas nos cantos. É a mais rica das ordens.',
+         ver='No Templo Romano de Évora e em muitos retábulos e fachadas.',
+         d=lambda: coluna(cap_corintio(), 'canelado')),
+    dict(id='composita', n='Compósita', s='caracóis sobre folhas', pal='glossario-capitel', re=r'composit',
+         ep='Roma antiga; Renascimento e barroco.',
+         t='Junta as duas: as volutas grandes da jónica por cima das folhas de acanto da coríntia.',
+         ver='Em retábulos e portais dos séc. XVI–XVIII.',
+         d=lambda: coluna(cap_corintio(True), 'liso')),
+    dict(id='capitel-romanico', n='Capitel românico', s='bichos, folhas e caras', pal='glossario-capitel', re=r'capite(l|is) (historiad|romanic|vegetalist|zoomorf|antropomorf)|historiad',
+         ep='Românico (séc. XII–XIII).',
+         t='Um bloco de pedra em forma de tronco de pirâmide virado ao contrário, esculpido com folhas, animais, monstros ou cenas. Quando conta uma história chama-se historiado.',
+         ver='Nos portais das igrejas românicas do Minho, Douro e Beiras.',
+         d=lambda: coluna(cap_romanico(), 'liso')),
+    dict(id='torsa', n='Coluna torsa', s='torcida como uma corda', pal='glossario-coluna-torsa', re=r'colunas? (torsa|torcida|retorcida|helicoidal)|\btorsas?\b',
+         ep='Manuelino (c. 1490–1530).',
+         t='O fuste parece torcido, como uma corda ou um tronco que gira. É uma das marcas do manuelino, nos pelourinhos, portais e naves.',
+         ver='Na Igreja de Jesus (Setúbal) e em muitos pelourinhos manuelinos.',
+         d=lambda: coluna(R(44, 14, 32, 6, 'gra') + R(48, 20, 24, 10, 'gra') + ''.join(C(x, 25, 2.2, 'gra2', False) for x in (52, 60, 68)), 'torso')),
+    dict(id='salomonica', n='Coluna salomónica', s='em espiral, dourada', pal='glossario-talha', re=r'salomonic|pseudo-salomonic',
+         ep='Barroco nacional e joanino (c. 1680–1750).',
+         t='Uma coluna que sobe em espiral, coberta de parras, cachos e pássaros, quase sempre em talha dourada. É a coluna dos retábulos barrocos.',
+         ver='Nos altares de talha dourada de quase todas as igrejas.',
+         d=lambda: coluna(P('M50 34L46 16H74L70 34Z', 'ouro') + acanto(34, 4, 9, 22).replace('var(--m-verde)', 'var(--m-ouro)') + R(42, 12, 36, 4, 'ouro'), 'salom', True, 'verm')),
+    dict(id='pilastra', n='Pilastra', s='a coluna achatada contra a parede', pal='glossario-pilastra', re=r'pilastra',
+         ep='Renascimento em diante; marca as esquinas e divide as fachadas.',
+         t='Um pilar plano, preso à parede, com base e capitel como uma coluna. Não aguenta muito peso: serve para dar ritmo e marcar as esquinas.',
+         ver='Nas esquinas e frontarias de igrejas e solares dos séc. XVII–XVIII.',
+         d=pilastra_d),
+]
+
+# ================================================================ 10. cruzeiros e pelourinhos
+def degraus(cx=60, y=CHAO, n=3, w=60, h=5):
+    return ''.join(R(cx - (w - i * 14) / 2, y - (i + 1) * h, w - i * 14, h, 'gra') for i in range(n))
+
+
+def haste(cx=60, top=40, y=97, w=8, tipo='liso'):
+    s = R(cx - w / 2 - 3, y - 6, w + 6, 6, 'gra') + R(cx - w / 2, top, w, y - 6 - top, 'gra') + R(cx + w / 2 - 2, top, 2, y - 6 - top, 'gra2', False)
+    if tipo == 'torso':
+        s += T(''.join(f'M{g(cx - w / 2)} {g(yy)}L{g(cx + w / 2)} {g(yy - 5)}' for yy in frange(top + 6, y - 6, 4)), 'gra2', 1.2)
+    return s + R(cx - w / 2 - 2.5, top - 4, w + 5, 4, 'gra')
+
+
+def cruz(cx=60, top=10, h=30, br=9, w=4, cor='gra'):
+    return R(cx - w / 2, top, w, h, cor) + R(cx - br, top + h * .28, br * 2, w, cor)
+
+
+def cruz_flor(cx=60, top=10, h=30, br=10):
+    s = cruz(cx, top, h, br, 4)
+    for x, y, rot in ((cx, top - 1, 0), (cx - br - 1, top + h * .28 + 2, -90), (cx + br + 1, top + h * .28 + 2, 90)):
+        s += P(f'M{g(x)} {g(y - 5)}Q{g(x + 4)} {g(y - 1)} {g(x)} {g(y + 2)}Q{g(x - 4)} {g(y - 1)} {g(x)} {g(y - 5)}Z', 'gra', True, f'transform="rotate({rot} {g(x)} {g(y)})"')
+    return s
+
+
+def cristo(cx=60, y=21):
+    return (C(cx, y - 1, 3, 'cal') + P(f'M{g(cx - 10)} {g(y + 2)}L{g(cx + 10)} {g(y + 2)}L{g(cx + 3)} {g(y + 6)}L{g(cx + 2.5)} {g(y + 22)}L{g(cx - 2.5)} {g(y + 22)}L{g(cx - 3)} {g(y + 6)}Z', 'cal'))
+
+
+def cruzeiro_d(cabeca, tipo='liso'):
+    return ceu() + degraus() + haste(tipo=tipo) + cabeca
+
+
+def alminhas_d():
+    s = ceu() + R(14, 20, 92, CHAO - 20, 'cal') + R(14, 18, 92, 4, 'gra')
+    s += R(34, 34, 52, 50, 'gra') + R(40, 40, 40, 38, 'azul')
+    s += P('M40 78V66Q46 60 50 66Q55 58 60 66Q65 58 70 66Q74 60 80 66V78Z', 'verm') + P('M44 78V70Q48 66 52 70Q56 64 60 70Q64 64 68 70Q72 66 76 70V78Z', 'ouro')
+    s += ''.join(C(x, 72, 2.4, 'cal') for x in (48, 60, 72)) + cruz(60, 42, 18, 6, 2.4, 'cal')
+    s += cruz(60, 8, 18, 6, 3) + R(50, 88, 20, 10, 'mad') + R(57, 90, 6, 1.6, 'poche', False)
+    return s
+
+
+def pelourinho_d(remate, tipo='liso'):
+    s = ceu() + degraus(n=4, w=70, h=4) + haste(top=42, y=96, w=9, tipo=tipo)
+    s += T('M51 46h-8v5M69 46h8v5', 'ferro', 1.6)  # os braços de ferro
+    return s + remate
+
+
+def gaiola():
+    s = R(46, 34, 28, 4, 'gra') + R(48, 16, 3, 18, 'gra') + R(69, 16, 3, 18, 'gra') + R(58.5, 16, 3, 18, 'gra')
+    s += R(46, 12, 28, 4, 'gra') + P('M48 12Q60 2 72 12Z', 'gra') + T('M60 4V-2M56 0h8', 'ferro', 1.2)
+    return s
+
+
+CRUZEIROS = [
+    dict(id='cruzeiro', n='Cruzeiro', s='a cruz de pedra no adro', pal='glossario-cruzeiro', re=r'(^|\| )cruzeiros?\b',
+         ep='Sobretudo séc. XVI–XVIII; ainda hoje se erguem.',
+         t='Uma cruz alta de pedra sobre uma coluna e uns degraus. Marca o adro das igrejas, as encruzilhadas e a entrada das terras, e era ponto de procissões.',
+         ver='Em quase todas as freguesias, sobretudo no Norte e nas Beiras.',
+         d=lambda: cruzeiro_d(cruz(60, 6, 30, 10, 5))),
+    dict(id='calvario', n='Cruzeiro com Cristo', s='o crucificado de um lado', pal='glossario-cruzeiro', re=r'calvario|cruzeiro.{0,80}(crucificad|cristo)',
+         ep='Séc. XVI–XVIII.',
+         t='No alto, a figura de Cristo crucificado esculpida na própria pedra; do outro lado vê-se muitas vezes Nossa Senhora. Chama-se também calvário.',
+         ver='Nos adros e nas estradas antigas do Minho e de Trás-os-Montes.',
+         d=lambda: cruzeiro_d(cruz(60, 4, 34, 12, 6) + cristo(60, 16))),
+    dict(id='cruzeiro-coberto', n='Cruzeiro coberto', s='com alpendre de quatro colunas', pal='glossario-alpendre', re=r'cruzeiro.{0,40}(alpendr|cobert)|alpendre.{0,40}cruzeiro',
+         ep='Séc. XVII–XVIII.',
+         t='O cruzeiro fica abrigado debaixo de um pequeno telhado de pedra ou telha, assente em quatro colunas. Dava sombra a quem rezava ou esperava a procissão.',
+         ver='Em algumas terras do Minho e da Beira Alta.',
+         d=lambda: ceu() + degraus(w=96, n=2) + ''.join(R(x, 30, 6, CHAO - 40, 'gra') for x in (20, 94)) + poly([(10, 32), (60, 8), (110, 32)], 'telha') + R(12, 30, 96, 4, 'gra')
+         + R(56, 64, 8, 38, 'gra') + R(53, 98, 14, 4, 'gra') + cruz(60, 38, 26, 9, 4)),
+    dict(id='cruz-florenciada', n='Cruz florenciada', s='braços acabados em flor', pal='glossario-cruzeiro', re=r'florenciad|flordelisad',
+         ep='Gótico ao barroco.',
+         t='As pontas dos braços da cruz abrem-se como flores-de-lis. É uma das cruzes mais vistas nos cruzeiros e nos remates das igrejas.',
+         ver='No alto de cruzeiros e de frontões.',
+         d=lambda: cruzeiro_d(cruz_flor(60, 8, 30, 11))),
+    dict(id='alminhas', n='Alminhas', s='o painel das almas do Purgatório', pal=None, re=r'alminhas',
+         ep='Séc. XVII–XX.',
+         t='Um nicho na parede ou um pequeno oratório à beira do caminho, com almas entre as chamas a pedir orações e esmola. Quase sempre tem uma caixa para a moeda.',
+         ver='À beira das estradas antigas e nas encruzilhadas, sobretudo no Norte.',
+         d=alminhas_d),
+    dict(id='pelourinho', n='Pelourinho', s='a coluna da justiça da terra', pal='glossario-pelourinho', re=r'(^|\| )pelourinhos?\b',
+         ep='Sobretudo séc. XVI, com os forais manuelinos.',
+         t='Uma coluna de pedra na praça, sinal de que a terra tinha concelho e justiça própria. Os braços de ferro serviam para prender e mostrar os condenados.',
+         ver='Nas praças das sedes de concelho antigas, mais de 400 pelo país.',
+         d=lambda: pelourinho_d(R(48, 30, 24, 8, 'gra') + P('M50 30Q50 16 60 10Q70 16 70 30Z', 'gra') + T('M54 28Q56 18 60 14M66 28Q64 18 60 14', 'gra2', 1) + C(60, 8, 2.4, 'gra'))),
+    dict(id='pelourinho-gaiola', n='Pelourinho de gaiola', s='remate como uma lanterna', pal='glossario-pelourinho', re=r'pelourinho.*gaiola|gaiola.{0,60}pelourinho',
+         ep='Manuelino (séc. XVI).',
+         t='O alto da coluna abre-se numa pequena «gaiola» de colunelos, com cobertura em cúpula ou pirâmide. Um dos remates mais comuns nos pelourinhos manuelinos.',
+         ver='Em muitos pelourinhos do Alentejo e das Beiras.',
+         d=lambda: pelourinho_d(gaiola(), 'torso')),
+    dict(id='pelourinho-esfera', n='Pelourinho com esfera', s='a esfera armilar de D. Manuel', pal='glossario-esfera', re=r'pelourinho.*esferas? armilar',
+         ep='Manuelino (c. 1495–1521).',
+         t='No alto, a esfera armilar, o emblema do rei D. Manuel I, muitas vezes com a cruz de Cristo ou um catavento por cima.',
+         ver='Em pelourinhos de terras com foral manuelino.',
+         d=lambda: pelourinho_d(R(50, 32, 20, 6, 'gra') + esfera(60, 20, 11) + T('M60 9V3', 'ferro', 1.4), 'torso')),
+]
+
+# ================================================================ 11. motivos manuelinos
+def esfera(cx, cy, r):
+    s = C(cx, cy, r, 'bronze') + C(cx, cy, r * .8, 'ceu1', False)
+    s += E(cx, cy, r, r * .3, 'none') + E(cx, cy, r * .3, r, 'none')
+    s += P(f'M{g(cx - r * .9)} {g(cy + r * .4)}L{g(cx + r * .9)} {g(cy - r * .4)}', 'none') + T(f'M{g(cx - r * .95)} {g(cy + r * .3)}L{g(cx + r * .95)} {g(cy - r * .3)}', 'ouro', r * .18)
+    s += T(f'M{g(cx)} {g(cy - r - 3)}V{g(cy + r + 3)}', 'ferro', 1.2) + C(cx, cy, r * .12, 'ouro', False)
+    return s
+
+
+def cruz_cristo(cx, cy, r):
+    br = []
+    for k in range(4):
+        a = k * math.pi / 2
+        pts_ = [(0, -r * .2), (r, -r * .55), (r * .82, 0), (r, r * .55), (0, r * .2)]
+        br.append([(cx + x * math.cos(a) - y * math.sin(a), cy + x * math.sin(a) + y * math.cos(a)) for x, y in pts_])
+    s = ''.join(poly(b, 'verm') for b in br) + R(cx - r * .2, cy - r * .2, r * .4, r * .4, 'verm', False)
+    s += T(f'M{g(cx - r * .72)} {g(cy)}H{g(cx + r * .72)}M{g(cx)} {g(cy - r * .72)}V{g(cy + r * .72)}', 'cal', r * .12)
+    return s
+
+
+def corda(d_pts, w=7):
+    """corda torcida ao longo de uma linha: o traço grosso e as voltas por cima"""
+    d = 'M' + pts(d_pts)
+    return (T(d, 'gra', w) + T(d, 'gra2', w * .55, f'stroke-dasharray="{g(w * .5)} {g(w * .5)}"'))
+
+
+def arco_pts(cx, cy, rx, ry, n=24):
+    return [(cx - rx * math.cos(math.pi * i / n), cy - ry * math.sin(math.pi * i / n)) for i in range(n + 1)]
+
+
+def no_d():
+    s = R(0, 0, 120, 120, 'cal', False) + corda([(4, 60), (36, 60)], 8) + corda([(84, 60), (116, 60)], 8)
+    s += T('M36 60C36 30 84 30 84 60C84 90 36 90 36 60C36 45 60 40 66 54C72 68 52 76 48 62', 'gra', 8)
+    s += T('M36 60C36 30 84 30 84 60C84 90 36 90 36 60C36 45 60 40 66 54C72 68 52 76 48 62', 'gra2', 4.4, 'stroke-dasharray="4 4"')
+    return s
+
+
+def troncos_d():
+    s = R(0, 0, 120, 120, 'cal', False) + R(36, 30, 48, CHAO - 30, 'mad') + R(36, CHAO, 48, 8, 'piso', False)
+    for x in (28, 92):
+        s += P(f'M{x - 5} {CHAO}C{x - 7} 80 {x - 3} 50 {x - 4} 20L{x + 4} 20C{x + 3} 50 {x + 7} 80 {x + 5} {CHAO}Z', 'gra')
+        for y, l in ((34, -1), (52, 1), (70, -1), (88, 1)):
+            s += P(f'M{x} {y}l{l * 9} -4l{l * 1} 4Z', 'gra') + E(x + l * 9.4, y - 2, 1.4, 2.4, 'gra2', False)
+    s += T('M24 24C40 4 80 4 96 24', 'gra', 7) + ''.join(E(x, y, 3.5, 2, 'verde', False, f'transform="rotate({r} {x} {y})"') for x, y, r in ((40, 12, -20), (60, 8, 0), (80, 12, 20), (32, 18, -40), (88, 18, 40)))
+    return s
+
+
+def escudo_d():
+    s = R(0, 0, 120, 120, 'cal', False) + P('M30 14H90V64C90 92 60 108 60 108C60 108 30 92 30 64Z', 'verm')
+    s += P('M38 22H82V62C82 84 60 98 60 98C60 98 38 84 38 62Z', 'cal')
+    for x, y in ((24 + 36, 32), (48, 52), (60, 52), (72, 52), (60, 72)):
+        s += P(f'M{x - 5} {y - 7}H{x + 5}V{y + 3}Q{x + 5} {y + 7} {x} {y + 8}Q{x - 5} {y + 7} {x - 5} {y + 3}Z', 'azul')
+        s += ''.join(C(x + dx, y + dy, .9, 'cal', False) for dx, dy in ((-2.4, -3.5), (2.4, -3.5), (0, -.5), (-2.4, 2.5), (2.4, 2.5)))
+    for x, y in ((34, 22), (86, 22), (34, 44), (86, 44), (36, 68), (84, 68), (46, 88), (74, 88)):
+        s += R(x - 2.5, y - 2, 5, 5, 'ouro', False) + R(x - 3, y - 4, 1.6, 2, 'ouro', False) + R(x + 1.4, y - 4, 1.6, 2, 'ouro', False)
+    s += P('M36 14Q60 -2 84 14Z', 'ouro') + ''.join(C(x, 6, 2, 'ouro') for x in (44, 60, 76))
+    return s
+
+
+def conchas_d():
+    s = cantaria(0, 0, 120, 120, 14)
+    for cx, cy, r in ((60, 64, 34), (20, 22, 12), (100, 22, 12)):
+        s += P(f'M{g(cx)} {g(cy + r * .7)}L{g(cx - r)} {g(cy - r * .1)}A{g(r)} {g(r)} 0 0 1 {g(cx + r)} {g(cy - r * .1)}Z', 'cal')
+        s += T(''.join(f'M{g(cx)} {g(cy + r * .7)}L{g(cx + r * math.cos(math.pi + a))} {g(cy - r * .1 + r * math.sin(math.pi + a) * .95)}' for a in [i * math.pi / 8 for i in range(1, 8)]), 'gra2', max(.8, r / 30))
+        s += R(cx - r * .25, cy + r * .6, r * .5, r * .2, 'cal')
+    return s
+
+
+MANUELINOS = [
+    dict(id='esfera-armilar', n='Esfera armilar', s='o emblema de D. Manuel', pal='glossario-esfera', re=r'esferas? armilar',
+         ep='Manuelino (c. 1495–1521); volta na bandeira de 1911.',
+         t='Um globo feito de anéis cruzados, o instrumento dos astrónomos e navegadores. D. Manuel I usou-o como emblema pessoal, e espalhou-o por portais, janelas e pelourinhos.',
+         ver='No Mosteiro dos Jerónimos, na Torre de Belém e em muitos pelourinhos.',
+         d=lambda: R(0, 0, 120, 120, 'cal', False) + esfera(60, 58, 40)),
+    dict(id='cruz-cristo', n='Cruz de Cristo', s='a cruz das velas das naus', pal='glossario-cruz-cristo', re=r'cruz(es)? (de|da ordem de) cristo',
+         ep='Desde o séc. XIV; símbolo das Descobertas.',
+         t='Cruz vermelha de braços que alargam nas pontas, com uma cruz branca dentro. Era a insígnia da Ordem de Cristo, que pagou parte das viagens marítimas.',
+         ver='No Convento de Cristo (Tomar), nas velas das naus e em portais manuelinos.',
+         d=lambda: R(0, 0, 120, 120, 'cal', False) + cruz_cristo(60, 60, 46)),
+    dict(id='corda', n='Corda', s='o cabo dos navios em pedra', pal='glossario-cordame', re=r'cordame|calabre|\bcordas?\b',
+         ep='Manuelino (c. 1490–1530).',
+         t='Uma corda grossa e torcida, esculpida na pedra, a contornar portas, janelas e arcos. Lembra os cabos dos navios das Descobertas.',
+         ver='Na Janela do Capítulo (Tomar) e em centenas de portas manuelinas.',
+         d=lambda: R(0, 0, 120, 120, 'cal', False) + R(36, 44, 48, CHAO - 44, 'mad') + R(0, CHAO, 120, 8, 'piso', False)
+         + corda([(30, CHAO)] + arco_pts(60, 46, 30, 30) + [(90, CHAO)], 8)),
+    dict(id='no', n='Nó', s='a corda atada', pal='glossario-no-manuelino', re=r'\bnos? (manuelin|de corda|gordio)|nos e cordas|cordas e nos',
+         ep='Manuelino.',
+         t='A corda dá uma volta e ata-se num nó, muitas vezes no alto de um arco ou ao meio de uma janela. É um dos motivos mais finos do manuelino.',
+         ver='No Convento de Cristo (Tomar) e no Mosteiro de Jesus (Setúbal).',
+         d=no_d),
+    dict(id='troncos', n='Troncos e ramos', s='a pedra que parece árvore', pal='glossario-manuelino', re=r'troncos?.{0,30}(podad|cortad|nodos|ramos)|naturalist',
+         ep='Manuelino final (c. 1510–1530).',
+         t='Colunas e molduras feitas como troncos de árvore, com os ramos cortados e folhas. O manuelino gosta de trazer a natureza para dentro da pedra.',
+         ver='No portal da Igreja da Golegã e na Janela do Capítulo (Tomar).',
+         d=troncos_d),
+    dict(id='escudo-real', n='Escudo real', s='as quinas e os castelos', pal='glossario-escudo', re=r'escudos? (real|reais|regio|nacional|de portugal|das quinas)|\bquinas\b',
+         ep='Desde a fundação; muito usado no manuelino.',
+         t='As cinco quinas azuis (escudetes com cinco pontos) dentro de uma bordadura vermelha com castelos, debaixo da coroa. Marca obra feita por ordem do rei.',
+         ver='Sobre os portais de igrejas, paços e misericórdias.',
+         d=escudo_d),
+    dict(id='conchas', n='Conchas', s='o mar esculpido', pal='glossario-manuelino', re=r'\bconchas?\b|\bvieiras\b',
+         ep='Manuelino e renascimento; a vieira é também o sinal dos peregrinos.',
+         t='Conchas de vieira abertas em leque, sozinhas ou em fiada, no alto de nichos e portais. No manuelino juntam-se a algas, corais e cordas.',
+         ver='Nos nichos renascentistas e nos portais manuelinos.',
+         d=conchas_d),
+]
+
 # ================================================================ famílias
 FAMILIAS = [
     ('remates', 'Remates e coberturas', 'O alto de um edifício diz muito: como acaba a parede, o telhado, a torre.', V1, REMATES),
@@ -647,6 +991,9 @@ FAMILIAS = [
     ('abobadas', 'Abóbadas e tetos', 'Olha para cima: a maneira de cobrir o espaço mudou muito de época para época.', VA, ABOBADAS),
     ('janelas', 'Janelas', 'A forma da janela conta a época, a riqueza e até para que servia a sala.', V1, JANELAS),
     ('azulejo', 'Azulejo', 'Cinco séculos de azulejo em Portugal, do geométrico ao azul e branco e às fachadas.', V1, AZULEJOS),
+    ('colunas', 'Colunas e capitéis', 'O capitel, no alto da coluna, é a maneira mais rápida de saber a época: folhas, caracóis ou nada.', V1, COLUNAS),
+    ('cruzeiros', 'Cruzeiros e pelourinhos', 'As cruzes dos adros e caminhos, e as colunas da justiça nas praças dos concelhos.', V1, CRUZEIROS),
+    ('manuelino', 'Motivos manuelinos', 'Cordas, esferas, cruzes e troncos: o mar e a natureza em pedra, no tempo de D. Manuel I.', V1, MANUELINOS),
 ]
 
 
