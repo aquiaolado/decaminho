@@ -4,6 +4,8 @@
 // fala da terra, da paisagem, das lendas, das palavras, dos produtos, do chão que se pisa e do «para que servia».
 // Também serve em casa: «Diz-me alguma coisa» fala do sítio escolhido no mapa ou da viagem de ensaio (Jogar).
 // Tudo corre no aparelho, com textos que o site já tem; a posição não sai do telemóvel.
+// 19 nov 2026: conta também as histórias curtas dos monumentos (contos.js) ao passar perto e, sobretudo, ao parar
+// ao pé de um (a história acaba sempre com «olha para…»), com a voz Raquel gravada (audio/contos/) quando existe.
 (function(){
   if(typeof M==='undefined') return;
   const RIT={pouco:600,vez:300,muito:120};        // segundos entre falas
@@ -43,9 +45,12 @@
   // tudo o que se pode dizer aqui, cada coisa com uma chave para não se repetir na viagem
   function candidatos(p){
     const L=[], terras=new Set();
-    const add=(tipo,chave,txt)=>{ if(!ditos.has(chave)) L.push({tipo,chave,txt}); };
+    const add=(tipo,chave,txt,x)=>{ if(!ditos.has(chave)) L.push(Object.assign({tipo,chave,txt},x)); };
     if(typeof CHAO!=='undefined'&&typeof chaoDe==='function'){ const g=chaoDe(p.lat,p.lon);
       if(g&&g!==ultChao&&CHAO.g[g]) add('chao','chao:'+g+':'+Math.round(p.lat*10),()=>{ ultChao=g; const n=CHAO.g[g]; return 'O chão que pisas, por aqui, é '+minus(n[0])+'. '+frases(n[1],2)+' Repara: '+n[2]; }); }
+    // as histórias curtas dos monumentos que estão perto (até 3 km, os que ficam à frente primeiro)
+    if(typeof contoDe==='function') for(const {m,d,w} of perto(p,3)){ const k=contoChave(m); if(!k) continue;
+      add('conto','c:'+k,()=>contoTexto(m),{m,d,w,audio:()=>typeof audioConto==='function'?audioConto(m):null,ecra:()=>{ const c=contoDe(m); return (c[2]?'Uma lenda':'Uma história')+' de '+nomeVis(m).replace('…','')+': '+c[0]; }}); }
     for(const {m} of perto(p,8)){
       const conc=m.conc||'', g=typeof genDe==='function'?(genDe(m)||{}):{};
       for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
@@ -70,15 +75,17 @@
   // uma de cada vez, a variar: nunca o mesmo tipo duas vezes seguidas, e primeiro os tipos menos ouvidos
   function escolher(p){
     const L=candidatos(p); if(!L.length) return null;
+    // as histórias dos monumentos vêm primeiro, uma sim, outra não: a mais perto (à frente) depois de outra coisa qualquer
+    if(ultTipo!=='conto'){ const cs=L.filter(c=>c.tipo==='conto').sort((a,b)=>a.w-b.w); if(cs.length) return cs[0]; }
     const pool=L.filter(c=>c.tipo!==ultTipo), base=pool.length?pool:L;
     const min=Math.min(...base.map(c=>usados[c.tipo]||0)), melhores=base.filter(c=>(usados[c.tipo]||0)===min);
     const tipos=[...new Set(melhores.map(c=>c.tipo))], t=tipos[Math.floor(Math.random()*tipos.length)];
     return melhores.find(c=>c.tipo===t);
   }
-  function dizer(txt,depois){ if(!txt||!window.Voz||!Voz.disponivel) return false; Voz.falar(txt,{aoAcabar:()=>{ ultOcup=agora(); if(depois) depois(); }}); ultFala=agora(); ultOcup=agora(); mostrar(txt); return true; }
+  function dizer(txt,depois,audio,ecra){ if(!txt||!window.Voz||(!Voz.disponivel&&!audio)) return false; Voz.falar(txt,{audio,aoAcabar:()=>{ ultOcup=agora(); if(depois) depois(); }}); ultFala=agora(); ultOcup=agora(); mostrar(ecra||txt); return true; }
   function falarUma(p){
     for(let i=0;i<6;i++){ const c=escolher(p); if(!c) return false; ditos.add(c.chave); guardarDitos();
-      const t=String(c.txt()||'').trim(); if(!t) continue; usados[c.tipo]=(usados[c.tipo]||0)+1; ultTipo=c.tipo; return dizer(t); }
+      const t=String(c.txt()||'').trim(); if(!t) continue; usados[c.tipo]=(usados[c.tipo]||0)+1; ultTipo=c.tipo; return dizer(t,null,c.audio?c.audio():null,c.ecra?c.ecra():null); }
     return false;
   }
 
@@ -102,9 +109,15 @@
     if(pausa){ // guarda por onde passou, para contar numa frase quando voltar
       for(const {m,d} of perto(p,0.8)) if(d<0.8&&scoreOf(m)>=3&&!passou.includes(m)) passou.push(m);
       return; }
-    if(t-ultMov>600) return;                      // parado há mais de 10 min: fica calada
     if(window.Voz&&Voz.aFalar()){ ultOcup=t; return; }
     if(t-ultOcup<40) return;                      // silêncio depois de qualquer fala (também dos avisos)
+    // parou ao pé de um monumento com história (a menos de 250 m, sem andar há um minuto): conta-a logo, uma vez
+    if(t-ultMov>=60&&t-ultMov<1800&&typeof contoDe==='function'){
+      const o=perto(p,0.25).filter(o=>contoChave(o.m)&&!ditos.has('c:'+contoChave(o.m))).sort((a,b)=>a.d-b.d)[0];
+      const c=o&&candidatos(p).find(c=>c.chave==='c:'+contoChave(o.m));
+      if(c){ ditos.add(c.chave); guardarDitos(); usados.conto=(usados.conto||0)+1; ultTipo='conto';
+        dizer('Já que paraste aqui, conto-te uma coisa. '+c.txt(),null,c.audio(),c.ecra()); return; } }
+    if(t-ultMov>600) return;                      // parado há mais de 10 min: fica calada
     if(pend&&t>=pend.at){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
     if(t-ultFala<(RIT[modo]||300)) return;
     falarUma(p);
@@ -121,7 +134,7 @@
   box.innerHTML='<b>🎧 Companhia de viagem</b> <label><span class="sr">Quanto falar</span><select id="compm" aria-label="Quanto deve falar a companhia de viagem">'+
     Object.entries(NOMES).map(([k,v])=>'<option value="'+k+'"'+(k===modo?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
     '<button type="button" id="compp" hidden>⏸ Pausar</button><button type="button" id="compj">Diz-me alguma coisa</button>'+
-    '<p class="ct" id="compt">Vai contando coisas da terra, da paisagem, das lendas e do chão que pisas, com silêncios pelo meio. Em casa, fala do sítio que tens no mapa.</p>';
+    '<p class="ct" id="compt">Vai contando as histórias dos monumentos por onde passas (e a do sítio onde paras), coisas da terra, das lendas e do chão que pisas, com silêncios pelo meio. Em casa, fala do sítio que tens no mapa.</p>';
   const ancora=document.getElementById('hero'); if(ancora&&ancora.parentNode) ancora.parentNode.insertBefore(box,ancora);
   const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
   function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; }
