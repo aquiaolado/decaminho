@@ -65,7 +65,7 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 <script src="../voz.js?v=04d6c89665"></script>
 <script src="../palavras.js?v=0945bc6c6f"></script>
 <script src="../esqcor.js?v=69bdbe2fb7"></script>
-<script src="../ler.js?v=2835257864"></script>
+<script src="../ler.js?v=b63150e800"></script>
 <script src="../formas.js?v=16c71451f4"></script>
 <script>
 const P=PALAVRAS, $=id=>document.getElementById(id);
@@ -92,14 +92,15 @@ function grade(){ const ids=fam?FAM.find(f=>f[0]===fam)[2]:P.e.map(e=>e[0]); $('
 function resumo(){ const C=DCV.esquemas(), A=(DCV.acertos?DCV.acertos():{}); $('resumo').innerHTML=`<div><b>${P.e.length}</b>esquemas</div>${TEMF?`<div><b>${NF}</b>formas para comparar</div><div><b>${Object.keys((()=>{try{return JSON.parse(localStorage.getItem('dc_formas'))||{}}catch(x){return {}}})()).length} de ${FORMAS.length}</b>estrelas ⭐ das formas</div>`:''}<div><b>${Object.keys(A).filter(k=>EID.has(k)).length}</b>estrelas ⭐ no «Onde está?»</div><div><b>${Object.keys(C).filter(k=>EID.has(k)).length}</b>carimbos 🏅 com fotografias</div>`; }
 function abre(id){ const e=EID.get(id); if(!e) return; $('folhan').textContent=FAM.find(f=>f[2].includes(id))?.[1]||''; $('folhac').innerHTML=LER.widget(e,{titulo:true});
   $('folha').hidden=false; try{ history.replaceState(null,'','#'+id); }catch(x){} }
-function fecha(){ $('folha').hidden=true; if(window.speechSynthesis) speechSynthesis.cancel(); try{ history.replaceState(null,'',location.pathname); }catch(x){} resumo(); grade(); }
+function fecha(){ $('folha').hidden=true; if(window.Voz) Voz.calar(); else if(window.speechSynthesis) speechSynthesis.cancel(); try{ history.replaceState(null,'',location.pathname); }catch(x){} resumo(); grade(); }
 function render(){ LER.estilo(); const d=LER.doDia();
-  $('main').innerHTML=`<h2 class="t">Ler um monumento</h2><p>Cada tipo de monumento tem as suas partes e os seus nomes. Com estes esquemas, uma igreja, um castelo, uma ponte ou uma estação deixam de ser só pedras: toca num número para saber o que é e ouvir a explicação, joga ao «Onde está?» e, na visita, aponta as partes na fotografia.</p>
-  <nav class="idx"><a href="#dia">Esquema do dia</a><a href="#todos">Os ${P.e.length} esquemas</a><a href="#formas">Formas</a><a href="#queforma">Que forma é esta?</a>${JOGOS.map(j=>`<a href="#${j[0]}">${j[1]}</a>`).join('')}</nav>
+  $('main').innerHTML=`<h2 class="t">Ler um monumento</h2><p>Cada tipo de monumento tem as suas partes e os seus nomes. Com estes esquemas, uma igreja, um castelo, uma ponte ou uma estação deixam de ser só pedras: toca num número para saber o que é, faz a visita guiada (a voz lê o esquema e cada parte acende), joga ao «Onde está?» e, na visita, aponta as partes na fotografia.</p>
+  <nav class="idx"><a href="#dia">Esquema do dia</a><a href="#todos">Os ${P.e.length} esquemas</a><a href="#colorir">Para colorir</a><a href="#formas">Formas</a><a href="#queforma">Que forma é esta?</a>${JOGOS.map(j=>`<a href="#${j[0]}">${j[1]}</a>`).join('')}</nav>
   <div class="resumo" id="resumo"></div>
   <section id="dia"><div class="dia"><div><div class="k">Esquema do dia</div><h3>${esc(d[1])}</h3><p>${esc(d[3])}</p><p class="note">Toca nos números, ou carrega em «Onde está?» e acerta em todos à primeira para ganhar a estrela ⭐.</p></div><div>${LER.widget(d,{frase:false,lista:false})}</div></div></section>
   <section id="todos"><h3>Os ${P.e.length} esquemas</h3><div class="fam"><button type="button" data-fam="" aria-pressed="true">Todos</button>${FAM.map(f=>`<button type="button" data-fam="${f[0]}" aria-pressed="false">${f[1]} · ${f[2].length}</button>`).join('')}</div><div class="grade" id="grade"></div>
     <p class="btns"><button type="button" class="bt" onclick="print()">Imprimir todos os esquemas</button></p></section>
+  <section id="colorir"><h3>Para colorir</h3><p>Cada esquema dá uma folha A4 só com o traço e a lista das partes por baixo: para pintar em casa, na escola ou no carro antes de chegar. Em cada esquema há também o botão «🖍 Para colorir».</p><div class="fam">${FAM.map(f=>`<button type="button" data-colfam="${f[0]}">🖍 ${f[1]} · ${f[2].length}</button>`).join('')}</div><p class="btns"><button type="button" class="bt p" data-colfam="">🖍 O caderno todo (${P.e.length} folhas)</button></p></section>
   <section id="formas"><h3>Formas: ${NF} lado a lado</h3><p>Pináculo ou coruchéu? Arco quebrado ou abatido? Nave única ou três naves? São as palavras que os livros mais usam para descrever um monumento. Compara as formas de cada família e toca numa para saber o que é, de quando é e onde a ver.</p><div id="prancha"></div></section>
   <section id="jogos"><h3>Jogos</h3><div class="jogos"><div class="jogo" id="queforma"><h3>Que forma é esta?</h3><p>Vês o desenho, escolhes o nome: remates, torres, portais, arcos, plantas, abóbadas, janelas e azulejo.</p><div id="jforma"><button type="button" class="bt p" data-jforma>Jogar</button></div></div>${JOGOS.map(j=>`<div class="jogo" id="${j[0]}"><h3>${j[1]}</h3><p>${j[2]}</p><div data-jogo="${j[0]}"><button type="button" class="bt p" data-joga>Jogar</button></div></div>`).join('')}</div></section>
   <div class="imp">${P.e.map(e=>`<div><h3>${esc(e[1])}</h3>${LER.svg(e,null,true)}<ol>${e[5].map(id=>`<li><b>${esc((P.p.find(p=>p[0]===id)||[,id])[1])}</b>: ${esc((P.p.find(p=>p[0]===id)||['','',''])[2])}</li>`).join('')}</ol></div>`).join('')}</div>`;
@@ -113,6 +114,7 @@ function render(){ LER.estilo(); const d=LER.doDia();
 document.addEventListener('click',ev=>{ const t=ev.target; let b;
   if((b=t.closest('[data-abre]'))){ abre(b.dataset.abre); return; }
   if((b=t.closest('[data-fam]'))){ fam=b.dataset.fam; document.querySelectorAll('[data-fam]').forEach(x=>x.setAttribute('aria-pressed',x===b)); grade(); return; }
+  if((b=t.closest('[data-colfam]'))){ const f=FAM.find(x=>x[0]===b.dataset.colfam); LER.colorir((f?f[2]:P.e.map(e=>e[0])).map(i=>EID.get(i)).filter(Boolean)); return; }
   if((b=t.closest('[data-jforma]'))){ Formas.jogo($('jforma')); return; }
   if((b=t.closest('[data-joga]'))){ LER.montar(b.closest('[data-jogo]')); return; }
   if(t.id==='folhax'||t.id==='folha') fecha(); });
