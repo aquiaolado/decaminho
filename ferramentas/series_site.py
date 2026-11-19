@@ -10,7 +10,7 @@ e depois python3 ferramentas/versao_locais.py e python3 ferramentas/paginas_site
 Formato do series.js (const SERIES):
   f  famílias {id: título}
   k  o kit da vila {pecas, titulo, texto}
-  s  [[id, família, título, texto, sabias, ordem, membros, um, vários]]; um/vários = como se conta («pelourinho»/«pelourinhos»); osm = [[lat, lon, nome?]] dos sítios do campo vindos do OpenStreetMap (ODbL) e, desde 16 nov 2026, dos sítios geológicos (comum/lugares_geologia.json); membro = "lat,lon" ou ["lat,lon", km ao longo do caminho | ano do foral]
+  s  [[id, família, título, texto, sabias, ordem, membros, um, vários]]; um/vários = como se conta («pelourinho»/«pelourinhos»); osm = [[lat, lon, nome?]] dos sítios do campo vindos do OpenStreetMap (ODbL) e, desde 16 nov 2026, dos sítios geológicos (comum/lugares_geologia.json); membro = "lat,lon" ou ["lat,lon", km ao longo do caminho | ano do foral | nota curta (texto)]
   v  [[nome, concelho, lat, lon, tem, peças]]; peças = {foral:[estado, rei, ano], pelourinho:["lat,lon"…], camara, matriz,
      misericordia, castelo, feira:[["lat,lon"…], ["Feira de … (regra)"…], ["Feira de 24 de fevereiro"…]]}
 """
@@ -64,7 +64,7 @@ def main():
                 osm.append(o); continue
             c = k(m['lugar'])
             if not c: continue
-            extra = m.get('km', m.get('ano'))
+            extra = m.get('km', m.get('ano', m.get('nota')))  # nota: porque está na série (Igrejas fora do comum, 19 nov 2026)
             mem.append([c, extra] if extra is not None else c)
         ser.append([x['id'].replace('serie-', ''), x['familia'], x['titulo'], x['texto'], x.get('sabias') or '', x['ordem'], mem,
                     x.get('um', ''), x.get('varios', ''), osm])
