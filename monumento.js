@@ -132,7 +132,7 @@
       if(b.dataset.dmrep != null){ guarda(c.dataset.q, null); const o = original({qid: c.dataset.q}), f = new Set((o || base({nome: c.dataset.nome})).split('.')); redesenha(c, f);
         const s = c.querySelector('summary'); if(s && !c.dataset.sem) s.textContent = 'O desenho deste monumento · aproximado'; editor(c); return; }
       if(b.dataset.dmenv != null){ const f = lerEditor(c), cod = codigo(f), q = c.dataset.q;
-        const corpo = `Olá! Estive na ${c.dataset.nome} e o desenho da fachada estava diferente. Assim fica como a vi:\n\n${[...f].filter(k => PECA[k]).map(k => '- ' + PECA[k][1]).join('\n') || '- (só a parede)'}\n\n(Se puderes, junta uma fotografia da fachada a este email.)\n\nNão apagues a linha seguinte, é para o computador:\nDESENHO ${q} ${cod}\n`;
+        const corpo = `Olá! Estive na ${c.dataset.nome} e o desenho da fachada estava diferente. Assim fica como a vi:\n\n${[...f].filter(k => PECA[k]).map(k => '- ' + PECA[k][1]).join('\n') || '- (só a parede)'}\n\n(Se puderes, junta uma fotografia da fachada a este email. Ao enviá-la, autorizas o De Caminho a usá-la para acertar os desenhos, com licença CC BY 4.0 e o teu nome se quiseres.)\n\nNão apagues a linha seguinte, é para o computador:\nDESENHO ${q} ${cod}\n`;
         location.href = 'mailto:estamos@decaminho.pt?subject=' + encodeURIComponent('Desenho: ' + c.dataset.nome) + '&body=' + encodeURIComponent(corpo); } });
     document.addEventListener('change', ev => { const c = ev.target.closest && ev.target.closest('.desmc'); if(!c || !ev.target.closest('.dme')) return; const f = lerEditor(c); guarda(c.dataset.q, codigo(f)); redesenha(c, f); });
   }
