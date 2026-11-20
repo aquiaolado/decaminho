@@ -69,7 +69,40 @@ def casa(cond, m):
         if k == 'nome' and not re.search(v, nn): return False
         if k == 'classif' and not re.search(v, norm(m['classif'])): return False
         if k == 'tipo' and not re.search(v, norm(m['tipo'])): return False
+        if k == 'conc' and not re.search(v, nc): return False
     return True
+
+
+# 20 nov 2026 (Paulo): textos «Para perceber» também nos sítios geológicos da camada 2 (extras.js); os bancos têm ids «geo-…».
+# sítios geológicos (extras.js, tipos geossitio e geoparque): regex sobre «nome | info»; nas ilhas, quase tudo é vulcão
+GEO = [
+    ('geo-pegadas', r'pegada|icnofos|dinossa|rasto'),
+    ('geo-fosseis', r'fossil|fosse|jazida|paleontolog|amonit|trilobit|lesleya|carbonif|flora|bivalv|recife'),
+    ('ILHAS', ''),
+    ('geo-mina', r'\bminas?\b|pedreira|extrativ|mineir|carvao|\blavra|cortas|escombr'),
+    ('geo-glaciar', r'glaci|covao|moreia|errat|cantaro|\bcarris\b'),
+    ('geo-gruta', r'gruta|algar|\blapa\b|furna|abismo|\bcova\b'),
+    ('geo-carso', r'lapia|dolina|\bnave\b|polje|carso|carsic|depressao|\bolhos?\b'),
+    ('geo-agua', r'terma|caldas|nascente|fonte|hidro|\bagua'),
+    ('geo-vulcao', r'vulcan|basalt|chamine|vulcao|lava'),
+    ('geo-costa', r'praia|arriba|ponta|cabo|baia|ilheu|duna|plataforma|litoral|costa|leixao|enseada|estuario|lagun|restinga|areal|sapal|ria\b|tombolo|foz'),
+    ('geo-tectonica', r'falha|dobra|cavalgament|discordan|contacto|deformac|corte|seccao|tectonic|estratigraf|ofiolit|sinclin|anticlin|bacia|perfil|limite'),
+    ('geo-granito', r'granit|penedo|fraga|pedra|penha|bolas|blocos|castelo|petrolog|rocha|mineralog|quartz|filao'),
+    ('geo-rio', r'vale|garganta|canhao|cascata|marmita|meandro|portas|\bpego|ribeira|\brio\b|fluvial|terraco|queda'),
+    ('geo-serra', r'serra|monte|pico|cabeco|planalto|\balto\b|morro|relevo|crista|geomorfolog|lomba|portela|chapada'),
+]
+GEO = [(i, re.compile(r)) for i, r in GEO]
+
+
+def geo_tipo(x, por_tipo):
+    s = norm(x['nome'] + ' | ' + x['tipo'])
+    if x['t'] == 'geoparque': return 'geo-geoparque'
+    for i, r in GEO:
+        if i == 'ILHAS':
+            if x['lon'] < -12: return 'geo-vulcao'
+            continue
+        if r.search(s) and i in por_tipo: return i
+    return 'geo-geral'
 
 
 def km(a, b):
@@ -112,11 +145,31 @@ def main():
         m['sitio'] = sitio(m['nome'], m['freg'], m['conc'], pal[t], regra_nome.get(t, ()))
         m['chave'] = m['qid'] if m['qid'] and qids[m['qid']] == 1 else m['nome'] + '|' + m['conc']
         locais.append(m)
+    # sítios geológicos da camada 2 (extras.js): não têm concelho; usa-se o do local mais próximo de locais.js
+    grelha = defaultdict(list)
+    for r in d: grelha[(int(r[1] * 10), int(r[2] * 10))].append(r)
+    def perto(la, lo):
+        for raio in (1, 3, 8):
+            c = [r for i in range(-raio, raio + 1) for j in range(-raio, raio + 1) for r in grelha.get((int(la * 10) + i, int(lo * 10) + j), ())]
+            if c: return min(c, key=lambda r: (r[1] - la) ** 2 + ((r[2] - lo) * math.cos(math.radians(la))) ** 2)
+        return None
+    X = ler_js('extras.js', 'EXTRAS')
+    n_geo = 0
+    for r in X['d']:
+        tx = X['t'][r[3]]
+        if tx not in ('geossitio', 'geoparque'): continue
+        p = perto(r[1], r[2]); conc = (p[4] if p else '') or ''
+        m = dict(nome=r[0], lat=r[1], lon=r[2], tipo=r[6] if len(r) > 6 else '', conc=conc, classif='', qid='', freg='', alt='', t=tx)
+        t = geo_tipo(m, por_tipo)
+        if t not in por_tipo: continue
+        lat = repr(r[1]); lat = lat[:-2] if lat.endswith('.0') else lat
+        m.update(t=t, sitio=em(conc) if conc else '', chave='x:' + r[0] + '|' + lat)
+        locais.append(m); n_geo += 1
     # atribuição: de norte para sul; cada local fica com o ângulo elegível menos usado pelos vizinhos do mesmo tipo
     locais.sort(key=lambda m: (-m['lat'], m['lon']))
     feitos = defaultdict(list)  # tipo -> [(m, ângulo)]
     usos = Counter()
-    atrib = {}
+    atrib, xatrib = {}, {}
     for m in locais:
         eleg = [i for i in por_tipo[m['t']] if casa(banco[i]['cond'], m)]
         if not eleg: continue
@@ -124,9 +177,10 @@ def main():
         h = lambda i: hashlib.md5((m['chave'] + banco[i]['id']).encode()).hexdigest()
         i = min(eleg, key=lambda i: (viz[i], usos[i] * (0.5 if banco[i]['cond'] else 1), h(i)))
         feitos[m['t']].append((m, i)); usos[i] += 1
-        atrib[m['chave']] = [i, m['sitio']]
+        (xatrib if m['chave'].startswith('x:') else atrib)[m['chave'].removeprefix('x:')] = [i, m['sitio']]
     if '--contar' in sys.argv:
-        print(len(atrib), 'locais com texto;', sem_tipo, 'sem tipo com banco')
+        print(len(atrib), 'locais com texto;', len(xatrib), 'sítios geológicos;', sem_tipo, 'sem tipo com banco')
+        print(Counter(m['t'] for m in locais if m['t'].startswith('geo-')).most_common())
         for i, a in enumerate(banco): print(f"  {a['id']}: {usos[i]}")
         return
     b = [[a['id'], a['titulo'], a['texto'], a['fontes'], 1 if a['cond'] else 0] for a in banco]
@@ -134,10 +188,11 @@ def main():
     js = ('// Textos pedagógicos «Para saber mais» dos locais sem história própria (20 nov 2026). Gerado por '
           'ferramentas/pedagogicos_site.py a partir de comum/pedagogicos.json (asfeiras): não editar à mão. '
           'Textos próprios, licença CC BY 4.0.\n// b: [id, título, texto, fontes, tem condição]; t: tipo -> ângulos; '
-          'a: chave do local (qid ou nome|concelho) -> [ângulo atribuído, «de Rates»]\n'
-          'const PEDAG = ' + json.dumps({'b': b, 't': t, 'a': atrib}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+          'a: chave do local (qid ou nome|concelho) -> [ângulo atribuído, «de Rates»]; x: sítios geológicos de extras.js, '
+           'chave nome|lat -> [ângulo, «em Alcanena»]\n'
+          'const PEDAG = ' + json.dumps({'b': b, 't': t, 'a': atrib, 'x': xatrib}, ensure_ascii=False, separators=(',', ':')) + ';\n')
     (raiz / 'pedagogicos.js').write_text(js, encoding='utf-8')
-    print(len(banco), 'ângulos,', len(atrib), 'locais,', len(js) // 1024, 'KB')
+    print(len(banco), 'ângulos,', len(atrib), 'locais,', len(xatrib), 'sítios geológicos,', len(js) // 1024, 'KB')
 
 
 if __name__ == '__main__':
