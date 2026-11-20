@@ -17,6 +17,7 @@ import hashlib, json, math, pathlib, re, sys
 from collections import Counter, defaultdict
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from genericas_site import detetar, norm
+from pedagogicos_familias import familia  # locais sem tipo: edifícios, sítios arqueológicos, lojas… (20 nov 2026)
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 RAIO = 25  # km
@@ -139,10 +140,13 @@ def main():
         nn = norm(m['nome'])
         if not (t and any(x.search(nn) for x in regra_nome.get(t, ()))):
             t = next((u for u in por_tipo if u not in (t, 'tipo-monte') and any(x.search(nn) for x in regra_nome.get(u, ()))), t)
+        fam = None
+        if not t:  # sem nota «tipo»: família pelo nome e pelo tipo dos dados
+            t = fam = familia(norm(m['tipo']), nn)
         if not t or t not in por_tipo:
             sem_tipo += 1; continue
-        m['t'] = t
-        m['sitio'] = sitio(m['nome'], m['freg'], m['conc'], pal[t], regra_nome.get(t, ()))
+        m['t'], m['fam'] = t, fam
+        m['sitio'] = sitio('', m['freg'], m['conc'], '') if fam else sitio(m['nome'], m['freg'], m['conc'], pal[t], regra_nome.get(t, ()))
         m['chave'] = m['qid'] if m['qid'] and qids[m['qid']] == 1 else m['nome'] + '|' + m['conc']
         locais.append(m)
     # sítios geológicos da camada 2 (extras.js): não têm concelho; usa-se o do local mais próximo de locais.js
@@ -175,7 +179,9 @@ def main():
         if not eleg: continue
         viz = Counter(i for (o, i) in feitos[m['t']] if abs(o['lat'] - m['lat']) < 0.25 and km(o, m) <= RAIO)
         h = lambda i: hashlib.md5((m['chave'] + banco[i]['id']).encode()).hexdigest()
-        i = min(eleg, key=lambda i: (viz[i], usos[i] * (0.5 if banco[i]['cond'] else 1), h(i)))
+        # nas famílias sem tipo, entre os temas ainda livres na vizinhança, o ligado ao nome (a farmácia, o café, o clube) vem primeiro
+        pref = lambda i: 0 if m.get('fam') and any(c.startswith('nome:') for c in banco[i]['cond']) else 1
+        i = min(eleg, key=lambda i: (viz[i], pref(i), usos[i] * (0.5 if banco[i]['cond'] else 1), h(i)))
         feitos[m['t']].append((m, i)); usos[i] += 1
         (xatrib if m['chave'].startswith('x:') else atrib)[m['chave'].removeprefix('x:')] = [i, m['sitio']]
     if '--contar' in sys.argv:
