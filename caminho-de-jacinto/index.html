@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Caminho de Jacinto · De Caminho</title>
+<meta name="description" content="De Pinhão a Tormes a pé, cerca de 57 km em 3 etapas. Eça de Queirós e o Douro do vinho. Com passaporte, carimbos e certificado.">
+<link rel="canonical" href="https://decaminho.pt/caminho-de-jacinto/">
+<meta property="og:title" content="Caminho de Jacinto"><meta property="og:description" content="De Pinhão a Tormes a pé, cerca de 57 km em 3 etapas. Eça de Queirós e o Douro do vinho. Com passaporte, carimbos e certificado."><meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/caminho-de-jacinto/">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+#mapa{height:360px;border-radius:16px;border:1px solid var(--line);margin:16px 0;background:var(--soft)}
+.etapa h3{margin-top:0}.etapa.nova{outline:3px solid var(--acc);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut);margin-bottom:10px}.meta b{color:var(--ink);font-weight:600}
+.carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.carimbo{border:2px dashed var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;background:var(--card)}
+.carimbo .sel{font:600 15px/1.2 Fraunces,serif;display:block;margin-bottom:6px}
+.carimbo.ok{border:2px solid var(--acc);color:var(--acc)}.carimbo.palavra{border-color:var(--acc2);color:var(--acc2)}
+main button{font:inherit;font-size:13px;border:0;border-radius:999px;padding:6px 12px;margin-top:6px;background:var(--acc);color:var(--on);cursor:pointer}
+main button.sec{background:var(--soft);color:var(--acc)}
+main input{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;max-width:320px}
+#cert{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;display:none}
+.estado{min-height:1.4em}.barra{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:10px 0}.barra i{display:block;height:100%;background:var(--acc);width:0}
+#casa-km{max-width:120px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../caminhos-laicos/">Caminhos a pé</a><a href="../passaporte/">Passaporte</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main>
+
+<p class="note" style="margin-bottom:4px"><a href="../caminhos-laicos/">Caminhos laicos</a> · Eça de Queirós e o Douro do vinho</p>
+<h2>Caminho de Jacinto</h2>
+<p class="lead">Em «A Cidade e as Serras», publicado em 1901, um ano depois da morte de Eça de Queirós, Jacinto deixa Paris e redescobre a vida na sua quinta de Tormes, nas serras do Douro. Tormes inspira-se em Santa Cruz do Douro, em Baião, onde fica a Casa de Tormes. Este caminho desce o Douro desde o Pinhão, pelo Alto Douro Vinhateiro, património mundial desde 2001, até à casa do romance.</p>
+<div class="card"><p><b>Como funciona.</b> Cerca de 57 km em três etapas, entre socalcos de vinha e o rio. A Linha do Douro acompanha quase todo o caminho, por isso podes voltar de comboio. Há troços por estrada: o traçado a pé vai ser confirmado no terreno. Carimba o passaporte em cada paragem e, no fim, recebe o certificado. Podes fazê-lo aos bocados, em dias diferentes e por qualquer ordem.</p><p><b>O dia certo:</b> Setembro, nas vindimas.</p></div>
+<div id="mapa" role="img" aria-label="Mapa do Caminho de Jacinto"></div>
+<p class="note">Traçado aproximado, a pé, calculado no teu navegador com dados © OpenStreetMap (FOSSGIS), só entre os pontos do caminho. As distâncias ainda vão ser confirmadas a pé.</p>
+<h3 id="passaporte">O teu passaporte</h3>
+<p>Em cada carimbo, carrega em «Carimbar aqui»: o telemóvel vê onde estás e compara com o sítio do carimbo <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar «de palavra»: fica de outra cor e conta na mesma, porque este é um certificado de honra.</p>
+<div class="carimbos" id="carimbos"></div>
+<p class="estado note" id="estado" aria-live="polite"></p>
+<div class="card">
+  <p><b>Certificado.</b> Precisas da partida (Estação do Pinhão), da chegada (Casa de Tormes) e de pelo menos 3 dos 4 carimbos. Ou de somar os 57 km em casa (ver abaixo).</p>
+  <label for="nome" class="note">O teu nome, como queres que apareça (fica só neste aparelho)</label><br>
+  <input id="nome" maxlength="60" autocomplete="name">
+  <p style="margin-top:10px"><button id="fazer">Ver o meu certificado</button> <button class="sec" id="guardar" hidden>Guardar imagem</button> <button class="sec" id="apagar">Apagar carimbos</button></p>
+  <canvas id="cert" width="1200" height="850" aria-label="Certificado do Caminho de Jacinto"></canvas>
+</div>
+<h3>As etapas</h3>
+<div id="etapas"></div>
+<h3 id="casa">Fazer em casa</h3>
+<div class="card"><p>Não podes ir já? Anda no teu bairro, no parque ou na passadeira e soma aqui os km de cada dia: avanças no mapa do caminho e, ao acabar cada etapa, abre-se a história dela para leres ou ouvires. Com os 57 km somados, recebes o certificado «feito em casa».</p>
+<div class="barra"><i id="casa-barra"></i></div><p id="casa-txt" class="note" aria-live="polite"></p>
+<label for="casa-km" class="note">Km que andei hoje</label><br><input id="casa-km" inputmode="decimal" placeholder="ex.: 4,5"> <button id="casa-somar">Somar</button>
+<ul id="casa-lista" class="note"></ul></div>
+<h3>Antes de ir</h3>
+<ul><li>No verão o Douro é muito quente: anda de manhã cedo.</li><li>Nas estradas do vale há pouco passeio: atenção ao trânsito.</li></ul>
+<p class="note">Também te pode interessar: <a href="../da-terra/">Da terra</a> · <a href="../series/">Séries de monumentos</a> · <a href="../caminhos-laicos/">todos os caminhos a pé</a>.</p>
+</main>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), Wikipédia. Mapa e traçado © colaboradores do OpenStreetMap (ODbL), percurso pelo serviço FOSSGIS. Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
+
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../voz.js"></script>
+<script>window.CAMINHO={"id":"jacinto","nome":"Caminho de Jacinto","de":"Pinhão","para":"Tormes","cor":"#6b1f3a","cor2":"#8f2f55","lema":"Leva um livro de Eça.","minimo":3,"carimbos":[["pinhao","Estação do Pinhão, a partida",41.19041,-7.54513,400],["regua","Régua",41.15746,-7.78259,500],["mesaofrio","Mesão Frio",41.1572,-7.89296,500],["tormes","Casa de Tormes, a chegada",41.12261,-8.00866,400]],"etapas":[{"n":"Pinhão → Régua","km":24,"p":[[41.1904,-7.5451],[41.17,-7.62],[41.165,-7.7],[41.1575,-7.7826]],"dorme":"Peso da Régua","volta":"comboio da Linha do Douro","h":"Começas na estação do Pinhão e desces entre socalcos. Em 1756 foi criada a Companhia que demarcou a região do vinho do Porto e mandou pôr marcos de granito nos limites; nos anos seguintes puseram-se centenas, e muitos ainda estão à beira dos caminhos, numerados.","olha":"os marcos de granito numerados: há dezenas deles perto do caminho, entre o Pinhão e a Régua.","loc":[["estacao-arqueologica-do-alto-da-fonte-do-milho-peso-da-regua","Alto da Fonte do Milho"],["marco-granitico-n-o-38-sabrosa","Marco granítico n.º 38"],["casa-da-companhia-velha-peso-da-regua","Casa da Companhia Velha"]]},{"n":"Régua → Mesão Frio","km":13,"p":[[41.1575,-7.7826],[41.16,-7.84],[41.158,-7.89]],"dorme":"Mesão Frio","volta":"comboio da Linha do Douro (estação mais perto, confirma)","h":"A Régua cresceu com o vinho: daqui desciam pelo rio, até Gaia, os barcos rabelos carregados de pipas. Segues para Mesão Frio, a porta do Douro vinhateiro para quem vem do Porto.","olha":"o rio: imagina os rabelos de vela quadrada a descer com a corrente.","loc":[["casa-da-companhia-velha-peso-da-regua","Casa da Companhia Velha"],["solar-da-familia-vaz-osorio-peso-da-regua","Solar dos Vaz Osório"],["hospital-da-misericordia-de-mesao-frio-mesao-frio","Hospital da Misericórdia de Mesão Frio"]]},{"n":"Mesão Frio → Tormes","km":20,"p":[[41.158,-7.89],[41.145,-7.92],[41.12,-7.97],[41.1226,-8.0087]],"dorme":"Baião","volta":"comboio da Linha do Douro (estação mais perto, confirma)","h":"Deixas o rio e sobes às serras de Baião, como Jacinto quando chegou de comboio e subiu a Tormes. Na Casa de Tormes, a quinta que inspirou o romance, acaba o caminho.","olha":"a serra à volta de Tormes, e lê ali o capítulo em que Jacinto chega.","loc":[["igreja-de-sao-miguel-paroquial-de-tresouras-baiao","Igreja de Tresouras"],["igreja-do-ermelo-baiao","Igreja do Ermelo"]]}]};</script>
+<script src="../caminhos-laicos/caminho.js"></script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

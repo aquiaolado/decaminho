@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Caminho do Fim do Mundo · De Caminho</title>
+<meta name="description" content="De Lagos a Cabo de São Vicente a pé, cerca de 44 km em 3 etapas. A costa de onde partiam as viagens. Com passaporte, carimbos e certificado.">
+<link rel="canonical" href="https://decaminho.pt/caminho-do-fim-do-mundo/">
+<meta property="og:title" content="Caminho do Fim do Mundo"><meta property="og:description" content="De Lagos a Cabo de São Vicente a pé, cerca de 44 km em 3 etapas. A costa de onde partiam as viagens. Com passaporte, carimbos e certificado."><meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/caminho-do-fim-do-mundo/">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+#mapa{height:360px;border-radius:16px;border:1px solid var(--line);margin:16px 0;background:var(--soft)}
+.etapa h3{margin-top:0}.etapa.nova{outline:3px solid var(--acc);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut);margin-bottom:10px}.meta b{color:var(--ink);font-weight:600}
+.carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.carimbo{border:2px dashed var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;background:var(--card)}
+.carimbo .sel{font:600 15px/1.2 Fraunces,serif;display:block;margin-bottom:6px}
+.carimbo.ok{border:2px solid var(--acc);color:var(--acc)}.carimbo.palavra{border-color:var(--acc2);color:var(--acc2)}
+main button{font:inherit;font-size:13px;border:0;border-radius:999px;padding:6px 12px;margin-top:6px;background:var(--acc);color:var(--on);cursor:pointer}
+main button.sec{background:var(--soft);color:var(--acc)}
+main input{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;max-width:320px}
+#cert{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;display:none}
+.estado{min-height:1.4em}.barra{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:10px 0}.barra i{display:block;height:100%;background:var(--acc);width:0}
+#casa-km{max-width:120px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../caminhos-laicos/">Caminhos a pé</a><a href="../passaporte/">Passaporte</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main>
+
+<p class="note" style="margin-bottom:4px"><a href="../caminhos-laicos/">Caminhos laicos</a> · A costa de onde partiam as viagens</p>
+<h2>Caminho do Fim do Mundo</h2>
+<p class="lead">De Lagos ao Cabo de São Vicente, o extremo sudoeste de Portugal continental, pela costa do barlavento algarvio. Desta costa partiram no século XV muitas das viagens ao longo de África, e Lagos guarda também a memória das pessoas escravizadas que essas viagens trouxeram. Conta a tradição que o infante D. Henrique juntou em Sagres navegadores e cartógrafos; os historiadores consideram essa «Escola de Sagres» uma lenda.</p>
+<div class="card"><p><b>Como funciona.</b> Cerca de 44 km em três etapas, a última curta, para chegares ao cabo ao fim do dia. Parte do caminho coincide com trilhos marcados da costa (confirma no terreno). Carimba o passaporte em cada paragem e, no fim, recebe o certificado. Podes fazê-lo aos bocados, em dias diferentes e por qualquer ordem.</p><p><b>O dia certo:</b> O pôr do sol no Cabo de São Vicente.</p></div>
+<div id="mapa" role="img" aria-label="Mapa do Caminho do Fim do Mundo"></div>
+<p class="note">Traçado aproximado, a pé, calculado no teu navegador com dados © OpenStreetMap (FOSSGIS), só entre os pontos do caminho. As distâncias ainda vão ser confirmadas a pé.</p>
+<h3 id="passaporte">O teu passaporte</h3>
+<p>Em cada carimbo, carrega em «Carimbar aqui»: o telemóvel vê onde estás e compara com o sítio do carimbo <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar «de palavra»: fica de outra cor e conta na mesma, porque este é um certificado de honra.</p>
+<div class="carimbos" id="carimbos"></div>
+<p class="estado note" id="estado" aria-live="polite"></p>
+<div class="card">
+  <p><b>Certificado.</b> Precisas da partida (Lagos), da chegada (Cabo de São Vicente) e de pelo menos 4 dos 5 carimbos. Ou de somar os 44 km em casa (ver abaixo).</p>
+  <label for="nome" class="note">O teu nome, como queres que apareça (fica só neste aparelho)</label><br>
+  <input id="nome" maxlength="60" autocomplete="name">
+  <p style="margin-top:10px"><button id="fazer">Ver o meu certificado</button> <button class="sec" id="guardar" hidden>Guardar imagem</button> <button class="sec" id="apagar">Apagar carimbos</button></p>
+  <canvas id="cert" width="1200" height="850" aria-label="Certificado do Caminho do Fim do Mundo"></canvas>
+</div>
+<h3>As etapas</h3>
+<div id="etapas"></div>
+<h3 id="casa">Fazer em casa</h3>
+<div class="card"><p>Não podes ir já? Anda no teu bairro, no parque ou na passadeira e soma aqui os km de cada dia: avanças no mapa do caminho e, ao acabar cada etapa, abre-se a história dela para leres ou ouvires. Com os 44 km somados, recebes o certificado «feito em casa».</p>
+<div class="barra"><i id="casa-barra"></i></div><p id="casa-txt" class="note" aria-live="polite"></p>
+<label for="casa-km" class="note">Km que andei hoje</label><br><input id="casa-km" inputmode="decimal" placeholder="ex.: 4,5"> <button id="casa-somar">Somar</button>
+<ul id="casa-lista" class="note"></ul></div>
+<h3>Antes de ir</h3>
+<ul><li>Afasta-te das arribas: o vento é forte e as quedas são altas.</li><li>Há poucas sombras: leva água e chapéu.</li></ul>
+<p class="note">Também te pode interessar: <a href="../lendas/">Lendas</a> · <a href="../paragens/">Portugal em 100 paragens</a> · <a href="../caminhos-laicos/">todos os caminhos a pé</a>.</p>
+</main>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), Wikipédia. Mapa e traçado © colaboradores do OpenStreetMap (ODbL), percurso pelo serviço FOSSGIS. Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
+
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../voz.js"></script>
+<script>window.CAMINHO={"id":"fim-do-mundo","nome":"Caminho do Fim do Mundo","de":"Lagos","para":"Cabo de São Vicente","cor":"#8a5a00","cor2":"#b07a10","lema":"Até onde a terra acaba.","minimo":4,"carimbos":[["lagos","Lagos, a partida",37.10064,-8.67122,400],["luz","Luz",37.08514,-8.73043,400],["salema","Salema",37.065,-8.825,500],["sagres","Fortaleza de Sagres",37.00092,-8.948,500],["cabo","Cabo de São Vicente, a chegada",37.02318,-8.99623,400]],"etapas":[{"n":"Lagos → Salema","km":18,"p":[[37.102,-8.673],[37.087,-8.727],[37.075,-8.78],[37.065,-8.825]],"dorme":"Salema ou Luz","volta":"autocarro para Lagos","h":"Partes das muralhas de Lagos e do edifício do Mercado de Escravos, que lembra o comércio de pessoas que aqui começou. Segues pela costa até à Luz, onde há restos de uma casa romana junto à praia, e às ruínas romanas da Boca do Rio, antes da Salema.","olha":"as ruínas romanas junto ao mar: há dois mil anos já se salgava peixe nesta costa.","loc":[["muralhas-e-torreoes-de-lagos-lagos","Muralhas de Lagos"],["mercado-de-escravos-lagos","Mercado de Escravos"],["estacao-arqueologica-romana-da-praia-da-luz-lagos","Ruínas romanas da Praia da Luz"],["ruinas-lusitano-romanas-da-boca-do-rio-vila-do-bispo","Ruínas da Boca do Rio"]]},{"n":"Salema → Sagres","km":20,"p":[[37.065,-8.825],[37.05,-8.87],[37.03,-8.91],[37.008,-8.94]],"dorme":"Sagres","volta":"autocarro","h":"Arribas, praias escondidas e o planalto de Vila do Bispo até Sagres. Na ponta do promontório, a Fortaleza de Sagres, ligada pela tradição ao infante D. Henrique.","olha":"o promontório de Sagres visto de longe: uma laje de pedra a entrar pelo mar.","loc":[["torre-e-muralhas-de-sagres-vila-do-bispo","Fortaleza de Sagres"]]},{"n":"Sagres → Cabo de São Vicente","km":6,"p":[[37.008,-8.94],[37.015,-8.97],[37.023,-8.996]],"dorme":"Sagres","volta":"autocarro ou a pé de volta a Sagres","h":"Etapa curta, para chegares ao fim do dia: a fortaleza de Belixe e, no fim, o farol e a fortaleza do Cabo de São Vicente, no extremo sudoeste do país, com o mar dos dois lados.","olha":"o sol a pôr-se no mar, do lado de onde os navios voltavam.","loc":[["fortaleza-de-belixe-ruinas-vila-do-bispo","Fortaleza de Belixe"],["fortaleza-do-cabo-de-sao-vicente-vila-do-bispo","Fortaleza do Cabo de São Vicente"]]}]};</script>
+<script src="../caminhos-laicos/caminho.js"></script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

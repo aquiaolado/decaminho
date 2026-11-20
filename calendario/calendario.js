@@ -9,7 +9,11 @@ const ultimoSab=(a,m)=>{ const d=new Date(a,m+1,0); while(d.getDay()!==6) d.setD
 const DIAS=[
   [0,1,'🎆','Ano novo, mapa novo','O teu ano anterior fica guardado; o Mapa por descobrir continua a encher.','../descobrir/'],
   [3,18,'🏛️','Dia Internacional dos Monumentos e Sítios','Muitos monumentos abrem de graça ou com visitas especiais. É também o nosso dia de cuidar o património.','../cuidar/'],
+  [0,3,'🗝️','Fuga de Peniche (1960)','Dez presos fugiram da fortaleza. O dia do Caminho da Resistência.','../caminho-da-resistencia/'],
   [3,25,'🌹','25 de Abril','Os lugares da revolução, de Santarém ao Largo do Carmo.','../caminho-da-liberdade/'],
+  [3,27,'🕊️','Libertação dos presos de Peniche (1974)','O fim do Caminho da Resistência, do Aljube a Peniche.','../caminho-da-resistencia/'],
+  [7,26,'💥','Explosão de Almeida (1810)','O dia do Caminho da Raia, de Castelo Rodrigo a Sortelha.','../caminho-da-raia/'],
+  [9,9,'🛡️','As Linhas de Torres (1810)','A 9 de outubro as tropas entraram nas Linhas. O dia do caminho da foz do Sizandro a Alhandra.','../caminho-das-linhas-de-torres/'],
   [4,18,'🖼️','Dia Internacional dos Museus','Museus abertos, muitas vezes à noite e de graça.',''],
   [5,10,'🇵🇹','Dia de Portugal','Um bom dia para uma das 100 paragens da história do país.','../paragens/'],
   [8,a=>ultimoSab(a,8)-1,'🗝️','Jornadas Europeias do Património','Três dias de portas abertas em sítios que quase nunca se visitam (fim de semana de fim de setembro; confirma as datas).','../cuidar/'],

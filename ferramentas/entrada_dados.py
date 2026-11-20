@@ -60,7 +60,7 @@ TEMAS = [('Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o qu
   ('Percursos pedestres', 'percurso/', 'Mais de mil trilhos, com GPS e voz', 'Castelo de Almourol'),
   ('Missões de vila', 'missoes/', 'Uma história a pé, um enigma em cada paragem', 'Castelo de Marvão'),
   ('Portugal em 100 paragens', 'paragens/', 'A história do país por ordem do tempo', 'Ruínas de Conímbriga'),
-  ('Caminho da Liberdade', 'caminho-da-liberdade/', 'Os lugares do 25 de Abril', 'Chafariz do Carmo'),
+  ('Caminhos a pé', 'caminhos-laicos/', 'Oito caminhos laicos com passaporte', 'Chafariz do Carmo'),
   ('O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades', 'Mosteiro de Alcobaça, compreendendo'),
   ('Estradas, saída a saída', 'estradas/', 'A1, A2, A25: o que há em cada saída', 'Ponte Romana de Longroiva'),
   ('Calendário do caminho', 'calendario/', 'Os dias do património e as épocas, mês a mês', 'Cromeleque dos Almendres'),
