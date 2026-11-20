@@ -9,16 +9,20 @@ const fs = require('fs'), path = require('path'), vm = require('vm');
 const raiz = path.join(__dirname, '..');
 const ctx = {window: {}, console}; vm.createContext(ctx);
 for (const f of ['voz.js', 'locais.js', 'porque.js', 'contos.js'])
-  vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8').replace(/^const (RAW|PORQUE|CONTOS) =/m, 'var $1 ='), ctx);
+  vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8').replace(/^const (RAW|PORQUE|CONTOS|CONTOS_MAIS) =/gm, 'var $1 ='), ctx);
 const Voz = ctx.window.Voz, nomes = {};
 for (const r of ctx.RAW.d) if (r[8] && !nomes[r[8]]) nomes[r[8]] = r[0];
 const nomeDe = q => { let n = (ctx.PORQUE.n && ctx.PORQUE.n[q]) || nomes[q] || '';
   n = n.split(/\s+\/\s+|\s*\(|,\s/)[0].trim(); return n.length > 60 ? '' : n; };
 const out = [];
-for (const [k, c] of Object.entries(ctx.CONTOS)) {
+// a primeira história de cada monumento é <chave>.mp3; as outras (CONTOS_MAIS, 20 nov 2026) são <chave>_1.mp3, <chave>_2.mp3…
+const mais = ctx.CONTOS_MAIS || {};
+for (const [k, c0] of Object.entries(ctx.CONTOS)) {
   const q = k.split('|')[0], n = nomeDe(q);
-  const ps = [n ? n + '.' : '', c[0] + '.', ...c[1].split(/\n\s*\n/)].filter(Boolean).map(p => Voz.normalizar(p));
-  out.push({qid: k.replace(/[^\w-]/g, '_'), texto: ps.join('\n\n')});
+  [c0, ...(mais[k] || [])].forEach((c, i) => {
+    const ps = [n ? n + '.' : '', c[0] + '.', ...c[1].split(/\n\s*\n/)].filter(Boolean).map(p => Voz.normalizar(p));
+    out.push({qid: (k + (i ? '_' + i : '')).replace(/[^\w-]/g, '_'), texto: ps.join('\n\n')});
+  });
 }
 fs.writeFileSync(process.argv[2] || 'voz-contos.json', JSON.stringify(out, null, 0));
 console.log(out.length, 'histórias para gravar;', Math.round(out.reduce((a, t) => a + t.texto.length, 0) / 1000), 'mil caracteres');
