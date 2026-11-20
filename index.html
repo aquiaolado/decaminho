@@ -52,6 +52,7 @@ button.ouvir[aria-pressed=true]{background:var(--card);color:var(--acc)}
 .lenda.pq{border-left-color:var(--acc)}
 .lenda.conto p{margin:8px 0 0}.lenda.conto .olha{font-weight:600}.lenda.conto .mini2{margin-top:8px}
 .lenda.art summary{cursor:pointer}.lenda.art p{margin:8px 0 0}.lenda.art .fon{font-size:12px;opacity:.75}
+.pedx{margin-top:8px;border-left:3px solid #4f7a3a;padding-left:8px}.pedx summary{cursor:pointer}.pedx p{margin:6px 0 0}.pedx p:last-of-type{font-weight:600}.pedx .fon{font-size:12px;opacity:.75;font-weight:400}.pedx .mini2{margin-top:6px}
 button.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
 .leaflet-control-attribution a{color:#7a2e1f}
 button:hover{filter:brightness(.97)}
@@ -721,7 +722,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=b64ab1562f',pedagogicos:'pedagogicos.js?v=f5e454a4cc',series:'series.js?v=6c73a42b82',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=a1fc519a7b',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=9402fb6822',radio:'radio.js?v=fd9940b29c',sabado:'sabado.js?v=fe4a963458',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=bd61d1c2a3',extras:'extras.js?v=b448b8a8c9',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=a075c02a32',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=b64ab1562f',pedagogicos:'pedagogicos.js?v=0b295d79a0',series:'series.js?v=6c73a42b82',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=a1fc519a7b',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=9402fb6822',radio:'radio.js?v=fd9940b29c',sabado:'sabado.js?v=fe4a963458',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -952,6 +953,16 @@ function xTexto(x){
   const info=(x.info||'').replace(/\s·\s/g,', ').replace(/^da terra:/,'Da terra:').replace(/\blinear\b/,'só de ida').replace(/\bcircular\b/,'de volta ao início');
   return [(x.nome||XNOME[x.t]||'')+'.',XDIZ[x.t]||'',info?info+'.':'',c?'O chão que pisas: '+c[0].toLowerCase()+'. '+c[2]:''].filter(Boolean).join(' ');
 }
+// 20 nov 2026 (Paulo): textos «Para perceber» também nos sítios geológicos (pedagogicos.js, PEDAG.x: nome|lat -> [tema, «em X»]).
+// Na janela do mapa e na lista «Natureza no caminho»: o tema atribuído e, em «Outro tema», os gerais do mesmo grupo.
+const pedagX=x=>{ if(typeof PEDAG==='undefined'||!PEDAG.x||!x) return []; const a=PEDAG.x[x.nome+'|'+x.lat]; if(!a) return [];
+  const B=PEDAG.b, t=Object.keys(PEDAG.t).find(k=>PEDAG.t[k].includes(a[0])), sit=s=>s.replace(/\{sitio\}/g,a[1]).replace(/\{concelho\}/g,'');
+  return [a[0]].concat(PEDAG.t[t].filter(i=>i!==a[0]&&!B[i][4])).map(i=>[B[i][1],sit(B[i][2]),B[i][3]]); };
+function pedagXCard(x){ const L=pedagX(x); if(!L.length) return ''; const k=(x._ci||0)%L.length, c=L[k];
+  return `<details class="pedx" data-pedx="${x._i}"${x._po?' open':''}><summary><b>Para perceber</b> · ${esc(c[0])}</summary>${c[1].split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join('')}${c[2]?`<p class="fon">Fontes: ${esc(c[2])}</p>`:''}${'speechSynthesis' in window?`<button type="button" class="mini2" data-ouvir-xp="${x._i}">▶ Ouvir</button> `:''}${L.length>1?`<button type="button" class="mini2" data-outro-xp="${x._i}">↻ Outro tema (${k+1} de ${L.length})</button>`:''}</details>`; }
+document.addEventListener('click',e=>{ const o=e.target.closest('[data-outro-xp]'), b=e.target.closest('[data-ouvir-xp]');
+  if(o){ const x=XT[+o.dataset.outroXp]; if(!x) return; x._ci=(x._ci||0)+1; x._po=1; const d=o.closest('.pedx'); if(d) d.outerHTML=pedagXCard(x); return; }
+  if(b){ const x=XT[+b.dataset.ouvirXp]; if(!x) return; if(FALA===b){ calar(); return; } const L=pedagX(x), c=L[(x._ci||0)%L.length]; if(c){ falar(c[0]+'. '+c[1],b); conta('ouvir'); } } });
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-ouvir-x]'); if(!b) return; const x=XT[+b.dataset.ouvirX]; if(!x) return;
   if(FALA===b){ calar(); return; } falar(xTexto(x),b); conta('ouvir'); });
 // camada 2 no mapa: só de perto (zoom 13 ou mais), no máximo 250 de cada vez
@@ -968,7 +979,7 @@ function drawX(){
     const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
       .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
     const perc=x.t==='percurso'&&/^percurso\/#/.test(x.url);
-    mk.bindPopup('<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+(esqX(x)?'<br><a href="ler/#'+esqX(x)[0]+'">📐 '+esc(esqX(x)[1])+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':''),{maxWidth:280});
+    mk.bindPopup(()=>'<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+(esqX(x)?'<br><a href="ler/#'+esqX(x)[0]+'">📐 '+esc(esqX(x)[1])+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':'')+pedagXCard(x),{maxWidth:300,maxHeight:340});
     if(perc) mk.on('popupopen',()=>tracoPercurso(x.url.split('#')[1])).on('popupclose',()=>tracoPercurso(null));
     mk.addTo(xLayer); }
 }
@@ -2640,7 +2651,8 @@ function natHtml(N,real){
   for(const o of N.estrada_panoramica) h+=li(o,'estrada panorâmica');
   for(const o of N.percurso) h+=li(o,'percurso a '+km(o.d)+' do caminho'+(o.x.info?' · '+esc(o.x.info):''));
   for(const o of N.praia) h+=li(o,'praia com Bandeira Azul a '+km(o.d));
-  for(const o of N.geossitio||[]) h+=li(o,esc((o.x.info||'geossítio').split(' · ')[0]).toLowerCase()+' a '+km(o.d)+' do caminho');
+  if(XT[0]&&XT[0]._i==null) XT.forEach((x,i)=>x._i=i);
+  for(const o of N.geossitio||[]) h+=li(o,esc((o.x.info||'geossítio').split(' · ')[0]).toLowerCase()+' a '+km(o.d)+' do caminho').replace(/<\/li>$/,pedagXCard(o.x)+'</li>');
   return h+'</ul>';
 }
 const idaHash=(la,lb,f)=>'#ida='+encodeURIComponent(la)+';'+encodeURIComponent(lb)+';'+f;
