@@ -102,6 +102,10 @@ def main():
         g = detetar(G, m, PQ.get(m['qid'], ''))
         t = (g.get('tipo') or [(None, '')])[0][0]
         t = t and t[0]
+        # o nome manda: «Chafariz da Praça» com tipo «fonte» nos dados vai para o banco do chafariz (menos «Monte da…»: há antas com esse nome)
+        nn = norm(m['nome'])
+        if not (t and any(x.search(nn) for x in regra_nome.get(t, ()))):
+            t = next((u for u in por_tipo if u not in (t, 'tipo-monte') and any(x.search(nn) for x in regra_nome.get(u, ()))), t)
         if not t or t not in por_tipo:
             sem_tipo += 1; continue
         m['t'] = t
