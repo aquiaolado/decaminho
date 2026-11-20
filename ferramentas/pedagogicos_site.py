@@ -30,14 +30,28 @@ def ler_js(nome, chave=None):
     return json.loads(s[s.index('{'):s.rindex('}') + 1])
 
 
-def sitio(nome, freg, conc, palavras):
+# terras que levam artigo («no Porto», «na Guarda»); as outras ficam com «em»
+COM_O = {'Porto', 'Fundão', 'Cartaxo', 'Sabugal', 'Bombarral', 'Barreiro', 'Seixal', 'Montijo', 'Entroncamento', 'Funchal',
+         'Crato', 'Gavião', 'Redondo', 'Alandroal', 'Cadaval', 'Marco de Canaveses', 'Corvo', 'Porto Santo', 'Porto Moniz',
+         'Porto de Mós', 'Nordeste', 'Peso da Régua', 'Pico', 'Faial', 'Pinhão', 'Cacém', 'Estoril', 'Algarve', 'Couço'}
+COM_A = {'Guarda', 'Lousã', 'Nazaré', 'Golegã', 'Batalha', 'Chamusca', 'Figueira da Foz', 'Figueira de Castelo Rodrigo',
+         'Marinha Grande', 'Moita', 'Amadora', 'Horta', 'Ribeira Grande', 'Ribeira Brava', 'Lagoa', 'Mealhada', 'Covilhã',
+         'Sertã', 'Trofa', 'Maia', 'Póvoa de Varzim', 'Póvoa de Lanhoso', 'Murtosa', 'Calheta', 'Madalena', 'Praia da Vitória',
+         'Vidigueira', 'Lourinhã', 'Azambuja', 'Mêda', 'Pampilhosa da Serra', 'Ericeira', 'Parede', 'Amora', 'Brandoa'}
+
+
+def em(t):
+    return ('no ' if t in COM_O else 'na ' if t in COM_A else 'em ') + t
+
+
+def sitio(nome, freg, conc, palavras, regras=()):
     """«de Rates», «do Folhadal»: o que vem depois do nome do tipo; senão a freguesia ou o concelho."""
     n = re.sub(r'\s*\(.*?\)\s*', ' ', nome).strip()
-    m = re.match(r'^(?:' + palavras + r')\s+((?:de|do|da|dos|das|d\')\s*.+)$', n, re.I)
-    if m and len(m.group(1)) < 50:
-        return m.group(1)
+    m = re.match(r'^(' + palavras + r')\s+((?:de|do|da|dos|das|d\')\s*.+)$', n, re.I)
+    if m and len(m.group(2)) < 50 and (not regras or any(r.search(norm(m.group(1))) for r in regras)) and not re.search(r'\b(rua|largo|pra[cç]a|avenida|travessa|beco|n\.|n[uú]mero|lote)\b', m.group(1), re.I):
+        return m.group(2)
     t = freg if freg and not re.search(r'uni[aã]o|freguesias| e ', freg, re.I) else conc
-    return 'de ' + t if t else ''
+    return em(t) if t else ''
 
 
 def casa(cond, m):
@@ -78,6 +92,7 @@ def main():
         for t in a['tipos']: por_tipo[t].append(i)
     # palavras do início do nome que são o próprio tipo (para {sitio}): do título da nota e das regras «nome»
     pal = {t: r'[\wÀ-ÿ\- ]{0,40}?' for t in por_tipo}  # qualquer prefixo curto antes de «de/do/da»
+    regra_nome = {n[0]: [re.compile(x) for x in n[6].get('nome', [])] for n in G['n']}
     qids = Counter(r[8] for r in d if len(r) > 8 and r[8])
     locais, sem_tipo = [], 0
     for r in d:
@@ -90,7 +105,7 @@ def main():
         if not t or t not in por_tipo:
             sem_tipo += 1; continue
         m['t'] = t
-        m['sitio'] = sitio(m['nome'], m['freg'], m['conc'], pal[t])
+        m['sitio'] = sitio(m['nome'], m['freg'], m['conc'], pal[t], regra_nome.get(t, ()))
         m['chave'] = m['qid'] if m['qid'] and qids[m['qid']] == 1 else m['nome'] + '|' + m['conc']
         locais.append(m)
     # atribuição: de norte para sul; cada local fica com o ângulo elegível menos usado pelos vizinhos do mesmo tipo
