@@ -41,8 +41,12 @@
     const w=minus(t).split(/\s+/)[0]; if(/s$/.test(w)) return (/as$/.test(w)?'as ':'os ')+minus(t);
     return (/(a|ção|dade|gem|fonte|ponte|torre)$/.test(w)?'uma ':'um ')+minus(t); }
   // índice da primeira história deste monumento ainda não contada (-1 se já contou todas)
-  const contoNovo=m=>{ const k=typeof contoChave==='function'&&contoChave(m); if(!k) return -1; const n=contosDe(m).length;
-    for(let i=0;i<n;i++) if(!ditos.has('c:'+k+(i?'#'+i:''))) return i; return -1; };
+  // 20 nov 2026: sem história própria, os textos «Para perceber» (pedagogicos.js) contam como histórias; a chave é a do tema
+  // («pa:pel-foral»), para o mesmo tema não se repetir na viagem noutro monumento do mesmo tipo
+  const contoChaveDe=(m,i)=>{ const k=typeof contoChave==='function'&&contoChave(m); if(k) return 'c:'+k+(i?'#'+i:'');
+    const c=typeof contosDe==='function'&&contosDe(m)[i]; return c&&c[4]?'pa:'+c[4]:null; };
+  const contoNovo=m=>{ const n=typeof contosDe==='function'?contosDe(m).length:0;
+    for(let i=0;i<n;i++){ const ch=contoChaveDe(m,i); if(ch&&!ditos.has(ch)) return i; } return -1; };
   const curto=m=>{ const n=nomeVis(m).replace('…',''); return n.length>45?'um dos sítios daqui':n; };
 
   // tudo o que se pode dizer aqui, cada coisa com uma chave para não se repetir na viagem
@@ -53,8 +57,8 @@
       if(g&&g!==ultChao&&CHAO.g[g]) add('chao','chao:'+g+':'+Math.round(p.lat*10),()=>{ ultChao=g; const n=CHAO.g[g]; return 'O chão que pisas, por aqui, é '+minus(n[0])+'. '+frases(n[1],2)+' Repara: '+n[2]; }); }
     // as histórias curtas dos monumentos que estão perto (até 3 km, os que ficam à frente primeiro)
     // 20 nov 2026: com várias histórias no mesmo monumento, conta a primeira que ainda não contou nesta viagem
-    if(typeof contoDe==='function') for(const {m,d,w} of perto(p,3)){ const i=contoNovo(m); if(i<0) continue; const k=contoChave(m);
-      add('conto','c:'+k+(i?'#'+i:''),()=>{ m._ci=i; return contoTexto(m); },{m,d,w,audio:()=>{ m._ci=i; return typeof audioConto==='function'?audioConto(m):null; },ecra:()=>{ m._ci=i; const c=contoDe(m); return (c[2]?'Uma lenda':'Uma história')+' de '+nomeVis(m).replace('…','')+': '+c[0]; }}); }
+    if(typeof contoDe==='function') for(const {m,d,w} of perto(p,3)){ const i=contoNovo(m); if(i<0) continue; const pa=!contoChave(m); if(pa&&d>1) continue;
+      add('conto',contoChaveDe(m,i),()=>{ m._ci=i; return contoTexto(m); },{m,d,w,audio:()=>{ m._ci=i; return typeof audioConto==='function'?audioConto(m):null; },ecra:()=>{ m._ci=i; const c=contoDe(m); return (c[4]?'Para perceber':c[2]?'Uma lenda':'Uma história')+' de '+nomeVis(m).replace('…','')+': '+c[0]; }}); }
     for(const {m} of perto(p,8)){
       const conc=m.conc||'', g=typeof genDe==='function'?(genDe(m)||{}):{};
       for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
