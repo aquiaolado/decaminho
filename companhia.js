@@ -59,6 +59,12 @@
     // 20 nov 2026: com várias histórias no mesmo monumento, conta a primeira que ainda não contou nesta viagem
     if(typeof contoDe==='function') for(const {m,d,w} of perto(p,3)){ const i=contoNovo(m); if(i<0) continue; const pa=!contoChave(m); if(pa&&d>1) continue;
       add('conto',contoChaveDe(m,i),()=>{ m._ci=i; return contoTexto(m); },{m,d,w,audio:()=>{ m._ci=i; return typeof audioConto==='function'?audioConto(m):null; },ecra:()=>{ m._ci=i; const c=contoDe(m); return (c[4]?'Para perceber':c[2]?'Uma lenda':'Uma história')+' de '+nomeVis(m).replace('…','')+': '+c[0]; }}); }
+    // 20 nov 2026: os sítios geológicos da camada 2 também têm «Para perceber» (pedagX, no index.html): até 1,5 km,
+    // contam como as histórias (um tema por sítio), com a chave do tema para não repetir o mesmo tema noutro sítio
+    if(typeof pedagX==='function'&&typeof XT!=='undefined'){ if(typeof prepX==='function') prepX();
+      for(const x of XT){ if(x.t!=='geossitio'&&x.t!=='geoparque') continue; if(Math.abs(x.lat-p.lat)>0.02||Math.abs(x.lon-p.lon)>0.03) continue;
+        const d=dist(p.lat,p.lon,x.lat,x.lon); if(d>1.5||ditos.has('gx:'+x.nome)) continue; const L=pedagX(x), c=L.find(c=>!ditos.has('pa:'+c[3])); if(!c) continue;
+        add('conto','pa:'+c[3],()=>{ ditos.add('gx:'+x.nome); return 'Aqui perto fica '+x.nome+'. '+c[0]+'. '+c[1]; },{d,w:d,ecra:()=>'Para perceber · '+x.nome+': '+c[0]}); } }
     for(const {m} of perto(p,8)){
       const conc=m.conc||'', g=typeof genDe==='function'?(genDe(m)||{}):{};
       for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
