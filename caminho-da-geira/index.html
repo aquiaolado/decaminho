@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Caminho da Geira · De Caminho</title>
+<meta name="description" content="De Braga a Portela do Homem a pé, cerca de 53 km em 3 etapas. A estrada romana mais rica em marcos miliários. Com passaporte, carimbos e certificado.">
+<link rel="canonical" href="https://decaminho.pt/caminho-da-geira/">
+<meta property="og:title" content="Caminho da Geira"><meta property="og:description" content="De Braga a Portela do Homem a pé, cerca de 53 km em 3 etapas. A estrada romana mais rica em marcos miliários. Com passaporte, carimbos e certificado."><meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/caminho-da-geira/">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+#mapa{height:360px;border-radius:16px;border:1px solid var(--line);margin:16px 0;background:var(--soft)}
+.etapa h3{margin-top:0}.etapa.nova{outline:3px solid var(--acc);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut);margin-bottom:10px}.meta b{color:var(--ink);font-weight:600}
+.carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.carimbo{border:2px dashed var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;background:var(--card)}
+.carimbo .sel{font:600 15px/1.2 Fraunces,serif;display:block;margin-bottom:6px}
+.carimbo.ok{border:2px solid var(--acc);color:var(--acc)}.carimbo.palavra{border-color:var(--acc2);color:var(--acc2)}
+main button{font:inherit;font-size:13px;border:0;border-radius:999px;padding:6px 12px;margin-top:6px;background:var(--acc);color:var(--on);cursor:pointer}
+main button.sec{background:var(--soft);color:var(--acc)}
+main input{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;max-width:320px}
+#cert{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;display:none}
+.estado{min-height:1.4em}.barra{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:10px 0}.barra i{display:block;height:100%;background:var(--acc);width:0}
+#casa-km{max-width:120px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../caminhos-laicos/">Caminhos a pé</a><a href="../passaporte/">Passaporte</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main>
+
+<p class="note" style="margin-bottom:4px"><a href="../caminhos-laicos/">Caminhos laicos</a> · A estrada romana mais rica em marcos miliários</p>
+<h2>Caminho da Geira</h2>
+<p class="lead">De Braga à fronteira do Gerês, a pé, pela Geira: a estrada que os romanos abriram por volta do ano 80, no tempo dos imperadores Vespasiano e Tito, para ligar Bracara Augusta (Braga) a Asturica Augusta (Astorga). Conhecem-se 281 marcos miliários desta via, e muitos ainda estão no meio dos carvalhais do Gerês.</p>
+<div class="card"><p><b>Como funciona.</b> Cerca de 53 km em três etapas, a última dentro do Parque Nacional da Peneda-Gerês. Os carimbos ficam junto aos marcos miliários e às terras por onde a estrada passava, como os carimbos do passaporte da Muralha de Adriano, em Inglaterra. Não há comboio: há autocarros entre Braga e o Gerês (confirma os horários). Carimba o passaporte em cada paragem e, no fim, recebe o certificado. Podes fazê-lo aos bocados, em dias diferentes e por qualquer ordem.</p><p><b>O dia certo:</b> De maio a outubro, quando os caminhos da serra estão secos.</p></div>
+<div id="mapa" role="img" aria-label="Mapa do Caminho da Geira"></div>
+<p class="note">Traçado aproximado, a pé, calculado no teu navegador com dados © OpenStreetMap (FOSSGIS), só entre os pontos do caminho. As distâncias ainda vão ser confirmadas a pé.</p>
+<h3 id="passaporte">O teu passaporte</h3>
+<p>Em cada carimbo, carrega em «Carimbar aqui»: o telemóvel vê onde estás e compara com o sítio do carimbo <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar «de palavra»: fica de outra cor e conta na mesma, porque este é um certificado de honra.</p>
+<div class="carimbos" id="carimbos"></div>
+<p class="estado note" id="estado" aria-live="polite"></p>
+<div class="card">
+  <p><b>Certificado.</b> Precisas da partida (Braga), da chegada (Portela do Homem) e de pelo menos 4 dos 6 carimbos. Ou de somar os 53 km em casa (ver abaixo).</p>
+  <label for="nome" class="note">O teu nome, como queres que apareça (fica só neste aparelho)</label><br>
+  <input id="nome" maxlength="60" autocomplete="name">
+  <p style="margin-top:10px"><button id="fazer">Ver o meu certificado</button> <button class="sec" id="guardar" hidden>Guardar imagem</button> <button class="sec" id="apagar">Apagar carimbos</button></p>
+  <canvas id="cert" width="1200" height="850" aria-label="Certificado do Caminho da Geira"></canvas>
+</div>
+<h3>As etapas</h3>
+<div id="etapas"></div>
+<h3 id="casa">Fazer em casa</h3>
+<div class="card"><p>Não podes ir já? Anda no teu bairro, no parque ou na passadeira e soma aqui os km de cada dia: avanças no mapa do caminho e, ao acabar cada etapa, abre-se a história dela para leres ou ouvires. Com os 53 km somados, recebes o certificado «feito em casa».</p>
+<div class="barra"><i id="casa-barra"></i></div><p id="casa-txt" class="note" aria-live="polite"></p>
+<label for="casa-km" class="note">Km que andei hoje</label><br><input id="casa-km" inputmode="decimal" placeholder="ex.: 4,5"> <button id="casa-somar">Somar</button>
+<ul id="casa-lista" class="note"></ul></div>
+<h3>Antes de ir</h3>
+<ul><li>No Parque Nacional fica nos caminhos marcados e não deixes nada para trás.</li><li>Não há cafés nem água entre algumas aldeias: leva para o dia todo.</li><li>Há alojamento em Amares, no Campo do Gerês e nas Caldas do Gerês.</li></ul>
+<p class="note">Também te pode interessar: <a href="../series/">Séries de monumentos</a> · <a href="../paragens/">Portugal em 100 paragens</a> · <a href="../caminhos-laicos/">todos os caminhos a pé</a>.</p>
+</main>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), Wikipédia. Mapa e traçado © colaboradores do OpenStreetMap (ODbL), percurso pelo serviço FOSSGIS. Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
+
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../voz.js"></script>
+<script>window.CAMINHO={"id":"geira","nome":"Caminho da Geira","de":"Braga","para":"Portela do Homem","cor":"#5b3a1e","cor2":"#8a5a2b","lema":"Milha a milha, como os romanos.","minimo":4,"carimbos":[["braga","Braga, a partida",41.54639,-8.42981,600],["amares","Amares",41.63092,-8.35081,400],["covide","Miliário de Covide",41.74897,-8.19701,400],["campo","Campo do Gerês",41.759,-8.193,500],["albergaria","Miliários da Albergaria",41.79883,-8.13435,500],["portela","Portela do Homem, a chegada",41.807,-8.13,400]],"etapas":[{"n":"Braga → Amares","km":15,"p":[[41.5503,-8.427],[41.58,-8.4],[41.61,-8.36]],"dorme":"Amares, ou autocarro de volta a Braga","volta":"autocarro para Braga","h":"Partes de Braga, a cidade romana de onde a estrada saía. Antes de ir, as Termas Romanas de Maximinos mostram como era Bracara Augusta. A Geira seguia para nordeste, em direção ao rio Cávado e às serras, e cada milha romana, cerca de um quilómetro e meio, tinha o seu marco de pedra.","olha":"os marcos cilíndricos de granito à beira dos caminhos: muitos têm gravado o nome de um imperador e um número de milhas.","loc":[["termas-romanas-de-maximinos-braga","Termas Romanas de Maximinos"],["castelo-de-braga-restos-designadamente-a-torre-de-menagem-braga","Torre de Menagem de Braga"],["ruinas-da-torre-e-honra-de-vasconcelos-amares","Torre de Vasconcelos"],["pelourinho-de-amares-amares","Pelourinho de Amares"]]},{"n":"Amares → Campo do Gerês","km":24,"p":[[41.61,-8.36],[41.67,-8.32],[41.7,-8.29],[41.734,-8.235],[41.759,-8.193]],"dorme":"Campo do Gerês","volta":"autocarro (confirma os horários)","h":"Entras em Terras de Bouro e no Parque Nacional da Peneda-Gerês. Em Covide e no Campo do Gerês aparecem os primeiros miliários na beira da antiga estrada. É a etapa mais comprida: leva água e começa cedo.","olha":"o miliário de Covide e o do Campo: imagina-os ao longo de uma estrada de terra batida e pedra, com carros de bois e soldados.","loc":[["marco-miliario-de-covide-e-campo-terras-de-bouro","Marco miliário de Covide e Campo"],["marco-miliario-terras-de-bouro","Marco miliário"],["cruzeiro-de-sao-joao-do-campo-terras-de-bouro","Cruzeiro de São João do Campo"]]},{"n":"Campo do Gerês → Portela do Homem","km":14,"p":[[41.759,-8.193],[41.78,-8.165],[41.795,-8.145],[41.807,-8.13]],"dorme":"Campo do Gerês ou Caldas do Gerês","volta":"autocarro a partir do Campo do Gerês (confirma)","h":"O troço mais bonito. A estrada sobe pelo vale do rio Homem e passa pela Albergaria, à volta da milha 34, onde há grupos de miliários de várias épocas no mesmo sítio: quando um imperador mandava arranjar a estrada, punha um marco novo. Pelo caminho vês a barragem de Vilarinho das Furnas, concluída em 1972, que cobriu a aldeia de Vilarinho da Furna. Acabas na Portela do Homem, na fronteira com a Galiza. A Geira continuava até Astorga, uns 330 km ao todo.","olha":"os grupos de miliários lado a lado: conta quantos são e procura as letras latinas que ainda se leem.","loc":[["geira-35-marcos-miliarios-serie-capela-terras-de-bouro","Geira, 35 marcos miliários"],["via-nova-terras-de-bouro","Via Nova (Geira)"]]}]};</script>
+<script src="../caminhos-laicos/caminho.js"></script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

@@ -60,6 +60,7 @@
 <footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), © colaboradores do OpenStreetMap (ODbL), Turismo de Portugal (Bandeira Azul, CC BY 4.0). Escolha das coleções a partir do índice remissivo da coleção «Portugal Património». Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
 <script src="../lib/leaflet/leaflet.js"></script>
 <script src="../colecoes.js?v=c96031c2eb"></script>
+<script src="../caminhos-laicos/lista.js"></script>
 <script>
 (function(){
 'use strict';
@@ -107,7 +108,7 @@ function carimbarAqui(lista){
 function entrada(){
   document.title='Passaporte de coleções · De Caminho';
   const tot=C.reduce((s,c)=>s+feitos(c),0), np=C.reduce((s,c)=>s+c.m.length,0);
-  let cam=0;try{const j=JSON.parse(localStorage.getItem('dc_caminhos')||'{}');cam=Object.keys((j.liberdade||{}).c||{}).length;}catch(e){}
+  let CJ={};try{CJ=JSON.parse(localStorage.getItem('dc_caminhos')||'{}')||{};}catch(e){}
   let h=`<h2>Passaporte de coleções</h2>
 <p class="lead">Faróis, praias do mar e de rio, castelos, antas, pontes antigas, aquedutos, estações de comboio… ${C.length} coleções com ${fmt(np)} paragens pelo país. Cada uma tem o seu percurso, os seus carimbos e um certificado quando chegas ao bronze, à prata, ao ouro ou à platina.</p>
 <div class="card"><p><b>Como funciona.</b> Quando estiveres num farol, numa praia ou num castelo, carrega em «Carimbar onde estou»: o telemóvel vê onde estás e compara com as coleções <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar de palavra. Os carimbos ficam guardados só neste telemóvel; guarda uma cópia para não os perderes.</p>
@@ -122,7 +123,7 @@ function entrada(){
   { let E={},P={}; try{ E=JSON.parse(localStorage.getItem('dc_estilos')||'{}')||{}; P=JSON.parse(localStorage.getItem('dc_paragens')||'{}')||{}; }catch(e){}
     const ne=Object.keys(E).length, np=Object.keys(P).length;
     h+=`<h3 class="fam">Aprender a ver e paragens</h3><div class="cols"><a class="col" href="../estilos/"><b>Que estilo é isto?</b><small>${ne?ne+' de 14 estilos aprendidos':'Quatro perguntas com desenhos'}</small></a><a class="col" href="../paragens/"><b>Portugal em 100 paragens</b><small>${np?np+(np===1?' lista completa':' listas completas'):'O país, o distrito e a tua terra por ordem do tempo'}</small></a><a class="col" href="../ano/"><b>O teu ano</b><small>O resumo para guardar ou partilhar</small></a></div>`; }
-  h+=`<h3 class="fam">Caminhos a pé</h3><div class="cols"><a class="col" href="../caminho-da-liberdade/#passaporte"><b>Caminho da Liberdade</b><small>Santarém → Largo do Carmo, 5 etapas</small>${cam?`<small>${cam} carimbos</small>`:''}</a></div>
+  h+=`<h3 class="fam">Caminhos a pé</h3><div class="cols">${(window.CAMINHOS_LAICOS||[]).map(c=>{const k=(CJ[c.id]||{}).c||{},n=c.carimbos.filter(x=>k[x]).length,f=window.caminhoFeito&&window.caminhoFeito(c,CJ);return `<a class="col" href="../${c.url}/#passaporte"><b>${esc(c.nome)}</b><small>${esc(c.de)} → ${esc(c.para)}, ${c.etapas} etapas</small>${f?'<small><b>Feito ✓</b></small>':(n?`<small>${n} carimbos</small>`:'')}</a>`;}).join('')}<a class="col" href="../caminhos-laicos/"><b>Todos os caminhos</b><small>A coleção, os duplos e o dia certo de cada um</small></a></div>
 <h3>Porquê estas coleções</h3>
 <p>Escolhemo-las a partir do índice remissivo da coleção «Portugal Património», que reúne cerca de 9600 entradas dos dez volumes: contámos que tipos de sítio aparecem mais, em quantas regiões, e cruzámos com o que temos no mapa com coordenadas. Ficaram as que se podem visitar por fora, a qualquer hora, estão espalhadas pelo país e dão um número que se consegue completar. Igrejas, capelas e casas são muitíssimas (mais de 1700 no índice) e ficam para os selos das terras, no <a href="../">passaporte do mapa</a>.</p>
 <div class="card passa"><p><b>O teu nome e a tua cópia.</b> O nome aparece nos certificados e fica só neste aparelho.</p>
