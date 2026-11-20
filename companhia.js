@@ -40,6 +40,9 @@
     const k={Uma:'uma ',A:'uma ',Um:'um ',O:'um ',As:'as ',Os:'os '}[a]; if(k) return k+minus(t);
     const w=minus(t).split(/\s+/)[0]; if(/s$/.test(w)) return (/as$/.test(w)?'as ':'os ')+minus(t);
     return (/(a|ção|dade|gem|fonte|ponte|torre)$/.test(w)?'uma ':'um ')+minus(t); }
+  // índice da primeira história deste monumento ainda não contada (-1 se já contou todas)
+  const contoNovo=m=>{ const k=typeof contoChave==='function'&&contoChave(m); if(!k) return -1; const n=contosDe(m).length;
+    for(let i=0;i<n;i++) if(!ditos.has('c:'+k+(i?'#'+i:''))) return i; return -1; };
   const curto=m=>{ const n=nomeVis(m).replace('…',''); return n.length>45?'um dos sítios daqui':n; };
 
   // tudo o que se pode dizer aqui, cada coisa com uma chave para não se repetir na viagem
@@ -49,8 +52,9 @@
     if(typeof CHAO!=='undefined'&&typeof chaoDe==='function'){ const g=chaoDe(p.lat,p.lon);
       if(g&&g!==ultChao&&CHAO.g[g]) add('chao','chao:'+g+':'+Math.round(p.lat*10),()=>{ ultChao=g; const n=CHAO.g[g]; return 'O chão que pisas, por aqui, é '+minus(n[0])+'. '+frases(n[1],2)+' Repara: '+n[2]; }); }
     // as histórias curtas dos monumentos que estão perto (até 3 km, os que ficam à frente primeiro)
-    if(typeof contoDe==='function') for(const {m,d,w} of perto(p,3)){ const k=contoChave(m); if(!k) continue;
-      add('conto','c:'+k,()=>contoTexto(m),{m,d,w,audio:()=>typeof audioConto==='function'?audioConto(m):null,ecra:()=>{ const c=contoDe(m); return (c[2]?'Uma lenda':'Uma história')+' de '+nomeVis(m).replace('…','')+': '+c[0]; }}); }
+    // 20 nov 2026: com várias histórias no mesmo monumento, conta a primeira que ainda não contou nesta viagem
+    if(typeof contoDe==='function') for(const {m,d,w} of perto(p,3)){ const i=contoNovo(m); if(i<0) continue; const k=contoChave(m);
+      add('conto','c:'+k+(i?'#'+i:''),()=>{ m._ci=i; return contoTexto(m); },{m,d,w,audio:()=>{ m._ci=i; return typeof audioConto==='function'?audioConto(m):null; },ecra:()=>{ m._ci=i; const c=contoDe(m); return (c[2]?'Uma lenda':'Uma história')+' de '+nomeVis(m).replace('…','')+': '+c[0]; }}); }
     for(const {m} of perto(p,8)){
       const conc=m.conc||'', g=typeof genDe==='function'?(genDe(m)||{}):{};
       for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
@@ -116,8 +120,8 @@
     if(t-ultOcup<40) return;                      // silêncio depois de qualquer fala (também dos avisos)
     // parou ao pé de um monumento com história (a menos de 250 m, sem andar há um minuto): conta-a logo, uma vez
     if(t-ultMov>=60&&t-ultMov<1800&&typeof contoDe==='function'){
-      const o=perto(p,0.25).filter(o=>contoChave(o.m)&&!ditos.has('c:'+contoChave(o.m))).sort((a,b)=>a.d-b.d)[0];
-      const c=o&&candidatos(p).find(c=>c.chave==='c:'+contoChave(o.m));
+      const o=perto(p,0.25).filter(o=>contoNovo(o.m)>=0).sort((a,b)=>a.d-b.d)[0];
+      const c=o&&candidatos(p).find(c=>c.tipo==='conto'&&c.m===o.m);
       if(c){ ditos.add(c.chave); guardarDitos(); usados.conto=(usados.conto||0)+1; ultTipo='conto';
         dizer('Já que paraste aqui, conto-te uma coisa. '+c.txt(),null,c.audio(),c.ecra()); return; } }
     // 19 nov 2026: parado ao pé de um monumento com esquema «Ler um monumento»: propõe-no uma vez, com o «Já viste…?»
