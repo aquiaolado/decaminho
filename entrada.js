@@ -28,23 +28,31 @@
   put('envoz', n(P.n.voz));
 
   // três portas (21 nov 2026): pergunta-se o momento, não quem és. Telemóvel abre em «Estou aqui», PC em «Vou a caminho»; lembra a última.
-  var portas = d.querySelectorAll('[data-porta]');
+  var portas = d.querySelectorAll('[data-porta]'), tabs = d.querySelectorAll('.eportas [data-porta]'), secs = d.querySelectorAll('#entrada [data-portas]');
   function porta(id, guardar) {
     portas.forEach(function (b) {
-      var on = b.dataset.porta === id; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1;
-      var pn = $('epn-' + b.dataset.porta); if (pn) pn.hidden = !on;
+      var on = b.dataset.porta === id; b.setAttribute('aria-selected', on ? 'true' : 'false');
+      if (b.closest('.eportas')) b.tabIndex = on ? 0 : -1;
+      var pn = $('epn-' + b.dataset.porta); if (pn && on) pn.hidden = false; else if (pn) pn.hidden = true;
     });
+    // o resto da página muda com a porta; a paragem de hoje e «Continuar» ficam sempre
+    secs.forEach(function (x) { x.classList.toggle('fora', x.dataset.portas.split(' ').indexOf(id) < 0); });
     if (guardar) try { localStorage.setItem('dc_porta', id); } catch (e) {}
   }
   if (portas.length) {
     var ini = null; try { ini = localStorage.getItem('dc_porta'); } catch (e) {}
     if (!/^(ir|aqui|casa)$/.test(ini || '')) ini = matchMedia('(min-width:761px)').matches ? 'ir' : 'aqui';
     porta(ini);
-    portas.forEach(function (b, i) {
-      b.addEventListener('click', function () { porta(b.dataset.porta, true); });
+    portas.forEach(function (b) {
+      b.addEventListener('click', function () {
+        porta(b.dataset.porta, true);
+        if (b.closest('.ebarra')) { var E = $('entrada'), t = d.querySelector('.eportas'); if (E && t) E.scrollTo({ top: Math.max(0, t.offsetTop - 80), behavior: 'smooth' }); }
+      });
+    });
+    tabs.forEach(function (b, i) {
       b.addEventListener('keydown', function (e) {
         var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return;
-        var nb = portas[(i + k + portas.length) % portas.length]; porta(nb.dataset.porta, true); nb.focus(); e.preventDefault();
+        var nb = tabs[(i + k + tabs.length) % tabs.length]; porta(nb.dataset.porta, true); nb.focus(); e.preventDefault();
       });
     });
     window.dcPorta = function (id) { porta(id, true); };
