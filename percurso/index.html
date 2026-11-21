@@ -210,7 +210,7 @@ function textoItem(o){ // o que se diz de cada coisa pelo caminho
   if(o.g==='x') return o.n+', '+(NOMET[o.t]||'')+'.'+(o.i?' '+o.i.replace(/\s·\s/g,', ')+'.':'');
   // 21 nov 2026: nos passeios a pé, a paragem conta a história (ou o «Para perceber»); «ao passar» só diz o essencial
   const h=o.h&&!o.ps&&(!o.p||o.h[2]!=='e')?' '+(o.h[2]==='l'?'Uma lenda':o.h[2]==='e'?'Para perceber':'Uma história')+': '+o.h[0]+'. '+o.h[1].replace(/\s*\n\s*/g,' '):'';
-  return (o.ps?'Ao passar, '+o.n:o.n)+'.'+(o.p?' '+o.p:h?'':o.sv?' '+o.sv[1]:(o.c&&!/sem prote/i.test(o.c)?' '+o.c+'.':''))+h+(o.lg&&!/uma lenda/i.test(h)?' Conta-se uma lenda: '+o.lg[0][0]+'. '+o.lg[0][1]:'');
+  return (o.ps?'Ao passar, '+o.n:o.n)+'.'+(o.f?' '+o.f:'')+(o.p?' '+o.p:h?'':o.sv?' '+o.sv[1]:(o.c&&!/sem prote/i.test(o.c)?' '+o.c+'.':''))+h+(o.lg&&!/uma lenda/i.test(h)?' Conta-se uma lenda: '+o.lg[0][0]+'. '+o.lg[0][1]:'');
 }
 function resumoFala(p){
   const m=(p.a||[]).filter(o=>o.g==='m'&&!o.ps).slice(0,4).map(o=>o.n);
@@ -261,6 +261,7 @@ function gmapsPe(p){ const c=o=>o.la.toFixed(5)+','+o.lo.toFixed(5), st=(p.a||[]
 // textos da paragem (21 nov 2026): porquê parar, história / lenda / «Para perceber» e «para que servia», os da ficha do mapa
 function textosHTML(o){ const pars=t=>t.split(/\n\s*\n/).map(x=>`<p>${esc(x)}</p>`).join('');
   let h=o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:'';
+  if(o.f) h+=`<p><small>${esc(o.f)}</small></p>`;
   const nh=o.h&&(o.h[2]==='l'?'Uma lenda':o.h[2]==='e'?'Para perceber':'Uma história');
   if(o.h&&o.p) h+=`<details class="tx2"><summary>${nh} · ${esc(o.h[0])}</summary>${pars(o.h[1])}</details>`;
   else if(o.h){ const ps=o.h[1].split(/\n\s*\n/); h+=`<p><small>${nh} · <b>${esc(o.h[0])}</b></small></p><p>${esc(ps[0])}</p>`+(ps.length>1?`<details class="tx2"><summary>Continuar</summary>${pars(ps.slice(1).join('\n\n'))}</details>`:''); }
