@@ -647,7 +647,8 @@ def main():
                          f'<figcaption class="note">De noite. <a href="https://commons.wikimedia.org/wiki/File:{e(m["noite"].replace(" ", "_"))}" target="_blank" rel="noopener">Autor e licença no Wikimedia Commons</a></figcaption></figure>')
         if m['hor'] and m['hor'] != 'off': corpo.append(f'<p><b>Horário</b> (OpenStreetMap ou fonte oficial; confirma antes de ir): {e(m["hor"])}</p>')
         for l in lendas[:2]:
-            corpo.append(f'<div class="card"><p><b>Conta-se que…</b> {e(l["t"])}</p><p>{e(l["r"])}</p><p class="note">Fonte: {e(l["f"])}</p></div>')
+            txt = ''.join(f'<p>{e(p)}</p>' for p in (l.get('x') or l['r']).split('\n\n'))  # texto completo (21 nov 2026)
+            corpo.append(f'<div class="card"><p><b>Conta-se que…</b> {e(l["t"])}</p>{txt}<p class="note">Fonte: {e(l["f"])}</p></div>')
         corpo.append(f'<p><a class="btn" href="../../#ver={m["lat"]},{m["lon"]}"><b>Ver no mapa e o que há perto</b></a></p>')
         lig = []
         if m['code']: lig.append(f'<a href="https://imovel.patrimoniocultural.gov.pt/imovel/{e(m["code"])}" target="_blank" rel="noopener">Ficha oficial</a>')

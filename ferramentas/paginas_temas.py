@@ -120,7 +120,8 @@ def lendas():
     def item(i):
         x = L['l'][i]
         f = f'<a href="{e(x["u"])}" rel="noopener">{e(x["f"])}</a>' if x.get('u') else e(x.get('f'))
-        return f'<div class="it" data-f><h4>{e(x["t"])}</h4><p>{e(x["r"])}</p><div class="m">Fonte: {f}</div></div>'
+        txt = ''.join(f'<p>{e(p)}</p>' for p in x['x'].split('\n\n')) if x.get('x') else f'<p>{e(x["r"])}</p>'  # texto completo (21 nov 2026)
+        return f'<div class="it" data-f><h4>{e(x["t"])}</h4>{txt}<div class="m">Fonte: {f}</div></div>'
     for _, nome, t, ids in grupos:
         lig = f' <a class="note" href="{P}terras/{t[1]}/">o que ver em {e(nome)}</a>' if t else ''
         corpo.append(f'<section class="g" id="{slug(nome)}"><h3>{e(nome)}{lig}</h3>' + ''.join(item(i) for i in ids) + '</section>')
