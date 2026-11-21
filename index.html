@@ -638,17 +638,17 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
     <section class="es egr" data-portas="ir" aria-label="Para quem vai a caminho">
       <h2 class="egt">Idas prontas <a href="caminhos/">Todas →</a></h2>
       <div class="egrid">
-        <a class="etl" href="caminhos/lisboa-porto/"><i aria-hidden="true">🛣️</i><b>Lisboa → Porto</b><small>O que vale o desvio pela A1</small></a>
-        <a class="etl" href="caminhos/coimbra-lisboa/"><i aria-hidden="true">🛣️</i><b>Lisboa → Coimbra</b><small>Paragens pelo caminho</small></a>
-        <a class="etl" href="caminhos/evora-lisboa/"><i aria-hidden="true">🛣️</i><b>Lisboa → Évora</b><small>Pelo Alentejo</small></a>
-        <a class="etl" href="caminhos/braga-porto/"><i aria-hidden="true">🛣️</i><b>Porto → Braga</b><small>Pelo Minho</small></a>
+        <a class="etl" href="caminhos/lisboa-porto/"><span class="em" data-mid="c:Porto" aria-hidden="true"><i>🛣️</i></span><b>Lisboa → Porto</b><small>O que vale o desvio pela A1</small></a>
+        <a class="etl" href="caminhos/coimbra-lisboa/"><span class="em" data-mid="c:Coimbra" aria-hidden="true"><i>🛣️</i></span><b>Lisboa → Coimbra</b><small>Paragens pelo caminho</small></a>
+        <a class="etl" href="caminhos/evora-lisboa/"><span class="em" data-mid="c:Évora" aria-hidden="true"><i>🛣️</i></span><b>Lisboa → Évora</b><small>Pelo Alentejo</small></a>
+        <a class="etl" href="caminhos/braga-porto/"><span class="em" data-mid="c:Braga" aria-hidden="true"><i>🛣️</i></span><b>Porto → Braga</b><small>Pelo Minho</small></a>
       </div>
       <h2 class="egt">Na estrada</h2>
       <div class="egrid">
-        <button type="button" class="etl" data-modo="gps"><i aria-hidden="true">🔊</i><b>Avisa-me do que vem</b><small>Com GPS, em voz alta</small></button>
-        <button type="button" class="etl" data-radio><i aria-hidden="true">📻</i><b>Rádio do caminho</b><small>Histórias umas atrás das outras</small></button>
-        <a class="etl" href="estradas/"><i aria-hidden="true">🚗</i><b>Saída a saída</b><small>A1, A2, A25 e as outras</small></a>
-        <a class="etl" href="caminhos-laicos/"><i aria-hidden="true">🥾</i><b>Caminhos a pé</b><small>Oito caminhos com passaporte</small></a>
+        <button type="button" class="etl" data-modo="gps"><span class="em" data-mid="gps" aria-hidden="true"><i>🔊</i></span><b>Avisa-me do que vem</b><small>Com GPS, em voz alta</small></button>
+        <button type="button" class="etl" data-radio><span class="em" data-mid="radio" aria-hidden="true"><i>📻</i></span><b>Rádio do caminho</b><small>Histórias umas atrás das outras</small></button>
+        <a class="etl" href="estradas/"><span class="em" data-mid="t:estradas/" aria-hidden="true"><i>🚗</i></span><b>Saída a saída</b><small>A1, A2, A25 e as outras</small></a>
+        <a class="etl" href="caminhos-laicos/"><span class="em" data-mid="t:caminhos-laicos/" aria-hidden="true"><i>🥾</i></span><b>Caminhos a pé</b><small>Oito caminhos com passaporte</small></a>
       </div>
     </section>
 
@@ -660,10 +660,10 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <div class="egrid" id="ecidades"></div>
       <h2 class="egt">Mais por aqui</h2>
       <div class="egrid">
-        <button type="button" class="etl" data-sabado><i aria-hidden="true">☀️</i><b>O meu sábado</b><small>O dia todo, pronto</small></button>
-        <a class="etl" href="missoes/"><i aria-hidden="true">🧩</i><b>Missões de vila</b><small>Um enigma em cada paragem</small></a>
-        <a class="etl" href="da-terra/"><i aria-hidden="true">🍯</i><b>Da terra</b><small>Doces, queijos e onde provar</small></a>
-        <a class="etl" href="percurso/"><i aria-hidden="true">🌳</i><b>Percursos pedestres</b><small>Trilhos com GPS e voz</small></a>
+        <button type="button" class="etl" data-sabado><span class="em" data-mid="sabado" aria-hidden="true"><i>☀️</i></span><b>O meu sábado</b><small>O dia todo, pronto</small></button>
+        <a class="etl" href="missoes/"><span class="em" data-mid="t:missoes/" aria-hidden="true"><i>🧩</i></span><b>Missões de vila</b><small>Um enigma em cada paragem</small></a>
+        <a class="etl" href="da-terra/"><span class="em" data-mid="daterra" aria-hidden="true"><i>🍯</i></span><b>Da terra</b><small>Doces, queijos e onde provar</small></a>
+        <a class="etl" href="percurso/"><span class="em" data-mid="t:percurso/" aria-hidden="true"><i>🌳</i></span><b>Percursos pedestres</b><small>Trilhos com GPS e voz</small></a>
       </div>
     </section>
 
@@ -701,7 +701,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=5"></script>
+<script src="entrada.js?v=6"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
