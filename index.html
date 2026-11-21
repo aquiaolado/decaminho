@@ -509,6 +509,30 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   #entrada .egr{padding-top:30px}
 }
 
+/* Topo mais baixo e cartões maiores (21 nov 2026, 4.ª volta) */
+@media (min-width:761px){
+  #entrada .ehero{align-items:start;gap:36px;padding:28px 0 0}
+  #entrada .eperg{font-size:clamp(40px,4.4vw,60px);margin:6px 0 6px}
+  #entrada .elema{font-size:19px;margin:0}
+  #entrada .eportas{margin:18px 0 12px}
+  #entrada .ehoje{min-height:0;height:340px}
+  #entrada .ehoje .t{padding:22px 26px}
+  #entrada .ehoje h2{font-size:clamp(26px,2.6vw,36px);margin:6px 0 8px}
+  #entrada .ehoje p{font-size:15px;margin:0 0 12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  #entrada .ehoje .ebtn{min-height:40px;padding:0 16px;font-size:14.5px}
+  #entrada .egr{padding-top:34px}
+  #entrada .egrid{gap:14px}
+  #entrada .etl,#entrada .egrid>.ecd{min-height:124px;padding:18px 18px 16px;gap:6px;border-radius:10px;box-shadow:var(--sh)}
+  #entrada .etl i{font-size:26px;margin-bottom:4px}
+  #entrada .etl b,#entrada .egrid>.ecd h3{font:600 18px/1.25 Fraunces,serif!important}
+  #entrada .etl small,#entrada .egrid>.ecd p{font-size:14px!important}
+  #entrada .egt{font-size:13px;margin:30px 0 12px}
+}
+@media (max-width:760px){
+  #entrada .etl b,#entrada .egrid>.ecd h3{font:600 15.5px/1.25 Fraunces,serif!important}
+  #entrada .etl i{font-size:21px}
+}
+
 /* Palavras do caminho, esquemas e «A minha visita» (16 nov 2026) */
 .pal{all:unset;cursor:pointer;color:inherit;text-decoration:underline dotted var(--acc2) 1.5px;text-underline-offset:3px}
 .pal.sab{text-decoration-style:solid;text-decoration-color:color-mix(in srgb,var(--acc2) 45%,transparent)}
