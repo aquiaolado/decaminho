@@ -89,6 +89,16 @@
   mid('ruas', img((tm('ruas/') || {}).img, 600)); mid('paragens', img((tm('paragens/') || {}).img, 600));
   mid('ensaio', '<svg viewBox="0 0 160 90"><path d="M18 70 C50 66 46 30 80 34 S118 18 142 20" fill="none" stroke="var(--acc)" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/><circle cx="18" cy="70" r="6" fill="var(--ink)"/><circle cx="80" cy="34" r="5" fill="var(--acc2)"/><circle cx="142" cy="20" r="6" fill="var(--ink)"/></svg>');
   mid('concelhos', '<svg viewBox="0 0 120 200"><path d="M60 6c12 3 26 6 34 15 4 20-4 35 0 54 3 18 15 30 8 49-5 15-20 20-29 38-17-3-31-4-41-16 3-19-7-30-4-47 3-20-3-35 4-55 7-18 15-31 28-38z" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><path d="M44 40l14-4 6 12-12 8zM52 96l14-2 4 14-14 4zM34 150l14 0 2 12-14 2z" fill="var(--acc)"/></svg>');
+  // portas «Vou a caminho» e «Estou aqui»: fotografias das cidades e dos temas, desenhos simples onde não há foto
+  d.querySelectorAll('[data-mid^="c:"],[data-mid^="t:"]').forEach(function (x) {
+    var k = x.dataset.mid, f = k.charAt(0) === 'c' ? (P.cidades.filter(function (c) { return c.n === k.slice(2); })[0] || {}).img : (tm(k.slice(2)) || {}).img;
+    if (f) x.innerHTML = img(f, 600);
+  });
+  var sv = function (b) { return '<svg viewBox="0 0 160 90" fill="none" stroke-linecap="round" stroke-linejoin="round">' + b + '</svg>'; };
+  mid('gps', sv('<path d="M60 86 L76 10 M100 86 L84 10" stroke="var(--ink)" stroke-width="2.5"/><path d="M80 80v-8M80 60v-8M80 40v-6M80 24v-4" stroke="var(--acc)" stroke-width="2.5"/><path d="M112 30a10 10 0 0 1 0 16M120 24a20 20 0 0 1 0 28" stroke="var(--acc2)" stroke-width="2.5"/><circle cx="80" cy="12" r="5" fill="var(--acc)" stroke="none"/>'));
+  mid('radio', sv('<rect x="44" y="34" width="72" height="44" rx="6" stroke="var(--ink)" stroke-width="2.5"/><circle cx="66" cy="56" r="11" stroke="var(--acc)" stroke-width="2.5"/><path d="M90 48h16M90 56h16M90 64h10M58 34l40-22" stroke="var(--ink)" stroke-width="2.5"/><path d="M118 16a14 14 0 0 1 8 12M124 8a24 24 0 0 1 12 20" stroke="var(--acc2)" stroke-width="2.5"/>'));
+  mid('sabado', sv('<circle cx="80" cy="44" r="14" fill="var(--acc)" stroke="none"/><path d="M80 18v-8M80 78v-6M54 44h-8M114 44h-8M62 26l-6-6M98 26l6-6" stroke="var(--acc)" stroke-width="2.5"/><path d="M10 84c30-18 50-18 70-6s46 10 70-4" stroke="var(--acc2)" stroke-width="3"/>'));
+  mid('daterra', sv('<path d="M58 30h44v6c8 6 10 14 10 22 0 14-10 24-32 24S48 72 48 58c0-8 2-16 10-22z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.5"/><path d="M54 22h52v8H54z" fill="var(--acc)" stroke="var(--ink)" stroke-width="2.5"/><path d="M62 54h36M66 64h28" stroke="var(--acc2)" stroke-width="2.5"/>'));
   function desenhos() {
     if (typeof PALAVRAS === 'undefined') return;
     var W = PALAVRAS, ic = function (k) { return W.i && W.i[k] ? '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + W.i[k] + '</svg>' : ''; };
