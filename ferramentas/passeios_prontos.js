@@ -38,7 +38,7 @@ function servidor() {
   await pg.waitForFunction(() => typeof nucleos === 'function' && typeof M !== 'undefined' && M.length > 1000, null, { timeout: 60000 });
   await pg.waitForFunction(() => typeof PORQUE !== 'undefined' && typeof LENDAS !== 'undefined', null, { timeout: 60000 }).catch(() => {});
   // 21 nov 2026: as fichas das paragens levam também a história (ou o «Para perceber») e o «para que servia»
-  await pg.waitForFunction(() => ['CONTOS', 'PEDAG', 'ARTIGOS', 'GENERICAS', 'EXTRAS'].every(n => { try { return eval('typeof ' + n) !== 'undefined'; } catch (e) { return false; } }), null, { timeout: 120000 });
+  await pg.waitForFunction(() => ['CONTOS', 'PEDAG', 'ARTIGOS', 'GENERICAS', 'EXTRAS', 'FACTOS'].every(n => { try { return eval('typeof ' + n) !== 'undefined'; } catch (e) { return false; } }), null, { timeout: 120000 });
   const out = await pg.evaluate(() => {
     const slug = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
     // sem horários do dia, sem gostos nem vistos deste aparelho, sem acaso
@@ -54,8 +54,9 @@ function servidor() {
       const c = contoDe(m); if (c) r.h = [c[0], c[1], c[4] ? 'e' : c[2] ? 'l' : 'h'];
       const g = (genDe(m) || {}).tipo; if (g && g[0]) r.sv = [g[0].n[2], g[0].n[3]];
       if (m.qid && (ARTIGOS[m.qid + '|' + m.nome] || ARTIGOS[m.qid])) r.art = 1;
+      if (factoDe(m)) r.f = factoDe(m);
       return r; };
-    const curto = r => r.p ? frases(r.p, 2) : r.h ? frases(r.h[1].split(/\n\s*\n/)[0], 2) : r.sv ? frases(r.sv[1], 1) : '';
+    const curto = r => r.p ? frases(r.p, 2) : r.h && r.h[2] !== 'e' ? frases(r.h[1].split(/\n\s*\n/)[0], 2) : r.f ? r.f : r.h ? frases(r.h[1].split(/\n\s*\n/)[0], 2) : r.sv ? frases(r.sv[1], 1) : '';
     // «Ao passar»: o que fica perto do caminho entre paragens sem ser paragem (até 250 m das linhas entre elas; a página
     // volta a medir no traçado pelas ruas e só mostra até 150 m). Património com interesse e, da camada 2, jardins, museus e miradouros.
     const segD = (la, lo, A, B) => { const kx = 111.32 * Math.cos(la * Math.PI / 180), ky = 110.57;
