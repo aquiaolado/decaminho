@@ -533,6 +533,16 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   #entrada .etl i{font-size:21px}
 }
 
+/* Cartões com imagem (21 nov 2026): fotografia, esquema ou desenho em cada cartão */
+#entrada .etl .em{display:flex;align-items:center;justify-content:center;margin:-12px -13px 8px;height:96px;background:var(--soft);overflow:hidden;color:var(--ink);position:relative}
+#entrada .etl .em img{width:100%;height:100%;object-fit:cover;display:block}
+#entrada .etl .em img.zoom{transform:scale(2.2);transform-origin:35% 40%;filter:saturate(1.1)}
+#entrada .etl .em svg{height:84%;width:auto;max-width:90%}
+#entrada .etl .em i{font-style:normal;font-size:30px}
+#entrada .etl .em .ini{font:600 52px/1 Fraunces,serif;color:var(--acc)}
+#entrada .etl .em .q{position:absolute;right:8px;bottom:6px;background:var(--acc);color:#fff;font:700 12px Inter,sans-serif;border-radius:99px;padding:2px 8px}
+#entrada .etl .k{font:600 10.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
+@media (min-width:761px){#entrada .etl .em{margin:-18px -18px 10px;height:132px}}
 /* Palavras do caminho, esquemas e «A minha visita» (16 nov 2026) */
 .pal{all:unset;cursor:pointer;color:inherit;text-decoration:underline dotted var(--acc2) 1.5px;text-underline-offset:3px}
 .pal.sab{text-decoration-style:solid;text-decoration-color:color-mix(in srgb,var(--acc2) 45%,transparent)}
@@ -662,14 +672,14 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <div class="egrid" id="edia"></div>
       <h2 class="egt">Aprender a ver</h2>
       <div class="egrid">
-        <a class="etl" href="ler/"><i aria-hidden="true">⛪</i><b>Ler um monumento</b><small>92 esquemas para tocar e ouvir</small></a>
-        <a class="etl" href="series/"><i aria-hidden="true">🏰</i><b>Séries pelo país</b><small>Castelos da raia, pelourinhos…</small></a>
-        <a class="etl" href="estilos/"><i aria-hidden="true">🎨</i><b>Que estilo é isto?</b><small>Românico, gótico, manuelino…</small></a>
-        <button type="button" class="etl" data-jogar><i aria-hidden="true">🧭</i><b>Viagem de ensaio</b><small>Faz a ida sem sair de casa</small></button>
-        <a class="etl" href="lendas/"><i aria-hidden="true">🐉</i><b>Lendas de cada terra</b><small>247, com a fonte</small></a>
-        <a class="etl" href="descobrir/"><i aria-hidden="true">🗺️</i><b>Os teus concelhos</b><small>Quantos dos 308 já conheces?</small></a>
-        <a class="etl" href="ruas/"><i aria-hidden="true">🏘️</i><b>Ruas com história</b><small>Quem viveu e o que aconteceu</small></a>
-        <a class="etl" href="paragens/"><i aria-hidden="true">📜</i><b>Portugal em 100 paragens</b><small>A história por ordem do tempo</small></a>
+        <a class="etl" href="ler/"><span class="em" data-mid="ler" aria-hidden="true"><i>⛪</i></span><b>Ler um monumento</b><small>92 esquemas para tocar e ouvir</small></a>
+        <a class="etl" href="series/"><span class="em" data-mid="series" aria-hidden="true"><i>🏰</i></span><b>Séries pelo país</b><small>Castelos da raia, pelourinhos…</small></a>
+        <a class="etl" href="estilos/"><span class="em" data-mid="estilo" aria-hidden="true"><i>🎨</i></span><b>Que estilo é isto?</b><small>Românico, gótico, manuelino…</small></a>
+        <button type="button" class="etl" data-jogar><span class="em" data-mid="ensaio" aria-hidden="true"><i>🧭</i></span><b>Viagem de ensaio</b><small>Faz a ida sem sair de casa</small></button>
+        <a class="etl" href="lendas/"><span class="em" data-mid="lendas" aria-hidden="true"><i>🐉</i></span><b>Lendas de cada terra</b><small>247, com a fonte</small></a>
+        <a class="etl" href="descobrir/"><span class="em" data-mid="concelhos" aria-hidden="true"><i>🗺️</i></span><b>Os teus concelhos</b><small>Quantos dos 308 já conheces?</small></a>
+        <a class="etl" href="ruas/"><span class="em" data-mid="ruas" aria-hidden="true"><i>🏘️</i></span><b>Ruas com história</b><small>Quem viveu e o que aconteceu</small></a>
+        <a class="etl" href="paragens/"><span class="em" data-mid="paragens" aria-hidden="true"><i>📜</i></span><b>Portugal em 100 paragens</b><small>A história por ordem do tempo</small></a>
       </div>
     </section>
 
@@ -691,7 +701,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=4"></script>
+<script src="entrada.js?v=5"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
@@ -1841,7 +1851,7 @@ function showHero(x){ HERO_X=x; $('hero').innerHTML=card(x); wpDesc(x.m); ligarD
 function enchEler(){ const el=$('eler'); if(!el||typeof LER==='undefined'||typeof PALAVRAS==='undefined'||el.dataset.ok) return; el.dataset.ok=1; const e=LER.doDia(), n=PALAVRAS.e.length;
   el.innerHTML=`<div><p class="kick">Novo · Ler um monumento · esquema do dia</p><h3>${esc(e[1])}</h3><p>${esc(e[3])}</p><p class="lead">Toca nos números para saber o que é cada parte e ouvir a explicação, ou joga ao «Onde está?». Há ${n} esquemas, de igrejas e castelos a pontes romanas, faróis e estações, e jogos com os estilos e as pedras.</p><a class="pri ebig" href="ler/">Ver os ${n} esquemas e os jogos</a></div><div>${LER.widget(e,{frase:false,lista:false})}</div>`; el.hidden=false; }
 function carregarDepois(){ for(const [k,src] of Object.entries(DEPOIS)){ const sc=document.createElement('script'); sc.src=src;
-  sc.onload=()=>{ if(k==='ler'||k==='palavras') enchEler(); if(k==='mais'&&window.MAIS) MAIS.encherEpoca(); if(k==='carregar'&&ida&&ida.R) renderIda(); if((k==='sair'||k==='saidas')&&window.SAIR&&typeof SAIDAS!=='undefined'){ SAIR.desenhar(); if(ida&&ida.R) renderIda(); } if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
+  sc.onload=()=>{ if(k==='ler'||k==='palavras'){ enchEler(); document.dispatchEvent(new Event('dc:palavras')); } if(k==='mais'&&window.MAIS) MAIS.encherEpoca(); if(k==='carregar'&&ida&&ida.R) renderIda(); if((k==='sair'||k==='saidas')&&window.SAIR&&typeof SAIDAS!=='undefined'){ SAIR.desenhar(); if(ida&&ida.R) renderIda(); } if(k==='series'&&ida&&ida.R){ renderIda(); } if(k==='epocas'){ prepEpocas(); if(map) drawEpocas(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='historias'){ prepHist(); if(map) drawHist(); } else if(k==='ruas'){ prepRuas(); if(map) drawRuas(); } else if(k==='extras'){ prepX(); if(map) drawX(); } else if(k==='chao'){ if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(k==='produtos'){ prepProd(); if(map) drawX(); if(ida&&ida.R) renderIda(); if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); } else if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); };
   document.body.appendChild(sc); } }
 document.addEventListener('ler:icones',()=>{ if(HERO_X&&!$('hero').hidden&&$('hero').innerHTML) showHero(HERO_X); });
 if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEventListener('load',()=>setTimeout(carregarDepois,50));

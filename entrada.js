@@ -74,15 +74,37 @@
 
   // hoje no De Caminho: quatro coisas por dia
   var q = H[(dia + 5) % H.length], l = P.lendas[dia % P.lendas.length], pa = P.palavras[dia % P.palavras.length], sa = P.santos[dia % P.santos.length];
+  // jogos de hoje: cartões com imagem; os desenhos (palavras.js, ler.js) chegam depois e substituem a letra
+  var img = function (f, w, cl) { return f ? '<img loading="lazy" decoding="async" src="' + th(f, w) + '" alt=""' + (cl ? ' class="' + cl + '"' : '') + ' onerror="this.remove()">' : ''; };
+  var ini = function (t) { return '<span class="ini">' + esc(String(t).replace(/^(São|Santo|Santa|Senhora d[aoe]s?|Nossa Senhora d[aoe]s?)\s+/i, '').charAt(0)) + '</span>'; };
+  var tile = function (href, mid, media, k, t, sub) { return '<a class="etl" href="' + href + '"><span class="em" data-mid="' + mid + '" aria-hidden="true">' + media + '</span><span class="k">' + esc(k) + '</span><b>' + esc(t) + '</b><small>' + esc(sub) + '</small></a>'; };
   put('edia',
-    '<a class="ecd fq" href="dia/">' + foto(q.img, 700, '') + '<div class="t"><div class="k">Onde é isto?</div><h3>Adivinha o concelho</h3><p>Uma fotografia, poucas tentativas. Quanto mais perto, mais pontos.</p></div></a>' +
-    '<a class="ecd" href="palavras/"><div class="k">Palavra do dia</div><h3>' + esc(pa.t) + '</h3><p>' + esc(pa.r) + '</p><em>Mais ' + n(P.n.palavras - 1) + ' palavras →</em></a>' +
-    '<a class="ecd" href="palavras/#jogo"><div class="k">Quem é este santo?</div><h3>' + esc(sa.v) + '</h3><p>Pista: ' + esc(sa.pr) + '. Festa a ' + esc(sa.d) + '.</p><em>Ver a resposta →</em></a>' +
-    '<a class="ecd" href="lendas/"><div class="k">Lenda do dia</div><h3>' + esc(l.t) + '</h3><p>' + esc(l.r.slice(0, 150)) + '…</p><em>Ler a lenda →</em></a>');
+    tile('dia/', 'onde', img(q.img, 600, 'zoom') + '<span class="q">?</span>', 'Onde é isto?', 'Adivinha o concelho', 'Uma fotografia, poucas tentativas') +
+    tile('palavras/', 'palavra', ini(pa.t), 'Palavra do dia', pa.t, pa.r.length > 70 ? pa.r.slice(0, 68) + '…' : pa.r) +
+    tile('palavras/#jogo', 'santo', ini(sa.n), 'Quem é este santo?', sa.v.length > 60 ? sa.v.slice(0, 58) + '…' : sa.v, 'Pista: ' + sa.pr) +
+    tile('lendas/', 'lenda', '<i>🐉</i>', 'Lenda do dia', l.t, (l.r.slice(0, 60)) + '…'));
+  var se = P.series[dia % P.series.length], tm = function (u) { return (P.temas || []).filter(function (t) { return t.u === u; })[0]; };
+  var mid = function (k, h) { d.querySelectorAll('[data-mid="' + k + '"]').forEach(function (x) { if (h) x.innerHTML = h; }); };
+  mid('series', img(se.img, 600)); var sb = d.querySelector('[data-mid="series"]'); if (sb && sb.parentNode.querySelector('small')) sb.parentNode.querySelector('small').textContent = se.t + (se.n ? ', ' + n(se.n) + ' no país' : '');
+  mid('ruas', img((tm('ruas/') || {}).img, 600)); mid('paragens', img((tm('paragens/') || {}).img, 600));
+  mid('ensaio', '<svg viewBox="0 0 160 90"><path d="M18 70 C50 66 46 30 80 34 S118 18 142 20" fill="none" stroke="var(--acc)" stroke-width="3" stroke-dasharray="6 5" stroke-linecap="round"/><circle cx="18" cy="70" r="6" fill="var(--ink)"/><circle cx="80" cy="34" r="5" fill="var(--acc2)"/><circle cx="142" cy="20" r="6" fill="var(--ink)"/></svg>');
+  mid('concelhos', '<svg viewBox="0 0 120 200"><path d="M60 6c12 3 26 6 34 15 4 20-4 35 0 54 3 18 15 30 8 49-5 15-20 20-29 38-17-3-31-4-41-16 3-19-7-30-4-47 3-20-3-35 4-55 7-18 15-31 28-38z" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><path d="M44 40l14-4 6 12-12 8zM52 96l14-2 4 14-14 4zM34 150l14 0 2 12-14 2z" fill="var(--acc)"/></svg>');
+  function desenhos() {
+    if (typeof PALAVRAS === 'undefined') return;
+    var W = PALAVRAS, ic = function (k) { return W.i && W.i[k] ? '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + W.i[k] + '</svg>' : ''; };
+    var esq = function (id) { var e = (W.e || []).filter(function (x) { return x[0] === id; })[0]; return e && e[7] ? '<svg viewBox="' + e[6] + '">' + e[7] + '</svg>' : ''; };
+    var w = (W.p || []).filter(function (x) { return x[1] === pa.t; })[0]; if (w && w[5] && w[5].length) mid('palavra', esq(w[5][0]));
+    var s = (W.s || []).filter(function (x) { return x[1] === sa.n; })[0];
+    if (s) mid('santo', s[10] && s[10].length ? img(s[10][0][0], 500) : ic((s[3] || [])[0]));
+    mid('lenda', ic('dragao')); mid('lendas', ic('dragao'));
+    mid('estilo', esq('manuelina'));
+    if (typeof LER !== 'undefined' && LER.doDia) { try { var e = LER.doDia(); if (e) { mid('ler', esq(e[0])); var lb = d.querySelector('[data-mid="ler"]'); if (lb) lb.parentNode.querySelector('small').textContent = 'Hoje: ' + e[1].replace(/^Ler (um|uma|o|a) /, ''); } } catch (er) {} }
+  }
+  desenhos(); d.addEventListener('dc:palavras', desenhos);
 
   put('eseries', P.series.map(function (s) { return '<a class="ecf" href="series/' + (s.id ? s.id + '/' : '') + '">' + foto(s.img, 600, s.t) + '<b>' + esc(s.t) + '</b><small>' + (s.n ? n(s.n) + ' no país' : 'Série') + '</small></a>'; }).join(''));
   put('eesq', P.esquemas.map(function (e) { return '<a href="ler/#' + esc(e.id) + '">' + esc(e.t) + '</a>'; }).join('') + '<a href="ler/">e mais ' + (P.n.esquemas - P.esquemas.length) + '…</a>');
-  put('ecidades', '<button type="button" class="etl" data-modo="pe"><i aria-hidden="true">🚶</i><b>Passeio aqui</b><small>1 a 3 horas, onde estás</small></button>' + P.cidades.slice(0, 3).map(function (c) { return '<button type="button" class="etl" data-epe="' + esc(c.n) + '"><i aria-hidden="true">🏛️</i><b>' + esc(c.n) + '</b><small>Passeio a pé de 2 horas</small></button>'; }).join(''));
+  put('ecidades', '<button type="button" class="etl" data-modo="pe"><span class="em" aria-hidden="true"><i>🚶</i></span><b>Passeio aqui</b><small>1 a 3 horas, onde estás</small></button>' + P.cidades.slice(0, 3).map(function (c) { return '<button type="button" class="etl" data-epe="' + esc(c.n) + '"><span class="em" aria-hidden="true">' + img(c.img, 600) + '</span><b>' + esc(c.n) + '</b><small>Passeio a pé de 2 horas</small></button>'; }).join(''));
   put('elendas', P.lendas.slice(0, 5).map(function (x) { return '<a class="eld" href="lendas/"><h3>' + esc(x.t) + '</h3><p>' + esc(x.r) + (x.r.length >= 260 ? '…' : '') + '</p><small>' + esc(x.f) + '</small></a>'; }).join(''));
   put('eterra', P.produtos.map(function (x) { return '<a class="ept" href="da-terra/"><span class="selo">' + esc(x.s) + '</span><b>' + esc(x.n) + '</b><small>' + esc(x.c) + '</small></a>'; }).join(''));
   put('etemas', (P.temas || []).map(function (t) { return '<a class="ecf" href="' + esc(t.u) + '">' + foto(t.img, 600, t.t) + '<b>' + esc(t.t) + '</b><small>' + esc(t.d) + '</small></a>'; }).join(''));
