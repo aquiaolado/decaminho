@@ -2057,7 +2057,9 @@ function visitMin(m){const s=' '+norm(m.nome+' '+m.tipo)+' ';
 // índice remissivo da coleção «Portugal Património» (16 nov 2026): citado no livro = +0,8, e +0,4 por página (até 4);
 // os tipos em que a base ainda está fraca face ao livro contam um pouco mais (PESO_TIPO, junto ao M, lá em cima)
 function scoreOf(m){ if(m._sc!=null) return m._sc; const c=norm(m.classif);
-  let s=/mundial/.test(c)?12:/monumento nacional/.test(c)?10:/vias/.test(c)?2.5:/interesse publico/.test(c)?6:/municipal/.test(c)?4:3;
+  // 21 nov 2026 (Paulo, Palácio Galveias fora do passeio): «em vias de classificação» já tem proteção legal (Lei 107/2001);
+  // valia 2,5, menos do que «sem proteção». Agora 4,5, e o «homologado como interesse público/municipal» conta como tal.
+  let s=/mundial/.test(c)?12:/monumento nacional/.test(c)?10:/vias/.test(c)&&!/interesse publico|interesse municipal/.test(c)?4.5:/interesse publico/.test(c)?6:/municipal/.test(c)?4:3;
   if(m.img)s+=2; if(m.wp)s+=2.5; if(/^(casa|edificio|predio|imovel|moradia|edificios)/.test(norm(m.nome)))s-=1.5;
   if(m.idx) s+=.8+.4*Math.min(m.idx,4);
   s*=PESO_TIPO[typeOf(m)]||1;
@@ -2163,7 +2165,10 @@ function buildRoute(S,budget,E,top,skip){
     const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1)*gosto(typeOf(m)); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
     const v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m);
     C.push({m,s,v,lat:m.lat,lon:m.lon,d,t:typeOf(m)}); }
-  C.sort((a,b)=>b.s/(1+b.d)-a.s/(1+a.d)); C=C.slice(0,250);
+  C.sort((a,b)=>b.s/(1+b.d)-a.s/(1+a.d));
+  // 21 nov 2026: o mesmo sítio duas vezes na base (ex.: Cruzeiro de Arroios) não entra duas vezes no passeio
+  { const vis=[]; C=C.filter(c=>{ const n=norm(nomeVis(c.m)); if(vis.some(v=>v.n===n&&dist(v.lat,v.lon,c.lat,c.lon)<1.5)) return false; vis.push({n,lat:c.lat,lon:c.lon}); return true; }); }
+  C=C.slice(0,250);
   let route=[]; const used=new Set();
   const cost=r=>{let t=0,p=S;for(const x of r){t+=walkMin(p,x)+x.v;p=x;}if(E)t+=walkMin(p,E);return t;};
   const maxStops=mode==='fundo'?7:60;

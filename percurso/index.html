@@ -47,6 +47,8 @@ main{max-width:980px}
 .esqw:empty{display:none}.esqw{margin:8px 0;line-height:1.4}
 .ao .mini{font:inherit;font-size:13px;border:0;background:none;color:var(--acc);cursor:pointer;padding:2px 0;margin-right:12px}
 .ao li.ja{opacity:.6}
+.ao details.tx2{margin:6px 0}.ao details.tx2 summary{cursor:pointer;color:var(--acc);font-size:14px}.ao details.tx2 p{margin:6px 0}
+.ao b.ps{font-weight:600;color:var(--acc)}
 .ao li.agora{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
 .vivo{position:sticky;bottom:calc(10px + env(safe-area-inset-bottom));z-index:900;background:var(--card);border:2px solid var(--acc);border-radius:16px;padding:12px 14px;margin:12px 0;box-shadow:var(--sh)}
 .vivo .l1{font:600 18px/1.3 Fraunces,serif}
@@ -206,11 +208,13 @@ function icone(o){ return o.g==='m'?'🏛️':o.g==='x'?(ICO[o.t]||'📍'):'📖
 function textoItem(o){ // o que se diz de cada coisa pelo caminho
   if(o.g==='h') return o.n+'. '+o.r;
   if(o.g==='x') return o.n+', '+(NOMET[o.t]||'')+'.'+(o.i?' '+o.i.replace(/\s·\s/g,', ')+'.':'');
-  return o.n+'.'+(o.p?' '+o.p:(o.c&&!/sem prote/i.test(o.c)?' '+o.c+'.':''))+(o.lg?' Conta-se uma lenda: '+o.lg[0][0]+'. '+o.lg[0][1]:'');
+  // 21 nov 2026: nos passeios a pé, a paragem conta a história (ou o «Para perceber»); «ao passar» só diz o essencial
+  const h=o.h&&!o.ps&&(!o.p||o.h[2]!=='e')?' '+(o.h[2]==='l'?'Uma lenda':o.h[2]==='e'?'Para perceber':'Uma história')+': '+o.h[0]+'. '+o.h[1].replace(/\s*\n\s*/g,' '):'';
+  return (o.ps?'Ao passar, '+o.n:o.n)+'.'+(o.p?' '+o.p:h?'':o.sv?' '+o.sv[1]:(o.c&&!/sem prote/i.test(o.c)?' '+o.c+'.':''))+h+(o.lg&&!/uma lenda/i.test(h)?' Conta-se uma lenda: '+o.lg[0][0]+'. '+o.lg[0][1]:'');
 }
 function resumoFala(p){
-  const m=(p.a||[]).filter(o=>o.g==='m').slice(0,4).map(o=>o.n);
-  if(p.pe) return p.n+'. Passeio a pé de '+p.km.toLocaleString('pt-PT')+' quilómetros, com '+(p.a||[]).length+' paragens; com as visitas, cerca de '+durFala(p.dur)+'. Acaba onde começa.'+(m.length?' Vais ver: '+m.join(', ')+'.':'');
+  const m=(p.a||[]).filter(o=>o.g==='m'&&!o.ps).slice(0,4).map(o=>o.n);
+  if(p.pe) return p.n+'. Passeio a pé de '+p.km.toLocaleString('pt-PT')+' quilómetros, com '+(p.a||[]).filter(o=>!o.ps).length+' paragens; com as visitas, cerca de '+durFala(p.dur)+'. Acaba onde começa.'+(m.length?' Vais ver: '+m.join(', ')+'.':'');
   return p.n+'. Percurso '+(p.c?'circular, volta ao início':'só de ida')+', com '+p.km.toLocaleString('pt-PT')+' quilómetros. Leva cerca de '+durFala(p.dur)+' a passo calmo; exigência '+p.dif+'.'+(p.onde?' Começa em '+p.onde+'.':'')+(m.length?' Pelo caminho: '+m.join(', ')+'.':'');
 }
 function abrir(id){
@@ -243,12 +247,30 @@ async function abrirPasseio(id){
   P={id:'pe-'+f.id, n:f.n+' a pé, '+(f.dur/60)+(f.dur===60?' hora':' horas'), km:Math.round(t.legs.reduce((x,y)=>x+y,0)*10)/10, c:true, dur:f.min, dif:'fácil', ini:f.ini,
      onde:f.freg&&!norm(f.freg).includes(norm(f.conc))?f.freg+', '+f.conc:f.conc, l:t.l, a, pe:true, reta:!!t.reta, fora:f.fora, uso:u,
      fonte:t.reta?'linhas retas entre as paragens (sem rede para o traçado pelas ruas)':'pelas ruas, FOSSGIS (routing.openstreetmap.de), dados © OpenStreetMap'};
-  preparar(P); ficha(P);
+  preparar(P);
+  // 21 nov 2026 (Paulo, Avenidas Novas: «não me diz o Palácio Galveias»): o que fica a menos de 150 m do traçado sem ser
+  // paragem entra como «ao passar» (na lista, no mapa e na voz), pela ordem do caminho. Vem do ficheiro (f.ap).
+  for(const x of f.ap||[]){ const r=noTracado(x.la,x.lo); if(r.d>.15) continue; a.push(Object.assign({g:x.t?'x':'m',ps:1,k:r.k,d:Math.round(r.d*1000)},x)); }
+  a.sort((x,y)=>x.k-y.k);
+  ficha(P);
 }
+// Google Maps a pé com as paragens (até 9 pelo meio, o limite das ligações do Google), do início ao início
+function gmapsPe(p){ const c=o=>o.la.toFixed(5)+','+o.lo.toFixed(5), st=(p.a||[]).filter(o=>!o.ps), ini=p.ini[0].toFixed(5)+','+p.ini[1].toFixed(5);
+  const w=st.length>9?st.filter((o,i)=>Math.round(i*8/(st.length-1))!==Math.round((i-1)*8/(st.length-1))).slice(0,9):st;
+  return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+ini+'&destination='+ini+(w.length?'&waypoints='+encodeURIComponent(w.map(c).join('|')):''); }
+// textos da paragem (21 nov 2026): porquê parar, história / lenda / «Para perceber» e «para que servia», os da ficha do mapa
+function textosHTML(o){ const pars=t=>t.split(/\n\s*\n/).map(x=>`<p>${esc(x)}</p>`).join('');
+  let h=o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:'';
+  const nh=o.h&&(o.h[2]==='l'?'Uma lenda':o.h[2]==='e'?'Para perceber':'Uma história');
+  if(o.h&&o.p) h+=`<details class="tx2"><summary>${nh} · ${esc(o.h[0])}</summary>${pars(o.h[1])}</details>`;
+  else if(o.h){ const ps=o.h[1].split(/\n\s*\n/); h+=`<p><small>${nh} · <b>${esc(o.h[0])}</b></small></p><p>${esc(ps[0])}</p>`+(ps.length>1?`<details class="tx2"><summary>Continuar</summary>${pars(ps.slice(1).join('\n\n'))}</details>`:''); }
+  if(o.sv) h+=`<details class="tx2"${o.p||o.h?'':' open'}><summary>Para que servia · ${esc(o.sv[0])}</summary><p>${esc(o.sv[1])}</p></details>`;
+  if(o.art) h+=`<p><small><a href="../#ver=${o.la},${o.lo}">Ler o artigo completo na ficha</a></small></p>`;
+  return h; }
 function ficha(p){
   document.title=p.n+' · Percursos · De Caminho';
   const guardado=ls.get('dc_perc_guardados',[]).some(x=>x.id===p.id);
-  const ao=p.a||[], nM=ao.filter(o=>o.g==='m').length;
+  const ao=p.a||[], nM=ao.filter(o=>o.g==='m'&&!o.ps).length;
   const extra=[p.desc?`<p>${esc(p.desc)}</p>`:'', p.de?`<p class="note">De ${esc(p.de[0])} a ${esc(p.de[1])}.</p>`:'',
     p.op?`<p class="note">Responsável: ${esc(p.op)}.</p>`:''].join('');
   $('vficha').innerHTML=`<p class="note"><a href="./${p.pe?'#cidade':''}">← ${p.pe?'Todos os passeios na cidade':'Todos os percursos'}</a></p>
@@ -258,16 +280,17 @@ function ficha(p){
   <div class="acoes">
     <button class="b pri" type="button" id="fazer">▶ Fazer este percurso</button>
     <button class="b pri" type="button" id="ensaio">🏠 Experimentar em casa</button>
-    ${p.pe?`<a class="b" href="./#cidade">Outros passeios</a>`:''}<a class="b" id="ir" href="https://www.google.com/maps/dir/?api=1&destination=${p.ini[0]},${p.ini[1]}" target="_blank" rel="noopener">Levar-me ao início</a>
+    ${p.pe?`<a class="b" href="./#cidade">Outros passeios</a>`:''}<a class="b" id="ir" href="https://www.google.com/maps/dir/?api=1&destination=${p.ini[0]},${p.ini[1]}" target="_blank" rel="noopener">Levar-me ao início</a>${p.pe?`<a class="b" id="gmaps" href="${gmapsPe(p)}" target="_blank" rel="noopener" title="Abre o passeio no Google Maps, a pé, com as paragens por ordem">Seguir no Google Maps</a>`:''}
     <button class="b" type="button" id="guardar">${guardado?'✓ Guardado sem rede':'Guardar para usar sem rede'}</button>
     ${temVoz?'<button class="b" type="button" id="ouvir">▶ Ouvir</button>':''}
     <button class="b" type="button" id="partilhar">Partilhar</button>
   </div>
+  ${p.pe?`<p class="note">Para seguir no Google Maps e ouvir o De Caminho ao mesmo tempo: carrega primeiro em «▶ Fazer este percurso» (liga a voz), depois em «Seguir no Google Maps». O Google mostra o caminho; o De Caminho conta as paragens e o que há ao passar. No telemóvel, deixa o ecrã ligado: com o ecrã apagado, alguns telemóveis param o GPS do navegador.</p>`:''}
   <div id="vivo"></div>
   <div id="mapa" role="application" aria-label="Mapa com o traçado do percurso"></div>
   ${extra}
-  <h3>${p.pe?'As paragens':'Pelo caminho'}</h3>
-  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do trilho':''}${o.v?' · cerca de '+o.v+' min de visita':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:''}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}<span class="esqb" data-esqi="${i}"></span></div><div class="esqw" id="esqw${i}"></div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
+  <h3>${p.pe?(ao.some(o=>o.ps)?'As paragens e o que vês ao passar':'As paragens'):'Pelo caminho'}</h3>
+  ${ao.length?'<ul class="ao" id="ao">'+ao.map((o,i)=>`<li id="a${i}"><div class="km">${o.k<.05?'início':'km '+o.k.toLocaleString('pt-PT',{maximumFractionDigits:1})}</div><div class="tx">${o.img?`<img loading="lazy" src="${esc(thumb(o.img))}" alt="">`:''}${icone(o)} <b>${esc(o.n)}</b><br><small>${o.ps?'<b class="ps">ao passar</b> · ':''}${esc(nomeTipo(o))}${o.d>40?' · a '+o.d+' m do '+(p.pe?'caminho':'trilho'):''}${o.v?' · cerca de '+o.v+' min de visita':''}</small>${o.g==='h'?`<p>${esc(o.r)}</p>`:textosHTML(o)}${o.lg?o.lg.map(l=>`<details><summary>Lenda: ${esc(l[0])}</summary><p>${esc(l[1])}</p></details>`).join(''):''}<div>${temVoz?`<button class="mini" type="button" data-ouvir="${i}">▶ Ouvir</button>`:''}<button class="mini" type="button" data-ver="${i}">Ver no mapa</button>${o.g==='m'?`<a class="mini" href="../#ver=${o.la},${o.lo}">Ficha no mapa do De Caminho</a>`:''}<span class="esqb" data-esqi="${i}"></span></div><div class="esqw" id="esqw${i}"></div></div></li>`).join('')+'</ul>':'<p class="note">Não temos património registado a menos de 200 m deste traçado. A paisagem é o que conta.</p>'}
   ${p.fora&&p.fora.length?`<details class="card"><summary>Também perto (quase toda a gente salta estas paragens)</summary><ul>${p.fora.map(x=>`<li><a href="../#ver=${x.la},${x.lo}">${esc(x.n)}</a></li>`).join('')}</ul></details>`:''}
   <h3>Antes de ir</h3>
   ${p.pe?`<p class="note">Passeio montado pelo De Caminho com o património oficial e o mesmo algoritmo dos passeios à medida (ritmo normal, tempo de visita de cada sítio). Confirma os horários antes de entrar. Quando o fazes até ao fim, conta como «feito» para ordenar os passeios: só sobe um total, nunca a tua posição.</p>`:''}
@@ -368,7 +391,7 @@ function comecarEnsaio(){
 }
 function tocarMapa(e){ if(!ENSAIO) return; const t=noTracado(e.latlng.lat,e.latlng.lng); if(t.d<.3) saltarPara(t.k); }
 function mostrarItem(o,i){ const c=$('vcard'); if(!c) return; const e=esqDeO(o);
-  c.innerHTML=(e&&i!=null?`<p><button class="b" type="button" data-esqv="${i}">📐 ${esc(e[1])}: o que procurar</button></p>`:'')+`<div class="vcard">${o.img?`<img src="${esc(thumb(o.img,320))}" alt="">`:''}<div>${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}</small>${o.p?'<br>'+esc(o.p):o.g==='h'?'<br>'+esc(o.r):o.i?'<br>'+esc(o.i):''}</div></div>`; }
+  c.innerHTML=(e&&i!=null?`<p><button class="b" type="button" data-esqv="${i}">📐 ${esc(e[1])}: o que procurar</button></p>`:'')+`<div class="vcard">${o.img?`<img src="${esc(thumb(o.img,320))}" alt="">`:''}<div>${icone(o)} <b>${esc(o.n)}</b><br><small>${esc(nomeTipo(o))}</small>${o.p?'<br>'+esc(o.p):o.g==='h'?'<br>'+esc(o.r):o.h?'<br>'+esc(o.h[1].split(/\n\s*\n/)[0]):o.sv?'<br>'+esc(o.sv[1]):o.i?'<br>'+esc(o.i):''}</div></div>`; }
 function parar(){
   if(ERELOGIO){ clearInterval(ERELOGIO); ERELOGIO=null; } if(ENSAIO&&map) map.off('click',tocarMapa);
   if(ENSAIO){ ENSAIO=false; const b=$('ensaio'); if(b) b.textContent='🏠 Experimentar em casa'; }
