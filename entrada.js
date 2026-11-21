@@ -82,7 +82,7 @@
 
   put('eseries', P.series.map(function (s) { return '<a class="ecf" href="series/' + (s.id ? s.id + '/' : '') + '">' + foto(s.img, 600, s.t) + '<b>' + esc(s.t) + '</b><small>' + (s.n ? n(s.n) + ' no país' : 'Série') + '</small></a>'; }).join(''));
   put('eesq', P.esquemas.map(function (e) { return '<a href="ler/#' + esc(e.id) + '">' + esc(e.t) + '</a>'; }).join('') + '<a href="ler/">e mais ' + (P.n.esquemas - P.esquemas.length) + '…</a>');
-  put('ecidades', P.cidades.map(function (c) { return '<button type="button" class="ecf" data-epe="' + esc(c.n) + '">' + foto(c.img, 600, c.n) + '<b>' + esc(c.n) + '</b><small>Passeio a pé de 2 horas</small></button>'; }).join(''));
+  put('ecidades', '<button type="button" class="etl" data-modo="pe"><i aria-hidden="true">🚶</i><b>Passeio aqui</b><small>1 a 3 horas, onde estás</small></button>' + P.cidades.slice(0, 3).map(function (c) { return '<button type="button" class="etl" data-epe="' + esc(c.n) + '"><i aria-hidden="true">🏛️</i><b>' + esc(c.n) + '</b><small>Passeio a pé de 2 horas</small></button>'; }).join(''));
   put('elendas', P.lendas.slice(0, 5).map(function (x) { return '<a class="eld" href="lendas/"><h3>' + esc(x.t) + '</h3><p>' + esc(x.r) + (x.r.length >= 260 ? '…' : '') + '</p><small>' + esc(x.f) + '</small></a>'; }).join(''));
   put('eterra', P.produtos.map(function (x) { return '<a class="ept" href="da-terra/"><span class="selo">' + esc(x.s) + '</span><b>' + esc(x.n) + '</b><small>' + esc(x.c) + '</small></a>'; }).join(''));
   put('etemas', (P.temas || []).map(function (t) { return '<a class="ecf" href="' + esc(t.u) + '">' + foto(t.img, 600, t.t) + '<b>' + esc(t.t) + '</b><small>' + esc(t.d) + '</small></a>'; }).join(''));
