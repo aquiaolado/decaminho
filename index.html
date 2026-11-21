@@ -482,6 +482,33 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   #entrada .epass{grid-template-columns:1fr}
 }
 
+/* Grelha de cartões pequenos por porta (21 nov 2026, opção A) */
+#entrada .egr{padding-top:40px}
+#entrada .egt{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font:600 12.5px Inter,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--acc);margin:26px 0 10px}
+#entrada .egr .egt:first-child{margin-top:0}
+#entrada .egt a{font-size:13px;letter-spacing:0;text-transform:none;color:var(--acc);text-decoration:none}
+#entrada .egt #eagp{flex:1;font-weight:500;letter-spacing:0;text-transform:none;color:var(--mut)}
+#entrada .egrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#entrada .etl,#entrada .egrid>.ecd{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:3px;min-height:84px;padding:12px 13px;border-radius:8px;background:var(--card);border:1px solid var(--line);cursor:pointer;color:var(--ink);min-width:0;position:relative;overflow:hidden}
+#entrada .etl:hover,#entrada .egrid>.ecd:hover{border-color:var(--acc)}
+#entrada .etl:focus-visible,#entrada .egrid>.ecd:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+#entrada .etl i{font-style:normal;font-size:18px;line-height:1}
+#entrada .etl b{font:600 15px/1.25 Inter,sans-serif}
+#entrada .etl small{font-size:12.5px;line-height:1.3;color:var(--mut)}
+#entrada .egrid>.ecd .efoto,#entrada .egrid>.ecd em{display:none}
+#entrada .egrid>.ecd .t{all:unset;display:flex;flex-direction:column;gap:3px}
+#entrada .egrid>.ecd .k{font-size:10.5px;color:var(--acc2)!important;letter-spacing:.08em}
+#entrada .egrid>.ecd h3{font:600 15px/1.25 Inter,sans-serif!important;color:var(--ink)!important;margin:0}
+#entrada .egrid>.ecd p{font-size:12.5px!important;line-height:1.3;color:var(--mut)!important;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none}
+#entrada .egrid>.eagv{grid-column:1/-1;margin:0;color:var(--mut)}
+#entrada #eagl>*:nth-child(n+5),#entrada #ecidades>*:nth-child(n+5){display:none}
+@media (max-width:760px){
+  #entrada .egrid{grid-template-columns:1fr 1fr;gap:8px}
+  #entrada .etl,#entrada .egrid>.ecd{min-height:78px;padding:10px 11px}
+  #entrada .etl b,#entrada .egrid>.ecd h3{font-size:14px!important}
+  #entrada .egr{padding-top:30px}
+}
+
 /* Palavras do caminho, esquemas e «A minha visita» (16 nov 2026) */
 .pal{all:unset;cursor:pointer;color:inherit;text-decoration:underline dotted var(--acc2) 1.5px;text-underline-offset:3px}
 .pal.sab{text-decoration-style:solid;text-decoration-color:color-mix(in srgb,var(--acc2) 45%,transparent)}
@@ -563,7 +590,6 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
         <div class="eporta" id="epn-aqui" role="tabpanel" aria-labelledby="ep-aqui" hidden>
           <button type="button" class="ebtn" id="ego"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg> O que há perto de mim</button>
           <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra" aria-label="Uma terra ou um monumento" autocomplete="off"><button class="ebtn sec">Ver</button></form>
-          <p class="eou">Tens tempo? <button type="button" class="elnk" data-modo="pe">Um passeio a pé de 1 a 3 horas</button> · <button type="button" class="elnk" data-sabado>O meu sábado</button></p>
         </div>
         <div class="eporta" id="epn-casa" role="tabpanel" aria-labelledby="ep-casa" hidden>
           <a class="ebtn" href="dia/">Jogar o desafio de hoje</a>
@@ -575,70 +601,52 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 
     <a class="econt" id="econt" href="meu/" hidden></a>
 
-    <section class="es" data-portas="ir" aria-labelledby="t-idas">
-      <div class="esh"><div><div class="k">Para quem vai a caminho</div><h2 id="t-idas">Idas prontas</h2><p>O que vale a pena entre as principais cidades, já com o desvio de cada paragem.</p></div><a class="emais" href="caminhos/">Todas as idas →</a></div>
-      <div class="eidas">
-        <a href="caminhos/lisboa-porto/">Lisboa → Porto</a><a href="caminhos/coimbra-lisboa/">Lisboa → Coimbra</a><a href="caminhos/evora-lisboa/">Lisboa → Évora</a><a href="caminhos/faro-lisboa/">Lisboa → Faro</a><a href="caminhos/braga-porto/">Porto → Braga</a><a href="caminhos/coimbra-viseu/">Coimbra → Viseu</a><a href="caminhos/guarda-porto/">Porto → Guarda</a><a href="caminhos/faro-lagos/">Faro → Lagos</a>
+    <section class="es egr" data-portas="ir" aria-label="Para quem vai a caminho">
+      <h2 class="egt">Idas prontas <a href="caminhos/">Todas →</a></h2>
+      <div class="egrid">
+        <a class="etl" href="caminhos/lisboa-porto/"><i aria-hidden="true">🛣️</i><b>Lisboa → Porto</b><small>O que vale o desvio pela A1</small></a>
+        <a class="etl" href="caminhos/coimbra-lisboa/"><i aria-hidden="true">🛣️</i><b>Lisboa → Coimbra</b><small>Paragens pelo caminho</small></a>
+        <a class="etl" href="caminhos/evora-lisboa/"><i aria-hidden="true">🛣️</i><b>Lisboa → Évora</b><small>Pelo Alentejo</small></a>
+        <a class="etl" href="caminhos/braga-porto/"><i aria-hidden="true">🛣️</i><b>Porto → Braga</b><small>Pelo Minho</small></a>
+      </div>
+      <h2 class="egt">Na estrada</h2>
+      <div class="egrid">
+        <button type="button" class="etl" data-modo="gps"><i aria-hidden="true">🔊</i><b>Avisa-me do que vem</b><small>Com GPS, em voz alta</small></button>
+        <button type="button" class="etl" data-radio><i aria-hidden="true">📻</i><b>Rádio do caminho</b><small>Histórias umas atrás das outras</small></button>
+        <a class="etl" href="estradas/"><i aria-hidden="true">🚗</i><b>Saída a saída</b><small>A1, A2, A25 e as outras</small></a>
+        <a class="etl" href="caminhos-laicos/"><i aria-hidden="true">🥾</i><b>Caminhos a pé</b><small>Oito caminhos com passaporte</small></a>
       </div>
     </section>
 
-    <section class="es" data-portas="ir" aria-labelledby="t-estr">
-      <div class="esh"><div><div class="k">No carro</div><h2 id="t-estr">Pelo caminho</h2></div></div>
-      <div class="epass">
-        <button type="button" class="ecd" data-modo="gps"><div class="k">Companhia de viagem</div><h3>Avisa-me do que vem à frente</h3><p>Com o GPS ligado, dizemos em voz alta o que vale a pena antes de lá chegares.</p><em>Começar →</em></button>
-        <a class="ecd" href="estradas/"><div class="k">Auto-estradas</div><h3>Saída a saída</h3><p>O que vale a pena em cada saída da A1, A2, A25 e das outras.</p><em>Ver as estradas →</em></a>
-        <button type="button" class="ecd" data-radio><div class="k">Para ouvir</div><h3>Rádio do caminho</h3><p>Histórias em voz alta, umas atrás das outras, do sítio por onde passas.</p><em>Ouvir →</em></button>
-        <a class="ecd" href="caminhos-laicos/"><div class="k">A pé, vários dias</div><h3>Caminhos com passaporte</h3><p>Oito caminhos: Liberdade, Geira, Linhas de Torres, Raia e outros.</p><em>Ver os caminhos →</em></a>
+    <section class="es egr eagora" data-portas="aqui" id="eagora" aria-label="Para quem está por aqui" hidden>
+      <h2 class="egt" id="t-ago">Agora, perto <span id="eagp"></span></h2>
+      <div class="eagb" hidden><button type="button" class="ebtn sec" id="eaggps">📍 Perto de mim</button><form id="eagf" autocomplete="off"><input id="eagq" placeholder="Ou a tua terra" aria-label="A tua terra"><button class="ebtn sec">Ver</button></form></div>
+      <div class="egrid" id="eagl"></div>
+      <h2 class="egt">A pé <a href="percurso/#cidade">Todos os passeios →</a></h2>
+      <div class="egrid" id="ecidades"></div>
+      <h2 class="egt">Mais por aqui</h2>
+      <div class="egrid">
+        <button type="button" class="etl" data-sabado><i aria-hidden="true">☀️</i><b>O meu sábado</b><small>O dia todo, pronto</small></button>
+        <a class="etl" href="missoes/"><i aria-hidden="true">🧩</i><b>Missões de vila</b><small>Um enigma em cada paragem</small></a>
+        <a class="etl" href="da-terra/"><i aria-hidden="true">🍯</i><b>Da terra</b><small>Doces, queijos e onde provar</small></a>
+        <a class="etl" href="percurso/"><i aria-hidden="true">🌳</i><b>Percursos pedestres</b><small>Trilhos com GPS e voz</small></a>
       </div>
     </section>
 
-    <section class="es so-pc" data-portas="ir" aria-labelledby="t-ex">
-      <div class="esh"><div><div class="k">Assim funciona</div><h2 id="t-ex">Leva a ida no telemóvel</h2><p>Paragens que valem o desvio entre Lisboa e o Porto, calculadas agora com os dados reais.</p></div></div>
-      <div class="eexs">
-        <div class="excard">
-          <div class="exh"><b>Lisboa → Porto</b><span class="extag">Exemplo</span></div>
-          <div id="exmap" class="exmap" aria-hidden="true"></div>
-          <div id="exab" class="exlst"><p class="exw">A preparar o exemplo…</p></div>
-          <div class="exf"><button type="button" class="pri" id="exabgo2">Ver este exemplo</button><span>Desvio aproximado; na tua ida calculamos pela estrada.</span></div>
-        </div>
-        <div class="leva"><div class="qr" id="eqr" aria-hidden="true"></div><div><b>Aponta a câmara do telemóvel</b><span>No caminho, avisamos-te de cada paragem, em voz alta se quiseres.</span></div></div>
+    <section class="es egr" data-portas="casa" aria-label="Para quem fica em casa">
+      <h2 class="egt">Jogos de hoje <a href="dia/">Todos →</a></h2>
+      <div class="egrid" id="edia"></div>
+      <h2 class="egt">Aprender a ver</h2>
+      <div class="egrid">
+        <a class="etl" href="ler/"><i aria-hidden="true">⛪</i><b>Ler um monumento</b><small>92 esquemas para tocar e ouvir</small></a>
+        <a class="etl" href="series/"><i aria-hidden="true">🏰</i><b>Séries pelo país</b><small>Castelos da raia, pelourinhos…</small></a>
+        <a class="etl" href="estilos/"><i aria-hidden="true">🎨</i><b>Que estilo é isto?</b><small>Românico, gótico, manuelino…</small></a>
+        <button type="button" class="etl" data-jogar><i aria-hidden="true">🧭</i><b>Viagem de ensaio</b><small>Faz a ida sem sair de casa</small></button>
+        <a class="etl" href="lendas/"><i aria-hidden="true">🐉</i><b>Lendas de cada terra</b><small>247, com a fonte</small></a>
+        <a class="etl" href="descobrir/"><i aria-hidden="true">🗺️</i><b>Os teus concelhos</b><small>Quantos dos 308 já conheces?</small></a>
+        <a class="etl" href="ruas/"><i aria-hidden="true">🏘️</i><b>Ruas com história</b><small>Quem viveu e o que aconteceu</small></a>
+        <a class="etl" href="paragens/"><i aria-hidden="true">📜</i><b>Portugal em 100 paragens</b><small>A história por ordem do tempo</small></a>
       </div>
-    </section>
-
-    <section class="es eagora" data-portas="aqui" id="eagora" aria-labelledby="t-ago" hidden>
-      <div class="esh"><div><div class="k">Para quem está por aqui</div><h2 id="t-ago">Perto de ti, hoje</h2><p id="eagp"></p></div>
-        <div class="eagb"><button type="button" class="ebtn sec" id="eaggps">📍 Perto de mim</button><form id="eagf" autocomplete="off"><input id="eagq" placeholder="Ou a tua terra" aria-label="A tua terra"><button class="ebtn sec">Ver</button></form></div></div>
-      <div class="edia" id="eagl"></div>
-      <div class="esh esub"><div><h3>Uma tarde a pé</h3><p>Passeios prontos pelo centro histórico, com a história de cada sítio em voz alta.</p></div><a class="emais" href="percurso/#cidade">Todos os passeios →</a></div>
-      <div class="efila" id="ecidades"></div>
-    </section>
-
-    <section class="es" data-portas="aqui" aria-labelledby="t-ter">
-      <div class="esh"><div><div class="k">Prova por aqui</div><h2 id="t-ter">Da terra</h2><p>Doces, queijos, enchidos e vinhos com o nome da terra, e onde os provar ou comprar.</p></div><a class="emais" href="da-terra/">Ver tudo →</a></div>
-      <div class="eterra" id="eterra"></div>
-      <div class="eepoca" id="eepoca" hidden></div>
-    </section>
-
-    <section class="es" data-portas="casa" aria-labelledby="t-dia">
-      <div class="esh"><div><div class="k">Volta amanhã, há outro</div><h2 id="t-dia">Jogar e colecionar</h2><p>Quatro coisas novas por dia, para jogar em dois minutos. O que vês fica no teu passaporte.</p></div><a class="emais" href="dia/">Jogos do dia →</a></div>
-      <div class="edia" id="edia"></div>
-      <a class="eriscar" href="descobrir/">
-        <svg viewBox="0 0 120 200" aria-hidden="true"><path d="M60 6c12 3 26 6 34 15 4 20-4 35 0 54 3 18 15 30 8 49-5 15-20 20-29 38-17-3-31-4-41-16 3-19-7-30-4-47 3-20-3-35 4-55 7-18 15-31 28-38z" fill="var(--soft)" stroke="var(--line)" stroke-width="2"/><path d="M44 40l14-4 6 12-12 8zM52 96l14-2 4 14-14 4zM34 150l14 0 2 12-14 2z" fill="var(--acc)"/></svg>
-        <span><span class="k">O teu mapa</span><b>Quantos dos 308 concelhos já conheces?</b><small>Marca com um toque onde já estiveste. Fica só neste aparelho.</small></span>
-        <span class="ebtn">Começar o meu mapa</span>
-      </a>
-    </section>
-
-    <section class="es" data-portas="casa" aria-labelledby="t-per">
-      <div class="esh"><div><div class="k">Aprender a ver</div><h2 id="t-per">Perceber o que vês</h2><p>O país lido como uma caderneta, e os esquemas que explicam cada parte de um monumento.</p></div><a class="emais" href="series/">As 27 séries →</a></div>
-      <div class="efila" id="eseries"></div>
-      <p class="eler3"><a class="ebtn sec" href="ler/">Ler um monumento</a> <span class="echips" id="eesq"></span></p>
-      <p class="eou">Também: <a href="ruas/">ruas com história</a> · <a href="terra/">a terra por baixo</a> · <a href="natureza/">natureza</a> · <a href="paragens/">Portugal em 100 paragens</a></p>
-    </section>
-
-    <section class="es" data-portas="casa" aria-labelledby="t-len">
-      <div class="esh"><div><div class="k">Para ler ou ouvir</div><h2 id="t-len">Lendas de cada terra</h2><p>Mouras encantadas, tesouros e milagres, sempre com a fonte de onde vêm.</p></div><a class="emais" href="lendas/">As 247 lendas →</a></div>
-      <div class="elendas" id="elendas"></div>
     </section>
 
     <nav class="ebarra" aria-label="Portas">
@@ -659,7 +667,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=3"></script>
+<script src="entrada.js?v=4"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
@@ -2859,7 +2867,7 @@ function idaDoEndereco(){
     if(dist(A.lat,A.lon,B.lat,B.lon)<3){ er.textContent='Os dois sítios ficam muito perto. Para uma visita a pé, usa «Planeia uma tarde a pé».'; er.hidden=false; return; }
     fechar(); abrirIda(A,B,la,lb,tempo()); });
   const exgo=()=>{ const A=findPlace('lisboa'), B=findPlace('porto'); if(A&&B){ fechar(); abrirIda(A,B,'Lisboa','Porto',2); } };
-  $('exabgo').onclick=$('exabgo2').onclick=exgo;
+  $('exabgo').onclick=exgo;
   // exemplos verdadeiros, calculados uma vez
   let feito=false;
   const est=m=>{ const e=estadoHorario(m); return e?`<span class="${e.aberto?'ab':'fe'}">${e.aberto?'aberto agora':esc(e.txt.replace(/ ·.*/,'').toLowerCase())}</span>`:esc(acesso(m)==='livre'?'ao ar livre':'vê-se por fora'); };
