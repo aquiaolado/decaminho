@@ -1,5 +1,5 @@
 // De Caminho: os cartões da entrada «Revista» (18 nov 2026). Lê entrada-dados.js (ferramentas/entrada_dados.py).
-// Tudo o que o site tem fica à vista, com fotografias reais do Wikimedia Commons; nada aqui precisa do mapa nem do locais.js.
+// 21 nov 2026: entrada por momento (três portas), «Continuar» e três prateleiras; o resto está em «Tudo o que há» (rodapé). Nada aqui precisa do mapa nem do locais.js.
 (function () {
   if (typeof ENTRADA === 'undefined') return;
   var P = ENTRADA, d = document, $ = function (id) { return d.getElementById(id); };
@@ -26,6 +26,43 @@
     });
   }
   put('envoz', n(P.n.voz));
+
+  // três portas (21 nov 2026): pergunta-se o momento, não quem és. Telemóvel abre em «Estou aqui», PC em «Vou a caminho»; lembra a última.
+  var portas = d.querySelectorAll('[data-porta]');
+  function porta(id, guardar) {
+    portas.forEach(function (b) {
+      var on = b.dataset.porta === id; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1;
+      var pn = $('epn-' + b.dataset.porta); if (pn) pn.hidden = !on;
+    });
+    if (guardar) try { localStorage.setItem('dc_porta', id); } catch (e) {}
+  }
+  if (portas.length) {
+    var ini = null; try { ini = localStorage.getItem('dc_porta'); } catch (e) {}
+    if (!/^(ir|aqui|casa)$/.test(ini || '')) ini = matchMedia('(min-width:761px)').matches ? 'ir' : 'aqui';
+    porta(ini);
+    portas.forEach(function (b, i) {
+      b.addEventListener('click', function () { porta(b.dataset.porta, true); });
+      b.addEventListener('keydown', function (e) {
+        var k = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!k) return;
+        var nb = portas[(i + k + portas.length) % portas.length]; porta(nb.dataset.porta, true); nb.focus(); e.preventDefault();
+      });
+    });
+    window.dcPorta = function (id) { porta(id, true); };
+  }
+
+  // «Continuar»: só para quem já tem coisas neste aparelho
+  (function () {
+    var el = $('econt'); if (!el) return;
+    var ler = function (k, v) { try { return JSON.parse(localStorage.getItem(k)) || v; } catch (e) { return v; } };
+    var vis = ler('dc_known', []).length, sel = Object.keys(ler('dc_selos', {})).length, fav = (ler('dc_favoritos', []) || []).length;
+    if (!vis && !sel && !fav) return;
+    var bits = [];
+    if (vis) bits.push(n(vis) + (vis === 1 ? ' sítio visto' : ' sítios vistos'));
+    if (sel) bits.push(n(sel) + (sel === 1 ? ' selo' : ' selos'));
+    if (fav) bits.push(n(fav) + (fav === 1 ? ' favorito' : ' favoritos'));
+    el.innerHTML = '<span class="k">Continuar</span><b>O teu caminho: ' + esc(bits.join(' · ')) + '</b><em>Abrir →</em>';
+    el.hidden = false;
+  })();
 
   // hoje no De Caminho: quatro coisas por dia
   var q = H[(dia + 5) % H.length], l = P.lendas[dia % P.lendas.length], pa = P.palavras[dia % P.palavras.length], sa = P.santos[dia % P.santos.length];

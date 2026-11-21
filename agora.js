@@ -80,7 +80,7 @@
   function onde(){ if(typeof pos!=='undefined'&&pos) return {lat:pos.lat,lon:pos.lon,n:'onde estás'}; return ler('dc_agora_p',null); }
   function desenhar(){ if(!caixa) return; const p=onde(), L=lista(p), el=$('eagl');
     $('eagp').textContent=p?(p.n==='onde estás'?'Perto de onde estás.':'Perto de '+p.n+'.'):'Em Portugal, hoje. Diz-nos onde estás para veres o que há perto.';
-    el.innerHTML=L.length?L.slice(0,6).map(x=>`<a class="ecd eag" href="${esc(x.href)}"><div class="k">${x.ico} ${esc(x.k)}</div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></a>`).join('')
+    el.innerHTML=L.length?L.slice(0,matchMedia('(max-width:560px)').matches?3:6).map(x=>`<a class="ecd eag" href="${esc(x.href)}"><div class="k">${x.ico} ${esc(x.k)}</div><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></a>`).join('')
       :'<p class="eagv">Agora não há nada com hora marcada'+(p?' aqui perto':'')+'. Vê a paragem de hoje, ou volta ao fim da tarde: há sempre um pôr do sol.</p>';
     caixa.hidden=false; }
   if(caixa){
