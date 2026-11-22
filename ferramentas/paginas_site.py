@@ -715,8 +715,31 @@ def main():
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
         (p / 'index.html').write_text(pagina('../../', f'O que ver em {conc}', desc, '\n'.join(corpo), u, ld, next((m['img'] for i in range(len(GRUPOS)) for m in cls if m['g'] == i and m['img']), None)), encoding='utf-8')
         urls.append(u); lista.append((conc, u, len(cls)))
-    corpo = ['<h2>Terras</h2>', '<p class="lead">O património de cada concelho de Portugal, por ordem de importância. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>', '<ul>'] + \
-            [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
+    corpo = ['<h2>Terras</h2>', '<p class="lead">O que ver em cada concelho e freguesia de Portugal. Escolha no mapa ou procure pelo nome. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>']
+    if MONT.ok:  # mapa recortado pelos concelhos, pesquisa e quadradinhos (22 nov 2026, terras.js)
+        cod = {}
+        for c, fs in MONT.por_conc.items():
+            u = f'terras/{slug(c)}/'; cc = MONT.cc[c]
+            cod[fs[0]['cod'][:4]] = [c, u, len(cc['p']), cc['v']]
+        (raiz / 'terras').mkdir(exist_ok=True)
+        (raiz / 'terras' / 'freguesias.json').write_text(json.dumps(sorted(([g['nome'], g['c'], MONT.url_f(g)] for fs in MONT.por_conc.values() for g in fs), key=lambda x: norm(x[0])), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        corpo.append('''<style>.tq{width:100%;font:inherit;font-size:17px;padding:12px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);margin:4px 0 6px}
+.tm{position:relative;max-width:620px;margin:10px auto 6px}.tm svg{width:100%;height:auto;display:block}
+.tm .cc{fill:color-mix(in srgb,var(--okc) calc(var(--v)*0.8%),var(--soft));stroke:var(--card);stroke-width:.7;transition:fill .15s}.tm a:hover .cc,.tm a:focus .cc{fill:var(--acc)}.tm a.on .cc{fill:var(--acc)}
+.tm .cx{fill:none;stroke:var(--line);stroke-width:1.2}.tm .cn{font:600 13px Inter,sans-serif;fill:var(--mut)}
+.tm .tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:13px;box-shadow:var(--sh);max-width:170px}
+.tl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:14px 0}.tl a{display:block;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 11px;text-decoration:none;color:var(--ink);font-size:14.5px;line-height:1.25}
+.tl a:hover{border-color:var(--acc)}.tl a[hidden]{display:none}.tl small{display:block;color:var(--mut);font-size:12px;margin-top:3px}.tl i{display:block;height:4px;border-radius:4px;background:var(--soft);margin-top:6px;overflow:hidden}.tl i b{display:block;height:100%;background:var(--okc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:14px;text-decoration:none;color:var(--ink)}
+.tlg{font-size:12.5px;color:var(--mut);text-align:center}</style>''')
+        corpo.append('<label for="tq" class="note">Procurar concelho ou freguesia</label><input id="tq" class="tq" type="search" placeholder="Ex.: Almaceda, Tomar, Ponta Delgada" autocomplete="off"><div id="tres"></div>')
+        corpo.append('<div class="tm" id="tmapa"></div><p class="tlg">Cor mais verde: montra mais completa. Toque num concelho para ver a sua montra e as freguesias.</p>')
+        corpo.append(f'<script type="application/json" id="trd">{json.dumps({"c": cod}, ensure_ascii=False, separators=(",", ":"))}</script><script src="../concelhos.js"></script><script src="../terras.js?v=2" defer></script>')
+        corpo.append('<div class="tl" id="tlista">' + ''.join(
+            f'<a href="../terras/{slug(c)}/">{e(c)}<small>{len(MONT.cc[c]["p"])} sítios · {len(MONT.por_conc[c])} freguesias</small><i><b style="width:{MONT.cc[c]["v"] or 0}%"></b></i></a>'
+            for c in sorted(MONT.por_conc, key=norm)) + '</div>')
+    else:
+        corpo += ['<ul>'] + [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
     urls += MONT.paginas(M, pagina, raiz)
     urls += caminhos(M, PORQUE)
