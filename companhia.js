@@ -141,6 +141,11 @@
       if(o){ const m=o.m, e=esqDe(m)[0], jv=LER.jaViste(e); ditos.add('e:'+key(m)); guardarDitos(); (window.ESQ_DITO=window.ESQ_DITO||new Set()).add(key(m)); if(typeof esqVoz==='function') esqVoz(m);
         dizer('Já que estás aqui, tens o esquema para '+e[1].replace(/^Ler /,'ler ')+'. '+jv,null,null,'📐 '+e[1]+(jv?'. '+jv:''));
         botaoEsq(m,e); return; } }
+    // 22 nov 2026: «Como era» (comoera/): parado há 3 min ao pé de um sítio que pede um desses esquemas, lembra-o uma vez, com o botão para o abrir
+    if(t-ultMov>=180&&t-ultMov<1800&&window.CE&&CE.frase){
+      const o=perto(p,0.2).filter(o=>!ditos.has('ce:'+key(o.m))&&CE.paraLocal(o.m).length).sort((a,b)=>a.d-b.d)[0];
+      if(o){ const m=o.m, f=CE.frase(m), md=CE.ultimo; ditos.add('ce:'+key(m)); guardarDitos();
+        if(f&&md){ dizer(f,null,null,'🕰️ '+f); botaoCE(md); return; } } }
     if(t-ultMov>600) return;                      // parado há mais de 10 min: fica calada
     if(pend&&t>=pend.at){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
     if(t-ultFala<(RIT[modo]||300)) return;
@@ -167,6 +172,8 @@
   function botaoEsq(m,e){ setTimeout(()=>{ if(!ct||document.getElementById('compe')) return; const b=document.createElement('button'); b.type='button'; b.id='compe'; b.textContent='📐 Abrir «'+e[1]+'»';
     b.onclick=()=>{ if(typeof esqVoz==='function') esqVoz(m); if(typeof showHero==='function'){ showHero({m,d:0,b:0}); const h=document.getElementById('hero'); if(h&&h.scrollIntoView) h.scrollIntoView({behavior:'smooth'}); } };
     ct.parentNode.insertBefore(b,ct); },0); }
+  function botaoCE(md){ setTimeout(()=>{ if(!ct||document.getElementById('compe')) return; const a=document.createElement('a'); a.id='compe'; a.className='bt'; a.href='comoera/#'+md.id; a.textContent='🕰️ Abrir «'+md.titulo+'»';
+    ct.parentNode.insertBefore(a,ct); },0); }
   function estado(){ bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa); }
   sel.onchange=()=>{ modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-(RIT[modo]||300)+20; estado(); if(typeof conta==='function') conta('companhia'); };
   bp.onclick=()=>{

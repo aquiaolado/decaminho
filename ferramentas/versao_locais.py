@@ -7,7 +7,7 @@ a versão muda. Correr sempre que o locais.js mudar:  python3 ferramentas/versao
 import hashlib, pathlib, re
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
-for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'contos', 'pedagogicos', 'epocas', 'colecoes', 'palavras', 'produtos', 'saber', 'chao', 'jogo', 'esqcor', 'formas', 'icones', 'desenhos', 'monumento', 'ler', 'visita', 'voz', 'mais', 'antes', 'acesso', 'companhia', 'saidas', 'sair', 'concelhos', 'freguesias', 'hora', 'carregadores', 'carregar', 'estilos', 'postal', 'paragens', 'anos', 'meu', 'agora', 'radio', 'sabado', 'factos', 'vidafe'):  # meu.js desde 18 nov 2026 (O meu caminho)
+for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas', 'historias', 'series', 'artigos', 'contos', 'pedagogicos', 'epocas', 'colecoes', 'palavras', 'produtos', 'saber', 'chao', 'jogo', 'esqcor', 'formas', 'icones', 'desenhos', 'monumento', 'ler', 'visita', 'voz', 'mais', 'antes', 'acesso', 'companhia', 'saidas', 'sair', 'concelhos', 'freguesias', 'hora', 'carregadores', 'carregar', 'estilos', 'postal', 'paragens', 'anos', 'meu', 'agora', 'radio', 'sabado', 'factos', 'vidafe', 'comoera', 'comoera-leve', 'comoera-ui'):  # meu.js desde 18 nov 2026 (O meu caminho)
      # estilos, postal, paragens e anos desde 17 nov 2026 (lote 3 das ideias)
      # saidas.js e sair.js desde 17 nov 2026 («Sair na próxima»)
     #  # companhia.js desde 17 nov 2026 (companhia de viagem)
@@ -15,7 +15,7 @@ for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas',
     if not (raiz / (js + '.js')).exists():
         continue
     v = hashlib.sha1((raiz / (js + '.js')).read_bytes()).hexdigest()[:10]
-    for nome in ('index.html', 'sw.js', 'passaporte/index.html', 'palavras/index.html', 'ler/index.html', 'fotografar/index.html', 'dia/index.html', 'descobrir/index.html', 'descobrir/descobrir.js', 'carregar.js', 'raizes/index.html', 'estilos/index.html', 'ano/index.html', 'meu/index.html', 'missoes/index.html', 'guia/index.html', 'cuidar/index.html', 'calendario/index.html', 'visitas/index.html', 'percurso/index.html', 'ler.js'):
+    for nome in ('index.html', 'sw.js', 'passaporte/index.html', 'palavras/index.html', 'ler/index.html', 'fotografar/index.html', 'dia/index.html', 'descobrir/index.html', 'descobrir/descobrir.js', 'carregar.js', 'raizes/index.html', 'estilos/index.html', 'ano/index.html', 'meu/index.html', 'missoes/index.html', 'guia/index.html', 'cuidar/index.html', 'calendario/index.html', 'visitas/index.html', 'percurso/index.html', 'comoera/index.html', 'ler.js'):
         f = raiz / nome
         if not f.exists():
             continue
