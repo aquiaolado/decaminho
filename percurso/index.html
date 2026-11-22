@@ -225,7 +225,7 @@ function abrir(id){
 // passeio na cidade: as paragens vêm do ficheiro; o traçado pelas ruas pede-se ao FOSSGIS (a pé, gratuito, um pedido)
 // e fica guardado neste aparelho para funcionar sem rede; sem resposta, linhas retas entre as paragens
 async function tracoPe(f){
-  const pts=[f.ini].concat(f.s.map(x=>[x.la,x.lo])).concat([f.ini]), chave='dc_pe_traco_'+f.id, assin=pts.map(x=>x.join(',')).join(';');
+  const pts=[f.ini].concat(f.s.map(x=>[x.la,x.lo])).concat(f.ab?[]:[f.ini]), chave='dc_pe_traco_'+f.id, assin=pts.map(x=>x.join(',')).join(';');
   const g=ls.get(chave,null); if(g&&g.a===assin) return g;
   try{ const ctl=new AbortController(), t=setTimeout(()=>ctl.abort(),10000);
     const r=await fetch('https://routing.openstreetmap.de/routed-foot/route/v1/driving/'+pts.map(x=>x[1].toFixed(5)+','+x[0].toFixed(5)).join(';')+'?overview=full&geometries=geojson&steps=false',{signal:ctl.signal});
@@ -244,7 +244,7 @@ async function abrirPasseio(id){
   if(u&&u.f>=10&&u.s){ const s=f.s.filter((x,i)=>!((u.s[i]||0)/u.f>=.7)); f.fora=f.s.filter(x=>!s.includes(x)); if(s.length>=3) f.s=s; else f.fora=[]; }
   const t=await tracoPe(f); let acc=0;
   const a=f.s.map((x,i)=>{ acc+=t.legs[i]||0; return Object.assign({g:'m',k:acc,idx:i},x); });
-  P={id:'pe-'+f.id, n:f.n+' a pé, '+(f.dur/60)+(f.dur===60?' hora':' horas'), km:Math.round(t.legs.reduce((x,y)=>x+y,0)*10)/10, c:true, dur:f.min, dif:'fácil', ini:f.ini,
+  P={id:'pe-'+f.id, n:f.tema?f.n:f.n+' a pé, '+(f.dur/60)+(f.dur===60?' hora':' horas'), desc:f.desc||'', ab:!!f.ab, km:Math.round(t.legs.reduce((x,y)=>x+y,0)*10)/10, c:!f.ab, dur:f.min, dif:'fácil', ini:f.ini,
      onde:f.freg&&!norm(f.freg).includes(norm(f.conc))?f.freg+', '+f.conc:f.conc, l:t.l, a, pe:true, reta:!!t.reta, fora:f.fora, uso:u,
      fonte:t.reta?'linhas retas entre as paragens (sem rede para o traçado pelas ruas)':'pelas ruas, FOSSGIS (routing.openstreetmap.de), dados © OpenStreetMap'};
   preparar(P);
@@ -257,10 +257,12 @@ async function abrirPasseio(id){
 // Google Maps a pé com as paragens (até 9 pelo meio, o limite das ligações do Google), do início ao início
 function gmapsPe(p){ const c=o=>o.la.toFixed(5)+','+o.lo.toFixed(5), st=(p.a||[]).filter(o=>!o.ps), ini=p.ini[0].toFixed(5)+','+p.ini[1].toFixed(5);
   const w=st.length>9?st.filter((o,i)=>Math.round(i*8/(st.length-1))!==Math.round((i-1)*8/(st.length-1))).slice(0,9):st;
-  return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+ini+'&destination='+ini+(w.length?'&waypoints='+encodeURIComponent(w.map(c).join('|')):''); }
+  const fim=p.ab&&st.length?c(st[st.length-1]):ini; if(p.ab&&w.length&&w[w.length-1]===st[st.length-1]) w.pop();
+  return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin='+ini+'&destination='+fim+(w.length?'&waypoints='+encodeURIComponent(w.map(c).join('|')):''); }
 // textos da paragem (21 nov 2026): porquê parar, história / lenda / «Para perceber» e «para que servia», os da ficha do mapa
 function textosHTML(o){ const pars=t=>t.split(/\n\s*\n/).map(x=>`<p>${esc(x)}</p>`).join('');
   let h=o.p?`<p>${esc(o.p)}</p>`:o.i?`<p><small>${esc(o.i)}</small></p>`:'';
+  if(o.pp) h+=`<p><small>${esc(o.pp)}</small></p>`; // passeios temáticos: a nota do passeio e o «porquê parar» da ficha
   if(o.f) h+=`<p><small>${esc(o.f)}</small></p>`;
   const nh=o.h&&(o.h[2]==='l'?'Uma lenda':o.h[2]==='e'?'Para perceber':'Uma história');
   if(o.h&&o.p) h+=`<details class="tx2"><summary>${nh} · ${esc(o.h[0])}</summary>${pars(o.h[1])}</details>`;
@@ -272,11 +274,11 @@ function ficha(p){
   document.title=p.n+' · Percursos · De Caminho';
   const guardado=ls.get('dc_perc_guardados',[]).some(x=>x.id===p.id);
   const ao=p.a||[], nM=ao.filter(o=>o.g==='m'&&!o.ps).length;
-  const extra=[p.desc?`<p>${esc(p.desc)}</p>`:'', p.de?`<p class="note">De ${esc(p.de[0])} a ${esc(p.de[1])}.</p>`:'',
+  const extra=[p.desc&&!p.ab?`<p>${esc(p.desc)}</p>`:'', p.de?`<p class="note">De ${esc(p.de[0])} a ${esc(p.de[1])}.</p>`:'',
     p.op?`<p class="note">Responsável: ${esc(p.op)}.</p>`:''].join('');
   $('vficha').innerHTML=`<p class="note"><a href="./${p.pe?'#cidade':''}">← ${p.pe?'Todos os passeios na cidade':'Todos os percursos'}</a></p>
   <h2>${esc(p.n)}</h2>
-  <p class="lead">${p.pe?'Passeio a pé pelo centro histórico, com as paragens que valem a pena: acaba onde começa.':p.c?'Percurso circular: acaba onde começa.':'Percurso só de ida: combina como voltas ao início.'}${p.onde?' Começa em '+esc(p.onde)+'.':''}</p>
+  <p class="lead">${p.pe&&p.ab?esc(p.desc)+' Passeio de ida: acaba noutro sítio.':p.pe?'Passeio a pé pelo centro histórico, com as paragens que valem a pena: acaba onde começa.':p.c?'Percurso circular: acaba onde começa.':'Percurso só de ida: combina como voltas ao início.'}${p.onde?' Começa em '+esc(p.onde)+'.':''}</p>
   <div class="dados"><div><b>${kmTxt(p.km)}</b>${p.pe?'a pé':'distância'}</div><div><b>${durTxt(p.dur)}</b>${p.pe?'com as visitas':'a passo calmo'}</div>${p.pe?(p.uso&&p.uso.f>=5?`<div><b>${p.uso.f}</b>fizeram-no até ao fim</div>`:''):`<div><b>${esc(p.dif[0].toUpperCase()+p.dif.slice(1))}</b>exigência</div>`}${p.sub?`<div><b>${p.sub} m</b>a subir</div>`:''}${p.ref?`<div><b>${esc(p.ref)}</b>marcação</div>`:''}<div><b>${nM}</b>${p.pe?'paragens':nM===1?'monumento pelo caminho':'monumentos pelo caminho'}</div></div>
   <div class="acoes">
     <button class="b pri" type="button" id="fazer">▶ Fazer este percurso</button>

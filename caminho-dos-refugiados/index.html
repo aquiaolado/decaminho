@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Caminho dos Refugiados · De Caminho</title>
+<meta name="description" content="De Vilar Formoso a Casa do Passal a pé, cerca de 151 km em 7 etapas. 1940: a fuga para a paz e o cônsul que desobedeceu. Com passaporte, carimbos e certificado.">
+<link rel="canonical" href="https://decaminho.pt/caminho-dos-refugiados/">
+<meta property="og:title" content="Caminho dos Refugiados"><meta property="og:description" content="De Vilar Formoso a Casa do Passal a pé, cerca de 151 km em 7 etapas. 1940: a fuga para a paz e o cônsul que desobedeceu. Com passaporte, carimbos e certificado."><meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/caminho-dos-refugiados/">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+#mapa{height:360px;border-radius:16px;border:1px solid var(--line);margin:16px 0;background:var(--soft)}
+.etapa h3{margin-top:0}.etapa.nova{outline:3px solid var(--acc);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut);margin-bottom:10px}.meta b{color:var(--ink);font-weight:600}
+.carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.carimbo{border:2px dashed var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;background:var(--card)}
+.carimbo .sel{font:600 15px/1.2 Fraunces,serif;display:block;margin-bottom:6px}
+.carimbo.ok{border:2px solid var(--acc);color:var(--acc)}.carimbo.palavra{border-color:var(--acc2);color:var(--acc2)}
+main button{font:inherit;font-size:13px;border:0;border-radius:999px;padding:6px 12px;margin-top:6px;background:var(--acc);color:var(--on);cursor:pointer}
+main button.sec{background:var(--soft);color:var(--acc)}
+main input{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;max-width:320px}
+#cert{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;display:none}
+.estado{min-height:1.4em}.barra{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:10px 0}.barra i{display:block;height:100%;background:var(--acc);width:0}
+#casa-km{max-width:120px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../caminhos-laicos/">Caminhos a pé</a><a href="../passaporte/">Passaporte</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main>
+
+<p class="note" style="margin-bottom:4px"><a href="../caminhos-laicos/">Caminhos laicos</a> · 1940: a fuga para a paz e o cônsul que desobedeceu</p>
+<h2>Caminho dos Refugiados</h2>
+<p class="lead">Em junho de 1940, com a França invadida pela Alemanha, o cônsul de Portugal em Bordéus, Aristides de Sousa Mendes, passou milhares de vistos a refugiados, contra as ordens do governo de Salazar. Muitos entraram em Portugal por Vilar Formoso e seguiram de comboio pela Linha da Beira Alta. Este caminho faz a pé o sentido dessa viagem, da fronteira até à casa do cônsul, em Cabanas de Viriato.</p>
+<div class="card"><p><b>Como funciona.</b> Cerca de 150 km em sete etapas, pela Beira Alta. Quase todas acabam perto de uma estação da Linha da Beira Alta, a mesma linha por onde passaram os refugiados: podes voltar ou avançar de comboio (confirma os horários). Carimba o passaporte em cada paragem e, no fim, recebe o certificado. Podes fazê-lo aos bocados, em dias diferentes e por qualquer ordem.</p><p><b>O dia certo:</b> Junho, o mês de 1940 em que os vistos foram passados em Bordéus; ou 3 de abril, o dia em que Sousa Mendes morreu, em 1954.</p></div>
+<div id="mapa" role="img" aria-label="Mapa do Caminho dos Refugiados"></div>
+<p class="note">Traçado aproximado, a pé, calculado no teu navegador com dados © OpenStreetMap (FOSSGIS), só entre os pontos do caminho. As distâncias ainda vão ser confirmadas a pé.</p>
+<h3 id="passaporte">O teu passaporte</h3>
+<p>Em cada carimbo, carrega em «Carimbar aqui»: o telemóvel vê onde estás e compara com o sítio do carimbo <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar «de palavra»: fica de outra cor e conta na mesma, porque este é um certificado de honra.</p>
+<div class="carimbos" id="carimbos"></div>
+<p class="estado note" id="estado" aria-live="polite"></p>
+<div class="card">
+  <p><b>Certificado.</b> Precisas da partida (Vilar Formoso), da chegada (Casa do Passal) e de pelo menos 5 dos 8 carimbos. Ou de somar os 151 km em casa (ver abaixo).</p>
+  <label for="nome" class="note">O teu nome, como queres que apareça (fica só neste aparelho)</label><br>
+  <input id="nome" maxlength="60" autocomplete="name">
+  <p style="margin-top:10px"><button id="fazer">Ver o meu certificado</button> <button class="sec" id="guardar" hidden>Guardar imagem</button> <button class="sec" id="apagar">Apagar carimbos</button></p>
+  <canvas id="cert" width="1200" height="850" aria-label="Certificado do Caminho dos Refugiados"></canvas>
+</div>
+<h3>As etapas</h3>
+<div id="etapas"></div>
+<h3 id="casa">Fazer em casa</h3>
+<div class="card"><p>Não podes ir já? Anda no teu bairro, no parque ou na passadeira e soma aqui os km de cada dia: avanças no mapa do caminho e, ao acabar cada etapa, abre-se a história dela para leres ou ouvires. Com os 151 km somados, recebes o certificado «feito em casa».</p>
+<div class="barra"><i id="casa-barra"></i></div><p id="casa-txt" class="note" aria-live="polite"></p>
+<label for="casa-km" class="note">Km que andei hoje</label><br><input id="casa-km" inputmode="decimal" placeholder="ex.: 4,5"> <button id="casa-somar">Somar</button>
+<ul id="casa-lista" class="note"></ul></div>
+<h3>Antes de ir</h3>
+<ul><li>Na Beira Alta o inverno é frio e há neve na Guarda: escolhe a primavera ou o outono.</li><li>Entre algumas aldeias há poucos cafés: leva água e comida.</li><li>O museu de Vilar Formoso e a Casa do Passal têm horários: confirma antes de ir.</li></ul>
+<p class="note">Também te pode interessar: <a href="../caminho-da-resistencia/">Caminho da Resistência</a> · <a href="../series/">Séries de monumentos</a> · <a href="../caminhos-laicos/">todos os caminhos a pé</a>.</p>
+</main>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), Wikipédia. Mapa e traçado © colaboradores do OpenStreetMap (ODbL), percurso pelo serviço FOSSGIS. Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
+
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../voz.js"></script>
+<script>window.CAMINHO={"id":"refugiados","nome":"Caminho dos Refugiados","de":"Vilar Formoso","para":"Casa do Passal","cor":"#2f4858","cor2":"#33658a","lema":"Prefiro estar com Deus contra os homens do que com os homens contra Deus.","minimo":5,"carimbos":[["vilarformoso","Vilar Formoso, a partida",40.60637,-6.83018,400],["mendo","Castelo Mendo",40.59289,-6.94936,400],["guarda","Guarda",40.53841,-7.26943,400],["celorico","Celorico da Beira",40.63697,-7.39224,400],["fornos","Fornos de Algodres",40.62245,-7.53858,500],["mangualde","Mangualde",40.60223,-7.76773,400],["nelas","Nelas",40.53,-7.85527,500],["passal","Casa do Passal, a chegada",40.47549,-7.97291,400]],"etapas":[{"n":"Vilar Formoso → Castelo Mendo","km":20,"p":[[40.6064,-6.8302],[40.61,-6.86],[40.6,-6.91],[40.5929,-6.9494]],"dorme":"Castelo Mendo ou Almeida","volta":"táxi ou autocarro até Vilar Formoso (confirma)","h":"Partes do museu Fronteira da Paz, junto à estação e à antiga fronteira, que conta as histórias de quem chegou aqui em 1940: famílias inteiras, artistas, crianças, com pouco mais do que a roupa e um visto carimbado em Bordéus. Depois deixas a estrada e entras no planalto até Castelo Mendo, uma aldeia muralhada da raia.","olha":"os nomes e as fotografias dos refugiados no museu: escolhe um e leva-o contigo no caminho.","loc":[["castelo-de-castelo-mendo-almeida","Castelo de Castelo Mendo"],["pelourinho-de-castelo-mendo-almeida","Pelourinho de Castelo Mendo"]]},{"n":"Castelo Mendo → Guarda","km":24,"p":[[40.5929,-6.9494],[40.58,-7.03],[40.56,-7.14],[40.5384,-7.2694]],"dorme":"Guarda","volta":"comboio na estação da Guarda","h":"Sobes até à Guarda, a cidade mais alta do país, a mais de mil metros. Em 1940 os comboios dos refugiados paravam aqui; para muitos foi a primeira cidade portuguesa que viram. A Sé, de granito, parece uma fortaleza.","olha":"as gárgulas da Sé, quase todas diferentes.","loc":[["se-da-guarda-guarda","Sé da Guarda"]]},{"n":"Guarda → Celorico da Beira","km":25,"p":[[40.5384,-7.2694],[40.57,-7.31],[40.61,-7.36],[40.637,-7.3922]],"dorme":"Celorico da Beira","volta":"comboio na estação de Celorico da Beira","h":"Desces da serra para o vale do Mondego. Celorico, com o castelo no alto, é terra de queijo da Serra e de feira de queijo. Imagina o comboio, devagar, cheio de gente que não sabia onde ia dormir nessa noite.","olha":"do castelo, a Serra da Estrela a sul.","loc":[["castelo-de-celorico-da-beira-com-a-respectiva-muralha-celorico-da-beira","Castelo de Celorico da Beira"]]},{"n":"Celorico da Beira → Fornos de Algodres","km":22,"p":[[40.637,-7.3922],[40.64,-7.45],[40.63,-7.5],[40.6225,-7.5386]],"dorme":"Fornos de Algodres","volta":"comboio na estação de Fornos de Algodres","h":"Um dia de aldeias de granito e pelourinhos. Fornos de Algodres fica num alto sobre o vale; a linha do comboio passa lá em baixo.","olha":"os pelourinhos pelo caminho: cada um foi o sinal de um concelho.","loc":[["pelourinho-de-algodres-fornos-de-algodres","Pelourinho de Algodres"]]},{"n":"Fornos de Algodres → Mangualde","km":22,"p":[[40.6225,-7.5386],[40.62,-7.6],[40.61,-7.69],[40.6022,-7.7677]],"dorme":"Mangualde","volta":"comboio na estação de Mangualde","h":"Entras no Dão. Mangualde tem um dos grandes palácios barrocos da Beira, o dos Condes de Anadia, com azulejos e jardim.","olha":"os azulejos do Palácio de Anadia.","loc":[["palacio-dos-condes-de-anadia-mangualde","Palácio dos Condes de Anadia"],["igreja-da-misericordia-mangualde","Igreja da Misericórdia"]]},{"n":"Mangualde → Nelas","km":18,"p":[[40.6022,-7.7677],[40.57,-7.8],[40.54,-7.84],[40.53,-7.8553]],"dorme":"Nelas","volta":"comboio na estação de Nelas","h":"Etapa curta, entre vinhas do Dão. Aproveita para ler sobre Sousa Mendes: depois de Bordéus foi chamado a Lisboa, castigado e afastado da carreira. Morreu pobre, em 1954.","olha":"as vinhas e as quintas do Dão.","loc":[]},{"n":"Nelas → Casa do Passal (Cabanas de Viriato)","km":20,"p":[[40.53,-7.8553],[40.51,-7.9],[40.49,-7.94],[40.4755,-7.9729]],"dorme":"Carregal do Sal","volta":"comboio na estação de Carregal do Sal","h":"Chegas a Cabanas de Viriato, a terra de Aristides de Sousa Mendes, e à Casa do Passal, onde viveu com a família. Esteve em ruína muitos anos e foi recuperada. Em 1966 Israel reconheceu-o como Justo entre as Nações e, em 2021, Portugal honrou-o no Panteão Nacional.","olha":"a fachada da casa: durante décadas foi o retrato do esquecimento a que o cônsul foi votado.","loc":[["casa-do-passal-tambem-denominada-vila-de-sao-cristovao-carregal-do-sal","Casa do Passal"]]}]};</script>
+<script src="../caminhos-laicos/caminho.js"></script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>
