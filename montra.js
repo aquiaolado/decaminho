@@ -46,7 +46,7 @@ T.forEach(function(x,i){if(x.la==null)return;var q=xy(x.la,x.lo);
  sv+='<g class="tp" data-i="'+i+'"><circle class="r" cx="'+q[0]+'" cy="'+q[1]+'" r="10" style="animation-delay:'+(i*.35%2.6)+'s"/><circle class="d" cx="'+q[0]+'" cy="'+q[1]+'" r="9"/></g>'});
 sv+='</svg>';
 el.innerHTML='<div class="gd" style="--n:'+Math.max(2,Math.min(4,mt))+'"><div class="cl ee">'+T.slice(0,mt).map(postal).join('')+'</div><div class="mc">'+sv+
- '<div class="lg"><span><i style="background:var(--acc)"></i>Em destaque</span>'+(O.length?'<span><i style="background:var(--mut)"></i>Outros '+O.length+' sítios: passe por cima</span>':'')+(N.length?'<span><i style="background:var(--acc2)"></i>Natureza e paisagem</span>':'')+'</div></div><div class="cl dd">'+
+ '<div class="lg"><span><i style="background:var(--acc)"></i>Em destaque</span>'+(O.length?'<span><i style="background:var(--mut)"></i>Outros '+O.length+' sítios: passe por cima</span>':'')+(N.length?'<span><i style="background:var(--acc2)"></i>Natureza e paisagem</span>':'')+(D.u?'<span><a href="#semlugar" style="color:inherit"><i style="border:1.5px dashed var(--acc)"></i>Sem lugar exato: '+D.u+' (lista por baixo)</a></span>':'')+'</div></div><div class="cl dd">'+
  T.slice(mt).map(function(x,j){return postal(x,j+mt)}).join('')+'</div></div><svg class="fi" aria-hidden="true"></svg><div class="pop" hidden></div>';
 var fi=el.querySelector('svg.fi'),pop=el.querySelector('.pop');
 function fios(){var B=el.getBoundingClientRect(),o='',mob=B.width<=900;
