@@ -675,6 +675,7 @@ def main():
     # páginas das terras; com a montra de cada concelho e uma página por freguesia (22 nov 2026, ferramentas/montras_site.py)
     from montras_site import Montras
     MONT = Montras(e, slug, curto)
+    if MONT.ok: MONT.urls_loc = MONT._urls_locais(M)
     lista = []
     nomes = {slug(c): c for c in MONT.concelhos()}
     nomes.update({slug(c): c for c in por_conc})  # o nome dos locais ganha quando só muda um acento
