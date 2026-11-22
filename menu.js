@@ -11,6 +11,7 @@
   var GRUPOS = [
     { id: 'descobrir', t: 'Descobrir', d: 'Tudo o que fizemos, à vista, sem precisar de mapa.', itens: [
       ['Ler um monumento', 'ler/', '92 esquemas interativos e o esquema do dia.'],
+      ['Como era', 'comoera/', '14 esquemas: a casa, a mesa, um dia na vida, o mosteiro, o mapa no tempo…'],
       ['Palavras e santos', 'palavras/', '412 palavras e 60 cartas dos santos com fotos reais.'],
       ['Séries de monumentos', 'series/', 'Vilas medievais, castelos da raia, pontes, moinhos…'],
       ['Lendas', 'lendas/', 'As lendas que se contam em cada terra, com a fonte.'],
@@ -69,7 +70,7 @@
     { id: 'visitar', n: 'Vou visitar', h: ['Prepara a visita antes de lá chegar.', 'Escolhe o monumento ou a terra. Aprende a ler o que vais ver, ensaia a visita e leva a lista no telemóvel.', 'Preparar a visita', '#jogar=visitar'],
       para: [['Ler um monumento', 'ler/', '92 esquemas: igreja, castelo, quinta, praia…'], ['A minha visita', 'palavras/#minhas', 'Guarda palavras, santos e esquemas para levar.'], ['Passeio a pé pronto', '#ir=pe', 'Évora, Guimarães, Tomar e muitas mais.'], ['Séries de monumentos', 'series/', 'O kit da vila medieval, os castelos da raia…']] },
     { id: 'professor', n: 'Professor', h: ['Prepara uma visita de estudo em minutos.', 'Monumento, ano e conceitos: fazemos o jogo, uma ligação e um QR para a turma, e a ficha para imprimir.', 'Preparar a minha visita', '#jogar=professor'],
-      para: [['Viagem de ensaio', '#jogar=ensaio', 'Percorre a ida na aula, etapa a etapa.'], ['Ler um monumento', 'ler/', 'Esquemas para projetar e explicar.'], ['Palavras do caminho', 'palavras/', '412 palavras com explicação simples.'], ['Jogos dos esquemas', 'ler/#jogos', 'Para a turma jogar em conjunto.']] },
+      para: [['Viagem de ensaio', '#jogar=ensaio', 'Percorre a ida na aula, etapa a etapa.'], ['Ler um monumento', 'ler/', 'Esquemas para projetar e explicar.'], ['Como era', 'comoera/', 'Como se vivia: casa, mesa, sociedade, mapa no tempo.'], ['Palavras do caminho', 'palavras/', '412 palavras com explicação simples.'], ['Jogos dos esquemas', 'ler/#jogos', 'Para a turma jogar em conjunto.']] },
     { id: 'aluno', n: 'Aluno', h: ['Joga com os monumentos.', 'Descobre onde está cada parte, adivinha o santo e junta selos no passaporte.', 'Começar a jogar', '#jogar=aluno'],
       para: [['Onde está?', 'ler/#jogos', 'Encontra a parte certa no esquema.'], ['Quem é este santo?', 'palavras/#jogo', '60 cartas com fotos reais.'], ['Passaporte e selos', 'passaporte/', 'Bronze, prata, ouro e platina.'], ['Viagem de ensaio', '#jogar=ensaio', 'A ida sem sair de casa.']] },
     { id: 'miudos', n: 'Com miúdos', h: ['Idas que não custam aos mais novos.', 'Paragens curtas, perguntas rápidas e histórias para ouvir no carro.', 'Jogar com eles', '#jogar=brincar'],
