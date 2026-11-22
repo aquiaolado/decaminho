@@ -16,7 +16,17 @@ for t in src:
     if m and t.get('estado') == 'escrito' and t.get('texto'):
         Q[m.group(1)] = t['texto']
         if t.get('nome'): N[m.group(1)] = t['nome']  # nome conhecido, mostrado primeiro (o oficial fica por baixo)
+# 22 nov 2026: locais sem Wikidata própria (lugares de memória do séc. XX, ids «memoria-…»): pela chave «lat,lon» do locais.js
+C = {}
+lug = pathlib.Path(sys.argv[1]).resolve().parent / 'lugares_patrimonio.json'
+if lug.exists():
+    pos = {x['id']: x for x in json.load(open(lug, encoding='utf-8'))['lugares']}
+    num = lambda v: str(int(v)) if float(v).is_integer() else json.dumps(v)
+    for t in src:
+        x = pos.get(t.get('lugar', ''))
+        if x and not re.match(r'pat-Q\d+$', x['id']) and t.get('estado') == 'escrito' and t.get('texto'):
+            C[num(x['lat']) + ',' + num(x['lon'])] = t['texto']
 out = ('// «Porquê parar» do De Caminho. Gerado por ferramentas/porque_site.py a partir de comum/porque_parar.json (asfeiras): '
-       'não editar à mão. Textos próprios, licença CC BY 4.0.\nconst PORQUE = ' + json.dumps({'q': Q, 'n': N}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+       'não editar à mão. Textos próprios, licença CC BY 4.0.\nconst PORQUE = ' + json.dumps({'q': Q, 'n': N, 'c': C}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 (raiz / 'porque.js').write_text(out, encoding='utf-8')
-print(len(Q), 'textos')
+print(len(Q) + len(C), 'textos')

@@ -19,7 +19,7 @@ for h in src:
         progs.append(h['programa'])
     d = h.get('data') or ''
     rows.append([h['titulo'], h['texto'], round(h['lat'], 5), round(h['lon'], 5), h['raio_m'], 1 if h.get('carro') else 0,
-                 progs.index(h['programa']), d[5:10] if len(d) == 10 else '', int(d[:4]) if len(d) == 10 else 0])
+                 progs.index(h['programa']), d[5:10] if len(d) == 10 else '', int(d[:4]) if d[:4].isdigit() else 0])  # 22 nov 2026: também só o ano
 out = ('// Histórias à volta do De Caminho. Gerado por ferramentas/historias_site.py a partir de comum/historias_lugar.json (asfeiras): '
        'não editar à mão. Textos próprios (CC BY 4.0), alguns a partir da Wikidata (CC0).\n'
        'const HISTORIAS = ' + json.dumps({'p': progs, 'h': rows}, ensure_ascii=False, separators=(',', ':')) + ';\n')

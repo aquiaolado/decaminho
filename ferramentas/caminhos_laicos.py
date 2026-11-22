@@ -30,7 +30,12 @@ LIBERDADE = {"id": "liberdade", "url": "caminho-da-liberdade", "nome": "Caminho 
 # Duplos: dois caminhos que se tocam ou continuam a mesma história
 DUPLOS = [["liberdade", "resistencia", "Duplo da Liberdade", "O 25 de Abril e as prisões que ele abriu."],
           ["liberdade", "linhas-de-torres", "Duplo do Tejo", "Os dois caminhos encontram-se em Alhandra."],
-          ["linhas-de-torres", "raia", "Duplo de 1810", "Almeida e as Linhas: o mesmo ano da invasão francesa."]]
+          ["linhas-de-torres", "raia", "Duplo de 1810", "Almeida e as Linhas: o mesmo ano da invasão francesa."],
+          # séc. XX (22 nov 2026, ferramentas/caminhos_seculo_xx.py)
+          ["republica", "liberdade", "Duplo das duas revoluções", "1910 e 1974: as duas acabam na Baixa de Lisboa."],
+          ["refugiados", "resistencia", "Duplo de fugir e resistir", "Os que fugiram da guerra e os que ficaram a lutar."],
+          ["terra", "abril-a-sul", "Duplo do Alentejo de Abril", "A terra e a canção: Baleizão e Grândola."],
+          ["luz", "geira", "Duplo das aldeias debaixo de água", "A Luz e Vilarinho da Furna, cobertas pelas barragens."]]
 
 
 def coords_locais():
@@ -193,6 +198,7 @@ def main():
     h.append(f'''<h2>Caminhos a pé</h2>
 <p class="lead">Como os caminhos de Santiago e de Fátima, mas laicos: {len(lista)} caminhos com um destino que tem sentido, uma história contada etapa a etapa, etapas de um dia e um passaporte com carimbos. Ao todo são cerca de {km} km.</p>
 <div class="card"><p><b>Como funciona.</b> Cada caminho tem carimbos que o telemóvel verifica no próprio aparelho (a tua posição não sai dele) e um certificado no fim. Podes fazê-los aos bocados, por qualquer ordem, ou em casa, somando os km que andas no teu bairro. Tudo fica guardado só neste aparelho; podes levá-lo para outro com a cópia do <a href="../passaporte/">passaporte</a>.</p></div>
+<p class="note">Os caminhos da República, dos Refugiados, da Terra, de Abril a Sul, da Liberdade e da Resistência fazem parte de <a href="../seculo-xx/">O século XX no caminho</a>, com a linha do tempo, as séries e os passeios na cidade.</p>
 <div class="cols" id="lista"></div>
 <h3>A tua coleção</h3>
 <p id="nfeitos" class="note"></p>

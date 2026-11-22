@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Caminho de Abril a Sul · De Caminho</title>
+<meta name="description" content="De Grândola a Setúbal a pé, cerca de 65 km em 3 etapas. Da terra da canção-senha à cidade de José Afonso. Com passaporte, carimbos e certificado.">
+<link rel="canonical" href="https://decaminho.pt/caminho-de-abril-a-sul/">
+<meta property="og:title" content="Caminho de Abril a Sul"><meta property="og:description" content="De Grândola a Setúbal a pé, cerca de 65 km em 3 etapas. Da terra da canção-senha à cidade de José Afonso. Com passaporte, carimbos e certificado."><meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/caminho-de-abril-a-sul/">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<link rel="stylesheet" href="../lib/leaflet/leaflet.css">
+<style>
+#mapa{height:360px;border-radius:16px;border:1px solid var(--line);margin:16px 0;background:var(--soft)}
+.etapa h3{margin-top:0}.etapa.nova{outline:3px solid var(--acc);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut);margin-bottom:10px}.meta b{color:var(--ink);font-weight:600}
+.carimbos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.carimbo{border:2px dashed var(--line);border-radius:14px;padding:12px;text-align:center;font-size:14px;background:var(--card)}
+.carimbo .sel{font:600 15px/1.2 Fraunces,serif;display:block;margin-bottom:6px}
+.carimbo.ok{border:2px solid var(--acc);color:var(--acc)}.carimbo.palavra{border-color:var(--acc2);color:var(--acc2)}
+main button{font:inherit;font-size:13px;border:0;border-radius:999px;padding:6px 12px;margin-top:6px;background:var(--acc);color:var(--on);cursor:pointer}
+main button.sec{background:var(--soft);color:var(--acc)}
+main input{font:inherit;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;max-width:320px}
+#cert{max-width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px;display:none}
+.estado{min-height:1.4em}.barra{height:10px;border-radius:99px;background:var(--soft);overflow:hidden;margin:10px 0}.barra i{display:block;height:100%;background:var(--acc);width:0}
+#casa-km{max-width:120px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../caminhos-laicos/">Caminhos a pé</a><a href="../passaporte/">Passaporte</a><a href="../sobre/">Sobre</a></nav>
+</header>
+<main>
+
+<p class="note" style="margin-bottom:4px"><a href="../caminhos-laicos/">Caminhos laicos</a> · Da terra da canção-senha à cidade de José Afonso</p>
+<h2>Caminho de Abril a Sul</h2>
+<p class="lead">«Grândola, Vila Morena» foi a senha do 25 de Abril. José Afonso escreveu-a depois de cantar, em 1964, numa coletividade operária de Grândola. Este caminho parte daí, desce o Sado por Alcácer do Sal e pela costa da Comporta até Tróia, e atravessa o rio de barco até Setúbal, a cidade onde Zeca viveu os últimos anos e onde morreu, em 1987.</p>
+<div class="card"><p><b>Como funciona.</b> Cerca de 65 km em três etapas, a última acabada de barco entre Tróia e Setúbal (confirma os horários). Terreno plano, entre montado, arrozais e dunas. Carimba o passaporte em cada paragem e, no fim, recebe o certificado. Podes fazê-lo aos bocados, em dias diferentes e por qualquer ordem.</p><p><b>O dia certo:</b> 25 de Abril, ou 23 de fevereiro, o dia em que José Afonso morreu.</p></div>
+<div id="mapa" role="img" aria-label="Mapa do Caminho de Abril a Sul"></div>
+<p class="note">Traçado aproximado, a pé, calculado no teu navegador com dados © OpenStreetMap (FOSSGIS), só entre os pontos do caminho. As distâncias ainda vão ser confirmadas a pé.</p>
+<h3 id="passaporte">O teu passaporte</h3>
+<p>Em cada carimbo, carrega em «Carimbar aqui»: o telemóvel vê onde estás e compara com o sítio do carimbo <b>no próprio aparelho</b>. A tua posição não é enviada para lado nenhum. Sem GPS, podes carimbar «de palavra»: fica de outra cor e conta na mesma, porque este é um certificado de honra.</p>
+<div class="carimbos" id="carimbos"></div>
+<p class="estado note" id="estado" aria-live="polite"></p>
+<div class="card">
+  <p><b>Certificado.</b> Precisas da partida (Grândola), da chegada (Setúbal) e de pelo menos 3 dos 5 carimbos. Ou de somar os 65 km em casa (ver abaixo).</p>
+  <label for="nome" class="note">O teu nome, como queres que apareça (fica só neste aparelho)</label><br>
+  <input id="nome" maxlength="60" autocomplete="name">
+  <p style="margin-top:10px"><button id="fazer">Ver o meu certificado</button> <button class="sec" id="guardar" hidden>Guardar imagem</button> <button class="sec" id="apagar">Apagar carimbos</button></p>
+  <canvas id="cert" width="1200" height="850" aria-label="Certificado do Caminho de Abril a Sul"></canvas>
+</div>
+<h3>As etapas</h3>
+<div id="etapas"></div>
+<h3 id="casa">Fazer em casa</h3>
+<div class="card"><p>Não podes ir já? Anda no teu bairro, no parque ou na passadeira e soma aqui os km de cada dia: avanças no mapa do caminho e, ao acabar cada etapa, abre-se a história dela para leres ou ouvires. Com os 65 km somados, recebes o certificado «feito em casa».</p>
+<div class="barra"><i id="casa-barra"></i></div><p id="casa-txt" class="note" aria-live="polite"></p>
+<label for="casa-km" class="note">Km que andei hoje</label><br><input id="casa-km" inputmode="decimal" placeholder="ex.: 4,5"> <button id="casa-somar">Somar</button>
+<ul id="casa-lista" class="note"></ul></div>
+<h3>Antes de ir</h3>
+<ul><li>Na península de Tróia há troços de areia: calçado confortável e água.</li><li>Confirma o horário do barco Tróia–Setúbal.</li></ul>
+<p class="note">Também te pode interessar: <a href="../caminho-da-liberdade/">Caminho da Liberdade</a> · <a href="../caminho-da-terra/">Caminho da Terra</a> · <a href="../caminhos-laicos/">todos os caminhos a pé</a>.</p>
+</main>
+<footer>Dados: Património Cultural, I.P. (Ulysses, SIPA), Wikidata (CC0), Wikipédia. Mapa e traçado © colaboradores do OpenStreetMap (ODbL), percurso pelo serviço FOSSGIS. Textos próprios, CC BY 4.0. · <a href="../privacidade/">Privacidade</a></footer>
+
+<script src="../lib/leaflet/leaflet.js"></script>
+<script src="../voz.js"></script>
+<script>window.CAMINHO={"id":"abril-a-sul","nome":"Caminho de Abril a Sul","de":"Grândola","para":"Setúbal","cor":"#9b1d20","cor2":"#c44536","lema":"O povo é quem mais ordena.","minimo":3,"carimbos":[["grandola","Grândola, a partida",38.17547,-8.56794,400],["alcacer","Alcácer do Sal",38.37298,-8.51379,400],["comporta","Comporta",38.38202,-8.80251,800],["troia","Tróia",38.48627,-8.88478,600],["setubal","Setúbal, a chegada",38.52187,-8.89776,400]],"etapas":[{"n":"Grândola → Alcácer do Sal","km":24,"p":[[38.1768,-8.569],[38.25,-8.55],[38.32,-8.53],[38.373,-8.5138]],"dorme":"Alcácer do Sal","volta":"autocarro para Grândola (confirma)","h":"Partes do centro de Grândola. Foi numa coletividade da vila, a Sociedade Musical Fraternidade Operária Grandolense, que José Afonso cantou em maio de 1964. A canção fala de uma terra de fraternidade, onde «o povo é quem mais ordena». À meia-noite e vinte de 25 de Abril de 1974 passou na Rádio Renascença e as tropas avançaram. Depois atravessas o montado de sobro até Alcácer do Sal, sobre o Sado.","olha":"a sede da coletividade, que guarda a lembrança da noite de 1964.","loc":[["igreja-de-nossa-senhora-da-assuncao-matriz-de-grandola-grandola","Matriz de Grândola"],["castelo-de-alcacer-do-sal-alcacer-do-sal","Castelo de Alcácer do Sal"]]},{"n":"Alcácer do Sal → Comporta","km":26,"p":[[38.373,-8.5138],[38.39,-8.6],[38.385,-8.7],[38.382,-8.8025]],"dorme":"Comporta ou Carrasqueira","volta":"autocarro (confirma)","h":"Pela margem do Sado, entre arrozais e salinas, até à Comporta. Nos anos 70 estas herdades também estiveram no centro da reforma agrária. Na Carrasqueira, os pescadores chegam aos barcos por cais de estacas de madeira.","olha":"as cegonhas nos arrozais e o cais palafítico da Carrasqueira.","loc":[]},{"n":"Comporta → Tróia → (barco) → Setúbal","km":15,"p":[[38.382,-8.8025],[38.43,-8.84],[38.4863,-8.8848],[38.5244,-8.8882]],"dorme":"Setúbal","volta":"comboio em Setúbal","h":"Pela península até Tróia, com as ruínas de uma fábrica romana de salga de peixe à beira-rio. Atravessas o Sado de barco e chegas a Setúbal. José Afonso viveu nesta região nos últimos anos e morreu em Setúbal a 23 de fevereiro de 1987. O parque com o seu nome fica perto do centro.","olha":"os golfinhos do Sado, se tiveres sorte, durante a travessia.","loc":[["ruinas-de-troia-grandola","Ruínas de Tróia"]]}]};</script>
+<script src="../caminhos-laicos/caminho.js"></script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>
