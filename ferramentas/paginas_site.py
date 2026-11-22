@@ -672,20 +672,28 @@ def main():
         p = raiz / m['url']; p.mkdir(parents=True, exist_ok=True)
         (p / 'index.html').write_text(pagina('../../', f'{nome} ({m["conc"]})', desc, '\n'.join(corpo), m['url'], ld), encoding='utf-8')
         urls.append(m['url'])
-    # páginas das terras
+    # páginas das terras; com a montra de cada concelho e uma página por freguesia (22 nov 2026, ferramentas/montras_site.py)
+    from montras_site import Montras
+    MONT = Montras(e, slug, curto)
     lista = []
-    for conc, ms in sorted(por_conc.items(), key=lambda kv: norm(kv[0])):
+    nomes = {slug(c): c for c in MONT.concelhos()}
+    nomes.update({slug(c): c for c in por_conc})  # o nome dos locais ganha quando só muda um acento
+    for conc in sorted(nomes.values(), key=norm):
+        ms = por_conc.get(conc, [])
         cls = [m for m in ms if m['g'] is not None]
-        if not cls: continue
+        if not cls and not MONT.tem(conc): continue
         u = f'terras/{slug(conc)}/'
         cont = [sum(1 for m in cls if m['g'] == i) for i in range(len(GRUPOS))]
         resumo = ', '.join(f'{n} {t.lower()}' for n, (t, _) in zip(cont, GRUPOS) if n)
         desc = f'O que ver em {conc}: {len(cls)} sítios de património classificado ou em vias de classificação ({resumo}), passeios a pé e o que fica no caminho.'
+        if not cls: desc = f'O que ver em {conc}: património, natureza, percursos e sabores da terra, freguesia a freguesia.'
         corpo = [f'<h2>O que ver em {e(conc)}</h2>',
-                 f'<p class="lead">{len(cls)} sítios de património classificado ou em vias de classificação, por ordem de importância.</p>',
+                 f'<p class="lead">{len(cls)} sítios de património classificado ou em vias de classificação, por ordem de importância, e a montra de cada freguesia.</p>' if cls else
+                 f'<p class="lead">O que ver em {e(conc)}, freguesia a freguesia.</p>',
                  f'<p><a class="btn" href="../../#pe={e(conc)};120"><b>Passear a pé em {e(conc)}</b></a> · <a href="../../#mapa">Abrir o mapa</a></p>']
         if slug(conc) in com_paragens:
             corpo.append(f'<p>📜 <a href="../../paragens/{slug(conc)}/">A história de {e(conc)} em poucas paragens</a>, do mais antigo ao mais recente.</p>')
+        corpo.append(MONT.bloco_concelho(conc, parte='topo'))
         for i, (t, _) in enumerate(GRUPOS):
             g = sorted((m for m in cls if m['g'] == i), key=lambda m: (not m['img'], not m['wp'], norm(m['nome'])))
             if not g: continue
@@ -696,6 +704,7 @@ def main():
                 corpo.append(f'<li>{ln}{" <span class=" + chr(34) + "note" + chr(34) + ">· " + e(m["freg"]) + "</span>" if m["freg"] else ""}</li>')
             if len(g) > 150: corpo.append(f'<li class="note">e mais {len(g) - 150}, no mapa.</li>')
             corpo.append('</ul>')
+        corpo.append(MONT.bloco_concelho(conc, parte='resto'))
         sab = [SABER['b'][i] for i in SABER['t'].get(conc, [])]
         if sab:
             corpo.append('<h3>Para saber mais</h3><p class="note">Obras de inventário desta terra (título, autor e ano). Procura-as na biblioteca municipal.</p><ul>' +
@@ -708,6 +717,7 @@ def main():
     corpo = ['<h2>Terras</h2>', '<p class="lead">O património de cada concelho de Portugal, por ordem de importância. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(c)}</a> <span class="note">· {n}</span></li>' for c, u, n in lista] + ['</ul>']
     (raiz / 'terras' / 'index.html').write_text(pagina('../', 'Terras', 'O que ver em cada concelho de Portugal: património classificado, passeios a pé e o que fica no caminho.', '\n'.join(corpo), 'terras/'), encoding='utf-8')
+    urls += MONT.paginas(M, pagina, raiz)
     urls += caminhos(M, PORQUE)
     urls += series_paginas(M, PORQUE)
     urls += estradas_paginas(M, PORQUE)
@@ -715,7 +725,7 @@ def main():
     urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + (['estradas/'] if 'estradas/' in urls else []) + (['paragens/'] if 'paragens/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
-    print(f'Páginas: {len(lista)} terras, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
+    print(f'Páginas: {len(lista)} terras, {sum(len(v) for v in MONT.por_conc.values()) if MONT.ok else 0} freguesias, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
 
 
 if __name__ == '__main__':

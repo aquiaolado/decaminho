@@ -25,6 +25,11 @@ respostas guardadas em memória e atribuição no rodapé. Sem rede, o site volt
 `terras/` (uma página por concelho), `locais/` (uma por monumento nacional, de interesse público ou património mundial) e `sitemap.xml` são gerados por `python3 ferramentas/paginas_site.py`, a partir do `locais.js` e do `lendas.js`: correr de novo sempre que estes mudarem. Cada página de local abre o mapa no sítio com `#ver=lat,lon`.
 Até ao lançamento suave as páginas levam `noindex`. No lançamento (dezembro de 2026, só quando o Paulo pedir): `python3 ferramentas/lancamento.py --publicar`, que gera as páginas sem `noindex`, tira-o do `index.html` e das páginas fixas, troca o `robots.txt` pelo público (com o sitemap) e o aviso de pré-visualização da página Sobre. Sem opções, `lancamento.py` só verifica o que está pronto. Depois do lançamento, `paginas_site.py` corre-se sempre com `--publico`.
 
+## Montras de cada concelho e freguesia (22 nov 2026)
+
+Cada concelho (`terras/<concelho>/`) e cada freguesia atual, CAOP 2025 (`terras/<concelho>/<freguesia>/`, 3 259 páginas) tem a sua montra: o património no mapa, natureza e paisagem, percursos, sabores da terra e onde provar, uma barra «montra completa» (sítios localizados 40 %, com foto 20 %, com texto 25 %, com horário 15 %), «Ajude a pôr X no mapa» com os sítios que conhecemos só pelo nome (botão para escrever e folha CSV para o Excel) e os vizinhos com quantos sítios cada um já mostra. Tom sempre positivo, sem tabelas de últimos. Servem também de link no e-mail a cada junta.
+Dois passos: `python3 ferramentas/montras_site.py ../asfeiras [unidades-por-junta.csv]` (põe cada local na freguesia pelo ponto, com `freguesias.js`, e grava `dados/montras/montras.json`); depois `python3 ferramentas/paginas_site.py`. Os nomes por localizar com cara de erro de leitura não aparecem, só contam no número (`nome_ok`). Regras: `docs/decaminho/montras.md` no asfeiras.
+
 ## Alojamento (.htaccess)
 
 Página de erro `404.html`, pastas sem listagem, compressão, cache longa para os ficheiros com versão no endereço (`locais.js`, `lendas.js`, `notas.js`, `extras.js`), tipos de letra e imagens da marca, e cabeçalhos de segurança (`Referrer-Policy`, `nosniff`, `Permissions-Policy`). A imagem de partilha `marca/partilha.png` gera-se a partir de `ferramentas/partilha.html` (captura de 1200×630).
