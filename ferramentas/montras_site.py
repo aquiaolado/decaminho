@@ -79,6 +79,16 @@ def nome_ok(n):
     return True
 
 
+def grau(c):
+    """Importância pela classificação, como os grupos do mapa: 0 mundial/nacional, 1 interesse público, 2 municipal, 3 em vias, 4 o resto."""
+    c = norm(c)
+    if 'mundial' in c or 'monumento nacional' in c or 'bem de interesse cultural' in c: return 0
+    if 'vias' in c or 'estudo' in c or 'incluido' in c: return 3
+    if 'interesse publico' in c: return 1
+    if 'municipal' in c or 'valor local' in c or 'valor regional' in c: return 2
+    return 4
+
+
 def calcular(asf, unid):
     F = js('freguesias.js')['f']
     C = js('concelhos.js')['c']
@@ -119,7 +129,7 @@ def calcular(asf, unid):
         c = freg(l['lat'], l['lon'])
         if not c: fora += 1; continue
         FG[c]['p'].append([l['nome'], l['lat'], l['lon'], l.get('tipo_lugar') or '', int(bool(l.get('imagem'))),
-                           int(l['id'] in H or l['id'] in PQ), int(bool(l.get('horario')))])
+                           int(l['id'] in H or l['id'] in PQ), int(bool(l.get('horario'))), l.get('imagem') or '', grau(l.get('classificacao'))])
     # natureza e paisagem: [nome, lat, lon, tipo]
     for n in ('lugares_natureza', 'lugares_geologia', 'lugares_osm'):
         for l in carrega(n)['lugares']:
@@ -136,7 +146,7 @@ def calcular(asf, unid):
     perc = json.load(open(raiz / 'percursos' / 'indice.json', encoding='utf-8'))['d']
     for p in perc:
         c = freg(p[2], p[3])
-        if c: FG[c].setdefault('r', []).append([p[1], p[2], p[3], p[4]])
+        if c: FG[c].setdefault('r', []).append([p[1], p[2], p[3], p[4], p[0]])
     # por localizar (pedidos às juntas): contagem e nomes que se podem mostrar
     nome2cod = {(norm(r['concelho']), norm(r['nome_curto'])): k for k, r in CAOP.items()}
     nloc = defaultdict(int)
@@ -146,7 +156,8 @@ def calcular(asf, unid):
             if not c: continue
             nloc[c] += 1
             if r['secção'] in ('A', 'C') and nome_ok(r['sítio']):
-                FG[c].setdefault('l', []).append([r['sítio'], r['secção']])
+                la, lo = r.get('lat ponto') or '', r.get('lon ponto') or ''
+                FG[c].setdefault('l', []).append([r['sítio'], r['secção']] + ([float(la), float(lo)] if r['secção'] == 'A' and la and lo else []))
     else:
         print('Aviso: sem', unid, '(os sítios por localizar ficam a zero)')
     for cod, r in CAOP.items():
@@ -233,9 +244,82 @@ class Montras:
             p = [x for g in fs for x in g['p']]; u = sum(g['u'] for g in fs)
             self.cc[c] = {'p': p, 'u': u, 'v': nota(p, u)}
         self.por_slug = {slug(c): c for c in self.cc}
+        self.anel = {f[1]: f[5] for f in js('freguesias.js')['f']}
+        self.anel_c = {c[1]: c[5] for c in js('concelhos.js')['c']}
+        self.pas = defaultdict(list)
+        try:
+            for x in json.loads((raiz / 'passeios' / 'indice.json').read_text(encoding='utf-8'))['d']: self.pas[x[8]].append(x)
+        except (OSError, ValueError): pass
 
     def tem(self, conc):
         return self.ok and self.slug(conc) in self.por_slug
+
+    GRAU = ['Monumento nacional', 'Interesse público', 'Interesse municipal', 'Em vias de classificação', '']
+
+    def _top(self, ps, urls_loc, n=8):
+        """Os mais importantes (com fotografia primeiro) para os postais; o resto vai como pontos no mapa."""
+        orden = sorted(ps, key=lambda x: (x[8] + (0 if x[7] else 1.5), -x[5], norm(x[0])))
+        top, cel = [], defaultdict(int)
+        for x in orden:  # no máximo 3 postais no mesmo sítio (~2 km), para a montra mostrar a terra toda e não só o centro
+            q = (round(x[1] * 50), round(x[2] * 40))
+            if (x[8] <= 3 or x[7]) and cel[q] < 3 and len(top) < n: top.append(x); cel[q] += 1
+        for x in orden:
+            if len(top) >= n: break
+            if (x[8] <= 3 or x[7]) and x not in top: top.append(x)
+        ids = {id(x) for x in top}
+        item = lambda x: {k: v for k, v in {'n': self.curto(x[0]), 'la': x[1], 'lo': x[2], 'img': x[7], 'c': self.GRAU[x[8]] or NOME_T.get(x[3], x[3]).capitalize(),
+                                            'u': urls_loc.get((x[0], round(x[1], 4), round(x[2], 4)))}.items() if v not in (None, '')}
+        return [item(x) for x in top], [item(x) for x in orden if id(x) not in ids][:500]
+
+    def _nat(self, ns):
+        return [{'n': x[0], 'la': x[1], 'lo': x[2], 'c': NOME_T.get(x[3], x[3].replace('_', ' ')).capitalize(), 'e': _ico(x[3])} for x in ns][:150]
+
+    def ilustrada(self, conc=None, g=None, urls_loc=None, pre='../../'):
+        """A montra ilustrada (opção D): mapa desenhado, postais dos mais importantes, outros sítios por cima. Desenhada pelo montra.js."""
+        if not self.ok: return ''
+        urls_loc = urls_loc or {}
+        if g is None:
+            conc = self.por_slug.get(self.slug(conc), conc)
+            fs = self.por_conc.get(conc)
+            if not fs: return ''
+            anel = self.anel_c.get(fs[0]['cod'][:4]) or [t for f in fs for t in self.anel.get(f['cod'], [])]
+            top, outros = self._top([x for f in fs for x in f['p']], urls_loc)
+            D = {'nome': conc, 'c': anel, 'f': [{'n': f['nome'], 'u': f['s'] + '/', 'k': len(f['p']), 'r': self.anel.get(f['cod'], [])} for f in fs],
+                 't': top, 'o': outros, 'n': self._nat([x for f in fs for x in f['n']])}
+        else:
+            F = self.D['f']
+            top, outros = self._top(g['p'], urls_loc)
+            nat = self._nat(g['n'])
+            if len(top) < 6:  # freguesias com pouco património: a natureza e o que falta localizar também vão para os postais
+                k = 6 - len(top); top += nat[:k]; nat = nat[k:]
+                for x in g.get('l', [])[:max(0, 8 - len(top))]:
+                    top.append({'n': x[0], 'f': 1, **({'la': x[2], 'lo': x[3]} if len(x) > 2 else {})})
+            usados = {(t.get('la'), t.get('lo')) for t in top}
+            D = {'nome': g['nome'], 'c': self.anel.get(g['cod'], []), 't': top, 'o': outros, 'n': [x for x in nat if (x['la'], x['lo']) not in usados],
+                 'v': [{'n': F[c]['nome'], 'u': self.url_f(F[c]), 'k': len(F[c]['p']), 'r': self.anel.get(c, [])} for c in g['viz'] if c in F]}
+        if not D['c']: return ''
+        dados = json.dumps(D, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+        return (f'<div class="mtl" id="montra" data-pre="{pre}"></div><script type="application/json" id="mtd">{dados}</script>'
+                f'<script src="{pre}montra.js?v=1" defer></script>')
+
+    def passeio(self, conc, g=None, pre='../../'):
+        """Sugestão de passeio logo a seguir à montra: passeio a pé pronto do concelho e percurso pedestre da freguesia."""
+        e = self.e
+        conc = self.por_slug.get(self.slug(conc), conc)
+        pas = sorted(self.pas.get(conc, []), key=lambda x: x[4])
+        per = (g.get('r', []) if g else [x for f in self.por_conc.get(conc, []) for x in f.get('r', [])])
+        o = []
+        if pas:
+            x = pas[0]
+            o.append(f'<a class="card" style="display:block;text-decoration:none;color:inherit" href="{pre}percurso/#pe-{e(x[0])}"><b>🚶 Passeio a pé sugerido{" em " + e(x[1]) if g else ""}</b><br>'
+                     f'{e(x[1])}, {x[4] // 60} h · {str(x[6]).replace(".", ",")} km · {x[7]} paragens<br><span class="note">Passa por {e(x[9])}</span></a>')
+        if per:
+            x = per[0]
+            o.append(f'<a class="card" style="display:block;text-decoration:none;color:inherit" href="{pre}percurso/#{e(x[4])}"><b>🥾 Percurso pedestre</b><br>{e(x[0])}{" · " + str(x[3]).replace(".", ",") + " km" if x[3] else ""}'
+                     f'<br><span class="note">Com o traçado, GPS e voz, também sem rede.</span></a>')
+        if not o: return ''
+        return ('<h3>Para começar</h3>' + ''.join(o) +
+                f'<p class="note"><a href="{pre}percurso/#cidade">Todos os passeios a pé</a> · <a href="{pre}percurso/">Percursos pedestres</a></p>')
 
     def concelhos(self):
         return sorted(self.por_conc) if self.ok else []
@@ -254,6 +338,8 @@ class Montras:
         fs = sorted(self.por_conc[conc], key=lambda g: norm(g['nome']))
         o = [CSS, f'<div class="card mt"><b>A montra de {e(conc)} está {estado(c["v"])}</b>', _barra(c['v'], len(c['p']), c['u'], c['p']),
              f'<p class="note" style="margin:10px 0 0">Quem vai de passagem escolhe onde parar pelo que vê no mapa. Cada sítio que a câmara, as juntas ou quem cá vive nos ajudarem a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>']
+        o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
+        o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)
         if parte == 'resto': o = []
         o.append(f'<h3>As freguesias de {e(conc)} ({len(fs)})</h3><div class="chips">' + ''.join(
@@ -266,7 +352,7 @@ class Montras:
         per = [x for g in fs for x in g.get('r', [])]
         if per:
             o.append(f'<h3>Percursos pedestres ({len(per)})</h3><ul class="ml">' + ''.join(
-                f'<li>🥾 <a href="{pre}#ver={x[1]},{x[2]}">{e(x[0])}</a>{" <small>· " + str(x[3]).replace(".", ",") + " km</small>" if x[3] else ""}</li>' for x in per[:20]) + '</ul>')
+                f'<li>🥾 <a href="{pre}{"percurso/#" + x[4] if len(x) > 4 else "#ver=" + str(x[1]) + "," + str(x[2])}">{e(x[0])}</a>{" <small>· " + str(x[3]).replace(".", ",") + " km</small>" if x[3] else ""}</li>' for x in per[:20]) + '</ul>')
         o.append(f'<p><a class="btn sec" href="{pre}#pe={e(conc)};60">Passear a pé em {e(conc)}</a></p>')
         o.append(self._sabores(conc, [x for g in fs for x in g['x']], pre))
         viz = [v for v in self.D['c'].get(conc, {}).get('viz', []) if v in self.cc]
@@ -302,6 +388,8 @@ class Montras:
                      f'<h2>{e(nome)}</h2>', f'<p class="lead">O que ver e fazer na freguesia de {e(nome)}, concelho de {e(conc)}.</p>']
                 o.append(f'<div class="card mt"><b>A montra de {e(nome)} está {estado(g["v"])}</b>' + _barra(g['v'], n, g['u'], g['p']) +
                          '<p class="note" style="margin:10px 0 0">Cada sítio que a junta ou quem cá vive nos ajudar a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>')
+                o.append(self.ilustrada(g=g, urls_loc=urls_loc, pre=pre))
+                o.append(self.passeio(conc, g, pre))
                 vis = sorted(g['p'], key=lambda x: (-x[4] - x[5], norm(x[0])))
                 if vis:
                     o.append(f'<h3>Património ({n})</h3><ul class="ml">')
@@ -317,7 +405,7 @@ class Montras:
                         f'<li>{_ico(x[3])} <a href="{pre}#ver={x[1]},{x[2]}">{e(x[0])}</a> <small>· {e(NOME_T.get(x[3], x[3].replace("_", " ")))}</small></li>' for x in g['n'][:30]) + '</ul>')
                 if g.get('r'):
                     o.append(f'<h3>Percursos pedestres</h3><ul class="ml">' + ''.join(
-                        f'<li>🥾 <a href="{pre}#ver={x[1]},{x[2]}">{e(x[0])}</a>{" <small>· " + str(x[3]).replace(".", ",") + " km</small>" if x[3] else ""}</li>' for x in g['r'][:15]) + '</ul>')
+                        f'<li>🥾 <a href="{pre}{"percurso/#" + x[4] if len(x) > 4 else "#ver=" + str(x[1]) + "," + str(x[2])}">{e(x[0])}</a>{" <small>· " + str(x[3]).replace(".", ",") + " km</small>" if x[3] else ""}</li>' for x in g['r'][:15]) + '</ul>')
                 if not (vis or g['n'] or g.get('r')):
                     o.append(f'<p>Ainda não temos no mapa nenhum sítio de {e(nome)}. Conhece algum que valha a pena? <a href="mailto:estamos@decaminho.pt?subject={e("Património de " + nome + " (" + conc + ")")}">Diga-nos</a>.</p>')
                 o.append(self._sabores(conc, g['x'], pre))
