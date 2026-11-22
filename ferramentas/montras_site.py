@@ -79,6 +79,24 @@ def nome_ok(n):
     return True
 
 
+def nome_d_ok(n):
+    """Sítios só descritos (secção D): aceita uma palavra só («Cruzeiro»), com as mesmas regras contra o OCR."""
+    if not n or len(n) < 4 or len(n) > 60: return False
+    if re.search(r'[:;|\\/@#*_=<>{}\[\]~^]|\.\s|\s\.|\d{3,}', n): return False
+    p = norm(n).split()
+    return bool(p) and p[0] in TIPOS_OK and not any(len(w) == 1 and w not in ('e', 'a', 'o') for w in p)
+
+
+# tipos dos pedidos às juntas, para contar os sítios cujo nome ainda não se mostra (singular, plural)
+TIPO_PAL = {'cap': ('capela', 'capelas'), 'capela': ('capela', 'capelas'), 'casa': ('casa', 'casas'), 'igr': ('igreja', 'igrejas'), 'igreja': ('igreja', 'igrejas'),
+            'cruz': ('cruzeiro', 'cruzeiros'), 'fonte': ('fonte', 'fontes'), 'arq': ('vestígio arqueológico', 'vestígios arqueológicos'),
+            'arqueologia': ('vestígio arqueológico', 'vestígios arqueológicos'), 'moinho': ('moinho', 'moinhos'), 'ponte': ('ponte', 'pontes'),
+            'mon': ('monumento', 'monumentos'), 'castelo': ('castelo', 'castelos'), 'torre': ('torre', 'torres'), 'conv': ('convento', 'conventos'),
+            'pel': ('pelourinho', 'pelourinhos'), 'mus': ('museu', 'museus'), 'museu': ('museu', 'museus'), 'edif': ('edifício', 'edifícios'),
+            'mir': ('miradouro', 'miradouros'), 'praia': ('praia', 'praias'), 'natureza': ('sítio natural', 'sítios naturais'), 'nat': ('sítio natural', 'sítios naturais'),
+            'fortificação': ('fortificação', 'fortificações'), 'cem': ('cemitério', 'cemitérios'), 'arv': ('árvore', 'árvores'), 'jardim': ('jardim', 'jardins')}
+
+
 def grau(c):
     """Importância pela classificação, como os grupos do mapa: 0 mundial/nacional, 1 interesse público, 2 municipal, 3 em vias, 4 o resto."""
     c = norm(c)
@@ -155,7 +173,11 @@ def calcular(asf, unid):
             c = nome2cod.get((norm(r['concelho']), norm(r['junta'])))
             if not c: continue
             nloc[c] += 1
-            if r['secção'] in ('A', 'C') and nome_ok(r['sítio']):
+            mostra = nome_ok(r['sítio']) if r['secção'] in ('A', 'B', 'C') else nome_d_ok(r['sítio'])
+            if not mostra:  # o nome fica por confirmar: só conta, pelo tipo
+                t = TIPO_PAL.get((r.get('tipo') or '').strip(), ('sítio', 'sítios'))[0]
+                lx = FG[c].setdefault('lx', {}); lx[t] = lx.get(t, 0) + 1
+            if mostra:
                 la, lo = r.get('lat ponto') or '', r.get('lon ponto') or ''
                 FG[c].setdefault('l', []).append([r['sítio'], r['secção']] + ([float(la), float(lo)] if r['secção'] == 'A' and la and lo else []))
     else:
@@ -220,7 +242,7 @@ def _barra(v, n, u, p):
     foto = sum(x[4] for x in p); hor = sum(x[6] for x in p)
     largura = 3 if v == 0 and (n or u) else (v or 0)
     return (f'<div class="barra" role="img" aria-label="Montra completa a {v or 0} %"><i style="width:{largura}%"></i></div>'
-            f'<div class="kk"><div><b>{n}</b>no mapa</div><div><b>{u}</b>por localizar</div><div><b>{foto}</b>com foto</div><div><b>{hor}</b>com horário</div></div>')
+            f'<div class="kk"><div><b>{n}</b>no mapa</div><div><b>{u}</b>sem lugar exato</div><div><b>{foto}</b>com foto</div><div><b>{hor}</b>com horário</div></div>')
 
 
 class Montras:
@@ -284,7 +306,7 @@ class Montras:
             if not fs: return ''
             anel = self.anel_c.get(fs[0]['cod'][:4]) or [t for f in fs for t in self.anel.get(f['cod'], [])]
             top, outros = self._top([x for f in fs for x in f['p']], urls_loc)
-            D = {'nome': conc, 'c': anel, 'f': [{'n': f['nome'], 'u': f['s'] + '/', 'k': len(f['p']), 'r': self.anel.get(f['cod'], [])} for f in fs],
+            D = {'nome': conc, 'u': self.cc[conc]['u'], 'c': anel, 'f': [{'n': f['nome'], 'u': f['s'] + '/', 'k': len(f['p']), 'r': self.anel.get(f['cod'], [])} for f in fs],
                  't': top, 'o': outros, 'n': self._nat([x for f in fs for x in f['n']])}
         else:
             F = self.D['f']
@@ -295,12 +317,38 @@ class Montras:
                 for x in g.get('l', [])[:max(0, 8 - len(top))]:
                     top.append({'n': x[0], 'f': 1, **({'la': x[2], 'lo': x[3]} if len(x) > 2 else {})})
             usados = {(t.get('la'), t.get('lo')) for t in top}
-            D = {'nome': g['nome'], 'c': self.anel.get(g['cod'], []), 't': top, 'o': outros, 'n': [x for x in nat if (x['la'], x['lo']) not in usados],
+            D = {'nome': g['nome'], 'u': g['u'], 'c': self.anel.get(g['cod'], []), 't': top, 'o': outros, 'n': [x for x in nat if (x['la'], x['lo']) not in usados],
                  'v': [{'n': F[c]['nome'], 'u': self.url_f(F[c]), 'k': len(F[c]['p']), 'r': self.anel.get(c, [])} for c in g['viz'] if c in F]}
         if not D['c']: return ''
         dados = json.dumps(D, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
         return (f'<div class="mtl" id="montra" data-pre="{pre}"></div><script type="application/json" id="mtd">{dados}</script>'
-                f'<script src="{pre}montra.js?v=1" defer></script>')
+                f'<script src="{pre}montra.js?v=2" defer></script>')
+
+    def _plural(self, lx):
+        pl = {v[0]: v[1] for v in TIPO_PAL.values()}; pl['sítio'] = 'sítios'
+        return ', '.join(f'{n} {pl.get(t, t) if n > 1 else t}' for t, n in sorted(lx.items(), key=lambda kv: -kv[1]))
+
+    def sem_lugar(self, conc=None, g=None, pre='../../'):
+        """Logo a seguir ao mapa: o que existe mas ainda não está no mapa, à vista (o Paulo, 22 nov: «parece que desaparecem»)."""
+        e = self.e
+        if g is not None:
+            if not g['u']: return ''
+            l, lx = g.get('l', []), g.get('lx', {})
+            o = [f'<div class="card" id="semlugar"><b>Património no mapa: {len(g["p"])} · Sem lugar exato: {g["u"]}</b>',
+                 f'<p class="note" style="margin:4px 0 8px">Estes sítios existem em {e(g["nome"])}, mas ainda não sabemos onde ficam ao certo, por isso não aparecem no mapa.</p>']
+            if l:
+                o.append('<div class="chips">' + ''.join(f'<a href="#ajudar" style="border-style:dashed">{e(x[0])}{" (sem nome próprio)" if x[1] == "D" and len(x[0].split()) < 3 else ""}{" · aqui?" if len(x) > 2 else ""}</a>' for x in l[:80]) + '</div>')
+                if len(l) > 80: o.append(f'<p class="note">E mais {len(l) - 80} na lista de baixo.</p>')
+            if lx: o.append(f'<p class="note">{"E mais " if l else ""}{sum(lx.values())} com o nome por confirmar: {e(self._plural(lx))}.</p>')
+            o.append('<p style="margin:6px 0 0"><a class="btn" href="#ajudar">Sabe onde fica? Ajude a pôr no mapa</a></p></div>')
+            return '\n'.join(o)
+        conc = self.por_slug.get(self.slug(conc), conc)
+        fs = sorted((f for f in self.por_conc.get(conc, []) if f['u']), key=lambda f: -f['u'])
+        if not fs: return ''
+        c = self.cc[conc]
+        return (f'<div class="card" id="semlugar"><b>Património no mapa: {len(c["p"])} · Sem lugar exato: {c["u"]}</b>'
+                f'<p class="note" style="margin:4px 0 8px">Sítios que existem em {e(conc)} mas ainda não sabemos onde ficam ao certo, por isso não aparecem no mapa. Cada freguesia tem a sua lista:</p><div class="chips">'
+                + ''.join(f'<a href="{f["s"]}/#semlugar" style="border-style:dashed">{e(f["nome"])} · {f["u"]}</a>' for f in fs) + '</div></div>')
 
     def passeio(self, conc, g=None, pre='../../'):
         """Sugestão de passeio logo a seguir à montra: passeio a pé pronto do concelho e percurso pedestre da freguesia."""
@@ -339,6 +387,7 @@ class Montras:
         o = [CSS, f'<div class="card mt"><b>A montra de {e(conc)} está {estado(c["v"])}</b>', _barra(c['v'], len(c['p']), c['u'], c['p']),
              f'<p class="note" style="margin:10px 0 0">Quem vai de passagem escolhe onde parar pelo que vê no mapa. Cada sítio que a câmara, as juntas ou quem cá vive nos ajudarem a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>']
         o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
+        o.append(self.sem_lugar(conc, pre=pre))
         o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)
         if parte == 'resto': o = []
@@ -389,6 +438,7 @@ class Montras:
                 o.append(f'<div class="card mt"><b>A montra de {e(nome)} está {estado(g["v"])}</b>' + _barra(g['v'], n, g['u'], g['p']) +
                          '<p class="note" style="margin:10px 0 0">Cada sítio que a junta ou quem cá vive nos ajudar a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>')
                 o.append(self.ilustrada(g=g, urls_loc=urls_loc, pre=pre))
+                o.append(self.sem_lugar(g=g, pre=pre))
                 o.append(self.passeio(conc, g, pre))
                 vis = sorted(g['p'], key=lambda x: (-x[4] - x[5], norm(x[0])))
                 if vis:
@@ -429,8 +479,8 @@ class Montras:
         o = [f'<h3 id="ajudar">Ajude a pôr {e(nome)} no mapa</h3>',
              f'<p class="note" style="margin-top:0">Sabemos que existem {g["u"]} sítios de património em {e(nome)} que ainda não estão no mapa, porque não sabemos ao certo onde ficam' + (', se ainda existem ou como se chamam.' if g['u'] > len(l) else '.') + '</p>']
         if l:
-            o.append('<ul class="ml">' + ''.join(f'<li>{e(x[0])} <small>· {"achamos que sabemos onde fica: está certo?" if x[1] == "A" else "onde fica?"}</small></li>' for x in l[:25]) + '</ul>')
-            if g['u'] > min(len(l), 25): o.append(f'<p class="note">E mais {g["u"] - min(len(l), 25)} que a junta pode ajudar a identificar.</p>')
+            o.append('<ul class="ml">' + ''.join(f'<li>{e(x[0])} <small>· {"achamos que sabemos onde fica: está certo?" if x[1] == "A" else "ainda existe? onde fica?" if x[1] == "D" else "onde fica?"}</small></li>' for x in l[:200]) + '</ul>')
+        if g.get('lx'): o.append(f'<p class="note">E mais {sum(g["lx"].values())} com o nome por confirmar ({e(self._plural(g["lx"]))}): a folha da junta traz a lista completa.</p>')
         assunto = f'Património de {nome} ({conc})'
         corpo = 'Nome do sítio | onde fica (morada, lugar ou ponto no mapa) | visita-se? quando? | fotografia (se puder)\n\n'
         from urllib.parse import quote
