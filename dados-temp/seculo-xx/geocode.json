@@ -1,0 +1,1790 @@
+{
+ "fonte": "Nominatim (OpenStreetMap, ODbL)",
+ "data": "2026-11-22",
+ "pesquisas": [
+  {
+   "pesquisa": "Rua Sampaio e Pina, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Rua Sampaio e Pina, São Sebastião da Pedreira, Campo Pequeno, Avenidas Novas, Lisboa, 1070-241, Portugal",
+     "lat": "38.7271886",
+     "lon": "-9.1571590",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 98181692
+    }
+   ]
+  },
+  {
+   "pesquisa": "Rua Capelo, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Rua Capelo, Chiado, Santa Maria Maior, Madalena, Lisboa, 1200-087, Portugal",
+     "lat": "38.7097254",
+     "lon": "-9.1408152",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 20939379
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu do Posto de Comando do MFA, Pontinha",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Posto de Comando do MFA, Estrada Militar, Bairro Padre Cruz, Carnide, Pontinha e Famões, Lisboa, 1675-101, Portugal",
+     "lat": "38.7673041",
+     "lon": "-9.1964655",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 461640436
+    }
+   ],
+   "pesquisa_usada": "Posto de Comando do MFA"
+  },
+  {
+   "pesquisa": "Regimento de Engenharia n.º 1, Pontinha",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Posto de Comando do MFA, Estrada Militar, Bairro Padre Cruz, Carnide, Pontinha e Famões, Lisboa, 1675-101, Portugal",
+     "lat": "38.7673041",
+     "lon": "-9.1964655",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 461640436
+    }
+   ]
+  },
+  {
+   "pesquisa": "Escola Prática de Cavalaria, Santarém",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Avenida da Escola Prática de Cavalaria, São Nicolau, Cidade de Santarém, Santarém, 2000-210, Portugal",
+     "lat": "39.2229718",
+     "lon": "-8.6999297",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 95386697
+    },
+    {
+     "display_name": "Avenida da Escola Prática de Cavalaria, Marvila, Cidade de Santarém, Santarém, 2000-241, Portugal",
+     "lat": "39.2321333",
+     "lon": "-8.6869511",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 1174569966
+    }
+   ]
+  },
+  {
+   "pesquisa": "Sociedade Musical Fraternidade Operária Grandolense, Grândola",
+   "origem": "pedido",
+   "resultados": []
+  },
+  {
+   "pesquisa": "Estádio 1.º de Maio, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Estádio 1º de Maio, Avenida Doutor Viriato Amaral Nunes, São José de São Lázaro, Braga (São José de São Lázaro e São João do Souto), Braga, 4711-909, Portugal",
+     "lat": "41.5389888",
+     "lon": "-8.4206404",
+     "class": "leisure",
+     "type": "stadium",
+     "osm_type": "way",
+     "osm_id": 22660087
+    },
+    {
+     "display_name": "Estádio 1º de Maio, Rua Silva e Albuquerque, Campo Grande, Alvalade, Lisboa, 1700-360, Portugal",
+     "lat": "38.7510717",
+     "lon": "-9.1391250",
+     "class": "leisure",
+     "type": "stadium",
+     "osm_type": "way",
+     "osm_id": 304101955
+    },
+    {
+     "display_name": "Estádio 1º de Maio, Avenida do Rio de Janeiro, São João de Brito, Campo Grande, Alvalade, Lisboa, 1700-356, Portugal",
+     "lat": "38.7530652",
+     "lon": "-9.1380185",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 6389323322
+    }
+   ],
+   "pesquisa_usada": "Estádio 1º de Maio"
+  },
+  {
+   "pesquisa": "Estação do Rossio, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Lisboa - Rossio, Praça dos Restauradores, Santa Justa, Santa Maria Maior, Madalena, Lisboa, 1250-187, Portugal",
+     "lat": "38.7145909",
+     "lon": "-9.1418412",
+     "class": "railway",
+     "type": "station",
+     "osm_type": "node",
+     "osm_id": 10784361759
+    }
+   ]
+  },
+  {
+   "pesquisa": "Café Chave d'Ouro, Rossio, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Chave D'Ouro, 56, Calçada de São Vicente, São Vicente de Fora, Graça, São Vicente, Lisboa, 1100-569, Portugal",
+     "lat": "38.7138593",
+     "lon": "-9.1280696",
+     "class": "amenity",
+     "type": "restaurant",
+     "osm_type": "node",
+     "osm_id": 4816775622
+    },
+    {
+     "display_name": "Chave D'ouro, 18, Rua da Bela Vista à Lapa, Lapa, Prazeres, Estrela, Lisboa, 1200-612, Portugal",
+     "lat": "38.7126962",
+     "lon": "-9.1586107",
+     "class": "amenity",
+     "type": "restaurant",
+     "osm_type": "node",
+     "osm_id": 4699426193
+    },
+    {
+     "display_name": "União Cultural Recreativa da Chamboeira, Rua da Fonte, Chamboeira, Bucelas, Loures, Lisboa, 2670-674, Portugal",
+     "lat": "38.9103367",
+     "lon": "-9.1667097",
+     "class": "amenity",
+     "type": "cafe",
+     "osm_type": "way",
+     "osm_id": 933486248
+    }
+   ],
+   "pesquisa_usada": "Chave d'Ouro, Lisboa"
+  },
+  {
+   "pesquisa": "Praça D. Pedro IV, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Praça Dom Pedro IV, Santa Justa, Santa Maria Maior, Madalena, Lisboa, Portugal",
+     "lat": "38.7137564",
+     "lon": "-9.1393431",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 1317749306
+    },
+    {
+     "display_name": "Praça Dom Pedro IV, Santa Justa, Santa Maria Maior, Madalena, Lisboa, 1100-202, Portugal",
+     "lat": "38.7138717",
+     "lon": "-9.1390525",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 1313428454
+    },
+    {
+     "display_name": "Praça Dom Pedro IV, Santa Justa, Santa Maria Maior, Madalena, Lisboa, 1100-201, Portugal",
+     "lat": "38.7143807",
+     "lon": "-9.1397826",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 396118601
+    }
+   ]
+  },
+  {
+   "pesquisa": "Regimento de Infantaria 3, Beja",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Regimento de Infantaria n.º 1, Beja (Santiago Maior e São João Baptista), Beja, 7800-906, Portugal",
+     "lat": "37.9978928",
+     "lon": "-7.8647856",
+     "class": "landuse",
+     "type": "military",
+     "osm_type": "way",
+     "osm_id": 67181208
+    },
+    {
+     "display_name": "Carreira de Tiro do Regimento de Infantaria 3, Santa Clara de Louredo, Beja, Portugal",
+     "lat": "37.9379264",
+     "lon": "-7.8632456",
+     "class": "landuse",
+     "type": "military",
+     "osm_type": "way",
+     "osm_id": 376087720
+    },
+    {
+     "display_name": "Convento de São Francisco, Rua Dom Nuno Alvares Pereira, Beja (Salvador e Santa Maria da Feira), Beja, 7800-031, Portugal",
+     "lat": "38.0127381",
+     "lon": "-7.8600481",
+     "class": "building",
+     "type": "yes",
+     "osm_type": "relation",
+     "osm_id": 1468306
+    }
+   ],
+   "pesquisa_usada": "Regimento de Infantaria Beja"
+  },
+  {
+   "pesquisa": "Quartel, Beja",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Rua do Quartel da GNR, Almodôvar, Beja, 7700-069, Portugal",
+     "lat": "37.5106031",
+     "lon": "-8.0624523",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 186002733
+    },
+    {
+     "display_name": "Monte Quartel Mestre, Rua António Aleixo, Nossa Senhora das Neves, Beja, 7800-650, Portugal",
+     "lat": "38.0197070",
+     "lon": "-7.8046923",
+     "class": "place",
+     "type": "house",
+     "osm_type": "node",
+     "osm_id": 10566553536
+    },
+    {
+     "display_name": "Monte Quartel Mestre de Cima, IP 8;EN 260, Maria do Vale, Nossa Senhora das Neves, Beja, 7800-650, Portugal",
+     "lat": "38.0223887",
+     "lon": "-7.8070253",
+     "class": "place",
+     "type": "house",
+     "osm_type": "node",
+     "osm_id": 10566553495
+    }
+   ]
+  },
+  {
+   "pesquisa": "Praia dos Pescadores, Ericeira",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Praia dos Pescadores, Ericeira, Mafra, Lisboa, Portugal",
+     "lat": "38.9643056",
+     "lon": "-9.4185482",
+     "class": "natural",
+     "type": "beach",
+     "osm_type": "way",
+     "osm_id": 1342511938
+    }
+   ]
+  },
+  {
+   "pesquisa": "Monumento aos Mortos da Grande Guerra, Avenida da Liberdade, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Monumento aos Mortos da Grande Guerra, Avenida da Liberdade, São José, Santo António, Madalena, Lisboa, 1269-050, Portugal",
+     "lat": "38.7195042",
+     "lon": "-9.1452644",
+     "class": "historic",
+     "type": "monument",
+     "osm_type": "way",
+     "osm_id": 663347632
+    }
+   ]
+  },
+  {
+   "pesquisa": "Monumento a Catarina Eufémia, Baleizão",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Catarina Eufémia, CM 1032, Aldeia Nova, Baleizão, Beja, 7800-611, Portugal",
+     "lat": "38.0267145",
+     "lon": "-7.7232989",
+     "class": "historic",
+     "type": "memorial",
+     "osm_type": "way",
+     "osm_id": 1341420616
+    },
+    {
+     "display_name": "Catarina Eufémia, Largo de Catarina Eufémia, Aldeia Velha, Baleizão, Beja, 7800-611, Portugal",
+     "lat": "38.0254780",
+     "lon": "-7.7142370",
+     "class": "historic",
+     "type": "memorial",
+     "osm_type": "node",
+     "osm_id": 8458834886
+    }
+   ],
+   "pesquisa_usada": "Catarina Eufémia, Baleizão"
+  },
+  {
+   "pesquisa": "Baleizão, Beja",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Baleizão, Beja, 7800-611, Portugal",
+     "lat": "38.0247379",
+     "lon": "-7.7181688",
+     "class": "boundary",
+     "type": "administrative",
+     "osm_type": "relation",
+     "osm_id": 6431937
+    }
+   ]
+  },
+  {
+   "pesquisa": "Rua do Arsenal, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Rua do Arsenal, Cais do Sodré, Santa Maria Maior, Misericórdia, Lisboa, 1100-040, Portugal",
+     "lat": "38.7073717",
+     "lon": "-9.1407200",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 512397889
+    },
+    {
+     "display_name": "Rua do Arsenal, São Nicolau, Santa Maria Maior, Madalena, Lisboa, 1100-038, Portugal",
+     "lat": "38.7078856",
+     "lon": "-9.1386251",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 23819636
+    },
+    {
+     "display_name": "Rua do Arsenal, Cais do Sodré, Misericórdia, Lisboa, 1200-129, Portugal",
+     "lat": "38.7071345",
+     "lon": "-9.1417263",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 537316848
+    }
+   ]
+  },
+  {
+   "pesquisa": "Praça do Município, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Praça do Município, Mártires, Santa Maria Maior, Madalena, Lisboa, 1200-005, Portugal",
+     "lat": "38.7080660",
+     "lon": "-9.1391344",
+     "class": "highway",
+     "type": "pedestrian",
+     "osm_type": "way",
+     "osm_id": 96771431
+    },
+    {
+     "display_name": "Praça do Município, São Nicolau, Santa Maria Maior, Madalena, Lisboa, 1200-005, Portugal",
+     "lat": "38.7081013",
+     "lon": "-9.1388652",
+     "class": "highway",
+     "type": "pedestrian",
+     "osm_type": "way",
+     "osm_id": 1311548776
+    },
+    {
+     "display_name": "Praça do Município, Mártires, Santa Maria Maior, Madalena, Lisboa, 1200-005, Portugal",
+     "lat": "38.7083057",
+     "lon": "-9.1391264",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 5011570
+    }
+   ]
+  },
+  {
+   "pesquisa": "Rotunda do Marquês de Pombal, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "HF Fénix Lisboa, 8, Praça Marquês de Pombal, São Mamede, Santo António, Madalena, Lisboa, 1269-133, Portugal",
+     "lat": "38.7248166",
+     "lon": "-9.1512281",
+     "class": "place",
+     "type": "plot",
+     "osm_type": "way",
+     "osm_id": 96638921
+    },
+    {
+     "display_name": "Praça Marquês de Pombal, Campo Pequeno, Avenidas Novas, Lisboa, Portugal",
+     "lat": "38.7253359",
+     "lon": "-9.1500198",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 1340657687
+    }
+   ]
+  },
+  {
+   "pesquisa": "Departamento de Matemática, Universidade de Coimbra",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Departamento de Matemática, Largo Dom Dinis, Sé Nova, Alta, Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), Coimbra, 3001-501, Portugal",
+     "lat": "40.2075954",
+     "lon": "-8.4229504",
+     "class": "building",
+     "type": "university",
+     "osm_type": "way",
+     "osm_id": 23486864
+    }
+   ],
+   "pesquisa_usada": "Departamento de Matemática, Coimbra"
+  },
+  {
+   "pesquisa": "Museu do Vidro, Marinha Grande",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Museu do Vidro, Praça Guilherme Stephens, Guarda Nova, Marinha Grande, Leiria, 2430-241, Portugal",
+     "lat": "39.7494118",
+     "lon": "-8.9335103",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 545735400
+    }
+   ]
+  },
+  {
+   "pesquisa": "Estação de Vilar Formoso",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Vilar Formoso, Avenida dos Combatentes da Guerra Colonial, Vilar Formoso, Almeida, Guarda, 6530-270, Portugal",
+     "lat": "40.6060988",
+     "lon": "-6.8292444",
+     "class": "railway",
+     "type": "station",
+     "osm_type": "node",
+     "osm_id": 12000980485
+    }
+   ]
+  },
+  {
+   "pesquisa": "Pomarão, Mértola",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Pomarão, Santana de Cambas, Mértola, Beja, 7750-411, Portugal",
+     "lat": "37.5564666",
+     "lon": "-7.5250346",
+     "class": "place",
+     "type": "hamlet",
+     "osm_type": "node",
+     "osm_id": 906675794
+    }
+   ]
+  },
+  {
+   "pesquisa": "Mina de São Domingos, Mértola",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Mina de São Domingos, Corte do Pinto, Mértola, Beja, 7750-130, Portugal",
+     "lat": "37.6713472",
+     "lon": "-7.4982628",
+     "class": "place",
+     "type": "hamlet",
+     "osm_type": "node",
+     "osm_id": 906694973
+    },
+    {
+     "display_name": "Mina de São Domingos (complexo mineiro), Santana de Cambas, Mértola, Beja, Portugal",
+     "lat": "37.6554090",
+     "lon": "-7.5090931",
+     "class": "landuse",
+     "type": "brownfield",
+     "osm_type": "relation",
+     "osm_id": 17399018
+    },
+    {
+     "display_name": "Mina de São Domingos, Santana de Cambas, Mértola, Beja, Portugal",
+     "lat": "37.6284660",
+     "lon": "-7.5147995",
+     "class": "landuse",
+     "type": "brownfield",
+     "osm_type": "relation",
+     "osm_id": 10156270
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu Etnográfico de Vilarinho da Furna, Terras de Bouro",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Museu Etnográfico de Vilarinho da Furna, Rua de São João, Campo do Gerês, Terras de Bouro, Braga, 4840-030, Portugal",
+     "lat": "41.7504076",
+     "lon": "-8.1970539",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 230257991
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu da Luz, Mourão",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Museu da Luz, Rua da Igreja, Luz, Mourão, Évora, 7240-100, Portugal",
+     "lat": "38.3441989",
+     "lon": "-7.3815866",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 344520288
+    }
+   ]
+  },
+  {
+   "pesquisa": "Regimento de Comandos, Amadora",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Avenida do Regimento de Comandos, Bairro Janeiro, Reboleira, Venteira, São Brás, Amadora, Lisboa, 2700-838, Portugal",
+     "lat": "38.7550369",
+     "lon": "-9.2481026",
+     "class": "highway",
+     "type": "secondary",
+     "osm_type": "way",
+     "osm_id": 1284514659
+    },
+    {
+     "display_name": "Avenida Regimento de Comandos, Bairro Janeiro, Reboleira, Venteira, São Brás, Amadora, Lisboa, 2700-838, Portugal",
+     "lat": "38.7557741",
+     "lon": "-9.2480775",
+     "class": "highway",
+     "type": "secondary",
+     "osm_type": "way",
+     "osm_id": 229442914
+    },
+    {
+     "display_name": "Praça do Regimento de Comandos, Bairro Janeiro, Reboleira, Venteira, São Brás, Amadora, Lisboa, 2700-838, Portugal",
+     "lat": "38.7563049",
+     "lon": "-9.2476660",
+     "class": "highway",
+     "type": "secondary",
+     "osm_type": "way",
+     "osm_id": 26957190
+    }
+   ]
+  },
+  {
+   "pesquisa": "Largo do Carmo, Lisboa",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Largo do Carmo, Sacramento, Santa Maria Maior, Madalena, Lisboa, Portugal",
+     "lat": "38.7119294",
+     "lon": "-9.1408449",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 1356630058
+    },
+    {
+     "display_name": "Largo do Carmo, Sacramento, Santa Maria Maior, Madalena, Lisboa, 1200-022, Portugal",
+     "lat": "38.7118666",
+     "lon": "-9.1409861",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 27175697
+    },
+    {
+     "display_name": "Largo do Carmo, Sacramento, Santa Maria Maior, Madalena, Lisboa, 1200-307, Portugal",
+     "lat": "38.7121678",
+     "lon": "-9.1409925",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 27175695
+    }
+   ]
+  },
+  {
+   "pesquisa": "Praça Carlos Alberto, Porto",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Praça de Carlos Alberto, Baixa do Porto, Conjunto Urbano da Ribeira, Zona Histórica do Porto, Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto, 4050-157, Portugal",
+     "lat": "41.1482452",
+     "lon": "-8.6158835",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 710522678
+    }
+   ]
+  },
+  {
+   "pesquisa": "Estádio Nacional, Oeiras",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Estádio Nacional, Avenida Pierre de Coubertin, Algés, Linda-a-Velha e Cruz Quebrada-Dafundo, Oeiras, Lisboa, 2790-381, Portugal",
+     "lat": "38.7087907",
+     "lon": "-9.2605909",
+     "class": "leisure",
+     "type": "stadium",
+     "osm_type": "way",
+     "osm_id": 36615985
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu Nacional da Resistência e Liberdade, Peniche",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Fortaleza de Peniche, Alto da Vela, Peniche, Leiria, 2520-328, Portugal",
+     "lat": "39.3531873",
+     "lon": "-9.3813027",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "node",
+     "osm_id": 4128477516
+    },
+    {
+     "display_name": "Museu Nacional Resistência e Liberdade, Campo da República, Peniche, Leiria, 2520-607, Portugal",
+     "lat": "39.3534391",
+     "lon": "-9.3809041",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "node",
+     "osm_id": 452000136
+    }
+   ],
+   "pesquisa_usada": "Museu Nacional Resistência e Liberdade"
+  },
+  {
+   "pesquisa": "Grândola, Largo do Município",
+   "origem": "pedido",
+   "resultados": [
+    {
+     "display_name": "Largo Joaquim Agostinho Espada, Bairro dos Quartéis, Lousal, Azinheira dos Barros e São Mamede do Sádão, Grândola, Setúbal, 7570-014, Portugal",
+     "lat": "38.0298424",
+     "lon": "-8.4298863",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 151084343
+    },
+    {
+     "display_name": "Largo Zeca Afonso, Bairro do Arneiro, Grândola e Santa Margarida da Serra, Grândola, Setúbal, 7570-133, Portugal",
+     "lat": "38.1743869",
+     "lon": "-8.5617538",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 135575698
+    },
+    {
+     "display_name": "Largo 25 de Abril, Travessa do Teixeira, Saibreira, Santa Clara, Melides, Grândola, Setúbal, 7570-646, Portugal",
+     "lat": "38.1471266",
+     "lon": "-8.7292076",
+     "class": "junction",
+     "type": "yes",
+     "osm_type": "node",
+     "osm_id": 1488760242
+    }
+   ],
+   "pesquisa_usada": "Largo do Município, Grândola"
+  },
+  {
+   "pesquisa": "Museu do Aljube Resistência e Liberdade, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu do Aljube - Resistência e Liberdade, Rua Augusto Rosa, Sé, Santa Maria Maior, Madalena, Lisboa, 1100-059, Portugal",
+     "lat": "38.7101798",
+     "lon": "-9.1325527",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "node",
+     "osm_id": 4419041593
+    }
+   ]
+  },
+  {
+   "pesquisa": "Rua António Maria Cardoso, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Rua António Maria Cardoso, Encarnação, Santa Maria Maior, Misericórdia, Lisboa, 1249-101, Portugal",
+     "lat": "38.7092055",
+     "lon": "-9.1425269",
+     "class": "highway",
+     "type": "tertiary",
+     "osm_type": "way",
+     "osm_id": 717796759
+    },
+    {
+     "display_name": "Rua António Maria Cardoso, Encarnação, Santa Maria Maior, Misericórdia, Lisboa, 1200-310, Portugal",
+     "lat": "38.7104660",
+     "lon": "-9.1423669",
+     "class": "highway",
+     "type": "tertiary",
+     "osm_type": "way",
+     "osm_id": 460577806
+    }
+   ]
+  },
+  {
+   "pesquisa": "Forte de Caxias, Oeiras",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Estabelecimento Prisional de Caxias - Reduto Sul, Estrada Militar, Marchante, Lagoal, Oeiras e São Julião da Barra, Paço de Arcos e Caxias, Oeiras, Lisboa, 2784-513, Portugal",
+     "lat": "38.7016477",
+     "lon": "-9.2668259",
+     "class": "amenity",
+     "type": "prison",
+     "osm_type": "way",
+     "osm_id": 268203026
+    },
+    {
+     "display_name": "Forte de Nossa Senhora do Vale, Passeio Marítimo Caxias - Cruz Quebrada, Lagoal, Oeiras e São Julião da Barra, Paço de Arcos e Caxias, Oeiras, Lisboa, 2784-513, Portugal",
+     "lat": "38.6979662",
+     "lon": "-9.2709830",
+     "class": "historic",
+     "type": "archaeological_site",
+     "osm_type": "node",
+     "osm_id": 5720019773
+    }
+   ]
+  },
+  {
+   "pesquisa": "Fortaleza de Peniche",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Fortaleza de Peniche, Alto da Vela, Peniche, Leiria, 2520-328, Portugal",
+     "lat": "39.3531821",
+     "lon": "-9.3812952",
+     "class": "building",
+     "type": "yes",
+     "osm_type": "way",
+     "osm_id": 411115922
+    },
+    {
+     "display_name": "Fortaleza de Peniche, Alto da Vela, Peniche, Leiria, 2520-328, Portugal",
+     "lat": "39.3531873",
+     "lon": "-9.3813027",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "node",
+     "osm_id": 4128477516
+    }
+   ]
+  },
+  {
+   "pesquisa": "Quartel do Carmo, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Quartel do Carmo, Santa Maria Maior, Madalena, Lisboa, Portugal",
+     "lat": "38.7125879",
+     "lon": "-9.1404504",
+     "class": "landuse",
+     "type": "military",
+     "osm_type": "relation",
+     "osm_id": 6631184
+    }
+   ]
+  },
+  {
+   "pesquisa": "Terreiro do Paço, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Terreiro do Paço, Praça do Comércio, Sé, Santa Maria Maior, Madalena, Lisboa, 1100-148, Portugal",
+     "lat": "38.7074551",
+     "lon": "-9.1354400",
+     "class": "railway",
+     "type": "subway_entrance",
+     "osm_type": "node",
+     "osm_id": 1118902554
+    },
+    {
+     "display_name": "Terreiro do Paço, Avenida Infante Dom Henrique, Sé, Santa Maria Maior, Madalena, Lisboa, 1149-009, Portugal",
+     "lat": "38.7070200",
+     "lon": "-9.1343967",
+     "class": "railway",
+     "type": "station",
+     "osm_type": "way",
+     "osm_id": 619519277
+    },
+    {
+     "display_name": "Praça do Comércio, São Nicolau, Santa Maria Maior, Madalena, Lisboa, 1100-148, Portugal",
+     "lat": "38.7077151",
+     "lon": "-9.1365238",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 677181958
+    }
+   ]
+  },
+  {
+   "pesquisa": "Rádio Renascença, Lisboa",
+   "origem": "extra",
+   "resultados": []
+  },
+  {
+   "pesquisa": "Casa do Passal, Cabanas de Viriato",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Casa do Passal - Museu de Aristides de Sousa Mendes, 23, Avenida Cristo-Rei, Cabanas de Viriato, Carregal do Sal, Viseu, 3430-618, Portugal",
+     "lat": "40.4754947",
+     "lon": "-7.9729209",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 591179011
+    },
+    {
+     "display_name": "Jardim da Casa do Passal, Cabanas de Viriato, Carregal do Sal, Viseu, Portugal",
+     "lat": "40.4759746",
+     "lon": "-7.9726295",
+     "class": "leisure",
+     "type": "garden",
+     "osm_type": "way",
+     "osm_id": 1151329377
+    }
+   ]
+  },
+  {
+   "pesquisa": "Vilar Formoso Fronteira da Paz",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu Vilar Formoso Fronteira da Paz- Memorial aos Refugiados e ao Cônsul Aristides de Sousa Mendes, Avenida dos Combatentes da Guerra Colonial, Vilar Formoso, Almeida, Guarda, 6355-286, Portugal",
+     "lat": "40.6063689",
+     "lon": "-6.8301777",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 1235059653
+    },
+    {
+     "display_name": "Fronteira da Paz -Vilar Formoso, Avenida dos Combatentes da Guerra Colonial, Vilar Formoso, Almeida, Guarda, 6530-270, Portugal",
+     "lat": "40.6063632",
+     "lon": "-6.8299227",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "node",
+     "osm_id": 5852504308
+    }
+   ]
+  },
+  {
+   "pesquisa": "Monumento aos Combatentes do Ultramar, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Aos Combatentes do Ultramar, Passeio João Jayme Faria Affonso, Pedrouços, São Francisco Xavier, Belém, Lisboa, 1400-280, Portugal",
+     "lat": "38.6926767",
+     "lon": "-9.2179620",
+     "class": "historic",
+     "type": "monument",
+     "osm_type": "way",
+     "osm_id": 664143166
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu da Presidência da República, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu da Presidência da República, Praça Afonso de Albuquerque, São Francisco Xavier, Belém, Lisboa, 1349-022, Portugal",
+     "lat": "38.6976701",
+     "lon": "-9.2016154",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "relation",
+     "osm_id": 15482569
+    }
+   ]
+  },
+  {
+   "pesquisa": "Biblioteca Museu República e Resistência, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Biblioteca Museu República e Resistência - Fórum Grandela, 419, Estrada de Benfica, São Domingos de Benfica, Lisboa, 1500-078, Portugal",
+     "lat": "38.7465141",
+     "lon": "-9.1838833",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 330778764
+    }
+   ],
+   "pesquisa_usada": "Museu República e Resistência"
+  },
+  {
+   "pesquisa": "Museu do Neo-Realismo, Vila Franca de Xira",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu do Neo-Realismo, Rua Almeida Garrett, Cais de Vila Franca de Xira, Vila Franca de Xira, Lisboa, 2600-095, Portugal",
+     "lat": "38.9553459",
+     "lon": "-8.9889789",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 312056467
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu Mineiro do Lousal, Grândola",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu Mineiro do Lousal, EM 545, Bairro dos Quartéis, Lousal, Azinheira dos Barros e São Mamede do Sádão, Grândola, Setúbal, 7570-016, Portugal",
+     "lat": "38.0364096",
+     "lon": "-8.4261433",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 381908290
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu de Lanifícios, Covilhã",
+   "origem": "extra",
+   "resultados": []
+  },
+  {
+   "pesquisa": "Museu Industrial do Barreiro",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu Industrial da Baía do Tejo, Rua 44, Parque Empresarial do Barreiro, Barreiro, Barreiro e Lavradio, Barreiro, Setúbal, 2830-904, Portugal",
+     "lat": "38.6650796",
+     "lon": "-9.0655459",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "node",
+     "osm_id": 12305020561
+    }
+   ]
+  },
+  {
+   "pesquisa": "Parque Mineiro de Aljustrel",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Parque Mineiro de Aljustrel, Largo do Escritório, Bairro Val d'Oca, Aljustrel, Beja, 7600-039, Portugal",
+     "lat": "37.8677470",
+     "lon": "-8.1633657",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 612745880
+    }
+   ]
+  },
+  {
+   "pesquisa": "Ponte 25 de Abril, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Ponte 25 de Abril, Viaduto de Alcântara, Prazeres, Estrela, Lisboa, 1399-049, Portugal",
+     "lat": "38.6961507",
+     "lon": "-9.1785430",
+     "class": "man_made",
+     "type": "bridge",
+     "osm_type": "way",
+     "osm_id": 485215103
+    },
+    {
+     "display_name": "Ponte 25 de Abril, Rua Professor Vieira Natividade, Quinta do Cabrinha, Alcântara, Lisboa, 1300-546, Portugal",
+     "lat": "38.6939807",
+     "lon": "-9.1781386",
+     "class": "bridge",
+     "type": "viaduct",
+     "osm_type": "way",
+     "osm_id": 10073105
+    },
+    {
+     "display_name": "Ponte 25 de Abril, Quinta do Cabrinha, Alcântara, Lisboa, 1300-491, Portugal",
+     "lat": "38.7093923",
+     "lon": "-9.1778872",
+     "class": "highway",
+     "type": "motorway",
+     "osm_type": "way",
+     "osm_id": 393135509
+    }
+   ]
+  },
+  {
+   "pesquisa": "Avenida da Liberdade, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Avenida da Liberdade, São José, Santo António, Madalena, Lisboa, 1250-144, Portugal",
+     "lat": "38.7203545",
+     "lon": "-9.1457173",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 1340657686
+    },
+    {
+     "display_name": "Avenida da Liberdade, Coração de Jesus, Santo António, Madalena, Lisboa, 1250-160, Portugal",
+     "lat": "38.7247512",
+     "lon": "-9.1497126",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 827927989
+    },
+    {
+     "display_name": "Avenida da Liberdade, Coração de Jesus, Santo António, Madalena, Lisboa, 1250-149, Portugal",
+     "lat": "38.7247990",
+     "lon": "-9.1495327",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 307527132
+    }
+   ]
+  },
+  {
+   "pesquisa": "Fundação José Saramago, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Fundação José Saramago, 10, Rua dos Bacalhoeiros, Sé, Santa Maria Maior, Madalena, Lisboa, 1100-135, Portugal",
+     "lat": "38.7090496",
+     "lon": "-9.1326387",
+     "class": "office",
+     "type": "foundation",
+     "osm_type": "node",
+     "osm_id": 5068486963
+    }
+   ]
+  },
+  {
+   "pesquisa": "Azinhaga, Golegã",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Azinhaga, Golegã, Santarém, 2150-006, Portugal",
+     "lat": "39.3503597",
+     "lon": "-8.5281677",
+     "class": "boundary",
+     "type": "administrative",
+     "osm_type": "relation",
+     "osm_id": 6458545
+    }
+   ]
+  },
+  {
+   "pesquisa": "Cemitério dos Prazeres, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Cemitério dos Prazeres, Prazeres, Estrela, Lisboa, 1350-297, Portugal",
+     "lat": "38.7133663",
+     "lon": "-9.1714221",
+     "class": "landuse",
+     "type": "cemetery",
+     "osm_type": "relation",
+     "osm_id": 9345270
+    }
+   ]
+  },
+  {
+   "pesquisa": "Mausoléu de Sidónio Pais, Panteão Nacional, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Sidónio Pais, Largo do Duque do Cadaval, Santa Justa, Santa Maria Maior, Madalena, Lisboa, 1200-160, Portugal",
+     "lat": "38.7141684",
+     "lon": "-9.1411989",
+     "class": "historic",
+     "type": "memorial",
+     "osm_type": "node",
+     "osm_id": 12876241947
+    },
+    {
+     "display_name": "Sidónio Pais, Avenida de Sidónio Pais, Francos, Ramalde, Porto, 4100-461, Portugal",
+     "lat": "41.1645489",
+     "lon": "-8.6370546",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 2173732524
+    },
+    {
+     "display_name": "Sidónio Pais, Rua Sidónio Pais, Rio, Nogueira, Nogueira e Silva Escura, Maia, Porto, 4475-482, Portugal",
+     "lat": "41.2269882",
+     "lon": "-8.5888687",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 10133890499
+    }
+   ],
+   "pesquisa_usada": "Sidónio Pais"
+  },
+  {
+   "pesquisa": "Panteão Nacional, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Panteão Nacional, Campo de Santa Clara, São Vicente de Fora, Graça, São Vicente, Lisboa, 1100-471, Portugal",
+     "lat": "38.7149780",
+     "lon": "-9.1246825",
+     "class": "amenity",
+     "type": "place_of_worship",
+     "osm_type": "way",
+     "osm_id": 9253917
+    },
+    {
+     "display_name": "Panteão Nacional, Campo de Santa Clara, São Vicente de Fora, Graça, São Vicente, Lisboa, 1100-470, Portugal",
+     "lat": "38.7145728",
+     "lon": "-9.1252247",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 9460729207
+    }
+   ]
+  },
+  {
+   "pesquisa": "Casa-Museu Humberto Delgado, Torres Novas",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Jardim General Humberto Delgado, São Pedro, Lapas e Ribeira Branca, Torres Novas, Santarém, Portugal",
+     "lat": "39.4777120",
+     "lon": "-8.5453130",
+     "class": "leisure",
+     "type": "garden",
+     "osm_type": "way",
+     "osm_id": 859225785
+    },
+    {
+     "display_name": "Largo General Humberto Delgado, São Pedro, Lapas e Ribeira Branca, Torres Novas, Santarém, 2350-598, Portugal",
+     "lat": "39.4775984",
+     "lon": "-8.5446372",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 859225779
+    },
+    {
+     "display_name": "Largo General Humberto Delgado, São Pedro, Lapas e Ribeira Branca, Torres Novas, Santarém, 2350-582, Portugal",
+     "lat": "39.4778192",
+     "lon": "-8.5462013",
+     "class": "highway",
+     "type": "tertiary",
+     "osm_type": "way",
+     "osm_id": 126223251
+    }
+   ],
+   "pesquisa_usada": "Humberto Delgado, Torres Novas"
+  },
+  {
+   "pesquisa": "Boquilobo, Torres Novas",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Boquilobo, Brogueira, Parceiros de Igreja e Alcorochel, Torres Novas, Santarém, Portugal",
+     "lat": "39.4276483",
+     "lon": "-8.5510444",
+     "class": "place",
+     "type": "hamlet",
+     "osm_type": "node",
+     "osm_id": 1958878963
+    },
+    {
+     "display_name": "Reserva Natural do Paul do Boquilobo, Azinhaga, Golegã, Santarém, 2350-052, Portugal",
+     "lat": "39.3877962",
+     "lon": "-8.5338617",
+     "class": "leisure",
+     "type": "nature_reserve",
+     "osm_type": "relation",
+     "osm_id": 9755816
+    }
+   ]
+  },
+  {
+   "pesquisa": "Monumento a Salgueiro Maia, Santarém",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Monumento a Salgueiro Maia, Avenida da Escola Prática de Cavalaria, Marvila, Cidade de Santarém, Santarém, 2000-241, Portugal",
+     "lat": "39.2322884",
+     "lon": "-8.6869306",
+     "class": "historic",
+     "type": "memorial",
+     "osm_type": "node",
+     "osm_id": 1748379024
+    }
+   ]
+  },
+  {
+   "pesquisa": "Castelo de Vide",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Castelo de Vide, Portalegre, Portugal",
+     "lat": "39.4152274",
+     "lon": "-7.4554188",
+     "class": "boundary",
+     "type": "administrative",
+     "osm_type": "relation",
+     "osm_id": 5397064
+    },
+    {
+     "display_name": "Castelo de Vide, Portalegre, 7320-151, Portugal",
+     "lat": "39.4176004",
+     "lon": "-7.4578714",
+     "class": "natural",
+     "type": "peak",
+     "osm_type": "node",
+     "osm_id": 5618046437
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu Municipal José Afonso, Grândola",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Complexo Desportivo Municipal José Afonso, Rua Luís Alves Serrano, Grândola e Santa Margarida da Serra, Grândola, Setúbal, 7570-238, Portugal",
+     "lat": "38.1734595",
+     "lon": "-8.5627434",
+     "class": "leisure",
+     "type": "sports_centre",
+     "osm_type": "way",
+     "osm_id": 135594159
+    }
+   ],
+   "pesquisa_usada": "José Afonso, Grândola"
+  },
+  {
+   "pesquisa": "Mina da Panasqueira",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Minas da Panasqueira, Barroca Grande, Aldeia de São Francisco de Assis, Covilhã, Castelo Branco, 6225-051, Portugal",
+     "lat": "40.1512416",
+     "lon": "-7.7398791",
+     "class": "landuse",
+     "type": "industrial",
+     "osm_type": "way",
+     "osm_id": 430993428
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu do Trabalho Michel Giacometti, Setúbal",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu Do Trabalho Michel Giacometti, Largo Defensores da República, Bairro Salgado, Setúbal (São Sebastião), Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça), Setúbal, 2910-470, Portugal",
+     "lat": "38.5232238",
+     "lon": "-8.8866144",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 1017670491
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu Marítimo de Ílhavo",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu Maritímo de Ílhavo, Avenida Doutor Rocha Madaíl, Lagoa, Ílhavo (São Salvador), Ílhavo, Aveiro, 3830-193, Portugal",
+     "lat": "40.6043243",
+     "lon": "-8.6661619",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 104691248
+    }
+   ]
+  },
+  {
+   "pesquisa": "Museu da Imprensa, Porto",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu Nacional da Imprensa, 206, Avenida José Domingues dos Santos, Revolta, Campanhã, Porto, 4300-316, Portugal",
+     "lat": "41.1434021",
+     "lon": "-8.5767371",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 155072663
+    },
+    {
+     "display_name": "Museu da Imprensa, Avenida José Domingues dos Santos, Freixo, Campanhã, Porto, 4300-316, Portugal",
+     "lat": "41.1441542",
+     "lon": "-8.5767084",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 3398245286
+    }
+   ]
+  },
+  {
+   "pesquisa": "Avenida dos Aliados, Porto",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Avenida dos Aliados, Baixa do Porto, Conjunto Urbano da Ribeira, Zona Histórica do Porto, Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto, 4000-064, Portugal",
+     "lat": "41.1482848",
+     "lon": "-8.6108220",
+     "class": "highway",
+     "type": "secondary",
+     "osm_type": "way",
+     "osm_id": 734630276
+    },
+    {
+     "display_name": "Avenida dos Aliados, Baixa do Porto, Conjunto Urbano da Ribeira, Zona Histórica do Porto, Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto, 4000-066, Portugal",
+     "lat": "41.1477046",
+     "lon": "-8.6113250",
+     "class": "highway",
+     "type": "secondary",
+     "osm_type": "way",
+     "osm_id": 1062979389
+    },
+    {
+     "display_name": "Avenida dos Aliados, Baixa do Porto, Conjunto Urbano da Ribeira, Zona Histórica do Porto, Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto, 4000-439, Portugal",
+     "lat": "41.1468513",
+     "lon": "-8.6111397",
+     "class": "highway",
+     "type": "secondary",
+     "osm_type": "way",
+     "osm_id": 434872534
+    }
+   ]
+  },
+  {
+   "pesquisa": "Largo do Rato, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Largo do Rato, Rato, Santo António, Madalena, Lisboa, 1250-186, Portugal",
+     "lat": "38.7201510",
+     "lon": "-9.1548919",
+     "class": "place",
+     "type": "square",
+     "osm_type": "way",
+     "osm_id": 96894781
+    },
+    {
+     "display_name": "Largo do Rato, Rato, Santo António, Madalena, Lisboa, 1269-143, Portugal",
+     "lat": "38.7200720",
+     "lon": "-9.1552283",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 238165169
+    },
+    {
+     "display_name": "Largo do Rato, Amoreiras, Santa Isabel, Campo de Ourique, Lisboa, 1250-185, Portugal",
+     "lat": "38.7199831",
+     "lon": "-9.1555882",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 396275149
+    }
+   ]
+  },
+  {
+   "pesquisa": "Hospital de Santa Maria, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Hospital Santa Maria, Avenida Professor Egas Moniz, Campo Grande, Alvalade, Lisboa, 1649-035, Portugal",
+     "lat": "38.7485851",
+     "lon": "-9.1608511",
+     "class": "amenity",
+     "type": "hospital",
+     "osm_type": "way",
+     "osm_id": 71571984
+    },
+    {
+     "display_name": "Hospital de Santa Maria, Avenida Professor Egas Moniz, Campo Grande, Alvalade, Lisboa, 1649-028, Portugal",
+     "lat": "38.7499979",
+     "lon": "-9.1597441",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 387792380
+    },
+    {
+     "display_name": "Hospital de Santa Maria, Avenida Professor Egas Moniz, Campo Grande, Alvalade, Lisboa, 1600-190, Portugal",
+     "lat": "38.7502189",
+     "lon": "-9.1615880",
+     "class": "highway",
+     "type": "bus_stop",
+     "osm_type": "node",
+     "osm_id": 5490046314
+    }
+   ]
+  },
+  {
+   "pesquisa": "Universidade de Coimbra, Paço das Escolas",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Porta Férrea, Paço das Escolas (Alta), Alta, Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), Coimbra, Portugal",
+     "lat": "40.2071232",
+     "lon": "-8.4243682",
+     "class": "boundary",
+     "type": "protected_area",
+     "osm_type": "way",
+     "osm_id": 1054102982
+    }
+   ],
+   "pesquisa_usada": "Paço das Escolas, Coimbra"
+  },
+  {
+   "pesquisa": "Cova da Piedade, Almada",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Cova da Piedade, Almada, Cova da Piedade, Pragal e Cacilhas, Almada, Setúbal, Portugal",
+     "lat": "38.6700009",
+     "lon": "-9.1599355",
+     "class": "boundary",
+     "type": "historic",
+     "osm_type": "relation",
+     "osm_id": 6444456
+    },
+    {
+     "display_name": "Cova da Piedade, Almada, Cova da Piedade, Pragal e Cacilhas, Almada, Setúbal, 2805-119, Portugal",
+     "lat": "38.6702292",
+     "lon": "-9.1578416",
+     "class": "place",
+     "type": "suburb",
+     "osm_type": "node",
+     "osm_id": 1603930076
+    }
+   ]
+  },
+  {
+   "pesquisa": "Monumento ao Emigrante, Melgaço",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Espaço Memória e Fronteira, Rua da Loja Nova, Quinta do Fecho, Melgaço, Vila e Roussas, Melgaço, Viana do Castelo, 4960-558, Portugal",
+     "lat": "42.1115571",
+     "lon": "-8.2598256",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 1553290570
+    }
+   ],
+   "pesquisa_usada": "Espaço Memória e Fronteira, Melgaço"
+  },
+  {
+   "pesquisa": "Museu do Côa, Vila Nova de Foz Côa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Museu do Côa, Rua do Museu, Vila Nova de Foz Côa, Guarda, Portugal",
+     "lat": "41.0799105",
+     "lon": "-7.1122690",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 682680465
+    }
+   ]
+  },
+  {
+   "pesquisa": "Barragem do Alqueva",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Central Hidroelétrica do Alqueva I, Barragem de Alqueva, Moura (Santo Agostinho e São João Batista) e Santo Amador, Moura, Beja, Portugal",
+     "lat": "38.1967616",
+     "lon": "-7.4961576",
+     "class": "building",
+     "type": "industrial",
+     "osm_type": "way",
+     "osm_id": 805120230
+    },
+    {
+     "display_name": "Centro de Interpretação do Alqueva, Barragem de Alqueva, Alqueva, Portel, Évora, Portugal",
+     "lat": "38.1951280",
+     "lon": "-7.4989201",
+     "class": "information",
+     "type": "office",
+     "osm_type": "node",
+     "osm_id": 3827788678
+    }
+   ]
+  },
+  {
+   "pesquisa": "Aldeia da Luz, Mourão",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Luz, Mourão, Évora, Portugal",
+     "lat": "38.3441811",
+     "lon": "-7.3746524",
+     "class": "boundary",
+     "type": "administrative",
+     "osm_type": "relation",
+     "osm_id": 6439760
+    },
+    {
+     "display_name": "Luz (Velha), Luz, Mourão, Évora, Portugal",
+     "lat": "38.3356146",
+     "lon": "-7.4003594",
+     "class": "place",
+     "type": "locality",
+     "osm_type": "node",
+     "osm_id": 968532464
+    }
+   ]
+  },
+  {
+   "pesquisa": "Vilarinho da Furna",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Vilarinho da Furna, Campo do Gerês, Terras de Bouro, Braga, Portugal",
+     "lat": "41.7804889",
+     "lon": "-8.1968260",
+     "class": "place",
+     "type": "locality",
+     "osm_type": "node",
+     "osm_id": 1654484270
+    },
+    {
+     "display_name": "Vilarinho da Furna, Palmeira, Braga, 4701-901, Portugal",
+     "lat": "41.5820108",
+     "lon": "-8.4455818",
+     "class": "highway",
+     "type": "service",
+     "osm_type": "way",
+     "osm_id": 183447394
+    }
+   ]
+  },
+  {
+   "pesquisa": "Monumento ao Mineiro, Aljustrel",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Largo do Mineiro, Aljustrel, Beja, Portugal",
+     "lat": "37.8751949",
+     "lon": "-8.1678069",
+     "class": "place",
+     "type": "square",
+     "osm_type": "relation",
+     "osm_id": 13813345
+    },
+    {
+     "display_name": "Largo do Mineiro, Aljustrel, Beja, 7600-040, Portugal",
+     "lat": "37.8749623",
+     "lon": "-8.1677415",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 113694568
+    },
+    {
+     "display_name": "Parque Mineiro de Aljustrel, Largo do Escritório, Bairro Val d'Oca, Aljustrel, Beja, 7600-039, Portugal",
+     "lat": "37.8677470",
+     "lon": "-8.1633657",
+     "class": "tourism",
+     "type": "museum",
+     "osm_type": "way",
+     "osm_id": 612745880
+    }
+   ],
+   "pesquisa_usada": "Mineiro, Aljustrel"
+  },
+  {
+   "pesquisa": "Monumento ao Pescador, Póvoa de Varzim",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Estátua O Pescador, Avenida dos Descobrimentos, Bairro Piscatório, Póvoa de Varzim, Porto, 4490-431, Portugal",
+     "lat": "41.3773484",
+     "lon": "-8.7669980",
+     "class": "tourism",
+     "type": "artwork",
+     "osm_type": "node",
+     "osm_id": 8911707389
+    }
+   ],
+   "pesquisa_usada": "Pescador, Póvoa de Varzim"
+  },
+  {
+   "pesquisa": "Monumento ao Operário Vidreiro, Marinha Grande",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Rua Aprendiz Vidreiro, Embra, Marinha Grande, Leiria, 2430-000, Portugal",
+     "lat": "39.7492429",
+     "lon": "-8.9173457",
+     "class": "highway",
+     "type": "residential",
+     "osm_type": "way",
+     "osm_id": 139332520
+    },
+    {
+     "display_name": "Rotunda do Vidreiro, Vieira de Leiria, Marinha Grande, Leiria, 2430-778, Portugal",
+     "lat": "39.8633126",
+     "lon": "-8.9283217",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 38007974
+    },
+    {
+     "display_name": "Praça do Vidreiro, Guarda Nova, Marinha Grande, Leiria, 2430-237, Portugal",
+     "lat": "39.7466525",
+     "lon": "-8.9336565",
+     "class": "highway",
+     "type": "primary",
+     "osm_type": "way",
+     "osm_id": 1070340180
+    }
+   ],
+   "pesquisa_usada": "Vidreiro, Marinha Grande"
+  },
+  {
+   "pesquisa": "Monumento aos Mortos da Grande Guerra, Porto",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Monumento aos Mortos da Grande Guerra, Praça de Carlos Alberto, Baixa do Porto, Conjunto Urbano da Ribeira, Zona Histórica do Porto, Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto, 4050-157, Portugal",
+     "lat": "41.1486666",
+     "lon": "-8.6158762",
+     "class": "historic",
+     "type": "memorial",
+     "osm_type": "node",
+     "osm_id": 2086436553
+    }
+   ]
+  },
+  {
+   "pesquisa": "Escola Prática de Infantaria, Mafra",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Palácio Nacional de Mafra, Alameda da Escola Prática de Infantaria, Vilãs, Mafra, Lisboa, 2640-492, Portugal",
+     "lat": "38.9368915",
+     "lon": "-9.3257732",
+     "class": "tourism",
+     "type": "attraction",
+     "osm_type": "relation",
+     "osm_id": 2124974
+    },
+    {
+     "display_name": "Basílica do Convento de Mafra, Alameda da Escola Prática de Infantaria, Vilãs, Mafra, Lisboa, 2640-492, Portugal",
+     "lat": "38.9368898",
+     "lon": "-9.3264883",
+     "class": "amenity",
+     "type": "place_of_worship",
+     "osm_type": "way",
+     "osm_id": 148047605
+    },
+    {
+     "display_name": "Turismo de Mafra, Alameda da Escola Prática de Infantaria, Vilãs, Mafra, Lisboa, 2640-492, Portugal",
+     "lat": "38.9363060",
+     "lon": "-9.3268998",
+     "class": "information",
+     "type": "office",
+     "osm_type": "node",
+     "osm_id": 1388417812
+    }
+   ]
+  },
+  {
+   "pesquisa": "Quinta da Regaleira, Sintra",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Quinta da Regaleira, Sintra - São Martinho, Sintra - Santa Maria, Sintra, Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim), Sintra, Lisboa, Portugal",
+     "lat": "38.7951123",
+     "lon": "-9.3962034",
+     "class": "leisure",
+     "type": "garden",
+     "osm_type": "way",
+     "osm_id": 169844121
+    }
+   ]
+  },
+  {
+   "pesquisa": "Bairro da Boavista, Lisboa",
+   "origem": "extra",
+   "resultados": [
+    {
+     "display_name": "Alto da Boavista, Benfica, Lisboa, Portugal",
+     "lat": "38.7340945",
+     "lon": "-9.2048502",
+     "class": "place",
+     "type": "neighbourhood",
+     "osm_type": "way",
+     "osm_id": 417343868
+    },
+    {
+     "display_name": "Bairro da Boavista, Camarate, Unhos e Apelação, Loures, Lisboa, 2680-142, Portugal",
+     "lat": "38.7963230",
+     "lon": "-9.1458339",
+     "class": "place",
+     "type": "neighbourhood",
+     "osm_type": "node",
+     "osm_id": 9746945935
+    },
+    {
+     "display_name": "Bairro da Boavista, Malhapão, Loures, Lisboa, 2670-503, Portugal",
+     "lat": "38.8712473",
+     "lon": "-9.1943443",
+     "class": "place",
+     "type": "neighbourhood",
+     "osm_type": "node",
+     "osm_id": 13458663512
+    }
+   ]
+  }
+ ]
+}

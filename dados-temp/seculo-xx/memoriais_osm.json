@@ -1,0 +1,3284 @@
+{
+ "fonte": "OpenStreetMap via Overpass (ODbL)",
+ "data": "2026-11-22",
+ "total_memoriais_monumentos": 2808,
+ "selecionados": 199,
+ "termos": [
+  "25 de Abril",
+  "Liberdade",
+  "República",
+  "Grande Guerra",
+  "Combatentes",
+  "Ultramar",
+  "Catarina Eufémia",
+  "Humberto Delgado",
+  "Salgueiro Maia",
+  "José Afonso",
+  "Zeca Afonso",
+  "Aristides",
+  "Sousa Mendes",
+  "Resistência",
+  "Revolução",
+  "Cravos",
+  "Abril",
+  "Operário",
+  "Mineiro",
+  "Vidreiro",
+  "Pescador",
+  "Emigrante"
+ ],
+ "objetos": [
+  {
+   "id": 763388519,
+   "tipo": "node",
+   "lat": 40.2058978,
+   "lon": -8.4075938,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Estátua aos Heróis do Ultramar"
+   }
+  },
+  {
+   "id": 1320036532,
+   "tipo": "node",
+   "lat": 32.6464026,
+   "lon": -16.9106977,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "obelisk",
+    "name": "Aos Mortos da grande Guerra 1914-1918",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "id": 1356297957,
+   "tipo": "node",
+   "lat": 40.5358052,
+   "lon": -7.2681325,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes Mortos na Grande Guerra"
+   }
+  },
+  {
+   "id": 1398677226,
+   "tipo": "node",
+   "lat": 37.7372154,
+   "lon": -25.6724797,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "Monumento ao Emigrante"
+   }
+  },
+  {
+   "id": 1708912053,
+   "tipo": "node",
+   "lat": 37.1024699,
+   "lon": -8.673786,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Lagos glorifica a memória de seus filhos mortos na Grande Guerra",
+    "memorial": "war_memorial"
+   }
+  },
+  {
+   "id": 1748379024,
+   "tipo": "node",
+   "lat": 39.2322884,
+   "lon": -8.6869306,
+   "termos": [
+    "Salgueiro Maia"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Monumento a Salgueiro Maia"
+   }
+  },
+  {
+   "id": 1749847506,
+   "tipo": "node",
+   "lat": 38.4430282,
+   "lon": -9.100324,
+   "termos": [
+    "Pescador"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Aos Pescadores/ a quem o mar se curva e a terra aclama",
+    "material": "metal",
+    "name": "Monumento aos Pescadores"
+   }
+  },
+  {
+   "id": 1783532474,
+   "tipo": "node",
+   "lat": 38.4439215,
+   "lon": -9.1060511,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento aos Combatentes"
+   }
+  },
+  {
+   "id": 1930891723,
+   "tipo": "node",
+   "lat": 40.4420366,
+   "lon": -8.4369904,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento aos Mortos da Iª Grande Guerra"
+   }
+  },
+  {
+   "id": 2009462295,
+   "tipo": "node",
+   "lat": 38.6947808,
+   "lon": -9.3048098,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Mortos da Guerra do Ultramar"
+   }
+  },
+  {
+   "id": 2014520431,
+   "tipo": "node",
+   "lat": 39.7407784,
+   "lon": -8.802508,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "inscription": "Aos Mortos da Grande Guerra\n1914-1918",
+    "memorial": "statue",
+    "name": "Monumento aos Combatentes da Grande Guerra",
+    "start_date": "13-05-1929"
+   }
+  },
+  {
+   "id": 2086436553,
+   "tipo": "node",
+   "lat": 41.1486666,
+   "lon": -8.6158762,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "addr:street": "Praça de Carlos Alberto",
+    "alt_name": "Monumento aos Combatentes da Grande Guerra no Porto;Aos Mortos da Grande Guerra",
+    "architect": "Manuel Marques (1890-1956)",
+    "artist_name": "Henrique Moreira (1890-1979)újo Moreira",
+    "heritage:website:sipa": "http://www.monumentos.gov.pt/Site/APP_PagesUser/SIPA.aspx?id=28281",
+    "historic": "memorial",
+    "material": "bronze;stone",
+    "memorial": "statue",
+    "name": "Monumento aos Mortos da Grande Guerra",
+    "official_name": "Monumento aos Mortos da Grande Guerra",
+    "ownership": "public",
+    "protection_title": "Sem proteção legal",
+    "ref:cmp:map": "121",
+    "ref:cmp:mip": "50",
+    "ref:ipa": "28281",
+    "source:url": "https://cms.porto.pt/documents/Mapa_de_Arte_Publica_Porto_Rotas.pdf",
+    "start_date": "1928-04-09",
+    "wheelchair": "yes",
+    "wikidata": "Q54475040",
+    "wikimedia_commons": "Category:Monumento aos Mortos da Grande Guerra (Porto)"
+   }
+  },
+  {
+   "id": 2302545854,
+   "tipo": "node",
+   "lat": 40.7997713,
+   "lon": -8.3015762,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "artwork_subject": "abstract",
+    "artwork_type": "installation",
+    "historic": "memorial",
+    "material": "stone",
+    "name": "Memorial aos Emigrantes",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 2383388810,
+   "tipo": "node",
+   "lat": 41.1487697,
+   "lon": -8.6155156,
+   "termos": [
+    "Humberto Delgado"
+   ],
+   "tags": {
+    "addr:street": "Praça de Carlos Alberto",
+    "artist_name": "José Rodrigues/col. M. Sousa Pereira e A. J. Saavedra",
+    "artwork_type": "statue",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "General Humberto Delgado",
+    "ownership": "public",
+    "ref:cmp:map": "120",
+    "ref:cmp:mip": "174",
+    "source:url": "https://cms.porto.pt/documents/Mapa_de_Arte_Publica_Porto_Rotas.pdf",
+    "start_date": "2008-05-14",
+    "tourism": "artwork",
+    "wikimedia_commons": "File:Humberto Delgado José Rodrigues Henrique Matos 01.jpg"
+   }
+  },
+  {
+   "id": 2399812459,
+   "tipo": "node",
+   "lat": 41.1722686,
+   "lon": -7.0560275,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Memorial ao Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 2435046488,
+   "tipo": "node",
+   "lat": 38.1832854,
+   "lon": -8.5677781,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Mural ao 25 de Abril"
+   }
+  },
+  {
+   "id": 2450838994,
+   "tipo": "node",
+   "lat": 41.3693932,
+   "lon": -8.2032055,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Monumento aos Combatentes"
+   }
+  },
+  {
+   "id": 2728642452,
+   "tipo": "node",
+   "lat": 41.4348945,
+   "lon": -8.7157511,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "access": "yes",
+    "description": "Monumento dedicado a todos os portugueses que partiram para terras desconhecidas em busca do sonho de dias melhores.",
+    "historic": "memorial",
+    "name": "Monumento ao Emigrante"
+   }
+  },
+  {
+   "id": 2999738066,
+   "tipo": "node",
+   "lat": 39.0896082,
+   "lon": -9.2617495,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "architect": "Jorge Pombo",
+    "artist:wikidata": "Q102334594",
+    "artist_name": "José Núncio",
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Monumento aos Torrienses mortos na Guerra do Ultramar",
+    "start_date": "2002-06-08",
+    "subject:wikidata": "Q609836",
+    "subject:wikipedia": "pt:Guerra Colonial Portuguesa",
+    "war_memorial": "yes"
+   }
+  },
+  {
+   "id": 3537253166,
+   "tipo": "node",
+   "lat": 41.4674665,
+   "lon": -8.352003,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "addr:city": "Vila Nova de Sande",
+    "addr:street": "Rua de São João baptista",
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 3613466624,
+   "tipo": "node",
+   "lat": 39.1601718,
+   "lon": -8.7875703,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Combatentes",
+    "material": "stone",
+    "memorial": "war_memorial"
+   }
+  },
+  {
+   "id": 3687077574,
+   "tipo": "node",
+   "lat": 38.9822119,
+   "lon": -9.0781809,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Memorial aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 3755493109,
+   "tipo": "node",
+   "lat": 37.1359581,
+   "lon": -8.4550283,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumentos aos Combatentes e Campas"
+   }
+  },
+  {
+   "id": 3804337210,
+   "tipo": "node",
+   "lat": 41.8778646,
+   "lon": -8.8357661,
+   "termos": [
+    "Resistência"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento da Resistência às Invasões Francesas"
+   }
+  },
+  {
+   "id": 3836627103,
+   "tipo": "node",
+   "lat": 38.2899394,
+   "lon": -8.0391902,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento aos Combatentes na Guerra do Ultramar",
+    "start_date": "10-06-2015"
+   }
+  },
+  {
+   "id": 3992980273,
+   "tipo": "node",
+   "lat": 41.1460524,
+   "lon": -8.6102697,
+   "termos": [
+    "República",
+    "Revolução"
+   ],
+   "tags": {
+    "addr:street": "Rua de 31 de Janeiro",
+    "alt_name": "Rua de 31 de Janeiro",
+    "artwork_type": "relief",
+    "board_type": "history",
+    "description": "Trata-se de uma placa simultaneamente toponímica e memorial",
+    "historic": "memorial",
+    "inscription": "Rua 31 de Janeiro, Aos Vencidos na Revolução Republicana 1891-1991",
+    "material": "bronze",
+    "memorial": "plaque",
+    "name": "Revolta de 31 Janeiro de 1891",
+    "subject:wikidata": "Q10360225",
+    "subject:wikipedia": "pt:Revolta de 31 de janeiro de 1891",
+    "support": "wall",
+    "traffic_sign": "street_name_sign",
+    "wikidata": "Q10360225",
+    "wikimedia_commons": "File:Rua 31 Janeiro placa (Porto).JPG",
+    "wikipedia": "pt:Revolta de 31 de janeiro de 1891"
+   }
+  },
+  {
+   "id": 4006516535,
+   "tipo": "node",
+   "lat": 41.6472966,
+   "lon": -8.7017765,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Aos Combatentes do Ultramar",
+    "int_name": "Overseas Combatant",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 4020561358,
+   "tipo": "node",
+   "lat": 41.3085157,
+   "lon": -7.155825,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Aos Heróis do Ultramar"
+   }
+  },
+  {
+   "id": 4153439322,
+   "tipo": "node",
+   "lat": 40.9561283,
+   "lon": -8.6251219,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "description": "Memorial aos Heróis do Ultramar",
+    "historic": "memorial",
+    "inscription": "Praça Combatentes do Ultramar|Inaugurada em 30-5-86|com a presença de S.E.X.|Marechal Spinola|Ex-combatentes da Guiné|Homenagem Aos Roncos",
+    "material": "masonry",
+    "memorial": "war_memorial",
+    "name": "Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 4179710924,
+   "tipo": "node",
+   "lat": 38.5660825,
+   "lon": -7.9076195,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "artist_name": "João Silva",
+    "historic": "memorial",
+    "inscription": "Fillis Pro Patria Caesis Ebora",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Mortos da Grande Guerra",
+    "start_date": "1933"
+   }
+  },
+  {
+   "id": 4250901389,
+   "tipo": "node",
+   "lat": 40.2105231,
+   "lon": -8.4216908,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Coimbra Aos Seus Mortos na Grande Guerra"
+   }
+  },
+  {
+   "id": 4270527437,
+   "tipo": "node",
+   "lat": 41.5362833,
+   "lon": -6.9582217,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Liga dos Combatentes"
+   }
+  },
+  {
+   "id": 4354322817,
+   "tipo": "node",
+   "lat": 39.8494561,
+   "lon": -8.86548,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Freguesia de Monte Real;Homenagem;aos combatentes;que serviram;a patria;no ultramar;Monte Real 1 de setembro de 2013",
+    "memorial": "war_memorial",
+    "source": "survey 2016",
+    "start_date": "2013-09-01"
+   }
+  },
+  {
+   "id": 4370113676,
+   "tipo": "node",
+   "lat": 41.7441944,
+   "lon": -7.4708662,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Homenagem de Chaves aos Seus Mortos na Grande Guerra 1914-1918",
+    "memorial": "war_memorial",
+    "name": "Aos Mortos da Grande Guerra"
+   }
+  },
+  {
+   "id": 4376579700,
+   "tipo": "node",
+   "lat": 40.0463997,
+   "lon": -7.9496129,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "name": "O Emigrante",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 4565414092,
+   "tipo": "node",
+   "lat": 38.8308477,
+   "lon": -9.1684692,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento aos Heróis da Grande Guerra"
+   }
+  },
+  {
+   "id": 4629821352,
+   "tipo": "node",
+   "lat": 41.0056515,
+   "lon": -8.6411452,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "granite",
+    "memorial": "war_memorial",
+    "name": "Memorial aos Combatentes Mortos pela Pátria"
+   }
+  },
+  {
+   "id": 4738033757,
+   "tipo": "node",
+   "lat": 38.8774546,
+   "lon": -7.1593902,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "memorial:conflict": "Portuguese Colonial War",
+    "name": "Homenagem ao Combatente do Ultramar"
+   }
+  },
+  {
+   "id": 4743282621,
+   "tipo": "node",
+   "lat": 37.6397162,
+   "lon": -7.6605157,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Aos Combatentes"
+   }
+  },
+  {
+   "id": 4797260121,
+   "tipo": "node",
+   "lat": 41.3474429,
+   "lon": -8.7450053,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "artist_name": "Manuel Sousa Pereira;Eduardo Bompastor;João Macedo.",
+    "historic": "monument",
+    "name": "Memorial aos Ex-Combatentes do Ultramar",
+    "start_date": "2010-06-10",
+    "website": "https://viladoconde.com/memorial-aos-ex-combatentes-do-ultramar/",
+    "wikidata": "Q99237858",
+    "wikimedia_commons": "Category:Memorial aos Ex-Combatentes do Ultramar (Vila do Conde)"
+   }
+  },
+  {
+   "id": 4804751864,
+   "tipo": "node",
+   "lat": 39.3978037,
+   "lon": -9.1337049,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Monumento ao Emigrante"
+   }
+  },
+  {
+   "id": 4905782733,
+   "tipo": "node",
+   "lat": 32.6436945,
+   "lon": -16.9347948,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Combatente Madeirense no Ultramar"
+   }
+  },
+  {
+   "id": 4960513251,
+   "tipo": "node",
+   "lat": 39.7489508,
+   "lon": -8.8041195,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Homenagem ao Emigrante"
+   }
+  },
+  {
+   "id": 5063325322,
+   "tipo": "node",
+   "lat": 41.1529619,
+   "lon": -8.6243909,
+   "termos": [
+    "Operário"
+   ],
+   "tags": {
+    "addr:street": "Largo de Alexandre Sá Pinto",
+    "alt_name": "Ao Pedreiro",
+    "artist:wikidata": "Q5682353",
+    "artist:wikimedia_commons": "Category:Henrique Moreira",
+    "artist:wikipedia": "pt:Henrique Moreira",
+    "artist_name": "Henrique Araújo Moreira",
+    "artwork_type": "statue",
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "O Operário / O Pedreiro",
+    "owner": "MunicÃ­pio do Porto",
+    "ownership": "public",
+    "ref:cmp:map": "153",
+    "ref:cmp:mip": "59",
+    "source:url": "https://cms.porto.pt/documents/Mapa_de_Arte_Publica_Porto_Rotas.pdf",
+    "start_date": "1933",
+    "subject": "stonemason",
+    "tourism": "artwork",
+    "wikidata": "Q138000606",
+    "wikimedia_commons": "Category:Estátua \"O Operário\""
+   }
+  },
+  {
+   "id": 5218913144,
+   "tipo": "node",
+   "lat": 38.7287619,
+   "lon": -9.3411494,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "alt_name": "Monumento ao 25 de Abril de 74",
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "25 de Abril de 74",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 5310099517,
+   "tipo": "node",
+   "lat": 37.1259574,
+   "lon": -7.6499834,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "AOS MORTOS DA GRANDE GUERRA A CIDADE DA TAVIRA - - - AOS COMBATANTES MORTOS PELA PÁTRIA HOMENAGEM DOS COMBATANTES DA GRANDE GUERRA XI-1918 XI-1968 - - - FRANÇA AFRICA - - - 1914-1918",
+    "memorial": "stele",
+    "name": "Aos Mortos da Grande Guerra",
+    "wikidata": "Q10332165",
+    "wikipedia": "pt:Monumento aos Combatentes da Grande Guerra (Tavira)"
+   }
+  },
+  {
+   "id": 5334767724,
+   "tipo": "node",
+   "lat": 39.5162715,
+   "lon": -7.6488446,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "fixme": "exact location tbc",
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Homenagem ao Emigrante",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 5349121172,
+   "tipo": "node",
+   "lat": 38.6462998,
+   "lon": -8.2129197,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "artwork_subject": "abstract",
+    "artwork_type": "installation",
+    "historic": "memorial",
+    "name": "Memorial ao 25 de Abril",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 5351675997,
+   "tipo": "node",
+   "lat": 39.0547708,
+   "lon": -7.8950384,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Monumento ao 25 de Abril"
+   }
+  },
+  {
+   "id": 5457844730,
+   "tipo": "node",
+   "lat": 38.712027,
+   "lon": -9.1408733,
+   "termos": [
+    "25 de Abril",
+    "Salgueiro Maia",
+    "Abril"
+   ],
+   "tags": {
+    "alt_name": "Homenagem a Salgueiro Maia",
+    "artist_name": "CML",
+    "artwork_subject": "Acontecimentos",
+    "description": "Esta marca circular em cantaria traduz uma homenagem prestada pela cidade de Lisboa ao Capitão Salgueiro Maia, lembrando o 25 de Abril de 1974 e o papel determinante desempenhado por esta figura crucial na \"Revolução dos Cravos\".",
+    "historic": "memorial",
+    "inscription": "A Salgueiro Maia lembrando o 25 de Abril de 1974\nHomenagem da Cidade de Lisboa\nCML 1992",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "Salgueiro Maia (25 de Abril de 1992)",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_291",
+    "start_date": "1992",
+    "url": "http://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Salgueiro-Maia.aspx",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/homenagem-a-salgueiro-maia"
+   }
+  },
+  {
+   "id": 5457844764,
+   "tipo": "node",
+   "lat": 38.7296645,
+   "lon": -9.1573303,
+   "termos": [
+    "Liberdade",
+    "Revolução",
+    "Abril"
+   ],
+   "tags": {
+    "artist_name": "Sérgio Vicente;José Aurélio",
+    "artwork_subject": "Abstracto",
+    "description": "Este monumento, construído em betão branco, assinala os 25 anos da Associação 25 de Abril.",
+    "historic": "memorial",
+    "material": "reinforced_concrete",
+    "memorial": "sculpture",
+    "name": "Liberdade - Monumento à Revolução de Abril",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_316",
+    "start_date": "2009",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/liberdade-monumento-a-revolucao-de-abril"
+   }
+  },
+  {
+   "id": 5457851221,
+   "tipo": "node",
+   "lat": 38.7773574,
+   "lon": -9.1138179,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "description": "Esta peça escultórica, que traduz uma placa de chão comemorativa do local onde se reuniu clandestinamente o Movimento dos Capitães de Abril, no dia 5 de Fevereiro de 1974.",
+    "historic": "memorial",
+    "material": "limestone;stone",
+    "memorial": "inscription;plaque",
+    "name": "Movimento dos Capitães de Abril",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_366",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/movimento-dos-capitaes-de-abril"
+   }
+  },
+  {
+   "id": 5457851274,
+   "tipo": "node",
+   "lat": 38.7132423,
+   "lon": -9.1233212,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "artist_name": "Dorita Castel-Branco",
+    "artwork_subject": "figurative",
+    "description": "Grupo escultórico de bronze assente sobre base de granito, inaugurado em frente à Estação de Sta. Apolónia, local de onde partiram, para a Europa, inúmeros emigrantes.",
+    "historic": "memorial",
+    "material": "bronze;granite",
+    "memorial": "sculpture",
+    "name": "Emigrante Português",
+    "operator": "Câmara Municipal de Lisboa",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_195",
+    "start_date": "1981",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/emigrante-portugues"
+   }
+  },
+  {
+   "id": 5543366564,
+   "tipo": "node",
+   "lat": 41.5315585,
+   "lon": -8.6176241,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Aos Mortos da Grande Guerra de 1914-18",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Aos Mortos da Grande Guerra"
+   }
+  },
+  {
+   "id": 5670166027,
+   "tipo": "node",
+   "lat": 37.9568636,
+   "lon": -8.8535239,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Placa Histórica de Inauguração do Bairro 25 de Abril",
+    "memorial": "plaque"
+   }
+  },
+  {
+   "id": 5672913431,
+   "tipo": "node",
+   "lat": 38.7224816,
+   "lon": -9.1395899,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "artist_name": "Rui Pereira",
+    "description": "Escultura em Homenagem ao 25 de Abril de 1974, considerado o 1º Dia da Liberdade.",
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Homenagem ao 25 de Abril",
+    "name:en": "Tribute to the 25th of April",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "tourism": "artwork",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/homenagem-ao-25-de-abril"
+   }
+  },
+  {
+   "id": 5709023258,
+   "tipo": "node",
+   "lat": 41.5387356,
+   "lon": -8.6194811,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Ó mar salgado, quanto do teu sal\nSão lágrimas de Portugal!\nPor te cruzarmos, quantas mães choraram,\nQuantos filhos em vão rezaram!\nQuantas noivas ficaram por casar\nPara que fosses nosso, ó mar!",
+    "memorial": "war_memorial",
+    "name": "Monumento em Honra dos Militares Mortos em Combate na Guerra do Ultramar"
+   }
+  },
+  {
+   "id": 5785089370,
+   "tipo": "node",
+   "lat": 41.3623907,
+   "lon": -8.5114966,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "artwork_subject": "history",
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "war_memorial",
+    "name": "Aos Combatentes do Ultramar",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 5792416620,
+   "tipo": "node",
+   "lat": 40.6417217,
+   "lon": -8.6539296,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Primeiro centenário do nascimento de José Estêvão, 26-XII-1809...1909; Levantado pelo Club dos Galitos, à memoria dos aveirenses que sofreram pela liberdade",
+    "memorial": "obelisk"
+   }
+  },
+  {
+   "id": 5799930566,
+   "tipo": "node",
+   "lat": 39.7873099,
+   "lon": -8.6495758,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Estátua ao Emigrante"
+   }
+  },
+  {
+   "id": 5807357411,
+   "tipo": "node",
+   "lat": 40.1254519,
+   "lon": -8.249395,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Casa de um soldado da grande guerra",
+    "memorial": "war_memorial",
+    "name": "Soldier's Home"
+   }
+  },
+  {
+   "id": 5879415844,
+   "tipo": "node",
+   "lat": 38.8609077,
+   "lon": -9.0749469,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "Homenagem ao 25 de abril"
+   }
+  },
+  {
+   "id": 5951613791,
+   "tipo": "node",
+   "lat": 41.6155596,
+   "lon": -8.7862073,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Homenagem aos Emigrantes",
+    "start_date": "1973"
+   }
+  },
+  {
+   "id": 6022747155,
+   "tipo": "node",
+   "lat": 40.2117668,
+   "lon": -8.254643,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Homenagem Aos Combatentes Poiarenses Falecidos na Guerra do Ultramar"
+   }
+  },
+  {
+   "id": 6213035895,
+   "tipo": "node",
+   "lat": 41.1846896,
+   "lon": -8.1481769,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "monument",
+    "inscription": "Tributo aos soldados da 1 guerra mundial",
+    "name": "Heroicos Soldados da 1 Grande Guerra"
+   }
+  },
+  {
+   "id": 6213035963,
+   "tipo": "node",
+   "lat": 41.1892735,
+   "lon": -8.1476353,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Homenagem 25 de Abril"
+   }
+  },
+  {
+   "id": 6213035982,
+   "tipo": "node",
+   "lat": 41.187076,
+   "lon": -8.1492587,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Homenagem ao emigrante"
+   }
+  },
+  {
+   "id": 6213194475,
+   "tipo": "node",
+   "lat": 41.1912734,
+   "lon": -8.1450126,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Homenagem aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 6220668933,
+   "tipo": "node",
+   "lat": 38.7210671,
+   "lon": -9.1402936,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "description": "Laje de pedra que é apoiada num cavalete em tubo quadrado metalizado",
+    "historic": "memorial",
+    "inscription": "Em 18 de Outubro de 1817 foram supliciados neste campo por defenderem a liberdade e a integridade da Pátria os heróicos companheiros do General Gomes Freire de Andrade cujos nomes se recordam a posteridade José Joaquim...",
+    "memorial": "plaque",
+    "moved": "yes",
+    "name": "Mártires da Pátria (Março de 1994)",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Martires-da-Patria.aspx",
+    "wikidata": "Q9678396",
+    "wikimedia_commons": "Category:Campo dos Mártires da Pátria (Lisbon)",
+    "wikipedia": "pt:Campo dos Mártires da Pátria"
+   }
+  },
+  {
+   "id": 6221484987,
+   "tipo": "node",
+   "lat": 38.7107719,
+   "lon": -9.132813,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Nesta casa viveu e morreu José Carlos Ary dos Santos. N. 1937 – F.1984. Poeta de Lisboa e do seu Povo de Portugal e de Abril.",
+    "memorial": "plaque",
+    "name": "Ary dos Santos",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Ary-dos-Santos.aspx"
+   }
+  },
+  {
+   "id": 6221513198,
+   "tipo": "node",
+   "lat": 38.7175076,
+   "lon": -9.1438506,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Neste prédio nasceu o pintor Carlos Botelho (1899-1982) - Câmara Municipal de Lisboa – 1999",
+    "memorial": "plaque",
+    "name": "Carlos Botelho (22 de Abril de 1999)",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Carlos-Botelho.aspx"
+   }
+  },
+  {
+   "id": 6221528649,
+   "tipo": "node",
+   "lat": 38.735161,
+   "lon": -9.141387,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "description": "Placa de chão encastrada no pavimento, em pedra lioz.",
+    "historic": "memorial",
+    "inscription": "Casa dos Estudantes do Império – 1943-1965. Homenagem da Cidade de Lisboa – C.M.L. 1992",
+    "memorial": "plaque",
+    "name": "Casa dos Estudantes do Império (25 de Abril de 1992)",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Casa-dos-Estudantes-do-Imperio.aspx"
+   }
+  },
+  {
+   "id": 6222422811,
+   "tipo": "node",
+   "lat": 38.714848,
+   "lon": -9.139084,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Tributo da Cidade de Lisboa às Vítimas do Massacre Judaico de 19 de Abril de 1506. 19 de Abril de 2008. C.M.L.",
+    "memorial": "plaque",
+    "name": "Homenagem às Vítimas do Massacre dos Judeus em Lisboa (19 de Abril de 2008)",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Homenagem-as-Vitimas-do-Massacre-dos-Judeus-em-Lisboa.aspx"
+   }
+  },
+  {
+   "id": 6222543253,
+   "tipo": "node",
+   "lat": 38.7765456,
+   "lon": -9.1127638,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "description": "Frente ao edifício nº 43",
+    "historic": "memorial",
+    "inscription": "Neste local, em 5 de Fevereiro de 1974 reuniu-se clandestinamente o Movimento dos Capitães para discutirem o Programa Político a apresentar aos portugueses em 25 de Abril de 1974. Homenagem da Câmara Municipal de Lisboa. 5 de Fevereiro de 1999",
+    "memorial": "plaque",
+    "name": "Movimento dos Capitães de Abril (5 de Fevereiro de 1999)",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Movimento-dos-Capitaes-de-Abril.aspx"
+   }
+  },
+  {
+   "id": 6225938322,
+   "tipo": "node",
+   "lat": 40.179317,
+   "lon": -8.895223,
+   "termos": [
+    "Mineiro"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Couto Mineiro do Cabo Mondego",
+    "wikidata": "Q10330202",
+    "wikipedia": "pt:Mina do Cabo Mondego"
+   }
+  },
+  {
+   "id": 6233094446,
+   "tipo": "node",
+   "lat": 38.715433,
+   "lon": -9.1639241,
+   "termos": [
+    "República"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Local onde explodiu na madrugada de 4 de Outubro de 1910 a primeira granada para a implantação da República disparou esse projéctil o heróico regimento da Artilharia 1. Uma Comissão de Patriotas",
+    "memorial": "plaque",
+    "name": "República",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Republica2.aspx"
+   }
+  },
+  {
+   "id": 6233108406,
+   "tipo": "node",
+   "lat": 38.720896,
+   "lon": -9.163542,
+   "termos": [
+    "República",
+    "Revolução"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Na madrugada de IV de Outubro do ano de MCMX (1910) saiu desta casa – sede do Centro escolar democrático o grupo de Revolucionários Civis que iniciaram a revolução para a implantação da REPUBLICA",
+    "memorial": "plaque",
+    "name": "República (1910)",
+    "website": "https://www.lisboapatrimoniocultural.pt/artepublica/placasevocativas/pecas/Paginas/Republica.aspx"
+   }
+  },
+  {
+   "id": 6238063733,
+   "tipo": "node",
+   "lat": 38.7205677,
+   "lon": -9.1531746,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Esta Casa Foi Legada Às Escolas de Belas Artes de Lisboa e Porto Pelo Distinto Arquitecto Miguel Ventura Terra que nela faleceu em 30 de Abril de 1919",
+    "memorial": "plaque",
+    "name": "Miguel Ventura Terra"
+   }
+  },
+  {
+   "id": 6263604707,
+   "tipo": "node",
+   "lat": 38.7115199,
+   "lon": -9.1276897,
+   "termos": [
+    "Pescador"
+   ],
+   "tags": {
+    "description": "Monumento Nacional (Portal) e Imóvel de Interesse Público Edifício).",
+    "historic": "memorial",
+    "inscription": "A história desta Ermida está ligada aos pescadores de Alfama e ao culto do Espírito Santo. No seu interior destacam-se os Azulejos (Séc. XVII-XVIII) e as pinturas (Séc. XVI) atribuídas à Escola de Gregório Lopes",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Ermida de Nossa Senhora dos Remédios ( Séc. XVI-XVIII)"
+   }
+  },
+  {
+   "id": 6301440747,
+   "tipo": "node",
+   "lat": 38.6991667,
+   "lon": -9.2319444,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Junta de Freguesia de Carnaxide Homenagem aos bravos e bons heróis da freguesia que cumpriram o seu dever para com a pátria combatendo no ultramar português 1961-1972 21-5-72",
+    "material": "marble",
+    "memorial": "plaque",
+    "name": "Aos Bravos e Bons Heróis da Freguesia",
+    "start_date": "1972-05-21"
+   }
+  },
+  {
+   "id": 6320846825,
+   "tipo": "node",
+   "lat": 41.4110769,
+   "lon": -7.9532405,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "architect": "João Queirós",
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Mortos da Grande Guerra"
+   }
+  },
+  {
+   "id": 6348273917,
+   "tipo": "node",
+   "lat": 39.7454744,
+   "lon": -8.8058601,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "description": "À memória dos combatentes das ex-Províncias Ultramarinas",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "sculpture",
+    "name": "Aos Heróis do Ultramar"
+   }
+  },
+  {
+   "id": 6358987445,
+   "tipo": "node",
+   "lat": 32.8040644,
+   "lon": -17.0459397,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos combatantes da Guerra da Ultramar"
+   }
+  },
+  {
+   "id": 6384409235,
+   "tipo": "node",
+   "lat": 42.027983,
+   "lon": -8.6460906,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 6465066582,
+   "tipo": "node",
+   "lat": 38.3201379,
+   "lon": -7.8629688,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Freguesia de Abril"
+   }
+  },
+  {
+   "id": 6534338544,
+   "tipo": "node",
+   "lat": 38.6924401,
+   "lon": -9.311596,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "granite",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Mortos na Primeira Grande Guerra"
+   }
+  },
+  {
+   "id": 6640306193,
+   "tipo": "node",
+   "lat": 41.1460989,
+   "lon": -8.6072286,
+   "termos": [
+    "República",
+    "Revolução"
+   ],
+   "tags": {
+    "addr:street": "Rua de 31 de Janeiro",
+    "alt_name": "Rua de 31 de Janeiro",
+    "artwork_type": "relief",
+    "board_type": "history",
+    "description": "Trata-se de uma placa simultaneamente toponímica e memorial",
+    "historic": "memorial",
+    "inscription": "Rua 31 de Janeiro, Aos Vencidos na Revolução Republicana 1891-1991",
+    "material": "bronze",
+    "memorial": "plaque",
+    "name": "Revolta de 31 Janeiro de 1891",
+    "subject:wikidata": "Q10360225",
+    "subject:wikipedia": "pt:Revolta de 31 de janeiro de 1891",
+    "support": "wall",
+    "traffic_sign": "street_name_sign",
+    "wikidata": "Q10360225",
+    "wikimedia_commons": "File:Rua 31 Janeiro (placa).JPG",
+    "wikipedia": "pt:Revolta de 31 de janeiro de 1891"
+   }
+  },
+  {
+   "id": 6761148803,
+   "tipo": "node",
+   "lat": 41.444622,
+   "lon": -8.2944689,
+   "termos": [
+    "Humberto Delgado"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Chafariz Gen. Humberto Delgado"
+   }
+  },
+  {
+   "id": 6817316095,
+   "tipo": "node",
+   "lat": 38.6217271,
+   "lon": -28.6660686,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Homenagem aos Saloenses que Combateram na Guerra do Ultramar",
+    "source:name": "https://www.facebook.com/pg/FreguesiaDeSalao/photos/?tab=album&album_id=1030368800386109",
+    "start_date": "2016-06-10"
+   }
+  },
+  {
+   "id": 6875798206,
+   "tipo": "node",
+   "lat": 39.50417,
+   "lon": -8.1801563,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "description": "Em memória dos guerreiros que combateram na Guerra Colonial, 1969-1974",
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Guerreiros do Ultramar"
+   }
+  },
+  {
+   "id": 6946510652,
+   "tipo": "node",
+   "lat": 39.7474307,
+   "lon": -8.8124706,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Monumento em Homenagem aos Combatentes da Guerra do Ultramar"
+   }
+  },
+  {
+   "id": 6956467974,
+   "tipo": "node",
+   "lat": 38.8820483,
+   "lon": -7.1602072,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 6966146784,
+   "tipo": "node",
+   "lat": 41.1520649,
+   "lon": -8.5102368,
+   "termos": [
+    "Mineiro"
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "historic": "memorial",
+    "inscription": "Ao Mineiro / Homenagem da Vila de São Pedro da Cova / 1 de Maio / 2008",
+    "memorial": "statue",
+    "name": "Ao Mineiro",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 6974950266,
+   "tipo": "node",
+   "lat": 40.1603572,
+   "lon": -8.1094358,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Homenagem aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 7086946107,
+   "tipo": "node",
+   "lat": 38.800749,
+   "lon": -9.2335879,
+   "termos": [
+    "25 de Abril",
+    "Liberdade",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Parque urbano 25 de Abril",
+    "memorial": "stele",
+    "name": "Liberdade e democracia"
+   }
+  },
+  {
+   "id": 7546157764,
+   "tipo": "node",
+   "lat": 39.4811904,
+   "lon": -8.5351014,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "memorial": "sculpture",
+    "name": "À Liberdade",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 7562276603,
+   "tipo": "node",
+   "lat": 40.5005566,
+   "lon": -7.8968297,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 7612791092,
+   "tipo": "node",
+   "lat": 38.4118636,
+   "lon": -7.8371451,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "artist_name": "António Charneca",
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Homenagem ao Emigrante"
+   }
+  },
+  {
+   "id": 7644477348,
+   "tipo": "node",
+   "lat": 41.0476249,
+   "lon": -8.3920345,
+   "termos": [
+    "Mineiro"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "Monumento ao Mineiro"
+   }
+  },
+  {
+   "id": 7717232433,
+   "tipo": "node",
+   "lat": 39.556888,
+   "lon": -7.9950911,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Memorial aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 7765258702,
+   "tipo": "node",
+   "lat": 41.3812244,
+   "lon": -8.7611018,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "inscription": "\"Aos seus filhos mortos na Grande Guerra dedica a Póvoa de Varzim - 1914-1918\".",
+    "name": "Homenagem aos Mortos da I Grande Guerra",
+    "start_date": "1933-08-14"
+   }
+  },
+  {
+   "id": 8013148070,
+   "tipo": "node",
+   "lat": 37.8846572,
+   "lon": -7.8941342,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "plaque",
+    "name": "Padrão de Homenagem aos Expedicionários da 1ª Grande Guerra"
+   }
+  },
+  {
+   "id": 8013165405,
+   "tipo": "node",
+   "lat": 37.8864347,
+   "lon": -7.8933593,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Padrão de Homenagem aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 8095280527,
+   "tipo": "node",
+   "lat": 38.7722395,
+   "lon": -9.1908476,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Parque Poetas de Abril - Inaugurado pela Sr. Presidente da Câmara Municipal de Odivelas Susana Amador - 25 de Novembro de 2009",
+    "memorial": "plaque"
+   }
+  },
+  {
+   "id": 8276346015,
+   "tipo": "node",
+   "lat": 38.2123564,
+   "lon": -7.8005757,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "1974, 25 de Abril, 1984",
+    "memorial": "sculpture"
+   }
+  },
+  {
+   "id": 8458834886,
+   "tipo": "node",
+   "lat": 38.025478,
+   "lon": -7.714237,
+   "termos": [
+    "Catarina Eufémia"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Catarina Eufémia"
+   }
+  },
+  {
+   "id": 8479083069,
+   "tipo": "node",
+   "lat": 41.2801185,
+   "lon": -7.3022182,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "O Emigrante Português"
+   }
+  },
+  {
+   "id": 8583242061,
+   "tipo": "node",
+   "lat": 40.0597419,
+   "lon": -8.6262418,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Memorial 1ª Grande Guerra"
+   }
+  },
+  {
+   "id": 8648980516,
+   "tipo": "node",
+   "lat": 38.9413558,
+   "lon": -9.3970588,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Heróis da Guerra do Ultramar"
+   }
+  },
+  {
+   "id": 8690343914,
+   "tipo": "node",
+   "lat": 40.7282434,
+   "lon": -8.1697165,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "artist_name": "José Paulo Loureiro",
+    "artwork_type": "obelisk",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "obelisk",
+    "name": "Homenagem aos Ex-Combatentes",
+    "start_date": "2021-05-15"
+   }
+  },
+  {
+   "id": 8821918216,
+   "tipo": "node",
+   "lat": 38.5248604,
+   "lon": -8.8946367,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "obelisk",
+    "name": "Monumento aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 8841541762,
+   "tipo": "node",
+   "lat": 41.1765029,
+   "lon": -8.6877726,
+   "termos": [
+    "Operário"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Cardume",
+    "material": "steel",
+    "memorial": "statue",
+    "name": "Memorial das Operárias e Operários da Indústria Conserveira"
+   }
+  },
+  {
+   "id": 8922394578,
+   "tipo": "node",
+   "lat": 38.8282033,
+   "lon": -9.1595114,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento 25 de Abril"
+   }
+  },
+  {
+   "id": 9269483916,
+   "tipo": "node",
+   "lat": 40.4328757,
+   "lon": -8.0943851,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Combatentes do Ultramar",
+    "note": "Homenagem aos milutares que combateram no Ultramar de 1957 a 1975, naturais e residentes em Treixedo."
+   }
+  },
+  {
+   "id": 9348889187,
+   "tipo": "node",
+   "lat": 38.713797,
+   "lon": -9.1231559,
+   "termos": [
+    "Liberdade",
+    "Humberto Delgado"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "No dia 16 de Maio de 1958.\nHumberto Delgado chegou do Porto a esta estação. \nEsperavam-no milhares de pessoas, que foram vítimas da repressão do regime salazarista.\nHomenagem da Cidade de Lisboa ao General Sem Medo e a todos os que lutaram pela Liberdade",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "Humberto Delgado",
+    "start_date": "2008-05-16"
+   }
+  },
+  {
+   "id": 9631400972,
+   "tipo": "node",
+   "lat": 39.7461712,
+   "lon": -8.9328243,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "artist_name": "Joaquim Correia",
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "image": "https://www.cm-mgrande.pt/pages/972?poi_id=48",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Heróis do Ultramar",
+    "start_date": "1965-06-05",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 9631445722,
+   "tipo": "node",
+   "lat": 39.7512399,
+   "lon": -8.9302082,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "artist_name": "Alberto Nery Capucho",
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Mortos da Grande Guerra",
+    "start_date": "1935-04-09"
+   }
+  },
+  {
+   "id": 9666550356,
+   "tipo": "node",
+   "lat": 39.5279606,
+   "lon": -8.79054,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Memorial aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 9721186964,
+   "tipo": "node",
+   "lat": 38.7138245,
+   "lon": -9.2345396,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Inaugurado aos vinte e cinco dias do mês de Abril do ano de mil novecentos e noventa e sete, pelo Excelentíssimo Presidente da Câmara Municipal de Oeiras, Dr. Isaltino Afonso Morais",
+    "material": "stone",
+    "memorial": "plaque",
+    "name": "Jardim dos Plátanos"
+   }
+  },
+  {
+   "id": 9725829111,
+   "tipo": "node",
+   "lat": 40.2109998,
+   "lon": -8.4107902,
+   "termos": [
+    "José Afonso"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "No 2º andar deste prédio viveu,| de 1940 até finais da década,| o estudante e cantor | José Afonso | Homenagem da Câmara Municipal Coimbra | 2 de Agosto de 2009",
+    "memorial": "plaque",
+    "name": "José Afonso"
+   }
+  },
+  {
+   "id": 9744154709,
+   "tipo": "node",
+   "lat": 37.7029937,
+   "lon": -8.0848225,
+   "termos": [
+    "Revolução",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Memorial à Revolução de Abril de 1974"
+   }
+  },
+  {
+   "id": 9951376279,
+   "tipo": "node",
+   "lat": 40.7868028,
+   "lon": -8.3856261,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Heróis do Ultramar"
+   }
+  },
+  {
+   "id": 9964333273,
+   "tipo": "node",
+   "lat": 39.8998234,
+   "lon": -8.2733377,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "sculpture",
+    "name": "25 de Abril"
+   }
+  },
+  {
+   "id": 9998113395,
+   "tipo": "node",
+   "lat": 41.0062909,
+   "lon": -8.5890862,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "memorial às vitimas do ultramar"
+   }
+  },
+  {
+   "id": 10096748185,
+   "tipo": "node",
+   "lat": 40.2059941,
+   "lon": -8.4178134,
+   "termos": [
+    "República"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Babaou Maison Surréaliste|[1942-1946]|República Estudantil do Escritor|Ruben A",
+    "memorial": "plaque",
+    "name": "Babaou Maison Surréaliste - Ruben A"
+   }
+  },
+  {
+   "id": 10435045016,
+   "tipo": "node",
+   "lat": 40.209771,
+   "lon": -8.4270111,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Nesta casa reuniam os | \"Divodignos\" | estudantes da Universidade de Coimbra que em 1828 combateram pela liberdade.",
+    "memorial": "plaque",
+    "name": "Divodignos"
+   }
+  },
+  {
+   "id": 10538053148,
+   "tipo": "node",
+   "lat": 40.2141732,
+   "lon": -8.4421459,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Nesta casa viveu José Bonifácio de Andrade e Silva, estudante e professor da Universidade de Coimbra (1783 a 1819) e patriarca da independência do Brasil.|Coimbra, 28 de Abril de 2006",
+    "memorial": "plaque",
+    "name": "José Bonifácio de Andrade e Silva",
+    "start_date": "2006-04-28"
+   }
+  },
+  {
+   "id": 10582129642,
+   "tipo": "node",
+   "lat": 38.7071027,
+   "lon": -9.2419876,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "BARIŞ\nPAZ\n\nÖZGÜRLÜK\nLIBERDADE\n\nADALET\nJUSTIÇA",
+    "memorial": "sculpture",
+    "name": "Paz, Liberdade, Justiça",
+    "name:pt": "Paz, Liberdade, Justiça",
+    "name:tr": "Barış, Özgürlük, Adalet",
+    "wikidata": "Q132890215"
+   }
+  },
+  {
+   "id": 10605147641,
+   "tipo": "node",
+   "lat": 40.7517193,
+   "lon": -8.5708571,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 10746923697,
+   "tipo": "node",
+   "lat": 38.5808241,
+   "lon": -28.6312146,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Concluídas a 30 de abril de 2019, sendo Presidente da Câmara Municipal da Horta José Leonardo Goulart da Silva",
+    "material": "plastic",
+    "memorial": "plaque",
+    "name": "Obras de Reabilitação da Rua da Miragaia",
+    "operator": "Município da Horta",
+    "operator:short": "CMH",
+    "operator:type": "public",
+    "source": "GPS Survey",
+    "start_date": "2019-04-30",
+    "survey_date": "2023-03-19"
+   }
+  },
+  {
+   "id": 10869027444,
+   "tipo": "node",
+   "lat": 40.5093247,
+   "lon": -7.9564998,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "Monumento aos combatentes do Ultramar (Freguesia de Beijós)"
+   }
+  },
+  {
+   "id": 10871084635,
+   "tipo": "node",
+   "lat": 40.0047787,
+   "lon": -8.7353973,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "artwork_type": "bust",
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "war_memorial",
+    "name": "Homenagem aos Combatentes da Freguesia do Louriçal",
+    "start_date": "2021-11-21"
+   }
+  },
+  {
+   "id": 11028318177,
+   "tipo": "node",
+   "lat": 41.2829597,
+   "lon": -7.6950398,
+   "termos": [
+    "República"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "NO DIA 4 DE JANEIRO DE 1989 / CONSTANTIM REVIVEU A ANTIGA / IMPORTANCIA DA SUA FEIRA COM A / PRESENCA DE SUA EXCELENCIA O / SENHOR PRESIDENTE DA REPUBLICA / DR MARIO SOARES / COMEMORACOES DOS 700 ANOS DO / FORAL DE D DINIS A VILA REAL",
+    "material": "granite",
+    "memorial": "plaque"
+   }
+  },
+  {
+   "id": 11117006401,
+   "tipo": "node",
+   "lat": 39.2367267,
+   "lon": -8.6840843,
+   "termos": [
+    "Operário"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Ao | Grande Benemerito | dos Operarios | de Santarém | Padre | Francisco Nunes da Silva | Homenagem da Associação | Fraternidade Operaria | 1 de Maio de 1919",
+    "memorial": "bust",
+    "name": "Padre Francisco Nunes da Silva"
+   }
+  },
+  {
+   "id": 11164484125,
+   "tipo": "node",
+   "lat": 41.1585184,
+   "lon": -7.7837129,
+   "termos": [
+    "Revolução"
+   ],
+   "tags": {
+    "description": "Câmara municipal do Peso da Régua no 1.º centenário da estação.",
+    "historic": "memorial",
+    "inscription": "O caminho de ferro foi uma revolução. Se todas fossem assim...",
+    "memorial": "plaque",
+    "name": "1.º centenário da estação.",
+    "start_date": "1979-07-14"
+   }
+  },
+  {
+   "id": 11185534078,
+   "tipo": "node",
+   "lat": 41.3271711,
+   "lon": -7.7622602,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "MIRADOURO VINTAGE CAMPING ALVÃO / INAUGURADO PELO / PRESIDENTE DA CÂMARA MUNICIPAL DE VILA REAL,  / RUI SANTOS / E PELO PRESIDENTE DA JUNTA DE FREGUESIA DE LORDELO, / JOSÉ GOMES. / LORDELO, 22 DE ABRIL DE 2021",
+    "material": "plastic",
+    "memorial": "plaque"
+   }
+  },
+  {
+   "id": 11197974233,
+   "tipo": "node",
+   "lat": 41.1487936,
+   "lon": -8.6100335,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Socialista Combatente pela Liberdade, Igualdade e Fraternidade",
+    "material": "bronze",
+    "memorial": "plaque",
+    "name": "Homenagem Mário Cal Brandão"
+   }
+  },
+  {
+   "id": 11198934157,
+   "tipo": "node",
+   "lat": 40.208734,
+   "lon": -8.4275336,
+   "termos": [
+    "25 de Abril",
+    "Liberdade",
+    "José Afonso",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Nesta casa viveu | o trovador da liberdade | José Afonso (o Zeca) | Em cada esquina um amigo | Em cada rosto igualdade | O povo é quem mais ordena | Dentro de ti ó cidade | Comissão promotora das comemorações | populares do 25 de Abril 1987",
+    "memorial": "plaque",
+    "name": "José Afonso",
+    "start_date": "1987"
+   }
+  },
+  {
+   "id": 11234755814,
+   "tipo": "node",
+   "lat": 41.6362168,
+   "lon": -6.3512936,
+   "termos": [
+    "Mineiro"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "bronze",
+    "name": "L Mineiro"
+   }
+  },
+  {
+   "id": 11266631199,
+   "tipo": "node",
+   "lat": 40.931858,
+   "lon": -8.6157382,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Homenagem aos Combatentes\n1953",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Marco de Homenagem aos Combatentes da Freguesia de Maceda",
+    "start_date": "1953"
+   }
+  },
+  {
+   "id": 11309145168,
+   "tipo": "node",
+   "lat": 41.2098149,
+   "lon": -8.3281497,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "\"À Memória de todos os Militares do Concelho de Paredes que morreram, no Ultramar, ao serviço de Portugal\"",
+    "memorial": "war_memorial",
+    "name": "Homenagem aos Combatentes do Ultramar",
+    "start_date": "2009-09-13"
+   }
+  },
+  {
+   "id": 11338795367,
+   "tipo": "node",
+   "lat": 39.4173335,
+   "lon": -7.4573646,
+   "termos": [
+    "Salgueiro Maia"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "stone",
+    "name": "Homenagem a Salgueiro Maia"
+   }
+  },
+  {
+   "id": 11347039576,
+   "tipo": "node",
+   "lat": 39.1098764,
+   "lon": -8.5806854,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Monumento aos Ex-Combatentes da Raposa"
+   }
+  },
+  {
+   "id": 11356410846,
+   "tipo": "node",
+   "lat": 41.1430341,
+   "lon": -8.6474328,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "war_memorial",
+    "name": "As Combatentes do Ultramar - Afurada 1961-1974",
+    "start_date": "2016-12-10"
+   }
+  },
+  {
+   "id": 11381753216,
+   "tipo": "node",
+   "lat": 37.0813775,
+   "lon": -8.9114612,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Memorial aos Ex Combatentes do Concelho de Vila do Bispo"
+   }
+  },
+  {
+   "id": 11759083427,
+   "tipo": "node",
+   "lat": 38.5346266,
+   "lon": -28.6942794,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Inaugurado no dia 21 de abril de 2022, pelo Presidente do Governo dos Açores José Manuel Bolieiro sendo Secretário Regional da Agricultura e do Desenvolvimento Rural António Lima Cardoso Ventura",
+    "material": "plastic",
+    "memorial": "plaque",
+    "name": "Caminho Agrícola da Carrasca",
+    "source": "GPS Survey",
+    "start_date": "2022-04-21"
+   }
+  },
+  {
+   "id": 11950628175,
+   "tipo": "node",
+   "lat": 41.5514994,
+   "lon": -8.4192766,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "stele",
+    "name": "Aos Mortos da Grande Guerra",
+    "start_date": "1924",
+    "war_memorial": "yes"
+   }
+  },
+  {
+   "id": 12062866801,
+   "tipo": "node",
+   "lat": 38.5286993,
+   "lon": -8.8838719,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Madgeburg Cidade da RDA com quem Setúbal estabeleceu relações de amizade e colaboração em 14 de abril de 1976",
+    "material": "concrete",
+    "memorial": "plaque",
+    "panoramax": "4e989795-8511-4bee-a1ba-9b78a3ee0574"
+   }
+  },
+  {
+   "id": 12154375060,
+   "tipo": "node",
+   "lat": 41.3844623,
+   "lon": -8.4148125,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Comemoração 50 anos 25 abril"
+   }
+  },
+  {
+   "id": 12209342484,
+   "tipo": "node",
+   "lat": 37.7517773,
+   "lon": -25.6738848,
+   "termos": [
+    "Combatentes",
+    "Ultramar",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Inaugurado em 23 de Abril de 2005. Presidente do Governo Regional dos Açores Carlos Manuel Martins do Vale César. Secretário Regional da Habitação e Equipamentos José António Vieira da Silva Contente",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes da Guerra do Ultramar",
+    "start_date": "2005-04-23"
+   }
+  },
+  {
+   "id": 12463254432,
+   "tipo": "node",
+   "lat": 40.4782606,
+   "lon": -7.9786216,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "access": "yes",
+    "description": "Monumento de homenagem aos combatentes da freguesia de Cabanas de Viriato que serviram no Ultramar e inauguração ocorreu no dia 29/12/2024.",
+    "historic": "monument",
+    "name": "Monumento de homenagem aos combatentes da freguesia de Cabanas de Viriato que serviram no Ultramar"
+   }
+  },
+  {
+   "id": 12492654698,
+   "tipo": "node",
+   "lat": 40.643911,
+   "lon": -8.6420184,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "inscription": "Homenagem do Município de Aveiro aos Combatentes da Grande Guerra do Ultramar, 4 de Dezembro de 2016",
+    "material": "steel",
+    "memorial": "sculpture",
+    "name": "Aos Combatentes de Aveiro",
+    "start_date": "2016-12-04",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 12571989231,
+   "tipo": "node",
+   "lat": 40.4518005,
+   "lon": -8.0708156,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "Monumento de homenagem aos antigos combatentes da freguesia de Nagozela"
+   }
+  },
+  {
+   "id": 12595357109,
+   "tipo": "node",
+   "lat": 39.6370068,
+   "lon": -8.7633225,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Padrão Evocativo dos Emigrantes"
+   }
+  },
+  {
+   "id": 12610631443,
+   "tipo": "node",
+   "lat": 38.6289083,
+   "lon": -8.9173309,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "alt_name": "Monumento aos Combatentes do Concelho de Palmela",
+    "architect": "Eduardo Varandas",
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Aos Combatentes do Concelho de Palmela",
+    "start_date": "2023-10-12"
+   }
+  },
+  {
+   "id": 12716646023,
+   "tipo": "node",
+   "lat": 40.8399114,
+   "lon": -8.4771082,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Monumento aos Mortos da Grande Guerra"
+   }
+  },
+  {
+   "id": 12829244039,
+   "tipo": "node",
+   "lat": 41.2106195,
+   "lon": -8.5776067,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "granito;bronze",
+    "memorial": "war_memorial",
+    "name": "Memorial aos Militares do Ultramar",
+    "start_date": "2004-12-01"
+   }
+  },
+  {
+   "id": 12832216361,
+   "tipo": "node",
+   "lat": 41.2183976,
+   "lon": -8.6054248,
+   "termos": [
+    "Aristides",
+    "Sousa Mendes"
+   ],
+   "tags": {
+    "artist_name": "Fontes",
+    "historic": "memorial",
+    "material": "brass",
+    "memorial": "war_memorial",
+    "name": "Medalhão de Aristides de Sousa Mendes"
+   }
+  },
+  {
+   "id": 12879244356,
+   "tipo": "node",
+   "lat": 40.3242096,
+   "lon": -7.6904174,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Aos Combatentes do Ultramar",
+    "subject:wikidata": "Q609836"
+   }
+  },
+  {
+   "id": 12954810701,
+   "tipo": "node",
+   "lat": 38.7127884,
+   "lon": -9.1395556,
+   "termos": [
+    "Cravos"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Celeste dos Cravos",
+    "start_date": "2025-04-25"
+   }
+  },
+  {
+   "id": 12993964402,
+   "tipo": "node",
+   "lat": 39.9165645,
+   "lon": -8.6262166,
+   "termos": [
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Heróis do Ultramar"
+   }
+  },
+  {
+   "id": 12994672057,
+   "tipo": "node",
+   "lat": 38.6348332,
+   "lon": -28.6963367,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "artist_name": "Mósdecor",
+    "artwork_type": "painting",
+    "historic": "memorial",
+    "inscription": "Inaugurado a 28 julho 2017 Inserido no 10º aniversário da festa \"Entre Cedrenses\"",
+    "material": "azulejo",
+    "memorial": "plaque",
+    "name": "Homenagem da Junta de Freguesia dos Cedros a todos os Emigrantes Cedrenses",
+    "start_date": "2017-07-28",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 13025317406,
+   "tipo": "node",
+   "lat": 38.7141575,
+   "lon": -9.1227564,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Só é Vencido quem desiste de lutar;Comboio da Liberdade",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Da Mordaça à Liberdade",
+    "start_date": "2017-04-28",
+    "subject:wikidata": "Q156781",
+    "wikimedia_commons": "File:Placa Mario Soares - Santa Apolonia.jpg"
+   }
+  },
+  {
+   "id": 13028096855,
+   "tipo": "node",
+   "lat": 39.5004829,
+   "lon": -9.1018308,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Homenagem da Junda de Freguesia de Alfeizerão\n10 de Junho de 2021",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Aos Combatenstes de Alfeizerão da 1a Grande Guerra 1914 - 1918"
+   }
+  },
+  {
+   "id": 13130293111,
+   "tipo": "node",
+   "lat": 40.5126483,
+   "lon": -8.4907124,
+   "termos": [
+    "Grande Guerra",
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes da Grande Guerra"
+   }
+  },
+  {
+   "id": 13142223832,
+   "tipo": "node",
+   "lat": 39.214413,
+   "lon": -8.6217651,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "sculpture",
+    "name": "Homenagem aos Combatentes do Ultramar",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 13172762900,
+   "tipo": "node",
+   "lat": 41.8052525,
+   "lon": -6.752709,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "alt_name": "Monumento aos Mortos da Grande Guerra em Bragança",
+    "historic": "memorial",
+    "man_made": "obelisk",
+    "name": "Monumento aos Mortos da Grande Guerra de Bragança"
+   }
+  },
+  {
+   "id": 13204971447,
+   "tipo": "node",
+   "lat": 41.2814065,
+   "lon": -7.7051723,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Homenagem aos Antigos Combatentes de Ultramar / UNIÃO DAS FREGUESIAS / DE CONSTANTIM / E VALE DE NOGUEIRAS / ROTUNDA DOS / EX-COMBATENTES / DO ULTRAMAR",
+    "material": "granite",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Ex-Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 13432448481,
+   "tipo": "node",
+   "lat": 37.096139,
+   "lon": -8.676289,
+   "termos": [
+    "Salgueiro Maia",
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "metal",
+    "memorial": "bust",
+    "name": "Capitão De Abril Salgueiro Maia"
+   }
+  },
+  {
+   "id": 13609554912,
+   "tipo": "node",
+   "lat": 41.4140137,
+   "lon": -8.3915337,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "Homenagem a ex-combatentes"
+   }
+  },
+  {
+   "id": 13790694696,
+   "tipo": "node",
+   "lat": 38.7778619,
+   "lon": -9.3901508,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "direction": "65",
+    "historic": "memorial",
+    "inscription": "Inaugurado por Marco Almeida, Presidente da Câmara Municipal de Sintra\n\n19 de abril de 2026",
+    "memorial": "plaque"
+   }
+  },
+  {
+   "id": 13819962994,
+   "tipo": "node",
+   "lat": 41.1481726,
+   "lon": -8.6155494,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "\"NESTA CASA NASCERAM OS IRMÃOS\"MAESTRO RESENDE DIAS (25 ABRIL 1916)PINTOR JÚLIO RESENDE (23 OUTUBRO 1917)",
+    "material": "metal",
+    "memorial": "plaque",
+    "name": "Maestro Resende Dias, Pintor Júlio Resende",
+    "place": "here_was_born",
+    "subject": "pintor júlio Resende",
+    "subject:wikidata": "Q10313474",
+    "subject:wikimedia_commons": "Category:Júlio Resende",
+    "subject:wikipedia": "pt:Júlio Resende",
+    "wikimedia_commons": "File:Resende Dias Julio Resende.jpg"
+   }
+  },
+  {
+   "id": 13947276546,
+   "tipo": "node",
+   "lat": 41.0559495,
+   "lon": -8.2544623,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Homenagem aos Combatentes do Ultramar",
+    "material": "granite",
+    "memorial": "war_memorial",
+    "name": "Homenagem aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 14180518522,
+   "tipo": "node",
+   "lat": 41.3528796,
+   "lon": -8.4672314,
+   "termos": [
+    "Operário"
+   ],
+   "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "material": "stone",
+    "name": "Monumento ao Operário"
+   }
+  },
+  {
+   "id": 14235344276,
+   "tipo": "node",
+   "lat": 40.2023995,
+   "lon": -8.4440943,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "exhibit": "armored_vehicle",
+    "historic": "memorial",
+    "memorial": "vehicle",
+    "model": "V-200",
+    "name": "Chaimite V-200",
+    "subject": "25 de Abril",
+    "tourism": "attraction"
+   }
+  },
+  {
+   "id": 14243640465,
+   "tipo": "node",
+   "lat": 37.8204038,
+   "lon": -25.5302115,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Memorial ao Soldado Emigrante"
+   }
+  },
+  {
+   "id": 14343577042,
+   "tipo": "node",
+   "lat": 40.9727884,
+   "lon": -8.2022572,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Monumento aos Antigos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 14356366457,
+   "tipo": "node",
+   "lat": 38.6931678,
+   "lon": -9.2182471,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Memorial aos Combatentes das Missões de Paz"
+   }
+  },
+  {
+   "id": 183901248,
+   "tipo": "way",
+   "lat": 37.6699029,
+   "lon": -7.5004964,
+   "termos": [
+    "Mineiro"
+   ],
+   "tags": {
+    "artist_name": "Jorge Castanho",
+    "building": "yes",
+    "historic": "memorial",
+    "material": "concrete",
+    "memorial": "sculpture",
+    "name": "Monumento ao Mineiro Desconhecido",
+    "start_date": "2004-04-16",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 305846470,
+   "tipo": "way",
+   "lat": 41.4076489,
+   "lon": -8.5211655,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Aos Mortos da Grande Guerra",
+    "start_date": "1934"
+   }
+  },
+  {
+   "id": 559478443,
+   "tipo": "way",
+   "lat": 32.721294,
+   "lon": -16.7687988,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "monument",
+    "inscription": "Homenagem do Município de Machico aos Combatentes que lutaram pela Pátria – 1961/1974, Para que a Memória não se apague",
+    "name": "Homenagem do Município de Machico aos Combatentes que lutaram pela Pátria"
+   }
+  },
+  {
+   "id": 572479138,
+   "tipo": "way",
+   "lat": 40.643902,
+   "lon": -7.9236419,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "artist_name": "Luz Correia",
+    "artwork_type": "installation",
+    "barrier": "kerb",
+    "historic": "monument",
+    "landuse": "grass",
+    "material": "granite;bronze",
+    "name": "Praça Combatentes do Ultramar",
+    "start_date": "2002",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 663347632,
+   "tipo": "way",
+   "lat": 38.7195041,
+   "lon": -9.1452644,
+   "termos": [
+    "Grande Guerra"
+   ],
+   "tags": {
+    "artist_name": "Maximiliano Alves",
+    "artwork_subject": "Acontecimentos",
+    "description": "Monumento erigido em memória aos mortos na I Guerra Mundial e, também, à glorificação dos combatentes vivos, inaugurado no início da década de 30 (1931),em plena Av. da Liberdade, junto à Rua do Salitre.",
+    "historic": "monument",
+    "material": "bronze;stone",
+    "memorial": "inscription;war_memorial;sculpture",
+    "name": "Monumento aos Mortos da Grande Guerra",
+    "operator": "Câmara Municipal de Lisboa",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_35",
+    "start_date": "1931",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/monumento-aos-mortos-da-grande-guerra",
+    "wikidata": "Q10332162",
+    "wikimedia_commons": "Category:Monumento aos Combatentes da Grande Guerra em Lisboa"
+   }
+  },
+  {
+   "id": 663934565,
+   "tipo": "way",
+   "lat": 38.73039,
+   "lon": -9.1544835,
+   "termos": [
+    "25 de Abril",
+    "Abril"
+   ],
+   "tags": {
+    "artist_name": "João Cutileiro",
+    "artwork_subject": "abstract",
+    "description": "Obra multifacetada e rica em leituras simbólicas segundo o autor, foi inaugurada em 25 de Abril de 1997, por ocasião do 23º Aniversário da data que evoca.",
+    "historic": "memorial",
+    "material": "marble;stone",
+    "memorial": "obelisk",
+    "name": "Evocação do 25 de Abril de 1974",
+    "operator": "Câmara Municipal de Lisboa",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_218",
+    "start_date": "1997",
+    "website": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/evocacao-do-25-de-abril-de-1974",
+    "wikidata": "Q107342782",
+    "wikimedia_commons": "Category:Monumento ao 25 Abril (Parque Eduardo VII)"
+   }
+  },
+  {
+   "id": 664143166,
+   "tipo": "way",
+   "lat": 38.6926784,
+   "lon": -9.2179372,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "alt_name": "Aos Heróis do Ultramar;Monumento aos Combatentes do Ultramar",
+    "building": "no",
+    "description": "Memorial to the veterans of the Portuguese Colonial War.",
+    "historic": "monument",
+    "layer": "1",
+    "material": "metal;stone",
+    "memorial": "war_memorial",
+    "name": "Aos Combatentes do Ultramar",
+    "name:de": "Für die Kombattanten im Übersee",
+    "name:en": "For the Combatants Overseas",
+    "operator": "Câmara Municipal de Lisboa",
+    "source": "dadosabertos.cm-lisboa.pt",
+    "source:pkey": "9_185",
+    "start_date": "1994-01-15",
+    "wikidata": "Q29562953",
+    "wikimedia_commons": "Category:Monumento aos Combatentes do Ultramar (Lisboa)",
+    "wikipedia": "pt:Monumento aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 743180648,
+   "tipo": "way",
+   "lat": 38.8788086,
+   "lon": -7.1589988,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "barrier": "wall",
+    "historic": "memorial",
+    "material": "stone;metal",
+    "memorial": "war_memorial",
+    "name": "Monumento aos Combatentes"
+   }
+  },
+  {
+   "id": 750777908,
+   "tipo": "way",
+   "lat": 37.745513,
+   "lon": -25.5796114,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Monumento aos Combatentes"
+   }
+  },
+  {
+   "id": 828420707,
+   "tipo": "way",
+   "lat": 40.5729448,
+   "lon": -8.5168231,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "architect": "A. Ângelo de Magalhães",
+    "artist_name": "Gustavo Bastos",
+    "artwork_subject": "genre",
+    "artwork_type": "statue",
+    "historic": "memorial",
+    "material": "bronze",
+    "memorial": "statue",
+    "name": "Monumento ao Emigrante",
+    "support": "pedestal",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 839161028,
+   "tipo": "way",
+   "lat": 40.1597941,
+   "lon": -7.7484756,
+   "termos": [
+    "Operário"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Cristo Operário"
+   }
+  },
+  {
+   "id": 945809348,
+   "tipo": "way",
+   "lat": 40.7285917,
+   "lon": -8.3115005,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "monument",
+    "name": "Homenagem aos Ex-Combatentes"
+   }
+  },
+  {
+   "id": 1059649656,
+   "tipo": "way",
+   "lat": 41.0625333,
+   "lon": -8.558054,
+   "termos": [
+    "Combatentes"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "name": "Praça dos Combatentes"
+   }
+  },
+  {
+   "id": 1085137901,
+   "tipo": "way",
+   "lat": 38.7095502,
+   "lon": -8.9685499,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "memorial",
+    "inscription": "\"O Municipio do Montijo presta homenagem aos combatentes da guerra do ultramar que servindo a pátria dignificaram, também, o seu concelho\"",
+    "memorial": "war_memorial",
+    "name": "Monumento de Homenagem aos Combatentes da Guerra do Ultramar"
+   }
+  },
+  {
+   "id": 1126707022,
+   "tipo": "way",
+   "lat": 41.7562101,
+   "lon": -7.4791743,
+   "termos": [
+    "Liberdade"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "kerb": "yes",
+    "name": "Praça da Liberdade"
+   }
+  },
+  {
+   "id": 1152415184,
+   "tipo": "way",
+   "lat": 40.1496777,
+   "lon": -8.7116042,
+   "termos": [
+    "Pescador"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "material": "stone",
+    "memorial": "statue",
+    "name": "Homenagem ao Pescador do Mondego",
+    "wikimedia_commons": "File:Homenagem ao Pescador do Mondego - Ereira - Portugal (52717602289).jpg"
+   }
+  },
+  {
+   "id": 1319032849,
+   "tipo": "way",
+   "lat": 40.7446654,
+   "lon": -8.64679,
+   "termos": [
+    "Emigrante"
+   ],
+   "tags": {
+    "alt_name": "Monumento ao Emigrante",
+    "artist_name": "José João de Brito",
+    "artwork_type": "sculpture",
+    "historic": "monument",
+    "name": "Ao emigrante murtoseiro cidadão do mundo",
+    "start_date": "1981-08-16",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "id": 1341420616,
+   "tipo": "way",
+   "lat": 38.0267145,
+   "lon": -7.7232989,
+   "termos": [
+    "Catarina Eufémia"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Aqui foi assassinada pelo fascismo, em 19 de Maio de 1954 Catarina Eufémia, militante do Partido Comunista Português",
+    "material": "iron",
+    "memorial": "sculpture",
+    "name": "Catarina Eufémia",
+    "object:city": "Baleizão",
+    "object:place": "Monte do Olival"
+   }
+  },
+  {
+   "id": 1369998704,
+   "tipo": "way",
+   "lat": 38.7495646,
+   "lon": -9.1605975,
+   "termos": [
+    "Abril"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "Este edifício destinado à faculdade de medicina e ao hosptial escolar de Lisboa foi solenemente inaugurado ... (ilegível) ... em 27 de abril de 1953",
+    "material": "stone",
+    "memorial": "plaque"
+   }
+  },
+  {
+   "id": 1427717059,
+   "tipo": "way",
+   "lat": 40.2392126,
+   "lon": -7.5239882,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "inscription": "AOS COMBATENTES DO ULTRAMAR",
+    "name": "Memorial aos Combatentes do Ultramar"
+   }
+  },
+  {
+   "id": 1484161728,
+   "tipo": "way",
+   "lat": 38.7825961,
+   "lon": -9.1212007,
+   "termos": [
+    "Combatentes",
+    "Ultramar"
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "war_memorial",
+    "memorial:conflict": "Guerra do Ultramar",
+    "name": "Memória aos Combatentes do Ultramar",
+    "start_date": "1987-04-09"
+   }
+  }
+ ],
+ "nota": "Recolhidos por faixas de latitude; removidos os que ficam fora de Portugal."
+}
