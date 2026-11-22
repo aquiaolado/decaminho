@@ -77,7 +77,7 @@ def main():
           "document.querySelectorAll('.ouvir').forEach(b=>b.addEventListener('click',()=>{if(!('speechSynthesis' in window))return;"
           "speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(T[+b.dataset.i]);u.lang='pt-PT';speechSynthesis.speak(u);}));")
     pag = [CAB.format(titulo='O século XX no caminho', desc=f'Da República ao 25 de Abril e à Expo 98: linha do tempo com {len(H)} acontecimentos, {len(S)} séries, caminhos a pé e passeios na cidade.', url='seculo-xx', css=CSS, extra=''),
-           '\n'.join(corpo), ROD, '<script>' + js + '</script>\n</body>\n</html>\n']
+           '\n'.join(corpo), ROD, '<script>' + js + '</script>\n<script src="../marca/lema.js"></script>\n</body>\n</html>\n']
     os.makedirs(os.path.join(RAIZ, 'seculo-xx'), exist_ok=True)
     open(os.path.join(RAIZ, 'seculo-xx', 'index.html'), 'w', encoding='utf-8').write('\n'.join(pag))
     print(f'seculo-xx/index.html: {len(H)} acontecimentos, {len(S)} séries, {len(P)} passeios')
