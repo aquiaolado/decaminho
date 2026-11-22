@@ -39,7 +39,9 @@ function servidor() {
   await pg.waitForFunction(() => typeof PORQUE !== 'undefined' && typeof LENDAS !== 'undefined', null, { timeout: 60000 }).catch(() => {});
   // 21 nov 2026: as fichas das paragens levam também a história (ou o «Para perceber») e o «para que servia»
   await pg.waitForFunction(() => ['CONTOS', 'PEDAG', 'ARTIGOS', 'GENERICAS', 'EXTRAS', 'FACTOS'].every(n => { try { return eval('typeof ' + n) !== 'undefined'; } catch (e) { return false; } }), null, { timeout: 120000 });
-  const out = await pg.evaluate(() => {
+  // 22 nov 2026: passeios temáticos (séc. XX), de um ponto a outro, com uma nota por paragem (ferramentas/passeios_temas.json)
+  const TEMAS = fs.existsSync(path.join(raiz, 'ferramentas', 'passeios_temas.json')) ? JSON.parse(fs.readFileSync(path.join(raiz, 'ferramentas', 'passeios_temas.json'), 'utf8')).passeios : [];
+  const out = await pg.evaluate((TEMAS) => {
     const slug = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
     // sem horários do dia, sem gostos nem vistos deste aparelho, sem acaso
     M.forEach(m => { m._hor = m.hor; m.hor = ''; });
@@ -101,8 +103,26 @@ function servidor() {
         lista.push([id, o.label, o.lat, o.lon, dur, min, Math.round(km * 10) / 10, paragens.length, o.conc.replace(/ \(.*\)$/, ''), paragens.slice(0, 2).map(x => short(x.n)).join(' · ')]);
       }
     }
+    for (const t of TEMAS) {  // temáticos: paragens fixas pela ordem dada, sem voltar ao início
+      const st = [];
+      for (const [la, lo, nome, nota] of t.s) {
+        let m = null, d0 = .06;
+        for (const x of M) { const d = dist(la, lo, x.lat, x.lon); if (d < d0) { d0 = d; m = x; } if (d === 0) break; }
+        if (!m) continue;
+        const r = Object.assign({ n: nomeVis(m), la: m.lat, lo: m.lon, c: classifTxt(m), v: 10 }, m.img ? { img: m.img } : {}, m.qid ? { q: m.qid } : {}, textos(m));
+        if (r.p && r.p !== nota) r.pp = r.p;
+        r.p = nota; st.push(r);
+      }
+      if (st.length < 3) continue;
+      let km = 0; for (let i = 1; i < st.length; i++) km += dist(st[i - 1].la, st[i - 1].lo, st[i].la, st[i].lo) * 1.3;
+      const min = Math.round(km / 4.3 * 60 + st.length * 10), ini = [st[0].la, st[0].lo];
+      const S = { lat: ini[0], lon: ini[1] };
+      fichas[t.id] = { id: t.id, n: t.n, dur: t.dur, min, km: Math.round(km * 10) / 10, ini, conc: t.conc, freg: '', s: st, ab: 1, tema: 1, desc: t.desc,
+        ap: aoPassar(S, st.slice(1).map(x => ({ lat: x.la, lon: x.lo, m: { nome: x.n } }))) };
+      lista.unshift([t.id, t.n, ini[0], ini[1], t.dur, min, Math.round(km * 10) / 10, st.length, t.conc, st.slice(0, 2).map(x => short(x.n)).join(' · ')]);
+    }
     return { lista, fichas };
-  });
+  }, TEMAS);
   const dir = path.join(raiz, 'passeios', 'p');
   fs.mkdirSync(dir, { recursive: true });
   for (const f of fs.readdirSync(dir)) fs.unlinkSync(path.join(dir, f));

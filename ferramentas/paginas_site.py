@@ -229,10 +229,10 @@ def series_paginas(M, PORQUE):
         u = f'series/{sid}/'
         if fam == 'igrejas': tit = f'{S["f"][fam]}: {tit}'  # «Curiosidades» sozinho não diz nada (19 nov 2026)
         tot = len(ms) + len(osm)
-        desc = f'{tit}: {tot} {varios if tot != 1 else um} em Portugal, ' + ('pela ordem do caminho.' if ordem == 'caminho' else 'de norte para sul.') + ' ' + txt[:160].rsplit(' ', 1)[0] + '…'
+        desc = f'{tit}: {tot} {varios if tot != 1 else um} em Portugal, ' + ('pela ordem do caminho.' if ordem == 'caminho' else 'pela ordem dos acontecimentos.' if ordem == 'data' else 'de norte para sul.') + ' ' + txt[:160].rsplit(' ', 1)[0] + '…'
         corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">{e(txt)}</p>']
         if sab: corpo.append(f'<div class="card"><p><b>Sabias que…</b> {e(sab)}</p></div>')
-        if ms: corpo.append(f'<p>{len(ms)} {e(varios if len(ms) != 1 else um)} no inventário do património, ' + ('pela ordem do caminho (km aproximado desde o início).' if ordem == 'caminho' else 'de norte para sul.')
+        if ms: corpo.append(f'<p>{len(ms)} {e(varios if len(ms) != 1 else um)} no inventário do património, ' + ('pela ordem do caminho (km aproximado desde o início).' if ordem == 'caminho' else 'pela ordem dos acontecimentos.' if ordem == 'data' else 'de norte para sul.')
                      + ' Vais de um sítio a outro? No mapa, a <a href="../../#mapa">caderneta da ida</a> diz quantos tens pelo caminho.</p>')
         corpo.append('<ol>')
         for m, ex in ms:
