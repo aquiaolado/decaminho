@@ -1346,8 +1346,11 @@ const pedagDe=m=>{ if(typeof PEDAG==='undefined'||!m) return []; const a=PEDAG.a
   return ids.map(i=>[B[i][1],sit(B[i][2]),0,B[i][3]?[B[i][3]]:[],B[i][0]]); };
 const contosDe=m=>{ const k=contoChave(m); if(!k) return pedagDe(m); return [CONTOS[k]].concat((typeof CONTOS_MAIS!=='undefined'&&CONTOS_MAIS[k])||[]); };
 const contoDe=m=>{ const L=contosDe(m); return L.length?L[Math.min(m._ci||0,L.length-1)]:null; };
+// 22 nov 2026: 1–2 factos dos livros de história por baixo da 1.ª história (CONTOS_FACTOS: [[texto, obra]])
+const factosLivros=m=>{ const k=contoChave(m); return k&&!(m._ci)&&typeof CONTOS_FACTOS!=='undefined'&&CONTOS_FACTOS[k]||[]; };
+const factosLivrosHtml=m=>{ const f=factosLivros(m); return f.length?`<div class="gs"><b>Dos livros de história</b>${f.map(x=>`<div>${esc(x[0])}</div>`).join('')}<p class="fon">${esc([...new Set(f.map(x=>x[1]))].join(' · '))}</p></div>`:''; };
 function contoCard(m){ const c=contoDe(m); if(!c) return ''; const ps=c[1].split(/\n\s*\n/);
-  return `<div class="lenda conto"><div class="lk">${c[4]?'Para perceber':c[2]?'Uma lenda':'Uma história'} · ${esc(c[0])}</div>${ps.map((p,i)=>`<p${i===ps.length-1?' class="olha"':''}>${esc(p)}</p>`).join('')}${'speechSynthesis' in window?`<button type="button" class="mini2" data-conto="${M.indexOf(m)}">▶ Ouvir${c[4]?'':' a história'}</button>`:''}${contosDe(m).length>1?` <button type="button" class="mini2" data-outro="${M.indexOf(m)}">↻ ${c[4]?'Outro tema':'Outra história'} (${(m._ci||0)+1} de ${contosDe(m).length})</button>`:''}</div>`; }
+  return `<div class="lenda conto"><div class="lk">${c[4]?'Para perceber':c[2]?'Uma lenda':'Uma história'} · ${esc(c[0])}</div>${ps.map((p,i)=>`<p${i===ps.length-1?' class="olha"':''}>${esc(p)}</p>`).join('')}${factosLivrosHtml(m)}${'speechSynthesis' in window?`<button type="button" class="mini2" data-conto="${M.indexOf(m)}">▶ Ouvir${c[4]?'':' a história'}</button>`:''}${contosDe(m).length>1?` <button type="button" class="mini2" data-outro="${M.indexOf(m)}">↻ ${c[4]?'Outro tema':'Outra história'} (${(m._ci||0)+1} de ${contosDe(m).length})</button>`:''}</div>`; }
 // 22 nov 2026 (Paulo): «Como se vivia» (História da Vida Privada) e «Fé e devoção» (História Religiosa e Dicionário):
 // textos nossos por tipo de local, também nos locais com história (vidafe.js, VIDAFE.a: chave -> [v, f, «de Rates»]).
 const vidafeDe=m=>{ if(typeof VIDAFE==='undefined'||!m) return []; const a=VIDAFE.a[m.nome+'|'+m.conc]||(m.qid&&VIDAFE.a[m.qid]); if(!a) return [];
@@ -1573,9 +1576,9 @@ const AUDIO_CONTOS={};
 fetch('audio/contos/indice.json').then(r=>r.ok?r.json():{}).then(j=>Object.assign(AUDIO_CONTOS,j)).catch(()=>{});
 const contoChave=m=>typeof CONTOS==='undefined'||!m||!m.qid?null:CONTOS[m.qid+'|'+m.nome]?m.qid+'|'+m.nome:CONTOS[m.qid]?m.qid:null;
 const audioConto=m=>{ const k=contoChave(m), f=k&&(k+(m._ci?'_'+m._ci:'')).replace(/[^\w-]/g,'_'); return f&&AUDIO_CONTOS[f]?'audio/contos/'+f+'.mp3?v='+AUDIO_CONTOS[f]:null; };
-const contoTexto=m=>{ const c=contoDe(m); return c?nomeVis(m).replace('…','')+'. '+c[0]+'. '+c[1].replace(/\n+/g,' '):''; };
+const contoTexto=m=>{ const c=contoDe(m), f=factosLivros(m); return c?nomeVis(m).replace('…','')+'. '+c[0]+'. '+c[1].replace(/\n+/g,' ')+(f.length?' Dos livros de história: '+f.map(x=>x[0]).join(' '):''):''; };
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-conto]'); if(!b) return;
-  if(FALA===b){ calar(); return; } const m=M[+b.dataset.conto]; if(!m||!contoDe(m)) return; falar(contoTexto(m),b,null,audioConto(m)); conta('conto'); });
+  if(FALA===b){ calar(); return; } const m=M[+b.dataset.conto]; if(!m||!contoDe(m)) return; const au=audioConto(m), f=factosLivros(m); falar(contoTexto(m),b,au&&f.length?()=>falar('Dos livros de história: '+f.map(x=>x[0]).join(' '),b):null,au); conta('conto'); });
 document.addEventListener('click',e=>{ const b=e.target.closest('[data-outro]'); if(!b) return; const m=M[+b.dataset.outro], n=contosDe(m).length; if(!m||n<2) return;
   if(FALA) calar(); m._ci=((m._ci||0)+1)%n; const el=b.closest('.lenda.conto'); if(el) el.outerHTML=contoCard(m); conta('conto_outro'); });
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ouvir]'); if(!b) return;
