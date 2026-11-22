@@ -31,3 +31,10 @@
   if (!me || window.DCMENU || document.querySelector('script[src*="menu.js"]')) return;
   var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'menu.js?v=7'); s.async = false; document.body.appendChild(s);
 })();
+
+// Filas de botões (22 nov 2026): passam à linha ou deslizam com a borda a desvanecer, em vez de um botão cortado. Ver filas.js.
+(function () {
+  var me = document.currentScript && document.currentScript.src;
+  if (!me || window.DCFILAS || document.querySelector('script[src*="filas.js"]')) return;
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'filas.js?v=1'); s.async = false; document.body.appendChild(s);
+})();
