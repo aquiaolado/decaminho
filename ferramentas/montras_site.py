@@ -23,6 +23,17 @@ from collections import defaultdict
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 SAIDA = raiz / 'dados' / 'montras' / 'montras.json'
+CAMARAS = raiz / 'dados' / 'montras' / 'camaras_ligacoes.json'  # cópia de asfeiras comum/camaras_ligacoes.json (23 nov 2026)
+
+
+def copiar_camaras(asf):
+    """Ligações oficiais das câmaras (turismo, agenda, webcams), recolhidas no portátil por
+    asfeiras ferramentas/decaminho_ligacoes_camaras.py. Só endereços: nenhum texto copiado."""
+    f = asf / 'comum' / 'camaras_ligacoes.json'
+    if f.exists():
+        CAMARAS.parent.mkdir(parents=True, exist_ok=True)
+        CAMARAS.write_text(f.read_text(encoding='utf-8'), encoding='utf-8')
+        print('ligações das câmaras:', len(json.loads(f.read_text(encoding='utf-8'))['concelhos']), 'concelhos')
 
 
 def js(f):
@@ -268,6 +279,11 @@ class Montras:
         self.por_slug = {slug(c): c for c in self.cc}
         self.anel = {f[1]: f[5] for f in js('freguesias.js')['f']}
         self.anel_c = {c[1]: c[5] for c in js('concelhos.js')['c']}
+        try:
+            cam = json.loads(CAMARAS.read_text(encoding='utf-8'))
+            self.cam, self.cam_data = {self.slug(k): v for k, v in cam['concelhos'].items()}, cam.get('recolhido', '')
+        except (OSError, ValueError):
+            self.cam, self.cam_data = {}, ''
         self.pas = defaultdict(list)
         try:
             for x in json.loads((raiz / 'passeios' / 'indice.json').read_text(encoding='utf-8'))['d']: self.pas[x[8]].append(x)
@@ -387,6 +403,7 @@ class Montras:
         o = [CSS, f'<div class="card mt"><b>A montra de {e(conc)} está {estado(c["v"])}</b>', _barra(c['v'], len(c['p']), c['u'], c['p']),
              f'<p class="note" style="margin:10px 0 0">Quem vai de passagem escolhe onde parar pelo que vê no mapa. Cada sítio que a câmara, as juntas ou quem cá vive nos ajudarem a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>']
         o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
+        o.append(self.camara(conc))
         o.append(self.sem_lugar(conc, pre=pre))
         o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)
@@ -413,6 +430,24 @@ class Montras:
             o.append(f'<h3>Onde a ajuda faz mais diferença</h3><p class="note" style="margin:0">Sítios que sabemos que existem em {e(conc)}, mas ainda não sabemos onde ficam ao certo: {c["u"]} ao todo.</p><div class="chips">' + ''.join(
                 f'<a href="{g["s"]}/#ajudar">{e(g["nome"])} · {g["u"]} por localizar</a>' for g in ajuda) + '</div>')
         return '\n'.join(x for x in o if x)
+
+    def camara(self, conc):
+        """«Da própria câmara»: as ligações oficiais de turismo, agenda e webcams (só endereços)."""
+        d = self.cam.get(self.slug(conc))
+        if not d: return ''
+        e = self.e
+        bt = []
+        for k, ico, rot in (('turismo', '🧭', 'O que visitar'), ('agenda', '📅', 'Agenda')):
+            if d.get(k): bt.append(f'<a class="btn sec" href="{e(d[k]["url"])}" target="_blank" rel="noopener">{ico} {rot}</a>')
+        cams = d.get('webcams') or []
+        if cams: bt.append(f'<a class="btn sec" href="{e(cams[0]["url"])}" target="_blank" rel="noopener">🎥 Webcam{"s" if len(cams) > 1 else ""} ao vivo</a>')
+        if d.get('site'): bt.append(f'<a class="btn sec" href="{e(d["site"])}" target="_blank" rel="noopener">🏛️ Site da câmara</a>')
+        if not bt: return ''
+        mes = ''
+        m = re.match(r'(\d{4})-(\d{2})', self.cam_data or '')
+        if m: mes = f', verificadas em {["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"][int(m[2]) - 1]} de {m[1]}'
+        return (f'<div class="card mt"><b>Da própria câmara</b><p class="note" style="margin:6px 0 10px">O que a Câmara Municipal de {e(conc)} '
+                f'mostra a quem a visita: ligações para os sites oficiais{mes}.</p><div class="row" style="display:flex;flex-wrap:wrap;gap:8px">{"".join(bt)}</div></div>')
 
     def _sabores(self, conc, sitios, pre):
         e = self.e
@@ -497,6 +532,8 @@ class Montras:
 
 
 if __name__ == '__main__':
-    asf = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '../asfeiras').resolve()
-    unid = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else '/mnt/project-files/juntas/unidades-por-junta.csv')
-    calcular(asf, unid)
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    asf = pathlib.Path(args[0] if args else '../asfeiras').resolve()
+    unid = pathlib.Path(args[1] if len(args) > 1 else '/mnt/project-files/juntas/unidades-por-junta.csv')
+    copiar_camaras(asf)
+    if '--so-camaras' not in sys.argv: calcular(asf, unid)
