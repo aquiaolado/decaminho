@@ -15,7 +15,7 @@ import json, math, pathlib, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 TIPOS = ['miradouro', 'cascata', 'praia_fluvial', 'arvore_notavel', 'museu', 'jardim', 'doce_conventual',
-         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque']
+         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque', 'centro_interpretacao']
 NATUREZA = TIPOS[7:11]
 # património geológico (comum/lugares_geologia.json, 16 nov 2026: ferramentas/geologia_para_comum.py)
 GEO_CLASSE = {'geossitio': 'Geossítio', 'monumento_natural': 'Monumento natural', 'geomonumento': 'Geomonumento',
@@ -91,6 +91,34 @@ def main():
             r = [x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), '', x.get('wikidata', ''), ' · '.join(info), url]
             while len(r) > 4 and r[-1] == '': r.pop()
             out.append(r)
+    # natural.pt e ICNF (comum/natural_pt.json, 23 nov 2026: asfeiras ferramentas/decaminho_natural_pt.py, no portátil): só os que ainda
+    # não tínhamos («novo»), só factos e a ligação à origem (o natural.pt não tem licença aberta: nada de textos nem traçados copiados)
+    if len(sys.argv) > 4:
+        npt = json.load(open(sys.argv[4], encoding='utf-8'))
+        def medida(v, f):
+            try: return f.format(float(str(v).replace(',', '.'))) if v not in (None, '') else ''
+            except ValueError: return str(v) if 'ano' in f and str(v)[:1].isdigit() else ''
+        def jun(*a): return ' · '.join(str(x) for x in a if x)
+        for x in npt.get('arvores', []):
+            if not x.get('novo') or x.get('lat') is None: continue
+            esp = (x.get('nome') or '').strip()
+            nome = (esp[:1].upper() + esp[1:] if esp else 'Árvore') + (f" de {x['lugar']}" if x.get('lugar') else '')
+            info = jun('Interesse público' if x.get('fonte') == 'icnf_aip' else 'Árvore monumental', x.get('nome_cientifico'),
+                       medida(x.get('altura_m'), '{:.0f} m de altura'), medida(x.get('idade'), 'cerca de {:.0f} anos'))
+            out.append([nome, round(x['lat'], 5), round(x['lon'], 5), TIPOS.index('arvore_notavel'), '', '', info, x.get('url', '')])
+        for x in npt.get('miradouros', []):
+            if not x.get('novo') or x.get('lat') is None: continue
+            out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index('miradouro'), '', '', x.get('area_protegida') or '', x.get('url', '')])
+        for x in npt.get('centros', []):
+            if not x.get('novo') or x.get('lat') is None: continue
+            t = {'centro_interpretacao': 'centro_interpretacao', 'centro_visitantes': 'centro_interpretacao', 'educacao_ambiental': 'centro_interpretacao',
+                 'observatorio': 'centro_interpretacao', 'ecomuseu_museu': 'museu'}.get(x.get('tipo'))
+            if not t: continue
+            out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), '', '', jun(x.get('area_protegida'), (x.get('horario') or '')[:80]), x.get('site') or x.get('url', '')])
+        for x in npt.get('percursos', []):
+            if not x.get('novo') or x.get('lat') is None: continue
+            out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index('percurso'), '', '',
+                        jun(f"{x['extensao_km']:.1f} km".replace('.', ',') if x.get('extensao_km') else '', x.get('tipo') if x.get('tipo') in ('circular', 'linear') else ''), x.get('url', '')])
     # praias fluviais com Bandeira Azul (Turismo de Portugal), pela proximidade (400 m)
     for r in out:
         if r[3] == TIPOS.index('praia_fluvial') and any(math.hypot((r[1] - a) * 111000, (r[2] - b) * 87000) < 400 for a, b in ba_fluv):
