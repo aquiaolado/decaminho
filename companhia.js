@@ -105,6 +105,7 @@
     return false;
   }
 
+  let concVisto=null, concDito=null;
   function tick(){
     if(window.RADIO&&RADIO.aTocar()) return;   // com a Rádio do caminho a tocar, a companhia fica calada
     const p=ondeEstou(false), t=agora();
@@ -123,6 +124,14 @@
       const txt='Já vais há quase duas horas ao volante. Que tal uma pausa'+(b?' em '+(curto(b.m)==='um dos sítios daqui'?short(b.m.nome):curto(b.m))+', daqui a uns '+Math.round(b.d)+' quilómetros'+(typeof extraPausa==='function'&&extraPausa(b.m)?', com '+extraPausa(b.m).replace(/^\S+\s/,'')+' ao pé':''):'')+'? Quinze minutos chegam para esticar as pernas.';
       if(typeof toast==='function') toast('☕ '+txt); if(vozOn) dizer(txt); return; }
     if(modo==='off'||!p) return;
+    // 23 nov 2026: «A terra por onde passas»: ao entrar num concelho (o do sítio mais perto, igual em dois toques seguidos), uma frase com a gente,
+    // o chão e o que o distingue (contexto.js, INE e Copernicus). Uma vez por concelho e por dia; nunca a interromper outra fala.
+    if(gps&&typeof CONTEXTO!=='undefined'){ const o=perto(p,3).sort((a,b)=>a.d-b.d)[0], c=o&&o.m.conc;
+      if(c&&c===concVisto&&concDito===null) concDito=c;   // o concelho onde se começa não se anuncia
+      if(c&&c===concVisto&&c!==concDito&&CONTEXTO[c]&&!(window.Voz&&Voz.aFalar())&&t-ultOcup>=15){
+        concDito=c; const k='ctx:'+c+':'+new Date().toISOString().slice(0,10);
+        if(!ditos.has(k)){ ditos.add(k); guardarDitos(); dizer(CONTEXTO[c],null,null,'🗺️ '+CONTEXTO[c]); return; } }
+      if(c) concVisto=c; }
     if(pausa){ // guarda por onde passou, para contar numa frase quando voltar
       for(const {m,d} of perto(p,0.8)) if(d<0.8&&scoreOf(m)>=3&&!passou.includes(m)) passou.push(m);
       return; }

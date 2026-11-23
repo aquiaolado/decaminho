@@ -284,6 +284,11 @@ class Montras:
             self.cam, self.cam_data = {self.slug(k): v for k, v in cam['concelhos'].items()}, cam.get('recolhido', '')
         except (OSError, ValueError):
             self.cam, self.cam_data = {}, ''
+        try:
+            self.ctx = json.loads((raiz / 'dados' / 'montras' / 'terra_contexto.json').read_text(encoding='utf-8'))  # ferramentas/contexto_site.py
+        except (OSError, ValueError):
+            self.ctx = {'concelhos': {}, 'freguesias': {}}
+        self.ctx_c = {self.slug(k): v for k, v in self.ctx.get('concelhos', {}).items()}
         self.pas = defaultdict(list)
         try:
             for x in json.loads((raiz / 'passeios' / 'indice.json').read_text(encoding='utf-8'))['d']: self.pas[x[8]].append(x)
@@ -404,6 +409,7 @@ class Montras:
              f'<p class="note" style="margin:10px 0 0">Quem vai de passagem escolhe onde parar pelo que vê no mapa. Cada sítio que a câmara, as juntas ou quem cá vive nos ajudarem a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>']
         o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
         o.append(self.camara(conc))
+        o.append(self.terra(self.ctx_c.get(self.slug(conc)), conc))
         o.append(self.sem_lugar(conc, pre=pre))
         o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)
@@ -449,6 +455,43 @@ class Montras:
         return (f'<div class="card mt"><b>Da própria câmara</b><p class="note" style="margin:6px 0 10px">O que a Câmara Municipal de {e(conc)} '
                 f'mostra a quem a visita: ligações para os sites oficiais{mes}.</p><div class="row" style="display:flex;flex-wrap:wrap;gap:8px">{"".join(bt)}</div></div>')
 
+    SOLO = [('floresta', 'Floresta', '#3f7d4a'), ('matos', 'Mato', '#8aa05a'), ('pastagem', 'Pastagens e campos abertos', '#c9b458'),
+            ('agricola', 'Cultivo', '#e0a24a'), ('artificial', 'Cidade e casas', '#9a8f87'), ('agua_zonas_humidas', 'Água', '#4f8fbf'),
+            ('solo_nu_rocha', 'Rocha e areia', '#cfc6b8')]
+
+    def terra(self, c, nome, freg=False):
+        """«A terra por onde passas»: gente, chão, clima e trabalho (INE Censos 2021, Copernicus, ESA WorldCover, WorldClim)."""
+        if not c: return ''
+        e = self.e
+        n = lambda x, d=0: f'{x:,.{d}f}'.replace(',', ' ').replace('.', ',') if isinstance(x, (int, float)) else '—'
+        k = []
+        if c.get('pop_2021'):
+            v = c.get('pop_var_2011_2021_pct')
+            k.append(('Gente', n(c['pop_2021']), (f'{"+" if v > 0 else ""}{n(v, 1)} % desde 2011' if v is not None else '')))
+        if c.get('area_km2'):
+            k.append(('Área', f'{n(c["area_km2"])} km²', f'{n(c["densidade_hab_km2"] if c.get("densidade_hab_km2") else (c["pop_2021"] / c["area_km2"] if c.get("pop_2021") else None))} pessoas por km²' if c.get('pop_2021') else ''))
+        if c.get('alt_max_m') is not None:
+            k.append(('Altitude', f'{n(max(0, c.get("alt_min_m") or 0))}–{n(c["alt_max_m"])} m', f'média {n(c.get("alt_media_m"))} m'))
+        if c.get('temp_media_anual_c') is not None:
+            k.append(('Clima', f'{n(c["temp_media_anual_c"], 1)} °C', f'{n(c.get("chuva_anual_mm"))} mm de chuva por ano'))
+        if c.get('idade_media'):
+            k.append(('Idade média', f'{n(c["idade_media"], 0)} anos', f'{n(c.get("pop_65_mais_pct"), 0)} % com 65 ou mais' if c.get('pop_65_mais_pct') is not None else ''))
+        es = c.get('emprego_setor_pct') or {}
+        if es:
+            k.append(('Trabalho', f'{n(es.get("terciario"), 0)} % serviços', f'{n(es.get("secundario"), 0)} % indústria · {n(es.get("primario"), 0)} % terra e mar'))
+        if not k: return ''
+        us = c.get('uso_solo_pct') or {}
+        barra = ''
+        if us:
+            barra = ('<div style="display:flex;height:12px;border-radius:6px;overflow:hidden;margin:12px 0 6px" aria-hidden="true">' +
+                     ''.join(f'<span style="width:{us[a]}%;background:{cor}"></span>' for a, _, cor in self.SOLO if us.get(a, 0) >= 0.5) + '</div>' +
+                     '<p class="note" style="margin:0">' + ' · '.join(f'<span style="color:{cor}">■</span> {r} {n(us[a], 0)} %' for a, r, cor in self.SOLO if us.get(a, 0) >= 1) + '</p>')
+        return (f'<div class="card mt"><b>A terra por onde passas</b><p class="note" style="margin:6px 0 10px">Como é {e(nome)}: a gente, o chão e o clima.</p>'
+                '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px">' +
+                ''.join(f'<div><small class="note">{t}</small><div style="font-weight:700;font-size:1.1em">{v}</div><small class="note">{s}</small></div>' for t, v, s in k) +
+                '</div>' + barra +
+                '<p class="note" style="margin:10px 0 0;font-size:12px">Fontes: INE, Censos 2021 e poder de compra 2021; altitude Copernicus DEM; chão ESA WorldCover 2021 (CC BY 4.0); clima WorldClim 2.1 (médias 1970–2000). Área pelos limites do OpenStreetMap, aproximada.</p></div>')
+
     def _sabores(self, conc, sitios, pre):
         e = self.e
         prod = self.D['c'].get(conc, {}).get('prod', [])
@@ -475,6 +518,7 @@ class Montras:
                 o.append(self.ilustrada(g=g, urls_loc=urls_loc, pre=pre))
                 o.append(self.sem_lugar(g=g, pre=pre))
                 o.append(self.passeio(conc, g, pre))
+                o.append(self.terra(self.ctx.get('freguesias', {}).get(g['cod']), nome, freg=True))
                 vis = sorted(g['p'], key=lambda x: (-x[4] - x[5], norm(x[0])))
                 if vis:
                     o.append(f'<h3>Património ({n})</h3><ul class="ml">')
