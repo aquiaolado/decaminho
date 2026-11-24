@@ -63,15 +63,22 @@ def thumb(img, w=640):
     return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + e(img.replace(' ', '_')) + f'?width={w}'
 
 
-def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None, imagem=None):
+def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None, imagem=None, indexar=True, migalhas=None):
+    # indexar=False (24 nov 2026): páginas sem conteúdo próprio ficam fora do Google mesmo depois do lançamento
+    # migalhas: [(nome, endereço), …] dá o caminho «Início › Terras › …» visível e em BreadcrumbList
     # imagem de partilha (19 nov 2026): a fotografia do sítio no WhatsApp e nas redes, em vez do logótipo genérico
     if not imagem and jsonld and isinstance(jsonld.get('image'), str): imagem = jsonld['image']
     if imagem and not imagem.startswith('http'): imagem = thumb(imagem, 1200).replace('&amp;', '&')
     elif imagem and 'Special:FilePath' in imagem and '?width=' not in imagem: imagem += '?width=1200'
     og_img = e(imagem) if imagem else SITE + 'marca/partilha.png'
     cartao = 'summary_large_image' if imagem else 'summary'
-    robots = '' if PUBLICO else '<meta name="robots" content="noindex">\n'
+    robots = '' if (PUBLICO and indexar) else '<meta name="robots" content="noindex">\n'
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>\n' if jsonld else ''
+    if migalhas:
+        mig = [('Início', '')] + list(migalhas)
+        ld += '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(mig)]}, ensure_ascii=False) + '</script>\n'
+        corpo = '<p class="note migalhas">' + ' › '.join(f'<a href="{prefixo}{u}">{e(n)}</a>' for n, u in mig[:-1]) + f' › {e(mig[-1][0])}</p>\n' + corpo
     return f'''<!doctype html>
 <html lang="pt-PT">
 <head>
@@ -597,6 +604,13 @@ def main():
     from genericas_site import detetar
     try: SABER = ler('saber.js', None)  # «Para saber mais» (16 nov 2026, ferramentas/bibliografia_site.py)
     except (OSError, ValueError): SABER = {'b': [], 't': {}}
+    def ler_obj(js):  # lê o primeiro objeto JSON do ficheiro (alguns .js têm mais código a seguir)
+        try:
+            s = (raiz / js).read_text(encoding='utf-8'); return json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
+        except (OSError, ValueError): return {}
+    CONTOS, ARTIGOS = ler_obj('contos.js'), ler_obj('artigos.js')  # histórias e artigos por local (24 nov 2026: entram nas páginas)
+    PQ = PORQUE.get('q', {})
+    rico = lambda m: bool(m['qid'] and (m['qid'] in PQ or m['qid'] in CONTOS or m['qid'] in ARTIGOS))
     M = []
     for r in R:
         r = list(r) + [''] * (20 - len(r))
@@ -612,7 +626,7 @@ def main():
     # endereços dos locais com página (únicos)
     usados = set()
     for m in sorted(M, key=lambda x: (x['conc'], x['nome'])):
-        if m['g'] is not None and m['g'] < COM_PAGINA:
+        if (m['g'] is not None and m['g'] < COM_PAGINA) or rico(m):  # 24 nov 2026: também os que têm história ou artigo
             b = slug(curto(m['nome'])) + '-' + slug(m['conc'])
             s, i = b, 2
             while s in usados: s, i = f'{b}-{i}', i + 1
@@ -631,6 +645,7 @@ def main():
         pq = PORQUE.get('q', {}).get(m['qid'], '') if m['qid'] else ''
         if pq: desc = pq if len(pq) <= 300 else pq[:297].rsplit(' ', 1)[0] + '…'
         lendas = [LENDAS['l'][i] for i in LENDAS.get('q', {}).get(m['qid'], [])] if m['qid'] else []
+        conto, artigo = CONTOS.get(m['qid']) if m['qid'] else None, ARTIGOS.get(m['qid']) if m['qid'] else None
         corpo = [f'<h2>{e(nome)}</h2>', f'<p class="lead">{e(m["classif"])} · {e(m["tipo"].capitalize()) if m["tipo"] else "Património"} · {e(lugar)}</p>']
         if nome != m['nome']: corpo.append(f'<p class="note">{e(m["nome"])}</p>')
         if m['alt']: corpo.append(f'<p>Também conhecido como {e(m["alt"])}.</p>')
@@ -640,6 +655,8 @@ def main():
             for fam, cab in (('tipo', 'Para que servia'), ('estilo', 'Estilo e época'), ('santo', 'Santos e devoções'), ('historia', 'Momentos da história')):
                 for n, _ in gd.get(fam, [])[:1]:
                     corpo.append(f'<div class="card"><p><b>{cab}: {e(n[2])}</b></p><p>{e(n[3])}</p>' + (f'<p><b>Sabias que…</b> {e(n[4])}</p>' if n[4] else '') + '</div>')
+        if conto:  # a história curta do monumento (texto próprio, CC BY 4.0)
+            corpo.append(f'<div class="card"><p><b>{e(conto[0])}</b></p>' + ''.join(f'<p>{e(x)}</p>' for x in str(conto[1]).split('\n\n') if x.strip()) + '</div>')
         dia = m['img'] if m['img'] != m['noite'] else ''
         if dia: corpo.append(f'<p><img src="{thumb(dia)}" alt="Fotografia: {e(nome)}" loading="lazy" style="width:100%;height:auto;border-radius:12px"></p>')
         if m['noite']:  # fotografia de noite (13 nov 2026), com ligação para o autor e a licença no Commons
@@ -649,6 +666,8 @@ def main():
         for l in lendas[:2]:
             txt = ''.join(f'<p>{e(p)}</p>' for p in (l.get('x') or l['r']).split('\n\n'))  # texto completo (21 nov 2026)
             corpo.append(f'<div class="card"><p><b>Conta-se que…</b> {e(l["t"])}</p>{txt}<p class="note">Fonte: {e(l["f"])}</p></div>')
+        if artigo:  # o artigo do local
+            corpo.append('<h3>A história deste sítio</h3>' + ''.join(f'<p>{e(x)}</p>' for x in str(artigo[0]).split('\n\n') if x.strip()))
         corpo.append(f'<p><a class="btn" href="../../#ver={m["lat"]},{m["lon"]}"><b>Ver no mapa e o que há perto</b></a></p>')
         lig = []
         if m['code']: lig.append(f'<a href="https://imovel.patrimoniocultural.gov.pt/imovel/{e(m["code"])}" target="_blank" rel="noopener">Ficha oficial</a>')
@@ -670,8 +689,11 @@ def main():
         if m['img']: ld['image'] = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + m['img'].replace(' ', '_')
         if m['qid']: ld['sameAs'] = ['https://www.wikidata.org/wiki/' + m['qid']]
         p = raiz / m['url']; p.mkdir(parents=True, exist_ok=True)
-        (p / 'index.html').write_text(pagina('../../', f'{nome} ({m["conc"]})', desc, '\n'.join(corpo), m['url'], ld), encoding='utf-8')
-        urls.append(m['url'])
+        ind = rico(m)  # só vai ao Google o que tem texto próprio (porquê parar, história ou artigo)
+        tit = f'{nome}, {m["conc"]}: história e o que ver perto' if ind else f'{nome} ({m["conc"]})'
+        (p / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), m['url'], ld, indexar=ind,
+                                             migalhas=[('Terras', 'terras/'), (m['conc'], f'terras/{slug(m["conc"])}/'), (nome, m['url'])]), encoding='utf-8')
+        if ind: urls.append(m['url'])
     # páginas das terras; com a montra de cada concelho e uma página por freguesia (22 nov 2026, ferramentas/montras_site.py)
     from montras_site import Montras
     MONT = Montras(e, slug, curto)
@@ -713,7 +735,7 @@ def main():
         ld = {'@context': 'https://schema.org', '@type': 'TouristDestination', 'name': conc, 'url': SITE + u,
               'containedInPlace': {'@type': 'Country', 'name': 'Portugal'}}
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
-        (p / 'index.html').write_text(pagina('../../', f'O que ver em {conc}', desc, '\n'.join(corpo), u, ld, next((m['img'] for i in range(len(GRUPOS)) for m in cls if m['g'] == i and m['img']), None)), encoding='utf-8')
+        (p / 'index.html').write_text(pagina('../../', f'O que visitar em {conc}', desc, '\n'.join(corpo), u, ld, migalhas=[('Terras', 'terras/'), (conc, u)], imagem=next((m['img'] for i in range(len(GRUPOS)) for m in cls if m['g'] == i and m['img']), None)), encoding='utf-8')
         urls.append(u); lista.append((conc, u, len(cls)))
     corpo = ['<h2>Terras</h2>', '<p class="lead">O que ver em cada concelho e freguesia de Portugal. Escolha no mapa ou procure pelo nome. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>']
     if MONT.ok:  # mapa recortado pelos concelhos, pesquisa e quadradinhos (22 nov 2026, terras.js)

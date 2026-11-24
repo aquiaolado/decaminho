@@ -546,10 +546,11 @@ class Montras:
                 o.append(f'<p style="margin-top:22px"><a href="../">Tudo o que ver em {e(conc)}</a> · <a href="{pre}#pe={e(conc)};60">Passear a pé</a> · <a href="{pre}#mapa">Abrir o mapa</a></p>')
                 desc = (f'O que ver na freguesia de {nome} ({conc}): {n} sítios de património no mapa' + (f', {len(g["n"])} de natureza' if g['n'] else '') + '. Ajude a completar a montra.')
                 p = raiz_site / u; p.mkdir(parents=True, exist_ok=True)
-                (p / 'index.html').write_text(pagina(pre, f'{nome} ({conc})', desc, '\n'.join(x for x in o if x), u, {
+                ind = n + len(g['n']) + len(g.get('r') or []) >= 5  # 24 nov 2026: freguesias com pouco ficam fora do Google
+                (p / 'index.html').write_text(pagina(pre, f'O que ver em {nome} ({conc})', desc, '\n'.join(x for x in o if x), u, indexar=ind, jsonld={
                     '@context': 'https://schema.org', '@type': 'TouristDestination', 'name': f'{nome}, {conc}',
                     'containedInPlace': {'@type': 'AdministrativeArea', 'name': conc}}), encoding='utf-8')
-                urls.append(u)
+                if ind: urls.append(u)
         return urls
 
     def _ajudar(self, g, conc):
