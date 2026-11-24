@@ -72,6 +72,24 @@
     el.hidden = false;
   })();
 
+  // «Desde a tua última visita» e «Este fim de semana» (24 nov 2026): compara os números do site com os da última visita, guardados só neste aparelho
+  (function () {
+    var el = $('econt'); if (!el || !P.n) return;
+    var ant = null; try { ant = JSON.parse(localStorage.getItem('dc_ultima') || 'null'); } catch (e) {}
+    try { localStorage.setItem('dc_ultima', JSON.stringify({ t: Date.now(), n: P.n })); } catch (e) {}
+    var bits = [], NOMES = { locais: ['sítio novo no mapa', 'sítios novos no mapa'], porque: ['«porquê parar» novo', '«porquê parar» novos'], voz: ['história nova em voz', 'histórias novas em voz'],
+      lendas: ['lenda nova', 'lendas novas'], produtos: ['produto da terra novo', 'produtos da terra novos'], palavras: ['palavra nova', 'palavras novas'], esquemas: ['esquema novo', 'esquemas novos'] };
+    if (ant && ant.n && Date.now() - ant.t > 2 * 864e5) for (var k in NOMES) { var dlt = (P.n[k] || 0) - (ant.n[k] || 0); if (dlt > 0) bits.push(n(dlt) + ' ' + NOMES[k][dlt === 1 ? 0 : 1]); }
+    var dw = new Date().getDay(), fds = dw >= 4 || dw === 0;
+    if (!bits.length && !fds) return;
+    var box = d.createElement('div'); box.className = 'enov';
+    box.innerHTML = (bits.length ? '<p><b>Desde a tua última visita:</b> ' + esc(bits.slice(0, 3).join(', ')) + '.</p>' : '') +
+      (fds ? '<p><a href="fim-de-semana/">📅 Este fim de semana: feiras, mercados e festas perto de ti →</a></p>' : '');
+    el.parentNode.insertBefore(box, el.nextSibling);
+    var st = d.createElement('style'); st.textContent = '.enov{margin-top:14px;padding:12px 18px;border-radius:8px;background:var(--soft);font-size:15px}.enov p{margin:4px 0}';
+    d.head.appendChild(st);
+  })();
+
   // hoje no De Caminho: quatro coisas por dia
   var q = H[(dia + 5) % H.length], l = P.lendas[dia % P.lendas.length], pa = P.palavras[dia % P.palavras.length], sa = P.santos[dia % P.santos.length];
   // jogos de hoje: cartões com imagem; os desenhos (palavras.js, ler.js) chegam depois e substituem a letra
