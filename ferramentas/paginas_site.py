@@ -101,7 +101,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None, imagem=None
     <img src="{prefixo}marca/simbolo.svg" width="34" height="34" alt="">
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </a>
-  <nav><a class="casa" href="{prefixo}">Mapa</a><a href="{prefixo}terras/">Terras</a><a href="{prefixo}series/">Séries</a><a href="{prefixo}sobre/">Sobre</a><a href="{prefixo}contacto/">Contacto</a></nav>
+  <nav><a class="casa" href="{prefixo}">Mapa</a><a href="{prefixo}terras/">Terras</a><a href="{prefixo}a-pe/">A pé</a><a href="{prefixo}series/">Séries</a><a href="{prefixo}sobre/">Sobre</a><a href="{prefixo}contacto/">Contacto</a></nav>
 </header>
 <main>
 {corpo}
@@ -768,6 +768,8 @@ def main():
     urls += series_paginas(M, PORQUE)
     urls += estradas_paginas(M, PORQUE)
     urls += u_par
+    import paginas_seo  # passeios «X em 2 horas», «O que é um…» e santos (24 nov 2026)
+    urls += paginas_seo.gerar(raiz, M, pagina, e, slug, norm, curto, SITE)
     urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + (['estradas/'] if 'estradas/' in urls else []) + (['paragens/'] if 'paragens/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
