@@ -6,7 +6,7 @@ museus, jardins e parques conhecidos, e pastelarias com doces conventuais. A rec
 (ferramentas/recolher_camada2_osm.py, porque a nuvem não chega ao Overpass) e o resultado vai para a base comum
 (comum/lugares_osm.json no asfeiras). Correr:
     python3 ferramentas/extras_site.py ../asfeiras/comum/lugares_osm.json ../asfeiras/comum/lugares_natureza.json \
-        ../asfeiras/comum/lugares_geologia.json
+        ../asfeiras/comum/lugares_geologia.json ../asfeiras/comum/natural_pt.json ../asfeiras/comum/lugares_camaras.json
 (o segundo ficheiro, natureza e percursos, desde 14 nov 2026: ferramentas/natureza_para_comum.py; o terceiro, património
 geológico, desde 16 nov 2026: ferramentas/geologia_para_comum.py) e depois python3 ferramentas/versao_locais.py.
 Dados © contribuidores do OpenStreetMap, licença ODbL: a atribuição aparece no mapa e na privacidade.
@@ -15,7 +15,7 @@ import json, math, pathlib, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 TIPOS = ['miradouro', 'cascata', 'praia_fluvial', 'arvore_notavel', 'museu', 'jardim', 'doce_conventual',
-         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque', 'centro_interpretacao']
+         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque', 'centro_interpretacao', 'sitio_camara']
 NATUREZA = TIPOS[7:11]
 # património geológico (comum/lugares_geologia.json, 16 nov 2026: ferramentas/geologia_para_comum.py)
 GEO_CLASSE = {'geossitio': 'Geossítio', 'monumento_natural': 'Monumento natural', 'geomonumento': 'Geomonumento',
@@ -119,6 +119,13 @@ def main():
             if not x.get('novo') or x.get('lat') is None: continue
             out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index('percurso'), '', '',
                         jun(f"{x['extensao_km']:.1f} km".replace('.', ',') if x.get('extensao_km') else '', x.get('tipo') if x.get('tipo') in ('circular', 'linear') else ''), x.get('url', '')])
+    # «A câmara recomenda» (comum/lugares_camaras.json, 24 nov 2026): sítios que as câmaras mostram e nos faltavam, localizados no OSM
+    if len(sys.argv) > 5:
+        for x in json.load(open(sys.argv[5], encoding='utf-8'))['lugares']:
+            t = x['tipo_lugar'] if x['tipo_lugar'] in TIPOS else 'sitio_camara'
+            osm = x.get('osm', '')
+            url = ('https://www.openstreetmap.org/' + {'n': 'node', 'w': 'way', 'r': 'relation'}[osm[0]] + '/' + osm[1:]) if osm[:1] in 'nwr' and osm else ''
+            out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), '', '', 'A câmara de ' + x['concelho'] + ' recomenda', url])
     # praias fluviais com Bandeira Azul (Turismo de Portugal), pela proximidade (400 m)
     for r in out:
         if r[3] == TIPOS.index('praia_fluvial') and any(math.hypot((r[1] - a) * 111000, (r[2] - b) * 87000) < 400 for a, b in ba_fluv):
