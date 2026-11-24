@@ -30,6 +30,7 @@
       ['Agora perto de ti', '#agora', 'Só hoje, só agora: o pôr do sol, o que ainda está aberto, as feiras.'],
       ['A ida toda, de A a B', '#ir=ab', 'Paragens ao longo do caminho, com o desvio real.', 1],
       ['Na estrada, com GPS', '#ir=gps', 'Avisamos do que vem à frente, em voz alta se quiseres.', 1],
+      ['Passear e ouvir', '#passear', 'Um toque e anda à vontade: ao passar perto de um sítio, a história aparece e é lida.', 1],
       ['Passeios a pé', '#ir=pe', '1 a 3 horas, em círculo, pelo centro histórico.', 1],
       ['O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'],
       ['Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída da A1, A2, A25…'],
