@@ -46,7 +46,8 @@
       ['Jogos dos esquemas', 'ler/#jogos', 'Onde está?, adivinha o estilo, linha do tempo.'],
       ['Quem é este santo?', 'palavras/#jogo', 'O jogo das cartas dos santos.'],
       ['Navegar a brincar', '#mapa', 'O mapa todo, livre, para explorar.', 1] ] },
-    { id: 'meu', t: 'O meu caminho', d: 'Fica só neste aparelho.', itens: [
+    { id: 'meu', t: 'O teu caderno', d: 'Fica só neste aparelho.', itens: [
+      ['O teu caderno', 'caderno/', 'Diário, mapa das tuas terras, selos e guardados, num só ecrã.'],
       ['O meu caminho', 'meu/', 'O teu diário, as tuas terras, favoritos, raros e selos escondidos.'],
       ['Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'],
       ['Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina; o que já viste.'],
