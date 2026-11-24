@@ -16,7 +16,7 @@ import pathlib, re, subprocess, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 NOINDEX = '<meta name="robots" content="noindex">\n'
-FIXAS = ['index.html', 'sobre/index.html', 'contacto/index.html', 'contribuir/index.html', 'privacidade/index.html']
+FIXAS = ['index.html', 'sobre/index.html', 'contacto/index.html', 'contribuir/index.html', 'privacidade/index.html', 'biblioteca/index.html']
 ROBOTS_FECHADO = 'User-agent: *\nDisallow: /\n'
 ROBOTS_PUBLICO = '''User-agent: *
 Allow: /
