@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>Kit para quem divulga · De Caminho</title>
+<meta name="description" content="Para juntas, câmaras, paróquias, museus, produtores e postos de turismo: autocolante QR de cada sítio, cartaz da freguesia, autocolante «Prove aqui» e caixa para o site da junta. Gratuito.">
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+<style>
+.kit{display:grid;gap:14px}.kit .card h3{margin-top:0}
+.res{max-height:300px;overflow:auto;margin:8px 0;padding:0;list-style:none}.res li{padding:6px 0;border-bottom:1px solid #0001}
+.res label{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+input[type=search],input[type=text]{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid #0003;font:inherit}
+textarea{width:100%;box-sizing:border-box;font:13px monospace;border-radius:10px;padding:8px}
+.prev{width:100%;height:340px;border:1px solid #0002;border-radius:12px;background:#fff}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img src="../marca/simbolo.svg" width="34" height="34" alt="">
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../sobre/">Sobre</a><a href="../contacto/">Contacto</a></nav>
+</header>
+<main>
+<h2>Kit para quem divulga</h2>
+<p>Para juntas, câmaras, paróquias, museus, associações, produtores e postos de turismo. Tudo gratuito, sem contas e sem publicidade: escolhe, imprime ou copia.</p>
+<div class="kit">
+
+<div class="card" id="qr">
+<h3>1. Autocolante QR de um sítio</h3>
+<p>Quem aponta o telemóvel ouve a história do sítio, com a vossa camada se a tiverem enviado. Cada leitura conta (só totais): pela primeira vez, quem cuida de um sítio sem bilheteira sabe quantas pessoas pararam para o conhecer.</p>
+<input type="search" id="qq" placeholder="Nome do sítio ou da terra, por exemplo «pelourinho Óbidos»" aria-label="Procurar sítio">
+<ul class="res" id="qrr"></ul>
+<p><a class="btn" id="qrgo" href="#" aria-disabled="true"><b>Fazer os autocolantes</b></a> <span class="note" id="qrn"></span></p>
+<p class="note">Quem cola é quem gere o sítio, no que é seu (porta, placard, banco, entrada), nunca na pedra. Num imóvel classificado ou na sua zona de proteção, afixar no próprio edifício pode precisar de autorização do Património Cultural, I.P. (Lei 107/2001).</p>
+</div>
+
+<div class="card" id="cartaz">
+<h3>2. Cartaz A4 «O que ver nesta freguesia»</h3>
+<p>Para o placard da junta, o café, a coletividade. O QR abre a montra da freguesia ou do concelho.</p>
+<input type="search" id="cq" placeholder="Freguesia ou concelho" aria-label="Procurar freguesia ou concelho" list="terras">
+<p><a class="btn" id="cgo" href="#"><b>Abrir o cartaz para imprimir</b></a></p>
+</div>
+
+<div class="card" id="prove">
+<h3>3. Autocolante «Prove aqui, está no De Caminho»</h3>
+<p>Para a montra da doçaria, do produtor ou da loja com produtos da terra. O QR abre o que provar e comprar na terra.</p>
+<input type="text" id="pn" placeholder="Nome da casa (por exemplo, Pastelaria Conventual)" aria-label="Nome da casa">
+<input type="search" id="pt" placeholder="Concelho" aria-label="Concelho" list="concs" style="margin-top:8px">
+<p><a class="btn" id="pgo" href="#"><b>Abrir o autocolante para imprimir</b></a></p>
+</div>
+
+<div class="card" id="caixa">
+<h3>4. Caixa para o site da junta ou da câmara</h3>
+<p>«Esta semana na freguesia»: feiras, mercados e festas dos próximos dias e o que ver, sempre atualizado sozinho. Basta copiar o código para o site.</p>
+<input type="search" id="xq" placeholder="Freguesia ou concelho" aria-label="Procurar freguesia ou concelho" list="terras">
+<textarea id="xcod" rows="3" readonly aria-label="Código para colar no site"></textarea>
+<iframe class="prev" id="xprev" title="Pré-visualização da caixa" loading="lazy"></iframe>
+</div>
+
+<div class="card">
+<h3>5. Cuida de um sítio? Conte a sua história</h3>
+<p>Paróquias, câmaras, juntas, museus, misericórdias e associações podem acrescentar a camada «Quem cuida deste sítio conta», com o seu nome: um texto curto, fotos ou um recado de voz. <a href="entidades.html">Como enviar</a>.</p>
+</div>
+
+<div class="card">
+<h3>6. Guia em papel do concelho</h3>
+<p>Para o posto de turismo oferecer: <a href="../guia/">guia pronto a imprimir</a>.</p>
+</div>
+</div>
+<datalist id="terras"></datalist><datalist id="concs"></datalist>
+</main>
+<footer>Dados: Património Cultural, I.P., Wikidata (CC0), Wikimedia Commons. · <a href="../privacidade/">Privacidade</a></footer>
+<script>
+(function(){
+  const $=id=>document.getElementById(id), nn=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  // 1. autocolantes: o locais.js (4 MB) só chega quando se começa a escrever
+  let D=null, esc=new Set();
+  const cod=r=>/^Q\d+$/.test(r[8]||'')?r[8]:(/^\d+$/.test(r[13]||'')?'S'+r[13]:'');
+  function carregar(){ if(D) return Promise.resolve(D); return new Promise(ok=>{ const s=document.createElement('script'); s.src='../locais.js'; s.onload=()=>{ D=RAW.d.filter(cod).map(r=>({c:cod(r),n:r[0],t:r[4],k:nn(r[0]+' '+r[4]+' '+(r[11]||''))})); ok(D); }; document.head.appendChild(s); }); }
+  function atualizar(){ const n=esc.size; $('qrn').textContent=n?n+' escolhido(s)':''; $('qrgo').href=n?'../s/autocolante.php?c='+[...esc].join('.'):'#'; }
+  let tm; $('qq').oninput=()=>{ clearTimeout(tm); tm=setTimeout(()=>carregar().then(()=>{ const p=nn($('qq').value).split(/\s+/).filter(Boolean); if(!p.length){ $('qrr').innerHTML=''; return; }
+    const L=D.filter(x=>p.every(w=>x.k.includes(w))).slice(0,40);
+    $('qrr').innerHTML=L.map(x=>`<li><label><input type="checkbox" value="${x.c}" ${esc.has(x.c)?'checked':''}><span>${x.n.replace(/</g,'&lt;')}<br><small class="note">${x.t} · decaminho.pt/s/${x.c}</small></span></label></li>`).join('')||'<li class="note">Nada encontrado.</li>'; }),250); };
+  $('qrr').onchange=e=>{ const v=e.target.value; if(e.target.checked) esc.add(v); else esc.delete(v); if(esc.size>24){ esc.delete(v); e.target.checked=false; } atualizar(); };
+  $('qrgo').onclick=e=>{ if(!esc.size){ e.preventDefault(); $('qq').focus(); } };
+  // 2–4: freguesias e concelhos (terras/freguesias.json)
+  let T={};
+  fetch('../terras/freguesias.json').then(r=>r.json()).then(F=>{ const C=new Set();
+    F.forEach(([n,c,u])=>{ T[n+' ('+c+')']={n,u,c}; C.add(c); });
+    [...C].forEach(c=>{ T[c]={n:c,c,u:'terras/'+nn(c).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'/',conc:1}; });
+    $('terras').innerHTML=Object.keys(T).map(k=>`<option value="${k}">`).join(''); $('concs').innerHTML=[...C].sort().map(c=>`<option value="${c}">`).join(''); });
+  const pega=v=>T[v]||T[Object.keys(T).find(k=>nn(k)===nn(v))]||null;
+  $('cgo').onclick=e=>{ const x=pega($('cq').value); if(!x){ e.preventDefault(); $('cq').focus(); return; } $('cgo').href='imprimir.html?tipo=cartaz&t='+encodeURIComponent(x.n)+'&u='+encodeURIComponent(x.u); };
+  $('pgo').onclick=e=>{ const x=pega($('pt').value); if(!x||!$('pn').value.trim()){ e.preventDefault(); ($('pn').value.trim()?$('pt'):$('pn')).focus(); return; } $('pgo').href='imprimir.html?tipo=prove&t='+encodeURIComponent($('pn').value.trim())+'&c='+encodeURIComponent(x.n)+'&u='+encodeURIComponent(x.u+'#da-terra'); };
+  $('xq').onchange=()=>{ const x=pega($('xq').value); if(!x) return; const u='https://decaminho.pt/kit/caixa.html?t='+encodeURIComponent(x.n)+'&c='+encodeURIComponent(x.c)+'&u='+encodeURIComponent(x.u);
+    $('xcod').value='<iframe src="'+u+'" title="Esta semana em '+x.n.replace(/"/g,'')+' (De Caminho)" style="width:100%;max-width:420px;height:420px;border:0;border-radius:12px"></iframe>'; $('xprev').src=u.replace('https://decaminho.pt/kit/',''); };
+  $('xcod').onfocus=e=>e.target.select();
+})();
+</script>
+<script src="../marca/lema.js"></script>
+</body>
+</html>
