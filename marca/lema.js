@@ -45,3 +45,20 @@
   if (!me || window.DCINSTALAR || document.querySelector('script[src*="instalar.js"]')) return;
   var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'instalar.js?v=1'); s.async = false; document.body.appendChild(s);
 })();
+
+// Chegadas por partilha (24 nov 2026, estratégia de crescimento): as ligações partilhadas levam ?p= (f: «Fui ali», r: roteiro,
+// s: selo, c: postal, q: autocolante QR). Soma 1 a «chega-<p>» no contar.php (só totais, sem cookies nem identificadores)
+// e tira o ?p= do endereço, para não contar outra vez nem passar adiante se a pessoa partilhar de novo.
+(function () {
+  try {
+    var m = location.search.match(/[?&]p=([a-z])(?:&|$)/);
+    if (!m || 'frscq'.indexOf(m[1]) < 0) return;
+    var me = document.currentScript && document.currentScript.src;
+    if (me && location.protocol === 'https:' && localStorage.getItem('dc_nao_contar') !== '1') {
+      var u = me.replace(/marca\/lema\.js(\?.*)?$/, 'contar.php?e=chega-' + m[1]);
+      if (!(navigator.sendBeacon && navigator.sendBeacon(u))) fetch(u, { method: 'POST', keepalive: true });
+    }
+    var q = location.search.replace(/([?&])p=[a-z](&|$)/, function (x, a, b) { return b ? a : ''; }).replace(/^&/, '?');
+    history.replaceState(history.state, '', location.pathname + (q === '?' ? '' : q) + location.hash);
+  } catch (e) {}
+})();

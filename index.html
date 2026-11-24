@@ -798,14 +798,15 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 
 <script src="locais.js?v=5b9e84623b"></script>
 <script src="porque.js?v=209d2a2ca4"></script>
-<script src="segue.js?v=1" defer></script>
+<script src="segue.js?v=298e82b1be" defer></script>
+<script src="roteiro.js?v=da1b6cf5d0" defer></script>
 <script src="desvio.js"></script>
 <script src="voz.js?v=04d6c89665"></script>
 <script src="visita.js?v=f7c1e99a34"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=fe333c30df',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=2237921d2e',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=fd9940b29c',sabado:'sabado.js?v=fe4a963458',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=fe333c30df',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=fd9940b29c',sabado:'sabado.js?v=07d096ac04',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -2492,6 +2493,7 @@ document.addEventListener('click',e=>{ const b=e.target.closest('[data-vis]'); i
 const peLabel=()=>{ const t=(startLabel||'').trim(); return !t||/^a tua localiza|^ponto escolhido/.test(t)?'':t; };
 const peHash=t=>'#pe='+encodeURIComponent(t)+';'+$('pd').value;
 async function partilharPasseio(){ const t=peLabel(); if(!t) return; const url=location.origin+location.pathname+peHash(t), txt='Passeio a pé por '+t+' ('+$('pd').selectedOptions[0].textContent+')';
+  if(typeof DCROT!=='undefined'){ DCROT.partilhar({t:'Passeio a pé por '+t,d:$('pd').selectedOptions[0].textContent+', '+plan.stops.length+' paragens',ms:plan.stops.map(x=>x.m),a:peHash(t),p:'r',txt}); return; } // página leve r/ (24 nov 2026)
   try{ if(navigator.share){ await navigator.share({title:'De Caminho',text:txt,url}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
   try{ await navigator.clipboard.writeText(url); toast('Ligação copiada: '+url); }catch(e){ toast(url); } }
 function passeioDoEndereco(){
@@ -2800,7 +2802,7 @@ function postalIda(I){ if(typeof POSTAL==='undefined'){ toast('Um momento, o pos
     if(txt){ x.font='600 30px Inter,sans-serif'; const w=x.measureText(txt).width; const tx=Math.min(Math.max(px+r+10,20),W-w-20); x.fillStyle='rgba(255,248,234,.85)'; x.fillRect(tx-6,py-26,w+12,38); x.fillStyle='#23201b'; x.fillText(txt,tx,py+2); } };
   const tres=I.stops.slice(0,3); tres.forEach((s1,i)=>pt(s1.m.lat,s1.m.lon,14,'#d9913a',(i+1)+'. '+short(nomeVis(s1.m)).slice(0,26)));
   pt(I.A.lat,I.A.lon,20,'#2a6df4',I.la.slice(0,22)); pt(I.B.lat,I.B.lon,20,'#7a2e1f',I.lb.slice(0,22));
-  POSTAL.abrir({imgEl:c,titulo:I.la+' → '+I.lb,frase:'Pelo caminho: '+tres.map(s1=>nomeVis(s1.m).replace('…','')).join(', ')+(I.stops.length>3?' e mais '+(I.stops.length-3)+'.':'.'),lugar:km(I.R.km)+(I.R.real?' pela estrada':''),terra:I.lb.slice(0,14),link:idaUrl()}); }
+  POSTAL.abrir({imgEl:c,titulo:I.la+' → '+I.lb,frase:'Pelo caminho: '+tres.map(s1=>nomeVis(s1.m).replace('…','')).join(', ')+(I.stops.length>3?' e mais '+(I.stops.length-3)+'.':'.'),lugar:km(I.R.km)+(I.R.real?' pela estrada':''),terra:I.lb.slice(0,14),link:typeof DCROT!=='undefined'?DCROT.url({t:I.la+' → '+I.lb,ms:I.stops.map(x=>x.m),a:idaHash(I.la,I.lb,I.f),p:'c'}):idaUrl()}); }
 function renderIda(){
   const I=ida, R=I.R, st=I.stops;
   const res=R.real?`${km(R.km)} pela estrada${R.min?', cerca de '+hmin(R.min)+' sem paragens':''}.`:`Cerca de ${km(R.km)} em linha reta (não conseguimos calcular o caminho pela estrada; os desvios são aproximados).`;
@@ -2808,7 +2810,7 @@ function renderIda(){
   $('list').innerHTML=`<div class="ida"><div class="kick">A tua ida</div><h2>${esc(I.la)} → ${esc(I.lb)}</h2>
     <p class="meta">${res} ${st.length?`Escolhemos ${st.length} paragens que valem a pena, repartidas pelo caminho. Toca numa para saberes mais.`:'Não encontrámos património classificado perto deste caminho. Experimenta dar mais tempo para paragens.'}</p>
     <div class="idaf" role="radiogroup" aria-label="Tempo para paragens">${[[1,'Pouco tempo'],[2,'Umas horas'],[3,'O dia todo']].map(([v,t])=>`<button type="button" role="radio" aria-checked="${v==I.f}" class="${v==I.f?'on':''}" data-f="${v}">${t}</button>`).join('')}</div>
-    <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button>${st.length?'<button type="button" id="idapostal">✉️ Postal da ida</button>':''}<button type="button" id="idanav">🧭 Levar para o GPS</button><button type="button" id="idaradio">📻 Ouvir a ida</button><button type="button" id="idax">Fechar</button></div>
+    <div class="acts"><button class="pri" type="button" id="idaens">Ensaiar em casa, sem GPS</button><button type="button" id="idago">Começar viagem com GPS</button><button type="button" class="so-pc" id="idaqr">Levar no telemóvel</button>${st.length?'<button type="button" id="idapostal">✉️ Postal da ida</button>':''}<button type="button" id="idanav">🧭 Levar para o GPS</button><button type="button" id="idamandar">📤 Mandar a alguém</button><button type="button" id="idaradio">📻 Ouvir a ida</button><button type="button" id="idax">Fechar</button></div>
     <div class="idaqr" id="idaqrb" hidden><div class="qr" id="idaqrc"></div><div>Aponta a câmara do telemóvel para abrires esta ida lá. Ou copia a ligação:<br><input readonly id="idaurl" value="${esc(idaUrl())}" aria-label="Ligação para esta ida"></div></div><div class="idanav" id="idanavb" hidden></div></div>
     ${typeof JOGO!=='undefined'?JOGO.altsHtml(I):''}
     ${pausasHtml(I)}${typeof SAIR!=='undefined'&&typeof SAIDAS!=='undefined'?SAIR.idaHtml(I):''}${typeof CARREGAR!=='undefined'?CARREGAR.idaHtml(I):''}<h2>Paragens no caminho</h2>`+st.map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i}">
@@ -2823,6 +2825,7 @@ function renderIda(){
   $('idaqr').onclick=()=>{ const b=$('idaqrb'); b.hidden=!b.hidden; if(!b.hidden) qrEm($('idaqrc'),idaUrl()); };
   $('idaurl').onfocus=e=>e.target.select();
   if($('idapostal')) $('idapostal').onclick=()=>postalIda(I);
+  $('idamandar').onclick=()=>{ if(typeof DCROT!=='undefined') DCROT.partilhar({t:I.la+' → '+I.lb,ms:I.stops.map(x=>x.m),a:idaHash(I.la,I.lb,I.f),p:'r',txt:'A nossa ida de '+I.la+' para '+I.lb+(I.stops.length?', com '+I.stops.length+' paragens pelo caminho':'')+'.'}); };
   $('idaradio').onclick=()=>{ if(typeof RADIO!=='undefined') RADIO.tocar({ida:I}); else toast('Um momento, ainda está a carregar.'); };
   $('idanav').onclick=()=>{ if(typeof AGORA!=='undefined') AGORA.navIda(I,$('idanavb')); else toast('Um momento, ainda está a carregar.'); };
   $('idaens').onclick=()=>{ if(typeof JOGO!=='undefined') JOGO.ensaio(); else toast('Um momento, a viagem de ensaio ainda está a carregar.'); };

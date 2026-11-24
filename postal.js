@@ -71,6 +71,6 @@ document.addEventListener('click',e=>{ const b=e.target.closest('[data-postal]')
   const nome=typeof nomeVis==='function'?nomeVis(m):m.nome; let frase=''; try{ frase=typeof porqueDe==='function'?porqueDe(m):''; }catch(x){}
   if(!frase) frase=(m.classif&&!/sem prote/i.test(m.classif)?m.classif+'. ':'')+'De caminho, vale a pena parar.';
   abrir({img:m.img&&m.img!==m.noite?'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(m.img.replace(/ /g,'_'))+'?width=1200':'',
-    titulo:nome,frase,lugar:m.local||m.conc,terra:m.conc||'',link:'https://decaminho.pt/#ponto='+m.lat+','+m.lon+','+encodeURIComponent(nome)}); });
+    titulo:nome,frase,lugar:m.local||m.conc,terra:m.conc||'',link:window.DCROT&&DCROT.cod(m)?DCROT.url({ms:[m],p:'c'}):'https://decaminho.pt/#ponto='+m.lat+','+m.lon+','+encodeURIComponent(nome)}); });
 window.POSTAL={fazer,abrir,ficha,partilhar,simbolo,linhas,qr};
 })();
