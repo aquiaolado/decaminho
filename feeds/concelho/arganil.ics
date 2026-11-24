@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Arganil (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:arganil-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=MONTHLY;BYDAY=4SA
+SUMMARY:Feira de Velharias de Arganil
+LOCATION:Arganil\, Fonte de Amandos\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2169;-8.0549
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira Mensal de Côja
+LOCATION:Côja\, Paço (Rua D. Egas Fafes)\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2567;-7.9902
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Arganil
+LOCATION:Arganil\, Avenida Irmãos Duarte e Rua do Mercado (Paço Gran
+ de\, Arganil
+DESCRIPTION:Feira ou mercado. 6h–16h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.2163;-8.0525
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+RRULE:FREQ=MONTHLY;BYDAY=1SU;BYMONTH=2,8
+SUMMARY:Feira Trimestral de Barril de Alva (fevereiro e agosto)
+LOCATION:Barril de Alva\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2914;-7.9667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Festival de Sopas Novembro Azul (Coja)
+LOCATION:Coja\, Arganil
+DESCRIPTION:Festa. 17h30–22h30. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:40.2567;-7.9902
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Magusto da Casa do Povo de Cerdeira e Moura da Serra
+LOCATION:Cerdeira\, Arganil
+DESCRIPTION:Festa. 15h–18h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2589;-7.9408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Arganil + Agrícola
+LOCATION:Arganil\, Mercado Municipal (Rua do Mercado)\, Arganil
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.2155;-8.0513
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercado de Natal de Arganil
+LOCATION:Arganil\, Praça Simões Dias\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2175;-8.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercado de Natal de Arganil
+LOCATION:Arganil\, Praça Simões Dias\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2175;-8.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Arganil
+LOCATION:Arganil\, Praça Simões Dias\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2175;-8.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Arganil
+LOCATION:Arganil\, Praça Simões Dias\, Arganil
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2175;-8.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arganil-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Mercado Municipal de Arganil
+LOCATION:Arganil\, Paço (Rua do Mercado)\, Arganil
+DESCRIPTION:Feira ou mercado. 6h–15h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.2184;-8.051
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

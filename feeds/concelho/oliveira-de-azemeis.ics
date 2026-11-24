@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Oliveira de Azeméis (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Antiguidades e Velharias de César
+LOCATION:Oliveira de Azeméis (César)\, Oliveira de Azeméis
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9018;-8.4412
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Loureiro (quinta-feira)
+LOCATION:Loureiro\, Oliveira de Azeméis
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.8036;-8.5295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira semanal de Oliveira de Azeméis (quarta-feira)
+LOCATION:Oliveira de Azeméis\, Oliveira de Azeméis
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.84;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Oliveira de Azeméis (sábado)
+LOCATION:Oliveira de Azeméis\, Oliveira de Azeméis
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.84;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU;BYMONTH=5,6,7,8,9,10
+SUMMARY:Mercadinho de Rua – Entre\, A Rua é Sua!
+LOCATION:Praça José da Costa e zona pedonal (Rua Bento Carqueja\, La
+ rg\, Oliveira de Azeméis
+DESCRIPTION:Feira ou mercado. 9h–12h30. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:40.8389;-8.4778
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Romaria de Nossa Senhora de Lurdes (Oliveira de Azeméis)
+LOCATION:Oliveira de Azeméis\, Oliveira de Azeméis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.84;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oliveira-de-azemeis-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA;BYMONTH=3,4,5,6,7,8,9,10,11,12
+SUMMARY:Street Market – Mercado de Oportunidades
+LOCATION:Rua Bento Carqueja\, Largo da República e Rua António Alegr
+ ia\, Oliveira de Azeméis
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:40.8389;-8.4778
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

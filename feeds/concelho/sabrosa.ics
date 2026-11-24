@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Sabrosa (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:sabrosa-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festival dos Produtos Durienses (Paços\, Sabrosa)
+LOCATION:Paços\, Mercado dos Produtos Durienses\, Sabrosa
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2646;-7.5913
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabrosa-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival dos Produtos Durienses (Paços\, Sabrosa)
+LOCATION:Paços\, Mercado dos Produtos Durienses\, Sabrosa
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2646;-7.5913
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabrosa-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Sabrosa
+LOCATION:Sabrosa\, Mercado Municipal\, Sabrosa
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.2654;-7.579
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabrosa-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Romaria e Feira de Nossa Senhora da Saúde (Sabrosa)
+LOCATION:Sabrosa\, vila\, Sabrosa
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2664;-7.5758
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabrosa-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Romaria e Feira de Nossa Senhora da Saúde (Sabrosa)
+LOCATION:Sabrosa\, vila\, Sabrosa
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2664;-7.5758
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sabrosa-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Romaria e Feira de Nossa Senhora da Saúde (Sabrosa)
+LOCATION:Sabrosa\, vila\, Sabrosa
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2664;-7.5758
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

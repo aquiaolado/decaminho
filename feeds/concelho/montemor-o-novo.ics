@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Montemor-o-Novo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:montemor-o-novo-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Festa de Nossa Senhora da Visitação (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, cidade\, Montemor-o-Novo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Festival de Sopas de Montemor-o-Novo
+LOCATION:Montemor-o-Novo\, Pavilhão de Exposições Municipal\, Monte
+ mor-o-Novo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festival de Sopas de Montemor-o-Novo
+LOCATION:Montemor-o-Novo\, Pavilhão de Exposições Municipal\, Monte
+ mor-o-Novo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival de Sopas de Montemor-o-Novo
+LOCATION:Montemor-o-Novo\, Pavilhão de Exposições Municipal\, Monte
+ mor-o-Novo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado do Escoural
+LOCATION:Santiago do Escoural\, Praça da República\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.5417;-8.1681
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Mês da Bolota (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, Restaurantes\, pastelarias e padarias adere
+ n\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Mês da Bolota (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, Restaurantes\, pastelarias e padarias adere
+ n\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Mês da Bolota (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, Restaurantes\, pastelarias e padarias adere
+ n\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Mês da Bolota (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, Restaurantes\, pastelarias e padarias adere
+ n\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-3@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mês da Bolota (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, Restaurantes\, pastelarias e padarias adere
+ n\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montemor-o-novo-3@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mês da Bolota (Montemor-o-Novo)
+LOCATION:Montemor-o-Novo\, Restaurantes\, pastelarias e padarias adere
+ n\, Montemor-o-Novo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6482;-8.2116
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

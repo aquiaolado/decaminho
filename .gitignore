@@ -1,3 +1,5 @@
 __pycache__/
 contagem/*.json
 r/cache/*.jpg
+recados/
+correcoes/dados/*.jsonl

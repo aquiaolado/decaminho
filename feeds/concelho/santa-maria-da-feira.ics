@@ -1,0 +1,310 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Santa Maria da Feira (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:santa-maria-da-feira-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Feira de Santa Catarina – Feira dos Dióspiros (Mozelos)
+LOCATION:Mozelos\, Parque do Murado\, Santa Maria da Feira
+DESCRIPTION:Festa. 9h–18h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9904;-8.5702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU,4SU
+SUMMARY:Feira de Velharias de Lourosa
+LOCATION:Santa Maria da Feira (Lourosa)\, Largo da Feira dos 10\, Sant
+ a Maria da Feira
+DESCRIPTION:Feira ou mercado. 8h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.9815;-8.5347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Lourosa (sábado)
+LOCATION:Lourosa\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.9835;-8.5499
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Paços de Brandão (sábado)
+LOCATION:Paços de Brandão\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:40.9739;-8.5915
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira semanal de Santa Maria de Lamas (domingo)
+LOCATION:Santa Maria de Lamas\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.9794;-8.5716
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de Nossa Senhora da Boa Fortuna e Santo António (Guisan
+ de)
+LOCATION:Guisande\, Santa Maria da Feira
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.9733;-8.4785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Nossa Senhora da Boa Fortuna e Santo António (Guisan
+ de)
+LOCATION:Guisande\, Santa Maria da Feira
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.9733;-8.4785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Festa de Nossa Senhora da Hora (Gião)
+LOCATION:Gião\, junto à Igreja Matriz e ao Parque de Lazer\, Santa M
+ aria da Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9954;-8.472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Festa de Nossa Senhora da Hora (Gião)
+LOCATION:Gião\, junto à Igreja Matriz e ao Parque de Lazer\, Santa M
+ aria da Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9954;-8.472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290510
+DTEND;VALUE=DATE:20290511
+SUMMARY:Festa de Nossa Senhora da Hora (Gião)
+LOCATION:Gião\, junto à Igreja Matriz e ao Parque de Lazer\, Santa M
+ aria da Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9954;-8.472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20300530
+DTEND;VALUE=DATE:20300531
+SUMMARY:Festa de Nossa Senhora da Hora (Gião)
+LOCATION:Gião\, junto à Igreja Matriz e ao Parque de Lazer\, Santa M
+ aria da Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9954;-8.472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Festa em Honra da Senhora da Hora e Santo António (Nogueira d
+ a Regedoura)
+LOCATION:Nogueira da Regedoura\, centro da freguesia\, Santa Maria da 
+ Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0093;-8.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280525
+DTEND;VALUE=DATE:20280526
+SUMMARY:Festa em Honra da Senhora da Hora e Santo António (Nogueira d
+ a Regedoura)
+LOCATION:Nogueira da Regedoura\, centro da freguesia\, Santa Maria da 
+ Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0093;-8.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290510
+DTEND;VALUE=DATE:20290511
+SUMMARY:Festa em Honra da Senhora da Hora e Santo António (Nogueira d
+ a Regedoura)
+LOCATION:Nogueira da Regedoura\, centro da freguesia\, Santa Maria da 
+ Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0093;-8.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20300530
+DTEND;VALUE=DATE:20300531
+SUMMARY:Festa em Honra da Senhora da Hora e Santo António (Nogueira d
+ a Regedoura)
+LOCATION:Nogueira da Regedoura\, centro da freguesia\, Santa Maria da 
+ Feira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0093;-8.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercado de Natal de Lourosa (Natal Encantado)
+LOCATION:Lourosa\, Largo da Igreja (Praça do Arraial)\, Santa Maria d
+ a Feira
+DESCRIPTION:Feira ou mercado. sex 18h–24h\; sáb 10h–24h\; dom 10h
+ –22h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9882;-8.5457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Lourosa (Natal Encantado)
+LOCATION:Lourosa\, Largo da Igreja (Praça do Arraial)\, Santa Maria d
+ a Feira
+DESCRIPTION:Feira ou mercado. sex 18h–24h\; sáb 10h–24h\; dom 10h
+ –22h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9882;-8.5457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-8@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Lourosa (Natal Encantado)
+LOCATION:Lourosa\, Largo da Igreja (Praça do Arraial)\, Santa Maria d
+ a Feira
+DESCRIPTION:Feira ou mercado. sex 18h–24h\; sáb 10h–24h\; dom 10h
+ –22h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9882;-8.5457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercado de Natal de Santa Maria da Feira (Perlim)
+LOCATION:Santa Maria da Feira\, Largo do Rossio\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9254;-8.5427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado de Natal de Santa Maria da Feira (Perlim)
+LOCATION:Santa Maria da Feira\, Largo do Rossio\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9254;-8.5427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-9@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Mercado de Natal de Santa Maria da Feira (Perlim)
+LOCATION:Santa Maria da Feira\, Largo do Rossio\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9254;-8.5427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-9@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercado de Natal de Santa Maria da Feira (Perlim)
+LOCATION:Santa Maria da Feira\, Largo do Rossio\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9254;-8.5427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-9@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercado de Natal de Santa Maria da Feira (Perlim)
+LOCATION:Santa Maria da Feira\, Largo do Rossio\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9254;-8.5427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-maria-da-feira-9@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercado de Natal de Santa Maria da Feira (Perlim)
+LOCATION:Santa Maria da Feira\, Largo do Rossio\, Santa Maria da Feira
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9254;-8.5427
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

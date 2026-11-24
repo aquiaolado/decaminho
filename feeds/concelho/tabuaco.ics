@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Tabuaço (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:tabuaco-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira Mensal de Tabuaço
+LOCATION:Tabuaço\, Avenida\, Tabuaço
+DESCRIPTION:Feira ou mercado. 8h–12h30. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1151;-7.5711
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

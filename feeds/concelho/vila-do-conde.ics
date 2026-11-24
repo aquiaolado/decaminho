@@ -1,0 +1,221 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vila do Conde (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vila-do-conde-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Carnaval de Gião
+LOCATION:Gião\, Vila do Conde
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3103;-8.6767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Carnaval de Gião
+LOCATION:Gião\, Vila do Conde
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3103;-8.6767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Carnaval de Gião
+LOCATION:Gião\, Vila do Conde
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3103;-8.6767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Carnaval de Gião
+LOCATION:Gião\, Vila do Conde
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3103;-8.6767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnaval de Gião
+LOCATION:Gião\, Vila do Conde
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3103;-8.6767
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira das Velharias e Colecionismo de Macieira da Maia
+LOCATION:Macieira da Maia\, Largo de Vilarinho\, Vila do Conde
+DESCRIPTION:Feira ou mercado. 10h–18h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3386;-8.6814
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Antiguidades e Velharias de Vila do Conde
+LOCATION:Vila do Conde\, Mercado Municipal\, Vila do Conde
+DESCRIPTION:Feira ou mercado. 10h–18h30. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:41.3542;-8.7416
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira Semanal da Lameira
+LOCATION:Mosteiró\, Vila do Conde
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.2813;-8.6563
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal de Macieira da Maia (segunda-feira)
+LOCATION:Macieira da Maia\, Vila do Conde
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.3425;-8.6663
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Vila do Conde (sexta-feira)
+LOCATION:Vila do Conde\, Vila do Conde
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.35;-8.74
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feito à Mão – Mercado de Artes Manuais (1.º sábado)
+LOCATION:Vila do Conde\, Mercado Municipal Eng. Duarte Pacheco\, Vila 
+ do Conde
+DESCRIPTION:Feira ou mercado. 9h–16h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.354;-8.7435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado das Caxinas
+LOCATION:Caxinas\, Av. Infante D. Henrique\, 127\, Vila do Conde
+DESCRIPTION:Feira ou mercado. 7h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.3616;-8.7589
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Vilar do Pinheiro
+LOCATION:Vilar do Pinheiro\, Vila do Conde
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2703;-8.6796
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Vilar do Pinheiro
+LOCATION:Vilar do Pinheiro\, Vila do Conde
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2703;-8.6796
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU,MO,TU,WE,TH,FR;BYMONTH=11,12
+SUMMARY:Mercado de Natal
+LOCATION:Vila do Conde\, Jardim Júlio Graça\, Vila do Conde
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.354;-8.7435
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Vila do Conde
+LOCATION:Vila do Conde\, Rua 25 de Abril (Mercado Municipal Eng. Duart
+ \, Vila do Conde
+DESCRIPTION:Feira ou mercado. 7h–19h (às sextas e dias de feira des
+ de as 5h). Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2589;-8.694
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-do-conde-11@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Rural de Vila do Conde
+LOCATION:Vila do Conde\, Mercado Municipal Eng. Duarte Pacheco\, Vila 
+ do Conde
+DESCRIPTION:Feira ou mercado. 8h–15h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.354;-8.7435
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

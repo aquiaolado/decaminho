@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Mourão (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:mourao-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=MONTHLY;BYDAY=1TH
+SUMMARY:Feira mensal da Granja (1.ª quinta-feira)
+LOCATION:Granja\, Mourão
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.3018;-7.2555
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mourao-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+RRULE:FREQ=MONTHLY;BYDAY=3TH;BYMONTH=1,2,3,4,6,7,8,9,10,11,12
+SUMMARY:Feira mensal de Mourão (3.ª quinta-feira)
+LOCATION:Mourão\, Mourão
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.38;-7.34
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

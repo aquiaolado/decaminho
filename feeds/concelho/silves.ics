@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Silves (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:silves-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Velharias de Algoz
+LOCATION:Algoz\, Largo da Junta de Freguesia\, Silves
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1679;-8.3032
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silves-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=MONTHLY;BYDAY=3SA
+SUMMARY:Feira de Velharias de Silves
+LOCATION:Silves\, Praça Al-Muthamid\, Silves
+DESCRIPTION:Feira ou mercado. 8h–13h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.2242;-8.4366
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silves-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+RRULE:FREQ=MONTHLY;BYDAY=2MO
+SUMMARY:Mercado Mensal de Algoz
+LOCATION:Algoz\, Largo da Várzea\, Silves
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:37.1679;-8.3032
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silves-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Mercado Mensal de São Marcos da Serra
+LOCATION:São Marcos da Serra\, Silves
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.3607;-8.377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silves-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+RRULE:FREQ=MONTHLY;BYDAY=3MO
+SUMMARY:Mercado Mensal de Silves
+LOCATION:Silves\, Silves
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.19;-8.44
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silves-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=MONTHLY;BYDAY=4SA
+SUMMARY:Mercado Mensal de Tunes
+LOCATION:Tunes\, Silves
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1649;-8.2564
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silves-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Silves
+LOCATION:Silves\, junto à EN124\, Silves
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.2242;-8.4366
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

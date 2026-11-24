@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · São João da Pesqueira (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:sao-joao-da-pesqueira-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Vila Natal de São João da Pesqueira
+LOCATION:São João da Pesqueira\, São João da Pesqueira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.15;-7.4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sao-joao-da-pesqueira-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Vila Natal de São João da Pesqueira
+LOCATION:São João da Pesqueira\, São João da Pesqueira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.15;-7.4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sao-joao-da-pesqueira-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Vila Natal de São João da Pesqueira
+LOCATION:São João da Pesqueira\, São João da Pesqueira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.15;-7.4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sao-joao-da-pesqueira-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Vila Natal de São João da Pesqueira
+LOCATION:São João da Pesqueira\, São João da Pesqueira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.15;-7.4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sao-joao-da-pesqueira-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Vila Natal de São João da Pesqueira
+LOCATION:São João da Pesqueira\, São João da Pesqueira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.15;-7.4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sao-joao-da-pesqueira-0@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Vila Natal de São João da Pesqueira
+LOCATION:São João da Pesqueira\, São João da Pesqueira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.15;-7.4
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

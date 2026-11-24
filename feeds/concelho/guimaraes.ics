@@ -1,0 +1,432 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Guimarães (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:guimaraes-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira da Tralha
+LOCATION:Guimarães (São Torcato)\, Terreiro da Irmandade\, Guimarãe
+ s
+DESCRIPTION:Feira ou mercado. 8h–19h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4715;-8.2722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira das Velharias e Antiguidades das Taipas
+LOCATION:Guimarães (Caldas das Taipas)\, centro\, Guimarães
+DESCRIPTION:Feira ou mercado. 8h–16h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4839;-8.3522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Brito (sábado)
+LOCATION:Brito\, Guimarães
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4548;-8.3655
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal de Caldas das Taipas (segunda-feira)
+LOCATION:Caldas das Taipas\, Guimarães
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4869;-8.3439
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Guimarães (sexta-feira)
+LOCATION:Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4419;-8.2907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Feira semanal de Moreira de Cónegos (terça-feira)
+LOCATION:Moreira de Cónegos\, Guimarães
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3815;-8.3361
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Pevidém (sábado)
+LOCATION:Pevidém\, Guimarães
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4273;-8.354
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de São Torcato (sábado)
+LOCATION:São Torcato\, Guimarães
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4812;-8.259
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Festa da Freguesia (Sande São Martinho)
+LOCATION:Sande São Martinho\, junto à Igreja\, Guimarães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4956;-8.3627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa da Freguesia (Sande São Martinho)
+LOCATION:Sande São Martinho\, junto à Igreja\, Guimarães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4956;-8.3627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Festa em Honra de Santo Amaro (Sande São Martinho)
+LOCATION:Sande São Martinho\, Capela de Santo Amaro\, Guimarães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4956;-8.3627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Festa em Honra de São Mateus (Sande São Martinho)
+LOCATION:Sande São Martinho\, Avenida Domingos de Freitas e Igreja\, 
+ Guimarães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4945;-8.3615
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festas da Cidade e Gualterianas (Guimarães)
+LOCATION:Guimarães\, centro histórico e Alameda de São Dâmaso\, Gu
+ imarães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4412;-8.294
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festas da Cidade e Gualterianas (Guimarães)
+LOCATION:Guimarães\, centro histórico e Alameda de São Dâmaso\, Gu
+ imarães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4412;-8.294
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Festas em honra do São Lourenço
+LOCATION:Rua João  Fernandes lima \, alto S João.  Selho S Lourenço
+ \, Guimarães
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.44;-8.29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festas em honra do São Lourenço
+LOCATION:Rua João  Fernandes lima \, alto S João.  Selho S Lourenço
+ \, Guimarães
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.44;-8.29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-12@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festas em honra do São Lourenço
+LOCATION:Rua João  Fernandes lima \, alto S João.  Selho S Lourenço
+ \, Guimarães
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.44;-8.29
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de Brito
+LOCATION:Brito\, Guimarães
+DESCRIPTION:Festa. 9h–12h30. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:41.4548;-8.3655
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-14@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercadinho Biológico e Artesanal de Guimarães
+LOCATION:Jardim do Museu Alberto Sampaio\, Guimarães
+DESCRIPTION:Feira ou mercado. 10h–13h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-15@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU
+SUMMARY:Mercado da Segunda Mão
+LOCATION:Guimarães (Creixomil)\, terrado do Mercado Municipal\, Rua d
+ o \, Guimarães
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.4411;-8.3003
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-16@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Mercado das Antiguidades
+LOCATION:Guimarães\, Praça de S. Tiago e Largo da Oliveira\, Guimar
+ ães
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.4434;-8.2932
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercado de Natal de Guimarães (Guimarães\, Cidade Natal)
+LOCATION:Guimarães\, Jardim da Alameda de São Dâmaso\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercado de Natal de Guimarães (Guimarães\, Cidade Natal)
+LOCATION:Guimarães\, Jardim da Alameda de São Dâmaso\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-17@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercado de Natal de Guimarães (Guimarães\, Cidade Natal)
+LOCATION:Guimarães\, Jardim da Alameda de São Dâmaso\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-17@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercado de Natal de Guimarães (Guimarães\, Cidade Natal)
+LOCATION:Guimarães\, Jardim da Alameda de São Dâmaso\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-17@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Guimarães (Guimarães\, Cidade Natal)
+LOCATION:Guimarães\, Jardim da Alameda de São Dâmaso\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-17@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Guimarães (Guimarães\, Cidade Natal)
+LOCATION:Guimarães\, Jardim da Alameda de São Dâmaso\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4418;-8.2956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-18@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Guimarães
+LOCATION:Guimarães\, Lameiras (Creixomil)\, Guimarães
+DESCRIPTION:Feira ou mercado. seg–sex 7h–19h\, sáb 7h–13h. Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:41.4186;-8.3005
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Mercado Vivo (Mercado Municipal de Guimarães)
+LOCATION:Mercado Municipal de Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4395;-8.3001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-19@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Mercado Vivo (Mercado Municipal de Guimarães)
+LOCATION:Mercado Municipal de Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4395;-8.3001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-19@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Mercado Vivo (Mercado Municipal de Guimarães)
+LOCATION:Mercado Municipal de Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4395;-8.3001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-19@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Mercado Vivo (Mercado Municipal de Guimarães)
+LOCATION:Mercado Municipal de Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4395;-8.3001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-19@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercado Vivo (Mercado Municipal de Guimarães)
+LOCATION:Mercado Municipal de Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4395;-8.3001
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:guimaraes-19@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado Vivo (Mercado Municipal de Guimarães)
+LOCATION:Mercado Municipal de Guimarães\, Guimarães
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4395;-8.3001
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

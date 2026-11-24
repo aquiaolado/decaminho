@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Celorico de Basto (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:celorico-de-basto-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Feira Anual de Santa Catarina de Celorico de Basto
+LOCATION:Celorico de Basto\, centro da vila e Mercado Municipal\, Celo
+ rico de Basto
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3878;-8.0002
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:celorico-de-basto-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Feira Anual de Santa Catarina de Celorico de Basto
+LOCATION:Celorico de Basto\, centro da vila e Mercado Municipal\, Celo
+ rico de Basto
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3878;-8.0002
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:celorico-de-basto-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Feira Anual de Santa Catarina de Celorico de Basto
+LOCATION:Celorico de Basto\, centro da vila e Mercado Municipal\, Celo
+ rico de Basto
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3878;-8.0002
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:celorico-de-basto-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Feira Anual de Santa Catarina de Celorico de Basto
+LOCATION:Celorico de Basto\, centro da vila e Mercado Municipal\, Celo
+ rico de Basto
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3878;-8.0002
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:celorico-de-basto-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Feira Anual de Santa Catarina de Celorico de Basto
+LOCATION:Celorico de Basto\, centro da vila e Mercado Municipal\, Celo
+ rico de Basto
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3878;-8.0002
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:celorico-de-basto-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Celorico de Basto
+LOCATION:Celorico de Basto\, Mercado Municipal\, Celorico de Basto
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:41.3878;-8.0002
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

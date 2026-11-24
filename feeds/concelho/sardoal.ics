@@ -1,0 +1,175 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Sardoal (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:sardoal-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Feira da Primavera de Sardoal
+LOCATION:Sardoal\, parque de estacionamento nas traseiras da Câmara\,
+  R\, Sardoal
+DESCRIPTION:Feira ou mercado. 8h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.5379;-8.1623
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Feira de São Simão ou Feira da Fossa (Sardoal)
+LOCATION:Sardoal\, Sardoal
+DESCRIPTION:Feira ou mercado. 8h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.5494;-8.1839
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280604
+DTEND;VALUE=DATE:20280605
+SUMMARY:Festa do Espírito Santo ou do Bodo (Sardoal)
+LOCATION:Sardoal\, Praça da República\, Sardoal
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5345;-8.1612
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Festival da Couve de Valhascos com Azeite Novo
+LOCATION:Valhascos\, Largo Lobato Correia e bar da ACD Valhascos\, Sar
+ doal
+DESCRIPTION:Festa. dom. desde as 8h30 · mercado de produtores a parti
+ r das 11h . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5179;-8.1385
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Mercado de Janeiro de Sardoal
+LOCATION:Sardoal\, Sardoal
+DESCRIPTION:Feira ou mercado. 8h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.54;-8.16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Sardoal
+LOCATION:Sardoal\, Sardoal
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:39.54;-8.16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Sardoal
+LOCATION:Sardoal\, Sardoal
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:39.54;-8.16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mercado de Natal de Sardoal
+LOCATION:Sardoal\, Sardoal
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:39.54;-8.16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mercado de Natal de Sardoal
+LOCATION:Sardoal\, Sardoal
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:39.54;-8.16
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado semanal de Santa Clara (Sardoal)
+LOCATION:Sardoal\, Santa Clara\, Sardoal
+DESCRIPTION:Feira ou mercado. 8h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.563;-8.1253
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Semana Santa de Sardoal
+LOCATION:Sardoal\, Igreja da Misericórdia\, Sardoal
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5331;-8.1606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Semana Santa de Sardoal
+LOCATION:Sardoal\, Igreja da Misericórdia\, Sardoal
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5331;-8.1606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Semana Santa de Sardoal
+LOCATION:Sardoal\, Igreja da Misericórdia\, Sardoal
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5331;-8.1606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sardoal-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Semana Santa de Sardoal
+LOCATION:Sardoal\, Igreja da Misericórdia\, Sardoal
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5331;-8.1606
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

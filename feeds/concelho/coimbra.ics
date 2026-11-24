@@ -1,0 +1,350 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Coimbra (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:coimbra-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Coimbra Card Show 2027
+LOCATION:Coimbra\, Caves de Coimbra\, Rua das Areias\, Coimbra
+DESCRIPTION:Feira ou mercado. sáb 10h–19h\, dom 10h–18h. Mais: ht
+ tps://decaminho.pt/fim-de-semana/
+GEO:40.2725;-8.4464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Coimbra Card Show 2027
+LOCATION:Coimbra\, Caves de Coimbra\, Rua das Areias\, Coimbra
+DESCRIPTION:Feira ou mercado. sáb 10h–19h\, dom 10h–18h. Mais: ht
+ tps://decaminho.pt/fim-de-semana/
+GEO:40.2725;-8.4464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira de Artesanato Urbano de Coimbra
+LOCATION:Coimbra\, Praça do Comércio ou Parque Manuel Braga\, Coimbr
+ a
+DESCRIPTION:Feira ou mercado. 9h–19h na primavera e verão\; 9h–18
+ h no outono e inverno. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2088;-8.4294
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=MONTHLY;BYDAY=4SA
+SUMMARY:Feira de Velharias de Coimbra
+LOCATION:Coimbra\, Praça do Comércio\, Parque Manuel Braga ou junto 
+ à L\, Coimbra
+DESCRIPTION:Feira ou mercado. 9h–19h na primavera e verão\; 9h–18
+ h no outono e inverno. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2088;-8.4294
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira de Velharias de São Martinho do Bispo
+LOCATION:São Martinho do Bispo\, Coimbra
+DESCRIPTION:Feira ou mercado. a partir das 8h. Mais: https://decaminho
+ .pt/fim-de-semana/
+GEO:40.21;-8.4566
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira do Bairro Norton de Matos
+LOCATION:Coimbra\, Bairro Norton de Matos (Rua Carlos Seixas e Rua D. 
+ \, Coimbra
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.1987;-8.407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Feira do Livro de Coimbra
+LOCATION:Coimbra\, Parque Manuel Braga\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2128;-8.4318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Feira do Livro de Coimbra
+LOCATION:Coimbra\, Parque Manuel Braga\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2128;-8.4318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Feira do Livro de Coimbra
+LOCATION:Coimbra\, Parque Manuel Braga\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2128;-8.4318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Feira do Livro de Coimbra
+LOCATION:Coimbra\, Parque Manuel Braga\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2128;-8.4318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-5@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Feira do Livro de Coimbra
+LOCATION:Coimbra\, Parque Manuel Braga\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2128;-8.4318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-5@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Feira do Livro de Coimbra
+LOCATION:Coimbra\, Parque Manuel Braga\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2128;-8.4318
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira do Sótão
+LOCATION:Coimbra\, Largo de Santo António dos Olivais\, Coimbra
+DESCRIPTION:Feira ou mercado. Todo o dia. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2144;-8.3927
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Feira Medieval de Coimbra
+LOCATION:Coimbra\, Largo da Sé Velha\, Quebra Costas e imediações\,
+  Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2085;-8.427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Feira Medieval de Coimbra
+LOCATION:Coimbra\, Largo da Sé Velha\, Quebra Costas e imediações\,
+  Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2085;-8.427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Feira Medieval de Coimbra
+LOCATION:Coimbra\, Largo da Sé Velha\, Quebra Costas e imediações\,
+  Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2085;-8.427
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira Sem Regras
+LOCATION:Coimbra\, junto a Santa Clara-a-Velha\, Coimbra
+DESCRIPTION:Feira ou mercado. 10h–18h (verão até 22h). Mais: https
+ ://decaminho.pt/fim-de-semana/
+GEO:40.2112;-8.4291
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Festa da Flor e da Planta de Coimbra
+LOCATION:Coimbra\, Baixa\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2097;-8.4289
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Magusto Comunitário (São Paulo de Frades)
+LOCATION:São Paulo de Frades\, Largo da Igreja\, Coimbra
+DESCRIPTION:Festa. 15h–20h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.2461;-8.3933
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Magusto rima com São Justo (Ameal)
+LOCATION:Ameal\, Coimbra
+DESCRIPTION:Festa. a partir das 12h. Mais: https://decaminho.pt/fim-de
+ -semana/
+GEO:40.1924;-8.5441
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-12@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA
+SUMMARY:Mercadinho Botânico
+LOCATION:Coimbra\, Mercado do Calhabé\, Coimbra
+DESCRIPTION:Feira ou mercado. sábado 10h–14h / terça 17h–20h. Da
+ ta por confirmar: confirma antes de ir. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:40.2025;-8.4138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-13@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Mercadinho da Margem Esquerda
+LOCATION:Coimbra\, Alameda do UC Exploratório (Santa Clara)\, Coimbra
+DESCRIPTION:Feira ou mercado. 10h–17h (horário de inverno). Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:40.2014;-8.439
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal do Seminário Maior de Coimbra
+LOCATION:Seminário Maior de Coimbra\, Coimbra
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.202;-8.4207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-14@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal do Seminário Maior de Coimbra
+LOCATION:Seminário Maior de Coimbra\, Coimbra
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.202;-8.4207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-15@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal D. Pedro V
+LOCATION:Coimbra\, Coimbra
+DESCRIPTION:Feira ou mercado. 7h30–19h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:40.2118;-8.4262
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-16@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Montra das Artes & Ofícios
+LOCATION:Coimbra\, Rua Ferreira Borges e Rua Visconde da Luz\, Coimbra
+DESCRIPTION:Feira ou mercado. 9h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.2091;-8.4292
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Mostra de Doçaria Conventual e Contemporânea (Coimbra)
+LOCATION:Coimbra\, Convento São Francisco\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2037;-8.436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:coimbra-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Mostra de Doçaria Conventual e Contemporânea (Coimbra)
+LOCATION:Coimbra\, Convento São Francisco\, Coimbra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2037;-8.436
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,989 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Santo Tirso (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:santo-tirso-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Arraial de Guimarei (Guimarei)
+LOCATION:Guimarei\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3187;-8.5091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Aves em Festa (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Aves em Festa (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Bazar & Mostra de Produções Artesanais (Vila das Aves)
+LOCATION:Vila das Aves\, Centro Cultural Municipal\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Bazar & Mostra de Produções Artesanais (Vila das Aves)
+LOCATION:Vila das Aves\, Centro Cultural Municipal\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Bazar & Mostra de Produções Artesanais (Vila das Aves)
+LOCATION:Vila das Aves\, Centro Cultural Municipal\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Bazar & Mostra de Produções Artesanais (Vila das Aves)
+LOCATION:Vila das Aves\, Centro Cultural Municipal\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Bazar & Mostra de Produções Artesanais (Vila das Aves)
+LOCATION:Vila das Aves\, Centro Cultural Municipal\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Bazar & Mostra de Produções Artesanais (Vila das Aves)
+LOCATION:Vila das Aves\, Centro Cultural Municipal\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira de Antiguidades de Santo Tirso
+LOCATION:Santo Tirso\, Parque Dona Maria II\, Santo Tirso
+DESCRIPTION:Feira ou mercado. 9h–17h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.3449;-8.4737
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira Municipal de Santo Tirso (segunda-feira)
+LOCATION:Santo Tirso\, recinto junto ao Mercado Municipal\, Santo Tirs
+ o
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.344;-8.4772
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira semanal de São Martinho do Campo (quarta-feira)
+LOCATION:São Martinho do Campo\, recinto da feira junto ao campo de f
+ u\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3601;-8.3664
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Vila das Aves (sábado)
+LOCATION:Vila das Aves\, Santo Tirso
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.3607;-8.4077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Festa da Vila (Rebordões)
+LOCATION:Rebordões\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3524;-8.4295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Festa da Vila (Rebordões)
+LOCATION:Rebordões\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3524;-8.4295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Festa da Vila (Roriz)
+LOCATION:Roriz\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3556;-8.3944
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Festa da Vila (Roriz)
+LOCATION:Roriz\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3556;-8.3944
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Festa da Vila (Vila Nova do Campo)
+LOCATION:Vila Nova do Campo\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3546;-8.3468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Festa da Vila (Vila Nova do Campo)
+LOCATION:Vila Nova do Campo\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3546;-8.3468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Festa de Nossa Senhora da Conceição (Rebordões)
+LOCATION:Rebordões\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3524;-8.4295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa de Nossa Senhora da Conceição (Rebordões)
+LOCATION:Rebordões\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3524;-8.4295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Festa de Nossa Senhora da Guia (Agrela)
+LOCATION:Agrela\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2596;-8.4725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa de Nossa Senhora da Guia (Agrela)
+LOCATION:Agrela\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2596;-8.4725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Festa de Nossa Senhora das Dores (Reguenga)
+LOCATION:Reguenga\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2756;-8.4573
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festa de Nossa Senhora das Dores (Reguenga)
+LOCATION:Reguenga\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2756;-8.4573
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festa de Nossa Senhora das Dores (Vila Nova do Campo)
+LOCATION:Vila Nova do Campo\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3546;-8.3468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Festa de Nossa Senhora de Valinhas (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-14@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festa de Nossa Senhora de Valinhas (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Festa de Nossa Senhora do Parto (Areias)
+LOCATION:Areias\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3512;-8.4735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-15@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festa de Nossa Senhora do Parto (Areias)
+LOCATION:Areias\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3512;-8.4735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Festa de Nossa Senhora do Rosário (Água Longa)
+LOCATION:Água Longa\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2502;-8.5121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-16@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Festa de Nossa Senhora do Rosário (Água Longa)
+LOCATION:Água Longa\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2502;-8.5121
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de Nossa Senhora do Rosário (Palmeira)
+LOCATION:Palmeira\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3511;-8.4734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Nossa Senhora do Rosário (Palmeira)
+LOCATION:Palmeira\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3511;-8.4734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Festa de Nossa Senhora do Rosário (Vilarinho)
+LOCATION:Vilarinho\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3605;-8.3353
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-18@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Festa de Nossa Senhora do Rosário (Vilarinho)
+LOCATION:Vilarinho\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3605;-8.3353
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Festa de Nossa Senhora dos Espinhos (Vila Nova do Campo)
+LOCATION:Vila Nova do Campo\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3546;-8.3468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-19@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festa de Nossa Senhora dos Espinhos (Vila Nova do Campo)
+LOCATION:Vila Nova do Campo\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3546;-8.3468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de Sanguinhedo (Santo Tirso)
+LOCATION:Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.351;-8.4733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-20@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Sanguinhedo (Santo Tirso)
+LOCATION:Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.351;-8.4733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-21@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de Santa Cristina (Couto (Santa Cristina))
+LOCATION:Couto (Santa Cristina)\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3318;-8.4773
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-21@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santa Cristina (Couto (Santa Cristina))
+LOCATION:Couto (Santa Cristina)\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3318;-8.4773
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-22@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Festa de Santa Eulália de Lamelas (Lamelas)
+LOCATION:Lamelas\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3187;-8.5091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Festa de Santa Luzia (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-23@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Festa de Santa Luzia (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-24@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Festa de Santo André de Sobrado (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-24@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Festa de Santo André de Sobrado (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-24@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Festa de Santo André de Sobrado (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-24@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Festa de Santo André de Sobrado (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-25@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Festa de Santo António de Molelo (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-26@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa de São Bartolomeu (Santo Tirso)
+LOCATION:Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.351;-8.4733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-27@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de São Cristóvão (Refojos de Riba d'Ave)
+LOCATION:Refojos de Riba d'Ave\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3024;-8.4486
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-27@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de São Cristóvão (Refojos de Riba d'Ave)
+LOCATION:Refojos de Riba d'Ave\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3024;-8.4486
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-28@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Festa de São Gonçalo (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-28@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Festa de São Gonçalo (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-29@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Festa de São João das Fontaínhas (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-29@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Festa de São João das Fontaínhas (Vila das Aves)
+LOCATION:Vila das Aves\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.363;-8.3954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-30@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Festa de São João do Carvalhinho (Burgães)
+LOCATION:Burgães\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3511;-8.4734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-30@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Festa de São João do Carvalhinho (Burgães)
+LOCATION:Burgães\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3511;-8.4734
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-31@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Festa de São Martinho (Sequeirô)
+LOCATION:Sequeirô\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3512;-8.4735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-32@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Festa de São Pedro (Agrela)
+LOCATION:Agrela\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2596;-8.4725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-32@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Festa de São Pedro (Agrela)
+LOCATION:Agrela\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2596;-8.4725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-33@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Festa de São Pedro (Roriz)
+LOCATION:Roriz\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3556;-8.3944
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-33@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Festa de São Pedro (Roriz)
+LOCATION:Roriz\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3556;-8.3944
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-34@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Festa de São Rosendo (Couto (São Miguel))
+LOCATION:Couto (São Miguel)\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3318;-8.4773
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-35@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Festa de São Sebastião (Lama)
+LOCATION:Lama\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.351;-8.4733
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-36@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de São Tiago e Nossa Senhora do Rosário (Areias)
+LOCATION:Areias\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3512;-8.4735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-36@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de São Tiago e Nossa Senhora do Rosário (Areias)
+LOCATION:Areias\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3512;-8.4735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-37@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de São Tiago (Rebordões)
+LOCATION:Rebordões\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3524;-8.4295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-37@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de São Tiago (Rebordões)
+LOCATION:Rebordões\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3524;-8.4295
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-38@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de São Tiago (Santiago da Carreira)
+LOCATION:Santiago da Carreira\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3038;-8.4707
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-38@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de São Tiago (Santiago da Carreira)
+LOCATION:Santiago da Carreira\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3038;-8.4707
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-39@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Festa de São Tomé e Festa da Vila (Negrelos (São Tomé))
+LOCATION:Negrelos (São Tomé)\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3553;-8.4102
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-39@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Festa de São Tomé e Festa da Vila (Negrelos (São Tomé))
+LOCATION:Negrelos (São Tomé)\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3553;-8.4102
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-40@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Festa do Senhor do Padrão (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-41@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Festa Mariana (Sequeirô)
+LOCATION:Sequeirô\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3512;-8.4735
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-42@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Halloween – Circuito Noturno (Agrela)
+LOCATION:Agrela\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2596;-8.4725
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-43@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Marchas de Santo António (Lamelas)
+LOCATION:Lamelas\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3187;-8.5091
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-44@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SA,MO,TU,WE,TH,FR
+SUMMARY:Mercado Municipal de Santo Tirso
+LOCATION:Santo Tirso\, Avenida Sousa Cruz\, Santo Tirso
+DESCRIPTION:Feira ou mercado. 7h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.3431;-8.4765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-45@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Mercados & Mostras Urbanos - Bazar D´Artes & Ofícios
+LOCATION:Avenida Sousa Cruz\, s/n 4780-365 Santo Tirso\, Santo Tirso
+DESCRIPTION:Feira ou mercado. 9h–17h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.3463;-8.4764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santo-tirso-46@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Romaria a Nossa Senhora da Assunção (Monte Córdova)
+LOCATION:Monte Córdova\, Santo Tirso\, Santo Tirso
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3252;-8.4436
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

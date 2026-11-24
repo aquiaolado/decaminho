@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Paredes (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:paredes-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Recarei (sexta-feira)
+LOCATION:Recarei\, Paredes
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1538;-8.3992
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paredes-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU
+SUMMARY:Feiras Francas de Paredes
+LOCATION:Paredes\, Largo da Feira\, Paredes
+DESCRIPTION:Feira ou mercado. 9h–17h (inverno) / 10h–18h (verão).
+  Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2052;-8.3306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paredes-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Festividade de Nossa Senhora do Rosário (Lordelo)
+LOCATION:Lordelo\, igreja paroquial\, Paredes
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2346;-8.4147
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paredes-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto do Club Motard de Sobrosa
+LOCATION:Sobrosa\, Paredes
+DESCRIPTION:Festa. 16h00–23h45. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.2497;-8.3552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paredes-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR
+SUMMARY:Mercado Municipal de Paredes
+LOCATION:Paredes\, Mercado Municipal\, Paredes
+DESCRIPTION:Feira ou mercado. horário do comércio. Mais: https://dec
+ aminho.pt/fim-de-semana/
+GEO:41.2079;-8.3332
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:paredes-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Romaria de Nossa Senhora do Salto (Aguiar de Sousa)
+LOCATION:Aguiar de Sousa\, Senhora do Salto\, Paredes
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.1283;-8.4335
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

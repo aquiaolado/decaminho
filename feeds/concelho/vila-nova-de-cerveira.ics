@@ -1,0 +1,640 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vila Nova de Cerveira (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Artes e Velharias de Cerveira
+LOCATION:Vila Nova de Cerveira\, Praça da Galiza\, Vila Nova de Cerve
+ ira
+DESCRIPTION:Feira ou mercado. 10h–17h (maio a setembro até às 19h)
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9415;-8.7446
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Vila Nova de Cerveira (sábado)
+LOCATION:Vila Nova de Cerveira\, Praça da Galiza\, Vila Nova de Cerve
+ ira
+DESCRIPTION:Feira ou mercado. 7h30–20h (verão 6h30–21h). Mais: ht
+ tps://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Festa da Amizade Cerveira-Tomiño
+LOCATION:Vila Nova de Cerveira e Tomiño\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Festa da Amizade Cerveira-Tomiño
+LOCATION:Vila Nova de Cerveira e Tomiño\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Festa da Amizade Cerveira-Tomiño
+LOCATION:Vila Nova de Cerveira e Tomiño\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Festa da História (Vila Nova de Cerveira)
+LOCATION:Vila Nova de Cerveira\, Centro Histórico\, Vila Nova de Cerv
+ eira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Festa da História (Vila Nova de Cerveira)
+LOCATION:Vila Nova de Cerveira\, Centro Histórico\, Vila Nova de Cerv
+ eira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Festa da História (Vila Nova de Cerveira)
+LOCATION:Vila Nova de Cerveira\, Centro Histórico\, Vila Nova de Cerv
+ eira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Festa da História (Vila Nova de Cerveira)
+LOCATION:Vila Nova de Cerveira\, Centro Histórico\, Vila Nova de Cerv
+ eira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9404;-8.7436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Festa da Padroeira Santa Cristina (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Festa da Padroeira Santa Cristina (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Festa da Padroeira Santa Cristina (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-4@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Festa da Padroeira Santa Cristina (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Festa da Padroeira Santa Eulália (Gondar)
+LOCATION:Gondar\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.914;-8.6832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa da Padroeira Santa Eulália (Gondar)
+LOCATION:Gondar\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.914;-8.6832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Festa da Padroeira Santa Eulália (Gondar)
+LOCATION:Gondar\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.914;-8.6832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Festa da Padroeira Santa Eulália (Gondar)
+LOCATION:Gondar\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.914;-8.6832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Festa do Divino Salvador (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Festa do Divino Salvador (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Festa do Divino Salvador (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Festa do Divino Salvador (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:Festa do Sagrado Coração de Jesus (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Festa do Sagrado Coração de Jesus (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Festa do Sagrado Coração de Jesus (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Festa do Sagrado Coração de Jesus (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa em Honra da Imaculada Conceição (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Festa em Honra de Nossa Senhora da Agonia e Senhor dos Aflitos
+  (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Festa em Honra de Nossa Senhora da Ajuda (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Festa em Honra de Nossa Senhora da Ajuda (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-10@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festa em Honra de Nossa Senhora da Ajuda (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra de Nossa Senhora da Piedade (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Festa em Honra de Nossa Senhora de Lurdes (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa em Honra de Nossa Senhora do Âmparo (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-13@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra de Nossa Senhora do Âmparo (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Festa em Honra de Santa Maria Madalena (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Festa em Honra de Santa Marinha (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Festa em Honra de Santo António (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Festa em Honra de Santo António e São Félix (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Festa em Honra de Santo António e São Félix (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-17@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Festa em Honra de Santo António e São Félix (Candemil)
+LOCATION:Candemil\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9353;-8.6972
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Festa em Honra de Santo António (Gondar)
+LOCATION:Gondar\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.914;-8.6832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Festa em Honra de Santo António (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Festa em Honra de São Gregório (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-21@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festa em Honra de São João Baptista (Gondar)
+LOCATION:Gondar\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.914;-8.6832
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-22@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Festa em Honra de São José (Mentrestido)
+LOCATION:Mentrestido\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9005;-8.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Festa em Honra de São Sebastião (Covas)
+LOCATION:Covas\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8854;-8.6941
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-24@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festas de São Roque das Cortes (Vila Nova de Cerveira)
+LOCATION:Cortes\, Vila Nova de Cerveira\, Vila Nova de Cerveira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.935;-8.7406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-25@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Magusto de São Martinho de Vila Nova de Cerveira
+LOCATION:Vila Nova de Cerveira\, Vila Nova de Cerveira
+DESCRIPTION:Festa. a partir das 15h. Mais: https://decaminho.pt/fim-de
+ -semana/
+GEO:41.94;-8.74
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-26@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercado de Natal de Cerveira
+LOCATION:Vila Nova de Cerveira\, centro histórico entre o Terreiro e 
+ a\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. 10h–23h/24h. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.941;-8.7434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-26@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercado de Natal de Cerveira
+LOCATION:Vila Nova de Cerveira\, centro histórico entre o Terreiro e 
+ a\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. 10h–23h/24h. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.941;-8.7434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-26@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercado de Natal de Cerveira
+LOCATION:Vila Nova de Cerveira\, centro histórico entre o Terreiro e 
+ a\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. 10h–23h/24h. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.941;-8.7434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-26@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercado de Natal de Cerveira
+LOCATION:Vila Nova de Cerveira\, centro histórico entre o Terreiro e 
+ a\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. 10h–23h/24h. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.941;-8.7434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-26@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Cerveira
+LOCATION:Vila Nova de Cerveira\, centro histórico entre o Terreiro e 
+ a\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. 10h–23h/24h. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.941;-8.7434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-26@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Cerveira
+LOCATION:Vila Nova de Cerveira\, centro histórico entre o Terreiro e 
+ a\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. 10h–23h/24h. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.941;-8.7434
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-cerveira-27@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Vila Nova de Cerveira
+LOCATION:Vila Nova de Cerveira\, Vila Nova de Cerveira
+DESCRIPTION:Feira ou mercado. ter–sex 8h30–18h\; sáb 8h–18h30. 
+ Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.94;-8.74
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

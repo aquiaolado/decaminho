@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Porto de Mós (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:porto-de-mos-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Velharias e Artesanato de Porto de Mós
+LOCATION:Porto de Mós\, Jardim Municipal\, Porto de Mós
+DESCRIPTION:Feira ou mercado. 7h30–18h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.6024;-8.8185
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira do Largo (Calvaria de Cima)
+LOCATION:Calvaria de Cima\, Eco Parque Verde\, Porto de Mós
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:39.6419;-8.8649
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Porto de Mós
+LOCATION:Porto de Mós\, recinto da feira\, Porto de Mós
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.6024;-8.8185
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival da Feijoada (Cumeira)
+LOCATION:Cumeira\, Associação Recreativa Cumeirense\, Porto de Mós
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5817;-8.9023
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival de Sopas de São Martinho (Porto de Mós)
+LOCATION:Porto de Mós\, Porto de Mós
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.6024;-8.8185
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Festival de Sopas em Panelas de Ferro (Porto de Mós)
+LOCATION:Chão das Pias\, junto à capela\, Porto de Mós
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5566;-8.8107
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festival do Galo (Mato Velho)
+LOCATION:Mato Velho\, Salão de São Silvestre\, Porto de Mós
+DESCRIPTION:Festa. 9h–17h30. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:39.5378;-8.8354
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival do Galo (Mato Velho)
+LOCATION:Mato Velho\, Salão de São Silvestre\, Porto de Mós
+DESCRIPTION:Festa. 9h–17h30. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:39.5378;-8.8354
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Magusto de Mira de Aire
+LOCATION:Mira de Aire\, Associação de Amparo Familiar\, Porto de Mó
+ s
+DESCRIPTION:Festa. 9h–17h30. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:39.5418;-8.7147
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=WEEKLY;BYDAY=SU;BYMONTH=2,4,6,8,10,12
+SUMMARY:Mercadinho da Nossa Terra (São Bento)
+LOCATION:São Bento\, Porto de Mós
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.5266;-8.7902
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Mercado Rural de Serro Ventoso
+LOCATION:Serro Ventoso\, Porto de Mós
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.5603;-8.8307
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-de-mos-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Serenata a Nossa Senhora do Amparo (Mira de Aire)
+LOCATION:Mira de Aire\, Porto de Mós
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.5418;-8.7147
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

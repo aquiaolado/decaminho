@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Nazaré (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:nazare-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal da Nazaré
+LOCATION:Nazaré\, parque de estacionamento do Bairro dos Pescadores (
+ n\, Nazaré
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.6029;-9.0702
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nazare-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Nazaré
+LOCATION:Nazaré\, Mercado Municipal\, Nazaré
+DESCRIPTION:Feira ou mercado. 7h–13h30 (jul.–ago. 7h–14h). Mais:
+  https://decaminho.pt/fim-de-semana/
+GEO:39.5988;-9.0707
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

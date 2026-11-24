@@ -1,0 +1,250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Barcelos (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:barcelos-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA
+SUMMARY:Feira de Produtos Biológicos de Barcelos
+LOCATION:Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.5318;-8.6167
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira de Velharias e Coleccionismo de Barcelos
+LOCATION:Barcelos\, Campo da República\, Barcelos
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5328;-8.6169
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Barcelos (quinta-feira)
+LOCATION:Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5316;-8.6167
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Barqueiros (sábado)
+LOCATION:Barqueiros\, Barcelos
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4826;-8.7176
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Viatodos (sábado)
+LOCATION:Viatodos\, Barcelos
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4523;-8.5591
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festa em Honra de São Martinho (Galegos São Martinho)
+LOCATION:Galegos (São Martinho)\, Barcelos
+DESCRIPTION:Festa. novenas diárias · dom. 15: missa às 11h\, procis
+ são às 15h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.561;-8.5678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festa em Honra de São Martinho (Galegos São Martinho)
+LOCATION:Galegos (São Martinho)\, Barcelos
+DESCRIPTION:Festa. novenas diárias · dom. 15: missa às 11h\, procis
+ são às 15h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.561;-8.5678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Festa em Honra de São Martinho (Galegos São Martinho)
+LOCATION:Galegos (São Martinho)\, Barcelos
+DESCRIPTION:Festa. novenas diárias · dom. 15: missa às 11h\, procis
+ são às 15h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.561;-8.5678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Festa em Honra de São Martinho (Galegos São Martinho)
+LOCATION:Galegos (São Martinho)\, Barcelos
+DESCRIPTION:Festa. novenas diárias · dom. 15: missa às 11h\, procis
+ são às 15h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.561;-8.5678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-5@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Festa em Honra de São Martinho (Galegos São Martinho)
+LOCATION:Galegos (São Martinho)\, Barcelos
+DESCRIPTION:Festa. novenas diárias · dom. 15: missa às 11h\, procis
+ são às 15h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.561;-8.5678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-5@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Festa em Honra de São Martinho (Galegos São Martinho)
+LOCATION:Galegos (São Martinho)\, Barcelos
+DESCRIPTION:Festa. novenas diárias · dom. 15: missa às 11h\, procis
+ são às 15h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.561;-8.5678
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra do Senhor d'Agonia (Moure)
+LOCATION:Moure\, Barcelos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5014;-8.5552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:Festa em Honra do Senhor d'Agonia (Moure)
+LOCATION:Moure\, Barcelos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5014;-8.5552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290819
+DTEND;VALUE=DATE:20290820
+SUMMARY:Festa em Honra do Senhor d'Agonia (Moure)
+LOCATION:Moure\, Barcelos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5014;-8.5552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20300818
+DTEND;VALUE=DATE:20300819
+SUMMARY:Festa em Honra do Senhor d'Agonia (Moure)
+LOCATION:Moure\, Barcelos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5014;-8.5552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercadinho de Natal de Remelhe
+LOCATION:Remelhe\, Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4939;-8.6063
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercadinho de Natal de Tregosa
+LOCATION:Tregosa\, Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. 14h00–18h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.6324;-8.6957
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercadinho de Natal de Tregosa
+LOCATION:Tregosa\, Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. 14h00–18h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.6324;-8.6957
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Durrães
+LOCATION:Durrães\, Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. 14h00–18h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.6391;-8.667
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelos-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Durrães
+LOCATION:Durrães\, Barcelos\, Barcelos
+DESCRIPTION:Feira ou mercado. 14h00–18h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:41.6391;-8.667
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

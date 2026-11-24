@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Sátão (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:satao-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Feira do Míscaro de Sátão
+LOCATION:Sátão\, Sátão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.74;-7.74
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:satao-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado Local de Produtores de Sátão
+LOCATION:Sátão\, Rua Visconde do Banho (também Largo do Ladário e 
+ Larg\, Sátão
+DESCRIPTION:Feira ou mercado. 9h-18h. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:40.7426;-7.7337
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

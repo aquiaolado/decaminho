@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vinhais (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vinhais-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Assunção (Gestosa)
+LOCATION:Gestosa\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8837;-7.1511
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa de Nossa Senhora da Imaculada Conceição (Vilar Seco de
+  Lomba)
+LOCATION:Vilar Seco de Lomba\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.8798;-7.1736
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Festa de Santa Bárbara (Vilar Seco de Lomba)
+LOCATION:Vilar Seco de Lomba\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8798;-7.1736
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Festa de Santo Amaro (Vale das Fontes)
+LOCATION:Vale das Fontes\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.721;-7.1344
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Festa de Santo Antão (Romariz)
+LOCATION:Romariz\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7932;-6.977
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Festa de São Brás (Gestosa)
+LOCATION:Gestosa\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8837;-7.1511
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Festa de São Julião (Vilar Seco de Lomba)
+LOCATION:Vilar Seco de Lomba\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.8798;-7.1736
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Festa de São Sebastião (Sandim)
+LOCATION:Sandim\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8552;-7.1862
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Festa de São Vicente (Mofreita)
+LOCATION:Mofreita\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.9189;-6.913
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa do Nosso Senhor dos Aflitos (Passos de Lomba)
+LOCATION:Passos de Lomba\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8967;-7.1628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Festa do Ramo (Vilar de Peregrinos)
+LOCATION:Vilar de Peregrinos\, Vinhais
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7748;-7.0186
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Festa dos Rapazes e de Santo Estêvão (Ousilhão)
+LOCATION:Ousilhão\, aldeia\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.7925;-6.956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Festa dos Rapazes e de Santo Estêvão (Ousilhão)
+LOCATION:Ousilhão\, aldeia\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.7925;-6.956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-11@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Festa dos Rapazes e de Santo Estêvão (Ousilhão)
+LOCATION:Ousilhão\, aldeia\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.7925;-6.956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-11@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Festa dos Rapazes e de Santo Estêvão (Ousilhão)
+LOCATION:Ousilhão\, aldeia\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.7925;-6.956
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vinhais-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Fogueira dos Santos (Gestosa)
+LOCATION:Gestosa\, Vinhais
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.8837;-7.1511
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

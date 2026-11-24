@@ -1,0 +1,217 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Tomar (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:tomar-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Artes\, Coleccionismo e Velharias de Tomar
+LOCATION:Tomar\, Mercado Municipal\, Tomar
+DESCRIPTION:Feira ou mercado. 10h–19h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:39.6023;-8.4096
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Festa do Agricultor
+LOCATION:Tomar\, Rua do Comaercio\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.6037;-8.4151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Festa Templária (Tomar)
+LOCATION:Tomar\, Vila Templária / Praça da República / Convento de 
+ Cri\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.6036;-8.415
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Festa Templária (Tomar)
+LOCATION:Tomar\, Vila Templária / Praça da República / Convento de 
+ Cri\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.6036;-8.415
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Festival de Folclore da Linhaceira
+LOCATION:Linhaceira\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.5207;-8.3797
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festival de Folclore da Linhaceira
+LOCATION:Linhaceira\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.5207;-8.3797
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festival de Folclore de Carregueiros
+LOCATION:Carregueiros\, Centro Recreativo e Cultural\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.6257;-8.4406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festival de Folclore de Carregueiros
+LOCATION:Carregueiros\, Centro Recreativo e Cultural\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.6257;-8.4406
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado da Estrelinha – Edição de Natal (Tomar)
+LOCATION:Tomar\, Tomar
+DESCRIPTION:Feira ou mercado. 11h00–19h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:39.6;-8.41
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado da Estrelinha – Edição de Natal (Tomar)
+LOCATION:Tomar\, Tomar
+DESCRIPTION:Feira ou mercado. 11h00–19h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:39.6;-8.41
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado de Natal da Longra (Tomar)
+LOCATION:Longra\, Tomar
+DESCRIPTION:Feira ou mercado. a partir das 11h00. Mais: https://decami
+ nho.pt/fim-de-semana/
+GEO:39.6165;-8.4743
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Tomar
+LOCATION:Tomar\, Mercado Municipal\, Tomar
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.6023;-8.4096
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Mostra de Artesanato e Folclore e Mostra dos Bolos das Festas 
+ (Peralva)
+LOCATION:Peralva\, Tomar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5261;-8.4472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Mostra de Artesanato e Folclore e Mostra dos Bolos das Festas 
+ (Peralva)
+LOCATION:Peralva\, Tomar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5261;-8.4472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Mostra Gastronómica do Grão-de-Bico (Peralva)
+LOCATION:Peralva\, Paialvo\, Tomar
+DESCRIPTION:Festa. a partir das 13h00. Data por confirmar: confirma an
+ tes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5261;-8.4472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Mostra Gastronómica do Grão-de-Bico (Peralva)
+LOCATION:Peralva\, Paialvo\, Tomar
+DESCRIPTION:Festa. a partir das 13h00. Data por confirmar: confirma an
+ tes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.5261;-8.4472
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tomar-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Romaria do Dia de Santiago (Tomar)
+LOCATION:Tomar\, Tomar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.6;-8.41
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

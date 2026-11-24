@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Ovar (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:ovar-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Antiguidades e Velharias de Esmoriz
+LOCATION:Esmoriz\, Ovar
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9628;-8.6355
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovar-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Velharias e Antiguidades de Ovar
+LOCATION:Ovar\, Mercado Municipal\, Ovar
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.8607;-8.6216
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovar-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Ovar (quinta-feira)
+LOCATION:Ovar\, Ovar
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.86;-8.63
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovar-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Ovar (sábado)
+LOCATION:Ovar\, Ovar
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.86;-8.63
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovar-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Ovar
+LOCATION:Ovar\, Ovar
+DESCRIPTION:Feira ou mercado. bancas 7h–11h (qui e sáb até 15h). D
+ ata por confirmar: confirma antes de ir. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:40.8613;-8.6204
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

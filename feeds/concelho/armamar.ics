@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Armamar (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:armamar-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal de Armamar (segunda-feira)
+LOCATION:Armamar\, Armamar
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.11;-7.69
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Festa de Santa Eulália
+LOCATION:Armamar\, Igreja de Santa Eulália\, Armamar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0883;-7.6338
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Festa de Santa Eulália
+LOCATION:Armamar\, Igreja de Santa Eulália\, Armamar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0883;-7.6338
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Festa de São Cristóvão
+LOCATION:Armamar\, Arícera\, Armamar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0979;-7.6576
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Natal na Praça de Armamar (Rua das Delícias)
+LOCATION:Armamar\, Praceta 25 de Abril\, Armamar
+DESCRIPTION:Feira ou mercado. sexta 17h–22h\, sábado e domingo 14h
+ –22h. Data por confirmar: confirma antes de ir. Mais: https://decam
+ inho.pt/fim-de-semana/
+GEO:41.1077;-7.6916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Natal na Praça de Armamar (Rua das Delícias)
+LOCATION:Armamar\, Praceta 25 de Abril\, Armamar
+DESCRIPTION:Feira ou mercado. sexta 17h–22h\, sábado e domingo 14h
+ –22h. Data por confirmar: confirma antes de ir. Mais: https://decam
+ inho.pt/fim-de-semana/
+GEO:41.1077;-7.6916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Natal na Praça de Armamar (Rua das Delícias)
+LOCATION:Armamar\, Praceta 25 de Abril\, Armamar
+DESCRIPTION:Feira ou mercado. sexta 17h–22h\, sábado e domingo 14h
+ –22h. Data por confirmar: confirma antes de ir. Mais: https://decam
+ inho.pt/fim-de-semana/
+GEO:41.1077;-7.6916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Natal na Praça de Armamar (Rua das Delícias)
+LOCATION:Armamar\, Praceta 25 de Abril\, Armamar
+DESCRIPTION:Feira ou mercado. sexta 17h–22h\, sábado e domingo 14h
+ –22h. Data por confirmar: confirma antes de ir. Mais: https://decam
+ inho.pt/fim-de-semana/
+GEO:41.1077;-7.6916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-3@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Natal na Praça de Armamar (Rua das Delícias)
+LOCATION:Armamar\, Praceta 25 de Abril\, Armamar
+DESCRIPTION:Feira ou mercado. sexta 17h–22h\, sábado e domingo 14h
+ –22h. Data por confirmar: confirma antes de ir. Mais: https://decam
+ inho.pt/fim-de-semana/
+GEO:41.1077;-7.6916
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:armamar-3@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Natal na Praça de Armamar (Rua das Delícias)
+LOCATION:Armamar\, Praceta 25 de Abril\, Armamar
+DESCRIPTION:Feira ou mercado. sexta 17h–22h\, sábado e domingo 14h
+ –22h. Data por confirmar: confirma antes de ir. Mais: https://decam
+ inho.pt/fim-de-semana/
+GEO:41.1077;-7.6916
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

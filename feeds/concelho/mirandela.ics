@@ -1,0 +1,607 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Mirandela (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:mirandela-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Feira Franca de Franco
+LOCATION:Franco\, Largo da Feira\, Mirandela
+DESCRIPTION:Feira ou mercado. 9h15–18h00. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:41.4344;-7.3421
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Feira Franca de Franco
+LOCATION:Franco\, Largo da Feira\, Mirandela
+DESCRIPTION:Feira ou mercado. 9h15–18h00. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:41.4344;-7.3421
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa da Senhora do Viso (Vale Pereira)
+LOCATION:Vale Pereira\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3877;-7.3275
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Assunção (Bouça)
+LOCATION:Bouça\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6508;-7.2138
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa de Nossa Senhora da Conceição (Couços)
+LOCATION:Couços\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5892;-7.1289
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festa de Nossa Senhora de Jerusalém (Romeu)
+LOCATION:Romeu\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5298;-7.0594
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora do Aviso (Vale da Sancha)
+LOCATION:Vale da Sancha\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3987;-7.1305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Festa de Nossa Senhora do Ó (Vale Verde da Gestosa)
+LOCATION:Vale Verde da Gestosa\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4896;-7.1775
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora do Rosário (Lamas de Orelhão)
+LOCATION:Lamas de Orelhão\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4411;-7.2907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora do Rosário (Vale de Asnes)
+LOCATION:Vale de Asnes\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4641;-7.0552
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de Nossa Senhora do Rosário (Vale de Gouvinhas)
+LOCATION:Vale de Gouvinhas\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6283;-7.2017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Festa de Nossa Senhora do Vale do Freixo (Miradezes)
+LOCATION:Miradezes\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5668;-7.2565
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora dos Aflitos (Vale de Salgueiro)
+LOCATION:Vale de Salgueiro\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5905;-7.2352
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Santa Bárbara (Abreiro)
+LOCATION:Abreiro\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.35;-7.2951
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santa Bárbara (Aguieiras)
+LOCATION:Aguieiras\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.7107;-7.1937
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Santa Bárbara (Avidagos)
+LOCATION:Avidagos\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4004;-7.3063
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Santa Bárbara (Vale de Prados)
+LOCATION:Vale de Prados\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6056;-7.1422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Festa de Santa Catarina (São Pedro de Vale do Conde)
+LOCATION:São Pedro de Vale do Conde\, Mirandela
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4258;-7.2089
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-16@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Festa de Santa Catarina (São Pedro de Vale do Conde)
+LOCATION:São Pedro de Vale do Conde\, Mirandela
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4258;-7.2089
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Festa de Santa Luzia (Fonte da Urze)
+LOCATION:Fonte da Urze\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4337;-7.2413
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Festa de Santa Maria Madalena (Múrias)
+LOCATION:Múrias\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.597;-7.1092
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festa de Santo António (Passos)
+LOCATION:Passos\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4647;-7.263
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santo Apolinário (Vila Verde (Mirandela))
+LOCATION:Vila Verde (Mirandela)\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4896;-7.1775
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-21@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Santo Ildefonso (Cedães)
+LOCATION:Cedães\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4728;-7.1085
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-22@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Festa de Santo Isidro (Alvites)
+LOCATION:Alvites\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5701;-7.0835
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Festa de Santo Isidro (Cachão)
+LOCATION:Cachão\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3836;-7.1679
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-24@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Festa de São Brás (Caravelas)
+LOCATION:Caravelas\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4353;-7.0528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-25@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de São Ciríaco (Barcel)
+LOCATION:Barcel\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.3749;-7.2396
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-26@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Festa de São Martinho (Vale de Martinho)
+LOCATION:Vale de Martinho\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5835;-7.1816
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-27@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de São Salvador (São Salvador)
+LOCATION:São Salvador\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4473;-7.1517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-28@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Festa de São Sebastião (Cabanelas)
+LOCATION:Cabanelas\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5747;-7.2133
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-29@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Festa de São Sebastião (Vale de Prados)
+LOCATION:Vale de Prados\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6056;-7.1422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-30@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Festa de São Tomé (Abambres)
+LOCATION:Abambres\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.557;-7.1836
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-31@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festa do Mártir São Sebastião (Mirandela)
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-32@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Festa do Santíssimo Sacramento (Guide)
+LOCATION:Guide\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6382;-7.1514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-33@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa do Senhor do Calvário (São Pedro Velho)
+LOCATION:São Pedro Velho\, Mirandela
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6907;-7.1573
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-34@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa do Senhor dos Milagres (Fradizela)
+LOCATION:Fradizela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6547;-7.1963
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-35@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Festa dos Caretos (Torre de Dona Chama)
+LOCATION:Torre de Dona Chama\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.654;-7.127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-36@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Festa dos Rapazes e dos Reis (Vale de Salgueiro)
+LOCATION:Vale de Salgueiro\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5905;-7.2352
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-37@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Festival de Sopas de Mirandela
+LOCATION:Mirandela\, Residência de Estudantes do Município\, Mirande
+ la
+DESCRIPTION:Festa. a partir das 20h00. Mais: https://decaminho.pt/fim-
+ de-semana/
+GEO:41.4896;-7.1775
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-38@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Jardim Natal de Mirandela
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-38@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Jardim Natal de Mirandela
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-38@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Jardim Natal de Mirandela
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-38@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Jardim Natal de Mirandela
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-38@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Jardim Natal de Mirandela
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-38@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Jardim Natal de Mirandela
+LOCATION:Mirandela\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.49;-7.18
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-39@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Magusto de Cedães (Mirandela)
+LOCATION:Cedães\, Mirandela
+DESCRIPTION:Festa. a partir das 12h30. Mais: https://decaminho.pt/fim-
+ de-semana/
+GEO:41.4728;-7.1085
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-40@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:São Martinho Solidário (Mirandela)
+LOCATION:Mirandela\, Mercado Municipal\, Mirandela
+DESCRIPTION:Festa. 11h–18h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.4868;-7.1805
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-41@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:XIV Feira do Pão e do Azeite
+LOCATION:Mirandela\, Suçães\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4926;-7.2598
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mirandela-41@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:XIV Feira do Pão e do Azeite
+LOCATION:Mirandela\, Suçães\, Mirandela
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4926;-7.2598
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

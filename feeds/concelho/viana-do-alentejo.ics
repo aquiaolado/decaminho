@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Viana do Alentejo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:viana-do-alentejo-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mostra de Doçaria de Alcáçovas
+LOCATION:Alcáçovas\, Largo da Gamita\, Viana do Alentejo
+DESCRIPTION:Feira ou mercado. sex a partir das 19h\; sáb e dom a part
+ ir das 12h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.3937;-8.1545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-alentejo-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mostra de Doçaria de Alcáçovas
+LOCATION:Alcáçovas\, Largo da Gamita\, Viana do Alentejo
+DESCRIPTION:Feira ou mercado. sex a partir das 19h\; sáb e dom a part
+ ir das 12h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.3937;-8.1545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-alentejo-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mostra de Doçaria de Alcáçovas
+LOCATION:Alcáçovas\, Largo da Gamita\, Viana do Alentejo
+DESCRIPTION:Feira ou mercado. sex a partir das 19h\; sáb e dom a part
+ ir das 12h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.3937;-8.1545
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-alentejo-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Romaria de Nossa Senhora d'Aires (Viana do Alentejo)
+LOCATION:Viana do Alentejo\, Santuário de Nossa Senhora d'Aires\, Via
+ na do Alentejo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.3408;-7.9852
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-alentejo-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Romaria de Nossa Senhora d'Aires (Viana do Alentejo)
+LOCATION:Viana do Alentejo\, Santuário de Nossa Senhora d'Aires\, Via
+ na do Alentejo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.3408;-7.9852
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

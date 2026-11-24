@@ -53,6 +53,7 @@
     $('fsq').textContent=`De ${dias[0].getDate()} a ${dias[2].getDate()} de ${dias[2].toLocaleDateString('pt-PT',{month:'long'})}, até ${raio} km de ${nome}.`;
     $('fsr').innerHTML=L.length?'<ul class="ml">'+L.slice(0,60).map(o=>`<li><b>${esc(o.e[0])}</b> <span class="note">· ${o.e[1]==='f'?'feira ou mercado':'festa'} · ${esc(o.e[2])}${o.d>1?' · a '+Math.round(o.d)+' km':''} · ${o.q.map(x=>NOME[x.getDay()]).join(', ')}${o.e[10]?' · '+esc(o.e[10]):''}${o.e[9]?'':' · a confirmar'}</span> <a href="../#ver=${o.e[3]},${o.e[4]}">mapa e o que ver perto</a></li>`).join('')+'</ul>'
       :`<p>Não sabemos de feiras nem festas este fim de semana perto de ${esc(nome)}. Que tal <a href="../#pe=${encodeURIComponent(nome)};120">um passeio a pé</a> ou <a href="../#sabado">o teu sábado em 3 toques</a>?</p>`;
+    if(sel.value){ const sl=sel.value.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); $('fsr').insertAdjacentHTML('beforeend',`<p class="note">📅 <a href="webcal://decaminho.pt/feeds/concelho/${sl}.ics">Pôr as feiras de ${esc(sel.value)} no calendário do telemóvel</a> (fica sempre atualizado) · <a href="../feeds/">mais formas de subscrever</a></p>`); } // bloco 10 (24 nov 2026)
     try{ localStorage.setItem('dc_fds',nome); }catch(x){}
     if(location.hash!=='#'+encodeURIComponent(nome)) history.replaceState(null,'','#'+encodeURIComponent(nome));
   }

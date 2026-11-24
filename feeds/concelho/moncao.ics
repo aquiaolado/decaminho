@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Monção (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:moncao-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=MONTHLY;BYDAY=4SU,5SU
+SUMMARY:Feira de Artesanato e Velharias de Monção
+LOCATION:Monção\, Campo da Feira\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0787;-8.4814
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Monção (quinta-feira)
+LOCATION:Monção\, Campo da Feira\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0787;-8.4814
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Magusto da Freguesia de Pias (Monção)
+LOCATION:Pias\, sede da Junta de Freguesia\, Monção
+DESCRIPTION:Festa. 18h30–20h. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:42.0211;-8.5079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de São Martinho em Cambeses (Monção)
+LOCATION:Cambeses\, Monção
+DESCRIPTION:Festa. 20h00–23h45. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:42.0412;-8.4726
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Natal de Monção
+LOCATION:Monção\, centro histórico\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0779;-8.4819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Natal de Monção
+LOCATION:Monção\, centro histórico\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0779;-8.4819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Natal de Monção
+LOCATION:Monção\, centro histórico\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0779;-8.4819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-4@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Natal de Monção
+LOCATION:Monção\, centro histórico\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0779;-8.4819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-4@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Natal de Monção
+LOCATION:Monção\, centro histórico\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0779;-8.4819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-4@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Natal de Monção
+LOCATION:Monção\, centro histórico\, Monção
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0779;-8.4819
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:STOCK in STYLE – 3.ª edição (Monção)
+LOCATION:Monção\, Praça da República\, Monção
+DESCRIPTION:Feira ou mercado. 11h00-20h00. Data por confirmar: confirm
+ a antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0787;-8.4827
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moncao-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:STOCK in STYLE – 3.ª edição (Monção)
+LOCATION:Monção\, Praça da República\, Monção
+DESCRIPTION:Feira ou mercado. 11h00-20h00. Data por confirmar: confirm
+ a antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.0787;-8.4827
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

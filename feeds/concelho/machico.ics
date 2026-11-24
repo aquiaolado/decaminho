@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Machico (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:machico-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Festa de Nossa Senhora da Piedade (Caniçal)
+LOCATION:Caniçal\, Igreja Matriz e capela do Monte Gordo\, Machico
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:32.7391;-16.7393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:machico-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Festa de Nossa Senhora da Piedade (Caniçal)
+LOCATION:Caniçal\, Igreja Matriz e capela do Monte Gordo\, Machico
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:32.7391;-16.7393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:machico-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Festa do Senhor dos Milagres (Machico)
+LOCATION:Machico\, capela do Senhor dos Milagres e Igreja Matriz\, Mac
+ hico
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:32.737;-16.7782
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:machico-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Festa do Senhor dos Milagres (Machico)
+LOCATION:Machico\, capela do Senhor dos Milagres e Igreja Matriz\, Mac
+ hico
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:32.737;-16.7782
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:machico-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mercadinho de Natal de Machico
+LOCATION:Machico\, Rua General António Teixeira de Aguiar\, Machico
+DESCRIPTION:Feira ou mercado. 8h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:32.7178;-16.764
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Avis (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:avis-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa da Senhora de Entre Águas (Benavila)
+LOCATION:Benavila\, Santuário de Nossa Senhora de Entre Águas\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.1174;-7.8683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa da Senhora de Entre Águas (Benavila)
+LOCATION:Benavila\, Santuário de Nossa Senhora de Entre Águas\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.1174;-7.8683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:S. Martinho e a Tiborna (Avis)
+LOCATION:Avis e freguesias do concelho\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.056;-7.8897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:S. Martinho e a Tiborna (Avis)
+LOCATION:Avis e freguesias do concelho\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.056;-7.8897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:S. Martinho e a Tiborna (Avis)
+LOCATION:Avis e freguesias do concelho\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.056;-7.8897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:S. Martinho e a Tiborna (Avis)
+LOCATION:Avis e freguesias do concelho\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.056;-7.8897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-1@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:S. Martinho e a Tiborna (Avis)
+LOCATION:Avis e freguesias do concelho\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.056;-7.8897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avis-1@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:S. Martinho e a Tiborna (Avis)
+LOCATION:Avis e freguesias do concelho\, Avis
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.056;-7.8897
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

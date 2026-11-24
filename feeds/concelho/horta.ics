@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Horta (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:horta-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festa de São João (Horta)
+LOCATION:Horta\, Largo Jaime Melo\, Horta
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.5615;-28.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:horta-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festa do Magusto – São Martinho (Horta)
+LOCATION:Horta\, Praça da República\, Mercado e Rua do Mercado\, Hor
+ ta
+DESCRIPTION:Festa. 16h00-24h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.54;-28.6251
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:horta-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Horta
+LOCATION:Horta\, Rua Serpa Pinto\, Horta
+DESCRIPTION:Feira ou mercado. seg–sex 6h30–19h\, sáb 6h30–13h. 
+ Data por confirmar: confirma antes de ir. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:38.5386;-28.6253
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

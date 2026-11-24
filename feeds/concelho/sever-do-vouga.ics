@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Sever do Vouga (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:sever-do-vouga-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU
+SUMMARY:Feira de Santa Quitéria (Sóligo)
+LOCATION:Sóligo (Pessegueiro do Vouga)\, Sever do Vouga
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.7068;-8.3736
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sever-do-vouga-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Talhadas
+LOCATION:Talhadas\, Sever do Vouga
+DESCRIPTION:Feira ou mercado. todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:40.666;-8.3273
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sever-do-vouga-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Velharias de Sever do Vouga
+LOCATION:Sever do Vouga\, Largo do Município\, Sever do Vouga
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.734;-8.3705
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

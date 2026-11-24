@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Caldas da Rainha (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:caldas-da-rainha-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Feira de Junho das Caldas da Rainha
+LOCATION:Caldas da Rainha\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4;-9.14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Feira de Junho das Caldas da Rainha
+LOCATION:Caldas da Rainha\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4;-9.14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Feira de Junho das Caldas da Rainha
+LOCATION:Caldas da Rainha\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4;-9.14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Velharias da Foz do Arelho
+LOCATION:Foz do Arelho\, Caldas da Rainha
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.433;-9.2174
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Velharias das Caldas da Rainha
+LOCATION:Caldas da Rainha\, Parque D. Carlos I\, Caldas da Rainha
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4013;-9.1336
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+RRULE:FREQ=MONTHLY;BYDAY=3SA;BYMONTH=5,6,7,8,9,10,11
+SUMMARY:Feira de Velharias das Caldas da Rainha (3.º sábado)
+LOCATION:Caldas da Rainha\, junto ao Leroy Merlin\, Caldas da Rainha
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4072;-9.1346
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal das Caldas da Rainha (segunda-feira)
+LOCATION:Caldas da Rainha\, junto ao Campo de Padel\, Caldas da Rainha
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4072;-9.1346
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Festa de Nossa Senhora do Bom Sucesso (Nadadouro)
+LOCATION:Nadadouro\, Largo da Igreja\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.42;-9.1893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Festa de Nossa Senhora do Bom Sucesso (Nadadouro)
+LOCATION:Nadadouro\, Largo da Igreja\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.42;-9.1893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Festa de Nossa Senhora do Bom Sucesso (Nadadouro)
+LOCATION:Nadadouro\, Largo da Igreja\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.42;-9.1893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Festa de Nossa Senhora do Bom Sucesso (Nadadouro)
+LOCATION:Nadadouro\, Largo da Igreja\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.42;-9.1893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-5@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Festa de Nossa Senhora do Bom Sucesso (Nadadouro)
+LOCATION:Nadadouro\, Largo da Igreja\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.42;-9.1893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-5@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Festa de Nossa Senhora do Bom Sucesso (Nadadouro)
+LOCATION:Nadadouro\, Largo da Igreja\, Caldas da Rainha
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.42;-9.1893
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado do Peixe das Caldas da Rainha
+LOCATION:Caldas da Rainha\, Mercado do Peixe\, Caldas da Rainha
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4052;-9.1323
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caldas-da-rainha-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Praça da Fruta
+LOCATION:Praça da República\, Caldas da Rainha
+DESCRIPTION:Feira ou mercado. 7h–15h (sáb até 16h). Data por confi
+ rmar: confirma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.404;-9.1336
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

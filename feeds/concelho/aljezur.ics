@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Aljezur (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:aljezur-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Banho 29 (Monte Clérigo\, Aljezur)
+LOCATION:Aljezur\, Praia de Monte Clérigo\, Aljezur
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:37.3422;-8.8526
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aljezur-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=7,8,9
+SUMMARY:Feira da Terra de Aljezur
+LOCATION:Aljezur\, Espaço Multiusos de Aljezur (EMA)\, Aljezur
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.316;-8.7895
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aljezur-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU
+SUMMARY:Mercado Mensal do Rogil
+LOCATION:Rogil\, Aljezur
+DESCRIPTION:Feira ou mercado. 8h30–13h. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.3694;-8.8006
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aljezur-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Odeceixe
+LOCATION:Odeceixe\, Aljezur
+DESCRIPTION:Feira ou mercado. 8h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.4332;-8.7702
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

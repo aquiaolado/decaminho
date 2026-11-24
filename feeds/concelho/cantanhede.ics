@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Cantanhede (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:cantanhede-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Cavalhadas de Ançã (Cantanhede)
+LOCATION:Ançã\, Cantanhede
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.2724;-8.5192
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira semanal de Tocha (domingo)
+LOCATION:Tocha\, Cantanhede
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3132;-8.7535
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Festas de Nossa Senhora da Conceição (Sanguinheira)
+LOCATION:Sanguinheira\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.35;-8.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Festas de Nossa Senhora da Conceição (Sanguinheira)
+LOCATION:Sanguinheira\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.35;-8.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Festas de Nossa Senhora da Conceição (Sanguinheira)
+LOCATION:Sanguinheira\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.35;-8.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Festas de Nossa Senhora da Conceição (Sanguinheira)
+LOCATION:Sanguinheira\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.35;-8.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Festival do Sarrabulho à Bairrada
+LOCATION:Murtede\, Centro Desportivo e Cultural\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3616;-8.5025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Festival do Sarrabulho à Bairrada
+LOCATION:Murtede\, Centro Desportivo e Cultural\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3616;-8.5025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Festival do Sarrabulho à Bairrada
+LOCATION:Murtede\, Centro Desportivo e Cultural\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3616;-8.5025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festival Sopeiro Gandarês
+LOCATION:Corticeiro de Cima\, Salão da Igreja Paroquial\, Cantanhede
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.4274;-8.675
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado da Flor de Cantanhede
+LOCATION:Cantanhede\, Cantanhede
+DESCRIPTION:Feira ou mercado. manhã. Data por confirmar: confirma ant
+ es de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3484;-8.5883
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado das 7 Fontes (Ourentã)
+LOCATION:Ourentã\, Praia Fluvial das 7 Fontes\, Cantanhede
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3629;-8.5634
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado Municipal da Cordinhã
+LOCATION:Cordinhã\, Largo da Feira\, Cantanhede
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:40.3375;-8.536
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Praia da Tocha
+LOCATION:Praia da Tocha\, Cantanhede
+DESCRIPTION:Feira ou mercado. horário de cada comerciante. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:40.3294;-8.842
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Cantanhede
+LOCATION:Cantanhede\, Mercado Municipal\, Cantanhede
+DESCRIPTION:Feira ou mercado. seg-sex 8h-15h\, sáb 8h-14h (6h-15h em 
+ dia de feira). Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3482;-8.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cantanhede-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado semanal de Febres
+LOCATION:Febres\, Rua Eng.º João Simões Cúcio 10 (Cabeços)\, Cant
+ anhede
+DESCRIPTION:Feira ou mercado. 7h-14h. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:40.4054;-8.6327
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

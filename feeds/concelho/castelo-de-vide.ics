@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Castelo de Vide (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:castelo-de-vide-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Festa de Nossa Senhora da Penha (Castelo de Vide)
+LOCATION:Castelo de Vide\, Capela de Nossa Senhora da Penha\, Castelo 
+ de Vide
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4152;-7.4554
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-vide-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festa de Nossa Senhora dos Prazeres (Castelo de Vide)
+LOCATION:Castelo de Vide\, Capela de Nossa Senhora dos Prazeres\, Cast
+ elo de Vide
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.4152;-7.4554
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-vide-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festas de Santa Maria de Agosto (Castelo de Vide)
+LOCATION:Castelo de Vide\, Praça D. Pedro V\, Castelo de Vide
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.4153;-7.4556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-vide-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festas de Santa Maria de Agosto (Castelo de Vide)
+LOCATION:Castelo de Vide\, Praça D. Pedro V\, Castelo de Vide
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.4153;-7.4556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-vide-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Festas de Santa Maria de Agosto (Castelo de Vide)
+LOCATION:Castelo de Vide\, Praça D. Pedro V\, Castelo de Vide
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.4153;-7.4556
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-vide-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Romaria ao Bom Jesus (Castelo de Vide)
+LOCATION:Castelo de Vide\, Castelo de Vide
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.42;-7.46
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-vide-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Romaria ao Bom Jesus (Castelo de Vide)
+LOCATION:Castelo de Vide\, Castelo de Vide
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.42;-7.46
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

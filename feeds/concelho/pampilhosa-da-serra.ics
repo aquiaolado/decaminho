@@ -1,0 +1,218 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Pampilhosa da Serra (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Dornelas do Zêzere
+LOCATION:Dornelas do Zêzere\, Pampilhosa da Serra
+DESCRIPTION:Feira ou mercado. 6h–15h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.1032;-7.7456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+RRULE:FREQ=MONTHLY;BYDAY=2TH
+SUMMARY:Feira e Mercado Municipal de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, Mercado Municipal\, Pampilhosa da Serra
+DESCRIPTION:Feira ou mercado. 7h–16h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.0463;-7.9506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA;BYMONTH=10,11,12
+SUMMARY:Feira Sem Regras de Fajão
+LOCATION:Fajão\, Largo da Igreja\, Pampilhosa da Serra
+DESCRIPTION:Feira ou mercado. 10h–17h30. Data por confirmar: confirm
+ a antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1496;-7.924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU;BYMONTH=12
+SUMMARY:Feira Sem Regras de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, Largo José Henriques da Cunha\, Pampil
+ hosa da Serra
+DESCRIPTION:Feira ou mercado. 9h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.0473;-7.9514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Guia (Fajão)
+LOCATION:Fajão\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.1496;-7.924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora do Pranto (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Igreja Matriz\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0892;-7.8792
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Festas do Concelho de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, centro da vila\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0463;-7.9506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Festas do Concelho de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, centro da vila\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0463;-7.9506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festas do Concelho de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, centro da vila\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0463;-7.9506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festas do Concelho de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, centro da vila\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0463;-7.9506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-6@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Festas do Concelho de Pampilhosa da Serra
+LOCATION:Pampilhosa da Serra\, centro da vila\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0463;-7.9506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Natal Serrano (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.05;-7.95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Natal Serrano (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.05;-7.95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Natal Serrano (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.05;-7.95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Natal Serrano (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.05;-7.95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-7@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Natal Serrano (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.05;-7.95
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pampilhosa-da-serra-7@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Natal Serrano (Pampilhosa da Serra)
+LOCATION:Pampilhosa da Serra\, Pampilhosa da Serra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.05;-7.95
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

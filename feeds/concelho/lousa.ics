@@ -1,0 +1,681 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Lousã (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:lousa-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira das Gândaras
+LOCATION:Gândaras\, Largo da Junta de Freguesia\, Lousã
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.1277;-8.2641
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Serpins
+LOCATION:Serpins\, Lousã
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.1571;-8.2078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal da Lousã
+LOCATION:Lousã\, Praça Europa\, Lousã
+DESCRIPTION:Feira ou mercado. 6h30–14h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Festa da Cerdeira (Serra da Lousã)
+LOCATION:Cerdeira\, Serra da Lousã\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0937;-8.1948
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festa da Cerdeira (Serra da Lousã)
+LOCATION:Cerdeira\, Serra da Lousã\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0937;-8.1948
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Festa da Senhora da Pégada (Foz de Arouce)
+LOCATION:Foz de Arouce\, recinto da Pégada\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1587;-8.2784
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festa da Senhora da Pégada (Foz de Arouce)
+LOCATION:Foz de Arouce\, recinto da Pégada\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1587;-8.2784
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Festa de Nossa Senhora das Preces (Candal)
+LOCATION:Candal\, Serra da Lousã\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.0812;-8.2029
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa de Nossa Senhora das Preces (Candal)
+LOCATION:Candal\, Serra da Lousã\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.0812;-8.2029
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festa de Vale Neira
+LOCATION:Vale Neira\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1007;-8.2753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Vale Neira
+LOCATION:Vale Neira\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1007;-8.2753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Festa do Boque
+LOCATION:Boque\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1547;-8.2227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festa do Boque
+LOCATION:Boque\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1547;-8.2227
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra de Nossa Senhora da Saúde (Favariça)
+LOCATION:Favariça\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1173;-8.2395
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa em Honra de Nossa Senhora da Saúde (Vale Maceira)
+LOCATION:Vale Maceira\, Lousã\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.099;-8.2639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa em Honra de Nossa Senhora da Saúde (Vale Maceira)
+LOCATION:Vale Maceira\, Lousã\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.099;-8.2639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra de Nossa Senhora de Santa Rita (Vale Pereira do
+  Areal)
+LOCATION:Vale Pereira do Areal\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Festa em Honra de Nossa Senhora do Desterro (Espinheiro)
+LOCATION:Espinheiro\, Gândaras\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.129;-8.2727
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Festa em Honra de Nossa Senhora do Desterro (Espinheiro)
+LOCATION:Espinheiro\, Gândaras\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.129;-8.2727
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa em Honra de Nossa Senhora do Socorro (Serpins)
+LOCATION:Serpins\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1571;-8.2078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra de Nossa Senhora do Socorro (Serpins)
+LOCATION:Serpins\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1571;-8.2078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Festa em Honra de Santo Amaro (Rogela)
+LOCATION:Rogela\, zona da capela\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1359;-8.2392
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Festa em Honra de São Sebastião (Fiscal)
+LOCATION:Fiscal\, zona da capela\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1157;-8.2279
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-14@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Festa em Honra de São Sebastião (Fiscal)
+LOCATION:Fiscal\, zona da capela\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1157;-8.2279
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Festa em Honra de São Silvestre (Lousã)
+LOCATION:Lousã\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1131;-8.2424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-15@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Festa em Honra de São Silvestre (Lousã)
+LOCATION:Lousã\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1131;-8.2424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Festas em Honra da Senhora da Guia (Serra da Lousã)
+LOCATION:Cerdeira\, Casal Novo e Talasnal\, Serra da Lousã\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0937;-8.1948
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Festas em Honra de Nossa Senhora das Necessidades (Ramalhais)
+LOCATION:Ramalhais\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1266;-8.2535
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Festas em Honra de Nossa Senhora das Necessidades (Ramalhais)
+LOCATION:Ramalhais\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1266;-8.2535
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Festas em Honra de São Sebastião (Papanata)
+LOCATION:Papanata\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1213;-8.2606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-18@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Festas em Honra de São Sebastião (Papanata)
+LOCATION:Papanata\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1213;-8.2606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Festas em Honra de São Sebastião (Ponte Velha e Marmeleira)
+LOCATION:Ponte Velha e Marmeleira\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1799;-8.2657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-19@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Festas em Honra de São Sebastião (Ponte Velha e Marmeleira)
+LOCATION:Ponte Velha e Marmeleira\, Lousã
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:40.1799;-8.2657
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Festival Gastronómico da Chanfana (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-20@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Festival Gastronómico da Chanfana (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-20@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Festival Gastronómico da Chanfana (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-20@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Festival Gastronómico da Chanfana (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-20@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Festival Gastronómico da Chanfana (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-20@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Festival Gastronómico da Chanfana (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-21@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Festival Gastronómico Sabores de Outono (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-21@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:Festival Gastronómico Sabores de Outono (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-21@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Festival Gastronómico Sabores de Outono (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-21@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Festival Gastronómico Sabores de Outono (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-21@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Festival Gastronómico Sabores de Outono (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-21@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Festival Gastronómico Sabores de Outono (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-22@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Fins de Semana Gastronómicos do Cabrito (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-22@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Fins de Semana Gastronómicos do Cabrito (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-22@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Fins de Semana Gastronómicos do Cabrito (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-22@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Fins de Semana Gastronómicos do Cabrito (Lousã)
+LOCATION:Lousã\, restaurantes do concelho\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de Foz de Arouce e Casal de Ermio
+LOCATION:Foz de Arouce\, Lousã
+DESCRIPTION:Festa. 16h–21h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.1587;-8.2784
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-24@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Mercadinho Fora d'Horas
+LOCATION:Lousã\, loja exterior do Mercado Municipal\, Lousã
+DESCRIPTION:Feira ou mercado. 17h–20h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-25@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mercado de Natal da Lousã
+LOCATION:Lousã\, Parque Municipal de Exposições Mário Soares\, Lou
+ sã
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-25@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mercado de Natal da Lousã
+LOCATION:Lousã\, Parque Municipal de Exposições Mário Soares\, Lou
+ sã
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-25@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercado de Natal da Lousã
+LOCATION:Lousã\, Parque Municipal de Exposições Mário Soares\, Lou
+ sã
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.111;-8.2461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-26@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado de Serpins
+LOCATION:Serpins\, Lousã
+DESCRIPTION:Feira ou mercado. 9h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.1571;-8.2078
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-27@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA
+SUMMARY:Mercado Municipal da Lousã
+LOCATION:Lousã\, Mercado Municipal\, Lousã
+DESCRIPTION:Feira ou mercado. 6h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.113;-8.2449
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lousa-28@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Romaria de São Brás (Lousã)
+LOCATION:Lousã\, Lousã
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.11;-8.25
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

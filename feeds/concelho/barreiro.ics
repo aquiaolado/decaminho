@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Barreiro (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:barreiro-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA;BYMONTH=4,5,6,7,8,9,10,11,12
+SUMMARY:Feira da Bagageira do Barreiro
+LOCATION:Barreiro\, Parque Recreativo da Cidade (Polis)\, Rua de Maput
+ o\, Barreiro
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.6497;-9.0676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barreiro-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Velharias do Barreiro
+LOCATION:Barreiro\, Largo Casal\, Barreiro
+DESCRIPTION:Feira ou mercado. 9h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6642;-9.0765
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:barreiro-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Mercado mensal de Palhais e Coina
+LOCATION:União das Freguesias de Palhais e Coina\, Barreiro
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.5874;-9.0446
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

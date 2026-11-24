@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Évora (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:evora-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Dia de São Martinho em São Miguel de Machede
+LOCATION:São Miguel de Machede\, Évora
+DESCRIPTION:Festa. 15h00–23h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:38.6456;-7.7286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Feira Anual de Azaruja
+LOCATION:Azaruja\, aldeia\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7052;-7.7793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Feira Anual de Azaruja
+LOCATION:Azaruja\, aldeia\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7052;-7.7793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Feira de São Vicente do Pigeiro
+LOCATION:Vendinha\, Complexo Desportivo Vendinhense\, Évora
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.4559;-7.6436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Feira de São Vicente do Pigeiro
+LOCATION:Vendinha\, Complexo Desportivo Vendinhense\, Évora
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.4559;-7.6436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Feira de São Vicente do Pigeiro
+LOCATION:Vendinha\, Complexo Desportivo Vendinhense\, Évora
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.4559;-7.6436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Velharias\, do Livro Usado e do Coleccionismo
+LOCATION:Évora\, Praça 1.º de Maio\, Évora
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.5708;-7.9093
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Festas da Vila – Festas em Honra do Senhor São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Festas da Vila – Festas em Honra do Senhor São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Festas da Vila – Festas em Honra do Senhor São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Festas de Verão de São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Festas de Verão de São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Festas de Verão de São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festas de Verão de São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-5@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:Festas de Verão de São Manços
+LOCATION:São Manços\, Largo da Igreja\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.4585;-7.753
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Festas em Honra do Divino Espírito Santo (Azaruja)
+LOCATION:Azaruja\, aldeia\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7052;-7.7793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Festas em Honra do Divino Espírito Santo (Azaruja)
+LOCATION:Azaruja\, aldeia\, Évora
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7052;-7.7793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mercadinho de Natal de São Manços
+LOCATION:São Manços\, Largo 25 de Abril\, Évora
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.4593;-7.7517
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evora-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+RRULE:FREQ=MONTHLY;BYDAY=2TU;BYMONTH=1,2,3,4,5,8,9,10,11,12
+SUMMARY:Mercado mensal de Évora (2.ª terça-feira)
+LOCATION:Évora\, Rossio de São Brás\, Évora
+DESCRIPTION:Feira ou mercado. 6h30–18h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:38.5663;-7.9077
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

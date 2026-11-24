@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Bombarral (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:bombarral-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Festas de São Mamede (Bombarral)
+LOCATION:Bombarral\, Bombarral
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.322;-9.1794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bombarral-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festas de São Mamede (Bombarral)
+LOCATION:Bombarral\, Bombarral
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.322;-9.1794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bombarral-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Festas do Senhor Jesus (Carvalhal)
+LOCATION:Carvalhal\, Bombarral
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.2896;-9.1303
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bombarral-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festas do Senhor Jesus (Carvalhal)
+LOCATION:Carvalhal\, Bombarral
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.2896;-9.1303
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bombarral-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Luminárias de São José (Carvalhal)
+LOCATION:Carvalhal\, Bombarral
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.2896;-9.1303
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bombarral-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Tasquinhas do Sobral do Parelhão
+LOCATION:Sobral do Parelhão\, Bombarral
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.283;-9.1471
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

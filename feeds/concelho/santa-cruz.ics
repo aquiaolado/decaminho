@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Santa Cruz (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:santa-cruz-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR,SA,SU
+SUMMARY:Mercadinho da Camacha
+LOCATION:Camacha\, Largo Conselheiro Aires de Ornelas\, Santa Cruz
+DESCRIPTION:Feira ou mercado. 9h–19h (maio a outubro) e 9h–18h (no
+ vembro a abril). Data por confirmar: confirma antes de ir. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:32.679;-16.8445
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

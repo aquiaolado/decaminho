@@ -1,0 +1,263 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Lagos (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:lagos-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Coleccionáveis de Lagos
+LOCATION:Lagos\, Biblioteca Municipal\, Lagos
+DESCRIPTION:Feira ou mercado. 10h–13h e 14h–18h. Data por confirma
+ r: confirma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.0992;-8.6701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU
+SUMMARY:Feira de Velharias de Barão de São João
+LOCATION:Barão de São João\, junto ao campo de futebol\, Lagos
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1388;-8.7779
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Velharias de Lagos
+LOCATION:Lagos\, junto ao Complexo Desportivo\, Lagos
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1028;-8.6729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Velharias do Chinicato
+LOCATION:Chinicato (Lagos)\, Lagos
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1314;-8.67
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa do Banho 29 (Lagos)
+LOCATION:Lagos\, Cais da Solaria e Praia da Luz\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.0989;-8.6686
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado de Levante de Lagos
+LOCATION:Lagos\, recinto do Mercado de Levante\, Lagos
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1028;-8.6729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Mercado Mensal de Lagos
+LOCATION:Lagos\, junto ao Estádio Municipal\, Lagos
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1028;-8.6729
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+RRULE:FREQ=MONTHLY;BYDAY=4MO
+SUMMARY:Mercado Mensal de Odiáxere
+LOCATION:Odiáxere\, Largo da Alegria (junto ao Moinho de Vento)\, Lag
+ os
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1493;-8.6558
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Lagos
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1071;-8.6748
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Natal em Lagos
+LOCATION:Lagos\, Praça do Infante e todo o concelho\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1009;-8.6699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Natal em Lagos
+LOCATION:Lagos\, Praça do Infante e todo o concelho\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1009;-8.6699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-9@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Natal em Lagos
+LOCATION:Lagos\, Praça do Infante e todo o concelho\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1009;-8.6699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-9@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Natal em Lagos
+LOCATION:Lagos\, Praça do Infante e todo o concelho\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1009;-8.6699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-9@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Natal em Lagos
+LOCATION:Lagos\, Praça do Infante e todo o concelho\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1009;-8.6699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-9@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Natal em Lagos
+LOCATION:Lagos\, Praça do Infante e todo o concelho\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1009;-8.6699
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Semana da Castanha e Magusto de São Martinho (São Gonçalo d
+ e Lagos)
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1153;-8.6807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Semana da Castanha e Magusto de São Martinho (São Gonçalo d
+ e Lagos)
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1153;-8.6807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-10@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Semana da Castanha e Magusto de São Martinho (São Gonçalo d
+ e Lagos)
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1153;-8.6807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-10@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Semana da Castanha e Magusto de São Martinho (São Gonçalo d
+ e Lagos)
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1153;-8.6807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-10@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Semana da Castanha e Magusto de São Martinho (São Gonçalo d
+ e Lagos)
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1153;-8.6807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagos-10@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Semana da Castanha e Magusto de São Martinho (São Gonçalo d
+ e Lagos)
+LOCATION:Lagos\, Lagos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1153;-8.6807
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

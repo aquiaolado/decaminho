@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Santana (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:santana-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA,SU
+SUMMARY:FAS – Feira Agrícola de Santana
+LOCATION:Santana\, Santana
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:32.8;-16.88
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santana-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR,SA,SU
+SUMMARY:Feira de Artesanato de Santana
+LOCATION:Santana\, junto aos Paços do Concelho (ao ar livre)\, Santan
+ a
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:32.8049;-16.8813
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santana-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festa de Nossa Senhora da Natividade (Faial)
+LOCATION:Faial\, Santana
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:32.7908;-16.8516
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santana-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Festa de Santa Ana e São Joaquim (Santana)
+LOCATION:Santana\, sede do concelho\, Santana
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:32.8049;-16.8813
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
