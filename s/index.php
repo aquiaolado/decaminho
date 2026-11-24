@@ -48,7 +48,7 @@ foreach ($pecas as $p) if ($peca !== '' && ($p['id'] ?? '') === $peca) {
 <p class="note">Cuida deste sítio (paróquia, câmara, junta, museu, associação)? Pode acrescentar aqui a sua história, com o seu nome. <a href="<?= $pre ?>kit/entidades.html">Saiba como</a>.</p>
 <?php endif; ?>
 <h3>Daqui segue</h3>
-<p><a class="btn" href="<?= dc_e($pre . '#ver=' . $x['lat'] . ',' . $x['lon']) ?>" data-seg><b>O que há perto, a pé</b></a> <a class="btn" href="<?= dc_e($pre . 'terras/' . dc_slug($x['conc']) . '/') ?>">Tudo o que ver em <?= dc_e($x['conc']) ?></a></p>
+<p><a class="btn" href="<?= dc_e($pre . '#ver=' . $x['lat'] . ',' . $x['lon']) ?>" data-seg><b>O que há perto, a pé</b></a> <a class="btn" href="<?= $pre ?>#passear"><b>🎧 Passear e ouvir</b></a> <a class="btn" href="<?= dc_e($pre . 'terras/' . dc_slug($x['conc']) . '/') ?>">Tudo o que ver em <?= dc_e($x['conc']) ?></a></p>
 <p class="note">Este autocolante foi posto por quem cuida do sítio. O De Caminho é o intérprete do património português, cá fora, à porta de cada sítio. Sem contas e sem publicidade. · <a href="autocolante.php?c=<?= dc_e($c) ?>">Imprimir este autocolante</a></p>
 <script>
 (function(){
