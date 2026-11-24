@@ -47,12 +47,12 @@
 })();
 
 // Chegadas por partilha (24 nov 2026, estratégia de crescimento): as ligações partilhadas levam ?p= (f: «Fui ali», r: roteiro,
-// s: selo, c: postal, q: autocolante QR). Soma 1 a «chega-<p>» no contar.php (só totais, sem cookies nem identificadores)
+// s: selo, c: postal, q: autocolante QR, k: cartaz e «Prove aqui» do kit). Soma 1 a «chega-<p>» no contar.php (só totais, sem cookies nem identificadores)
 // e tira o ?p= do endereço, para não contar outra vez nem passar adiante se a pessoa partilhar de novo.
 (function () {
   try {
     var m = location.search.match(/[?&]p=([a-z])(?:&|$)/);
-    if (!m || 'frscq'.indexOf(m[1]) < 0) return;
+    if (!m || 'frscqk'.indexOf(m[1]) < 0) return;
     var me = document.currentScript && document.currentScript.src;
     if (me && location.protocol === 'https:' && localStorage.getItem('dc_nao_contar') !== '1') {
       var u = me.replace(/marca\/lema\.js(\?.*)?$/, 'contar.php?e=chega-' + m[1]);

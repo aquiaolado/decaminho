@@ -7,6 +7,7 @@ partida em 100 pedaços pelo fim do código (r/d/NN.json), para cada pedido ler 
 
 Código de cada sítio: o QID da Wikidata, ou S + número do SIPA (o mesmo do contar.php?l=).
 Cada linha: [nome, concelho, lat, lon, foto (Commons), página própria (locais/…/ ou ''), porquê parar (até 220 car.), classificação]
+Também copia as camadas publicadas de comum/interpretacoes.json (asfeiras, ao lado) para r/d/interp.json.
 Correr depois do paginas_site.py (lê os endereços das páginas dos locais):  python3 ferramentas/roteiros_site.py
 """
 import json, pathlib, re
@@ -56,6 +57,16 @@ def main():
     d.mkdir(parents=True, exist_ok=True)
     for k, v in partes.items():
         (d / f'{k}.json').write_text(json.dumps(v, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # camada 2 e peças (comum/interpretacoes.json do asfeiras): só o que está publicado chega ao site
+    fi = raiz.parent / 'asfeiras' / 'comum' / 'interpretacoes.json'
+    I = json.loads(fi.read_text(encoding='utf-8')) if fi.exists() else {'sitios': {}}
+    pub = {}
+    for c, v in I.get('sitios', {}).items():
+        cam = [k for k in v.get('camadas', []) if k.get('estado') == 'publicado']
+        pe = [k for k in v.get('pecas', []) if k.get('estado', 'publicado') == 'publicado']
+        if cam or pe: pub[c] = {'camadas': cam, 'pecas': pe}
+    (d / 'interp.json').write_text(json.dumps({'sitios': pub}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    print(f'{len(pub)} sítios com camada de quem cuida ou legendas de peças (r/d/interp.json)')
     print(f'{n} sítios com código ({com_pag} com página própria) em r/d/00..99.json')
 
 

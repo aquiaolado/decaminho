@@ -11,7 +11,7 @@
 // Os totais ficam em contagem/AAAA-MM-DD.json (pasta fechada ao público pelo .htaccess dela).
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
-$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos', 'percurso', 'conto', 'vidafe', 'seg-perto', 'seg-combina', 'seg-continua', 'seg-falta', 'chega-f', 'chega-r', 'chega-s', 'chega-c', 'chega-q', 'fuiali', 'instalar'];  // percurso: «Fazer este percurso» (18 nov 2026)
+$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos', 'percurso', 'conto', 'vidafe', 'seg-perto', 'seg-combina', 'seg-continua', 'seg-falta', 'chega-f', 'chega-r', 'chega-s', 'chega-c', 'chega-q', 'chega-k', 'fuiali', 'instalar'];  // percurso: «Fazer este percurso» (18 nov 2026)
 $PASTA = __DIR__ . '/contagem';
 
 // passeios e percursos feitos (18 nov 2026, pedido do Paulo: «sedimentar» os passeios pelo uso). Só totais, nunca a pessoa:
@@ -43,7 +43,7 @@ if ($pid !== '') {
     http_response_code(204); exit;
 }
 
-if (isset($_GET['ver']) && $_GET['ver'] !== 'lugares') {
+if (isset($_GET['ver']) && !in_array($_GET['ver'], ['lugares', 'qr'], true)) {
     header('Content-Type: application/json; charset=utf-8');
     $dias = [];
     for ($i = 89; $i >= 0; $i--) {
@@ -63,6 +63,37 @@ if (($_GET['ver'] ?? '') === 'lugares') {
     $f = "$PASTA/lugares-$mes.json"; $j = is_file($f) ? json_decode((string)file_get_contents($f), true) : [];
     $out = []; foreach ((array)$j as $k => $v) $out[$k] = $v < 10 ? '<10' : (int)$v;
     arsort($out); echo json_encode(['mes' => $mes, 'visitas' => $out], JSON_UNESCAPED_UNICODE); exit;
+}
+
+// leituras do autocolante QR (24 nov 2026, «o contador do património sem bilheteira»): s/<código>?p=q chama contar.php?qr=<código>&lg=pt
+// Por sítio e por mês: total, por hora do dia (hora de Lisboa), por dia da semana e pela língua do telemóvel. Nada da pessoa.
+//   GET contar.php?ver=qr&mes=AAAA-MM -> leituras por sítio; totais abaixo de 10 aparecem como "<10" (e sem o detalhe)
+if (($_GET['ver'] ?? '') === 'qr') {
+    header('Content-Type: application/json; charset=utf-8');
+    $mes = preg_match('/^\d{4}-\d{2}$/', $_GET['mes'] ?? '') ? $_GET['mes'] : gmdate('Y-m');
+    $f = "$PASTA/qr-$mes.json"; $j = is_file($f) ? json_decode((string)file_get_contents($f), true) : [];
+    $out = []; foreach ((array)$j as $k => $v) $out[$k] = ($v['n'] ?? 0) < 10 ? '<10' : $v;
+    echo json_encode(['mes' => $mes, 'leituras' => $out], JSON_UNESCAPED_UNICODE); exit;
+}
+$qr = $_GET['qr'] ?? '';
+if ($qr !== '') {
+    if (!preg_match('/^(Q\d{1,12}|S\d{1,8})$/', $qr)) { http_response_code(400); exit; }
+    $lg = preg_match('/^[a-z]{2}$/', $_GET['lg'] ?? '') ? $_GET['lg'] : '--';
+    $agora = new DateTime('now', new DateTimeZone('Europe/Lisbon'));
+    if (!is_dir($PASTA)) @mkdir($PASTA, 0755, true);
+    $h = @fopen($PASTA . '/qr-' . $agora->format('Y-m') . '.json', 'c+');
+    if ($h && flock($h, LOCK_EX)) {
+        $j = json_decode((string)stream_get_contents($h), true); if (!is_array($j)) $j = [];
+        if (isset($j[$qr]) || count($j) < 30000) {
+            $r = $j[$qr] ?? ['n' => 0, 'h' => array_fill(0, 24, 0), 'w' => array_fill(0, 7, 0), 'lg' => []];
+            $r['n']++; $r['h'][(int)$agora->format('G')]++; $r['w'][(int)$agora->format('w')]++;
+            if (isset($r['lg'][$lg]) || count($r['lg']) < 30) $r['lg'][$lg] = ($r['lg'][$lg] ?? 0) + 1;
+            $j[$qr] = $r;
+        }
+        ftruncate($h, 0); rewind($h); fwrite($h, json_encode($j)); fflush($h); flock($h, LOCK_UN);
+    }
+    if ($h) fclose($h);
+    http_response_code(204); exit;
 }
 
 $l = $_GET['l'] ?? '';

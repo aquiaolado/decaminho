@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Para imprimir · De Caminho</title>
+<link href="../fontes/fontes.css" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+body{margin:0;background:#efe6d6;font-family:Inter,sans-serif;color:#23201b}
+.aj{max-width:720px;margin:16px auto;background:#fff8ea;border-radius:12px;padding:12px 16px}
+.a4{width:210mm;height:297mm;margin:0 auto;background:#fff8ea;box-sizing:border-box;padding:22mm 20mm;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.a4 .top{display:flex;gap:4mm;align-items:center;font:600 12mm Fraunces,serif;color:#7a2e1f}.a4 .top img{width:16mm;height:16mm}
+.a4 h1{font:600 17mm/1.05 Fraunces,serif;margin:0}.a4 h1 small{display:block;font:500 7mm Inter,sans-serif;color:#7a2e1f;margin-bottom:4mm;letter-spacing:.04em;text-transform:uppercase}
+.a4 .qr canvas,.a4 .qr img{width:90mm!important;height:90mm!important}
+.a4 p{font-size:6mm;line-height:1.35;margin:0}.a4 .u{font-size:5mm;opacity:.75}
+.pv{width:90mm;height:90mm;margin:10mm auto;background:#fff;border-radius:8mm;border:1px dashed #0003;box-sizing:border-box;padding:6mm;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.pv .top{font:600 6mm Fraunces,serif;color:#7a2e1f;display:flex;gap:2mm;align-items:center}.pv .top img{width:8mm}
+.pv b{font:600 6.5mm Fraunces,serif;color:#7a2e1f}.pv .qr canvas,.pv .qr img{width:38mm!important;height:38mm!important}.pv small{font-size:3.2mm}
+@media print{body{background:#fff}.aj{display:none}.pv{margin:10mm}}
+</style></head><body>
+<div class="aj">Imprima em A4, «tamanho real». <button onclick="print()">Imprimir</button> <a href="./">Voltar ao kit</a></div>
+<div id="f"></div>
+<script src="../lib/qrcode.min.js"></script>
+<script>
+(function(){
+  const q=new URLSearchParams(location.search), e=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const tipo=q.get('tipo'), t=q.get('t')||'', u=(q.get('u')||'').replace(/^\/+/,'').replace(/[^\w\-\/#.]/g,''), link='https://decaminho.pt/'+u+(u.includes('#')?'':'')+'', comP=link.replace(/(#.*)?$/,m=>'?p=k'+m);
+  const f=document.getElementById('f');
+  if(tipo==='cartaz') f.innerHTML=`<div class="a4"><div class="top"><img src="../marca/simbolo.svg" alt="">De Caminho</div>
+    <h1><small>O que ver em</small>${e(t)}</h1><div class="qr" id="qr"></div>
+    <div><p>Aponte a câmara do telemóvel: os sítios que vale a pena ver, a história de cada um em voz alta, passeios a pé e o que há esta semana.</p><p class="u" style="margin-top:4mm">${e(link.replace(/^https:\/\//,''))} · Gratuito, sem contas</p></div></div>`;
+  else if(tipo==='prove') f.innerHTML=`<div class="pv"><div class="top"><img src="../marca/simbolo.svg" alt="">De Caminho</div><b>Prove aqui</b><div class="qr" id="qr"></div>
+    <div><small>${e(t)} está no De Caminho<br>O que provar e comprar em ${e(q.get('c')||'')}</small></div></div>`;
+  else f.innerHTML='<p class="aj">Escolha o que imprimir no <a href="./">kit</a>.</p>';
+  const el=document.getElementById('qr'); if(el) new QRCode(el,{text:comP,width:400,height:400,colorDark:'#23201b',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M});
+})();
+</script>
+</body></html>

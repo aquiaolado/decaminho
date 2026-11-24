@@ -22,6 +22,12 @@ function dc_foto($img, $w) {
     return $img === '' ? '' : 'https://commons.wikimedia.org/wiki/Special:FilePath/' . rawurlencode(str_replace(' ', '_', $img)) . '?width=' . (int)$w;
 }
 
+function dc_slug($s) {
+    $s = mb_strtolower((string)$s, 'UTF-8');
+    $s = strtr($s, ['á'=>'a','à'=>'a','â'=>'a','ã'=>'a','ä'=>'a','é'=>'e','è'=>'e','ê'=>'e','ë'=>'e','í'=>'i','ì'=>'i','î'=>'i','ï'=>'i','ó'=>'o','ò'=>'o','ô'=>'o','õ'=>'o','ö'=>'o','ú'=>'u','ù'=>'u','û'=>'u','ü'=>'u','ç'=>'c','ñ'=>'n']);
+    return trim(preg_replace('/[^a-z0-9]+/', '-', $s), '-');
+}
+
 function dc_e($s) { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_HTML5, 'UTF-8'); }
 
 function dc_curto($s, $n) {

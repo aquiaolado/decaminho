@@ -32,6 +32,7 @@ if ($um) {
     $abrir = $x['url'] ? '../' . $x['url'] : '../#ver=' . $x['lat'] . ',' . $x['lon'];
     echo '<p><a class="btn rbig" href="' . dc_e($abrir) . '"><b>Ver a história, ouvir e o que há perto</b></a></p>';
     echo '<p class="note">Alguém que lá esteve mandou-te isto. O De Caminho diz-te o que vale a pena ver no caminho, e porquê.</p>';
+    echo '<p class="note">Cuidas deste sítio? <a href="../s/autocolante.php?c=' . dc_e($x['c']) . '">Autocolante QR para a porta</a> · <a href="../kit/">Kit para quem divulga</a></p>';
 } else {
     if ($d) echo '<p>' . dc_e($d) . '</p>';
     if (count($S) > 1) echo '<img class="rhero" src="img.php?' . dc_e(http_build_query(['s' => implode('.', $cods), 't' => $t])) . '" alt="O traçado do roteiro com as paragens numeradas" width="1200" height="630">';
