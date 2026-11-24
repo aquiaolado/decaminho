@@ -5,6 +5,8 @@
 // Revisão uma vez por semana: correcoes/ver.php?k=<chave> (ou python3 ferramentas/correcoes_rever.py, que faz uma folha CSV).
 //   correcoes/?c=Q123&n=<nome>        corrigir um sítio que já está no mapa
 //   correcoes/?falta=1&la=..&lo=..    falta aqui um sítio (o ponto vem do mapa, tocado pela pessoa)
+//   correcoes/?dica=1&c=Q123          dica para quem vem a seguir (Paulo, 24 nov 2026: «dicas» aprovadas). Só aparece no site depois
+//                                     de revista: as aprovadas vão para comum/interpretacoes.json (dicas[]) e daí para s/<código>.
 require __DIR__ . '/../r/comum.php';
 header('X-Robots-Tag: noindex');
 $pasta = __DIR__ . '/dados';
@@ -13,7 +15,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     $t = (string)($_POST['texto'] ?? '');
     $ok = false;
     if (($_POST['site'] ?? '') === '' && mb_strlen(trim($t)) >= 5) {       // «site» é um campo escondido: só os robôs o preenchem
-        $tipo = in_array($_POST['tipo'] ?? '', ['corrigir', 'falta', 'fechado', 'foto', 'outro'], true) ? $_POST['tipo'] : 'outro';
+        $tipo = in_array($_POST['tipo'] ?? '', ['corrigir', 'falta', 'fechado', 'foto', 'dica', 'outro'], true) ? $_POST['tipo'] : 'outro';
         $c = dc_codigo_ok($_POST['c'] ?? '') ? $_POST['c'] : '';
         $la = is_numeric($_POST['la'] ?? '') ? round((float)$_POST['la'], 5) : null;
         $lo = is_numeric($_POST['lo'] ?? '') ? round((float)$_POST['lo'], 5) : null;
@@ -30,24 +32,29 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
 $c = dc_codigo_ok($_GET['c'] ?? '') ? $_GET['c'] : '';
 $x = $c ? dc_sitio($c) : null;
 $falta = isset($_GET['falta']);
+$dica = isset($_GET['dica']) && $x;
 $nome = $x ? $x['nome'] : dc_curto($_GET['n'] ?? '', 120);
 $la = is_numeric($_GET['la'] ?? '') ? (float)$_GET['la'] : ($x['lat'] ?? '');
 $lo = is_numeric($_GET['lo'] ?? '') ? (float)$_GET['lo'] : ($x['lon'] ?? '');
-$tit = $falta ? 'Falta aqui um sítio' : 'Está mal? Diz-nos';
+$tit = $dica ? 'Dica para quem vem a seguir' : ($falta ? 'Falta aqui um sítio' : 'Está mal? Diz-nos');
 dc_cabeca('../', $tit, 'Correções e sítios em falta no De Caminho: sem conta, só o que escreves.', DC_SITE . 'correcoes/', '');
 echo '<h2>' . dc_e($tit) . '</h2>';
 if ($ok === true) {
-    echo '<div class="card"><p><b>Obrigado!</b> Recebemos. Vemos tudo uma vez por semana e corrigimos o mapa para toda a gente.</p></div><p><a class="btn" href="../">Voltar ao De Caminho</a></p>';
+    echo '<div class="card"><p><b>Obrigado!</b> Recebemos. Vemos tudo uma vez por semana: as correções entram no mapa e as dicas aparecem na página do sítio depois de lidas.</p></div><p><a class="btn" href="../">Voltar ao De Caminho</a></p>';
     dc_pe('../'); exit;
 }
 if ($ok === false) echo '<p class="card">Não conseguimos guardar. Escreve pelo menos uma frase, ou manda para <a href="mailto:estamos@decaminho.pt">estamos@decaminho.pt</a>.</p>';
 ?>
-<p class="lead"><?= $falta ? 'Conheces um sítio que vale a pena parar e não está no mapa? Diz-nos o nome e porquê.' : 'Nome, sítio no mapa, horário, fechado, em obras, fotografia errada: diz-nos o que viste.' ?></p>
+<p class="lead"><?= $dica ? 'Estiveste aqui? Deixa uma dica curta a quem vem a seguir: onde estacionar, a melhor hora, o que não perder, quem tem a chave (sem nomes nem telefones de outras pessoas).' : ($falta ? 'Conheces um sítio que vale a pena parar e não está no mapa? Diz-nos o nome e porquê.' : 'Nome, sítio no mapa, horário, fechado, em obras, fotografia errada: diz-nos o que viste.') ?></p>
 <?php if ($x): ?><p class="note"><b><?= dc_e($x['nome']) ?></b> · <?= dc_e($x['conc']) ?></p><?php endif; ?>
 <form method="post" class="cform">
   <input type="hidden" name="c" value="<?= dc_e($c) ?>"><input type="hidden" name="la" value="<?= dc_e($la) ?>"><input type="hidden" name="lo" value="<?= dc_e($lo) ?>">
   <div style="position:absolute;left:-5000px" aria-hidden="true"><input name="site" tabindex="-1" autocomplete="off"></div>
-  <?php if ($falta): ?>
+  <?php if ($dica): ?>
+    <input type="hidden" name="tipo" value="dica"><input type="hidden" name="nome" value="<?= dc_e($nome) ?>">
+    <label>A tua dica (até 280 caracteres)<textarea name="texto" required maxlength="280" rows="4" placeholder="Ex.: Estaciona atrás da igreja; ao fim da tarde o sol bate em cheio no portal."></textarea></label>
+    <p class="note">Aparece na página do sítio com a data e a tua assinatura (se a escreveres), depois de a lermos. Nada comercial, por favor.</p>
+  <?php elseif ($falta): ?>
     <input type="hidden" name="tipo" value="falta">
     <label>Nome do sítio<input name="nome" required maxlength="120" value="<?= dc_e($nome) ?>"></label>
     <label>Porque vale a pena parar (até 300 caracteres)<textarea name="texto" required maxlength="300" rows="4"></textarea></label>
