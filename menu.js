@@ -35,6 +35,7 @@
       ['Passeios a pé', '#ir=pe', '1 a 3 horas, em círculo, pelo centro histórico.', 1],
       ['O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'],
       ['Temas por zona', 'zonas/', 'Castelos perto de Lisboa, antas perto de Évora, mosteiros perto do Porto…'],
+      ['De comboio', 'estacoes/', 'O que ver a pé desde cada estação, a menos de 20 minutos.'],
       ['Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída da A1, A2, A25…'],
       ['Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos laicos com passaporte: Liberdade, Geira, Linhas de Torres, Raia, Resistência…'],
       ['Surpreende-me', '#ir=surp', 'Castelos, igrejas, antas, ou ao acaso.', 1] ] },
