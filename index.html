@@ -944,7 +944,8 @@ const minTxt=n=>n<60?n+' min':Math.floor(n/60)+'h'+(n%60?String(n%60).padStart(2
 const mailHor=(m,ab)=>{ const d=new Date(), dia=['domingo','segunda','terça','quarta','quinta','sexta','sábado'][d.getDay()], hh=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
   return 'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Horário: '+(ab?'aberto':'fechado')+' — '+short(m.nome))+'&body='+encodeURIComponent('Estive lá '+(ab?'e estava ABERTO':'e estava FECHADO')+'.\nDia e hora: '+dia+', '+d.toLocaleDateString('pt-PT')+', '+hh+'\nHorário que sabes (se viste afixado):\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+'\nHorário no site: '+(m.hor||'—')); };
 // correções pelo formulário correcoes/ (bloco 10, 24 nov 2026); o email fica para quem prefere
-const fixUrl=m=>{ const c=m.qid&&/^Q\d+$/.test(m.qid)?m.qid:(m.sipa&&/^\d+$/.test(m.sipa)?'S'+m.sipa:''); return 'correcoes/?'+(c?'c='+c+'&':'')+'n='+encodeURIComponent(m.nome)+'&la='+m.lat+'&lo='+m.lon; };
+const fixCod=m=>m.qid&&/^Q\d+$/.test(m.qid)?m.qid:(m.sipa&&/^\d+$/.test(m.sipa)?'S'+m.sipa:'');
+const fixUrl=m=>{ const c=fixCod(m); return 'correcoes/?'+(c?'c='+c+'&':'')+'n='+encodeURIComponent(m.nome)+'&la='+m.lat+'&lo='+m.lon; };
 const mailFix=m=>'mailto:estamos@decaminho.pt?subject='+encodeURIComponent('Sugestão de correção: '+short(m.nome))+'&body='+encodeURIComponent('O que está mal (nome, sítio no mapa, horário, fechado ou em obras, fotografia, outra coisa):\n\n\nComo sabes (estiveste lá, site oficial, placa no local…):\n\n\n---\n'+m.nome+(m.local?' ('+m.local+')':'')+'\nWikidata: '+(m.qid||'—')+(m.code?' · Património Cultural: '+m.code:'')+(m.sipa?' · SIPA: '+m.sipa:'')+'\nCoordenadas: '+m.lat+', '+m.lon);
 const aqui=d=>d<0.05;
 const DIRS=['norte','nordeste','este','sudeste','sul','sudoeste','oeste','noroeste'];
@@ -1282,6 +1283,7 @@ function card(x){
       ${typeof POSTAL!=='undefined'?POSTAL.ficha(m):''}
       <a class="fix" href="${fixUrl(m)}">Sugerir correção</a>
       <a class="fix" href="correcoes/?falta=1&amp;la=${m.lat}&amp;lo=${m.lon}">Falta um sítio aqui perto?</a>
+      ${fixCod(m)?`<a class="fix" href="s/${fixCod(m)}#dicas">Dicas de quem lá foi</a>`:''}
     </div></div></div>`;
 }
 // «Portugal em N paragens» (17 nov 2026, paragens.js gerado por ferramentas/paginas_site.py): diz se o sítio é uma paragem

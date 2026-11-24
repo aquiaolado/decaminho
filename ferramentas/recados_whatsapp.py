@@ -123,7 +123,7 @@ def main():
             s['camadas'].append({'entidade': r.get('entidade') or r['quem'], 'tipo': r.get('tipo_entidade', 'outro'), 'texto': r['texto'], 'audio': None if r.get('so_texto') else r['audio_site'],
                                  'licenca': 'CC BY 4.0', 'estado': 'publicado', 'recebido': r['data'][:10], 'revisto': datetime.date.today().isoformat(), 'contacto_confirmado': 'whatsapp', 'fonte': 'recado de voz'})
             r['publicado'] = datetime.date.today().isoformat(); n += 1
-        fi.write_text(json.dumps(I, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); fila_f.write_text(json.dumps(fila, ensure_ascii=False, indent=1), encoding='utf-8')
+        fi.write_text(json.dumps(I, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'); fila_f.write_text(json.dumps(fila, ensure_ascii=False, indent=1), encoding='utf-8')
         print(f'{n} recados publicados em {fi}. Depois: ferramentas/roteiros_site.py no site (copia para r/d/interp.json).'); return
     L = locais(); ja = {r['id'] for r in fila['recados']}
     (REC / 'audio').mkdir(parents=True, exist_ok=True); (raiz / 'audio' / 'entidades').mkdir(parents=True, exist_ok=True)

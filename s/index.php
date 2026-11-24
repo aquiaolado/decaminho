@@ -1,7 +1,7 @@
 <?php
 // O intérprete do património (24 nov 2026, estratégia de crescimento, bloco 6; ideia do Paulo).
 // decaminho.pt/s/<código> é o endereço do autocolante QR de cada sítio: página leve (sem locais.js), «Ouvir» logo no topo,
-// e as camadas sempre pela mesma ordem: 1. O De Caminho conta · 2. Quem cuida deste sítio conta · 3. Quem cá vive conta (mais tarde).
+// e as camadas sempre pela mesma ordem: 1. O De Caminho conta · 2. Quem cuida deste sítio conta · 3. Quem lá foi conta (dicas revistas, 24 nov 2026).
 // O QR leva ?p=q: a página soma 1 às leituras deste sítio no contar.php (só totais por mês, sem IP nem identificadores).
 // A camada 2 e as legendas das peças vistas de fora vêm de comum/interpretacoes.json (asfeiras), copiado para r/d/interp.json.
 require __DIR__ . '/../r/comum.php';
@@ -48,6 +48,12 @@ foreach ($pecas as $p) if ($peca !== '' && ($p['id'] ?? '') === $peca) {
 <?php if (!$camadas): ?>
 <p class="note">Cuida deste sítio (paróquia, câmara, junta, museu, associação)? Pode acrescentar aqui a sua história, com o seu nome. <a href="<?= $pre ?>kit/entidades.html">Saiba como</a>.</p>
 <?php endif; ?>
+<div class="camada" id="dicas" style="border-color:#b4532a"><h3>Quem lá foi conta</h3>
+<?php $dicas = $I['dicas'] ?? []; if ($dicas): foreach (array_reverse($dicas) as $k): ?>
+<p>«<?= dc_e($k['texto'] ?? '') ?>»<br><span class="assina"><?= !empty($k['assina']) ? dc_e($k['assina']) . ', ' : '' ?><?= !empty($k['data']) ? dc_e(date('d/m/Y', strtotime($k['data']))) : '' ?></span></p>
+<?php endforeach; else: ?><p class="note">Ainda ninguém deixou uma dica para quem vem a seguir.</p><?php endif; ?>
+<p><a class="btn" href="<?= $pre ?>correcoes/?dica=1&amp;c=<?= dc_e($c) ?>">✍️ Deixar uma dica</a></p>
+</div>
 <h3>Daqui segue</h3>
 <p><a class="btn" href="<?= dc_e($pre . '#ver=' . $x['lat'] . ',' . $x['lon']) ?>" data-seg><b>O que há perto, a pé</b></a> <a class="btn" href="<?= $pre ?>#passear"><b>🎧 Passear e ouvir</b></a> <a class="btn" href="<?= dc_e($pre . 'terras/' . dc_slug($x['conc']) . '/') ?>">Tudo o que ver em <?= dc_e($x['conc']) ?></a></p>
 <p class="note">Este autocolante foi posto por quem cuida do sítio. O De Caminho é o intérprete do património português, cá fora, à porta de cada sítio. Sem contas e sem publicidade. · <a href="autocolante.php?c=<?= dc_e($c) ?>">Imprimir este autocolante</a></p>
