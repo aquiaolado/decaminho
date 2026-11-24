@@ -732,6 +732,7 @@ def main():
                  f'<p class="lead">{len(cls)} sítios de património classificado ou em vias de classificação, por ordem de importância, e a montra de cada freguesia.</p>' if cls else
                  f'<p class="lead">O que ver em {e(conc)}, freguesia a freguesia.</p>',
                  f'<p><a class="btn" href="../../#pe={e(conc)};120"><b>Passear a pé em {e(conc)}</b></a> · <a href="../../#mapa">Abrir o mapa</a></p>']
+        corpo.append(f'<p>📅 <a href="../../fim-de-semana/#{quote(conc)}">Este fim de semana em {e(conc)} e à volta</a>: feiras, mercados e festas.</p>')
         if slug(conc) in com_paragens:
             corpo.append(f'<p>📜 <a href="../../paragens/{slug(conc)}/">A história de {e(conc)} em poucas paragens</a>, do mais antigo ao mais recente.</p>')
         corpo.append(MONT.bloco_concelho(conc, parte='topo'))
@@ -788,7 +789,7 @@ def main():
     urls += u_par
     import paginas_seo  # passeios «X em 2 horas», «O que é um…» e santos (24 nov 2026)
     urls += paginas_seo.gerar(raiz, M, pagina, e, slug, norm, curto, SITE)
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/'] + (['estradas/'] if 'estradas/' in urls else []) + (['paragens/'] if 'paragens/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/'})
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/'] + (['estradas/'] if 'estradas/' in urls else []) + (['paragens/'] if 'paragens/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(len(v) for v in MONT.por_conc.values()) if MONT.ok else 0} freguesias, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))
