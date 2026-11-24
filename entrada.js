@@ -62,7 +62,7 @@
   (function () {
     var el = $('econt'); if (!el) return;
     var ler = function (k, v) { try { return JSON.parse(localStorage.getItem(k)) || v; } catch (e) { return v; } };
-    var vis = ler('dc_known', []).length, sel = Object.keys(ler('dc_selos', {})).length, fav = (ler('dc_favoritos', []) || []).length;
+    var vis = ler('dc_known', []).length, sel = Object.keys(ler('dc_selos', {})).length, fav = Object.keys(ler('dc_favoritos', {}) || {}).length;
     if (!vis && !sel && !fav) return;
     var bits = [];
     if (vis) bits.push(n(vis) + (vis === 1 ? ' sítio visto' : ' sítios vistos'));

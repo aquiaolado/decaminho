@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>O teu caderno · De Caminho</title>
+<link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../marca/icone-180.png">
+<meta name="description" content="O teu caderno de viagens: o diário do que viste, o mapa das terras onde paraste, os selos e o que guardaste para levar. Fica só neste aparelho.">
+<link rel="canonical" href="https://decaminho.pt/caderno/">
+<meta property="og:title" content="O teu caderno · De Caminho"><meta property="og:description" content="O teu caderno de viagens: o diário do que viste, o mapa das terras onde paraste, os selos e o que guardaste para levar. Fica só neste aparelho."><meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/caderno/"><meta property="og:image" content="https://decaminho.pt/marca/partilha.png"><meta name="twitter:card" content="summary">
+<link href="../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../paginas.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+  <nav><a class="casa" href="../">Início</a><a href="../biblioteca/">Biblioteca</a></nav>
+</header>
+<main class="cad">
+  <p class="cad-top"><a href="../">← Início</a><span>Fica só neste aparelho</span></p>
+  <h2>O teu caderno</h2>
+  <div class="cad-num" id="cnum" aria-live="polite"></div>
+  <p class="cad-ult" id="cult" hidden></p>
+  <div class="cad-tabs" role="tablist" aria-label="Partes do caderno">
+    <button type="button" role="tab" id="t-diario" aria-controls="p-diario" data-t="diario">Diário</button>
+    <button type="button" role="tab" id="t-mapa" aria-controls="p-mapa" data-t="mapa">Mapa</button>
+    <button type="button" role="tab" id="t-selos" aria-controls="p-selos" data-t="selos">Selos</button>
+    <button type="button" role="tab" id="t-guardados" aria-controls="p-guardados" data-t="guardados">Guardados</button>
+  </div>
+  <section class="cad-p" role="tabpanel" id="p-diario" aria-labelledby="t-diario"></section>
+  <section class="cad-p" role="tabpanel" id="p-mapa" aria-labelledby="t-mapa" hidden></section>
+  <section class="cad-p" role="tabpanel" id="p-selos" aria-labelledby="t-selos" hidden></section>
+  <section class="cad-p" role="tabpanel" id="p-guardados" aria-labelledby="t-guardados" hidden></section>
+  <div class="cad-acoes"><a class="cad-b1" href="../ano/">O teu ano</a><button type="button" class="cad-b2" id="cpart">Partilhar</button></div>
+  <p class="cad-msg note" id="cmsg" aria-live="polite"></p>
+</main>
+<style>
+.cad h2{margin-bottom:14px}
+.cad-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 6px;min-height:44px}
+.cad-top a{font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}.cad-top span{font-size:13px;color:var(--mut)}
+.cad-num{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cad-num div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.cad-num b{display:block;font:700 24px/1.1 Fraunces,serif}.cad-num span{font-size:13px;color:var(--mut)}
+.cad-ult{margin:12px 0 0;font-size:15px;color:var(--mut)}
+.cad-tabs{display:flex;gap:8px;margin:16px 0 12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.cad-tabs button{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.cad-tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cad-p{min-height:200px}
+.cad-c{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px;color:var(--ink);text-decoration:none}
+a.cad-c:hover{border-color:var(--acc)}
+.cad-c small{display:block;font-size:13px;color:var(--mut)}.cad-c b{display:block;font-size:16px;font-weight:600;margin-top:2px}.cad-c span{display:block;font-size:14px;color:var(--mut);margin-top:2px}
+.cad-h{font:600 19px Fraunces,serif;margin:18px 0 8px}
+.cad-mais{margin:6px 0 0;font-weight:600}
+.cad-mapa{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px}
+.cad-mapa svg{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
+.cad-mapa .co{fill:var(--soft);stroke:var(--line);stroke-width:.6}.cad-mapa .co.v{fill:var(--acc);stroke:var(--card)}
+.cad-mapa .pt{fill:var(--acc2)}
+.cad-leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:8px 4px 0}.cad-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.cad-sel{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.cad-sel .cad-c{margin:0}
+.cad-acoes{display:flex;gap:8px;margin:22px 0 0}
+.cad-acoes>*{flex:1;min-height:50px;border-radius:14px;font:600 15px Inter,sans-serif;display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.cad-b1{background:var(--acc2);color:var(--on)}.cad-b2{border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.cad-msg{min-height:1.2em;margin-top:8px}
+@media (min-width:900px){.cad-acoes{max-width:420px}}
+</style>
+<script src="../locais.js?v=5b9e84623b"></script>
+<script src="../porque.js?v=209d2a2ca4"></script>
+<script src="../concelhos.js?v=f82297e1a7"></script>
+<script src="../meu.js?v=56e844b7b1"></script>
+<script src="caderno.js?v=1"></script>
+
+<footer><a href="../sobre/">Sobre</a> · <a href="../contacto/">Contacto</a> · <a href="../privacidade/">Privacidade</a><br>O caderno faz-se neste aparelho a partir do que marcaste, guardaste e ganhaste. Nada vai para nenhum servidor.</footer>
+<script src="../marca/lema.js"></script>
+</body>
+</html>

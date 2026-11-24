@@ -601,7 +601,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
         <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
         <div><b class="bnm">De Caminho</b><small>Aproveita cada ida.</small></div>
       </a>
-      <nav aria-label="Páginas"><a href="biblioteca/">Biblioteca</a> <a href="meu/">O meu caminho</a> <a class="dmap" href="#mapa">Mapa</a></nav>
+      <nav aria-label="Páginas"><a href="biblioteca/">Biblioteca</a> <a href="caderno/">O teu caderno</a> <a class="dmap" href="#mapa">Mapa</a></nav>
     </div>
 
     <div class="ehero">
@@ -648,7 +648,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <a class="ehoje" id="ehoje" href="#mapa"><div class="t"><div class="k">A paragem de hoje</div><h2>…</h2></div></a>
     </div>
 
-    <a class="econt" id="econt" href="meu/" hidden></a>
+    <a class="econt" id="econt" href="caderno/" hidden></a>
 
     <section class="es egr" data-portas="ir" aria-label="Para quem vai a caminho">
       <h2 class="egt">Idas prontas <a href="caminhos/">Todas →</a></h2>
@@ -702,7 +702,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <button type="button" data-porta="ir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 L12 4 L20 20 L12 15 Z" fill="currentColor"/></svg>A caminho</button>
       <button type="button" data-porta="aqui"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>Aqui</button>
       <button type="button" data-porta="casa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 L12 3 L21 11 V21 H14 V15 H10 V21 H3 Z" fill="currentColor"/></svg>Em casa</button>
-      <a href="meu/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12v20l-6-4-6 4z" fill="currentColor"/></svg>O meu caminho</a>
+      <a href="caderno/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12v20l-6-4-6 4z" fill="currentColor"/></svg>Caderno</a>
     </nav>
 
     <p class="etudo2"><a href="biblioteca/" id="etudo2">Ver tudo o que há no De Caminho</a></p>
@@ -716,7 +716,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=6"></script>
+<script src="entrada.js?v=7"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>

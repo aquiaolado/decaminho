@@ -72,6 +72,7 @@ ESTANTES = [
         ('Viagem de ensaio', '#jogar=ensaio', 'Percorrer a ida na aula ou com a família.'),
     ]),
     ('caderno', 'O teu caderno', 'O que já fiz. Fica só neste aparelho.', [
+        ('O teu caderno', 'caderno/', 'Diário, mapa das tuas terras, selos e guardados, num só ecrã.'),
         ('O meu caminho', 'meu/', 'O teu diário, as tuas terras, favoritos, raros e selos escondidos.'),
         ('Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'),
         ('Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina.'),
