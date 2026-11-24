@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Barrancos (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:barrancos-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Magusto de São Martinho (Barrancos)
+LOCATION:Barrancos\, Praça da Liberdade\, Barrancos
+DESCRIPTION:Festa. 15h00. Data por confirmar: confirma antes de ir. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:38.1296;-6.976
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

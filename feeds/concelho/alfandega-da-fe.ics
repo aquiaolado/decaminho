@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Alfândega da Fé (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:alfandega-da-fe-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira mensal de Sambade
+LOCATION:Sambade\, Alfândega da Fé
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4131;-6.9748
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alfandega-da-fe-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Festival Micológico de Ferradosa e Sendim da Serra
+LOCATION:Ferradosa e Sendim da Serra\, Alfândega da Fé
+DESCRIPTION:Festa. 14h–23h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2747;-6.9546
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alfandega-da-fe-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Festival Micológico de Ferradosa e Sendim da Serra
+LOCATION:Ferradosa e Sendim da Serra\, Alfândega da Fé
+DESCRIPTION:Festa. 14h–23h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2747;-6.9546
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alfandega-da-fe-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Festival Micológico de Ferradosa e Sendim da Serra
+LOCATION:Ferradosa e Sendim da Serra\, Alfândega da Fé
+DESCRIPTION:Festa. 14h–23h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2747;-6.9546
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alfandega-da-fe-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:II Festival Micológico Sendim da Serra (Alfândega da Fé)
+LOCATION:Alfândega da Fé\, Sendim da Serra\, Alfândega da Fé
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2942;-6.9782
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alfandega-da-fe-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:II Festival Micológico Sendim da Serra (Alfândega da Fé)
+LOCATION:Alfândega da Fé\, Sendim da Serra\, Alfândega da Fé
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2942;-6.9782
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alfandega-da-fe-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:II Festival Micológico Sendim da Serra (Alfândega da Fé)
+LOCATION:Alfândega da Fé\, Sendim da Serra\, Alfândega da Fé
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2942;-6.9782
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

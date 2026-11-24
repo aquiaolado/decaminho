@@ -1,0 +1,881 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Carrazeda de Ansiães (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnaval de Carrazeda de Ansiães (Cortejo e Enterro do Pai da
+  Fartura)
+LOCATION:Carrazeda de Ansiães\, recinto da feira e Praça 6 de Abril\
+ , Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Feira da Maçã\, do Vinho e do Azeite de Carrazeda de Ansiãe
+ s
+LOCATION:Carrazeda de Ansiães\, Recinto da Feira\, Carrazeda de Ansi
+ ães
+DESCRIPTION:Feira ou mercado. sex 17h–24h\, sáb e dom 14h–24h. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Feira da Maçã\, do Vinho e do Azeite de Carrazeda de Ansiãe
+ s
+LOCATION:Carrazeda de Ansiães\, Recinto da Feira\, Carrazeda de Ansi
+ ães
+DESCRIPTION:Feira ou mercado. sex 17h–24h\, sáb e dom 14h–24h. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Feira da Maçã\, do Vinho e do Azeite de Carrazeda de Ansiãe
+ s
+LOCATION:Carrazeda de Ansiães\, Recinto da Feira\, Carrazeda de Ansi
+ ães
+DESCRIPTION:Feira ou mercado. sex 17h–24h\, sáb e dom 14h–24h. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Feira do Folar e Produtos da Terra de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Centro de Apoio Empresarial (CAECA)\,
+  R\, Carrazeda de Ansiães
+DESCRIPTION:Feira ou mercado. 10h–23h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Feira do Folar e Produtos da Terra de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Centro de Apoio Empresarial (CAECA)\,
+  R\, Carrazeda de Ansiães
+DESCRIPTION:Feira ou mercado. 10h–23h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Feira do Folar e Produtos da Terra de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Centro de Apoio Empresarial (CAECA)\,
+  R\, Carrazeda de Ansiães
+DESCRIPTION:Feira ou mercado. 10h–23h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Nossa Senhora da Assunção (Vilarinho da Castanheira
+ )
+LOCATION:Vilarinho da Castanheira\, Santuário de Nossa Senhora da Ass
+ u\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2043;-7.2139
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Festa de Nossa Senhora da Conceição (Codeçais)
+LOCATION:Codeçais\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3295;-7.3119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa de Nossa Senhora da Conceição (Codeçais)
+LOCATION:Codeçais\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3295;-7.3119
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Nossa Senhora da Costa (Seixo de Ansiães)
+LOCATION:Seixo de Ansiães\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1905;-7.2647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Costa (Seixo de Ansiães)
+LOCATION:Seixo de Ansiães\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1905;-7.2647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Festa de Nossa Senhora da Graça (Samorinha)
+LOCATION:Samorinha\, Santuário de Nossa Senhora da Graça\, Carrazeda
+  de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2598;-7.3004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Festa de Nossa Senhora da Guia (Foz Tua)
+LOCATION:Foz Tua\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2107;-7.4286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Festa de Nossa Senhora da Guia (Foz Tua)
+LOCATION:Foz Tua\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2107;-7.4286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festa de Nossa Senhora da Paixão (Arnal)
+LOCATION:Arnal\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2204;-7.3478
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Festa de Nossa Senhora da Saúde (Mogo de Malta)
+LOCATION:Mogo de Malta\, Santuário de Nossa Senhora da Saúde\, Carra
+ zeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.262;-7.2619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Festa de Nossa Senhora das Neves (Belver)
+LOCATION:Belver\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2499;-7.2663
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Nossa Senhora das Neves (Pinhal do Norte)
+LOCATION:Pinhal do Norte\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.297;-7.3407
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Festa de Nossa Senhora de Fátima (Pereiros)
+LOCATION:Pereiros\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3157;-7.2974
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Festa de Nossa Senhora de Fátima (Pereiros)
+LOCATION:Pereiros\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3157;-7.2974
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Festa de Nossa Senhora do Rosário (Marzagão)
+LOCATION:Marzagão\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2107;-7.3202
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Festa de Santa Águeda (Carrazeda de Ansiães)
+LOCATION:Carrazeda de Ansiães\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.24;-7.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de Santa Bárbara (Linhares)
+LOCATION:Linhares\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2072;-7.3637
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-15@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Santa Bárbara (Linhares)
+LOCATION:Linhares\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2072;-7.3637
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santa Bárbara (Zedes)
+LOCATION:Zedes\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2804;-7.3025
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Festa de Santa Catarina (Mogo de Malta)
+LOCATION:Mogo de Malta\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.262;-7.2619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Festa de Santa Catarina (Mogo de Malta)
+LOCATION:Mogo de Malta\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.262;-7.2619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Santa Clara (Fontelonga)
+LOCATION:Fontelonga\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-18@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Santa Clara (Fontelonga)
+LOCATION:Fontelonga\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Festa de Santa Eufémia de Lavandeira – Festa da Marrã
+LOCATION:Lavandeira\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1743;-7.313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-19@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Festa de Santa Eufémia de Lavandeira – Festa da Marrã
+LOCATION:Lavandeira\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1743;-7.313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Festa de Santa Luzia (Besteiros)
+LOCATION:Besteiros\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-21@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santa Luzia (Carrapatosa)
+LOCATION:Carrapatosa\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1772;-7.3592
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-22@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Festa de Santa Luzia (Coleja)
+LOCATION:Coleja\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1567;-7.2381
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-22@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Festa de Santa Luzia (Coleja)
+LOCATION:Coleja\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1567;-7.2381
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Festa de Santa Maria Madalena (Fontelonga)
+LOCATION:Fontelonga\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-24@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Festa de Santa Maria Madalena (Vilarinho da Castanheira)
+LOCATION:Vilarinho da Castanheira\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2043;-7.2139
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-25@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festa de Santa Marinha (Ribalonga)
+LOCATION:Ribalonga\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2205;-7.3936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-26@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Festa de Santo Amaro (Luzelos)
+LOCATION:Luzelos\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2338;-7.3289
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-27@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Festa de Santo Amaro (Pereiros)
+LOCATION:Pereiros\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3157;-7.2974
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-28@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Festa de Santo António (Beira Grande)
+LOCATION:Beira Grande\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1691;-7.2861
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-29@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Festa de Santo António (Brunheda)
+LOCATION:Brunheda\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3233;-7.351
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-29@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Festa de Santo António (Brunheda)
+LOCATION:Brunheda\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3233;-7.351
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-30@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Festa de Santo António do Saco (Fiolhal)
+LOCATION:Fiolhal\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.218;-7.4179
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-30@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Festa de Santo António do Saco (Fiolhal)
+LOCATION:Fiolhal\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.218;-7.4179
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-31@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Santo António (Pinhal do Douro)
+LOCATION:Pinhal do Douro\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1669;-7.2222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-31@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Santo António (Pinhal do Douro)
+LOCATION:Pinhal do Douro\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1669;-7.2222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-32@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Festa de Santo Apolinário (Campelos)
+LOCATION:Campelos\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1716;-7.3532
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-33@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Festa de São Bartolomeu (Mogo de Ansiães)
+LOCATION:Mogo de Ansiães\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2764;-7.261
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-34@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Festa de São Bartolomeu (Parambos)
+LOCATION:Parambos\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2366;-7.362
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-35@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Festa de São Brás (Castanheiro do Norte)
+LOCATION:Castanheiro do Norte\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2337;-7.3842
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-36@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Festa de São Gregório (Selores)
+LOCATION:Selores\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2102;-7.2842
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-37@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festa de São João (Marzagão)
+LOCATION:Marzagão\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2107;-7.3202
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-38@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festa de São João (Paradela)
+LOCATION:Paradela\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.267;-7.356
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-39@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festa de São João (Tralhariz)
+LOCATION:Tralhariz\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2325;-7.4047
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-40@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Festa de São Lourenço (Pombal de Ansiães)
+LOCATION:Pombal\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2834;-7.3569
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-40@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Festa de São Lourenço (Pombal de Ansiães)
+LOCATION:Pombal\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2834;-7.3569
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-41@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Festa de São Pedro (Pombal de Ansiães)
+LOCATION:Pombal\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2834;-7.3569
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-42@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Festa de São Sebastião (Areias)
+LOCATION:Areias\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2768;-7.3248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-42@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Festa de São Sebastião (Areias)
+LOCATION:Areias\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2768;-7.3248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-43@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Festa de São Sebastião (Seixo de Ansiães)
+LOCATION:Seixo de Ansiães\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1905;-7.2647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-44@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Festa de São Tiago (Amedo)
+LOCATION:Amedo\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2581;-7.3239
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-45@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa do Concelho de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.24;-7.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-46@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Festa do Divino Espírito Santo (Misquel)
+LOCATION:Misquel\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2349;-7.3479
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-47@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Festa do Divino Rei (Lavandeira)
+LOCATION:Lavandeira\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1743;-7.313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-48@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa do Ecce Homo (Selores)
+LOCATION:Selores\, Carrazeda de Ansiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2102;-7.2842
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-49@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Festival de Vinhos e Sabores de Foz Tua
+LOCATION:Foz Tua\, Parque de Merendas\, Carrazeda de Ansiães
+DESCRIPTION:Festa. 17h–24h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2107;-7.4286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-49@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Festival de Vinhos e Sabores de Foz Tua
+LOCATION:Foz Tua\, Parque de Merendas\, Carrazeda de Ansiães
+DESCRIPTION:Festa. 17h–24h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2107;-7.4286
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-50@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercadinho de Natal de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Praça do Município\, Carrazeda de A
+ nsiães
+DESCRIPTION:Feira ou mercado. seg–sex 14h30–20h\, sáb 14h30–23h
+ \, dom 14h30–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2436;-7.305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-50@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercadinho de Natal de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Praça do Município\, Carrazeda de A
+ nsiães
+DESCRIPTION:Feira ou mercado. seg–sex 14h30–20h\, sáb 14h30–23h
+ \, dom 14h30–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2436;-7.305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-50@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mercadinho de Natal de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Praça do Município\, Carrazeda de A
+ nsiães
+DESCRIPTION:Feira ou mercado. seg–sex 14h30–20h\, sáb 14h30–23h
+ \, dom 14h30–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2436;-7.305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-50@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mercadinho de Natal de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Praça do Município\, Carrazeda de A
+ nsiães
+DESCRIPTION:Feira ou mercado. seg–sex 14h30–20h\, sáb 14h30–23h
+ \, dom 14h30–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2436;-7.305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-50@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Mercadinho de Natal de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Praça do Município\, Carrazeda de A
+ nsiães
+DESCRIPTION:Feira ou mercado. seg–sex 14h30–20h\, sáb 14h30–23h
+ \, dom 14h30–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2436;-7.305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-50@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mercadinho de Natal de Carrazeda de Ansiães
+LOCATION:Carrazeda de Ansiães\, Praça do Município\, Carrazeda de A
+ nsiães
+DESCRIPTION:Feira ou mercado. seg–sex 14h30–20h\, sáb 14h30–23h
+ \, dom 14h30–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2436;-7.305
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:carrazeda-de-ansiaes-51@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Vamos Cantar os Reis (Carrazeda de Ansiães)
+LOCATION:Carrazeda de Ansiães\, Auditório do CITICA\, Carrazeda de A
+ nsiães
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2435;-7.3054
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

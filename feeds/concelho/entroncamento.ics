@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Entroncamento (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:entroncamento-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Coleccionismo e Velharias do Entroncamento
+LOCATION:Entroncamento\, Praça Salgueiro Maia\, Entroncamento
+DESCRIPTION:Feira ou mercado. 10h–17h (verão 9h–18h). Data por co
+ nfirmar: confirma antes de ir. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:39.4624;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Feira do Livro do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.47;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Feira do Livro do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.47;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Feira do Livro do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.47;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Feira do Livro do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.47;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-1@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Feira do Livro do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.47;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-1@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Feira do Livro do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.47;-8.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:entroncamento-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal do Entroncamento
+LOCATION:Entroncamento\, Entroncamento
+DESCRIPTION:Feira ou mercado. 9h–12h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.4625;-8.4703
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

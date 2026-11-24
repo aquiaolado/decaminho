@@ -1,0 +1,565 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Montalegre (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:montalegre-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Feira do Fumeiro de Montalegre
+LOCATION:Montalegre\, centro da vila\, Montalegre
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8309;-7.783
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Feira do Fumeiro de Montalegre
+LOCATION:Montalegre\, centro da vila\, Montalegre
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8309;-7.783
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Feira do Fumeiro de Montalegre
+LOCATION:Montalegre\, centro da vila\, Montalegre
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8309;-7.783
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Feira do Fumeiro de Montalegre
+LOCATION:Montalegre\, centro da vila\, Montalegre
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8309;-7.783
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Feira do Prémio do Gado de Montalegre
+LOCATION:Montalegre\, Montalegre
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.82;-7.79
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=MONTHLY;BYDAY=2TH,4TH
+SUMMARY:Feira quinzenal de Montalegre (2.ª e 4.ª quinta-feira)
+LOCATION:Montalegre\, Campo da Feira\, Montalegre
+DESCRIPTION:Feira ou mercado. 7h30–15h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:41.8232;-7.7923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Nossa Senhora da Assunção (Cepeda)
+LOCATION:Cepeda\, Cepeda\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8119;-7.6785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Assunção (Cepeda)
+LOCATION:Cepeda\, Cepeda\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8119;-7.6785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Nossa Senhora da Assunção (Gralhas)
+LOCATION:Gralhas\, Gralhas\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8504;-7.7038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Assunção (Gralhas)
+LOCATION:Gralhas\, Gralhas\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8504;-7.7038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Nossa Senhora da Avaria (Viveiro)
+LOCATION:Viveiro\, Viveiro\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6992;-7.9954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Avaria (Viveiro)
+LOCATION:Viveiro\, Viveiro\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6992;-7.9954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Conceição (Covelães)
+LOCATION:Covelães\, Covelães\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8023;-7.8984
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Graça (Paredes do Rio)
+LOCATION:Paredes do Rio\, Paredes do Rio\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.82;-7.79
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Festa de Nossa Senhora da Natividade (Zebral)
+LOCATION:Zebral\, Zebral\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7904;-7.6841
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Peneda (Donões)
+LOCATION:Donões\, Donões\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8332;-7.8158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Festa de Nossa Senhora das Neves (São Lourenço)
+LOCATION:São Lourenço\, São Lourenço\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7097;-8.0244
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Festa de Nossa Senhora das Neves (São Lourenço)
+LOCATION:São Lourenço\, São Lourenço\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7097;-8.0244
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Festa de Nossa Senhora de Galegos (Barracão)
+LOCATION:Barracão\, Barracão\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7649;-7.7115
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Festa de Nossa Senhora de Galegos (Vidoeiro)
+LOCATION:Vidoeiro\, Vidoeiro\, Montalegre
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.7717;-7.693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Festa de Nossa Senhora do Amparo (Codeçoso (Venda Nova))
+LOCATION:Codeçoso (Venda Nova)\, Codeçoso (Venda Nova)\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6815;-7.952
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora do Pranto (Salto)
+LOCATION:Salto\, Salto\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6398;-7.9461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Festa de Santa Bárbara (Donões)
+LOCATION:Donões\, Donões\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8332;-7.8158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Santa Eufémia (Solveira)
+LOCATION:Solveira\, Solveira\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8434;-7.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-16@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Festa de Santa Eufémia (Solveira)
+LOCATION:Solveira\, Solveira\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8434;-7.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-16@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Festa de Santa Eufémia (Solveira)
+LOCATION:Solveira\, Solveira\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8434;-7.6682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Festa de Santo António (Codeçoso (Meixedo))
+LOCATION:Codeçoso (Meixedo)\, Codeçoso (Meixedo)\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.816;-7.7464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Festa de Santo António (Codeçoso (Meixedo))
+LOCATION:Codeçoso (Meixedo)\, Codeçoso (Meixedo)\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.816;-7.7464
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santo António (Nogueiró)
+LOCATION:Nogueiró\, Nogueiró\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6978;-7.9756
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Santo António (Viade de Baixo)
+LOCATION:Viade de Baixo\, Viade de Baixo\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7614;-7.8633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Festa de São Bartolomeu (Antigo de Sarraquinhos)
+LOCATION:Antigo de Sarraquinhos\, Antigo de Sarraquinhos\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7774;-7.658
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-21@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Festa de São Bento (Vilaça)
+LOCATION:Vilaça\, Vilaça\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7878;-7.9031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-21@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa de São Bento (Vilaça)
+LOCATION:Vilaça\, Vilaça\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7878;-7.9031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-22@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de São Domingos (Morgade)
+LOCATION:Morgade\, Morgade\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7524;-7.7479
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de São João da Fraga (Pitões das Júnias)
+LOCATION:Pitões das Júnias\, Pitões das Júnias\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8417;-7.9505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-24@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de São Lourenço (Cabril)
+LOCATION:Cabril\, Cabril\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7137;-8.036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-24@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Festa de São Lourenço (Cabril)
+LOCATION:Cabril\, Cabril\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7137;-8.036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-24@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Festa de São Lourenço (Cabril)
+LOCATION:Cabril\, Cabril\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7137;-8.036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-25@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Festa de São Mamede (Cambeses do Rio)
+LOCATION:Cambeses do Rio\, Cambeses do Rio\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8036;-7.8386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-25@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Festa de São Mamede (Cambeses do Rio)
+LOCATION:Cambeses do Rio\, Cambeses do Rio\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8036;-7.8386
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-26@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Festa de Senhor do Livramento (Loivos do Rio)
+LOCATION:Loivos do Rio\, Loivos do Rio\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7735;-7.936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-27@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Senhor dos Aflitos (Travassos do Rio)
+LOCATION:Travassos do Rio\, Travassos do Rio\, Montalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8071;-7.8882
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-28@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa do Senhor da Piedade (Montalegre)
+LOCATION:Montalegre\, vila\, Montalegre
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.8232;-7.7923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-28@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa do Senhor da Piedade (Montalegre)
+LOCATION:Montalegre\, vila\, Montalegre
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.8232;-7.7923
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-29@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto Celta de Pitões das Júnias
+LOCATION:Montalegre\, Pitões das Júnias\, Montalegre
+DESCRIPTION:Festa. a partir das 11h00. Data por confirmar: confirma an
+ tes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8417;-7.9505
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-30@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Magusto de São Martinho de Viade de Baixo e Fervidelas
+LOCATION:Viade de Baixo\, Montalegre
+DESCRIPTION:Festa. a partir das 17h. Mais: https://decaminho.pt/fim-de
+ -semana/
+GEO:41.7614;-7.8633
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-31@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Mercado Hortícola de Montalegre
+LOCATION:Montalegre\, Montalegre
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.82;-7.79
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-32@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado Hortícola de Salto
+LOCATION:Salto\, Montalegre
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.6398;-7.9461
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:montalegre-33@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Sexta 13 – Noite das Bruxas (Montalegre)
+LOCATION:Vila de Montalegre\, Montalegre
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.8232;-7.7923
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

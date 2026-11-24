@@ -1,0 +1,299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Figueira de Castelo Rodrigo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Feira de Produtos Regionais de Escalhão
+LOCATION:Escalhão\, Pavilhão Gimnodesportivo\, Figueira de Castelo R
+ odrigo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.9501;-6.9248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Feira de Produtos Regionais de Escalhão
+LOCATION:Escalhão\, Pavilhão Gimnodesportivo\, Figueira de Castelo R
+ odrigo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.9501;-6.9248
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Festa de Nossa Senhora da Conceição (Algodres)
+LOCATION:Algodres\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9521;-7.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa de Nossa Senhora da Conceição (Algodres)
+LOCATION:Algodres\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9521;-7.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Festa de Nossa Senhora da Conceição de maio (Algodres)
+LOCATION:Algodres\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9521;-7.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora de Aguiar (Mosteiro de Santa Maria de A
+ guiar)
+LOCATION:Castelo Rodrigo\, Mosteiro de Santa Maria de Aguiar\, Figueir
+ a de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.8767;-6.9647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Festa de Nossa Senhora de Fátima (Vale de Afonsinho)
+LOCATION:Vale de Afonsinho\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9025;-7.0624
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Festa de Nossa Senhora de Fátima (Vale de Afonsinho)
+LOCATION:Vale de Afonsinho\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9025;-7.0624
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Festa do Menino Jesus (Algodres)
+LOCATION:Algodres\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9521;-7.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Festa em Honra da Gloriosa Virgem Mártir Santa Eufémia (Algo
+ dres)
+LOCATION:Algodres\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9521;-7.0543
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Festa em Honra de Nossa Senhora do Rosário (Castelo Rodrigo)
+LOCATION:Castelo Rodrigo (aldeia histórica)\, Figueira de Castelo Rod
+ rigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.8767;-6.9647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+SUMMARY:Festa em Honra de Nossa Senhora do Rosário (Castelo Rodrigo)
+LOCATION:Castelo Rodrigo (aldeia histórica)\, Figueira de Castelo Rod
+ rigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.8767;-6.9647
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festa em Honra de Nossa Senhora dos Remédios (Vilar de Amargo
+ )
+LOCATION:Vilar de Amargo\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9434;-7.0127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Festa em Honra de São Miguel (Vilar de Amargo)
+LOCATION:Vilar de Amargo\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9434;-7.0127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Festa em Honra de São Miguel (Vilar de Amargo)
+LOCATION:Vilar de Amargo\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9434;-7.0127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Festa em Honra dos Santos Mártires (Vilar de Amargo)
+LOCATION:Vilar de Amargo\, Figueira de Castelo Rodrigo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9434;-7.0127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Figueira Terra Natal – Mercado de Natal
+LOCATION:Figueira de Castelo Rodrigo\, Largo Mateus de Castro\, Figuei
+ ra de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. 14h30–20h. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Figueira Terra Natal – Mercado de Natal
+LOCATION:Figueira de Castelo Rodrigo\, Largo Mateus de Castro\, Figuei
+ ra de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. 14h30–20h. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-11@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Figueira Terra Natal – Mercado de Natal
+LOCATION:Figueira de Castelo Rodrigo\, Largo Mateus de Castro\, Figuei
+ ra de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. 14h30–20h. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-11@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Figueira Terra Natal – Mercado de Natal
+LOCATION:Figueira de Castelo Rodrigo\, Largo Mateus de Castro\, Figuei
+ ra de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. 14h30–20h. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-11@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Figueira Terra Natal – Mercado de Natal
+LOCATION:Figueira de Castelo Rodrigo\, Largo Mateus de Castro\, Figuei
+ ra de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. 14h30–20h. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-11@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Figueira Terra Natal – Mercado de Natal
+LOCATION:Figueira de Castelo Rodrigo\, Largo Mateus de Castro\, Figuei
+ ra de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. 14h30–20h. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mercado Quinzenal de Figueira de Castelo Rodrigo
+LOCATION:Figueira de Castelo Rodrigo\, Avenida Sá Carneiro (espaço d
+ a \, Figueira de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueira-de-castelo-rodrigo-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Mercado Quinzenal de Figueira de Castelo Rodrigo
+LOCATION:Figueira de Castelo Rodrigo\, Avenida Sá Carneiro (espaço d
+ a \, Figueira de Castelo Rodrigo
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.8975;-6.9628
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

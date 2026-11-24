@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Viana do Castelo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:viana-do-castelo-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Antiguidades e Velharias de Viana do Castelo
+LOCATION:Viana do Castelo\, terreiro junto à cadeia\, Viana do Castel
+ o
+DESCRIPTION:Feira ou mercado. 10h–18h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira Mensal de Antiguidades\, Velharias e Artesanato de Areos
+ a
+LOCATION:Viana do Castelo\, adro da Igreja de Areosa\, Viana do Castel
+ o
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira mensal de Barroselas
+LOCATION:Barroselas\, Viana do Castelo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6481;-8.6905
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira semanal de Barroselas (quarta-feira)
+LOCATION:Barroselas\, Viana do Castelo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6481;-8.6905
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Lanheses (sábado)
+LOCATION:Lanheses\, Viana do Castelo
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7383;-8.6743
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Viana do Castelo (sexta-feira)
+LOCATION:Viana do Castelo\, Avenida Campo do Castelo\, Viana do Castel
+ o
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.8194;-8.8719
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:FFIAM – Festival de Folclore Internacional Alto Minho (Viana
+  do Castelo)
+LOCATION:Viana do Castelo\, centro da cidade\, Viana do Castelo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:FFIAM – Festival de Folclore Internacional Alto Minho (Viana
+  do Castelo)
+LOCATION:Viana do Castelo\, centro da cidade\, Viana do Castelo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:FFIAM – Festival de Folclore Internacional Alto Minho (Viana
+  do Castelo)
+LOCATION:Viana do Castelo\, centro da cidade\, Viana do Castelo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:FFIAM – Festival de Folclore Internacional Alto Minho (Viana
+  do Castelo)
+LOCATION:Viana do Castelo\, centro da cidade\, Viana do Castelo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-6@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:FFIAM – Festival de Folclore Internacional Alto Minho (Viana
+  do Castelo)
+LOCATION:Viana do Castelo\, centro da cidade\, Viana do Castelo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-6@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:FFIAM – Festival de Folclore Internacional Alto Minho (Viana
+  do Castelo)
+LOCATION:Viana do Castelo\, centro da cidade\, Viana do Castelo
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6935;-8.8283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:viana-do-castelo-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA,2SU
+SUMMARY:Mercadinho de Artesanato Pró Arte Viana
+LOCATION:Viana do Castelo\, Porta Mexia Galvão (sábado) e Jardim Pú
+ bli\, Viana do Castelo
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:41.6938;-8.8279
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

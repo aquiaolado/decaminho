@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vizela (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vizela-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Caldas de Vizela (quinta-feira)
+LOCATION:Vizela\, Espaço Multiusos\, Vizela
+DESCRIPTION:Feira ou mercado. 6h–16h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.3767;-8.3084
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vizela-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Vizela (sábado)
+LOCATION:Vizela\, Espaço Multiusos\, Vizela
+DESCRIPTION:Feira ou mercado. 6h–12h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.3767;-8.3084
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vizela-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Festas de São Bento das Pêras (Vizela)
+LOCATION:Vizela\, Santuário de São Bento das Pêras\, Vizela
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3852;-8.2879
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vizela-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Vizela
+LOCATION:Vizela\, Mercado Municipal\, Vizela
+DESCRIPTION:Feira ou mercado. 7h–19h (quinta 6h30–19h\, sábado 6h
+ 30–13h). Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3781;-8.3052
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

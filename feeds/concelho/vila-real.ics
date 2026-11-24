@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vila Real (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vila-real-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Antiguidades e Velharias de Vila Real
+LOCATION:Vila Real\, junto à Câmara Municipal\, Vila Real
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2977;-7.7458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-real-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Vila Real (sexta-feira)
+LOCATION:Vila Real\, Vila Real
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3;-7.74
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-real-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Feira semanal de Vila Real (terça-feira)
+LOCATION:Vila Real\, Vila Real
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3;-7.74
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-real-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Festa de Santa Luzia (Vila Real)
+LOCATION:Vila Real\, cidade\, Vila Real
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2977;-7.7458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-real-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado dos Produtos da Terra de Vila Real
+LOCATION:Mercado Municipal\, Vila Real
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1602;-7.891
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-real-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Vila Real
+LOCATION:Vila Real\, Vila Real
+DESCRIPTION:Feira ou mercado. seg–sex 8h–19h\; sáb 8h–13h. Data
+  por confirmar: confirma antes de ir. Mais: https://decaminho.pt/fim-
+ de-semana/
+GEO:41.3219;-7.6399
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

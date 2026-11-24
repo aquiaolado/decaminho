@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Monforte (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:monforte-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Feira Franca de Assumar
+LOCATION:Assumar\, feira de rua\, Monforte
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:39.1407;-7.3929
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Feira Franca de Monforte
+LOCATION:Monforte\, feira de rua\, Monforte
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:39.0532;-7.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Feira Franca de Santo Aleixo
+LOCATION:Santo Aleixo\, feira de rua\, Monforte
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:38.9214;-7.4187
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Feira Franca de Vaiamonte
+LOCATION:Vaiamonte\, feira de rua\, Monforte
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:39.0945;-7.5132
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Mercado de Natal de Monforte
+LOCATION:Monforte\, Mercado Municipal\, Monforte
+DESCRIPTION:Feira ou mercado. Todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.0532;-7.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercado de Natal de Monforte
+LOCATION:Monforte\, Mercado Municipal\, Monforte
+DESCRIPTION:Feira ou mercado. Todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.0532;-7.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercado de Natal de Monforte
+LOCATION:Monforte\, Mercado Municipal\, Monforte
+DESCRIPTION:Feira ou mercado. Todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.0532;-7.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU
+SUMMARY:Mercado de rua de Assumar (1.º e 3.º domingo)
+LOCATION:Assumar\, Avenida 5 de Outubro\, Monforte
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:39.1407;-7.3929
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA
+SUMMARY:Mercado de rua de Vaiamonte (1.º e 3.º sábado)
+LOCATION:Vaiamonte\, Rua Cláudio José de Moura\, Monforte
+DESCRIPTION:Feira ou mercado. até às 13h. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:39.0945;-7.5132
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Mercado de São Martinho de Monforte
+LOCATION:Monforte\, Mercado Municipal\, Monforte
+DESCRIPTION:Feira ou mercado. 9h–16h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.0532;-7.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=MONTHLY;BYDAY=1TH
+SUMMARY:Mercado mensal de Monforte (1.ª quinta-feira)
+LOCATION:Monforte\, Parque de Feiras\, Monforte
+DESCRIPTION:Feira ou mercado. 7h30–13h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.0532;-7.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:monforte-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Romaria e Festas de Nossa Senhora dos Prazeres (Prazeres)
+LOCATION:Prazeres\, Monforte
+DESCRIPTION:Festa. Todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:38.9848;-7.4217
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

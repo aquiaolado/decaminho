@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Albergaria-a-Velha (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:albergaria-a-velha-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE,SA
+SUMMARY:Feira de Albergaria
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.688;-8.4828
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Memória (Albergaria-a-Velha)
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.69;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora do Socorro (Albergaria-a-Velha)
+LOCATION:Vilarinho de São Roque\, Monte da Senhora do Socorro\, Alber
+ garia-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.7586;-8.424
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Santa Ana (Albergaria-a-Velha)
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.7639;-8.4468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Festa de Santo António (Albergaria-a-Velha)
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.6975;-8.456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de São Vicente (Albergaria-a-Velha)
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.69;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de São Vicente (Albergaria-a-Velha)
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.69;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Festa do Pica Bói (Albergaria-a-Velha)
+LOCATION:Albergaria-a-Velha\, Albergaria-a-Velha
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.69;-8.48
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE,SA
+SUMMARY:Mercado Municipal "A Praça"
+LOCATION:Albergaria-a-Velha\, Mercado Municipal\, Albergaria-a-Velha
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.6893;-8.4807
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:albergaria-a-velha-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado Municipal de Angeja
+LOCATION:Angeja\, Albergaria-a-Velha
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.6787;-8.5564
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

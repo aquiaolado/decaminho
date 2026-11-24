@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Alcochete (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:alcochete-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Mercado de Natal de Alcochete
+LOCATION:Alcochete\, Largo Almirante Gago Coutinho (Jardim do Coreto)\
+ , Alcochete
+DESCRIPTION:Feira ou mercado. sex 17h–20h\; sáb\, dom\, feriados e 
+ 21–22 dez 10h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7564;-8.9599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercado de Natal de Alcochete
+LOCATION:Alcochete\, Largo Almirante Gago Coutinho (Jardim do Coreto)\
+ , Alcochete
+DESCRIPTION:Feira ou mercado. sex 17h–20h\; sáb\, dom\, feriados e 
+ 21–22 dez 10h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7564;-8.9599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado de Natal de Alcochete
+LOCATION:Alcochete\, Largo Almirante Gago Coutinho (Jardim do Coreto)\
+ , Alcochete
+DESCRIPTION:Feira ou mercado. sex 17h–20h\; sáb\, dom\, feriados e 
+ 21–22 dez 10h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7564;-8.9599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercado de Natal de Alcochete
+LOCATION:Alcochete\, Largo Almirante Gago Coutinho (Jardim do Coreto)\
+ , Alcochete
+DESCRIPTION:Feira ou mercado. sex 17h–20h\; sáb\, dom\, feriados e 
+ 21–22 dez 10h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7564;-8.9599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercado de Natal de Alcochete
+LOCATION:Alcochete\, Largo Almirante Gago Coutinho (Jardim do Coreto)\
+ , Alcochete
+DESCRIPTION:Feira ou mercado. sex 17h–20h\; sáb\, dom\, feriados e 
+ 21–22 dez 10h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7564;-8.9599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-0@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Alcochete
+LOCATION:Alcochete\, Largo Almirante Gago Coutinho (Jardim do Coreto)\
+ , Alcochete
+DESCRIPTION:Feira ou mercado. sex 17h–20h\; sáb\, dom\, feriados e 
+ 21–22 dez 10h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7564;-8.9599
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercado de Natal do Samouco
+LOCATION:Samouco\, Praça da República\, Alcochete
+DESCRIPTION:Feira ou mercado. 9h00–18h00. Mais: https://decaminho.pt
+ /fim-de-semana/
+GEO:38.7208;-9.0038
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Alcochete
+LOCATION:Alcochete\, Mercado Municipal\, Alcochete
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.7197;-9.0037
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:São Martinho no Jardim do Coreto (Alcochete)
+LOCATION:Alcochete\, Jardim do Coreto\, Alcochete
+DESCRIPTION:Festa. 15h–20h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7561;-8.9608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Semana Gastronómica «Bacalhau à Luz do Tejo» (9.ª ediçã
+ o)
+LOCATION:Alcochete\, Restaurantes aderentes do concelho\, Alcochete
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7561;-8.9608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Semana Gastronómica «Bacalhau à Luz do Tejo» (9.ª ediçã
+ o)
+LOCATION:Alcochete\, Restaurantes aderentes do concelho\, Alcochete
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7561;-8.9608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:Semana Gastronómica «Bacalhau à Luz do Tejo» (9.ª ediçã
+ o)
+LOCATION:Alcochete\, Restaurantes aderentes do concelho\, Alcochete
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7561;-8.9608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-4@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Semana Gastronómica «Bacalhau à Luz do Tejo» (9.ª ediçã
+ o)
+LOCATION:Alcochete\, Restaurantes aderentes do concelho\, Alcochete
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7561;-8.9608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alcochete-4@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Semana Gastronómica «Bacalhau à Luz do Tejo» (9.ª ediçã
+ o)
+LOCATION:Alcochete\, Restaurantes aderentes do concelho\, Alcochete
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7561;-8.9608
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

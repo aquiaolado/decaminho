@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Figueiró dos Vinhos (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Feira das Nozes (Aguda)
+LOCATION:Aguda\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9072;-8.3316
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Feira de Velharias e Antiguidades de Figueiró dos Vinhos (Dom
+ ingo de Páscoa)
+LOCATION:Figueiró dos Vinhos\, Av. Padre Diogo de Vasconcelos (Ramal)
+  \, Figueiró dos Vinhos
+DESCRIPTION:Feira ou mercado. 8h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9025;-8.2746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Boa Viagem (Campelo)
+LOCATION:Campelo\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.9993;-8.2662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Nossa Senhora da Conceição (Arega)
+LOCATION:Arega\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.8488;-8.3169
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Graça (Aguda)
+LOCATION:Aguda\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9072;-8.3316
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Nossa Senhora da Graça (Campelo)
+LOCATION:Campelo\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9993;-8.2662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Nossa Senhora da Penha de França (Figueiró dos Vinh
+ os)
+LOCATION:Figueiró dos Vinhos\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9192;-8.2912
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festa de Nossa Senhora da Saúde (Campelo)
+LOCATION:Campelo\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9993;-8.2662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Festa de Nossa Senhora de Fátima (Campelo)
+LOCATION:Campelo\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9993;-8.2662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Santa Luzia (Figueiró dos Vinhos)
+LOCATION:Figueiró dos Vinhos\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9024;-8.2759
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Festa de São Tiago (Campelo)
+LOCATION:Campelo\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9993;-8.2662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa do Divino Espírito Santo (Campelo)
+LOCATION:Campelo\, Figueiró dos Vinhos
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.9993;-8.2662
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:figueiro-dos-vinhos-12@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE,SA
+SUMMARY:Mercado Municipal de Figueiró dos Vinhos
+LOCATION:Figueiró dos Vinhos\, Mercado Municipal\, Figueiró dos Vinh
+ os
+DESCRIPTION:Feira ou mercado. Quarta 7h–13h\, sábado 7h–13h30. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:39.9008;-8.2726
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

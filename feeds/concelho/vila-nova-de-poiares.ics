@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vila Nova de Poiares (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vila-nova-de-poiares-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal de Vila Nova de Poiares
+LOCATION:Vila Nova de Poiares\, Av. Dr. Daniel de Matos\, Vila Nova de
+  Poiares
+DESCRIPTION:Feira ou mercado. 7h-12h. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:40.2123;-8.2587
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-poiares-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=MO,SA
+SUMMARY:Mercado Municipal de Vila Nova de Poiares
+LOCATION:Vila Nova de Poiares\, Av. Dr. Daniel de Matos\, Vila Nova de
+  Poiares
+DESCRIPTION:Feira ou mercado. 7h-12h. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:40.2123;-8.2587
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-poiares-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Romaria de São Pedro (Serra de São Pedro\, Vila Nova de Poia
+ res)
+LOCATION:Vila Nova de Poiares\, alto da Serra de São Pedro\, Vila Nov
+ a de Poiares
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.2106;-8.2589
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

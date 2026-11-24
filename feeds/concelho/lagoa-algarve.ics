@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Lagoa (Algarve) (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:lagoa-algarve-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Artenata – Feira de Natal de Ferragudo
+LOCATION:Ferragudo\, Lagoa (Algarve)
+DESCRIPTION:Feira ou mercado. todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Artenata – Feira de Natal de Ferragudo
+LOCATION:Ferragudo\, Lagoa (Algarve)
+DESCRIPTION:Feira ou mercado. todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Artenata – Feira de Natal de Ferragudo
+LOCATION:Ferragudo\, Lagoa (Algarve)
+DESCRIPTION:Feira ou mercado. todo o dia. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Antiguidades e Velharias de Ferragudo
+LOCATION:Ferragudo\, zona ribeirinha\, Lagoa (Algarve)
+DESCRIPTION:Feira ou mercado. 8h00-13h00. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira de Velharias de Estômbar
+LOCATION:Estômbar\, Parque de Feiras e Exposições\, Lagoa (Algarve)
+DESCRIPTION:Feira ou mercado. Todo o dia. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.162;-8.4863
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Festival de Natal de Ferragudo
+LOCATION:Ferragudo\, Lagoa (Algarve)
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:Festival de Natal de Ferragudo
+LOCATION:Ferragudo\, Lagoa (Algarve)
+DESCRIPTION:Festa. todo o dia. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de Ferragudo
+LOCATION:Ferragudo\, Lagoa (Algarve)
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1236;-8.5199
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Lagoa Bio
+LOCATION:Lagoa\, Rua Coronel Figueiredo e Praça da República\, Lagoa
+  (Algarve)
+DESCRIPTION:Feira ou mercado. a partir das 8h30. Mais: https://decamin
+ ho.pt/fim-de-semana/
+GEO:37.1306;-8.4477
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lagoa-algarve-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Mercado mensal de Lagoa
+LOCATION:Lagoa\, Lagoa (Algarve)
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1306;-8.4477
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

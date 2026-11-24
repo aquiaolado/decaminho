@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vila Pouca de Aguiar (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Feira de Pedras Salgadas
+LOCATION:Pedras Salgadas\, estacionamento ao lado do Welcome Center (a
+ \, Vila Pouca de Aguiar
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5427;-7.6031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Feira de Pedras Salgadas
+LOCATION:Pedras Salgadas\, estacionamento ao lado do Welcome Center (a
+ \, Vila Pouca de Aguiar
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5427;-7.6031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Feira de Pedras Salgadas
+LOCATION:Pedras Salgadas\, estacionamento ao lado do Welcome Center (a
+ \, Vila Pouca de Aguiar
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5427;-7.6031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Feira de Pedras Salgadas
+LOCATION:Pedras Salgadas\, estacionamento ao lado do Welcome Center (a
+ \, Vila Pouca de Aguiar
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5427;-7.6031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Feira de Pedras Salgadas
+LOCATION:Pedras Salgadas\, estacionamento ao lado do Welcome Center (a
+ \, Vila Pouca de Aguiar
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5427;-7.6031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-0@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Feira de Pedras Salgadas
+LOCATION:Pedras Salgadas\, estacionamento ao lado do Welcome Center (a
+ \, Vila Pouca de Aguiar
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.5427;-7.6031
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Festa de São Sebastião (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, vila\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5008;-7.6443
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Vila Natal (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5;-7.64
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Vila Natal (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5;-7.64
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Vila Natal (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5;-7.64
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Vila Natal (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5;-7.64
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Vila Natal (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5;-7.64
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-pouca-de-aguiar-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Vila Natal (Vila Pouca de Aguiar)
+LOCATION:Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.5;-7.64
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,308 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Portimão (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:portimao-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU
+SUMMARY:Feira de Antiguidades e Velharias de Portimão
+LOCATION:Portimão\, Parque de Feiras e Exposições\, Portimão
+DESCRIPTION:Feira ou mercado. 8h30–12h30 (habitualmente). Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Festa em Honra de Nossa Senhora das Dores (Mexilhoeira Grande)
+LOCATION:Mexilhoeira Grande\, adro da Igreja Matriz\, Portimão
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:37.1542;-8.6097
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa em Honra de Nossa Senhora das Dores (Mexilhoeira Grande)
+LOCATION:Mexilhoeira Grande\, adro da Igreja Matriz\, Portimão
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:37.1542;-8.6097
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Festival da Sardinha (Portimão)
+LOCATION:Portimão\, Zona Ribeirinha\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Festival da Sardinha (Portimão)
+LOCATION:Portimão\, Zona Ribeirinha\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Festival da Sardinha (Portimão)
+LOCATION:Portimão\, Zona Ribeirinha\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Festival da Sardinha (Portimão)
+LOCATION:Portimão\, Zona Ribeirinha\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festival da Sardinha (Portimão)
+LOCATION:Portimão\, Zona Ribeirinha\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festival da Sardinha (Portimão)
+LOCATION:Portimão\, Zona Ribeirinha\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Mediterranean Beach Games 2027 (Portimão e Lagoa)
+LOCATION:Portimão e Lagoa\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1203;-8.5367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Mediterranean Beach Games 2027 (Portimão e Lagoa)
+LOCATION:Portimão e Lagoa\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1203;-8.5367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Mediterranean Beach Games 2027 (Portimão e Lagoa)
+LOCATION:Portimão e Lagoa\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1203;-8.5367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Mediterranean Beach Games 2027 (Portimão e Lagoa)
+LOCATION:Portimão e Lagoa\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1203;-8.5367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-3@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Mediterranean Beach Games 2027 (Portimão e Lagoa)
+LOCATION:Portimão e Lagoa\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1203;-8.5367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-3@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Mediterranean Beach Games 2027 (Portimão e Lagoa)
+LOCATION:Portimão e Lagoa\, Portimão
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1203;-8.5367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA
+SUMMARY:Mercadinho da Figueira
+LOCATION:Figueira (Portimão)\, junto ao Polidesportivo\, Portimão
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1634;-8.5995
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercadinho de Natal de Portimão (Sonho de Natal)
+LOCATION:Portimão\, Zona Ribeirinha (parque de estacionamento entre o
+  \, Portimão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercadinho de Natal de Portimão (Sonho de Natal)
+LOCATION:Portimão\, Zona Ribeirinha (parque de estacionamento entre o
+  \, Portimão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercadinho de Natal de Portimão (Sonho de Natal)
+LOCATION:Portimão\, Zona Ribeirinha (parque de estacionamento entre o
+  \, Portimão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercadinho de Natal de Portimão (Sonho de Natal)
+LOCATION:Portimão\, Zona Ribeirinha (parque de estacionamento entre o
+  \, Portimão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-5@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercadinho de Natal de Portimão (Sonho de Natal)
+LOCATION:Portimão\, Zona Ribeirinha (parque de estacionamento entre o
+  \, Portimão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-5@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercadinho de Natal de Portimão (Sonho de Natal)
+LOCATION:Portimão\, Zona Ribeirinha (parque de estacionamento entre o
+  \, Portimão
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio de Portimão
+LOCATION:Jardim Visconde Bívar\, Portimão
+DESCRIPTION:Feira ou mercado. 9h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1382;-8.5338
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+RRULE:FREQ=MONTHLY;BYDAY=1MO
+SUMMARY:Mercado Mensal de Portimão
+LOCATION:Portimão\, Parque de Feiras e Exposições\, Portimão
+DESCRIPTION:Feira ou mercado. 8h–15h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:37.1376;-8.5368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portimao-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Portimão
+LOCATION:Portimão\, Avenida São João de Deus\, Portimão
+DESCRIPTION:Feira ou mercado. 7h–14h e 17h–20h (sábado 7h–14h).
+  Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.1393;-8.541
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

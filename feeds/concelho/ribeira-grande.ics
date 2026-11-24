@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Ribeira Grande (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:ribeira-grande-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Cavalhadas de São Pedro (Ribeira Grande)
+LOCATION:Ribeira Grande\, cidade\, Ribeira Grande
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Festa de Nossa Senhora do Rosário (Rabo de Peixe)
+LOCATION:Rabo de Peixe\, Ribeira Grande
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:37.8143;-25.5824
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Mercadinho de Natal Empreendedor (Ribeira Grande)
+LOCATION:Ribeira Grande\, Largo Conselheiro Hintze Ribeiro\, Ribeira G
+ rande
+DESCRIPTION:Feira ou mercado. 19h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercadinho de Natal Empreendedor (Ribeira Grande)
+LOCATION:Ribeira Grande\, Largo Conselheiro Hintze Ribeiro\, Ribeira G
+ rande
+DESCRIPTION:Feira ou mercado. 19h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercadinho de Natal Empreendedor (Ribeira Grande)
+LOCATION:Ribeira Grande\, Largo Conselheiro Hintze Ribeiro\, Ribeira G
+ rande
+DESCRIPTION:Feira ou mercado. 19h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Mercadinho de Natal Empreendedor (Ribeira Grande)
+LOCATION:Ribeira Grande\, Largo Conselheiro Hintze Ribeiro\, Ribeira G
+ rande
+DESCRIPTION:Feira ou mercado. 19h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercadinho de Natal Empreendedor (Ribeira Grande)
+LOCATION:Ribeira Grande\, Largo Conselheiro Hintze Ribeiro\, Ribeira G
+ rande
+DESCRIPTION:Feira ou mercado. 19h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercadinho de Natal Empreendedor (Ribeira Grande)
+LOCATION:Ribeira Grande\, Largo Conselheiro Hintze Ribeiro\, Ribeira G
+ rande
+DESCRIPTION:Feira ou mercado. 19h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:37.8225;-25.5195
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ribeira-grande-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU
+SUMMARY:Mercado Municipal da Ribeira Grande
+LOCATION:Ribeira Grande\, Rua do Estrela (Conceição)\, Ribeira Grand
+ e
+DESCRIPTION:Feira ou mercado. sáb 7h–18h\, dom 7h–12h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:37.8233;-25.5219
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

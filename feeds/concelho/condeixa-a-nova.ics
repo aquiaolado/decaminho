@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Condeixa-a-Nova (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:condeixa-a-nova-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Magusto de São Martinho do Furadouro
+LOCATION:Casmilo\, Associação do Casmilo\, Condeixa-a-Nova
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0565;-8.4989
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,FR,SA
+SUMMARY:Mercado Municipal de Condeixa-a-Nova
+LOCATION:Condeixa-a-Nova\, Rua de Santo António (Urbanização do Mer
+ cad\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.1139;-8.4986
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Natal no Mercado (Condeixa)
+LOCATION:Mercado Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1134;-8.494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Natal no Mercado (Condeixa)
+LOCATION:Mercado Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1134;-8.494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Natal no Mercado (Condeixa)
+LOCATION:Mercado Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1134;-8.494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Natal no Mercado (Condeixa)
+LOCATION:Mercado Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1134;-8.494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Natal no Mercado (Condeixa)
+LOCATION:Mercado Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1134;-8.494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:condeixa-a-nova-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Natal no Mercado (Condeixa)
+LOCATION:Mercado Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.1134;-8.494
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

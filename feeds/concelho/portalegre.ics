@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Portalegre (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:portalegre-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira mensal de Portalegre (3.º domingo)
+LOCATION:Portalegre\, Parque de Feiras e Exposições\, Portalegre
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.2734;-7.4216
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de Portalegre (Sé e São Lourenço)
+LOCATION:Portalegre\, Portalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.289;-7.4314
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de São Martinho (Alagoa)
+LOCATION:Alagoa\, Portalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.3596;-7.5403
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercadinho das Artes (Portalegre)
+LOCATION:Portalegre\, Portalegre
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.29;-7.43
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Mercadinho de São Martinho (Vale de Cavalos)
+LOCATION:Vale de Cavalos (Alegrete)\, Portalegre
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.2259;-7.3046
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Portalegre
+LOCATION:Portalegre\, Portalegre
+DESCRIPTION:Feira ou mercado. 7h–22h30. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.2975;-7.4283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE,SA
+SUMMARY:Mercado Tradicional de Portalegre
+LOCATION:Portalegre\, Portalegre
+DESCRIPTION:Feira ou mercado. 6h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:39.2975;-7.4283
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Vinhos de Altitude – Serra de São Mamede (Portalegre)
+LOCATION:Portalegre\, Igreja do Convento de São Francisco\, Portalegr
+ e
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.2889;-7.4287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:portalegre-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Vinhos de Altitude – Serra de São Mamede (Portalegre)
+LOCATION:Portalegre\, Igreja do Convento de São Francisco\, Portalegr
+ e
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.2889;-7.4287
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

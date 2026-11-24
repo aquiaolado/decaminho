@@ -1,0 +1,198 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Moita (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:moita-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=MONTHLY;BYDAY=4SA
+SUMMARY:Feira Abra a Bagageira
+LOCATION:Moita\, Avenida Marginal\, Moita
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.653;-8.9945
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,2SA,3SA;BYMONTH=12
+SUMMARY:Feira Artes e Talentos da Moita – Especial Natal
+LOCATION:Moita\, Mercado Municipal\, Moita
+DESCRIPTION:Feira ou mercado. 9h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6542;-9.023
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+RRULE:FREQ=MONTHLY;BYDAY=1SA,2SA;BYMONTH=10,11
+SUMMARY:Feira Artes e Talentos da Moita (outubro e novembro)
+LOCATION:Moita\, Mercado Municipal\, Moita
+DESCRIPTION:Feira ou mercado. 9h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6542;-9.023
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercado de Natal da Moita
+LOCATION:Moita\, Praça da República\, Moita
+DESCRIPTION:Feira ou mercado. sáb\, dom e feriados 15h–20h. Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6509;-8.9907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal da Moita
+LOCATION:Moita\, Praça da República\, Moita
+DESCRIPTION:Feira ou mercado. sáb\, dom e feriados 15h–20h. Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6509;-8.9907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal da Moita
+LOCATION:Moita\, Praça da República\, Moita
+DESCRIPTION:Feira ou mercado. sáb\, dom e feriados 15h–20h. Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6509;-8.9907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mercado de Natal da Moita
+LOCATION:Moita\, Praça da República\, Moita
+DESCRIPTION:Feira ou mercado. sáb\, dom e feriados 15h–20h. Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6509;-8.9907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-3@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercado de Natal da Moita
+LOCATION:Moita\, Praça da República\, Moita
+DESCRIPTION:Feira ou mercado. sáb\, dom e feriados 15h–20h. Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6509;-8.9907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-3@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercado de Natal da Moita
+LOCATION:Moita\, Praça da República\, Moita
+DESCRIPTION:Feira ou mercado. sáb\, dom e feriados 15h–20h. Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6509;-8.9907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Baixa da Banheira – Zona Norte
+LOCATION:Baixa da Banheira\, Rua do Ginásio\, Moita
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6609;-9.0466
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Baixa da Banheira – Zona Sul
+LOCATION:Baixa da Banheira\, Rua Prof. Luís Gomes\, Moita
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6596;-9.0443
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Moita
+LOCATION:Moita\, Largo do Mercado\, Moita
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6524;-8.9935
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Sarilhos Pequenos
+LOCATION:Sarilhos Pequenos\, Rua Luís de Camões\, Moita
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6812;-8.9822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal do Gaio-Rosário
+LOCATION:Gaio-Rosário\, Rua Luís de Camões\, Moita
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6739;-9.0069
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:moita-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal do Vale da Amoreira
+LOCATION:Vale da Amoreira\, Av. Vasco da Gama\, Moita
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6426;-9.036
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

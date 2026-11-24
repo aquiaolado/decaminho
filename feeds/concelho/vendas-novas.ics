@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vendas Novas (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vendas-novas-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Anima Mercado – Magusto pelo Lar Betânia (Vendas Novas)
+LOCATION:Mercado Municipal de Vendas Novas\, Vendas Novas
+DESCRIPTION:Festa. 09h00-13h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6741;-8.4578
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vendas-novas-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Festas do Concelho de Vendas Novas
+LOCATION:Vendas Novas\, Parque de Feiras e Mercados\, Vendas Novas
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6696;-8.4619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vendas-novas-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festas do Concelho de Vendas Novas
+LOCATION:Vendas Novas\, Parque de Feiras e Mercados\, Vendas Novas
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6696;-8.4619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vendas-novas-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Mercado Mensal de Vendas Novas
+LOCATION:Parque de Feiras e Mercados\, Vendas Novas
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.6696;-8.4619
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vendas-novas-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Vendas Novas
+LOCATION:Vendas Novas\, Vendas Novas
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6711;-8.4706
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

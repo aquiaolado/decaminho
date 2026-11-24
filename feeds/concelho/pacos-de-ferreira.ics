@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Paços de Ferreira (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:pacos-de-ferreira-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Feira de Santa Luzia de Freamunde (Feira dos Capões)
+LOCATION:Freamunde\, Paços de Ferreira
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2886;-8.3402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feirinha de Usados e Velharias de Paços de Ferreira
+LOCATION:Paços de Ferreira\, Parque Urbano\, Paços de Ferreira
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.2756;-8.3794
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Festa do Corpo de Deus
+LOCATION:Largo da Igreja\, Seroa\, Paços de Ferreira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2589;-8.4011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Festas Sebastianas (Freamunde)
+LOCATION:Freamunde\, Paços de Ferreira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2886;-8.3402
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Romaria de Nossa Senhora das Candeias (Frazão)
+LOCATION:Frazão\, Paços de Ferreira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2615;-8.4087
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Romaria de Nossa Senhora de Todo o Mundo (Figueiró)
+LOCATION:Figueiró\, Paços de Ferreira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3076;-8.3452
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Romaria de Penamaior
+LOCATION:Penamaior\, Paços de Ferreira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2875;-8.4128
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pacos-de-ferreira-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Romaria de Santo Amaro (Paços de Ferreira)
+LOCATION:Paços de Ferreira\, Paços de Ferreira
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.3259;-8.3329
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

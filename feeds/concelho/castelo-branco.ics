@@ -1,0 +1,502 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Castelo Branco (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:castelo-branco-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Convívio dos Naturais do Ingarnal (Almaceda)
+LOCATION:Ingarnal\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.023;-7.6933
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280806
+DTEND;VALUE=DATE:20280807
+SUMMARY:Convívio dos Naturais do Ingarnal (Almaceda)
+LOCATION:Ingarnal\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.023;-7.6933
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290805
+DTEND;VALUE=DATE:20290806
+SUMMARY:Convívio dos Naturais do Ingarnal (Almaceda)
+LOCATION:Ingarnal\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.023;-7.6933
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Velharias e Antiguidades de Castelo Branco
+LOCATION:Castelo Branco\, Avenida Nuno Álvares\, Castelo Branco
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.8201;-7.4925
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira Semanal de Castelo Branco
+LOCATION:Campo da Feira\, Castelo Branco
+DESCRIPTION:Feira ou mercado. 7h30–19h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.8272;-7.4785
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Festa da Senhora dos Aflitos (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Festa da Senhora dos Aflitos (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Festa da Senhora dos Aflitos (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Festa de Nossa Senhora da Saúde (Padrão\, Almaceda)
+LOCATION:Padrão\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9431;-7.6425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+SUMMARY:Festa de Nossa Senhora da Saúde (Padrão\, Almaceda)
+LOCATION:Padrão\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9431;-7.6425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290415
+DTEND;VALUE=DATE:20290416
+SUMMARY:Festa de Nossa Senhora da Saúde (Padrão\, Almaceda)
+LOCATION:Padrão\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9431;-7.6425
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festa de Nossa Senhora das Dores (Paiágua\, Almaceda)
+LOCATION:Paiágua\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9646;-7.7026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+SUMMARY:Festa de Nossa Senhora das Dores (Paiágua\, Almaceda)
+LOCATION:Paiágua\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9646;-7.7026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290902
+DTEND;VALUE=DATE:20290903
+SUMMARY:Festa de Nossa Senhora das Dores (Paiágua\, Almaceda)
+LOCATION:Paiágua\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.9646;-7.7026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Festa de Nossa Senhora de Lurdes (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Festa de Nossa Senhora de Lurdes (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:Festa de Nossa Senhora de Lurdes (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:Festa de Nossa Senhora de Lurdes (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-6@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290210
+DTEND;VALUE=DATE:20290211
+SUMMARY:Festa de Nossa Senhora de Lurdes (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-6@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290211
+DTEND;VALUE=DATE:20290212
+SUMMARY:Festa de Nossa Senhora de Lurdes (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Festa de Santo Estêvão (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:Festa de Santo Estêvão (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Festa de Santo Estêvão (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de São Pedro (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280806
+DTEND;VALUE=DATE:20280807
+SUMMARY:Festa de São Pedro (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-8@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290805
+DTEND;VALUE=DATE:20290806
+SUMMARY:Festa de São Pedro (Rochas de Cima\, Almaceda)
+LOCATION:Rochas de Cima\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0466;-7.6586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Festa de São Salvador (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Festa de São Salvador (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-9@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280819
+DTEND;VALUE=DATE:20280820
+SUMMARY:Festa de São Salvador (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-9@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:Festa de São Salvador (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-9@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290818
+DTEND;VALUE=DATE:20290819
+SUMMARY:Festa de São Salvador (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-9@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290819
+DTEND;VALUE=DATE:20290820
+SUMMARY:Festa de São Salvador (Rochas de Baixo\, Almaceda)
+LOCATION:Rochas de Baixo\, Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0031;-7.6607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Festa em Honra da Senhora da Graça (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280604
+DTEND;VALUE=DATE:20280605
+SUMMARY:Festa em Honra da Senhora da Graça (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-10@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290520
+DTEND;VALUE=DATE:20290521
+SUMMARY:Festa em Honra da Senhora da Graça (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Festa em Honra de Santo António (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280423
+DTEND;VALUE=DATE:20280424
+SUMMARY:Festa em Honra de Santo António (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-11@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290408
+DTEND;VALUE=DATE:20290409
+SUMMARY:Festa em Honra de Santo António (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Festa em Honra de São Sebastião (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20280123
+DTEND;VALUE=DATE:20280124
+SUMMARY:Festa em Honra de São Sebastião (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-12@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20290121
+DTEND;VALUE=DATE:20290122
+SUMMARY:Festa em Honra de São Sebastião (Almaceda)
+LOCATION:Almaceda\, Castelo Branco
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0072;-7.6617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto de Escalos de Cima
+LOCATION:Escalos de Cima\, Castelo Branco
+DESCRIPTION:Festa. a partir das 19h30. Mais: https://decaminho.pt/fim-
+ de-semana/
+GEO:39.9298;-7.4043
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-14@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado de Alcains
+LOCATION:Alcains\, Mercado\, Castelo Branco
+DESCRIPTION:Feira ou mercado. 5h30–14h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:39.9151;-7.4615
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-branco-15@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Castelo Branco
+LOCATION:Castelo Branco\, Castelo Branco
+DESCRIPTION:Feira ou mercado. 7h30–18h (piso -1: segunda e sábado 7
+ h30–15h). Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.822;-7.4937
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

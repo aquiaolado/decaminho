@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Peniche (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:peniche-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Antiguidades e Velharias de Peniche
+LOCATION:Peniche\, Travessa de Figueiredo Faria\, Peniche
+DESCRIPTION:Feira ou mercado. Manhã. Data por confirmar: confirma ant
+ es de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.3569;-9.3787
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Festa de Ferrel
+LOCATION:Ferrel\, Peniche
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.3644;-9.3161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Festa de Ferrel
+LOCATION:Ferrel\, Peniche
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.3644;-9.3161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de Ferrel
+LOCATION:Ferrel\, Peniche
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.3644;-9.3161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Ferrel
+LOCATION:Ferrel\, Peniche
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.3644;-9.3161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-1@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Festa de Ferrel
+LOCATION:Ferrel\, Peniche
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.3644;-9.3161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-1@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Festa de Ferrel
+LOCATION:Ferrel\, Peniche
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:39.3644;-9.3161
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:peniche-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA,SU
+SUMMARY:Mercado Municipal de Peniche
+LOCATION:Peniche\, Mercado Municipal (Rua Arquiteto Paulino Montez)\, 
+ Peniche
+DESCRIPTION:Feira ou mercado. 7h–13h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.3604;-9.3802
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

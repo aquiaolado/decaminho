@@ -1,0 +1,131 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Mortágua (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:mortagua-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Festival da Francesinha na Felgueira (Mortágua)
+LOCATION:Felgueira\, Mortágua
+DESCRIPTION:Festa. 19h–23h45. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:40.4592;-8.1954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Magusto de Vila Gosendo
+LOCATION:Vila Gosendo\, Mortágua
+DESCRIPTION:Festa. 15h–20h45. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:40.3972;-8.2287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Magusto de Vila Nova (Sobral\, Mortágua)
+LOCATION:Vila Nova\, Mortágua
+DESCRIPTION:Festa. 15h–20h45. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:40.3972;-8.2287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercadinho de Natal e Festival de Sopas de Vila Nova
+LOCATION:Vila Nova (Sobral)\, sede da ARCD Vila Nova\, Mortágua
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.4118;-8.2187
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercadinho de Natal e Festival de Sopas de Vila Nova
+LOCATION:Vila Nova (Sobral)\, sede da ARCD Vila Nova\, Mortágua
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.4118;-8.2187
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mercadinho de Natal e Festival de Sopas de Vila Nova
+LOCATION:Vila Nova (Sobral)\, sede da ARCD Vila Nova\, Mortágua
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.4118;-8.2187
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mercadinho de Natal e Festival de Sopas de Vila Nova
+LOCATION:Vila Nova (Sobral)\, sede da ARCD Vila Nova\, Mortágua
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.4118;-8.2187
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado de Produtos da Terra de Mortágua
+LOCATION:Mercado Municipal\, Mortágua
+DESCRIPTION:Feira ou mercado. 7h30–13h. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3972;-8.2287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Mortágua
+LOCATION:Mortágua\, Avenida Dr. José Assis e Santos\, Mortágua
+DESCRIPTION:Feira ou mercado. 8h–13h30. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:40.3973;-8.2298
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mortagua-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:São Martinho em Chão Miúdo – Magusto e Baile
+LOCATION:Chão Miúdo\, Mortágua
+DESCRIPTION:Festa. 19h–23h45. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:40.4393;-8.1983
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

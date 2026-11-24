@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Almodôvar (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:almodovar-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Festa de Santo Amaro (Almodôvar)
+LOCATION:Almodôvar\, Almodôvar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.5194;-8.0779
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almodovar-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Festa de São Pedro (Almodôvar)
+LOCATION:Almodôvar\, Almodôvar
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.51;-8.06
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almodovar-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:São Martinho em Santa Clara-a-Nova (Almodôvar)
+LOCATION:Santa Clara-a-Nova\, Pavilhão Multiusos\, Almodôvar
+DESCRIPTION:Festa. 20h00. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.4889;-8.1447
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

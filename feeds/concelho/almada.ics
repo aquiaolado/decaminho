@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Almada (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:almada-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Almada Green Market
+LOCATION:Charneca de Caparica\, Parque Urbano\, Almada
+DESCRIPTION:Feira ou mercado. 10h00–17h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.6101;-9.1894
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Almada Green Market
+LOCATION:Charneca de Caparica\, Parque Urbano\, Almada
+DESCRIPTION:Feira ou mercado. 10h00–17h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.6101;-9.1894
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira de Levante do Feijó
+LOCATION:Feijó\, Rua Joaquim Pires Jorge (Zona Industrial do Feijó)\
+ , Almada
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.653;-9.1666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Feira de Usados Des-tra-lhar (Cine Incrível)
+LOCATION:Almada Velha\, Cine Incrível (Incrível Almadense)\, Almada
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.6797;-9.158
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=MONTHLY;BYDAY=3SU,5SU
+SUMMARY:Feira de Velharias e Antiguidades da Costa da Caparica
+LOCATION:Costa da Caparica\, Praça da Liberdade\, Almada
+DESCRIPTION:Feira ou mercado. 9h–18h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6441;-9.2335
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio de Almada
+LOCATION:Praça das Forças Armadas\, Almada
+DESCRIPTION:Feira ou mercado. 9h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6803;-9.1558
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio de Cacilhas
+LOCATION:Cacilhas\, Almada
+DESCRIPTION:Feira ou mercado. 9h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6808;-9.1492
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado da Horta de Almada
+LOCATION:Almada\, Almada
+DESCRIPTION:Feira ou mercado. 10h–18h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6488;-9.1646
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Mercado de Trocas de Almada
+LOCATION:Solar dos Zagallos\, Almada
+DESCRIPTION:Feira ou mercado. a partir das 14h30. Data por confirmar: 
+ confirma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6501;-9.19
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Charneca de Caparica
+LOCATION:Charneca de Caparica\, Almada
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6285;-9.1974
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Costa da Caparica
+LOCATION:Costa da Caparica\, Almada
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6445;-9.2336
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Cova da Piedade
+LOCATION:Cova da Piedade\, Av. da Fundação\, Almada
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6699;-9.1611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-11@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Sobreda
+LOCATION:Sobreda\, Almada
+DESCRIPTION:Feira ou mercado. 8h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6501;-9.1897
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-12@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Trafaria
+LOCATION:Trafaria\, Almada
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6721;-9.2334
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-13@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Almada
+LOCATION:Almada\, Praça do Comércio\, Almada
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.682;-9.1557
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-14@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal do Feijó
+LOCATION:Feijó\, Rua Dr. António Elvas\, Almada
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6544;-9.1583
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:almada-15@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal do Monte de Caparica
+LOCATION:Monte de Caparica\, Almada
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6637;-9.1982
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

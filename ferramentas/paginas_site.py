@@ -143,6 +143,39 @@ IDAS = [('Lisboa', x) for x in ('Porto', 'Faro', 'Coimbra', 'Évora', 'Tomar', '
        [('Coimbra', 'Viseu'), ('Coimbra', 'Tomar'), ('Coimbra', 'Leiria'), ('Coimbra', 'Guarda'), ('Évora', 'Faro'), ('Évora', 'Beja'),
         ('Évora', 'Elvas'), ('Faro', 'Lagos'), ('Braga', 'Viana do Castelo')]
 
+# idas alargadas (24 nov 2026, estratégia de crescimento, bloco 10): mais 22 terras e pares automáticos até 150 idas (300 páginas,
+# nos dois sentidos). Coordenadas das terras novas: o centro do concelho no concelhos.js. Peso: Lisboa e Porto 5, capitais de distrito 3, outras 2;
+# entre 35 e 320 km em linha reta; os pares com mais peso e menos distância primeiro. As 41 idas feitas à mão ficam primeiro.
+MAIS_TERRAS = ['Figueira da Foz', 'Caldas da Rainha', 'Covilhã', 'Ponte de Lima', 'Tavira', 'Sines', 'Mértola', 'Mirandela', 'Amarante', 'Vila Nova de Foz Côa',
+               'Batalha', 'Alcobaça', 'Marvão', 'Estremoz', 'Peso da Régua', 'Torres Vedras', 'Cascais', 'Mafra', 'Vila Viçosa', 'Ourém', 'Silves', 'Barcelos']
+CAPITAIS = {'Coimbra', 'Braga', 'Faro', 'Évora', 'Aveiro', 'Viseu', 'Leiria', 'Setúbal', 'Viana do Castelo', 'Vila Real', 'Bragança', 'Guarda', 'Castelo Branco', 'Portalegre', 'Santarém', 'Beja'}
+N_IDAS = 150
+
+
+def _alargar_idas():
+    import math
+    try:
+        s = (raiz / 'concelhos.js').read_text(encoding='utf-8'); C = json.loads(s[s.index('{'):s.rindex('}') + 1])['c']
+    except (OSError, ValueError): return
+    cen = {c[0]: (c[2], c[3]) for c in C}
+    for t in MAIS_TERRAS:
+        if t in cen and t not in CIDADES: CIDADES[t] = cen[t]
+    w = lambda c: 5 if c in ('Lisboa', 'Porto') else 3 if c in CAPITAIS else 2
+    km = lambda a, b: math.hypot((CIDADES[a][0] - CIDADES[b][0]) * 110.6, (CIDADES[a][1] - CIDADES[b][1]) * 85.5)
+    feitas = {frozenset(p) for p in IDAS}; cand = []
+    nomes = sorted(CIDADES)
+    for i, a in enumerate(nomes):
+        for b in nomes[i + 1:]:
+            if frozenset((a, b)) in feitas: continue
+            d = km(a, b)
+            if 35 <= d <= 320: cand.append((-(w(a) + w(b)) + d / 120, a, b))
+    cand.sort()
+    for _, a, b in cand[:max(0, N_IDAS - len(IDAS))]:
+        IDAS.append((a, b) if w(a) >= w(b) else (b, a))
+
+
+_alargar_idas()
+
 # passagens pelo meio, para o corredor seguir o caminho habitual
 VIA = {('Lisboa', 'Porto'): ['Leiria', 'Coimbra', 'Aveiro'], ('Lisboa', 'Faro'): ['Setúbal', 'Beja'], ('Lisboa', 'Aveiro'): ['Leiria', 'Coimbra'],
        ('Lisboa', 'Viseu'): ['Santarém', 'Coimbra'], ('Lisboa', 'Guarda'): ['Santarém', 'Castelo Branco'], ('Porto', 'Faro'): ['Coimbra', 'Leiria', 'Santarém', 'Évora', 'Beja'],
@@ -362,14 +395,14 @@ def estradas_paginas(M, PORQUE):
     bons = [m for m in M if valor(m) >= 7]
     grade = defaultdict(list)
     for m in bons: grade[(int(m['lat'] * 10), int(m['lon'] * 10))].append(m)
-    def sitios(la, lo):
+    def sitios(la, lo, n=3):
         out = []
         for a in (-1, 0, 1):
             for b in (-1, 0, 1):
                 for m in grade.get((int(la * 10) + a, int(lo * 10) + b), []):
                     x = d(la, lo, m['lat'], m['lon'])
                     if x <= 7: out.append((valor(m) - x * .7, x, m))
-        out.sort(key=lambda r: -r[0]); return out[:3]
+        out.sort(key=lambda r: -r[0]); return out[:n]
     minutos = lambda x: max(2, round(x * 1.35 / 45 * 60 + 1))
     por = defaultdict(dict)
     for e_, la, lo, ref, dest, ordem in S['s']:
@@ -379,7 +412,7 @@ def estradas_paginas(M, PORQUE):
     for e_, (ref_e, hw) in enumerate(S['e']):
         if not re.match(r'(A|IC|IP|VR|VCI|CRIL|CREL)', ref_e): continue  # as estradas nacionais com um ou outro nó não têm página
         L = sorted(por[e_].values())
-        linhas, n_bons, usados = [], 0, set()
+        linhas, n_bons, usados, subs = [], 0, set(), []
         for ordem, ref, dest, la, lo in L:
             st = sitios(la, lo)
             rot = (f'Saída {e(ref)}' + (f', {e(dest)}' if dest else '')) if ref else (f'Saída para {e(dest)}' if dest else 'Saída')
@@ -391,6 +424,11 @@ def estradas_paginas(M, PORQUE):
                 ln = f'<a href="../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else e(nome(m))
                 itens.append(f'{ln} <span class="note">· {e(m["conc"])} · {e(m["classif"])} · a {f"{x:.1f}".replace(".", ",")} km da saída (uns {minutos(x)} min)</span>')
             m0 = st[0][2]
+            # página própria da saída (bloco 10, 24 nov 2026): só com 2 ou mais sítios que valem o desvio
+            if len(st) >= 2:
+                ss = slug(f'saida-{ref}-{dest}' if ref else f'saida-{dest or ordem}')
+                if ss not in usados:
+                    usados.add(ss); subs.append((ss, ref, dest, la, lo)); rot = f'<a href="{ss}/">{rot}</a>'
             linhas.append(f'<li><b>{rot}</b><br>' + '<br>'.join(itens) + (f'<br><i>{e(pq[m0["qid"]])}</i>' if pq.get(m0['qid']) else '') + '</li>')
         if n_bons < 2: continue
         tipo = 'autoestrada' if ref_e.startswith('A') else 'via rápida'
@@ -406,6 +444,23 @@ def estradas_paginas(M, PORQUE):
         pth = raiz / u; pth.mkdir(parents=True, exist_ok=True)
         (pth / 'index.html').write_text(pagina('../../', tit, desc, '\n'.join(corpo), u, ld), encoding='utf-8')
         urls.append(u); lista.append((ref_e, u, n_bons, tipo))
+        for ss, ref, dest, la, lo in subs:
+            st = sitios(la, lo, 6); us = f'{u}{ss}/'
+            nome_s = (f'Saída {ref} da {ref_e}' if ref else f'Saída da {ref_e}') + (f' ({dest})' if dest else '')
+            itens = []
+            for v, x, m in st:
+                ln = f'<a href="../../../{m["url"]}">{e(nome(m))}</a>' if 'url' in m else e(nome(m))
+                itens.append(f'<li><b>{ln}</b> <span class="note">· {e(m["conc"])} · {e(m["classif"])} · a {f"{x:.1f}".replace(".", ",")} km (uns {minutos(x)} min) · {e(tempo_visita(m))}</span>'
+                             + (f'<br>{e(pq[m["qid"]])}' if pq.get(m['qid']) else '') + '</li>')
+            dsc = f'{nome_s}: {len(st)} sítios que valem o desvio a menos de 7 km, de {nome(st[0][2])} a {nome(st[-1][2])}, e quanto tempo pede cada um.'
+            cs = [f'<h2>{e(nome_s)}: o que ver perto</h2>', f'<p class="lead">Vale a pena sair aqui? A menos de 7 km desta saída da {e(ref_e)} há {len(st)} sítios que merecem a paragem.</p>', '<ol>'] + itens + ['</ol>',
+                  f'<p><a class="btn" href="../../../#ver={la},{lo}"><b>Abrir no mapa, à volta da saída</b></a></p>',
+                  f'<p class="note">Tempos aproximados pela estrada. Saídas: OpenStreetMap (ODbL).</p><p><a href="../">A {e(ref_e)}, saída a saída</a> · <a href="../../">Outras estradas</a></p>']
+            pth = raiz / us; pth.mkdir(parents=True, exist_ok=True)
+            (pth / 'index.html').write_text(pagina('../../../', f'{nome_s}: o que ver perto', dsc, '\n'.join(cs), us, {'@context': 'https://schema.org', '@type': 'ItemList', 'name': nome_s, 'url': SITE + us,
+                'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': nome(m)} for i, (_, _, m) in enumerate(st)]}, next((m['img'] for _, _, m in st if m.get('img')), None),
+                migalhas=[('Estradas', 'estradas/'), (ref_e, u), (nome_s, us)]), encoding='utf-8')
+            urls.append(us)
     if not lista: return []
     ordem = lambda r: (r[0][:1] != 'A', re.sub(r'\d+', '', r[0]), int(re.sub(r'\D', '', r[0]) or 0))
     corpo = ['<h2>Estradas, saída a saída</h2>', '<p class="lead">Vai por autoestrada ou via rápida? Em cada saída, o que vale a pena a poucos minutos, e quanto tempo se perde. '
@@ -789,7 +844,9 @@ def main():
     urls += u_par
     import paginas_seo  # passeios «X em 2 horas», «O que é um…» e santos (24 nov 2026)
     urls += paginas_seo.gerar(raiz, M, pagina, e, slug, norm, curto, SITE)
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/'] + (['estradas/'] if 'estradas/' in urls else []) + (['paragens/'] if 'paragens/' in urls else []) + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/'})
+    import paginas_zonas  # temas por zona e estações de comboio (24 nov 2026, blocos 10 e 11)
+    urls += paginas_zonas.gerar(raiz, M, pagina, e, slug, norm, curto, SITE, PORQUE, CIDADES)
+    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/'] + [x for x in ('estradas/', 'paragens/', 'zonas/', 'estacoes/') if x in urls] + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/', 'zonas/', 'estacoes/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(len(v) for v in MONT.por_conc.values()) if MONT.ok else 0} freguesias, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))

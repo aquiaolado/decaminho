@@ -1,0 +1,493 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Oeiras (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:oeiras-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Aldeia de Natal do Bairro Luta Pela Casa (Carnaxide)
+LOCATION:Carnaxide\, recinto das festas do Bairro Luta Pela Casa\, Oei
+ ras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7255;-9.2463
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Arraial Popular de Porto Salvo
+LOCATION:Porto Salvo\, Largo da Sociedade de Instrução Musical\, Oei
+ ras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Arraial Popular de Porto Salvo
+LOCATION:Porto Salvo\, Largo da Sociedade de Instrução Musical\, Oei
+ ras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Ceia de Reis de Porto Salvo
+LOCATION:Porto Salvo\, Centro Cultural da Lage\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira da Bagageira de Queluz de Baixo
+LOCATION:Queluz de Baixo\, Oeiras
+DESCRIPTION:Feira ou mercado. 10h–17h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7425;-9.2683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Artesanato de Paço de Arcos
+LOCATION:Paço de Arcos\, Praceta Dionísio Matias (junto ao Mercado M
+ un\, Oeiras
+DESCRIPTION:Feira ou mercado. 9h30–17h30. Data por confirmar: confir
+ ma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6953;-9.2934
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira de Artesanato Paço – Jardim Municipal
+LOCATION:Paço de Arcos\, Jardim Municipal\, Oeiras
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6894;-9.3151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Velharias de Paço de Arcos
+LOCATION:Oeiras (Paço de Arcos)\, Jardim Municipal\, Oeiras
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6894;-9.3151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Velharias e Antiguidades de Oeiras
+LOCATION:Oeiras\, Jardim Municipal\, Oeiras
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.6894;-9.3151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU
+SUMMARY:Feira de Velharias e Artesanato de Algés
+LOCATION:Oeiras (Algés)\, Jardim Municipal\, Oeiras
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.7078;-9.2289
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Festa de Santa Catarina (Carnaxide)
+LOCATION:Carnaxide\, parque de estacionamento da Piscina Municipal de 
+ \, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7213;-9.2214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Festa de Santa Catarina (Carnaxide)
+LOCATION:Carnaxide\, parque de estacionamento da Piscina Municipal de 
+ \, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7213;-9.2214
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festa de São Martinho de Algés\, Linda-a-Velha e Cruz Quebra
+ da-Dafundo
+LOCATION:Oeiras (Algés\, Linda-a-Velha e Cruz Quebrada-Dafundo)\, tr
+ ês \, Oeiras
+DESCRIPTION:Festa. 11h–22h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7114;-9.2408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festa de São Martinho de Algés\, Linda-a-Velha e Cruz Quebra
+ da-Dafundo
+LOCATION:Oeiras (Algés\, Linda-a-Velha e Cruz Quebrada-Dafundo)\, tr
+ ês \, Oeiras
+DESCRIPTION:Festa. 11h–22h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7114;-9.2408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-10@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Festa de São Martinho de Algés\, Linda-a-Velha e Cruz Quebra
+ da-Dafundo
+LOCATION:Oeiras (Algés\, Linda-a-Velha e Cruz Quebrada-Dafundo)\, tr
+ ês \, Oeiras
+DESCRIPTION:Festa. 11h–22h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7114;-9.2408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-10@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Festa de São Martinho de Algés\, Linda-a-Velha e Cruz Quebra
+ da-Dafundo
+LOCATION:Oeiras (Algés\, Linda-a-Velha e Cruz Quebrada-Dafundo)\, tr
+ ês \, Oeiras
+DESCRIPTION:Festa. 11h–22h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7114;-9.2408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-10@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Festa de São Martinho de Algés\, Linda-a-Velha e Cruz Quebra
+ da-Dafundo
+LOCATION:Oeiras (Algés\, Linda-a-Velha e Cruz Quebrada-Dafundo)\, tr
+ ês \, Oeiras
+DESCRIPTION:Festa. 11h–22h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7114;-9.2408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festa de São Martinho de Oeiras
+LOCATION:Largo 5 de Outubro (Oeiras) a 7 nov\, Parque Anjos (Algés) a
+  \, Oeiras
+DESCRIPTION:Festa. 11h00-22h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.69;-9.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festa de São Martinho de Oeiras
+LOCATION:Largo 5 de Outubro (Oeiras) a 7 nov\, Parque Anjos (Algés) a
+  \, Oeiras
+DESCRIPTION:Festa. 11h00-22h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.69;-9.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-11@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Festa de São Martinho de Oeiras
+LOCATION:Largo 5 de Outubro (Oeiras) a 7 nov\, Parque Anjos (Algés) a
+  \, Oeiras
+DESCRIPTION:Festa. 11h00-22h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.69;-9.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-11@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Festa de São Martinho de Oeiras
+LOCATION:Largo 5 de Outubro (Oeiras) a 7 nov\, Parque Anjos (Algés) a
+  \, Oeiras
+DESCRIPTION:Festa. 11h00-22h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.69;-9.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-11@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Festa de São Martinho de Oeiras
+LOCATION:Largo 5 de Outubro (Oeiras) a 7 nov\, Parque Anjos (Algés) a
+  \, Oeiras
+DESCRIPTION:Festa. 11h00-22h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.69;-9.31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Festa em Honra de Nossa Senhora da Paz (Bairro dos Navegadores
+ \, Porto Salvo)
+LOCATION:Porto Salvo\, Bairro dos Navegadores\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7304;-9.3155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Festa em Honra de Nossa Senhora da Paz (Bairro dos Navegadores
+ \, Porto Salvo)
+LOCATION:Porto Salvo\, Bairro dos Navegadores\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7304;-9.3155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-12@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Festa em Honra de Nossa Senhora da Paz (Bairro dos Navegadores
+ \, Porto Salvo)
+LOCATION:Porto Salvo\, Bairro dos Navegadores\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7304;-9.3155
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Festas de Nossa Senhora de Porto Salvo (Oeiras)
+LOCATION:Porto Salvo\, junto ao Mercado\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-13@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Festas de Nossa Senhora de Porto Salvo (Oeiras)
+LOCATION:Porto Salvo\, junto ao Mercado\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-13@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Festas de Nossa Senhora de Porto Salvo (Oeiras)
+LOCATION:Porto Salvo\, junto ao Mercado\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-13@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Festas de Nossa Senhora de Porto Salvo (Oeiras)
+LOCATION:Porto Salvo\, junto ao Mercado\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-13@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Festas de Nossa Senhora de Porto Salvo (Oeiras)
+LOCATION:Porto Salvo\, junto ao Mercado\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Inauguração das Luzes de Natal de Porto Salvo
+LOCATION:Porto Salvo\, junto ao Mercado Municipal\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-15@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercadinho da Rua do Comércio (Porto Salvo)
+LOCATION:Porto Salvo\, Rua do Comércio\, Oeiras
+DESCRIPTION:Feira ou mercado. 10h–13h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7223;-9.3068
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercadinho da Rua do Comércio (Porto Salvo)
+LOCATION:Porto Salvo\, Rua do Comércio\, Oeiras
+DESCRIPTION:Feira ou mercado. 10h–13h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7223;-9.3068
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-16@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio de Algés
+LOCATION:Jardim de Algés\, Oeiras
+DESCRIPTION:Feira ou mercado. 9h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.6991;-9.232
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Porto Salvo à Mesa
+LOCATION:Porto Salvo\, Centro Social e Paroquial de Nossa Senhora de P
+ \, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Porto Salvo Natal em Família
+LOCATION:Porto Salvo e Aldeia do Meio\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-18@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Porto Salvo Natal em Família
+LOCATION:Porto Salvo e Aldeia do Meio\, Oeiras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Porto Salvo Provas e Sabores
+LOCATION:Porto Salvo\, Largo da Sociedade de Instrução Musical\, Oei
+ ras
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7294;-9.3036
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oeiras-20@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Queijas Market
+LOCATION:Queijas\, Mercado de Queijas (Rua Duque de Terceira)\, Oeiras
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7198;-9.2633
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

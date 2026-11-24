@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Santa Marta de Penaguião (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira Berço D’Ouro
+LOCATION:São Miguel de Lobrigos\, Praça do Município/Alameda 13 de 
+ jan\, Santa Marta de Penaguião
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:41.2102;-7.7876
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festa de Nossa Senhora da Guia (Santa Marta de Penaguião)
+LOCATION:Santa Marta de Penaguião\, vila\, Santa Marta de Penaguião
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.21;-7.7847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Semana Cultural e Dia do Município de Santa Marta de Penagui
+ ão
+LOCATION:Santa Marta de Penaguião\, vila\, Santa Marta de Penaguião
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.21;-7.7847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Semana Cultural e Dia do Município de Santa Marta de Penagui
+ ão
+LOCATION:Santa Marta de Penaguião\, vila\, Santa Marta de Penaguião
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.21;-7.7847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Semana Cultural e Dia do Município de Santa Marta de Penagui
+ ão
+LOCATION:Santa Marta de Penaguião\, vila\, Santa Marta de Penaguião
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.21;-7.7847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Semana Cultural e Dia do Município de Santa Marta de Penagui
+ ão
+LOCATION:Santa Marta de Penaguião\, vila\, Santa Marta de Penaguião
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.21;-7.7847
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santa-marta-de-penaguiao-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Semana Cultural e Dia do Município de Santa Marta de Penagui
+ ão
+LOCATION:Santa Marta de Penaguião\, vila\, Santa Marta de Penaguião
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.21;-7.7847
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,276 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Estremoz (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:estremoz-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Cozinha dos Ganhões 2026 (Estremoz)
+LOCATION:Estremoz\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.84;-7.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Cozinha dos Ganhões 2026 (Estremoz)
+LOCATION:Estremoz\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.84;-7.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Cozinha dos Ganhões 2026 (Estremoz)
+LOCATION:Estremoz\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.84;-7.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Cozinha dos Ganhões 2026 (Estremoz)
+LOCATION:Estremoz\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.84;-7.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Cozinha dos Ganhões 2026 (Estremoz)
+LOCATION:Estremoz\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.84;-7.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-0@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Cozinha dos Ganhões 2026 (Estremoz)
+LOCATION:Estremoz\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.84;-7.59
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira de Antiguidades e Velharias de Estremoz
+LOCATION:Estremoz\, Rossio Marquês de Pombal\, Estremoz
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.8436;-7.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Festas da Cidade de Estremoz
+LOCATION:Estremoz\, centro da cidade\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festas da Cidade de Estremoz
+LOCATION:Estremoz\, centro da cidade\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Festas do Mato (Glória)
+LOCATION:Glória\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7987;-7.5469
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Festas do Mato (Glória)
+LOCATION:Glória\, Estremoz
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7987;-7.5469
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Magusto de São Martinho «Castanhas e Cantigas» (Estremoz)
+LOCATION:Estremoz\, Rossio Marquês de Pombal\, Estremoz
+DESCRIPTION:Festa. 14h30. Data por confirmar: confirma antes de ir. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:38.8436;-7.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado de Levante de Estremoz
+LOCATION:Estremoz\, Parque de Feiras e Exposições\, Estremoz
+DESCRIPTION:Feira ou mercado. 6h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.8438;-7.5761
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Tradicional de Estremoz
+LOCATION:Estremoz\, Rossio Marquês de Pombal\, Estremoz
+DESCRIPTION:Feira ou mercado. 7h30–13h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:38.8436;-7.5865
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Naturest – Feira da Caça\, Pesca e Atividades na Natureza (
+ Estremoz)
+LOCATION:Estremoz\, Pavilhão C do Parque de Feiras\, Estremoz
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Naturest – Feira da Caça\, Pesca e Atividades na Natureza (
+ Estremoz)
+LOCATION:Estremoz\, Pavilhão C do Parque de Feiras\, Estremoz
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Naturest – Feira da Caça\, Pesca e Atividades na Natureza (
+ Estremoz)
+LOCATION:Estremoz\, Pavilhão C do Parque de Feiras\, Estremoz
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Naturest – Feira da Caça\, Pesca e Atividades na Natureza (
+ Estremoz)
+LOCATION:Estremoz\, Pavilhão C do Parque de Feiras\, Estremoz
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-7@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Naturest – Feira da Caça\, Pesca e Atividades na Natureza (
+ Estremoz)
+LOCATION:Estremoz\, Pavilhão C do Parque de Feiras\, Estremoz
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-7@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Naturest – Feira da Caça\, Pesca e Atividades na Natureza (
+ Estremoz)
+LOCATION:Estremoz\, Pavilhão C do Parque de Feiras\, Estremoz
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Romaria a Cavalo de Estremoz a Vila Viçosa
+LOCATION:Estremoz\, Rossio (partida) até Vila Viçosa\, Estremoz
+DESCRIPTION:Festa. a partir das 8h15. Data por confirmar: confirma ant
+ es de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:estremoz-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Romaria a Cavalo de Estremoz a Vila Viçosa
+LOCATION:Estremoz\, Rossio (partida) até Vila Viçosa\, Estremoz
+DESCRIPTION:Festa. a partir das 8h15. Data por confirmar: confirma ant
+ es de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.8433;-7.5869
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

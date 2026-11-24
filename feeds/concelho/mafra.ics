@@ -1,0 +1,238 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Mafra (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:mafra-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Arraial de São Pedro (Mafra)
+LOCATION:Mafra\, Mafra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9385;-9.333
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira da Malveira
+LOCATION:Malveira\, Mafra
+DESCRIPTION:Feira ou mercado. 7h–16h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9286;-9.258
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Feira da Murgeira ou dos Alhos (Mafra)
+LOCATION:Mafra\, Murgeira\, Mafra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9573;-9.3157
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Feira de Santiago ou dos Alhos (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Feira de Santo André (Mafra)
+LOCATION:Mafra\, Mafra
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9365;-9.3377
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=1,2,3,4,5,6,9,10,11,12
+SUMMARY:Feira do Destralhe da Malveira
+LOCATION:Malveira\, Largo Dr. Mário Madeira\, Mafra
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9286;-9.258
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Festa de Nossa Senhora do Livramento (Gonçalvinhos)
+LOCATION:Gonçalvinhos\, Mafra\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9506;-9.3496
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festas de Nossa Senhora da Conceição (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festas de Nossa Senhora da Lapa (Barreiralva)
+LOCATION:Barreiralva\, Mafra\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9749;-9.3281
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Festas de Nossa Senhora do Ó (Carvoeira)
+LOCATION:Carvoeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9428;-9.3966
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festas de Nossa Senhora do Rosário (Azenhas dos Tanoeiros)
+LOCATION:Azenhas dos Tanoeiros\, Encarnação\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.0559;-9.3855
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Festas de Nossa Senhora Mãe de Deus (Barril)
+LOCATION:Barril\, Encarnação\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.0403;-9.3759
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Festas de São Domingos da Fanga da Fé (Encarnação)
+LOCATION:Encarnação\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.0311;-9.3682
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Festas de São Pedro (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-13@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Festas de São Pedro (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Festas de São Sebastião (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Festas de São Vicente (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Festival da Sardinha (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-16@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festival da Sardinha (Ericeira)
+LOCATION:Ericeira\, Mafra
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9632;-9.4171
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mafra-17@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado Mensal da Encarnação
+LOCATION:Encarnação\, Mafra
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.0311;-9.3682
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

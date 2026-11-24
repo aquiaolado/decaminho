@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Idanha-a-Nova (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:idanha-a-nova-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira do mês
+LOCATION:Oledo\, Rua do Calvário\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.9713;-7.2996
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+RRULE:FREQ=MONTHLY;BYDAY=2WE
+SUMMARY:Feira mensal da Zebreira
+LOCATION:Zebreira\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.8456;-7.0703
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira mensal de Aldeia de Santa Margarida
+LOCATION:Aldeia de Santa Margarida\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.9261;-7.2436
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=MONTHLY;BYDAY=4TH
+SUMMARY:Feira mensal de Idanha-a-Nova
+LOCATION:Idanha-a-Nova\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.92;-7.24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira mensal de Medelim
+LOCATION:Medelim\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.0486;-7.1828
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=MONTHLY;BYDAY=3SA
+SUMMARY:Feira mensal de Monsanto
+LOCATION:Monsanto\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.0388;-7.1151
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira mensal de Penha Garcia
+LOCATION:Penha Garcia\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.0423;-7.0164
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira mensal de Salvaterra do Extremo
+LOCATION:Salvaterra do Extremo\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.8838;-6.9143
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Feira mensal de São Miguel d'Acha
+LOCATION:São Miguel d'Acha\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.0157;-7.3223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+RRULE:FREQ=MONTHLY;BYDAY=2TU
+SUMMARY:Feira mensal do Ladoeiro
+LOCATION:Ladoeiro\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.8345;-7.2608
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+RRULE:FREQ=MONTHLY;BYDAY=1WE
+SUMMARY:Feira mensal do Rosmaninhal
+LOCATION:Rosmaninhal\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.7281;-7.0907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-11@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal das Termas de Monfortinho
+LOCATION:Termas de Monfortinho\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:39.9971;-6.8793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festival de Vinhos e Licores de São Miguel de Acha
+LOCATION:Idanha-a-Nova\, São Miguel de Acha\, Idanha-a-Nova
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0157;-7.3223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival de Vinhos e Licores de São Miguel de Acha
+LOCATION:Idanha-a-Nova\, São Miguel de Acha\, Idanha-a-Nova
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:40.0157;-7.3223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Festival de Vinhos e Licores de São Miguel de Acha
+LOCATION:São Miguel de Acha\, Idanha-a-Nova
+DESCRIPTION:Festa. a partir das 11h00. Data por confirmar: confirma an
+ tes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0157;-7.3223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-13@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Festival de Vinhos e Licores de São Miguel de Acha
+LOCATION:São Miguel de Acha\, Idanha-a-Nova
+DESCRIPTION:Festa. a partir das 11h00. Data por confirmar: confirma an
+ tes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0157;-7.3223
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:idanha-a-nova-14@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Municipal de Idanha-a-Nova (Mercado da Bio-Região)
+LOCATION:Idanha-a-Nova\, Mercado Municipal\, Idanha-a-Nova
+DESCRIPTION:Feira ou mercado. a partir das 8h. Mais: https://decaminho
+ .pt/fim-de-semana/
+GEO:39.9218;-7.2398
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

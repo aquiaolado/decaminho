@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Loures (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:loures-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=MONTHLY;BYDAY=4SA
+SUMMARY:Feira da Bagageira de Loures
+LOCATION:Loures\, Parque Major Rosa Bastos\, Loures
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.8316;-9.1714
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:loures-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira de Usados de Sacavém
+LOCATION:Sacavém\, recinto do Mercado de Levante\, Loures
+DESCRIPTION:Feira ou mercado. 8h–17h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.795;-9.0998
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:loures-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Festival das Sopas dos Bombeiros de Fanhões
+LOCATION:Fanhões\, Salão Nobre\, Loures
+DESCRIPTION:Festa. a partir das 18h30. Mais: https://decaminho.pt/fim-
+ de-semana/
+GEO:38.8821;-9.1528
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:loures-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio de Loures
+LOCATION:Loures\, Loures
+DESCRIPTION:Feira ou mercado. 9h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.8434;-9.1617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:loures-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Moscavide
+LOCATION:Moscavide\, Rua Mário Fernando Santos\, Loures
+DESCRIPTION:Feira ou mercado. 7h30–14h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:38.7775;-9.0994
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

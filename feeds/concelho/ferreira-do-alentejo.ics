@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Ferreira do Alentejo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:ferreira-do-alentejo-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+RRULE:FREQ=MONTHLY;BYDAY=3SA;BYMONTH=5,10
+SUMMARY:Feira da Ladra de Ferreira do Alentejo (3.º sábado de maio e
+  outubro)
+LOCATION:Ferreira do Alentejo\, Ferreira do Alentejo
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0619;-8.1109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ferreira-do-alentejo-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Festa de Nossa Senhora da Conceição (Ferreira do Alentejo)
+LOCATION:Ferreira do Alentejo\, vila\, Ferreira do Alentejo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.0585;-8.1138
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

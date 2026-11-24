@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Setúbal (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:setubal-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Antiguidades\, Velharias e Artesanato de Azeitão
+LOCATION:Azeitão\, Praça da República\, Setúbal
+DESCRIPTION:Feira ou mercado. 7h30–18h. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5187;-9.0137
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Há Magusto na Freguesia (São Sebastião\, Setúbal)
+LOCATION:Setúbal\, Jardim do Monte Belo\, Setúbal
+DESCRIPTION:Festa. abre qui. 12 às 20h30. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:38.5372;-8.8701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Há Magusto na Freguesia (São Sebastião\, Setúbal)
+LOCATION:Setúbal\, Jardim do Monte Belo\, Setúbal
+DESCRIPTION:Festa. abre qui. 12 às 20h30. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:38.5372;-8.8701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Há Magusto na Freguesia (São Sebastião\, Setúbal)
+LOCATION:Setúbal\, Jardim do Monte Belo\, Setúbal
+DESCRIPTION:Festa. abre qui. 12 às 20h30. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:38.5372;-8.8701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Há Magusto na Freguesia (São Sebastião\, Setúbal)
+LOCATION:Setúbal\, Jardim do Monte Belo\, Setúbal
+DESCRIPTION:Festa. abre qui. 12 às 20h30. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:38.5372;-8.8701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Biológico de Setúbal
+LOCATION:Largo José Afonso\, Setúbal
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.5215;-8.8988
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercado de Natal de Setúbal (Setúbal Natal)
+LOCATION:Setúbal\, Avenida Luísa Todi e Largo José Afonso\, Setúba
+ l
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5217;-8.8997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado de Natal de Setúbal (Setúbal Natal)
+LOCATION:Setúbal\, Avenida Luísa Todi e Largo José Afonso\, Setúba
+ l
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5217;-8.8997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Mercado de Natal de Setúbal (Setúbal Natal)
+LOCATION:Setúbal\, Avenida Luísa Todi e Largo José Afonso\, Setúba
+ l
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5217;-8.8997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-3@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercado de Natal de Setúbal (Setúbal Natal)
+LOCATION:Setúbal\, Avenida Luísa Todi e Largo José Afonso\, Setúba
+ l
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5217;-8.8997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-3@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercado de Natal de Setúbal (Setúbal Natal)
+LOCATION:Setúbal\, Avenida Luísa Todi e Largo José Afonso\, Setúba
+ l
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5217;-8.8997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-3@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercado de Natal de Setúbal (Setúbal Natal)
+LOCATION:Setúbal\, Avenida Luísa Todi e Largo José Afonso\, Setúba
+ l
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.5217;-8.8997
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,TU,WE,TH,FR,SA
+SUMMARY:Mercado do Livramento (Mercado Municipal de Setúbal)
+LOCATION:Setúbal\, Avenida Luísa Todi\, 163\, Setúbal
+DESCRIPTION:Feira ou mercado. 7h30–14h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:38.5234;-8.8963
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Mercado Mensal de Azeitão
+LOCATION:Azeitão\, Setúbal
+DESCRIPTION:Feira ou mercado. 9h–17h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.5174;-9.0087
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:setubal-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA,5SA
+SUMMARY:Mostra de Antiguidades e Velharias de Setúbal
+LOCATION:Setúbal\, Largo José Afonso\, Setúbal
+DESCRIPTION:Feira ou mercado. 9h–17h (abr.–set. até 19h). Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.5228;-8.8873
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

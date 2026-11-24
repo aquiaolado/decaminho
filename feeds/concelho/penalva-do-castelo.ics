@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Penalva do Castelo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:penalva-do-castelo-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira mensal do Mercado Local de Produtores (último sábado)
+LOCATION:Penalva do Castelo\, Mercado Municipal\, Penalva do Castelo
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.6744;-7.7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:penalva-do-castelo-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Local de Produtores de Penalva do Castelo
+LOCATION:Penalva do Castelo\, Mercado Municipal (zona delimitada de ce
+ \, Penalva do Castelo
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.6744;-7.7
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

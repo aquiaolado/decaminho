@@ -1,0 +1,533 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Vila Nova de Gaia (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA
+SUMMARY:Agrofojo Gaia
+LOCATION:Canidelo\, Quinta do Fojo\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. a partir das 15h. Data por confirmar: co
+ nfirma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1257;-8.639
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Antiguidades e Velharias de Grijó
+LOCATION:Vila Nova de Gaia (Grijó)\, Largo da Senhora da Hora\, Vila 
+ Nova de Gaia
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Feira de Artesanato Qualificado de Gaia
+LOCATION:Vila Nova de Gaia\, Avenida Diogo Leite\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:41.1381;-8.6116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU
+SUMMARY:Feira de Velharias de Gaia
+LOCATION:Vila Nova de Gaia\, Cais de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1379;-8.6193
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH,SA
+SUMMARY:Feira de Vilar do Paraíso (terça\, quinta e sábado)
+LOCATION:Vilar do Paraíso\, Largo do Jardim\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1065;-8.6153
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Afurada (sábado)
+LOCATION:Afurada\, Rua da Praia\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1448;-8.6463
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira semanal de Arcozelo (domingo)
+LOCATION:Arcozelo\, Lugar de Santa Maria Adelaide\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.055;-8.6399
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Avintes (sábado)
+LOCATION:Avintes\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.1054;-8.5507
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira semanal de Canidelo (domingo)
+LOCATION:Canidelo\, Rua do Nora\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1262;-8.6497
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira semanal de Carvalhos (quarta-feira)
+LOCATION:Carvalhos (Pedroso)\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 7h–16h30. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:41.0538;-8.5676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Quebrantões (sábado)
+LOCATION:Quebrantões\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1357;-8.5976
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festas em Honra de Nossa Senhora das Fontes (Serzedo)
+LOCATION:Serzedo\, Rua Nossa Senhora das Fontes\, junto à capela\, Vi
+ la Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0386;-8.6017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Festas em Honra de Nossa Senhora do Livramento (Serzedo)
+LOCATION:Serzedo\, Largo de Nossa Senhora do Livramento\, Vila Nova de
+  Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0478;-8.6172
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Festas em Honra de Nossa Senhora do Livramento (Serzedo)
+LOCATION:Serzedo\, Largo de Nossa Senhora do Livramento\, Vila Nova de
+  Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0478;-8.6172
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Festas em Honra de Santa Apolónia (Serzedo)
+LOCATION:Serzedo\, Largo da Capela de Santa Apolónia\, Vila Nova de G
+ aia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-13@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Festas em Honra de Santa Apolónia (Serzedo)
+LOCATION:Serzedo\, Largo da Capela de Santa Apolónia\, Vila Nova de G
+ aia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Festival das Fêveras (Serzedo)
+LOCATION:Serzedo\, Largo da Capela de Nossa Senhora das Fontes\, Vila 
+ Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-14@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Festival das Fêveras (Serzedo)
+LOCATION:Serzedo\, Largo da Capela de Nossa Senhora das Fontes\, Vila 
+ Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Gaia Vila Natal
+LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Festa. 13h00–22h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-15@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Gaia Vila Natal
+LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Festa. 13h00–22h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-15@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Gaia Vila Natal
+LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Festa. 13h00–22h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-15@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Gaia Vila Natal
+LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Festa. 13h00–22h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-15@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Gaia Vila Natal
+LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Festa. 13h00–22h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-15@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Gaia Vila Natal
+LOCATION:Vila Nova de Gaia\, Vila Nova de Gaia
+DESCRIPTION:Festa. 13h00–22h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.13;-8.61
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto Tradicional no Parque Biológico de Gaia
+LOCATION:Vila Nova de Gaia\, Parque Biológico de Gaia\, Vila Nova de 
+ Gaia
+DESCRIPTION:Festa. 16h00-18h00. Data por confirmar: confirma antes de 
+ ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0994;-8.5607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Mercadinho de Natal de Serzedo
+LOCATION:Serzedo\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-17@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercadinho de Natal de Serzedo
+LOCATION:Serzedo\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-17@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercadinho de Natal de Serzedo
+LOCATION:Serzedo\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-17@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Mercadinho de Natal de Serzedo
+LOCATION:Serzedo\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-17@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercadinho de Natal de Serzedo
+LOCATION:Serzedo\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-18@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Biológico de Gaia
+LOCATION:Jardim Soares dos Reis\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 8h–14h30. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:41.1229;-8.6125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-19@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Mercado de Frutas e Hortícolas Bio de Francelos
+LOCATION:Francelos\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 17h–21h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0816;-8.6475
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-20@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado de Produtos Locais da Madalena (domingo)
+LOCATION:Madalena\, Av. Gonçalo Ribeiro Telles\, 132\, Vila Nova de G
+ aia
+DESCRIPTION:Feira ou mercado. 9h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1115;-8.6378
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-21@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado do Peixe da Aguda
+LOCATION:Aguda\, Rua do Mar\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.0489;-8.6541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-22@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Afurada
+LOCATION:Afurada\, Rua da Praia\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. 6h–22h (6h–24h às sextas\, sábados
+  e vésperas de feriado). Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1448;-8.6463
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-23@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Serzedo Cultural
+LOCATION:Serzedo\, recinto cultural da Rua da Firmeza (traseiras do ce
+ \, Vila Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-23@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Serzedo Cultural
+LOCATION:Serzedo\, recinto cultural da Rua da Firmeza (traseiras do ce
+ \, Vila Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-23@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Serzedo Cultural
+LOCATION:Serzedo\, recinto cultural da Rua da Firmeza (traseiras do ce
+ \, Vila Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-23@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Serzedo Cultural
+LOCATION:Serzedo\, recinto cultural da Rua da Firmeza (traseiras do ce
+ \, Vila Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-23@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Serzedo Cultural
+LOCATION:Serzedo\, recinto cultural da Rua da Firmeza (traseiras do ce
+ \, Vila Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-23@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Serzedo Cultural
+LOCATION:Serzedo\, recinto cultural da Rua da Firmeza (traseiras do ce
+ \, Vila Nova de Gaia
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0486;-8.611
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vila-nova-de-gaia-24@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Urban Farmers Gaia
+LOCATION:Oliveira do Douro\, Parque da Lavandeira\, Vila Nova de Gaia
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.1205;-8.5927
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

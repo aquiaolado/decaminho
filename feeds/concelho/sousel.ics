@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Sousel (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:sousel-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Bênção do Gado (Santo Amaro)
+LOCATION:Santo Amaro\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9688;-7.5822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Bênção do Gado (Santo Amaro)
+LOCATION:Santo Amaro\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9688;-7.5822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:Feira de São Miguel (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Feira de São Miguel (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festas de Nossa Senhora da Graça (Cano)
+LOCATION:Cano\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9641;-7.7627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festas de Nossa Senhora da Graça (Cano)
+LOCATION:Cano\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9641;-7.7627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festas de Nossa Senhora da Graça (Casa Branca)
+LOCATION:Casa Branca\, Largo da Igreja\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9494;-7.8079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festas de Nossa Senhora da Graça (Casa Branca)
+LOCATION:Casa Branca\, Largo da Igreja\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9494;-7.8079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Festas de Nossa Senhora da Orada (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festas de Nossa Senhora da Orada (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Festas de Nossa Senhora do Rosário (Santo Amaro)
+LOCATION:Santo Amaro\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9688;-7.5822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Festas de Nossa Senhora do Rosário (Santo Amaro)
+LOCATION:Santo Amaro\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9688;-7.5822
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Festival Terras do Borrego (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.95;-7.68
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Festival Terras do Borrego (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.95;-7.68
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Festival Terras do Borrego (Sousel)
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.95;-7.68
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Magusto da Freguesia de Sousel
+LOCATION:Sousel\, Jardim Municipal\, Sousel
+DESCRIPTION:Festa. 14h00. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+RRULE:FREQ=MONTHLY;BYDAY=4SU
+SUMMARY:Mercado de Cano
+LOCATION:Cano\, Sousel
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.9641;-7.7627
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Mercado de Casa Branca
+LOCATION:Casa Branca\, Sousel
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.9494;-7.8079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Mercado de Sousel
+LOCATION:Sousel\, Sousel
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Quinzena Terras do Borrego (Sousel)
+LOCATION:Concelho de Sousel e espaços aderentes do distrito de Portal
+ \, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9561;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Quinzena Terras do Borrego (Sousel)
+LOCATION:Concelho de Sousel e espaços aderentes do distrito de Portal
+ \, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9561;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-11@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Quinzena Terras do Borrego (Sousel)
+LOCATION:Concelho de Sousel e espaços aderentes do distrito de Portal
+ \, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9561;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-11@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Quinzena Terras do Borrego (Sousel)
+LOCATION:Concelho de Sousel e espaços aderentes do distrito de Portal
+ \, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9561;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-11@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Quinzena Terras do Borrego (Sousel)
+LOCATION:Concelho de Sousel e espaços aderentes do distrito de Portal
+ \, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9561;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-11@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Quinzena Terras do Borrego (Sousel)
+LOCATION:Concelho de Sousel e espaços aderentes do distrito de Portal
+ \, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9561;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Rebola na Serra – Feriado Municipal de Sousel
+LOCATION:Sousel\, Serra de São Miguel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9314;-7.6861
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Romaria de Nossa Senhora do Carmo (Sousel)
+LOCATION:Sousel\, Serra de São Miguel\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9314;-7.6861
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sousel-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Tourada Anual de Sousel
+LOCATION:Sousel\, Praça de Touros Pedro Louceiro\, Sousel
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9522;-7.676
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

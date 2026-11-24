@@ -1,0 +1,504 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Mealhada (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:mealhada-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Carnaval Luso-Brasileiro da Bairrada (Mealhada)
+LOCATION:Mealhada\, centro da cidade\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Carnaval Luso-Brasileiro da Bairrada (Mealhada)
+LOCATION:Mealhada\, centro da cidade\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnaval Luso-Brasileiro da Bairrada (Mealhada)
+LOCATION:Mealhada\, centro da cidade\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira das Tralhas (Pampilhosa)
+LOCATION:Pampilhosa\, Largo das Covas da Baganha\, Mealhada
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:40.3381;-8.4313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Feira de Artesanato e Gastronomia da Mealhada
+LOCATION:Mealhada\, Jardim Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 15h–23h (restauração 12h–0h). Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Feira de Artesanato e Gastronomia da Mealhada
+LOCATION:Mealhada\, Jardim Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 15h–23h (restauração 12h–0h). Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Feira de Artesanato e Gastronomia da Mealhada
+LOCATION:Mealhada\, Jardim Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 15h–23h (restauração 12h–0h). Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Feira de Artesanato e Gastronomia da Mealhada
+LOCATION:Mealhada\, Jardim Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 15h–23h (restauração 12h–0h). Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Feira de Artesanato e Gastronomia da Mealhada
+LOCATION:Mealhada\, Jardim Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 15h–23h (restauração 12h–0h). Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Feira de Artesanato e Gastronomia da Mealhada
+LOCATION:Mealhada\, Jardim Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 15h–23h (restauração 12h–0h). Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira de Artesanato Urbano do Luso
+LOCATION:Luso\, Avenida Emídio Navarro (no verão\, algumas edições
+  na A\, Mealhada
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:40.3826;-8.3748
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Velharias da Mealhada
+LOCATION:Mealhada\, junto ao Posto de Turismo (Av. da Fonte Nova)\; de
+  \, Mealhada
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.383;-8.4389
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira mensal de Travasso
+LOCATION:Travasso\, Recinto da Feira do Travasso (Rua do Travassinho)\
+ , Mealhada
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.3607;-8.4367
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Mealhada
+LOCATION:Mealhada\, espaço público junto ao Mercado Municipal (Rua d
+ o \, Mealhada
+DESCRIPTION:Feira ou mercado. 6h30–14h30 (nov.–mar.)\; 6h–14h (a
+ br.–out.). Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3759;-8.458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festa de Santa Marinha (Pampilhosa)
+LOCATION:Pampilhosa\, exterior da Escola do 2.º e 3.º Ciclos\, Mealh
+ ada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3386;-8.4316
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Festa de São Romão (Vimieira)
+LOCATION:Largo da Capela\, Vimieira\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.282;-8.4534
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Festa do Folar (Pampilhosa)
+LOCATION:Largo do Freixo\, Pampilhosa\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.334;-8.4208
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercadinho de Natal da Mealhada
+LOCATION:Jardim Municipal da Mealhada\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercadinho de Natal da Mealhada
+LOCATION:Jardim Municipal da Mealhada\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-10@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Mercadinho de Natal da Mealhada
+LOCATION:Jardim Municipal da Mealhada\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-10@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Mercadinho de Natal da Mealhada
+LOCATION:Jardim Municipal da Mealhada\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-10@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Mercadinho de Natal da Mealhada
+LOCATION:Jardim Municipal da Mealhada\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-10@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Mercadinho de Natal da Mealhada
+LOCATION:Jardim Municipal da Mealhada\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.3782;-8.4524
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercadinho de Natal do Luso
+LOCATION:Avenida Emídio Navarro\, Luso\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.384;-8.3764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercadinho de Natal do Luso
+LOCATION:Avenida Emídio Navarro\, Luso\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.384;-8.3764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-11@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Mercadinho de Natal do Luso
+LOCATION:Avenida Emídio Navarro\, Luso\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.384;-8.3764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-11@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercadinho de Natal do Luso
+LOCATION:Avenida Emídio Navarro\, Luso\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.384;-8.3764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-11@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercadinho de Natal do Luso
+LOCATION:Avenida Emídio Navarro\, Luso\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.384;-8.3764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-11@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Mercadinho de Natal do Luso
+LOCATION:Avenida Emídio Navarro\, Luso\, Mealhada
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:40.384;-8.3764
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-12@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Mercadinho Livre da Pampilhosa
+LOCATION:Pampilhosa\, Mercado Municipal\, Mealhada
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:40.3381;-8.4313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-13@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado do Luso
+LOCATION:Luso\, Rua Emídio Navarro\, 112\, Mealhada
+DESCRIPTION:Feira ou mercado. 8h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.3843;-8.3772
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-14@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal da Pampilhosa
+LOCATION:Pampilhosa\, Mercado Municipal (Rua Mário da Silva Henriques
+ )\, Mealhada
+DESCRIPTION:Feira ou mercado. 8h–20h (sábado\, bancas 7h30–13h30)
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3381;-8.4313
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-15@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Mealhada
+LOCATION:Mealhada\, Mercado Municipal (Rua do Grupo Desportivo)\, Meal
+ hada
+DESCRIPTION:Feira ou mercado. 9h–19h (sábado bancas 7h30–13h30). 
+ Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3759;-8.458
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-16@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Queima do Judas (Pampilhosa)
+LOCATION:Largo da Junta de Freguesia\, Pampilhosa\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3034;-8.4757
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Romaria da Ascensão (Mealhada)
+LOCATION:Luso (tapetes de flores nas ruas Emídio Navarro e Dr. Bissay
+ \, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-18@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Semana Santa no Luso e Bussaco (Mealhada)
+LOCATION:Luso e Mata do Bussaco\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-18@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Semana Santa no Luso e Bussaco (Mealhada)
+LOCATION:Luso e Mata do Bussaco\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-18@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Semana Santa no Luso e Bussaco (Mealhada)
+LOCATION:Luso e Mata do Bussaco\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-18@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Semana Santa no Luso e Bussaco (Mealhada)
+LOCATION:Luso e Mata do Bussaco\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-18@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Semana Santa no Luso e Bussaco (Mealhada)
+LOCATION:Luso e Mata do Bussaco\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mealhada-18@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Semana Santa no Luso e Bussaco (Mealhada)
+LOCATION:Luso e Mata do Bussaco\, Mealhada
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.3839;-8.376
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

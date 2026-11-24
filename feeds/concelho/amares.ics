@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Amares (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:amares-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira semanal de Amares (quarta-feira)
+LOCATION:Amares\, Amares
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.63;-8.35
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amares-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Amares (sábado)
+LOCATION:Amares\, Amares
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.63;-8.35
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amares-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Bouro (sexta-feira)
+LOCATION:Bouro\, Amares
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6595;-8.27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amares-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Mercado Local de Amares – Sabores da Nossa Terra\, com Magus
+ to Tradicional
+LOCATION:Amares\, Largo Dom Gualdim Pais\, Amares
+DESCRIPTION:Festa. a partir das 10h00. Data por confirmar: confirma an
+ tes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.6308;-8.3511
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

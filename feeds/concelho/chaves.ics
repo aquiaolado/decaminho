@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Chaves (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:chaves-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:Convívio de São Martinho de Vidago
+LOCATION:Vidago\, Chaves
+DESCRIPTION:Festa. 17h30–24h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.6417;-7.5717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Convívio de São Martinho de Vidago
+LOCATION:Vidago\, Chaves
+DESCRIPTION:Festa. 17h30–24h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.6417;-7.5717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA
+SUMMARY:Feira das Varandas (Chaves)
+LOCATION:Chaves\, Largo do Arrabalde\, Chaves
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.7395;-7.4683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+RRULE:FREQ=MONTHLY;BYDAY=1FR,1SA
+SUMMARY:Feira das Velharias de Chaves
+LOCATION:Chaves\, Jardim do Bacalhau\, Chaves
+DESCRIPTION:Feira ou mercado. 9h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.7423;-7.4717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Feira dos Santos de Chaves
+LOCATION:Chaves\, ruas do centro da cidade (palco no Largo General Sil
+ \, Chaves
+DESCRIPTION:Feira ou mercado. 9h–20h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.7399;-7.4715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Feira dos Santos de Chaves
+LOCATION:Chaves\, ruas do centro da cidade (palco no Largo General Sil
+ \, Chaves
+DESCRIPTION:Feira ou mercado. 9h–20h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.7399;-7.4715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Feira dos Santos de Chaves
+LOCATION:Chaves\, ruas do centro da cidade (palco no Largo General Sil
+ \, Chaves
+DESCRIPTION:Feira ou mercado. 9h–20h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.7399;-7.4715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Feira semanal de Chaves (quarta-feira)
+LOCATION:Chaves\, Chaves
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.74;-7.47
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:Feira semanal de Vidago (quinta-feira)
+LOCATION:Vidago\, Chaves
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.6417;-7.5717
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Festa de São Martinho da Madalena (Chaves)
+LOCATION:Chaves\, Centro Histórico da Madalena\, Chaves
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.7399;-7.4715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercadinho de Natal de Chaves
+LOCATION:Chaves\, Largo General Silveira\, Chaves
+DESCRIPTION:Feira ou mercado. seg a qui 15h–20h\; sex e sáb 11h–1
+ 3h e 14h–22h\; dom 11h–13h . Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.7413;-7.4693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Mercadinho de Natal de Chaves
+LOCATION:Chaves\, Largo General Silveira\, Chaves
+DESCRIPTION:Feira ou mercado. seg a qui 15h–20h\; sex e sáb 11h–1
+ 3h e 14h–22h\; dom 11h–13h . Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.7413;-7.4693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Mercadinho de Natal de Chaves
+LOCATION:Chaves\, Largo General Silveira\, Chaves
+DESCRIPTION:Feira ou mercado. seg a qui 15h–20h\; sex e sáb 11h–1
+ 3h e 14h–22h\; dom 11h–13h . Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.7413;-7.4693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-7@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Mercadinho de Natal de Chaves
+LOCATION:Chaves\, Largo General Silveira\, Chaves
+DESCRIPTION:Feira ou mercado. seg a qui 15h–20h\; sex e sáb 11h–1
+ 3h e 14h–22h\; dom 11h–13h . Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.7413;-7.4693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-7@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercadinho de Natal de Chaves
+LOCATION:Chaves\, Largo General Silveira\, Chaves
+DESCRIPTION:Feira ou mercado. seg a qui 15h–20h\; sex e sáb 11h–1
+ 3h e 14h–22h\; dom 11h–13h . Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.7413;-7.4693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-7@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercadinho de Natal de Chaves
+LOCATION:Chaves\, Largo General Silveira\, Chaves
+DESCRIPTION:Feira ou mercado. seg a qui 15h–20h\; sex e sáb 11h–1
+ 3h e 14h–22h\; dom 11h–13h . Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.7413;-7.4693
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:São Martinho em Vilarinho das Paranheiras (Chaves)
+LOCATION:Vilarinho das Paranheiras\, Chaves
+DESCRIPTION:Festa. 18h00–23h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.6665;-7.5679
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:São Martinho em Vilela Seca
+LOCATION:Vilela Seca\, Chaves
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.8255;-7.468
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chaves-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Tarde de São Martinho (Vidago)
+LOCATION:Vidago\, Chaves
+DESCRIPTION:Festa. 17h00–23h00. Mais: https://decaminho.pt/fim-de-se
+ mana/
+GEO:41.6417;-7.5717
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

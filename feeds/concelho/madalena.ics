@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Madalena (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:madalena-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Festa do Senhor Bom Jesus Milagroso (São Mateus do Pico)
+LOCATION:São Mateus\, Santuário do Bom Jesus\, Madalena
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.4462;-28.4584
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:madalena-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Festas de Santa Maria Madalena (Madalena)
+LOCATION:Madalena\, vila\, Madalena
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.5363;-28.5243
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

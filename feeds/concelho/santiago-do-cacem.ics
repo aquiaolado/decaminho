@@ -1,0 +1,196 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Santiago do Cacém (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:santiago-do-cacem-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Alvalade Medieval
+LOCATION:Alvalade\, Centro Histórico\, Santiago do Cacém
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.9382;-8.3926
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Alvalade Medieval
+LOCATION:Alvalade\, Centro Histórico\, Santiago do Cacém
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.9382;-8.3926
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Arraial de Santo António (Cercal do Alentejo)
+LOCATION:Cercal do Alentejo\, Rua Velha\, Santiago do Cacém
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.8054;-8.6722
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Feira Anual de Santo André da Aldeia de Santo André
+LOCATION:Aldeia de Santo André\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0532;-8.7533
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Feira Anual de Santo André da Aldeia de Santo André
+LOCATION:Aldeia de Santo André\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0532;-8.7533
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+RRULE:FREQ=MONTHLY;BYDAY=2TU
+SUMMARY:Feira de Abela
+LOCATION:Abela\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0007;-8.5586
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Festa Mensal do Centro de Dia de São Francisco da Serra
+LOCATION:São Francisco da Serra\, Centro de Dia\, Santiago do Cacém
+DESCRIPTION:Festa. almoço com marcação · baile a partir das 14h. M
+ ais: https://decaminho.pt/fim-de-semana/
+GEO:38.0915;-8.6641
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Inscrições Esgotadas | Alentejo Walking Festival 2026 – Sa
+ ntiago do Cacém
+LOCATION:Santiago do Cacém &#8211\, Vale Seco\, Santiago do Cacém
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:37.9212;-8.692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Mercado mensal da Sonega (3.º domingo)
+LOCATION:Sonega\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.8669;-8.7207
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Mercado mensal de Alvalade (2.º domingo)
+LOCATION:Alvalade\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.9382;-8.3926
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+RRULE:FREQ=MONTHLY;BYDAY=1FR
+SUMMARY:Mercado mensal de São Domingos (1.ª sexta-feira)
+LOCATION:São Domingos\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.9299;-8.5397
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+RRULE:FREQ=MONTHLY;BYDAY=2WE
+SUMMARY:Mercado mensal de Vila Nova de Santo André (2.ª quarta-feira
+ )
+LOCATION:Vila Nova de Santo André\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0185;-8.6938
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Mercado mensal do Cercal do Alentejo (1.º sábado)
+LOCATION:Cercal do Alentejo\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:37.801;-8.6731
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-11@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Santiago do Cacém
+LOCATION:Santiago do Cacém\, Mercado Municipal\, Santiago do Cacém
+DESCRIPTION:Feira ou mercado. 7h–13h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.0596;-8.7872
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:santiago-do-cacem-12@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Vila Nova de Santo André
+LOCATION:Vila Nova de Santo André\, Mercado Municipal\, Santiago do C
+ acém
+DESCRIPTION:Feira ou mercado. 7h30–13h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:38.0596;-8.7872
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

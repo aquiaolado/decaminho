@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Miranda do Corvo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:miranda-do-corvo-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira de Velharias de Miranda do Corvo
+LOCATION:Miranda do Corvo\, Praça José Falcão\, Miranda do Corvo
+DESCRIPTION:Feira ou mercado. 9h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Festa de São Clemente (Casais de São Clemente\, Lamas)
+LOCATION:Casais de São Clemente\, Miranda do Corvo
+DESCRIPTION:Festa. 9h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Festa de São Clemente (Casais de São Clemente\, Lamas)
+LOCATION:Casais de São Clemente\, Miranda do Corvo
+DESCRIPTION:Festa. 9h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Festa de São Clemente (Casais de São Clemente\, Lamas)
+LOCATION:Casais de São Clemente\, Miranda do Corvo
+DESCRIPTION:Festa. 9h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Festa de São Clemente (Casais de São Clemente\, Lamas)
+LOCATION:Casais de São Clemente\, Miranda do Corvo
+DESCRIPTION:Festa. 9h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-1@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:Festa de São Clemente (Casais de São Clemente\, Lamas)
+LOCATION:Casais de São Clemente\, Miranda do Corvo
+DESCRIPTION:Festa. 9h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-1@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Festa de São Clemente (Casais de São Clemente\, Lamas)
+LOCATION:Casais de São Clemente\, Miranda do Corvo
+DESCRIPTION:Festa. 9h–20h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-corvo-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Mercado Semanal de Miranda do Corvo
+LOCATION:Miranda do Corvo\, Praça da Liberdade\, Miranda do Corvo
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:40.0941;-8.3337
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

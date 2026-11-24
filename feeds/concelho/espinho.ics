@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Espinho (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:espinho-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira da Revenda de Espinho
+LOCATION:Espinho\, Avenida 24\, entre a Rua 43 e a Zona Industrial de 
+ S\, Espinho
+DESCRIPTION:Feira ou mercado. 6h–12h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.001;-8.638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira de Produtos Biológicos de Espinho
+LOCATION:Espinho\, Banca do Peixe\, entre a Rua 29 e a Rua 31\, Espinh
+ o
+DESCRIPTION:Feira ou mercado. 8h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.0116;-8.6287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Segunda Mão de Espinho
+LOCATION:Espinho\, Avenida 24\, entre as ruas 29 e 33\, Espinho
+DESCRIPTION:Feira ou mercado. 7h–17h30. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:41.0025;-8.6382
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira dos Peludos
+LOCATION:Espinho\, Avenida 24\, entre as ruas 29 e 33\, Espinho
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.0084;-8.6394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal de Espinho (segunda-feira)
+LOCATION:Espinho\, Avenida 24\, entre a Rua 29 e a Rua 43\, Espinho
+DESCRIPTION:Feira ou mercado. 7h–19h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.001;-8.638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Festa de Nossa Senhora das Dores (Silvalde)
+LOCATION:Silvalde\, Largo da Nossa Senhora das Dores\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9925;-8.6347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Festa de Nossa Senhora das Dores (Silvalde)
+LOCATION:Silvalde\, Largo da Nossa Senhora das Dores\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9925;-8.6347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festa de Nossa Senhora do Mar (Silvalde)
+LOCATION:Silvalde\, bairro piscatório\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9962;-8.6422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de Nossa Senhora do Mar (Silvalde)
+LOCATION:Silvalde\, bairro piscatório\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9962;-8.6422
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Festa de São João do Rio Largo
+LOCATION:Espinho\, zona do Rio Largo\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0084;-8.6394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-8@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Festa de São João e de Nossa Senhora da Aparecida (Paramos)
+LOCATION:Paramos\, Praia de Paramos\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9737;-8.6501
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-8@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Festa de São João e de Nossa Senhora da Aparecida (Paramos)
+LOCATION:Paramos\, Praia de Paramos\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9737;-8.6501
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-9@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Festa de São Tiago (Silvalde)
+LOCATION:Silvalde\, à volta da Igreja Matriz\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9925;-8.6347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-9@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Festa de São Tiago (Silvalde)
+LOCATION:Silvalde\, à volta da Igreja Matriz\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:40.9925;-8.6347
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-10@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Festa de São Vicente da Idanha (Anta)
+LOCATION:Anta\, Largo de São Vicente (Capela da Idanha)\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0162;-8.617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-10@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:Festa de São Vicente da Idanha (Anta)
+LOCATION:Anta\, Largo de São Vicente (Capela da Idanha)\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0162;-8.617
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-11@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Festas de Nossa Senhora d'Ajuda (Espinho)
+LOCATION:Espinho\, pelas ruas da cidade: Capela de Santa Maria Maior\,
+  \, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0084;-8.6394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-11@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Festas de Nossa Senhora d'Ajuda (Espinho)
+LOCATION:Espinho\, pelas ruas da cidade: Capela de Santa Maria Maior\,
+  \, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0084;-8.6394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-12@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Festas de Santo Estêvão e Nossa Senhora da Guia (Guetim)
+LOCATION:Guetim\, Largo da Igreja\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0151;-8.6062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-12@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festas de Santo Estêvão e Nossa Senhora da Guia (Guetim)
+LOCATION:Guetim\, Largo da Igreja\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0151;-8.6062
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-13@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:Festas de São Pedro (Espinho)
+LOCATION:Espinho\, em torno da Capela de São Pedro\, Espinho
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0084;-8.6394
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:espinho-14@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Espinho
+LOCATION:Espinho\, entre a Rua 23 e a Rua 25\, Espinho
+DESCRIPTION:Feira ou mercado. seg–sex 8h–19h\; sáb 7h–13h. Mais
+ : https://decaminho.pt/fim-de-semana/
+GEO:41.0116;-8.6287
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Benavente (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:benavente-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=MONTHLY;BYDAY=3SA
+SUMMARY:Feira das Antiguidades e Velharias de Benavente
+LOCATION:Benavente\, Parque 25 de Abril\, Benavente
+DESCRIPTION:Feira ou mercado. 8h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.981;-8.8065
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Lezíria Encantada (Samora Correia)
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Lezíria Encantada (Samora Correia)
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Lezíria Encantada (Samora Correia)
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Lezíria Encantada (Samora Correia)
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-1@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Lezíria Encantada (Samora Correia)
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-1@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Lezíria Encantada (Samora Correia)
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:Magusto Solidário a favor da CRIB (Benavente)
+LOCATION:Benavente\, Avenida das Acácias\, Benavente
+DESCRIPTION:Festa. a partir das 12h00. Mais: https://decaminho.pt/fim-
+ de-semana/
+GEO:38.9826;-8.8116
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado do Porto Alto
+LOCATION:Porto Alto\, Benavente
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9221;-8.8817
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA
+SUMMARY:Mercado Mensal de Benavente
+LOCATION:Benavente\, Av. Eng. António Calheiros Lopes\, Benavente
+DESCRIPTION:Feira ou mercado. 8h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.9777;-8.8026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Samora Correia
+LOCATION:Samora Correia\, Benavente
+DESCRIPTION:Feira ou mercado. 6h30–13h (sáb até 14h). Data por con
+ firmar: confirma antes de ir. Mais: https://decaminho.pt/fim-de-seman
+ a/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Praça com Vida – Mercado de Natal de Artesãos de Benavente
+LOCATION:Benavente\, Mercado Municipal\, Benavente
+DESCRIPTION:Feira ou mercado. sáb 9h–19h\; dom 9h–18h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:38.9382;-8.8706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Praça com Vida – Mercado de Natal de Artesãos de Benavente
+LOCATION:Benavente\, Mercado Municipal\, Benavente
+DESCRIPTION:Feira ou mercado. sáb 9h–19h\; dom 9h–18h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:38.9382;-8.8706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Praça com Vida – Mercado de Natal de Artesãos de Benavente
+LOCATION:Benavente\, Mercado Municipal\, Benavente
+DESCRIPTION:Feira ou mercado. sáb 9h–19h\; dom 9h–18h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:38.9382;-8.8706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Praça com Vida – Mercado de Natal de Artesãos de Benavente
+LOCATION:Benavente\, Mercado Municipal\, Benavente
+DESCRIPTION:Feira ou mercado. sáb 9h–19h\; dom 9h–18h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:38.9382;-8.8706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-6@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Praça com Vida – Mercado de Natal de Artesãos de Benavente
+LOCATION:Benavente\, Mercado Municipal\, Benavente
+DESCRIPTION:Feira ou mercado. sáb 9h–19h\; dom 9h–18h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:38.9382;-8.8706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-6@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Praça com Vida – Mercado de Natal de Artesãos de Benavente
+LOCATION:Benavente\, Mercado Municipal\, Benavente
+DESCRIPTION:Feira ou mercado. sáb 9h–19h\; dom 9h–18h. Mais: http
+ s://decaminho.pt/fim-de-semana/
+GEO:38.9382;-8.8706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Samora Equestre 2027 (IX edição)
+LOCATION:Benavente\, Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-7@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Samora Equestre 2027 (IX edição)
+LOCATION:Benavente\, Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:benavente-7@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Samora Equestre 2027 (IX edição)
+LOCATION:Benavente\, Samora Correia\, Benavente
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.9349;-8.869
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

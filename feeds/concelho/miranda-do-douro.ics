@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Miranda do Douro (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:miranda-do-douro-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Festa da Senhora da Luz (Constantim)
+LOCATION:Constantim\, Miranda do Douro
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6226;-6.2749
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Assunção (Duas Igrejas)
+LOCATION:Duas Igrejas\, Miranda do Douro
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.4723;-6.3566
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercadinho de Natal da Tierra Natal (Miranda do Douro)
+LOCATION:Miranda do Douro\, Alcáçova e Largo do Castelo\, Miranda do
+  Douro
+DESCRIPTION:Feira ou mercado. dias úteis 14h–18h\, fins de semana 1
+ 0h–13h e 14h–20h (24\, 25. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:41.4934;-6.2745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercadinho de Natal da Tierra Natal (Miranda do Douro)
+LOCATION:Miranda do Douro\, Alcáçova e Largo do Castelo\, Miranda do
+  Douro
+DESCRIPTION:Feira ou mercado. dias úteis 14h–18h\, fins de semana 1
+ 0h–13h e 14h–20h (24\, 25. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:41.4934;-6.2745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-2@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Mercadinho de Natal da Tierra Natal (Miranda do Douro)
+LOCATION:Miranda do Douro\, Alcáçova e Largo do Castelo\, Miranda do
+  Douro
+DESCRIPTION:Feira ou mercado. dias úteis 14h–18h\, fins de semana 1
+ 0h–13h e 14h–20h (24\, 25. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:41.4934;-6.2745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-2@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Mercadinho de Natal da Tierra Natal (Miranda do Douro)
+LOCATION:Miranda do Douro\, Alcáçova e Largo do Castelo\, Miranda do
+  Douro
+DESCRIPTION:Feira ou mercado. dias úteis 14h–18h\, fins de semana 1
+ 0h–13h e 14h–20h (24\, 25. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:41.4934;-6.2745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-2@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Mercadinho de Natal da Tierra Natal (Miranda do Douro)
+LOCATION:Miranda do Douro\, Alcáçova e Largo do Castelo\, Miranda do
+  Douro
+DESCRIPTION:Feira ou mercado. dias úteis 14h–18h\, fins de semana 1
+ 0h–13h e 14h–20h (24\, 25. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:41.4934;-6.2745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-2@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mercadinho de Natal da Tierra Natal (Miranda do Douro)
+LOCATION:Miranda do Douro\, Alcáçova e Largo do Castelo\, Miranda do
+  Douro
+DESCRIPTION:Feira ou mercado. dias úteis 14h–18h\, fins de semana 1
+ 0h–13h e 14h–20h (24\, 25. Mais: https://decaminho.pt/fim-de-sema
+ na/
+GEO:41.4934;-6.2745
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Miranda do Douro
+LOCATION:Miranda do Douro\, Miranda do Douro
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.4984;-6.2701
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:miranda-do-douro-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Romaria de Nossa Senhora do Nazo (Póvoa)
+LOCATION:Póvoa\, Santuário de Nossa Senhora do Nazo\, Miranda do Dou
+ ro
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5877;-6.3525
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Ponta Delgada (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:ponta-delgada-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado da Graça
+LOCATION:Ponta Delgada\, Ponta Delgada
+DESCRIPTION:Feira ou mercado. 7h30–18h30 (quinta até às 19h\, sext
+ a 7h–19h\, sábado 7h–14h). Mais: https://decaminho.pt/fim-de-sem
+ ana/
+GEO:37.7422;-25.6648
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

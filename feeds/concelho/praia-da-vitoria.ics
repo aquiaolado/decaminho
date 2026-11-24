@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Praia da Vitória (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:praia-da-vitoria-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora de Guadalupe (Agualva)
+LOCATION:Agualva\, Praia da Vitória
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:38.7722;-27.1737
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:praia-da-vitoria-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercado de Natal de Santa Cruz (Praia da Vitória)
+LOCATION:Santa Cruz\, Praia da Vitória\, Praia da Vitória
+DESCRIPTION:Feira ou mercado. 12h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.731;-27.0603
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:praia-da-vitoria-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mercado de Natal de Santa Cruz (Praia da Vitória)
+LOCATION:Santa Cruz\, Praia da Vitória\, Praia da Vitória
+DESCRIPTION:Feira ou mercado. 12h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.731;-27.0603
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:praia-da-vitoria-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado de Produtos Biológicos da Praia da Vitória
+LOCATION:Santa Cruz (Praia da Vitória)\, Circular Interna junto ao Pa
+ ú\, Praia da Vitória
+DESCRIPTION:Feira ou mercado. 10h–18h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7291;-27.0658
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

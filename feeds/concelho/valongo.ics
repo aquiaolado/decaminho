@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Valongo (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:valongo-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+RRULE:FREQ=MONTHLY;BYDAY=2SU
+SUMMARY:Feira de Antiguidades e Artesanato de Alfena
+LOCATION:Valongo (Alfena)\, Espaço Multiusos\, Valongo
+DESCRIPTION:Feira ou mercado. 9h–18h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2307;-8.5263
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira semanal de Campo (domingo)
+LOCATION:Campo\, ruas circundantes à Junta de Freguesia\, Valongo
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.1773;-8.4626
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:Feira semanal de Ermesinde (segunda-feira)
+LOCATION:Ermesinde\, ruas circundantes ao Mercado Municipal\, Valongo
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.2171;-8.5541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Ermesinde (sexta-feira)
+LOCATION:Ermesinde\, ruas circundantes ao Mercado Municipal\, Valongo
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.2171;-8.5541
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Sobrado (sábado)
+LOCATION:Sobrado\, Largo do Passal\, Valongo
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.2097;-8.4606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Feira semanal de Sobrado (terça-feira)
+LOCATION:Sobrado\, Largo do Passal\, Valongo
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.2097;-8.4606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Valongo (sábado)
+LOCATION:Valongo\, Avenida Emídio Navarro\, Valongo
+DESCRIPTION:Feira ou mercado. manhã. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.1923;-8.495
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-7@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:São João de Sobrado – Bugiada e Mouriscada
+LOCATION:Sobrado\, Valongo
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.2115;-8.4653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE
+SUMMARY:Venda de Garagem LIPOR (quartas-feiras)
+LOCATION:R. das Macieiras 780 Ermesinde\, Valongo
+DESCRIPTION:Feira ou mercado. 9h-17h. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.1975;-8.5551
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valongo-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Venda de Garagem LIPOR (sábados)
+LOCATION:R. das Macieiras 780 Ermesinde\, Valongo
+DESCRIPTION:Feira ou mercado. 9h-17h. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:41.1975;-8.5551
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

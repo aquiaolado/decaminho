@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Serpa (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:serpa-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mercados de Natal de Serpa
+LOCATION:Serpa\, Praça da República\, Largo de Santa Maria e Largo d
+ os \, Serpa
+DESCRIPTION:Feira ou mercado. 10h00-19h00. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:37.9435;-7.5973
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mercados de Natal de Serpa
+LOCATION:Serpa\, Praça da República\, Largo de Santa Maria e Largo d
+ os \, Serpa
+DESCRIPTION:Feira ou mercado. 10h00-19h00. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:37.9435;-7.5973
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mercados de Natal de Serpa
+LOCATION:Serpa\, Praça da República\, Largo de Santa Maria e Largo d
+ os \, Serpa
+DESCRIPTION:Feira ou mercado. 10h00-19h00. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:37.9435;-7.5973
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Mercados de Natal de Serpa
+LOCATION:Serpa\, Praça da República\, Largo de Santa Maria e Largo d
+ os \, Serpa
+DESCRIPTION:Feira ou mercado. 10h00-19h00. Mais: https://decaminho.pt/
+ fim-de-semana/
+GEO:37.9435;-7.5973
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Mostra Pias 2026
+LOCATION:Pias\, Serpa
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0209;-7.4746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mostra Pias 2026
+LOCATION:Pias\, Serpa
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0209;-7.4746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mostra Pias 2026
+LOCATION:Pias\, Serpa
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0209;-7.4746
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serpa-1@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Mostra Pias 2026
+LOCATION:Pias\, Serpa
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.0209;-7.4746
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

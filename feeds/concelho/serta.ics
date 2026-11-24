@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Sertã (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:serta-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:A Caminho das Estrelas – O Centro à Mesa (Sertã)
+LOCATION:Mercado Municipal da Sertã\, Sertã
+DESCRIPTION:Feira ou mercado. 15h00-18h00. Data por confirmar: confirm
+ a antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.8073;-8.0994
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serta-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Ecomercado da Sertã
+LOCATION:Sertã\, Mercado Municipal\, Sertã
+DESCRIPTION:Feira ou mercado. 9h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.8073;-8.0994
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serta-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+RRULE:FREQ=WEEKLY;BYDAY=WE,FR
+SUMMARY:Mercado Municipal da Sertã
+LOCATION:Sertã\, Mercado Municipal\, Sertã
+DESCRIPTION:Feira ou mercado. 7h30–13h. Data por confirmar: confirma
+  antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.8073;-8.0994
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:serta-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU;BYMONTH=1,2,3,4,5,6,8,9,10,11,12
+SUMMARY:Mercado Produtos da Terra da Sertã
+LOCATION:Alameda da Carvalha\, Sertã
+DESCRIPTION:Feira ou mercado. 10h–17h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:39.8052;-8.0964
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

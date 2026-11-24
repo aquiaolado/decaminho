@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Castelo de Paiva (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:castelo-de-paiva-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira Agrícola de Castelo de Paiva
+LOCATION:Largo do Conde\, Castelo de Paiva
+DESCRIPTION:Feira ou mercado. 9h–17h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.0409;-8.2715
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Feira do Século XIX (Castelo de Paiva)
+LOCATION:Castelo de Paiva\, Castelo de Paiva
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.04;-8.27
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Festa de Nossa Senhora da Saúde (Real)
+LOCATION:Real\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0146;-8.2698
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Festa de Santa Eufémia (Paraíso)
+LOCATION:Paraíso (São Pedro do Paraíso)\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0047;-8.306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-3@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Festa de Santa Eufémia (Paraíso)
+LOCATION:Paraíso (São Pedro do Paraíso)\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0047;-8.306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-3@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Festa de Santa Eufémia (Paraíso)
+LOCATION:Paraíso (São Pedro do Paraíso)\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0047;-8.306
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Festa de São Domingos da Serra (Raiva)
+LOCATION:Raiva\, São Domingos da Serra\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0361;-8.3444
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Festa de São Domingos da Serra (Raiva)
+LOCATION:Raiva\, São Domingos da Serra\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0361;-8.3444
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castelo-de-paiva-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:Festa de São Lourenço (Bairros)
+LOCATION:Bairros\, Castelo de Paiva
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.0336;-8.2519
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Marco de Canaveses (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:marco-de-canaveses-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira de Alpendurada (sábado)
+LOCATION:Alpendurada\, Marco de Canaveses
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.0867;-8.2484
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira semanal de Feira Nova (Ariz) (sábado)
+LOCATION:Mercado da Feira Nova (Ariz)\, Marco de Canaveses
+DESCRIPTION:Feira ou mercado. 7h–14h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1215;-8.2173
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-2@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa de Nossa Senhora da Piedade e São Paio (Favões)
+LOCATION:Favões\, Bem Viver\, Marco de Canaveses
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1166;-8.2336
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-2@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa de Nossa Senhora da Piedade e São Paio (Favões)
+LOCATION:Favões\, Bem Viver\, Marco de Canaveses
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1166;-8.2336
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-3@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Festa de Nossa Senhora do Castelinho (Avessadas)
+LOCATION:Avessadas\, Marco de Canaveses
+DESCRIPTION:Festa. 9h - 18h. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1594;-8.1791
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-4@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Festa em Honra de Nossa Senhora da Assunção (Vila Boa de Qui
+ res)
+LOCATION:Marco de Canaveses\, Marco de Canaveses
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1987;-8.2079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-4@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Festa em Honra de Nossa Senhora da Assunção (Vila Boa de Qui
+ res)
+LOCATION:Marco de Canaveses\, Marco de Canaveses
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1987;-8.2079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-4@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Festa em Honra de Nossa Senhora da Assunção (Vila Boa de Qui
+ res)
+LOCATION:Marco de Canaveses\, Marco de Canaveses
+DESCRIPTION:Festa. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1987;-8.2079
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-5@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Festas do Marco (Marco de Canaveses)
+LOCATION:Marco de Canaveses\, cidade\, Marco de Canaveses
+DESCRIPTION:Festa. 08h - 02h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.1835;-8.1494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-5@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Festas do Marco (Marco de Canaveses)
+LOCATION:Marco de Canaveses\, cidade\, Marco de Canaveses
+DESCRIPTION:Festa. 08h - 02h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.1835;-8.1494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-5@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Festas do Marco (Marco de Canaveses)
+LOCATION:Marco de Canaveses\, cidade\, Marco de Canaveses
+DESCRIPTION:Festa. 08h - 02h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.1835;-8.1494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-5@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Festas do Marco (Marco de Canaveses)
+LOCATION:Marco de Canaveses\, cidade\, Marco de Canaveses
+DESCRIPTION:Festa. 08h - 02h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.1835;-8.1494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-5@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Festas do Marco (Marco de Canaveses)
+LOCATION:Marco de Canaveses\, cidade\, Marco de Canaveses
+DESCRIPTION:Festa. 08h - 02h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:41.1835;-8.1494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-6@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Festival Vilartes
+LOCATION:Vila Boa de Quires e Maureles\, Rua das Obras do Fidalgo\, 46
+ 3\, Marco de Canaveses
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2124;-8.1936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-6@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Festival Vilartes
+LOCATION:Vila Boa de Quires e Maureles\, Rua das Obras do Fidalgo\, 46
+ 3\, Marco de Canaveses
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2124;-8.1936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-6@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Festival Vilartes
+LOCATION:Vila Boa de Quires e Maureles\, Rua das Obras do Fidalgo\, 46
+ 3\, Marco de Canaveses
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2124;-8.1936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-6@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Festival Vilartes
+LOCATION:Vila Boa de Quires e Maureles\, Rua das Obras do Fidalgo\, 46
+ 3\, Marco de Canaveses
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.2124;-8.1936
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Mercado de Usados e Velharias
+LOCATION:Vila Boa do Bispo\, Largo da Av. Dom Moninho de Viegas\, Marc
+ o de Canaveses
+DESCRIPTION:Feira ou mercado. 9h–17h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:41.1333;-8.2097
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Alpendorada
+LOCATION:Alpendorada\, Mercado Municipal\, Marco de Canaveses
+DESCRIPTION:Feira ou mercado. seg–sex 8h–19h\, sáb 8h–15h30. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:41.0867;-8.2484
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Marco de Canaveses
+LOCATION:Marco de Canaveses\, Mercado Municipal\, Marco de Canaveses
+DESCRIPTION:Feira ou mercado. seg–sex 8h–19h\, sáb 8h–15h30. Ma
+ is: https://decaminho.pt/fim-de-semana/
+GEO:41.1835;-8.1494
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marco-de-canaveses-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Mercado semanal de Soalhães (sexta-feira)
+LOCATION:Soalhães\, Marco de Canaveses
+DESCRIPTION:Feira ou mercado. 7h–20h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:41.1604;-8.0979
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

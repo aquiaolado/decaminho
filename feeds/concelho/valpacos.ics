@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Valpaços (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:valpacos-0@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Festas de Valpaços em Honra de Nossa Senhora da Saúde
+LOCATION:Valpaços\, cidade\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6068;-7.3109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-0@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Festas de Valpaços em Honra de Nossa Senhora da Saúde
+LOCATION:Valpaços\, cidade\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6068;-7.3109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-0@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Festas de Valpaços em Honra de Nossa Senhora da Saúde
+LOCATION:Valpaços\, cidade\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6068;-7.3109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-0@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Festas de Valpaços em Honra de Nossa Senhora da Saúde
+LOCATION:Valpaços\, cidade\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6068;-7.3109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-0@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Festas de Valpaços em Honra de Nossa Senhora da Saúde
+LOCATION:Valpaços\, cidade\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.6068;-7.3109
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-1@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:XXIX Feira da Castanha Judia
+LOCATION:Valpaços\, Carrazedo de Montenegro\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5637;-7.4271
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-1@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:XXIX Feira da Castanha Judia
+LOCATION:Valpaços\, Carrazedo de Montenegro\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5637;-7.4271
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:valpacos-1@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:XXIX Feira da Castanha Judia
+LOCATION:Valpaços\, Carrazedo de Montenegro\, Valpaços
+DESCRIPTION:Festa. Data por confirmar: confirma antes de ir. Mais: htt
+ ps://decaminho.pt/fim-de-semana/
+GEO:41.5637;-7.4271
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

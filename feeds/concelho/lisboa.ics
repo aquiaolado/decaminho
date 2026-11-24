@@ -1,0 +1,1033 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Lisboa (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:lisboa-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=MONTHLY;BYDAY=4SA;BYMONTH=1,2,3,4,5,6,7,9,10,11,12
+SUMMARY:Ajuda Mercado Aberto (Lisboa)
+LOCATION:Lisboa (Ajuda)\, Mercado da Ajuda e Travessa da Memória\, Li
+ sboa
+DESCRIPTION:Feira ou mercado. 10h–17h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7034;-9.1951
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Bazar Bombarda
+LOCATION:Lisboa\, Jardins do Bombarda\, Rua Gomes Freire\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7251;-9.141
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Feira Cultural Latino-Americana
+LOCATION:Lisboa\, Fábrica Braço de Prata\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7438;-9.1012
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-3@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+RRULE:FREQ=MONTHLY;BYDAY=2SA,2SU
+SUMMARY:Feira da Avenida
+LOCATION:Lisboa\, Avenida da Liberdade\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–19h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7211;-9.1475
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-4@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira da Bagageira de Benfica
+LOCATION:Lisboa (Benfica)\, Centro Comercial Fonte Nova\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7485;-9.1907
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-5@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=MONTHLY;BYDAY=3SA
+SUMMARY:Feira da Bagageira de Telheiras
+LOCATION:Lisboa (Telheiras)\, Jardim Professor António Sousa Franco\,
+  Lisboa
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7602;-9.1706
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-6@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira da Bagageira dos Olivais
+LOCATION:Lisboa (Olivais)\, largo em frente à Quinta Pedagógica\, Ru
+ a C\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–17h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7745;-9.125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-7@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,SA
+SUMMARY:Feira da Ladra
+LOCATION:Lisboa\, Campo de Santa Clara\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–18h. Mais: https://decaminho.pt/fim
+ -de-semana/
+GEO:38.7162;-9.1242
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-8@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira das Galinheiras
+LOCATION:Lisboa (Galinheiras)\, Rua Maluda\, Lisboa
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7922;-9.1532
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-9@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Feira de Alfarrabistas do Chiado
+LOCATION:Lisboa\, Rua da Anchieta\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–17h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7105;-9.1411
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-10@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=MO,SA
+SUMMARY:Feira de Antiguidades e Velharias do Príncipe Real
+LOCATION:Lisboa\, Jardim do Príncipe Real\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–18h (abr.–out. 10h–20h). Data p
+ or confirmar: confirma antes de ir. Mais: https://decaminho.pt/fim-de
+ -semana/
+GEO:38.7163;-9.1486
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-11@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU,3SU
+SUMMARY:Feira de Antiguidades\, Velharias e Artesanato de Belém
+LOCATION:Lisboa\, Jardim Vasco da Gama\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–17h (mai.–out. até 19h). Mais: h
+ ttps://decaminho.pt/fim-de-semana/
+GEO:38.6961;-9.203
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-12@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+SUMMARY:Feira de Artesanato de Benfica
+LOCATION:Lisboa (Benfica)\, Palácio Baldaya\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7523;-9.2067
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-13@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+RRULE:FREQ=MONTHLY;BYDAY=3SU
+SUMMARY:Feira de Artesanato do Sacramento
+LOCATION:Lisboa\, Largo do Carmo\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7119;-9.1408
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-14@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Feira de Natal da Casa do Artista (Lisboa)
+LOCATION:Lisboa\, Casa do Artista (Galeria Raul Solnado)\, Lisboa
+DESCRIPTION:Feira ou mercado. 14h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7608;-9.1924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-14@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Feira de Natal da Casa do Artista (Lisboa)
+LOCATION:Lisboa\, Casa do Artista (Galeria Raul Solnado)\, Lisboa
+DESCRIPTION:Feira ou mercado. 14h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7608;-9.1924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-14@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Feira de Natal da Casa do Artista (Lisboa)
+LOCATION:Lisboa\, Casa do Artista (Galeria Raul Solnado)\, Lisboa
+DESCRIPTION:Feira ou mercado. 14h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7608;-9.1924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-14@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Feira de Natal da Casa do Artista (Lisboa)
+LOCATION:Lisboa\, Casa do Artista (Galeria Raul Solnado)\, Lisboa
+DESCRIPTION:Feira ou mercado. 14h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7608;-9.1924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-14@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Feira de Natal da Casa do Artista (Lisboa)
+LOCATION:Lisboa\, Casa do Artista (Galeria Raul Solnado)\, Lisboa
+DESCRIPTION:Feira ou mercado. 14h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7608;-9.1924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-14@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Feira de Natal da Casa do Artista (Lisboa)
+LOCATION:Lisboa\, Casa do Artista (Galeria Raul Solnado)\, Lisboa
+DESCRIPTION:Feira ou mercado. 14h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7608;-9.1924
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-15@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Feira do Livro de Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-15@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Feira do Livro de Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-15@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Feira do Livro de Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-15@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Feira do Livro de Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-15@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Feira do Livro de Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-15@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Feira do Livro de Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-16@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Feira do Relógio
+LOCATION:Lisboa (Chelas)\, Avenida Santo Condestável\, Lisboa
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7466;-9.1069
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-17@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Feira do Vinil (Benfica)
+LOCATION:Lisboa (Benfica)\, Palácio Baldaya\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7505;-9.2004
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-18@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA,1SU,3SU
+SUMMARY:Feiralegria
+LOCATION:Lisboa\, Praça da Alegria\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–18h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.718;-9.1455
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-19@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:FIA Lisboa – Feira Internacional de Artesanato
+LOCATION:Lisboa\, FIL – Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7709;-9.0939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-19@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:FIA Lisboa – Feira Internacional de Artesanato
+LOCATION:Lisboa\, FIL – Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7709;-9.0939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-19@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:FIA Lisboa – Feira Internacional de Artesanato
+LOCATION:Lisboa\, FIL – Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7709;-9.0939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-19@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:FIA Lisboa – Feira Internacional de Artesanato
+LOCATION:Lisboa\, FIL – Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7709;-9.0939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-19@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:FIA Lisboa – Feira Internacional de Artesanato
+LOCATION:Lisboa\, FIL – Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7709;-9.0939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-19@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:FIA Lisboa – Feira Internacional de Artesanato
+LOCATION:Lisboa\, FIL – Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7709;-9.0939
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-20@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:FLi – Feira do Livro Independente da NOVA FCSH
+LOCATION:Lisboa\, NOVA FCSH\, Torre B\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.71;-9.14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-20@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:FLi – Feira do Livro Independente da NOVA FCSH
+LOCATION:Lisboa\, NOVA FCSH\, Torre B\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h00–19h00. Data por confirmar: confi
+ rma antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.71;-9.14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-21@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Happy Life – Alvalade Market
+LOCATION:Alvalade\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–15h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7473;-9.1396
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-22@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Hype Market de Alvalade (Lisboa)
+LOCATION:Lisboa (Alvalade)\, Avenida da Igreja 37\, em frente ao Centr
+ o\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7525;-9.1445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-23@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA,SU
+SUMMARY:Lx Market
+LOCATION:Lisboa (Alcântara)\, LX Factory\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7026;-9.1787
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-24@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Magusto da Freguesia de Santo António (Lisboa)
+LOCATION:Lisboa (Santo António)\, Lisboa
+DESCRIPTION:Festa. 18h–20h. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:38.7221;-9.1514
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-25@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado 31 de Janeiro (Lisboa)
+LOCATION:Lisboa (Saldanha)\, Rua Engenheiro Vieira da Silva\, Lisboa
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.732;-9.1447
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-26@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio de São Vicente
+LOCATION:Campo de Santa Clara\, Lisboa
+DESCRIPTION:Feira ou mercado. 8h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7162;-9.1242
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-27@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio do Campo Pequeno
+LOCATION:Campo Pequeno\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7426;-9.1456
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-28@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio do Parque das Nações Norte
+LOCATION:Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7639;-9.0954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-29@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Agrobio do Parque das Nações Sul
+LOCATION:Parque das Nações\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7639;-9.0954
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-30@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Mercado Biológico do Príncipe Real
+LOCATION:Praça do Príncipe Real\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–13h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7162;-9.1495
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-31@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+RRULE:FREQ=MONTHLY;BYDAY=1SA,1SU
+SUMMARY:Mercado Crafts & Design
+LOCATION:Lisboa\, Jardim da Estrela\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7147;-9.1591
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-32@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado da Ribeira (Lisboa)
+LOCATION:Lisboa (Cais do Sodré)\, Avenida 24 de Julho\, Lisboa
+DESCRIPTION:Feira ou mercado. 6h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7065;-9.1445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-33@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Mercado das Colecções
+LOCATION:Lisboa\, Mercado da Ribeira\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–13h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.707;-9.1457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-34@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado de Alvalade Norte (Lisboa)
+LOCATION:Lisboa (Alvalade)\, Avenida Rio de Janeiro\, Lisboa
+DESCRIPTION:Feira ou mercado. 7h30–13h (sábado até às 14h). Data 
+ por confirmar: confirma antes de ir. Mais: https://decaminho.pt/fim-d
+ e-semana/
+GEO:38.7516;-9.1374
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-35@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado de Arroios (Lisboa)
+LOCATION:Lisboa (Arroios)\, Rua Ângela Pinto 40D\, Lisboa
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7355;-9.1329
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-36@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado de Benfica (Lisboa)
+LOCATION:Lisboa (Benfica)\, Rua João Frederico Ludovice\, Lisboa
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7511;-9.2063
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-37@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=SU,MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado de Campo de Ourique
+LOCATION:Campo de Ourique\, Lisboa
+DESCRIPTION:Feira ou mercado. dom–qua 10h–23h\; qui–sáb 10h–1
+ h. Data por confirmar: confirma antes de ir. Mais: https://decaminho.
+ pt/fim-de-semana/
+GEO:38.7153;-9.1679
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-38@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mercado de Natal de Carnide (Lisboa)
+LOCATION:Carnide\, Largo das Pimenteiras\, Lisboa
+DESCRIPTION:Feira ou mercado. 18h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.7598;-9.1856
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-38@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mercado de Natal de Carnide (Lisboa)
+LOCATION:Carnide\, Largo das Pimenteiras\, Lisboa
+DESCRIPTION:Feira ou mercado. 18h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.7598;-9.1856
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-38@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado de Natal de Carnide (Lisboa)
+LOCATION:Carnide\, Largo das Pimenteiras\, Lisboa
+DESCRIPTION:Feira ou mercado. 18h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.7598;-9.1856
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-38@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Mercado de Natal de Carnide (Lisboa)
+LOCATION:Carnide\, Largo das Pimenteiras\, Lisboa
+DESCRIPTION:Feira ou mercado. 18h00–22h00. Mais: https://decaminho.p
+ t/fim-de-semana/
+GEO:38.7598;-9.1856
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-39@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mercado de Natal em Alvalade (Lisboa)
+LOCATION:Lisboa\, Avenida da Igreja (Alvalade)\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7545;-9.1393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-39@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Mercado de Natal em Alvalade (Lisboa)
+LOCATION:Lisboa\, Avenida da Igreja (Alvalade)\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7545;-9.1393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-39@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mercado de Natal em Alvalade (Lisboa)
+LOCATION:Lisboa\, Avenida da Igreja (Alvalade)\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7545;-9.1393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-39@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mercado de Natal em Alvalade (Lisboa)
+LOCATION:Lisboa\, Avenida da Igreja (Alvalade)\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7545;-9.1393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-39@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Mercado de Natal em Alvalade (Lisboa)
+LOCATION:Lisboa\, Avenida da Igreja (Alvalade)\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7545;-9.1393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-39@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Mercado de Natal em Alvalade (Lisboa)
+LOCATION:Lisboa\, Avenida da Igreja (Alvalade)\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7545;-9.1393
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-40@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado de Sapadores (Lisboa)
+LOCATION:Lisboa (Penha de França)\, Avenida General Roçadas 3\, Lisb
+ oa
+DESCRIPTION:Feira ou mercado. 7h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7232;-9.1288
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-41@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=MONTHLY;BYDAY=3SA
+SUMMARY:Mercado de Trocas dos Coruchéus
+LOCATION:Lisboa (Alvalade)\, Coruchéus – Um Teatro em Cada Bairro\,
+  Lisboa
+DESCRIPTION:Feira ou mercado. 15h. Data por confirmar: confirma antes 
+ de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.751;-9.1522
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-42@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+SUMMARY:Mercado do CCB
+LOCATION:Lisboa (Belém)\, Praça central do Centro Cultural de Belém
+ \, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–19h (inverno até 18h). Data por c
+ onfirmar: confirma antes de ir. Mais: https://decaminho.pt/fim-de-sem
+ ana/
+GEO:38.7004;-9.2163
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-43@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA
+SUMMARY:Mercado do Lumiar +BIO
+LOCATION:Lumiar\, Lisboa
+DESCRIPTION:Feira ou mercado. 9h–20h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7685;-9.1625
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-44@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=11,12
+SUMMARY:Mercado EntreRuas
+LOCATION:Lisboa (Areeiro)\, Praça de Londres\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7412;-9.1383
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-44@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Mercado EntreRuas
+LOCATION:Lisboa (Areeiro)\, Praça de Londres\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7412;-9.1383
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-44@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Mercado EntreRuas
+LOCATION:Lisboa (Areeiro)\, Praça de Londres\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Mais: https://decaminho.pt/fi
+ m-de-semana/
+GEO:38.7412;-9.1383
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-45@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA;BYMONTH=11,12
+SUMMARY:Mercado na Praça
+LOCATION:Areeiro\, Praça de Londres\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–17h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7402;-9.1372
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-46@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+RRULE:FREQ=MONTHLY;BYDAY=2FR,2SA
+SUMMARY:Portugal Real – Príncipe Real
+LOCATION:Lisboa\, Jardim do Príncipe Real\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7163;-9.1486
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-47@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=WEEKLY;BYDAY=SA
+SUMMARY:Sábados da Ribeira
+LOCATION:Lisboa\, Mercado da Ribeira\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–19h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.707;-9.1457
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-48@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+RRULE:FREQ=MONTHLY;BYDAY=1FR,1SA
+SUMMARY:Sabores de Perdição – Príncipe Real
+LOCATION:Lisboa\, Jardim do Príncipe Real\, Lisboa
+DESCRIPTION:Feira ou mercado. 10h–18h. Data por confirmar: confirma 
+ antes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7163;-9.1486
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-49@decaminho.pt-0
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Wonderland Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-49@decaminho.pt-1
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Wonderland Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-49@decaminho.pt-2
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Wonderland Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-49@decaminho.pt-3
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Wonderland Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-49@decaminho.pt-4
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Wonderland Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lisboa-49@decaminho.pt-5
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Wonderland Lisboa
+LOCATION:Lisboa\, Parque Eduardo VII\, Lisboa
+DESCRIPTION:Feira ou mercado. Data por confirmar: confirma antes de ir
+ . Mais: https://decaminho.pt/fim-de-semana/
+GEO:38.7337;-9.1604
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De Caminho//Feiras//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feiras e festas · Melgaço (De Caminho)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VEVENT
+UID:melgaco-0@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Feira semanal de Melgaço (sexta-feira)
+LOCATION:Melgaço\, Largo do Mercado\, Melgaço
+DESCRIPTION:Feira ou mercado. Mais: https://decaminho.pt/fim-de-semana
+ /
+GEO:42.113;-8.2593
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:melgaco-1@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR,SA
+SUMMARY:Mercado Municipal de Melgaço
+LOCATION:Melgaço\, Melgaço
+DESCRIPTION:Feira ou mercado. 8h–14h. Data por confirmar: confirma a
+ ntes de ir. Mais: https://decaminho.pt/fim-de-semana/
+GEO:42.1147;-8.263
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:melgaco-2@decaminho.pt
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+RRULE:FREQ=WEEKLY;BYDAY=FR
+SUMMARY:Mercado Municipal de Melgaço (bancas)
+LOCATION:Vila\, Largo do Mercado MUnicipal\, Melgaço
+DESCRIPTION:Feira ou mercado. 6h30–18h. Mais: https://decaminho.pt/f
+ im-de-semana/
+GEO:42.1137;-8.2617
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
