@@ -22,7 +22,7 @@
   var instalado = function () {
     return navigator.standalone === true || (window.matchMedia && (matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches || matchMedia('(display-mode: minimal-ui)').matches));
   };
-  if (instalado()) { gravar('dc_app_instalada', '1'); return; }
+  if (instalado()) { gravar('dc_app_instalada', '1'); contarInstalar(); return; } // a 1.ª abertura como app também conta (é assim que se apanha o iPhone)
 
   // Contar visitas (uma por sessão do browser).
   if (!sess('dc_app_sessao')) { sess('dc_app_sessao', '1'); gravar('dc_app_visitas', String((+ler('dc_app_visitas') || 0) + 1)); }
@@ -73,8 +73,18 @@
       var p = pedido; pedido = null; fechar();
       if (!p) return;
       p.prompt();
-      if (p.userChoice) p.userChoice.then(function (r) { if (r && r.outcome === 'accepted') gravar('dc_app_instalada', '1'); else gravar('dc_app_nao', String(Date.now())); });
+      if (p.userChoice) p.userChoice.then(function (r) { if (r && r.outcome === 'accepted') { gravar('dc_app_instalada', '1'); contarInstalar(); } else gravar('dc_app_nao', String(Date.now())); });
     };
+  }
+
+  // indicador «instalações como app» (bloco 9): soma 1 a «instalar» no contar.php, uma só vez por aparelho, só o total
+  function contarInstalar() {
+    try {
+      if (ler('dc_app_contada') || location.protocol !== 'https:' || ler('dc_nao_contar') === '1') return;
+      gravar('dc_app_contada', '1');
+      var u = raiz + 'contar.php?e=instalar';
+      if (!(navigator.sendBeacon && navigator.sendBeacon(u))) fetch(u, { method: 'POST', keepalive: true });
+    } catch (e) {}
   }
 
   window.addEventListener('beforeinstallprompt', function (e) {
@@ -82,7 +92,7 @@
     e.preventDefault(); pedido = e;
     setTimeout(function () { mostrar(false); }, 4000);
   });
-  window.addEventListener('appinstalled', function () { gravar('dc_app_instalada', '1'); var d = document.querySelector('.dc-app'); if (d) d.remove(); });
+  window.addEventListener('appinstalled', function () { gravar('dc_app_instalada', '1'); contarInstalar(); var d = document.querySelector('.dc-app'); if (d) d.remove(); });
 
   // Guardar alguma coisa no Caderno também abre o convite (logo a seguir, sem atrapalhar).
   var GUARDAR = /^dc_(favoritos|perc_guardados|passeios|selos|palavras|santos|esquemas|colecoes|visita)$/;

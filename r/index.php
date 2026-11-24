@@ -31,6 +31,7 @@ if ($um) {
     if ($x['pq']) echo '<div class="card"><p><b>Porquê parar</b></p><p>' . dc_e($x['pq']) . '</p></div>';
     $abrir = $x['url'] ? '../' . $x['url'] : '../#ver=' . $x['lat'] . ',' . $x['lon'];
     echo '<p><a class="btn rbig" href="' . dc_e($abrir) . '"><b>Ver a história, ouvir e o que há perto</b></a></p>';
+    echo '<p><button type="button" class="dcq" data-quero="' . dc_e($x['c']) . '" data-quero-n="' . dc_e($x['nome']) . '" data-quero-z="' . dc_e($x['conc']) . '" data-quero-la="' . dc_e($x['lat']) . '" data-quero-lo="' . dc_e($x['lon']) . '">＋ Quero ver um dia</button></p>';
     echo '<p class="note">Alguém que lá esteve mandou-te isto. O De Caminho diz-te o que vale a pena ver no caminho, e porquê.</p>';
     echo '<p class="note">Cuidas deste sítio? <a href="../s/autocolante.php?c=' . dc_e($x['c']) . '">Autocolante QR para a porta</a> · <a href="../kit/">Kit para quem divulga</a></p>';
 } else {
