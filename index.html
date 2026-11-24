@@ -458,6 +458,10 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .esh.esub{margin-top:34px}#entrada .esub h3{font:600 24px/1.1 Fraunces,serif;margin:0}
 #entrada .eler3{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 0}
 #entrada .es .eou a{color:var(--ink);font-weight:500;text-underline-offset:3px}
+#entrada .efaz{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}#entrada .efaz>div{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 12px}#entrada .efaz b{font-size:14px}#entrada .efaz p{margin:4px 0 0;font-size:13px;line-height:1.4;color:var(--mut)}
+#entrada .eint-k{margin:0 0 8px;font-weight:600;font-size:15px}
+#entrada .eint{display:flex;flex-direction:column;gap:8px;margin:0 0 12px}#entrada .eint>*{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;min-height:56px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;font:inherit;cursor:pointer}#entrada .eint b{font-size:16px}#entrada .eint span{font-size:13px;color:var(--mut)}#entrada .eint>*:hover{border-color:var(--acc)}
+@media (max-width:400px){#entrada .efaz{grid-template-columns:1fr}}
 #entrada .etudo2{text-align:center;margin:56px 0 0}#entrada .etudo2 a{font-weight:600;color:var(--acc);text-decoration:none;font-size:17px}
 #entrada .erodt{max-width:1184px;margin:0 auto 22px;font:600 clamp(24px,2.6vw,34px)/1.1 Fraunces,serif}
 #entrada .erod .einst{max-width:1184px;margin:24px auto 0}
@@ -597,18 +601,18 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
         <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
         <div><b class="bnm">De Caminho</b><small>Aproveita cada ida.</small></div>
       </a>
-      <nav aria-label="Páginas"><a href="meu/">O meu caminho</a> <a class="dmap" href="#mapa">Mapa</a></nav>
+      <nav aria-label="Páginas"><a href="biblioteca/">Biblioteca</a> <a href="meu/">O meu caminho</a> <a class="dmap" href="#mapa">Mapa</a></nav>
     </div>
 
     <div class="ehero">
       <div class="etxt">
         <div class="k">Património de Portugal, em voz alta</div>
-        <h1 class="eperg">Para onde vais?</h1>
+        <h1 class="eperg">Onde estás agora?</h1>
         <p class="elema">Tudo o que vale a pena ver no caminho, e porquê.</p>
         <div class="eportas" role="tablist" aria-label="Onde estás agora">
-          <button type="button" role="tab" id="ep-ir" data-porta="ir" aria-controls="epn-ir" aria-selected="false">Vou a caminho</button>
+          <button type="button" role="tab" id="ep-casa" data-porta="casa" aria-controls="epn-casa" aria-selected="false">Em casa</button>
+          <button type="button" role="tab" id="ep-ir" data-porta="ir" aria-controls="epn-ir" aria-selected="false">A caminho</button>
           <button type="button" role="tab" id="ep-aqui" data-porta="aqui" aria-controls="epn-aqui" aria-selected="false">Estou aqui</button>
-          <button type="button" role="tab" id="ep-casa" data-porta="casa" aria-controls="epn-casa" aria-selected="false">Fico em casa</button>
         </div>
         <div class="eporta" id="epn-ir" role="tabpanel" aria-labelledby="ep-ir">
           <form id="eab" class="eab" autocomplete="off">
@@ -627,7 +631,17 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
           <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra" aria-label="Uma terra ou um monumento" autocomplete="off"><button class="ebtn sec">Ver</button></form>
         </div>
         <div class="eporta" id="epn-casa" role="tabpanel" aria-labelledby="ep-casa" hidden>
-          <a class="ebtn" href="dia/">Jogar o desafio de hoje</a>
+          <div class="efaz">
+            <div><b>O que o De Caminho faz</b><p>Diz-te o que vale a pena ver no caminho e porquê, em voz alta, a partir do património oficial.</p></div>
+            <div><b>O que não faz</b><p>Não guarda onde estás, não vende nada e não te pede conta.</p></div>
+          </div>
+          <p class="eint-k">O que te apetece fazer?</p>
+          <div class="eint">
+            <a href="biblioteca/"><b>Explorar sem pressa</b><span>Terras, histórias, lendas, natureza</span></a>
+            <button type="button" data-porta="ir"><b>Preparar uma ida</b><span>De A a B, com paragens</span></button>
+            <a href="biblioteca/#outros"><b>Preparar para outros</b><span>Professor, guia em papel, postal</span></a>
+          </div>
+          <a class="ebtn sec" href="dia/">Jogar o desafio de hoje</a>
           <p class="eou"><button type="button" class="elnk" data-jogar>Fazer uma viagem de ensaio</button> · <button type="button" class="elnk" data-radio>Ouvir a rádio do caminho</button> · <button type="button" class="elnk" id="emap">Explorar o mapa</button></p>
         </div>
       </div>
@@ -691,7 +705,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <a href="meu/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12v20l-6-4-6 4z" fill="currentColor"/></svg>O meu caminho</a>
     </nav>
 
-    <p class="etudo2"><a href="#esite" id="etudo2">Tudo o que há no De Caminho ↓</a></p>
+    <p class="etudo2"><a href="biblioteca/" id="etudo2">Ver tudo o que há no De Caminho</a></p>
 
     <footer class="erod">
       <h2 class="erodt">Tudo o que há no De Caminho</h2>

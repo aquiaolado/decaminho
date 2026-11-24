@@ -10,6 +10,7 @@
 
   var GRUPOS = [
     { id: 'descobrir', t: 'Descobrir', d: 'Tudo o que fizemos, à vista, sem precisar de mapa.', itens: [
+      ['Biblioteca', 'biblioteca/', 'Tudo o que há no site, em 12 prateleiras, com pesquisa.'],
       ['Ler um monumento', 'ler/', '92 esquemas interativos e o esquema do dia.'],
       ['Como era', 'comoera/', '14 esquemas: a casa, a mesa, um dia na vida, o mosteiro, o mapa no tempo…'],
       ['Palavras e santos', 'palavras/', '412 palavras e 60 cartas dos santos com fotos reais.'],
