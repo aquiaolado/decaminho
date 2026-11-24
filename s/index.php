@@ -32,6 +32,7 @@ foreach ($pecas as $p) if ($peca !== '' && ($p['id'] ?? '') === $peca) {
 <div class="camada" id="c1"><h3>O De Caminho conta</h3>
 <?php if ($x['pq']): ?><p data-ler><?= dc_e($x['pq']) ?></p><?php else: ?><p data-ler><?= dc_e($x['nome']) ?>: <?= dc_e(mb_strtolower($x['classif'])) ?>, em <?= dc_e($x['conc']) ?>.</p><?php endif; ?>
 <p><a class="btn" href="<?= dc_e($x['url'] ? $pre . $x['url'] : $pre . '#ver=' . $x['lat'] . ',' . $x['lon']) ?>"><b>A história toda, o esquema e o que reparar</b></a></p>
+<p><button type="button" class="dcq" data-quero="<?= dc_e($x['c']) ?>" data-quero-n="<?= dc_e($x['nome']) ?>" data-quero-z="<?= dc_e($x['conc']) ?>" data-quero-la="<?= dc_e($x['lat']) ?>" data-quero-lo="<?= dc_e($x['lon']) ?>">＋ Quero ver (guardar para voltar)</button></p>
 </div>
 <?php foreach ($camadas as $k): ?>
 <div class="camada" style="border-color:#2f5d50"><h3>Quem cuida deste sítio conta</h3>

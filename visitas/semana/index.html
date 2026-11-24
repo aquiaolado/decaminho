@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7a2e1f">
+<title>A semana em números · De Caminho</title>
+<link rel="icon" href="../../marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../marca/icone-180.png">
+<meta name="description" content="Painel semanal do De Caminho: só totais anónimos do contador próprio, sem cookies.">
+<link href="../../fontes/fontes.css" rel="stylesheet">
+<link rel="stylesheet" href="../../paginas.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../../">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
+    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
+</header>
+<main>
+  <h2>A semana em números</h2>
+  <p class="lead">Para o Paulo: os indicadores da estratégia (secção 8), semana a semana, a partir do contador próprio (só totais, sem cookies nem identificadores). Ver uma vez por semana chega.</p>
+  <p class="ctl"><label>Semanas <select id="sn"><option>4</option><option selected>8</option><option>12</option></select></label> <button type="button" class="btnp" id="scsv">⬇️ Folha de cálculo (CSV)</button> <a class="btnp" href="../">Visitas por sítio</a></p>
+  <p id="sest" class="note" aria-live="polite">A carregar…</p>
+  <div id="sres"></div>
+  <h3>Todos os acontecimentos</h3>
+  <div style="overflow-x:auto"><table id="stab"></table></div>
+  <h3>Fora deste painel</h3>
+  <ul class="note">
+    <li><b>Origem das visitas</b> e pesquisas: Google Search Console (quando estiver ativo) e as estatísticas do Hostinger.</li>
+    <li><b>Subscrições</b> (calendários .ics, RSS e podcast): pedidos aos ficheiros em feeds/, nas estatísticas do Hostinger.</li>
+    <li><b>Regresso semanal</b>: não se mede sem o sim do Paulo (decisão 1 da secção 9).</li>
+    <li><b>Correções e sítios em falta recebidos</b>: contagem semanal em <code>correcoes/ver.php</code> (com a chave).</li>
+  </ul>
+<style>
+select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.btnp{border:0;cursor:pointer;font:inherit;font-weight:600;background:var(--soft);color:var(--acc);border-radius:999px;padding:7px 12px;font-size:14px;text-decoration:none}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px;background:var(--card)}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}
+.ind{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:12px 0}.ind div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.ind b{display:block;font:600 28px Fraunces,serif;color:var(--acc)}.ind small{display:block;color:var(--mut);font-size:13px}.ind .up{color:#2f7d32}.ind .dn{color:#a33}
+.ind svg{display:block;width:100%;height:34px;margin-top:6px}
+</style>
+</main>
+<script src="semana.js?v=1"></script>
+<footer>Totais anónimos do contador próprio do De Caminho (sem cookies). Página fora do menu e fora dos motores de busca.</footer>
+<script src="../../marca/lema.js"></script>
+</body>
+</html>

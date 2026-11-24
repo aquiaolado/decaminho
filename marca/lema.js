@@ -29,7 +29,7 @@
 (function () {
   var me = document.currentScript && document.currentScript.src;
   if (!me || window.DCMENU || document.querySelector('script[src*="menu.js"]')) return;
-  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'menu.js?v=10'); s.async = false; document.body.appendChild(s);
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'menu.js?v=11'); s.async = false; document.body.appendChild(s);
 })();
 
 // Filas de botões (22 nov 2026): passam à linha ou deslizam com a borda a desvanecer, em vez de um botão cortado. Ver filas.js.
@@ -43,7 +43,14 @@
 (function () {
   var me = document.currentScript && document.currentScript.src;
   if (!me || window.DCINSTALAR || document.querySelector('script[src*="instalar.js"]')) return;
-  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'instalar.js?v=1'); s.async = false; document.body.appendChild(s);
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'instalar.js?v=2'); s.async = false; document.body.appendChild(s);
+})();
+
+// Lista «Quero ver» (24 nov 2026, bloco 9): sítios para ir um dia, só neste aparelho. Ver querover.js.
+(function () {
+  var me = document.currentScript && document.currentScript.src;
+  if (!me || window.DCQUERO || document.querySelector('script[src*="querover.js"]')) return;
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'querover.js?v=1'); s.async = false; document.body.appendChild(s);
 })();
 
 // Chegadas por partilha (24 nov 2026, estratégia de crescimento): as ligações partilhadas levam ?p= (f: «Fui ali», r: roteiro,

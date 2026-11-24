@@ -1,4 +1,4 @@
-// De Caminho: menu comum a todas as páginas e perfis (17 nov 2026).
+// De Caminho: menu comum a todas as páginas e perfis (17 nov 2026). Bloco 9 (24 nov 2026): século XX, fotografar, Quero ver e levar o caderno.
 // Carregado por marca/lema.js, que todas as páginas já incluem. No PC, a entrada (index.html) ganha os perfis
 // («Sou viajante, residente, professor…»), os cartões «Para ti» e «Tudo o que há»; o mapa só abre quando é preciso.
 // O perfil fica neste aparelho (localStorage dc_perfil); não vai para nenhum servidor.
@@ -15,6 +15,7 @@
       ['Como era', 'comoera/', '14 esquemas: a casa, a mesa, um dia na vida, o mosteiro, o mapa no tempo…'],
       ['Palavras e santos', 'palavras/', '412 palavras e 60 cartas dos santos com fotos reais.'],
       ['Séries de monumentos', 'series/', 'Vilas medievais, castelos da raia, pontes, moinhos…'],
+      ['O século XX no caminho', 'seculo-xx/', 'Da República ao 25 de Abril e à Expo 98: linha do tempo, séries, caminhos e passeios.'],
       ['Lendas', 'lendas/', 'As lendas que se contam em cada terra, com a fonte.'],
       ['Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já não existe.'],
       ['A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'],
@@ -34,7 +35,7 @@
       ['Passeios a pé', '#ir=pe', '1 a 3 horas, em círculo, pelo centro histórico.', 1],
       ['O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'],
       ['Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída da A1, A2, A25…'],
-      ['Caminhos a pé', 'caminhos-laicos/', 'Oito caminhos laicos com passaporte: Liberdade, Geira, Linhas de Torres, Raia…'],
+      ['Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos laicos com passaporte: Liberdade, Geira, Linhas de Torres, Raia, Resistência…'],
       ['Surpreende-me', '#ir=surp', 'Castelos, igrejas, antas, ou ao acaso.', 1] ] },
     { id: 'jogar', t: 'Jogar', d: 'Em casa, à secretária, sem GPS.', itens: [
       ['Jogos do dia', 'dia/', 'Onde é isto?, de concelho em concelho e o monumento do dia, a pé.'],
@@ -50,6 +51,8 @@
       ['Navegar a brincar', '#mapa', 'O mapa todo, livre, para explorar.', 1] ] },
     { id: 'meu', t: 'O teu caderno', d: 'Fica só neste aparelho.', itens: [
       ['O teu caderno', 'caderno/', 'Diário, mapa das tuas terras, selos e guardados, num só ecrã.'],
+      ['Quero ver', 'caderno/#querover', 'Os sítios que guardaste para ir um dia; avisamos quando passares perto.'],
+      ['Levar para outro aparelho', 'caderno/#clevar', 'Do telemóvel para o PC e ao contrário, por ligação ou QR, sem contas.'],
       ['O meu caminho', 'meu/', 'O teu diário, as tuas terras, favoritos, raros e selos escondidos.'],
       ['Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'],
       ['Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina; o que já viste.'],
@@ -59,6 +62,7 @@
     { id: 'mais', t: 'Mais', itens: [
       ['Calendário do caminho', 'calendario/', 'Os dias do património e as épocas, mês a mês.'],
       ['Guia em papel', 'guia/', 'As paragens de uma vila ou concelho, para imprimir.'],
+      ['Fotografa o que falta', 'fotografar/', 'Sítios sem fotografia perto de ti: tira uma e publica-a com licença livre.'],
       ['Dia de cuidar o património', 'cuidar/', 'Fotografar, confirmar, contar e avisar, no teu concelho.'],
       ['Contribuir com dados', 'contribuir/', 'Câmaras, juntas, museus, associações ou particulares.'],
       ['Sobre', 'sobre/', 'O que é o De Caminho e de onde vêm os dados.'],

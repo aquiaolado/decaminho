@@ -1,11 +1,14 @@
 // O teu caderno (24 nov 2026): o ecrã «Caderno» das maquetas da entrada «Onde estás agora?» (decaminho #267).
-// Um só ecrã com três números (sítios vistos, concelhos, selos) e quatro partes: Diário, Mapa, Selos e Guardados.
+// Um só ecrã com três números (sítios vistos, concelhos, selos) e cinco partes: Diário, Mapa, Selos, Quero ver e Guardados.
+// Bloco 9 (24 nov 2026): parte «Quero ver» (querover.js) e «Levar o caderno para outro aparelho» (levar.js).
 // Junta o que já existe neste aparelho (localStorage): dc_known/dc_hist (vistos), dc_passeios, dc_selos, dc_escondidos,
 // dc_santos, dc_esquemas, dc_descobrir, dc_favoritos, dc_visita, dc_perc_guardados, dc_palavras. Não grava nada de novo
 // além da última parte aberta (dc_caderno_parte). O pormenor continua em meu/, descobrir/, passaporte/ e palavras/.
 (function(){
 'use strict';
 const $=id=>document.getElementById(id);
+// chegada de uma ligação «levar o caderno» (levar.js): junta e recarrega antes de desenhar
+if(/^#levar=/.test(location.hash)&&window.DCLEVAR){ DCLEVAR.chegada(); return; }
 const M=window.MEU||{}, ler=M.ler||((k,d)=>{ try{ const v=JSON.parse(localStorage.getItem(k)); return v==null?d:v; }catch(e){ return d; } });
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
@@ -132,8 +135,19 @@ function guardados(){
   if(!algo) h+=`<p class="note">Guarda um percurso para levar sem rede, escolhe um favorito no diário ou escreve uma nota na visita, e aparece aqui.</p>`;
   return h; }
 
+// ---------- quero ver (bloco 9, R3) ----------
+function querover(){
+  const Q=window.DCQUERO?DCQUERO.lista():[];
+  let h=`<h3 class="cad-h" style="margin-top:0">Quero ver</h3>`;
+  if(!Q.length) return h+`<p class="note">Na ficha de cada sítio há o botão «＋ Quero ver»: guarda-o aqui para ir um dia. Com o GPS ligado, avisamos quando passares a menos de 3 km.</p>`;
+  h+=`<p class="note">${pl(Q.length,'sítio','sítios')} para ir um dia. Com o GPS ligado, avisamos quando passares perto.</p>`;
+  h+=Q.map(x=>`<div class="cad-c cad-q"><a href="${x.la?'../#ponto='+x.la+','+x.lo+','+encodeURIComponent(x.n):'../r/?s='+x.c}"><small>${esc(x.z||'')}${x.t?' · guardado '+esc(dPt(x.t)).toLowerCase():''}</small><b>${esc(x.n)}</b></a><button type="button" data-qtira="${esc(x.c)}" aria-label="Tirar da lista">✕</button></div>`).join('');
+  h+=`<div class="cad-acoes" style="margin-top:12px"><a class="cad-b1" href="${esc(DCQUERO.url(Q))}" id="cqpart">Partilhar a lista</a><a class="cad-b2" href="../#ir=ab">Planear uma ida</a></div>${Q.length>30?'<p class="note">A página partilhada leva os 30 primeiros.</p>':''}`;
+  return h; }
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-qtira]'); if(!b||!window.DCQUERO) return; DCQUERO.tira(b.dataset.qtira); b.closest('.cad-q').remove(); });
+
 // ---------- partes ----------
-const FEITO={diario,mapa,selos,guardados}, ok=new Set();
+const FEITO={diario,mapa,selos,querover,guardados}, ok=new Set();
 const tabs=[...document.querySelectorAll('.cad-tabs [role=tab]')];
 function abrir(t,foco){ if(!FEITO[t]) t='diario';
   for(const b of tabs){ const s=b.dataset.t===t; b.setAttribute('aria-selected',s); b.tabIndex=s?0:-1; $('p-'+b.dataset.t).hidden=!s; if(s&&foco) b.focus(); }
@@ -142,8 +156,11 @@ function abrir(t,foco){ if(!FEITO[t]) t='diario';
   if(location.hash.slice(1)!==t) history.replaceState(null,'','#'+t); }
 tabs.forEach((b,i)=>{ b.onclick=()=>abrir(b.dataset.t);
   b.onkeydown=e=>{ const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d) return; e.preventDefault(); abrir(tabs[(i+d+tabs.length)%tabs.length].dataset.t,true); }; });
+const hash0=location.hash.slice(1);
 let ini=location.hash.slice(1); if(!FEITO[ini]){ try{ ini=localStorage.getItem('dc_caderno_parte')||'diario'; }catch(e){ ini='diario'; } }
 abrir(ini);
+if(window.DCLEVAR){ DCLEVAR.ui(); if(hash0==='clevar') setTimeout(()=>$('clevar').scrollIntoView({behavior:'smooth'}),50); }
+try{ const lm=sessionStorage.getItem('dc_levar_msg'); if(lm){ sessionStorage.removeItem('dc_levar_msg'); $('cmsg').textContent=lm; } }catch(e){}
 addEventListener('hashchange',()=>{ const t=location.hash.slice(1); if(FEITO[t]) abrir(t); });
 
 // ---------- partilhar ----------
