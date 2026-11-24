@@ -38,3 +38,10 @@
   if (!me || window.DCFILAS || document.querySelector('script[src*="filas.js"]')) return;
   var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'filas.js?v=1'); s.async = false; document.body.appendChild(s);
 })();
+
+// Convite para pôr o site no ecrã do telemóvel como app (24 nov 2026): à 2.ª visita ou depois de guardar no Caderno. Ver instalar.js.
+(function () {
+  var me = document.currentScript && document.currentScript.src;
+  if (!me || window.DCINSTALAR || document.querySelector('script[src*="instalar.js"]')) return;
+  var s = document.createElement('script'); s.src = me.replace(/marca\/lema\.js(\?.*)?$/, 'instalar.js?v=1'); s.async = false; document.body.appendChild(s);
+})();
