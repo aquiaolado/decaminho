@@ -102,6 +102,7 @@
   async function partilhar(P){ const tr=Object.entries(st.troca).filter(([,v])=>v).map(([k,v])=>k+'~'+v).join('.');
     const url=location.origin+location.pathname+'#sabado='+[st.p.lat,st.p.lon,st.tempo,st.quem,st.semente,encodeURIComponent(st.p.n||''),tr].join(',');
     const txt='O nosso '+(st.tempo==='fds'?'fim de semana':'sábado')+' em '+P.dias.map(D=>D.terra).join(' e ')+': '+P.dias[0].pecas.slice(0,3).map(x=>x.t).join(', ')+'…';
+    if(window.DCROT){ DCROT.partilhar({t:'O nosso '+(st.tempo==='fds'?'fim de semana':'sábado')+' em '+P.dias.map(D=>D.terra).join(' e '),ms:P.dias.flatMap(D=>D.pecas.map(x=>x.m).filter(Boolean)),a:url.split('#')[1],p:'r',txt}); return; } // página leve r/ (24 nov 2026)
     try{ if(navigator.share){ await navigator.share({title:'De Caminho',text:txt,url}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
     try{ await navigator.clipboard.writeText(url); toast('Ligação copiada: cola-a numa mensagem.'); }catch(e){ toast(url); } }
   function doEndereco(){ const h=location.hash.match(/^#sabado(?:=([-\d.]+),([-\d.]+),(\w+),(\w+),(\d+),([^,]*),?([\w.~]*))?$/); if(!h) return false;
