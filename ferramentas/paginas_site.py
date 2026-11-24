@@ -59,6 +59,21 @@ def curto(s):
 e = lambda s: html.escape(str(s or ''), quote=True)
 
 
+TEMPOS = [(r'mosteiro|convento|\bse\b|catedral|basilica|palacio|paco\b', '45 min por fora, 1h30 se entrares'),
+          (r'castelo|fortaleza|forte\b|cidadela|muralha|torre de menagem', '30 a 45 min'),
+          (r'centro historico|nucleo|aldeia|bairro|vila |zona historica', '1 a 2 h a pé'),
+          (r'museu|jardim|parque|mata\b|quinta', 'cerca de 1 h'),
+          (r'anta|dolmen|castro|citania|villa|ruinas|arqueolog|necropole|menir|cromeleque|gravuras', '20 a 30 min'),
+          (r'igreja|matriz|santuario|misericordia', '15 min por fora, 30 se entrares'),
+          (r'capela|ermida|alminhas|cruzeiro|pelourinho|fonte|chafariz|padrao|marco|cruz\b|nicho|estatua|monumento a', '5 a 10 min'),
+          (r'ponte|aqueduto|casa|solar|edificio|teatro|estacao|mercado|moinho', '10 a 15 min')]
+
+
+def tempo_visita(m):  # as mesmas regras de segue.js (24 nov 2026)
+    t = norm((m.get('tipo') or '') + ' ' + m['nome'])
+    return next((v for r, v in TEMPOS if re.search(r, t)), 'cerca de 15 min')
+
+
 def thumb(img, w=640):
     return 'https://commons.wikimedia.org/wiki/Special:FilePath/' + e(img.replace(' ', '_')) + f'?width={w}'
 
@@ -649,6 +664,9 @@ def main():
         corpo = [f'<h2>{e(nome)}</h2>', f'<p class="lead">{e(m["classif"])} · {e(m["tipo"].capitalize()) if m["tipo"] else "Património"} · {e(lugar)}</p>']
         if nome != m['nome']: corpo.append(f'<p class="note">{e(m["nome"])}</p>')
         if m['alt']: corpo.append(f'<p>Também conhecido como {e(m["alt"])}.</p>')
+        nv = ('Essencial', 'vale a viagem') if ('mundial' in norm(m['classif']) or ('monumento nacional' in norm(m['classif']) and rico(m))) else \
+             ('Vale o desvio', 'vale parar se passares perto') if (m['g'] == 0 or 'interesse publico' in norm(m['classif']) or (rico(m) and m['img'])) else ('Se passares', 'para quem gosta de ver tudo')
+        corpo.append(f'<p class="lead"><b>{nv[0]}</b>, {nv[1]} · ⏱ {tempo_visita(m)}</p>')  # cartão de promessa (24 nov 2026)
         if pq: corpo.append(f'<div class="card"><p><b>Porquê parar</b></p><p>{e(pq)}</p></div>')
         if GEN:  # notas genéricas: para que servia, estilo, santo e momento da história
             gd = detetar(GEN, m, pq)
