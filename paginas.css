@@ -44,3 +44,4 @@ ul.lgrade li{position:relative}
 ul.lgrade .note{font-size:13px}
 @media (max-width:520px){.brand small{display:none}h2{font-size:34px}nav a{padding:6px 8px}main{padding-top:28px}.pfaixa{margin:-28px -20px 22px;height:210px;border-radius:0}.lead{font-size:17px}}
 @media (max-width:420px){nav .casa{display:none}}
+.migalhas{font-size:13px;margin:0 0 6px}.migalhas a{color:inherit}
