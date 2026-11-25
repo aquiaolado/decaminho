@@ -37,6 +37,10 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .jogb{flex:none;background:#c9962e;color:#1d1408;border:0;border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 .jogb:hover{filter:brightness(1.06)}
 @media (max-width:420px){header .st{display:none}}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.acoes .ac{font:600 14px Inter,sans-serif;min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--acc,#7a2e1f);background:var(--card,#fff);color:var(--acc,#7a2e1f);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.acoes .ac:first-child{background:var(--acc,#7a2e1f);color:#fff}
+.acoes .acq .q1,.acoes .acq[aria-pressed=true] .q0{display:none}.acoes .acq[aria-pressed=true] .q1{display:inline}.acoes .acq[aria-pressed=true]{background:var(--soft,#f1e7d6)}
 /* 25 nov 2026 (teste com personas): no mapa, a mesma barra de baixo da entrada; o logótipo leva à entrada */
 .mbarra{display:none}
 @media (max-width:760px){
@@ -1217,6 +1221,18 @@ function notaCard(m){
 }
 function short(s){s=String(s||'');if(s.length<=70)return s;const c=s.search(/,| incluindo| compreendendo| constituído/);return (c>15&&c<70?s.slice(0,c):s.slice(0,67).replace(/\s+\S*$/,'')+'…');}
 function cap(s){return s?s[0].toUpperCase()+s.slice(1):'Património'}
+// 25 nov 2026 (teste com personas): as 4 ações logo debaixo do nome; antes ficavam a 2–5,5 ecrãs do topo no telemóvel
+function acoesFicha(m){
+  const q=typeof DCQUERO!=='undefined'?DCQUERO.cod(m):'', tem=q&&DCQUERO.tem(q), nome=nomeVis(m);
+  return `<div class="acoes">${'speechSynthesis' in window?'<button type="button" class="ac" data-ac-ouvir>▶ Ouvir</button>':''}<a class="ac" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}">🧭 Ir para lá</a>${q?`<button type="button" class="ac acq" data-quero="${q}" data-quero-n="${esc(nome)}" data-quero-z="${esc(m.conc||'')}" data-quero-la="${m.lat}" data-quero-lo="${m.lon}" aria-pressed="${tem}"><span class="q0">＋ Quero ver</span><span class="q1">✓ Guardado</span></button>`:''}<button type="button" class="ac" data-ac-part="${M.indexOf(m)}">↗ Partilhar</button></div>`;
+}
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-ac-ouvir]'); if(o){ const h=o.closest('#hero')||document; const b=h.querySelector('[data-conto]')||h.querySelector('[data-ouvir]')||h.querySelector('.ouvir'); if(b) b.click(); else toast('Ainda não temos história em voz para este sítio.'); return; }
+  const p=e.target.closest('[data-ac-part]'); if(p){ const m=M[+p.dataset.acPart]; if(!m) return; const c=typeof DCQUERO!=='undefined'?DCQUERO.cod(m):'';
+    const url=c?'https://decaminho.pt/s/'+c:'https://decaminho.pt/#ponto='+m.lat+','+m.lon+','+encodeURIComponent(nomeVis(m)); const t=nomeVis(m)+' · De Caminho';
+    (async()=>{ try{ if(navigator.share){ await navigator.share({title:t,text:'Vale a pena parar: '+nomeVis(m),url}); return; } }catch(er){ if(er&&er.name==='AbortError') return; }
+      try{ await navigator.clipboard.writeText(url); toast('Ligação copiada.'); }catch(er){ prompt('Copia a ligação:',url); } })(); }
+});
 function card(x){
   const m=x.m, dir=DIRS[Math.round(x.b/45)%8], s=nomeVis(m);
   return `<div class="hero">
@@ -1227,6 +1243,7 @@ function card(x){
     ${s!==m.nome?`<div class="full">${esc(m.nome)}</div>`:''}
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     ${popName(m)&&popName(m)!==s?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
+    ${acoesFicha(m)}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a ${f.dia}; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${fichaTextos(m)}
@@ -1988,6 +2005,7 @@ function verDoEndereco(){
 function goTo(P,label){
   if(watch!=null) $('go').click();
   simulate(P.lat,P.lon,label,P.focus); if(map) map.setView([P.lat,P.lon],P.focus?15:plan.on?14:12);
+  if(P.focus&&matchMedia('(max-width:760px)').matches) setTimeout(()=>{ const h=$('hero'); if(h&&h.innerHTML) h.scrollIntoView({block:'start'}); },450); // 25 nov 2026: no telemóvel, mostra logo a ficha procurada
   if(plan.on && !plan.run && $('pshape').value!=='ab'){ plan.surp=false; makePlan(); }
 }
 
@@ -2875,7 +2893,7 @@ function renderIda(){
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${typeof MAIS!=='undefined'?MAIS.lado(R.line,x.m):''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+chaoIdaHtml(typeof CHAO!=='undefined'&&I.ch===undefined?(I.ch=chaoNoCaminho(R.line)):I.ch,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
-  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
+  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); if(matchMedia('(max-width:760px)').matches){ setTimeout(()=>$('hero').scrollIntoView({block:'start'}),60); } else { window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); } const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
   $('idago').onclick=()=>{ const B=I.B, lb=I.lb; sairIda(); $('dest').value=lb; setDest(B,lb); if(watch==null) $('go').click(); };
