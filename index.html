@@ -2091,7 +2091,7 @@ async function refineWalk(budget,E){
   let r=twoOpt(todo,S,E);
   const cost=r=>{let x=0,p=S;for(const c of r){x+=walkMin(p,c)+c.v;p=c;}if(E)x+=walkMin(p,E);return x;};
   // tira, uma a uma, as paragens que menos valem pelo tempo que custam, até caber
-  while(r.length>1 && cost(r)>budget){ let wi=0,wv=Infinity; r.forEach((c,i)=>{ const without=r.slice(0,i).concat(r.slice(i+1)); const save=cost(r)-cost(without); const v=c.s/(save+1); if(v<wv){wv=v;wi=i;} }); r.splice(wi,1); }
+  while(r.length>1 && cost(r)>budget){ let wi=0,wv=Infinity; const soAnc=r.every(c=>c.anc); r.forEach((c,i)=>{ if(c.anc&&!soAnc) return; const without=r.slice(0,i).concat(r.slice(i+1)); const save=cost(r)-cost(without); const v=c.s/(save+1); if(v<wv){wv=v;wi=i;} }); r.splice(wi,1); }
   plan.stops=r; plan.real=true; schedule(); plan.stops=done.concat(r); renderPlan(); drawPlan(false);
 }
 function twoOpt(r,S,E){const pt=i=>i<0?S:(i>=r.length?E:r[i]);let imp=true,n=0;
@@ -2152,6 +2152,8 @@ const HINT={pelourinho:'Repara no remate do topo: esferas armilares, armas ou fe
 const MODEH={max:'O máximo de património que cabe no tempo.',fundo:'Poucas paragens, as mais importantes, com tempo para ver com calma e ouvir a história.',deriva:'Sem plano fechado: a cada passo propomos direções e o que reparar. Decides tu.',novo:'Para quem vive cá: marca o que já conheces e mostramos só o que te falta. A tua coleção vai enchendo.'};
 // temas: grupos de tipos (typeOf)
 const TEMAS={rel:['igreja','capela','convento'],def:['muralha'],arq:['arqueo'],agua:['ponte','chafariz'],casa:['casa'],rua:['pelourinho','cruzeiro']};
+// 25 nov 2026: «fama» de um sítio para o passeio a pé: tem «porquê parar» (+1) e quantas histórias a mais tem (até +3)
+function fama(m){ if(m._fa!=null) return m._fa; let f=porqueDe(m)?1:0; try{ const k=contoChave(m); if(k&&typeof CONTOS_MAIS!=='undefined'&&CONTOS_MAIS[k]) f+=Math.min(3,CONTOS_MAIS[k].length); }catch(e){} if(typeof CONTOS_MAIS!=='undefined') m._fa=f; return f; }
 function buildRoute(S,budget,E,top,skip){
   const tema=TEMAS[$('ptema').value]||null;
   // E: ponto de chegada (o próprio S em círculo, o destino de A para B, ou null em «só ida»)
@@ -2168,11 +2170,12 @@ function buildRoute(S,budget,E,top,skip){
     else { d=dist(S.lat,S.lon,m.lat,m.lon); if(d>R) continue; }
     if((mode==='novo'||$('pnorep').checked) && KNOWN.has(key(m))) continue; // o que já viste não se repete
     if(fechadoJa(m)) continue; // fechado ao público (obras)
-    if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)) continue; } } // fechado durante todo o passeio
+    if(/^(centro historico|nucleo (urbano|historico)|zona historica)/.test(norm(m.nome))) continue; // 25 nov 2026: a área toda não é uma paragem
+    if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)){ if(!(fama(m)>0&&/mundial|monumento nacional/.test(norm(m.classif||'')))) continue; m._fora=true; } else m._fora=false; } } // fechado durante todo o passeio (25 nov 2026: os grandes ficam, vistos por fora)
     if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
     // «Surpreende-me»: o interesse de cada sítio varia ao acaso (entre 55 % e 145 %), por isso cada percurso sai diferente
     const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1)*gosto(typeOf(m)); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
-    const v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m);
+    let v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m); if(m._fora) v=Math.min(v,8);
     C.push({m,s,v,lat:m.lat,lon:m.lon,d,t:typeOf(m)}); }
   C.sort((a,b)=>b.s/(1+b.d)-a.s/(1+a.d));
   // 21 nov 2026: o mesmo sítio duas vezes na base (ex.: Cruzeiro de Arroios) não entra duas vezes no passeio
@@ -2180,6 +2183,20 @@ function buildRoute(S,budget,E,top,skip){
   C=C.slice(0,250);
   let route=[]; const used=new Set();
   const cost=r=>{let t=0,p=S;for(const x of r){t+=walkMin(p,x)+x.v;p=x;}if(E)t+=walkMin(p,E);return t;};
+  // 25 nov 2026 (teste com personas): «âncoras». A troca valor/tempo deixava de fora o que pede mais tempo de visita
+  // (Sé de Braga, Convento de Cristo, Sé e Castelo de Lisboa, Pena…), a favor de cruzeiros e portais. Agora entram primeiro
+  // os grandes do raio (património mundial ou monumento nacional, com visita de 10 min ou mais), 1 por cada 50 min (até 4), e depois enche-se.
+  if(mode!=='deriva'){
+    const grande=c=>(/mundial|monumento nacional/.test(norm(c.m.classif||''))||fama(c.m)>0)&&visitMin(c.m)>=10;
+    const nA=Math.min(4,1+Math.floor(budget/50));
+    const pA=c=>(c.s+6*fama(c.m))*(visitMin(c.m)>=25?1.3:1)/(1+.8*c.d);
+    const A=C.filter(grande).sort((a,b)=>pA(b)-pA(a));
+    for(const c of A){ if(route.length>=nA) break; const b0=cost(route); let best=null;
+      for(let i=0;i<=route.length;i++){ const pr=i?route[i-1]:S, nx=i<route.length?route[i]:E;
+        const add=walkMin(pr,c)+c.v+(nx?walkMin(c,nx)-walkMin(pr,nx):0); if(b0+add<=budget&&(!best||add<best.add)) best={i,add}; }
+      if(best){ c.anc=true; route.splice(best.i,0,c); used.add(c); } }
+    if(route.length>1) route=twoOpt(route,S,E);
+  }
   const maxStops=mode==='fundo'?7:60;
   for(let it=0;it<80&&route.length<maxStops;it++){
     const base=cost(route); let best=null; const cnt={}; for(const x of route) cnt[x.t]=(cnt[x.t]||0)+1;
@@ -2207,7 +2224,7 @@ function schedule(){
 const planEnd=()=>plan.loop?plan.start:(plan.end||null);
 function makePlan(){
   if(!pos){ toast('Escreve primeiro, na caixa de cima, a cidade ou vila onde queres passear (ou escolhe um dos passeios sugeridos).'); $('q').focus(); return; }
-  conta('passeio');
+  if(!makePlan.refaz) conta('passeio');
   plan.start={lat:pos.lat,lon:pos.lon}; plan.speed=+$('pspeed').value; plan.loop=$('pshape').value==='loop'; plan.end=null;
   if($('pshape').value==='ab' && $('pmode').value!=='deriva'){
     const q=$('pdest').value.trim(); const P=destPick&&destPick.label===q?destPick.go():q.length>=2?findPlace(norm(q)):null;
@@ -2224,6 +2241,8 @@ function makePlan(){
   if(plan.stops.length<3 && $('pfoc').value==='top') plan.stops=buildRoute(plan.start,budget,planEnd(),false,new Set());
   if(plan.stops.length<2 && $('ptema').value){ const t=$('ptema').selectedOptions[0].textContent.toLowerCase(); $('ptema').value=''; plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set()); toast('Há pouco de «'+t+'» por perto, por isso juntámos tudo.'); }
   plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd()); sugPasseios();
+  // 25 nov 2026: as histórias (contos.js) chegam depois; quando chegarem, refaz o passeio (se ainda não começou) para as «âncoras» saberem o que é famoso
+  if(typeof CONTOS_MAIS==='undefined'&&!plan.espera){ plan.espera=true; let n=0; const t=setInterval(()=>{ if(typeof CONTOS_MAIS!=='undefined'||++n>40){ clearInterval(t); plan.espera=false; if(typeof CONTOS_MAIS!=='undefined'&&!plan.run&&plan.stops&&plan.stops.length){ M.forEach(m=>{m._fa=null;}); makePlan.refaz=true; try{ makePlan(); }finally{ makePlan.refaz=false; } } } },500); }
   try{ const t=peLabel(); history.replaceState(null,'',t?location.pathname+peHash(t):location.pathname); }catch(e){}
 }
 function replan(){
