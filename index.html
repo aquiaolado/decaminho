@@ -37,6 +37,16 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .jogb{flex:none;background:#c9962e;color:#1d1408;border:0;border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 .jogb:hover{filter:brightness(1.06)}
 @media (max-width:420px){header .st{display:none}}
+/* 25 nov 2026 (teste com personas): no mapa, a mesma barra de baixo da entrada; o logótipo leva à entrada */
+.mbarra{display:none}
+@media (max-width:760px){
+  .mbarra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1400;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .mbarra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--mut);font:600 11.5px Inter,sans-serif;text-decoration:none;padding:4px 2px}
+  .mbarra .ic{width:24px;height:24px}
+  .mbarra a[aria-current]{color:var(--acc2)}
+  main{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
+}
+@media (max-width:440px){.brand .brandt{display:none}}
 .brand h1{font:700 22px/1 'Familjen Grotesk',Inter,sans-serif;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
 .brand small{display:block;font:400 12px Inter,sans-serif;color:var(--mut);margin-top:3px}
 .st{font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px;white-space:nowrap}
@@ -671,19 +681,25 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="entrada-dados.js?v=1"></script>
 <script src="entrada.js?v=9"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
-  <div class="brand">
+  <a class="brand" href="#inicio" title="Voltar à entrada" style="text-decoration:none">
     <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
-    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
-  </div>
+    <div class="brandt"><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
   <span class="st" id="st" role="status" aria-live="polite">GPS desligado</span>
   <button type="button" class="jogb inib" id="inib" title="Voltar à entrada: menu, perfis e tudo o que há">Início</button>
   <button type="button" class="jogb" id="jogb" title="Jogar em casa: viagem de ensaio, professor, aluno, visitante">Jogar</button>
   <a class="jogb" id="lerb" href="ler/" style="text-decoration:none" title="Ler um monumento: 92 esquemas para tocar, ouvir e jogar">Ler</a>
   <button class="pri" id="go">Começar viagem</button>
 </header>
+<nav class="mbarra" aria-label="Navegação">
+  <a href="#inicio"><svg class="ic"><use href="#i-casa"/></svg>Início</a>
+  <a href="#mapa" aria-current="page"><svg class="ic"><use href="#i-mapa"/></svg>Mapa</a>
+  <a href="explorar/"><svg class="ic"><use href="#i-bussola"/></svg>Explorar</a>
+  <a href="caderno/"><svg class="ic"><use href="#i-caderno"/></svg>Caderno</a>
+</nav>
 <button type="button" id="oqe" hidden title="Diz em voz o sítio mais importante à vista">👁 O que é isto?</button>
 <div id="map" role="region" aria-label="Mapa"></div>
 <main>
@@ -2859,7 +2875,11 @@ function idaDoEndereco(){
   $('esf').addEventListener('submit',e=>{e.preventDefault();const q=$('eq').value.trim();if(q)ir(q);else $('eq').focus();});
   E.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(b)ir(b.dataset.eq);});
   
-  $('ego').onclick=()=>{fechar();if(watch==null)$('go').click();};
+  $('ego').onclick=()=>{fechar();
+    // 25 nov 2026 (teste com personas): «Estou aqui» é a pé: perto à volta (5 km), sem «só à frente», distâncias a pé
+    const ap=(id,v)=>{const e=$(id);if(!e)return;if(e.type==='checkbox'){if(e.checked!==v){e.checked=v;e.dispatchEvent(new Event('change',{bubbles:true}));}}else if(e.value!==v){e.value=v;e.dispatchEvent(new Event('change',{bubbles:true}));}};
+    ap('perf','pe');ap('rad','5');ap('frente',false);
+    if(watch==null)$('go').click();};
   // «Jogar em casa» (jogo.js, 17 nov 2026): viagem de ensaio, professor, aluno, visitante, só brincar
   const jogar=()=>{ if(typeof JOGO!=='undefined') JOGO.abrir(); else { try{ history.replaceState(null,'','#jogar'); }catch(e){} toast('Um momento, o Jogar está a carregar.'); } };
   E.addEventListener('click',e=>{ if(e.target.closest('[data-jogar]')){ fechar(); jogar(); } });
