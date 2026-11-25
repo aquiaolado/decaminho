@@ -116,7 +116,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None, imagem=None
     <img src="{prefixo}marca/simbolo.svg" width="34" height="34" alt="">
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </a>
-  <nav><a class="casa" href="{prefixo}">Mapa</a><a href="{prefixo}terras/">Terras</a><a href="{prefixo}a-pe/">A pé</a><a href="{prefixo}series/">Séries</a><a href="{prefixo}sobre/">Sobre</a><a href="{prefixo}contacto/">Contacto</a></nav>
+  <nav><a class="casa" href="{prefixo}#inicio">Início</a><a href="{prefixo}#mapa">Mapa</a><a href="{prefixo}explorar/">Explorar</a><a href="{prefixo}caderno/">Caderno</a></nav>
 </header>
 <main>
 {corpo}
