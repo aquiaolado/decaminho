@@ -37,6 +37,7 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .jogb{flex:none;background:#c9962e;color:#1d1408;border:0;border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 .jogb:hover{filter:brightness(1.06)}
 @media (max-width:420px){header .st{display:none}}
+@media (max-width:760px){#hero .meta,#hero .hor,#hero .hor a,#hero .seg small,#hero .seg span,#hero .note,#hero .src,#hero .src a,#hero .acts button{font-size:14.5px!important;line-height:1.45}} /* 25 nov 2026: letra mínima legível na ficha */
 .acoes{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
 .acoes .ac{font:600 14px Inter,sans-serif;min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--acc,#7a2e1f);background:var(--card,#fff);color:var(--acc,#7a2e1f);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
 .acoes .ac:first-child{background:var(--acc,#7a2e1f);color:#fff}
@@ -1177,6 +1178,7 @@ function render(list){
   else if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+distTxt(x).d+' '+distTxt(x).u).addTo(layer));
   const t = list[0];
   showHero(t);
+  if($('perf')&&$('perf').value==='pe'&&list.length>2){ const r=list.splice(1).sort((a,b)=>(a.d||0)-(b.d||0)); list.push(...r); } // 25 nov 2026: a pé, o resto pela distância
   $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i+1}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
@@ -3017,7 +3019,7 @@ function idaDoEndereco(){
   const ouvirJa=p=>{ if(typeof RADIO==='undefined'){ toast('Um momento, as histórias estão a carregar.'); setTimeout(()=>ouvirJa(p),1500); return; } RADIO.tocar({p}); };
   const bo=$('eouvir'); if(bo) bo.onclick=()=>{
     let p=null; try{ p=JSON.parse(localStorage.getItem('dc_agora_p')); }catch(e){}
-    const resto=()=>{ if(!p&&typeof ENTRADA!=='undefined'&&ENTRADA.hoje){ const H=ENTRADA.hoje, d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5), h=H[d%H.length]; p={lat:h.lat,lon:h.lon}; } ouvirJa(p||{lat:39.6,lon:-8.4}); };
+    const resto=()=>{ if(!p&&typeof ENTRADA!=='undefined'&&ENTRADA.hoje){ const H=ENTRADA.hoje, d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5), h=H[d%H.length]; p={lat:h.lat,lon:h.lon}; toast('Não sei onde estás: começo pela paragem de hoje.'); } ouvirJa(p||{lat:39.6,lon:-8.4}); };
     if(!navigator.geolocation) return resto();
     bo.disabled=true;
     navigator.geolocation.getCurrentPosition(g=>{ bo.disabled=false; p={lat:g.coords.latitude,lon:g.coords.longitude}; ouvirJa(p); },()=>{ bo.disabled=false; resto(); },{maximumAge:3e5,timeout:8000,enableHighAccuracy:false});
