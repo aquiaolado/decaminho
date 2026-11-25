@@ -1,4 +1,5 @@
 // De Caminho: os cartões da entrada «Revista» (18 nov 2026). Lê entrada-dados.js (ferramentas/entrada_dados.py).
+// 25 nov 2026: entrada simplificada (três cartões, paragem de hoje com leitor em baixo, idas prontas, confiança); o que não tem sítio na entrada não faz nada.
 // 21 nov 2026: entrada por momento (três portas), «Continuar» e três prateleiras; o resto está em «Tudo o que há» (rodapé). Nada aqui precisa do mapa nem do locais.js.
 (function () {
   if (typeof ENTRADA === 'undefined') return;
@@ -10,20 +11,29 @@
   var put = function (id, h) { var el = $(id); if (el) el.innerHTML = h; };
   var dia = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5), H = P.hoje;
 
-  // a paragem de hoje: muda todos os dias; «Ouvir» toca a voz gravada
+  // a paragem de hoje: muda todos os dias; «Ouvir» toca a voz gravada e mostra o leitor em baixo (25 nov 2026)
   var h = H[dia % H.length], eh = $('ehoje');
   if (eh && h) {
+    var ico = function (i) { return '<svg class="ic"><use href="#i-' + i + '"/></svg>'; };
     eh.href = '#ponto=' + h.lat + ',' + h.lon + ',' + encodeURIComponent(h.n);
     eh.setAttribute('aria-label', 'A paragem de hoje: ' + h.n + ', ' + h.c);
-    eh.innerHTML = foto(h.img, 1600, h.n) + '<div class="t"><div class="k">A paragem de hoje · ' + esc(h.c) + '</div><h2>' + esc(h.n) + '</h2><p>' + esc(h.p) + '</p>' +
-      '<span class="acts">' + (h.a ? '<button type="button" class="ebtn" data-ouvir>▶ Ouvir a história</button>' : '') + '<span class="ebtn sec">Ver no mapa</span></span></div>';
-    var au = null, b = eh.querySelector('[data-ouvir]');
-    if (b) b.addEventListener('click', function (e) {
-      e.preventDefault(); e.stopPropagation();
-      if (au && !au.paused) { au.pause(); b.textContent = '▶ Ouvir a história'; return; }
-      au = au || new Audio('audio/' + h.q + '.mp3'); au.onended = function () { b.textContent = '▶ Ouvir a história'; };
-      au.play().then(function () { b.textContent = '❚❚ Pausa'; }).catch(function () { b.textContent = 'Sem som agora'; });
-    });
+    eh.innerHTML = foto(h.img, innerWidth < 761 ? 800 : 1200, h.n) + '<div class="t"><div class="k">A paragem de hoje · ' + esc(h.c) + '</div><h2>' + esc(h.n) + '</h2><p>' + esc(h.p) + '</p>' +
+      '<span class="acts">' + (h.a ? '<button type="button" class="ebtn" data-ouvir>' + ico('ouvir') + ' Ouvir a história</button>' : '') + '<span class="ebtn sec">' + ico('mapa') + ' Ver no mapa</span></span></div>';
+    var au = null, b = eh.querySelector('[data-ouvir]'), bar = $('eaudio'), bb = $('eaub');
+    var estado = function () {
+      var toca = au && !au.paused;
+      if (b) b.innerHTML = ico(toca ? 'pausa' : 'ouvir') + (toca ? ' Pausa' : ' Ouvir a história');
+      if (bar) { bar.classList.toggle('pausa', !toca); bb.innerHTML = ico(toca ? 'pausa' : 'play'); bb.setAttribute('aria-label', toca ? 'Pausa' : 'Continuar'); }
+    };
+    var alternar = function () {
+      if (au && !au.paused) { au.pause(); return; }
+      if (!au) { au = new Audio('audio/' + h.q + '.mp3'); au.onplay = au.onpause = estado; au.onended = function () { if (bar) bar.hidden = true; estado(); }; }
+      if (bar) { $('eaun').textContent = h.n; bar.hidden = false; }
+      au.play().catch(function () { if (b) b.textContent = 'Sem som agora'; if (bar) bar.hidden = true; });
+    };
+    if (b) b.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); alternar(); });
+    if (bb) bb.addEventListener('click', alternar);
+    var bx = $('eaux'); if (bx) bx.addEventListener('click', function () { if (au) { au.pause(); au.currentTime = 0; } bar.hidden = true; });
   }
   put('envoz', n(P.n.voz));
 
@@ -110,7 +120,7 @@
   // portas «Vou a caminho» e «Estou aqui»: fotografias das cidades e dos temas, desenhos simples onde não há foto
   d.querySelectorAll('[data-mid^="c:"],[data-mid^="t:"]').forEach(function (x) {
     var k = x.dataset.mid, f = k.charAt(0) === 'c' ? (P.cidades.filter(function (c) { return c.n === k.slice(2); })[0] || {}).img : (tm(k.slice(2)) || {}).img;
-    if (f) x.innerHTML = img(f, 600);
+    if (f) x.innerHTML = img(f, x.classList.contains('ef') ? 480 : 600);
   });
   var sv = function (b) { return '<svg viewBox="0 0 160 90" fill="none" stroke-linecap="round" stroke-linejoin="round">' + b + '</svg>'; };
   mid('gps', sv('<path d="M60 86 L76 10 M100 86 L84 10" stroke="var(--ink)" stroke-width="2.5"/><path d="M80 80v-8M80 60v-8M80 40v-6M80 24v-4" stroke="var(--acc)" stroke-width="2.5"/><path d="M112 30a10 10 0 0 1 0 16M120 24a20 20 0 0 1 0 28" stroke="var(--acc2)" stroke-width="2.5"/><circle cx="80" cy="12" r="5" fill="var(--acc)" stroke="none"/>'));

@@ -61,7 +61,10 @@
   window.RADIO={tocar,parar,seguinte,anterior,aTocar:()=>ligado&&!!au&&!au.paused,lista:()=>fila.slice()};
 })();
 // na entrada, «ouvir a rádio do caminho»: à volta da terra escolhida em «Agora perto de ti», ou da paragem de hoje
-document.addEventListener('click',e=>{ if(!e.target.closest('[data-radio]')) return; if(!window.RADIO) return;
+function radioEntrada(){ if(!window.RADIO) return;
   let p=null; try{ p=JSON.parse(localStorage.getItem('dc_agora_p')); }catch(x){}
   if(!p&&typeof ENTRADA!=='undefined'&&ENTRADA.hoje&&ENTRADA.hoje.length){ const H=ENTRADA.hoje, dia=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5), h=H[dia%H.length]; p={lat:h.lat,lon:h.lon}; }
-  RADIO.tocar({p:p||{lat:39.6,lon:-8.4}}); });
+  RADIO.tocar({p:p||{lat:39.6,lon:-8.4}}); }
+document.addEventListener('click',e=>{ if(e.target.closest('[data-radio]')) radioEntrada(); });
+// vindo de outra página (explorar/): ../#radio
+if(location.hash==='#radio'){ try{ history.replaceState(null,'',location.pathname); }catch(x){} setTimeout(radioEntrada,300); }
