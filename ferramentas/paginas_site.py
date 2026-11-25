@@ -116,7 +116,7 @@ def pagina(prefixo, titulo, descricao, corpo, endereco, jsonld=None, imagem=None
     <img src="{prefixo}marca/simbolo.svg" width="34" height="34" alt="">
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </a>
-  <nav><a class="casa" href="{prefixo}">Mapa</a><a href="{prefixo}terras/">Terras</a><a href="{prefixo}a-pe/">A pé</a><a href="{prefixo}series/">Séries</a><a href="{prefixo}sobre/">Sobre</a><a href="{prefixo}contacto/">Contacto</a></nav>
+  <nav><a class="casa" href="{prefixo}#inicio">Início</a><a href="{prefixo}#mapa">Mapa</a><a href="{prefixo}explorar/">Explorar</a><a href="{prefixo}caderno/">Caderno</a></nav>
 </header>
 <main>
 {corpo}
@@ -811,7 +811,7 @@ def main():
         p = raiz / u; p.mkdir(parents=True, exist_ok=True)
         (p / 'index.html').write_text(pagina('../../', f'O que visitar em {conc}', desc, '\n'.join(corpo), u, ld, migalhas=[('Terras', 'terras/'), (conc, u)], imagem=next((m['img'] for i in range(len(GRUPOS)) for m in cls if m['g'] == i and m['img']), None)), encoding='utf-8')
         urls.append(u); lista.append((conc, u, len(cls)))
-    corpo = ['<h2>Terras</h2>', '<p class="lead">O que ver em cada concelho e freguesia de Portugal. Escolha no mapa ou procure pelo nome. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>']
+    corpo = ['<h2>Terras</h2>', '<p class="lead">O que ver em cada concelho e freguesia de Portugal. Escolhe no mapa ou procura pelo nome. Vais de uma terra a outra? Vê os <a href="../caminhos/">caminhos</a>.</p>']
     if MONT.ok:  # mapa recortado pelos concelhos, pesquisa e quadradinhos (22 nov 2026, terras.js)
         cod = {}
         for c, fs in MONT.por_conc.items():
@@ -829,7 +829,7 @@ def main():
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:14px;text-decoration:none;color:var(--ink)}
 .tlg{font-size:12.5px;color:var(--mut);text-align:center}</style>''')
         corpo.append('<label for="tq" class="note">Procurar concelho ou freguesia</label><input id="tq" class="tq" type="search" placeholder="Ex.: Almaceda, Tomar, Ponta Delgada" autocomplete="off"><div id="tres"></div>')
-        corpo.append('<div class="tm" id="tmapa"></div><p class="tlg">Cor mais verde: montra mais completa. Toque num concelho para ver a sua montra e as freguesias.</p>')
+        corpo.append('<div class="tm" id="tmapa"></div><p class="tlg">Cor mais verde: montra mais completa. Toca num concelho para veres a montra e as freguesias.</p>')
         corpo.append(f'<script type="application/json" id="trd">{json.dumps({"c": cod}, ensure_ascii=False, separators=(",", ":"))}</script><script src="../concelhos.js"></script><script src="../terras.js?v=2" defer></script>')
         corpo.append('<div class="tl" id="tlista">' + ''.join(
             f'<a href="../terras/{slug(c)}/">{e(c)}<small>{len(MONT.cc[c]["p"])} sítios · {len(MONT.por_conc[c])} freguesias</small><i><b style="width:{MONT.cc[c]["v"] or 0}%"></b></i></a>'

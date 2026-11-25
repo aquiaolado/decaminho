@@ -28,7 +28,7 @@
     {id:'vila', t:'A vida numa vila medieval', anos:[4,5,7], d:['em','hgp','h'], re:/pelourinho|rua|largo|muralha|casa|igreja matriz|misericordia|judiaria|cerca/, q:'Como seria um dia de feira nesta vila, há 700 anos?'},
     {id:'fe', t:'A religião na Idade Média: igrejas e mosteiros', anos:[5,7], d:['hgp','h','ev'], re:/mosteiro|convento|igreja|se\b|capela|ermida|romanic|gotic/, q:'Porque é que a igreja e o mosteiro eram o centro da vida das pessoas?'},
     {id:'desc', t:'Os Descobrimentos e o manuelino', anos:[5,8], d:['hgp','h','ev'], re:/manuelin|jeronimos|belem|padrao|torre de belem|navega|descobr|feitoria/, q:'Onde se vê, em {s}, o tempo dos Descobrimentos?'},
-    {id:'barroco', t:'O Portugal do século XVIII: barroco e ouro do Brasil', anos:[6,8], d:['hgp','h','ev'], re:/barroc|palacio|solar|talha|azulejo|mafra|pombalin|chafariz|aqueduto/, q:'O que mostra {s} sobre a riqueza do século XVIII?'},
+    {id:'barroco', t:'O Portugal do século XVIII: barroco e ouro do Brasil', anos:[6,8], d:['hgp','h','ev'], re:/barroc|palacio|solar|\btalha|azulejo|mafra|pombalin|chafariz|aqueduto/, q:'O que mostra {s} sobre a riqueza do século XVIII?'},
     {id:'xix', t:'O liberalismo e o século XIX', anos:[6,8], d:['hgp','h'], re:/teatro|estacao|mercado|liceu|cemiterio|fabrica|coreto|jardim publico|palacete/, q:'O que mudou na vida das pessoas no século XIX, olhando para {s}?'},
     {id:'xx', t:'A República, o Estado Novo e o 25 de Abril', anos:[6,9], d:['hgp','h'], re:/republica|estado novo|escola primaria|bairro|monumento aos mortos|25 de abril|liberdade/, q:'Que memória do século XX guarda {s}?'},
     {id:'pre', t:'A Pré-história: antas, menires e gravuras', anos:[5,7], d:['hgp','h'], re:/anta|dolmen|menir|cromeleque|gravura|arte rupestre|mamoa|castro|necropole/, q:'Para que serviria {s}, há milhares de anos?'},
@@ -106,7 +106,9 @@
   }
   function pintaIdeias(reset){
     const L = ideiasPara();
-    if(reset) SEL = new Set(L.slice(0, 3).map(i => i.id));
+    // 25 nov 2026: primeiro as ideias que o próprio sítio mostra (antes a Batalha, gótica, saía com «barroco»)
+    if(reset){ const doSitio = centro ? L.filter(i => i.re.source !== '.' && i.re.test(nn(centro.m.nome + " " + centro.t))) : [];
+      SEL = new Set(doSitio.slice(0, 2).concat(L.filter(i => !doSitio.includes(i))).slice(0, 3).map(i => i.id)); }
     const ver = todas ? L : L.slice(0, 5).concat(L.filter(i => SEL.has(i.id) && L.indexOf(i) >= 5));
     $('ideias').innerHTML = ver.map(i => `<button type="button" class="chip" data-i="${i.id}" aria-pressed="${SEL.has(i.id)}">${esc(i.t)}</button>`).join('');
     $('mais-ideias').hidden = todas || L.length <= 5;
@@ -143,7 +145,7 @@
       const f = frases(pq(m)).slice(0, 3); if(!f.length) f.push(nomeV(m) + ': ' + m.classif.toLowerCase() + '.');
       const min = minDe(m);
       if(!pausa && gasto + w + min > tem * .45){ plan.push({id:'l', k:'pausa', imp:3, min:15, walk:0, n:'Lanche e casa de banho', ver:['Procurar sombra ou abrigo perto (confirmar no local)'], dizer:[]}); gasto += 15; pausa = true; seguido = 0; }
-      if(ant && seguido + min > 20){ const J = JOGOS[jn++ % JOGOS.length]; plan.push({id:'j' + jn, k:'jogo', imp:3, min:J.min, walk:0, n:J.n, ver:[J.como(ant)], dizer:[J.regra]}); gasto += J.min; seguido = 0; }
+      if(ant && seguido + min > 20){ const J = JOGOS[jn++ % JOGOS.length]; plan.push({id:'j' + jn, k:'jogo', imp:3, min:J.min, walk:0, n:J.n, ver:[J.como(centro.m)], dizer:[J.regra]}); gasto += J.min; seguido = 0; } // 25 nov 2026: o jogo fala do sítio principal (o anterior podia ficar de fora)
       plan.push({id:'s' + cod(m), k:'ver', imp, min, walk:w, n:nomeV(m) + ', por fora', ver:v, dizer:f, m, ideia: id ? id.t : ''});
       gasto += w + min; seguido += min; ant = m;
     }

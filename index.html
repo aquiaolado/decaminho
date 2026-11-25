@@ -37,6 +37,22 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .jogb{flex:none;background:#c9962e;color:#1d1408;border:0;border-radius:999px;padding:8px 14px;font:600 14px Inter,sans-serif;cursor:pointer}
 .jogb:hover{filter:brightness(1.06)}
 @media (max-width:420px){header .st{display:none}}
+@media (max-width:760px){#hero .meta,#hero .hor,#hero .hor a,#hero .seg small,#hero .seg span,#hero .note,#hero .src,#hero .src a,#hero .acts button{font-size:14.5px!important;line-height:1.45}} /* 25 nov 2026: letra mínima legível na ficha */
+.acoes{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.acoes .ac{font:600 14px Inter,sans-serif;min-height:42px;padding:0 14px;border-radius:999px;border:1.5px solid var(--acc,#7a2e1f);background:var(--card,#fff);color:var(--acc,#7a2e1f);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.acoes .ac:first-child{background:var(--acc,#7a2e1f);color:#fff}
+.acoes .acq .q1,.acoes .acq[aria-pressed=true] .q0{display:none}.acoes .acq[aria-pressed=true] .q1{display:inline}.acoes .acq[aria-pressed=true]{background:var(--soft,#f1e7d6)}
+/* 25 nov 2026 (teste com personas): no mapa, a mesma barra de baixo da entrada; o logótipo leva à entrada */
+.mbarra{display:none}
+body:has(#entrada:not([hidden])) .mbarra{display:none!important}
+@media (max-width:760px){
+  .mbarra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1400;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .mbarra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--mut);font:600 11.5px Inter,sans-serif;text-decoration:none;padding:4px 2px}
+  .mbarra .ic{width:24px;height:24px}
+  .mbarra a[aria-current]{color:var(--acc2)}
+  main{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
+}
+@media (max-width:440px){.brand .brandt{display:none}}
 .brand h1{font:700 22px/1 'Familjen Grotesk',Inter,sans-serif;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
 .brand small{display:block;font:400 12px Inter,sans-serif;color:var(--mut);margin-top:3px}
 .st{font-size:12px;color:var(--mut);display:flex;align-items:center;gap:6px;white-space:nowrap}
@@ -607,7 +623,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
         </div>
         <div class="eporta" id="epn-aqui" role="tabpanel" aria-labelledby="ep-aqui" hidden>
           <button type="button" class="ebtn" id="ego"><svg class="ic"><use href="#i-pin"/></svg> O que há perto de mim</button>
-          <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra" aria-label="Uma terra ou um monumento" autocomplete="off"><button class="ebtn sec">Ver</button></form>
+          <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra, um monumento ou um tema" aria-label="Uma terra, um monumento ou um tema" autocomplete="off"><button class="ebtn sec">Ver</button></form>
           <button type="button" class="eopc" data-modo="pe"><svg class="ic"><use href="#i-pe"/></svg><span><b>Quero passear a pé</b><small>Um passeio de 1 a 3 horas pelo centro histórico</small></span></button>
         </div>
         <div class="eporta" id="epn-casa" role="tabpanel" aria-labelledby="ep-casa" hidden>
@@ -671,19 +687,27 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="entrada-dados.js?v=1"></script>
 <script src="entrada.js?v=9"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto|q)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
-  <div class="brand">
+  <a class="brand" href="#inicio" title="Voltar à entrada" style="text-decoration:none">
     <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
-    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
-  </div>
+    <div class="brandt"><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+  </a>
   <span class="st" id="st" role="status" aria-live="polite">GPS desligado</span>
   <button type="button" class="jogb inib" id="inib" title="Voltar à entrada: menu, perfis e tudo o que há">Início</button>
+  <a class="jogb inib" href="explorar/" style="text-decoration:none">Explorar</a>
+  <a class="jogb inib" href="caderno/" style="text-decoration:none">Caderno</a>
   <button type="button" class="jogb" id="jogb" title="Jogar em casa: viagem de ensaio, professor, aluno, visitante">Jogar</button>
   <a class="jogb" id="lerb" href="ler/" style="text-decoration:none" title="Ler um monumento: 92 esquemas para tocar, ouvir e jogar">Ler</a>
   <button class="pri" id="go">Começar viagem</button>
 </header>
+<nav class="mbarra" aria-label="Navegação">
+  <a href="#inicio"><svg class="ic"><use href="#i-casa"/></svg>Início</a>
+  <a href="#mapa" aria-current="page"><svg class="ic"><use href="#i-mapa"/></svg>Mapa</a>
+  <a href="explorar/"><svg class="ic"><use href="#i-bussola"/></svg>Explorar</a>
+  <a href="caderno/"><svg class="ic"><use href="#i-caderno"/></svg>Caderno</a>
+</nav>
 <button type="button" id="oqe" hidden title="Diz em voz o sítio mais importante à vista">👁 O que é isto?</button>
 <div id="map" role="region" aria-label="Mapa"></div>
 <main>
@@ -1155,6 +1179,7 @@ function render(list){
   else if(layer) list.forEach((x,i)=>L.circleMarker([x.m.lat,x.m.lon],{radius:i?5:9,color:i?'#b4532a':'#7a2e1f',weight:2,fillOpacity:.8}).bindPopup('<b>'+esc(x.m.nome)+'</b><br>'+distTxt(x).d+' '+distTxt(x).u).addTo(layer));
   const t = list[0];
   showHero(t);
+  if($('perf')&&$('perf').value==='pe'&&list.length>2){ const r=list.splice(1).sort((a,b)=>(a.d||0)-(b.d||0)); list.push(...r); } // 25 nov 2026: a pé, o resto pela distância
   $('list').innerHTML = '<h2>'+(watch!=null?'Também por perto':'Mais por perto')+'</h2>'+list.slice(1).map((x,i)=>`<div class="item" role="button" tabindex="0" data-i="${i+1}">
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${esc(cap(x.m.tipo))}${x.m.local?' · '+esc(x.m.local):''}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
@@ -1201,6 +1226,18 @@ function notaCard(m){
 }
 function short(s){s=String(s||'');if(s.length<=70)return s;const c=s.search(/,| incluindo| compreendendo| constituído/);return (c>15&&c<70?s.slice(0,c):s.slice(0,67).replace(/\s+\S*$/,'')+'…');}
 function cap(s){return s?s[0].toUpperCase()+s.slice(1):'Património'}
+// 25 nov 2026 (teste com personas): as 4 ações logo debaixo do nome; antes ficavam a 2–5,5 ecrãs do topo no telemóvel
+function acoesFicha(m){
+  const q=typeof DCQUERO!=='undefined'?DCQUERO.cod(m):'', tem=q&&DCQUERO.tem(q), nome=nomeVis(m);
+  return `<div class="acoes">${'speechSynthesis' in window?'<button type="button" class="ac" data-ac-ouvir>▶ Ouvir</button>':''}<a class="ac" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${m.lat},${m.lon}">🧭 Ir para lá</a>${q?`<button type="button" class="ac acq" data-quero="${q}" data-quero-n="${esc(nome)}" data-quero-z="${esc(m.conc||'')}" data-quero-la="${m.lat}" data-quero-lo="${m.lon}" aria-pressed="${tem}"><span class="q0">＋ Quero ver</span><span class="q1">✓ Guardado</span></button>`:''}<button type="button" class="ac" data-ac-part="${M.indexOf(m)}">↗ Partilhar</button></div>`;
+}
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-ac-ouvir]'); if(o){ const h=o.closest('#hero')||document; const b=h.querySelector('[data-conto]')||h.querySelector('[data-ouvir]')||h.querySelector('.ouvir'); if(b) b.click(); else toast('Ainda não temos história em voz para este sítio.'); return; }
+  const p=e.target.closest('[data-ac-part]'); if(p){ const m=M[+p.dataset.acPart]; if(!m) return; const c=typeof DCQUERO!=='undefined'?DCQUERO.cod(m):'';
+    const url=c?'https://decaminho.pt/s/'+c:'https://decaminho.pt/#ponto='+m.lat+','+m.lon+','+encodeURIComponent(nomeVis(m)); const t=nomeVis(m)+' · De Caminho';
+    (async()=>{ try{ if(navigator.share){ await navigator.share({title:t,text:'Vale a pena parar: '+nomeVis(m),url}); return; } }catch(er){ if(er&&er.name==='AbortError') return; }
+      try{ await navigator.clipboard.writeText(url); toast('Ligação copiada.'); }catch(er){ prompt('Copia a ligação:',url); } })(); }
+});
 function card(x){
   const m=x.m, dir=DIRS[Math.round(x.b/45)%8], s=nomeVis(m);
   return `<div class="hero">
@@ -1211,6 +1248,7 @@ function card(x){
     ${s!==m.nome?`<div class="full">${esc(m.nome)}</div>`:''}
     <div class="meta">${esc(cap(m.tipo))}${m.local?' · '+esc(m.local):''}${aqui(x.d)?'':' · para '+dir}</div>
     ${popName(m)&&popName(m)!==s?`<div class="meta">Conhecido como <b>${esc(popName(m))}</b></div>`:''}
+    ${acoesFicha(m)}
     <div class="why">${classifExpl(m)?esc(classifExpl(m))+' ':''}${/centro historico|conjunto|sitio|zona|bairro|nucleo|aldeia|paisagem|rua|praca/.test(norm(m.tipo+' '+m.nome.slice(0,30)))?'':(acesso(m)==='livre'?'Para ver: cerca de ':'Para ver por fora: cerca de ')+minTxt(Math.round(visitMin(m)))+'.'}</div>
     <div class="hor">${(m.hor||m.fonte)?(()=>{const e=estadoHorario(m), f=fonteHor(m), a=avisoHor(m);return (e?`<b class="${e.aberto?'ab':'fe'}">${esc(e.txt)}</b> · `:'')+(m.hor&&m.hor!=='off'?'Horário: '+esc(horPT(m.hor))+'. ':'')+(a?esc(a.txt)+' ':'')+(f?`(Horário oficial: <a target="_blank" rel="noopener" href="${esc(f.url)}">${esc(f.nome)}</a>, lido a ${f.dia}; confirma antes de ir.)`:'(OpenStreetMap; confirma antes de ir.)');})():((avisoHor(m)||{}).txt?esc(avisoHor(m).txt)+' ':'')+esc(ACESSO[acesso(m)]||'Ainda não sabemos o horário. Confirma antes de ir.')}${acesso(m)!=='livre'&&acesso(m)!=='desap'||m.hor?` Estiveste lá? Estava <a href="${mailHor(m,true)}">aberto</a> ou <a href="${mailHor(m,false)}">fechado</a>?`:''}</div>
     ${fichaTextos(m)}
@@ -1954,8 +1992,12 @@ function densest(hits){
 }
 $('sf').onsubmit=e=>{
   e.preventDefault(); const q=norm($('q').value.trim()); if(q.length<2) return;
-  const P=findPlace(q);
-  if(!P){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta outra localidade.</p>'; $('hero').innerHTML=''; return; }
+  const P=procurar(q);
+  if(P&&P.pagina){ if(P.pagina[0]==='#'){ location.hash=P.pagina; return; } const ir=u=>{ location.href=u; };
+    const falha=()=>{ if(P.alt&&!P.alt.pagina) goTo(P.alt,$('q').value.trim()); else ir(P.reserva); };
+    if(P.reserva){ fetch(P.pagina,{method:'HEAD'}).then(r=>r.ok?ir(P.pagina):falha()).catch(falha); } else ir(P.pagina); return; }
+  if(!P){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta escrever só a terra (ex.: Tomar), o nome do monumento (ex.: Convento de Cristo) ou um tema (ex.: castelos perto de Viseu). Também podes ver <a href="explorar/">tudo o que há</a>.</p>'; $('hero').innerHTML=''; return; }
+  if(P.corrigido) toast('Procurei «'+P.corrigido+'».');
   goTo(P,$('q').value.trim());
 };
 // ligação para um local (#ver=lat,lon), usada pelas páginas de cada monumento (locais/…)
@@ -1968,6 +2010,7 @@ function verDoEndereco(){
 function goTo(P,label){
   if(watch!=null) $('go').click();
   simulate(P.lat,P.lon,label,P.focus); if(map) map.setView([P.lat,P.lon],P.focus?15:plan.on?14:12);
+  if(P.focus&&matchMedia('(max-width:760px)').matches) setTimeout(()=>{ const h=$('hero'); if(h&&h.innerHTML) h.scrollIntoView({block:'start'}); },450); // 25 nov 2026: no telemóvel, mostra logo a ficha procurada
   if(plan.on && !plan.run && $('pshape').value!=='ab'){ plan.surp=false; makePlan(); }
 }
 
@@ -1989,9 +2032,66 @@ function suggest(q){
   // terras e monumentos numa só lista: primeiro o que tem a frase escrita, depois o mais importante
   const pl=places().filter(p=>ok(p.key)).map(p=>({r:fit(p.key)+(p.kind==='concelho'?14:6)+Math.min(Math.log2(p.n),4),label:p.label,sub:p.kind==='concelho'?'concelho · '+p.n+' locais':'freguesia · '+p.sub,go:()=>densest(p.hits)}))
     .sort((a,b)=>b.r-a.r).slice(0,3);
-  let mo=[]; if(q.trim().length>=3){ const X=prepIX(); for(let i=0;i<M.length;i++) if(ok(X[i].n)) mo.push({m:M[i],r:fit(X[i].n)+scoreOf(M[i])});
+  // 25 nov 2026: também com a terra no meio («castelo guimaraes») e os famosos primeiro
+  let mo=[]; if(q.trim().length>=3){ const X=prepIX(); for(let i=0;i<M.length;i++){ const x=X[i]; if(ok(x.n)) mo.push({m:M[i],r:fit(x.n)+scoreOf(M[i])+4*fama(M[i])}); else if(t.length>1&&ok(x.n+x.l)) mo.push({m:M[i],r:scoreOf(M[i])+4*fama(M[i])-4}); }
     mo=mo.sort((a,b)=>b.r-a.r).slice(0,6).map(({m,r})=>({r,label:nomeVis(m),sub:(/^patrim[oó]nio( cultural)?$/i.test(m.tipo||'')?'':cap(m.tipo)+' · ')+m.local.split(', ').pop(),go:()=>({lat:m.lat,lon:m.lon,focus:m})})); }
   return pl.concat(mo).sort((a,b)=>b.r-a.r).slice(0,6);
+}
+// ---------- procura (25 nov 2026, teste com personas: metade das pesquisas falhava) ----------
+// procurar(q) → {lat,lon,focus?} | {pagina} | null. Por ordem: tema → página; região → mapa; nome conhecido; terra/monumento
+// (findPlace, com o famoso primeiro); todas as palavras em qualquer ordem (nome + terra); e por fim corrige 1–2 letras.
+const PSTOP=new Set(['de','da','do','das','dos','e','a','o','em','na','no','nas','nos','perto','ao','as','os','junto']);
+const PALIAS={'templo de diana':'templo romano de evora','templo diana':'templo romano de evora','castelo de s jorge':'castelo de sao jorge','pena':'palacio nacional da pena','palacio da pena':'palacio nacional da pena','torre dos clerigos':'torre dos clerigos','bom jesus':'bom jesus do monte','santuario de fatima':'santuario de fatima','fatima':'santuario de fatima','ponte dom luis':'ponte luiz i','ponte d luis':'ponte luiz i','ponte luis i':'ponte luiz i','capela dos ossos':'igreja sao francisco evora','capela dos ossos evora':'igreja sao francisco evora','capela dos ossos de evora':'igreja sao francisco evora','paco dos duques':'paco duques braganca guimaraes','paco dos duques de braganca':'paco duques braganca guimaraes','jeronimos':'mosteiro dos jeronimos'};
+// temas: [palavras, zona (zonas/<tema>-perto-de-<terra>/), página sem terra]
+const PTEMAS=[[/^(castelos?|fortalezas?|fortes)$/,'castelos','zonas/'],[/^(antas?|dolmens?|dolmenes|megalit\w*|menir(es)?)$/,'antas','zonas/'],[/^(igrejas)$/,'igrejas','zonas/'],[/^(capelas)$/,'capelas','zonas/'],
+ [/^(mosteiros?|conventos)$/,'mosteiros','zonas/'],[/^(palacios)$/,'palacios','zonas/'],[/^(pelourinhos?)$/,'pelourinhos','series/pelourinhos/'],[/^(pontes( romanas| antigas| medievais)?)$/,'pontes','series/pontes-antigas/'],
+ [/^(romanos?|ruinas romanas|romano)$/,'romanos','zonas/'],[/^(castros?|citanias?)$/,'castros','zonas/'],[/^(moinhos?|azenhas?)$/,'moinhos','series/moinhos/'],[/^(jardins?|parques?)$/,'jardins','zonas/'],[/^(teatros?)$/,'teatros','zonas/'],
+ [/^(centros? historicos?)$/,'centros-historicos','zonas/'],[/^(lendas?)$/,null,'lendas/'],[/^(doces?|doçaria|docaria|pastel de nata|pasteis( de nata)?|queijos?|vinhos?|produtos( da terra)?|enchidos|onde comer|gastronomia)$/,null,'da-terra/'],
+ [/^(percursos?( pedestres)?|trilhos?|caminhadas?|passadicos|rotas? pedestres?|levadas?)$/,null,'percurso/'],[/^(aldeias historicas|aldeias|vilas medievais|vilas)$/,null,'series/vilas/'],[/^(grutas?|algares?)$/,null,'series/grutas/'],
+ [/^(dinossaurios?|pegadas)$/,null,'series/pegadas-dinossaurios/'],[/^(fosseis)$/,null,'series/fosseis/'],[/^(vulcoes)$/,null,'series/vulcoes/'],[/^(capelas dos ossos|ossarios?)$/,null,'series/capelas-ossos/'],[/^(espigueiros?)$/,null,'series/espigueiros/'],
+ [/^(miliarios|marcos miliarios|vias romanas|calcadas romanas)$/,null,'series/vias-romanas/'],[/^(feiras?|mercados?|festas|romarias|este fim de semana|fim de semana)$/,null,'fim-de-semana/'],[/^(visitas? de estudo|escolas?|professor(es)?|alunos)$/,null,'escolas/'],
+ [/^(comboios?|estacoes|estacao|de comboio)$/,null,'estacoes/'],[/^(natureza|miradouros?|arvores|paisagens?)$/,null,'natureza/'],[/^(seculo xx|25 de abril|republica|estado novo)$/,null,'seculo-xx/'],[/^(jogos?|jogar)$/,null,'dia/'],
+ [/^(santiago|caminho de santiago|caminhos de santiago)$/,null,'series/caminho-central/'],[/^(caminhos? de fatima)$/,null,'series/fatima-tejo/'],[/^(passeios?( a pe)?)$/,null,'#ir=pe'],[/^(palavras|glossario)$/,null,'palavras/'],[/^(romanico|gotico|manuelino|barroco|rococo|pombalino|estilos?( arquitetonicos)?|arte nova|maneirismo|maneirista)$/,null,'estilos/'],[/^(como era|vida antiga)$/,null,'comoera/']];
+// regiões que não são concelho: vai para o mapa no meio delas
+const PREG={'serra da estrela':[40.33,-7.61],'estrela':[40.33,-7.61],'geres':[41.73,-8.16],'peneda geres':[41.80,-8.20],'peneda':[41.97,-8.29],'douro':[41.18,-7.70],'vale do douro':[41.18,-7.70],'alto douro':[41.18,-7.70],'arrabida':[38.48,-8.98],'serra da arrabida':[38.48,-8.98],
+ 'costa vicentina':[37.40,-8.80],'rota vicentina':[37.40,-8.80],'minho':[41.70,-8.50],'alentejo':[38.57,-7.91],'algarve':[37.08,-8.10],'ribatejo':[39.24,-8.68],'beira baixa':[39.82,-7.49],'tras os montes':[41.60,-7.20],'serra da lousa':[40.08,-8.20],'lousa':[40.11,-8.25],'serra de sintra':[38.79,-9.39],'serra do acor':[40.20,-7.90],'aldeias do xisto':[40.08,-8.10],'montesinho':[41.90,-6.80],'serra de montemuro':[40.97,-7.98],'tejo internacional':[39.66,-7.45],'ria formosa':[37.02,-7.90],'ria de aveiro':[40.66,-8.70]};
+let PVOC=null;
+function pvoc(){ if(PVOC) return PVOC; const f=new Map(), X=prepIX(); const add=s=>s.split(' ').forEach(w=>{ if(w.length>=4) f.set(w,(f.get(w)||0)+1); });
+  for(const x of X){ add(x.n); add(x.l); } return PVOC=f; }
+function lev(a,b,max){ if(Math.abs(a.length-b.length)>max) return max+1; let p=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){ const c=[i]; let mn=i; for(let j=1;j<=b.length;j++){ c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));
+    if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) c[j]=Math.min(c[j],p[j-2]===undefined?c[j]:p[j-2]+1); if(c[j]<mn) mn=c[j]; } if(mn>max) return max+1; p=c; } return p[b.length]; }
+function corrige(w){ const V=pvoc(); if(w.length<4||V.has(w)) return w; const max=w.length>=7?2:1; let best=w,bf=-1,bd=9;
+  for(const [v,f] of V){ if(Math.abs(v.length-w.length)>max||v[0]!==w[0]&&max<2) continue; const d=lev(w,v,max); if(d<=max&&(d<bd||d===bd&&f>bf)){ best=v; bd=d; bf=f; } } return best; }
+function porPalavras(t){ // todas as palavras (sem as pequenas), no nome ou na terra; ganha o mais importante
+  if(!t.length) return null; const X=prepIX(); let best=null, bs=-1;
+  for(let i=0;i<M.length;i++){ const x=X[i]; const k=x.n+x.l; if(!t.every(w=>k.includes(' '+w))) continue;
+    const s=scoreOf(M[i])+6*fama(M[i])+(t.every(w=>x.n.includes(' '+w))?3:0); if(s>bs){ bs=s; best=M[i]; } }
+  return best?{lat:best.lat,lon:best.lon,focus:best}:null; }
+function famoso(q){ // «fatima», «sagres»: se há um sítio famoso com essas palavras inteiras no nome, vai a ele antes da terra
+  const w=words(q), X=prepIX(); let best=null, bs=-1;
+  for(let i=0;i<M.length;i++){ if(!X[i].n.includes(w)) continue; const m=M[i], f=fama(m); if(!f||!/mundial|monumento nacional/.test(norm(m.classif||''))) continue; const s=scoreOf(m)+6*f; if(s>bs){bs=s;best=m;} }
+  return best?{lat:best.lat,lon:best.lon,focus:best}:null; }
+function temaDe(q){ const ws=words(q).trim();
+  for(const [re,zona,pag] of PTEMAS){ if(re.test(ws)) return {zona,pag,terra:null};
+    // «castelos perto de tomar», «lendas de sintra», «doces de aveiro»
+    const m=ws.match(/^(.+?) (perto de|perto do|perto da|em|de|do|da|no|na|junto a|junto de) (.+)$/); if(m&&re.test(m[1])&&(/s$/.test(m[1])||/perto|junto|em/.test(m[2]))) return {zona,pag,terra:m[3]}; }
+  return null; }
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function procurar(q){
+  const n=words(q).trim(); if(n.length<2) return null;
+  const tm=temaDe(n);
+  if(tm){ if(tm.terra&&tm.zona) return {pagina:'zonas/'+tm.zona+'-perto-de-'+slug(tm.terra)+'/',reserva:tm.pag,alt:procurar(tm.terra)};
+    if(tm.terra&&/^(lendas|da-terra|natureza|percurso)\/$/.test(tm.pag)) return {pagina:tm.pag+'?q='+encodeURIComponent(tm.terra)}; return {pagina:tm.pag}; }
+  if(PREG[n]) return {lat:PREG[n][0],lon:PREG[n][1]};
+  const al=PALIAS[n]; if(al){ const r=porPalavras(al.split(' ').filter(w=>!PSTOP.has(w))); if(r) return r; }
+  const X=prepIX(); const conc=M.some((m,i)=>X[i].c===n||X[i].c0===n);
+  if(!conc){ const f=famoso(n); if(f) return f; }
+  let r=findPlace(n); if(r) return r;
+  const t=n.split(' ').filter(w=>!PSTOP.has(w));
+  r=porPalavras(t); if(r) return r;
+  const tc=t.map(corrige); if(tc.join(' ')!==t.join(' ')){ const nc=tc.join(' '); if(PREG[nc]) return {lat:PREG[nc][0],lon:PREG[nc][1]}; r=findPlace(nc)||porPalavras(tc); if(r){ r.corrigido=nc; return r; } }
+  return null;
 }
 function attachSuggest(inp,onPick){
   const box=document.createElement('ul'); box.className='sug'; box.id=inp.id+'-sug'; box.setAttribute('role','listbox'); box.hidden=true;
@@ -2075,7 +2175,7 @@ async function refineWalk(budget,E){
   let r=twoOpt(todo,S,E);
   const cost=r=>{let x=0,p=S;for(const c of r){x+=walkMin(p,c)+c.v;p=c;}if(E)x+=walkMin(p,E);return x;};
   // tira, uma a uma, as paragens que menos valem pelo tempo que custam, até caber
-  while(r.length>1 && cost(r)>budget){ let wi=0,wv=Infinity; r.forEach((c,i)=>{ const without=r.slice(0,i).concat(r.slice(i+1)); const save=cost(r)-cost(without); const v=c.s/(save+1); if(v<wv){wv=v;wi=i;} }); r.splice(wi,1); }
+  while(r.length>1 && cost(r)>budget){ let wi=0,wv=Infinity; const soAnc=r.every(c=>c.anc); r.forEach((c,i)=>{ if(c.anc&&!soAnc) return; const without=r.slice(0,i).concat(r.slice(i+1)); const save=cost(r)-cost(without); const v=c.s/(save+1); if(v<wv){wv=v;wi=i;} }); r.splice(wi,1); }
   plan.stops=r; plan.real=true; schedule(); plan.stops=done.concat(r); renderPlan(); drawPlan(false);
 }
 function twoOpt(r,S,E){const pt=i=>i<0?S:(i>=r.length?E:r[i]);let imp=true,n=0;
@@ -2136,6 +2236,8 @@ const HINT={pelourinho:'Repara no remate do topo: esferas armilares, armas ou fe
 const MODEH={max:'O máximo de património que cabe no tempo.',fundo:'Poucas paragens, as mais importantes, com tempo para ver com calma e ouvir a história.',deriva:'Sem plano fechado: a cada passo propomos direções e o que reparar. Decides tu.',novo:'Para quem vive cá: marca o que já conheces e mostramos só o que te falta. A tua coleção vai enchendo.'};
 // temas: grupos de tipos (typeOf)
 const TEMAS={rel:['igreja','capela','convento'],def:['muralha'],arq:['arqueo'],agua:['ponte','chafariz'],casa:['casa'],rua:['pelourinho','cruzeiro']};
+// 25 nov 2026: «fama» de um sítio para o passeio a pé: tem «porquê parar» (+1) e quantas histórias a mais tem (até +3)
+function fama(m){ if(m._fa!=null) return m._fa; let f=porqueDe(m)?1:0; try{ const k=contoChave(m); if(k&&typeof CONTOS_MAIS!=='undefined'&&CONTOS_MAIS[k]) f+=Math.min(3,CONTOS_MAIS[k].length); }catch(e){} if(typeof CONTOS_MAIS!=='undefined') m._fa=f; return f; }
 function buildRoute(S,budget,E,top,skip){
   const tema=TEMAS[$('ptema').value]||null;
   // E: ponto de chegada (o próprio S em círculo, o destino de A para B, ou null em «só ida»)
@@ -2152,11 +2254,12 @@ function buildRoute(S,budget,E,top,skip){
     else { d=dist(S.lat,S.lon,m.lat,m.lon); if(d>R) continue; }
     if((mode==='novo'||$('pnorep').checked) && KNOWN.has(key(m))) continue; // o que já viste não se repete
     if(fechadoJa(m)) continue; // fechado ao público (obras)
-    if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)) continue; } } // fechado durante todo o passeio
+    if(/^(centro historico|nucleo (urbano|historico)|zona historica)/.test(norm(m.nome))) continue; // 25 nov 2026: a área toda não é uma paragem
+    if(m.hor){ const h=lerHorario(m.hor); if(h&&!h.always){ const iv=h.w[new Date().getDay()]; if(iv&&!iv.some(([a,b])=>b>plan.startMin+10&&a<plan.endMin-10)){ if(!(fama(m)>0&&/mundial|monumento nacional/.test(norm(m.classif||'')))) continue; m._fora=true; } else m._fora=false; } } // fechado durante todo o passeio (25 nov 2026: os grandes ficam, vistos por fora)
     if(tema && !tema.includes(typeOf({nome:m.nome.slice(0,28),tipo:m.tipo}))) continue; // pelo início do nome: «Casa … no Largo do Pelourinho» é casa
     // «Surpreende-me»: o interesse de cada sítio varia ao acaso (entre 55 % e 145 %), por isso cada percurso sai diferente
     const s=scoreOf(m)*(plan.surp?.55+Math.random()*.9:1)*gosto(typeOf(m)); if(top&&s<6) continue; if(mode==='fundo'&&s<8) continue;
-    const v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m);
+    let v=mode==='fundo'?Math.max(12,Math.round(visitMin(m)*2.5)):visitMin(m); if(m._fora) v=Math.min(v,8);
     C.push({m,s,v,lat:m.lat,lon:m.lon,d,t:typeOf(m)}); }
   C.sort((a,b)=>b.s/(1+b.d)-a.s/(1+a.d));
   // 21 nov 2026: o mesmo sítio duas vezes na base (ex.: Cruzeiro de Arroios) não entra duas vezes no passeio
@@ -2164,6 +2267,20 @@ function buildRoute(S,budget,E,top,skip){
   C=C.slice(0,250);
   let route=[]; const used=new Set();
   const cost=r=>{let t=0,p=S;for(const x of r){t+=walkMin(p,x)+x.v;p=x;}if(E)t+=walkMin(p,E);return t;};
+  // 25 nov 2026 (teste com personas): «âncoras». A troca valor/tempo deixava de fora o que pede mais tempo de visita
+  // (Sé de Braga, Convento de Cristo, Sé e Castelo de Lisboa, Pena…), a favor de cruzeiros e portais. Agora entram primeiro
+  // os grandes do raio (património mundial ou monumento nacional, com visita de 10 min ou mais), 1 por cada 50 min (até 4), e depois enche-se.
+  if(mode!=='deriva'){
+    const grande=c=>(/mundial|monumento nacional/.test(norm(c.m.classif||''))||fama(c.m)>0)&&visitMin(c.m)>=10;
+    const nA=Math.min(4,1+Math.floor(budget/50));
+    const pA=c=>(c.s+6*fama(c.m))*(visitMin(c.m)>=25?1.3:1)/(1+.8*c.d);
+    const A=C.filter(grande).sort((a,b)=>pA(b)-pA(a));
+    for(const c of A){ if(route.length>=nA) break; const b0=cost(route); let best=null;
+      for(let i=0;i<=route.length;i++){ const pr=i?route[i-1]:S, nx=i<route.length?route[i]:E;
+        const add=walkMin(pr,c)+c.v+(nx?walkMin(c,nx)-walkMin(pr,nx):0); if(b0+add<=budget&&(!best||add<best.add)) best={i,add}; }
+      if(best){ c.anc=true; route.splice(best.i,0,c); used.add(c); } }
+    if(route.length>1) route=twoOpt(route,S,E);
+  }
   const maxStops=mode==='fundo'?7:60;
   for(let it=0;it<80&&route.length<maxStops;it++){
     const base=cost(route); let best=null; const cnt={}; for(const x of route) cnt[x.t]=(cnt[x.t]||0)+1;
@@ -2191,7 +2308,7 @@ function schedule(){
 const planEnd=()=>plan.loop?plan.start:(plan.end||null);
 function makePlan(){
   if(!pos){ toast('Escreve primeiro, na caixa de cima, a cidade ou vila onde queres passear (ou escolhe um dos passeios sugeridos).'); $('q').focus(); return; }
-  conta('passeio');
+  if(!makePlan.refaz) conta('passeio');
   plan.start={lat:pos.lat,lon:pos.lon}; plan.speed=+$('pspeed').value; plan.loop=$('pshape').value==='loop'; plan.end=null;
   if($('pshape').value==='ab' && $('pmode').value!=='deriva'){
     const q=$('pdest').value.trim(); const P=destPick&&destPick.label===q?destPick.go():q.length>=2?findPlace(norm(q)):null;
@@ -2208,6 +2325,11 @@ function makePlan(){
   if(plan.stops.length<3 && $('pfoc').value==='top') plan.stops=buildRoute(plan.start,budget,planEnd(),false,new Set());
   if(plan.stops.length<2 && $('ptema').value){ const t=$('ptema').selectedOptions[0].textContent.toLowerCase(); $('ptema').value=''; plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set()); toast('Há pouco de «'+t+'» por perto, por isso juntámos tudo.'); }
   plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd()); sugPasseios();
+  // 25 nov 2026: as histórias (contos.js) chegam depois; quando chegarem, refaz o passeio (se ainda não começou) para as «âncoras» saberem o que é famoso
+  // 25 nov 2026: no telemóvel, o resultado vem para o ecrã (antes ficava 1 100 px abaixo e parecia que nada acontecera); avisa se acaba de noite
+  if(!makePlan.refaz){ if(matchMedia('(max-width:760px)').matches) setTimeout(()=>{ const o=$('pout'); if(o) o.scrollIntoView({block:'start',behavior:'smooth'}); },120);
+    try{ if(typeof HORA!=='undefined'&&plan.stops.length){ const d=new Date(), so=HORA.sol(d,plan.start.lat,plan.start.lon); if(so.poe){ const pm=so.poe.getHours()*60+so.poe.getMinutes(); if(plan.finish>pm+10) toast(plan.startMin>=pm?'Já é de noite: muitos monumentos ficam iluminados, mas os interiores estão fechados.':'O sol põe-se às '+HORA.h(so.poe,plan.start.lon)+': a última parte do passeio é já de noite.'); } } }catch(e){} }
+  if(typeof CONTOS_MAIS==='undefined'&&!plan.espera){ plan.espera=true; let n=0; const t=setInterval(()=>{ if(typeof CONTOS_MAIS!=='undefined'||++n>40){ clearInterval(t); plan.espera=false; if(typeof CONTOS_MAIS!=='undefined'&&!plan.run&&plan.stops&&plan.stops.length){ M.forEach(m=>{m._fa=null;}); makePlan.refaz=true; try{ makePlan(); }finally{ makePlan.refaz=false; } } } },500); }
   try{ const t=peLabel(); history.replaceState(null,'',t?location.pathname+peHash(t):location.pathname); }catch(e){}
 }
 function replan(){
@@ -2554,7 +2676,7 @@ function corredor(line,f){
     if(best>F.w) continue;
     // o que fica à porta de casa ou já no destino não é «no caminho»
     if(at<edge||at>tot-edge) continue;
-    const sc=scoreOf(m); cand.push({m,ida:true,ds:best*2,at,b:bearing(near[0],near[1],m.lat,m.lon),d:Math.max(best,.06),r:sc*sc/(1+best*F.k)});
+    const sc=scoreOf(m)+4*fama(m); /* 25 nov 2026: o que o país conhece pesa mais (antes saíam grutas e dólmenes desconhecidos em vez da Batalha) */ cand.push({m,ida:true,ds:best*2,at,b:bearing(near[0],near[1],m.lat,m.lon),d:Math.max(best,.06),r:sc*sc/(1+best*F.k)});
   }
   // a melhor de cada troço, para as paragens ficarem repartidas pela ida toda; depois as melhores que faltarem
   const n=F.n, bins=new Array(n).fill(null), out=new Set();
@@ -2779,7 +2901,7 @@ function renderIda(){
       ${x.m.img?`<img loading="lazy" src="${thumb(x.m.img,120)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="ph"></div>'}
       <div><div class="n">${esc(nomeVis(x.m))}</div><div class="meta">${R.real?'ao km '+Math.round(x.at)+' · ':''}${typeof MAIS!=='undefined'?MAIS.lado(R.line,x.m):''}${esc(x.m.local.split(', ').pop())} · ${est(x.m)}<br><span class="badge">${esc(classifTxt(x.m))}</span></div></div>
       <div class="d"><span class="sr">desvio de </span>${distTxt(x).d}<small>${distTxt(x).u}</small></div></div>`).join('')+natHtml(I.nat,R.real)+chaoIdaHtml(typeof CHAO!=='undefined'&&I.ch===undefined?(I.ch=chaoNoCaminho(R.line)):I.ch,R.real)+prodIdaHtml(I.pc||(I.pc=prodNoCaminho(R.line)),R.real)+cadHtml(I.cad||(I.cad=caderneta(R.line,I.f)),R.real);
-  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
+  document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=()=>{ const x=st[+el.dataset.i]; showHero(x); if(map) map.setView([x.m.lat,x.m.lon],13); if(matchMedia('(max-width:760px)').matches){ setTimeout(()=>$('hero').scrollIntoView({block:'start'}),60); } else { window.scrollTo(0,0); document.querySelector('main').scrollTo(0,0); } const h=document.querySelector('#hero .say'); if(h){h.tabIndex=-1;h.focus({preventScroll:true});} };
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   document.querySelectorAll('.idaf button').forEach(b=>b.onclick=()=>abrirIda(I.A,I.B,I.la,I.lb,+b.dataset.f));
   $('idago').onclick=()=>{ const B=I.B, lb=I.lb; sairIda(); $('dest').value=lb; setDest(B,lb); if(watch==null) $('go').click(); };
@@ -2859,7 +2981,11 @@ function idaDoEndereco(){
   $('esf').addEventListener('submit',e=>{e.preventDefault();const q=$('eq').value.trim();if(q)ir(q);else $('eq').focus();});
   E.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(b)ir(b.dataset.eq);});
   
-  $('ego').onclick=()=>{fechar();if(watch==null)$('go').click();};
+  $('ego').onclick=()=>{fechar();
+    // 25 nov 2026 (teste com personas): «Estou aqui» é a pé: perto à volta (5 km), sem «só à frente», distâncias a pé
+    const ap=(id,v)=>{const e=$(id);if(!e)return;if(e.type==='checkbox'){if(e.checked!==v){e.checked=v;e.dispatchEvent(new Event('change',{bubbles:true}));}}else if(e.value!==v){e.value=v;e.dispatchEvent(new Event('change',{bubbles:true}));}};
+    ap('perf','pe');ap('rad','5');ap('frente',false);
+    if(watch==null)$('go').click();};
   // «Jogar em casa» (jogo.js, 17 nov 2026): viagem de ensaio, professor, aluno, visitante, só brincar
   const jogar=()=>{ if(typeof JOGO!=='undefined') JOGO.abrir(); else { try{ history.replaceState(null,'','#jogar'); }catch(e){} toast('Um momento, o Jogar está a carregar.'); } };
   E.addEventListener('click',e=>{ if(e.target.closest('[data-jogar]')){ fechar(); jogar(); } });
@@ -2872,6 +2998,7 @@ function idaDoEndereco(){
     fechar();
     if(m==='gps'){ if(watch==null) $('go').click(); return; }
     document.querySelector('.tabs [data-tab=plan]').click();
+    if(m==='plan'&&navigator.permissions&&$('pme')){ navigator.permissions.query({name:'geolocation'}).then(r=>{ if(r.state==='granted') $('pme').click(); }).catch(()=>{}); } // 25 nov 2026
     if(m==='surp') toast('Escolhe onde começas (escreve uma localidade, usa o GPS ou toca no mapa) e carrega em «Surpreende-me».');
     else setTimeout(()=>$('q').focus({preventScroll:true}),50);
   }
@@ -2880,6 +3007,7 @@ function idaDoEndereco(){
   function rota(){ const h=location.hash; let r;
     if(h==='#mapa'){ fechar(); limpa(); return; }
     if(h==='#inicio'){ limpa(); mostrar(); return; }
+    if((r=h.match(/^#q=(.+)$/))){ let t=''; try{ t=decodeURIComponent(r[1]); }catch(e){} limpa(); fechar(); $('q').value=t; setTimeout(()=>$('sf').requestSubmit(),50); return; } // 25 nov 2026: procura vinda de outras páginas
     if(h==='#agora'){ limpa(); mostrar(); setTimeout(()=>{ const a=$('eagora'); if(a&&!a.hidden) a.scrollIntoView({block:'start'}); },400); return; }
     if((r=h.match(/^#ir=(ab|gps|pe|surp)$/))){ limpa(); modo(r[1]); return; }
     if((r=h.match(/^#ponto=(-?[\d.]+),(-?[\d.]+)(?:,(.*))?$/))){ fechar(); let n=''; try{ n=decodeURIComponent(r[3]||''); }catch(e){} goTo({lat:+r[1],lon:+r[2],focus:true},n||'Aqui'); return; }
@@ -2892,7 +3020,7 @@ function idaDoEndereco(){
   const ouvirJa=p=>{ if(typeof RADIO==='undefined'){ toast('Um momento, as histórias estão a carregar.'); setTimeout(()=>ouvirJa(p),1500); return; } RADIO.tocar({p}); };
   const bo=$('eouvir'); if(bo) bo.onclick=()=>{
     let p=null; try{ p=JSON.parse(localStorage.getItem('dc_agora_p')); }catch(e){}
-    const resto=()=>{ if(!p&&typeof ENTRADA!=='undefined'&&ENTRADA.hoje){ const H=ENTRADA.hoje, d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5), h=H[d%H.length]; p={lat:h.lat,lon:h.lon}; } ouvirJa(p||{lat:39.6,lon:-8.4}); };
+    const resto=()=>{ if(!p&&typeof ENTRADA!=='undefined'&&ENTRADA.hoje){ const H=ENTRADA.hoje, d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5), h=H[d%H.length]; p={lat:h.lat,lon:h.lon}; toast('Não sei onde estás: começo pela paragem de hoje.'); } ouvirJa(p||{lat:39.6,lon:-8.4}); };
     if(!navigator.geolocation) return resto();
     bo.disabled=true;
     navigator.geolocation.getCurrentPosition(g=>{ bo.disabled=false; p={lat:g.coords.latitude,lon:g.coords.longitude}; ouvirJa(p); },()=>{ bo.disabled=false; resto(); },{maximumAge:3e5,timeout:8000,enableHighAccuracy:false});
@@ -2924,6 +3052,8 @@ function idaDoEndereco(){
   // PC: De / Para
   const pick={a:null,b:null};
   attachSuggest($('ea'),it=>{pick.a=it;}); attachSuggest($('eb'),it=>{pick.b=it;});
+  // 25 nov 2026: a caixa «Ou escreve uma terra» também sugere enquanto se escreve (terras e monumentos)
+  attachSuggest($('eq'),it=>{ const P=it.go(); fechar(); $('q').value=it.label; goTo(P,it.label); });
   const ponto=(inp,k)=>{ const q=inp.value.trim(); if(pick[k]&&pick[k].label===q) return pick[k].go(); return q.length>=2?findPlace(norm(q)):null; };
   const tempo=()=>+(E.querySelector('input[name=etm]:checked')||{value:2}).value;
   $('eab').addEventListener('submit',e=>{ e.preventDefault(); const er=$('eerr'); er.hidden=true;

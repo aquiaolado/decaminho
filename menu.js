@@ -109,6 +109,7 @@
     '.dcm .sou{display:flex;align-items:center;gap:6px;margin-left:8px;color:var(--mut);font-size:13px}.dcm select{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 10px}' +
     '.dcm .dmap{margin-left:6px;border:1.5px solid var(--acc);color:var(--acc);font-weight:600}' +
     '.dcm .tudo{display:none}' +
+    '.dcm .dtudo{max-height:75vh;overflow:auto}.dcm .dtudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}' +
     '@media (max-width:760px){.dcm>details:not(.tudo),.dcm>a:not(.dmap),.dcm .sou{display:none}.dcm .tudo{display:block}.dcm .tudo .dd{max-height:75vh;overflow:auto}.dcm .tudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}}' +
     // entrada no PC: perfis, «Para ti» e «Tudo o que há»
     '.eperf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 0 0}.eperf>span{font-size:13px;color:var(--mut);margin-right:4px}' +
@@ -132,13 +133,14 @@
     return '<a href="' + esc(u) + '"' + (cur ? ' aria-current="page"' : '') + '><b>' + esc(x[0]) + '</b><small>' + esc(x[2]) + '</small></a>';
   }
   function menu() {
-    var h = '';
-    GRUPOS.forEach(function (g) {
-      var cur = g.itens.some(function (x) { return x[1].charAt(0) !== '#' && !/#/.test(x[1]) && aqui === (B + x[1]).replace(/^https?:\/\/[^/]+/, ''); });
-      h += '<details class="mg' + (cur ? ' cur' : '') + '"><summary>' + esc(g.t) + '</summary><div class="dd">' + g.itens.map(item).join('') + '</div></details>';
+    // 25 nov 2026 (teste com personas): o mesmo menu em todo o site, igual à barra de baixo do telemóvel:
+    // Início · Mapa · Explorar · Caderno, e «Tudo» com os grupos para quem quer ir direto a uma página
+    var raiz = B.replace(/^https?:\/\/[^/]+/, ''), h = '';
+    [['Início', H('#inicio'), ''], ['Mapa', H('#mapa'), ''], ['Explorar', B + 'explorar/', 'explorar/'], ['Caderno', B + 'caderno/', 'caderno/']].forEach(function (x) {
+      var cur = x[2] && aqui.indexOf(raiz + x[2]) === 0;
+      h += '<a class="dlk' + (cur ? ' cur' : '') + '" href="' + esc(x[1]) + '"' + (cur ? ' aria-current="page"' : '') + '>' + x[0] + '</a>';
     });
-    // 21 nov 2026: sem o seletor «Sou:»; a entrada pergunta o momento (Vou a caminho, Estou aqui, Em casa)
-    h += '<a class="dmap" href="' + esc(H('#mapa')) + '">Mapa</a>';
+    h += '<details class="mg"><summary>Tudo</summary><div class="dd dtudo">' + GRUPOS.map(function (g) { return '<div class="gt">' + esc(g.t) + '</div>' + g.itens.map(item).join(''); }).join('') + '</div></details>';
     // telemóvel: um só «Menu» com tudo
     h += '<details class="tudo"><summary>Menu</summary><div class="dd">' + GRUPOS.map(function (g) { return '<div class="gt">' + esc(g.t) + '</div>' + g.itens.map(item).join(''); }).join('') + '</div></details>';
     return h;

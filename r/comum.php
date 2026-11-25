@@ -76,7 +76,7 @@ $extra
     <img src="{$pre}marca/simbolo.svg" width="34" height="34" alt="">
     <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
   </a>
-  <nav><a class="casa" href="{$pre}">Mapa</a><a href="{$pre}terras/">Terras</a><a href="{$pre}a-pe/">A pé</a><a href="{$pre}series/">Séries</a><a href="{$pre}sobre/">Sobre</a></nav>
+  <nav><a class="casa" href="{$pre}#inicio">Início</a><a href="{$pre}#mapa">Mapa</a><a href="{$pre}explorar/">Explorar</a><a href="{$pre}caderno/">Caderno</a></nav>
 </header>
 <main>
 
