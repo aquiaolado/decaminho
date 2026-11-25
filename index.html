@@ -2673,7 +2673,7 @@ function corredor(line,f){
     if(best>F.w) continue;
     // o que fica à porta de casa ou já no destino não é «no caminho»
     if(at<edge||at>tot-edge) continue;
-    const sc=scoreOf(m); cand.push({m,ida:true,ds:best*2,at,b:bearing(near[0],near[1],m.lat,m.lon),d:Math.max(best,.06),r:sc*sc/(1+best*F.k)});
+    const sc=scoreOf(m)+4*fama(m); /* 25 nov 2026: o que o país conhece pesa mais (antes saíam grutas e dólmenes desconhecidos em vez da Batalha) */ cand.push({m,ida:true,ds:best*2,at,b:bearing(near[0],near[1],m.lat,m.lon),d:Math.max(best,.06),r:sc*sc/(1+best*F.k)});
   }
   // a melhor de cada troço, para as paragens ficarem repartidas pela ida toda; depois as melhores que faltarem
   const n=F.n, bins=new Array(n).fill(null), out=new Set();
