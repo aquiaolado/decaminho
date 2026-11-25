@@ -82,7 +82,7 @@ var gs=[].slice.call(document.querySelectorAll('.g'));
 i.addEventListener('input',function(){var q=n(i.value.trim()),tot=0;
 its.forEach(function(x){var ok=!q||x._t.indexOf(q)>=0;x.hidden=!ok;if(ok)tot++;});
 gs.forEach(function(g){var v=g.querySelector('[data-f]:not([hidden])');g.hidden=!v;if(g.tagName==='DETAILS'){if(q&&v){g._o=g._o==null?g.open:g._o;g.open=true;}else if(!q&&g._o!=null){g.open=g._o;g._o=null;}}});
-document.getElementById('fv').style.display=tot?'none':'block';});})();
+document.getElementById('fv').style.display=tot?'none':'block';});var u=new URLSearchParams(location.search).get('q');if(u){i.value=u;i.dispatchEvent(new Event('input'));}})();
 </script>'''
 
 

@@ -617,7 +617,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
         </div>
         <div class="eporta" id="epn-aqui" role="tabpanel" aria-labelledby="ep-aqui" hidden>
           <button type="button" class="ebtn" id="ego"><svg class="ic"><use href="#i-pin"/></svg> O que há perto de mim</button>
-          <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra" aria-label="Uma terra ou um monumento" autocomplete="off"><button class="ebtn sec">Ver</button></form>
+          <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra, um monumento ou um tema" aria-label="Uma terra, um monumento ou um tema" autocomplete="off"><button class="ebtn sec">Ver</button></form>
           <button type="button" class="eopc" data-modo="pe"><svg class="ic"><use href="#i-pe"/></svg><span><b>Quero passear a pé</b><small>Um passeio de 1 a 3 horas pelo centro histórico</small></span></button>
         </div>
         <div class="eporta" id="epn-casa" role="tabpanel" aria-labelledby="ep-casa" hidden>
@@ -1970,8 +1970,12 @@ function densest(hits){
 }
 $('sf').onsubmit=e=>{
   e.preventDefault(); const q=norm($('q').value.trim()); if(q.length<2) return;
-  const P=findPlace(q);
-  if(!P){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta outra localidade.</p>'; $('hero').innerHTML=''; return; }
+  const P=procurar(q);
+  if(P&&P.pagina){ if(P.pagina[0]==='#'){ location.hash=P.pagina; return; } const ir=u=>{ location.href=u; };
+    const falha=()=>{ if(P.alt&&!P.alt.pagina) goTo(P.alt,$('q').value.trim()); else ir(P.reserva); };
+    if(P.reserva){ fetch(P.pagina,{method:'HEAD'}).then(r=>r.ok?ir(P.pagina):falha()).catch(falha); } else ir(P.pagina); return; }
+  if(!P){ $('list').innerHTML='<p class="empty">Não encontrei “'+esc($('q').value)+'”. Experimenta escrever só a terra (ex.: Tomar), o nome do monumento (ex.: Convento de Cristo) ou um tema (ex.: castelos perto de Viseu). Também podes ver <a href="explorar/">tudo o que há</a>.</p>'; $('hero').innerHTML=''; return; }
+  if(P.corrigido) toast('Procurei «'+P.corrigido+'».');
   goTo(P,$('q').value.trim());
 };
 // ligação para um local (#ver=lat,lon), usada pelas páginas de cada monumento (locais/…)
@@ -2005,9 +2009,66 @@ function suggest(q){
   // terras e monumentos numa só lista: primeiro o que tem a frase escrita, depois o mais importante
   const pl=places().filter(p=>ok(p.key)).map(p=>({r:fit(p.key)+(p.kind==='concelho'?14:6)+Math.min(Math.log2(p.n),4),label:p.label,sub:p.kind==='concelho'?'concelho · '+p.n+' locais':'freguesia · '+p.sub,go:()=>densest(p.hits)}))
     .sort((a,b)=>b.r-a.r).slice(0,3);
-  let mo=[]; if(q.trim().length>=3){ const X=prepIX(); for(let i=0;i<M.length;i++) if(ok(X[i].n)) mo.push({m:M[i],r:fit(X[i].n)+scoreOf(M[i])});
+  // 25 nov 2026: também com a terra no meio («castelo guimaraes») e os famosos primeiro
+  let mo=[]; if(q.trim().length>=3){ const X=prepIX(); for(let i=0;i<M.length;i++){ const x=X[i]; if(ok(x.n)) mo.push({m:M[i],r:fit(x.n)+scoreOf(M[i])+4*fama(M[i])}); else if(t.length>1&&ok(x.n+x.l)) mo.push({m:M[i],r:scoreOf(M[i])+4*fama(M[i])-4}); }
     mo=mo.sort((a,b)=>b.r-a.r).slice(0,6).map(({m,r})=>({r,label:nomeVis(m),sub:(/^patrim[oó]nio( cultural)?$/i.test(m.tipo||'')?'':cap(m.tipo)+' · ')+m.local.split(', ').pop(),go:()=>({lat:m.lat,lon:m.lon,focus:m})})); }
   return pl.concat(mo).sort((a,b)=>b.r-a.r).slice(0,6);
+}
+// ---------- procura (25 nov 2026, teste com personas: metade das pesquisas falhava) ----------
+// procurar(q) → {lat,lon,focus?} | {pagina} | null. Por ordem: tema → página; região → mapa; nome conhecido; terra/monumento
+// (findPlace, com o famoso primeiro); todas as palavras em qualquer ordem (nome + terra); e por fim corrige 1–2 letras.
+const PSTOP=new Set(['de','da','do','das','dos','e','a','o','em','na','no','nas','nos','perto','ao','as','os','junto']);
+const PALIAS={'templo de diana':'templo romano de evora','templo diana':'templo romano de evora','castelo de s jorge':'castelo de sao jorge','pena':'palacio nacional da pena','palacio da pena':'palacio nacional da pena','torre dos clerigos':'torre dos clerigos','bom jesus':'bom jesus do monte','santuario de fatima':'santuario de fatima','fatima':'santuario de fatima','ponte dom luis':'ponte luiz i','ponte d luis':'ponte luiz i','ponte luis i':'ponte luiz i','capela dos ossos':'igreja sao francisco evora','capela dos ossos evora':'igreja sao francisco evora','capela dos ossos de evora':'igreja sao francisco evora','paco dos duques':'paco duques braganca guimaraes','paco dos duques de braganca':'paco duques braganca guimaraes','jeronimos':'mosteiro dos jeronimos'};
+// temas: [palavras, zona (zonas/<tema>-perto-de-<terra>/), página sem terra]
+const PTEMAS=[[/^(castelos?|fortalezas?|fortes)$/,'castelos','zonas/'],[/^(antas?|dolmens?|dolmenes|megalit\w*|menir(es)?)$/,'antas','zonas/'],[/^(igrejas)$/,'igrejas','zonas/'],[/^(capelas)$/,'capelas','zonas/'],
+ [/^(mosteiros?|conventos)$/,'mosteiros','zonas/'],[/^(palacios)$/,'palacios','zonas/'],[/^(pelourinhos?)$/,'pelourinhos','series/pelourinhos/'],[/^(pontes( romanas| antigas| medievais)?)$/,'pontes','series/pontes-antigas/'],
+ [/^(romanos?|ruinas romanas|romano)$/,'romanos','zonas/'],[/^(castros?|citanias?)$/,'castros','zonas/'],[/^(moinhos?|azenhas?)$/,'moinhos','series/moinhos/'],[/^(jardins?|parques?)$/,'jardins','zonas/'],[/^(teatros?)$/,'teatros','zonas/'],
+ [/^(centros? historicos?)$/,'centros-historicos','zonas/'],[/^(lendas?)$/,null,'lendas/'],[/^(doces?|doçaria|docaria|pastel de nata|pasteis( de nata)?|queijos?|vinhos?|produtos( da terra)?|enchidos|onde comer|gastronomia)$/,null,'da-terra/'],
+ [/^(percursos?( pedestres)?|trilhos?|caminhadas?|passadicos|rotas? pedestres?|levadas?)$/,null,'percurso/'],[/^(aldeias historicas|aldeias|vilas medievais|vilas)$/,null,'series/vilas/'],[/^(grutas?|algares?)$/,null,'series/grutas/'],
+ [/^(dinossaurios?|pegadas)$/,null,'series/pegadas-dinossaurios/'],[/^(fosseis)$/,null,'series/fosseis/'],[/^(vulcoes)$/,null,'series/vulcoes/'],[/^(capelas dos ossos|ossarios?)$/,null,'series/capelas-ossos/'],[/^(espigueiros?)$/,null,'series/espigueiros/'],
+ [/^(miliarios|marcos miliarios|vias romanas|calcadas romanas)$/,null,'series/vias-romanas/'],[/^(feiras?|mercados?|festas|romarias|este fim de semana|fim de semana)$/,null,'fim-de-semana/'],[/^(visitas? de estudo|escolas?|professor(es)?|alunos)$/,null,'escolas/'],
+ [/^(comboios?|estacoes|estacao|de comboio)$/,null,'estacoes/'],[/^(natureza|miradouros?|arvores|paisagens?)$/,null,'natureza/'],[/^(seculo xx|25 de abril|republica|estado novo)$/,null,'seculo-xx/'],[/^(jogos?|jogar)$/,null,'dia/'],
+ [/^(santiago|caminho de santiago|caminhos de santiago)$/,null,'series/caminho-central/'],[/^(caminhos? de fatima)$/,null,'series/fatima-tejo/'],[/^(passeios?( a pe)?)$/,null,'#ir=pe'],[/^(palavras|glossario)$/,null,'palavras/'],[/^(romanico|gotico|manuelino|barroco|rococo|pombalino|estilos?( arquitetonicos)?|arte nova|maneirismo|maneirista)$/,null,'estilos/'],[/^(como era|vida antiga)$/,null,'comoera/']];
+// regiões que não são concelho: vai para o mapa no meio delas
+const PREG={'serra da estrela':[40.33,-7.61],'estrela':[40.33,-7.61],'geres':[41.73,-8.16],'peneda geres':[41.80,-8.20],'peneda':[41.97,-8.29],'douro':[41.18,-7.70],'vale do douro':[41.18,-7.70],'alto douro':[41.18,-7.70],'arrabida':[38.48,-8.98],'serra da arrabida':[38.48,-8.98],
+ 'costa vicentina':[37.40,-8.80],'rota vicentina':[37.40,-8.80],'minho':[41.70,-8.50],'alentejo':[38.57,-7.91],'algarve':[37.08,-8.10],'ribatejo':[39.24,-8.68],'beira baixa':[39.82,-7.49],'tras os montes':[41.60,-7.20],'serra da lousa':[40.08,-8.20],'lousa':[40.11,-8.25],'serra de sintra':[38.79,-9.39],'serra do acor':[40.20,-7.90],'aldeias do xisto':[40.08,-8.10],'montesinho':[41.90,-6.80],'serra de montemuro':[40.97,-7.98],'tejo internacional':[39.66,-7.45],'ria formosa':[37.02,-7.90],'ria de aveiro':[40.66,-8.70]};
+let PVOC=null;
+function pvoc(){ if(PVOC) return PVOC; const f=new Map(), X=prepIX(); const add=s=>s.split(' ').forEach(w=>{ if(w.length>=4) f.set(w,(f.get(w)||0)+1); });
+  for(const x of X){ add(x.n); add(x.l); } return PVOC=f; }
+function lev(a,b,max){ if(Math.abs(a.length-b.length)>max) return max+1; let p=Array.from({length:b.length+1},(_,i)=>i);
+  for(let i=1;i<=a.length;i++){ const c=[i]; let mn=i; for(let j=1;j<=b.length;j++){ c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));
+    if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1]) c[j]=Math.min(c[j],p[j-2]===undefined?c[j]:p[j-2]+1); if(c[j]<mn) mn=c[j]; } if(mn>max) return max+1; p=c; } return p[b.length]; }
+function corrige(w){ const V=pvoc(); if(w.length<4||V.has(w)) return w; const max=w.length>=7?2:1; let best=w,bf=-1,bd=9;
+  for(const [v,f] of V){ if(Math.abs(v.length-w.length)>max||v[0]!==w[0]&&max<2) continue; const d=lev(w,v,max); if(d<=max&&(d<bd||d===bd&&f>bf)){ best=v; bd=d; bf=f; } } return best; }
+function porPalavras(t){ // todas as palavras (sem as pequenas), no nome ou na terra; ganha o mais importante
+  if(!t.length) return null; const X=prepIX(); let best=null, bs=-1;
+  for(let i=0;i<M.length;i++){ const x=X[i]; const k=x.n+x.l; if(!t.every(w=>k.includes(' '+w))) continue;
+    const s=scoreOf(M[i])+6*fama(M[i])+(t.every(w=>x.n.includes(' '+w))?3:0); if(s>bs){ bs=s; best=M[i]; } }
+  return best?{lat:best.lat,lon:best.lon,focus:best}:null; }
+function famoso(q){ // «fatima», «sagres»: se há um sítio famoso com essas palavras inteiras no nome, vai a ele antes da terra
+  const w=words(q), X=prepIX(); let best=null, bs=-1;
+  for(let i=0;i<M.length;i++){ if(!X[i].n.includes(w)) continue; const m=M[i], f=fama(m); if(!f||!/mundial|monumento nacional/.test(norm(m.classif||''))) continue; const s=scoreOf(m)+6*f; if(s>bs){bs=s;best=m;} }
+  return best?{lat:best.lat,lon:best.lon,focus:best}:null; }
+function temaDe(q){ const ws=words(q).trim();
+  for(const [re,zona,pag] of PTEMAS){ if(re.test(ws)) return {zona,pag,terra:null};
+    // «castelos perto de tomar», «lendas de sintra», «doces de aveiro»
+    const m=ws.match(/^(.+?) (perto de|perto do|perto da|em|de|do|da|no|na|junto a|junto de) (.+)$/); if(m&&re.test(m[1])&&(/s$/.test(m[1])||/perto|junto|em/.test(m[2]))) return {zona,pag,terra:m[3]}; }
+  return null; }
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+function procurar(q){
+  const n=words(q).trim(); if(n.length<2) return null;
+  const tm=temaDe(n);
+  if(tm){ if(tm.terra&&tm.zona) return {pagina:'zonas/'+tm.zona+'-perto-de-'+slug(tm.terra)+'/',reserva:tm.pag,alt:procurar(tm.terra)};
+    if(tm.terra&&/^(lendas|da-terra|natureza|percurso)\/$/.test(tm.pag)) return {pagina:tm.pag+'?q='+encodeURIComponent(tm.terra)}; return {pagina:tm.pag}; }
+  if(PREG[n]) return {lat:PREG[n][0],lon:PREG[n][1]};
+  const al=PALIAS[n]; if(al){ const r=porPalavras(al.split(' ').filter(w=>!PSTOP.has(w))); if(r) return r; }
+  const X=prepIX(); const conc=M.some((m,i)=>X[i].c===n||X[i].c0===n);
+  if(!conc){ const f=famoso(n); if(f) return f; }
+  let r=findPlace(n); if(r) return r;
+  const t=n.split(' ').filter(w=>!PSTOP.has(w));
+  r=porPalavras(t); if(r) return r;
+  const tc=t.map(corrige); if(tc.join(' ')!==t.join(' ')){ const nc=tc.join(' '); if(PREG[nc]) return {lat:PREG[nc][0],lon:PREG[nc][1]}; r=findPlace(nc)||porPalavras(tc); if(r){ r.corrigido=nc; return r; } }
+  return null;
 }
 function attachSuggest(inp,onPick){
   const box=document.createElement('ul'); box.className='sug'; box.id=inp.id+'-sug'; box.setAttribute('role','listbox'); box.hidden=true;
@@ -2963,6 +3024,8 @@ function idaDoEndereco(){
   // PC: De / Para
   const pick={a:null,b:null};
   attachSuggest($('ea'),it=>{pick.a=it;}); attachSuggest($('eb'),it=>{pick.b=it;});
+  // 25 nov 2026: a caixa «Ou escreve uma terra» também sugere enquanto se escreve (terras e monumentos)
+  attachSuggest($('eq'),it=>{ const P=it.go(); fechar(); $('q').value=it.label; goTo(P,it.label); });
   const ponto=(inp,k)=>{ const q=inp.value.trim(); if(pick[k]&&pick[k].label===q) return pick[k].go(); return q.length>=2?findPlace(norm(q)):null; };
   const tempo=()=>+(E.querySelector('input[name=etm]:checked')||{value:2}).value;
   $('eab').addEventListener('submit',e=>{ e.preventDefault(); const er=$('eerr'); er.hidden=true;

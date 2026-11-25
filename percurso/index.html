@@ -141,7 +141,11 @@ function desenharLista(){
   if(TIPO==='pe') return desenharPasseios();
   if(!IDX) return;
   const q=norm($('q').value.trim());
-  let L=IDX.filter(p=>(!q||p._t.includes(q))&&(!F.circ||p.c)&&(!F.curto||p.min<=120)&&(!F.facil||p.dif==='fácil')&&(!F.pat||p.pat>0));
+  // 25 nov 2026: serras e parques que não são concelho procuram pelos concelhos à volta; e todas as palavras, em qualquer ordem
+  const REGP={'serra da estrela':['seia','manteigas','gouveia','covilha','estrela'],'estrela':['seia','manteigas','gouveia','covilha','estrela'],'geres':['geres','terras de bouro','montalegre','ponte da barca','arcos de valdevez'],'peneda':['peneda','melgaco','arcos de valdevez','ponte da barca'],'peneda geres':['geres','peneda','terras de bouro','montalegre','ponte da barca','arcos de valdevez','melgaco'],'douro':['douro','peso da regua','sabrosa','tabuaco','sao joao da pesqueira','alijo','carrazeda','torre de moncorvo','vila nova de foz coa','lamego','armamar','mesao frio'],'arrabida':['arrabida','setubal','palmela','sesimbra'],'lousa':['lousa','gois','castanheira de pera','figueiro dos vinhos','miranda do corvo','penela'],'serra da lousa':['lousa','gois','castanheira de pera','miranda do corvo'],'montesinho':['montesinho','braganca','vinhais'],'aldeias do xisto':['xisto','gois','lousa','arganil','pampilhosa','oleiros','sertã','sarta','proenca','fundao','penela','figueiro']};
+  const qr=REGP[q]||REGP[q.replace(/^serra d[aoe]s? /,'')]||null, qw=q.split(/\s+/).filter(w=>w&&!/^(de|da|do|das|dos|e|em|na|no)$/.test(w));
+  const bate=p=>!q||p._t.includes(q)||(qr?qr.some(w=>p._t.includes(w)):qw.length>1&&qw.every(w=>p._t.includes(w)));
+  let L=IDX.filter(p=>bate(p)&&(!F.circ||p.c)&&(!F.curto||p.min<=120)&&(!F.facil||p.dif==='fácil')&&(!F.pat||p.pat>0));
   if(AQUI){ L.forEach(p=>p.d=dist(AQUI[0],AQUI[1],p.la,p.lo)); L.sort((a,b)=>a.d-b.d); } else IDX.forEach(p=>p.d=null);
   $('conta').textContent=L.length.toLocaleString('pt-PT')+(L.length===1?' percurso':' percursos')+(AQUI?', do mais perto para o mais longe':'');
   $('lista').innerHTML=L.slice(0,MOSTRA).map(linha).join('');
@@ -159,6 +163,7 @@ function desenharPasseios(){
   $('semres').hidden=L.length>0; $('mais').hidden=L.length<=MOSTRA; $('guard').innerHTML='';
 }
 $('q').addEventListener('input',()=>{ MOSTRA=60; desenharLista(); });
+{ const u=new URLSearchParams(location.search).get('q'); if(u) $('q').value=u; } // 25 nov 2026: ?q= vindo da procura do mapa
 $('mais').addEventListener('click',()=>{ MOSTRA+=60; desenharLista(); });
 document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{ F[b.dataset.f]=!F[b.dataset.f]; b.setAttribute('aria-pressed',F[b.dataset.f]); MOSTRA=60; desenharLista(); }));
 $('perto').addEventListener('click',()=>{ if(!navigator.geolocation){ alertaTexto('Este aparelho não dá a posição.'); return; }
