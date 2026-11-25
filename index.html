@@ -22,8 +22,8 @@
 <link rel="stylesheet" href="lib/leaflet/leaflet.css">
 <link href="fontes/fontes.css" rel="stylesheet">
 <style>
-:root{--okc:#2f6b2f;--bg:#faf8f4;--card:#fff;--ink:#1b1916;--mut:#665e54;--on:#fff;--acc:#a8381f;--acc2:#1f4d5c;--line:#e4ddd1;--soft:#f1ece3;--sh:0 1px 2px rgba(0,0,0,.05),0 10px 30px rgba(40,30,15,.08)}
-@media (prefers-color-scheme:dark){:root{--okc:#86c98a;--bg:#141311;--card:#1d1b18;--ink:#f3eee6;--mut:#a9a194;--acc:#ef8f6c;--acc2:#7cc3c9;--line:#2f2c28;--soft:#24211d;--sh:none;--on:#1a1206}}
+:root{--okc:#2f6b2f;--bg:#f8f5ee;--card:#fffdf8;--ink:#1d1f1b;--mut:#5f5a50;--on:#fff;--acc:#b5502c;--acch:#9c4324;--acc2:#1e463a;--line:#e5ddcd;--soft:#efe9dc;--sh:0 1px 2px rgba(30,40,30,.05),0 10px 30px rgba(40,35,20,.07)}
+@media (prefers-color-scheme:dark){:root{--okc:#86c98a;--bg:#181a18;--card:#212421;--ink:#f1ede4;--mut:#a8a296;--acc:#c8643c;--acch:#d8764e;--acc2:#8cc5ae;--line:#323631;--soft:#272b27;--sh:none;--on:#1a1206}}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html,body{height:100%}
@@ -308,29 +308,43 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #list .ab{color:var(--okc);font-weight:600}
 #list .fe{color:var(--acc);font-weight:600}
 /* ---------- entrada (primeira coisa que se vê) ---------- */
-/* Entrada «Revista» (18 nov 2026, escolhida pelo Paulo): uma só pergunta, «Para onde vais?», a paragem do dia em grande e,
-   por baixo, tudo o que o site tem, com fotografias reais. O mapa é só um dos sítios onde se pode ir. Cartões: entrada.js + entrada-dados.js. */
+/* Entrada simplificada (25 nov 2026, Paulo «avança»): uma pergunta, três cartões grandes, a paragem de hoje com voz,
+   quatro idas prontas e uma linha de confiança. Tudo o resto vive em explorar/. Cor de papel, verde-pinho e telha,
+   títulos em Fraunces (alojada no site), ícones de traço fino (símbolos #i-… no topo da entrada). Cartões: entrada.js + entrada-dados.js. */
+.ic{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
 #entrada{position:fixed;inset:0;z-index:3000;overflow:auto;background:var(--bg);color:var(--ink);-webkit-overflow-scrolling:touch}
-#entrada .ew{max-width:1240px;margin:0 auto;padding:0 28px}
-#entrada .etop{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -28px;padding:calc(10px + env(safe-area-inset-top)) 28px 10px;display:flex;align-items:center;gap:18px}
+#entrada .ew{max-width:1180px;margin:0 auto;padding:0 28px calc(40px + env(safe-area-inset-bottom))}
+#entrada .etop{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -28px;padding:calc(10px + env(safe-area-inset-top)) 28px 10px;display:flex;align-items:center;gap:18px}
 #entrada .etop .brand{flex:none;text-decoration:none;color:inherit;display:flex;align-items:center;gap:10px}
-#entrada .etop .brand .bnm{display:block;font:700 22px/1 'Familjen Grotesk',Inter,sans-serif;letter-spacing:-.02em;color:var(--ink);text-transform:none}
+#entrada .etop .brand .bnm{display:block;font:700 22px/1 'Familjen Grotesk',Inter,sans-serif;letter-spacing:-.02em;color:var(--ink)}
 #entrada .etop .brand small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
-#entrada .etop nav{margin-left:auto}
-#entrada h2,#entrada h3{text-transform:none;letter-spacing:-.015em;color:var(--ink)}
-#entrada .k{font:600 12px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-#entrada .ebtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--acc);color:var(--on);font:600 15.5px Inter,sans-serif;text-decoration:none;cursor:pointer}
-#entrada .ebtn.sec{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+#entrada .enav{margin-left:auto;display:flex;gap:4px}
+#entrada .enav a{color:var(--ink);text-decoration:none;font-weight:500;padding:7px 14px;border-radius:999px}
+#entrada .enav a:hover{background:var(--soft)}
+#entrada .enav a[aria-current]{color:var(--acc2);background:var(--soft);font-weight:600}
+#entrada h2,#entrada h3{letter-spacing:-.015em;color:var(--ink);text-transform:none}
+#entrada .k{font:600 12px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2)}
+#entrada .ebtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:999px;border:0;background:var(--acc);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+#entrada .ebtn:hover{background:var(--acch)}
+#entrada .ebtn.sec{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+#entrada .ebtn:focus-visible,#entrada .eportas button:focus-visible,#entrada .eopc:focus-visible,#entrada a:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
 #entrada .efoto{position:relative;overflow:hidden;background:var(--soft)}
-#entrada .efoto img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-#entrada a:hover .efoto img{transform:scale(1.04)}
-#entrada .efoto .alt{position:absolute;inset:0;display:grid;place-items:center;padding:12px;text-align:center;font:600 16px/1.2 Fraunces,serif;color:var(--mut)}
-/* topo: a pergunta e a paragem do dia */
-#entrada .ehero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:44px;align-items:center;padding:40px 0 10px}
-#entrada .eperg{font:600 clamp(46px,6vw,86px)/.98 Fraunces,serif;margin:10px 0 12px}
-#entrada .elema{font:500 20px/1.35 Fraunces,serif;color:var(--mut);margin:0 0 22px}
+#entrada .efoto img{width:100%;height:100%;object-fit:cover}
+#entrada .efoto .alt{display:none}
+/* topo: a pergunta, os três cartões e a paragem de hoje */
+#entrada .ehero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;padding:34px 0 0}
+#entrada .eperg{font:600 clamp(40px,4.6vw,62px)/1 Fraunces,serif;letter-spacing:-.02em;margin:8px 0 20px}
+#entrada .eportas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 18px}
+#entrada .eportas button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;min-height:118px;padding:14px 14px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;transition:border-color .15s,background .15s}
+#entrada .eportas button .ic{width:28px;height:28px;color:var(--acc2);margin-bottom:6px}
+#entrada .eportas button b{font:600 19px/1.15 Fraunces,serif}
+#entrada .eportas button small{font-size:13px;line-height:1.3;color:var(--mut)}
+#entrada .eportas button:hover{border-color:var(--acc2)}
+#entrada .eportas button[aria-selected="true"]{border-color:var(--acc2);background:var(--acc2);color:#fff}
+#entrada .eportas button[aria-selected="true"] .ic,#entrada .eportas button[aria-selected="true"] small{color:#e3eee8}
+#entrada .eporta{display:grid;gap:10px}
 #entrada .eab{display:grid;gap:10px}
-#entrada .eabl{position:relative;display:flex;align-items:center;gap:12px;height:58px;padding:0 18px;border-radius:12px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh)}
+#entrada .eabl{position:relative;display:flex;align-items:center;gap:12px;height:56px;padding:0 18px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
 #entrada .eabl:focus-within{outline:2px solid var(--acc2);outline-offset:1px}
 #entrada .eabl span{width:36px;font-size:13px;font-weight:600;color:var(--mut)}
 #entrada .eabl input{flex:1;min-width:0;font:400 17px Inter,sans-serif;border:0;background:transparent;color:var(--ink);outline:0}
@@ -339,215 +353,129 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .etm legend{float:left;font-size:13.5px;color:var(--mut);margin-right:8px;padding:0}
 #entrada .etm label{position:relative;cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 13px;font-size:14px}
 #entrada .etm input{position:absolute;opacity:0;inset:0;cursor:pointer}
-#entrada .etm label:has(input:checked){background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:600}
+#entrada .etm label:has(input:checked){background:var(--acc2);border-color:var(--acc2);color:#fff;font-weight:600}
 #entrada .etm label:has(input:focus-visible){outline:3px solid var(--acc2);outline-offset:2px}
 #entrada .eerr{font-size:14px;color:var(--acc);font-weight:600}
-#entrada .eab .ebtn{min-height:56px;font-size:16.5px}
-#entrada .eou{color:var(--mut);font-size:15px;margin:14px 0 0;line-height:1.7}
-#entrada .elnk{all:unset;cursor:pointer;color:var(--ink);font-weight:500;text-decoration:underline;text-underline-offset:3px}
-#entrada .elnk:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+#entrada .eporta>.ebtn,#entrada .eab .ebtn{width:100%}
 #entrada #esf{display:flex;gap:8px}
-#entrada #esf input{flex:1;min-width:0;font:400 17px Inter,sans-serif;height:56px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:var(--sh)}
-#entrada #esf button{height:56px;padding:0 20px;border-radius:12px}
-#entrada #ego{width:100%;margin-top:10px;min-height:54px}
-#entrada .ehoje{position:relative;display:block;border-radius:8px;overflow:hidden;min-height:520px;color:#fff;text-decoration:none;box-shadow:var(--sh);background:#2b2622}
-#entrada .ehoje .efoto{position:absolute;inset:0;background:#2b2622}#entrada .ehoje .alt{display:none}
-#entrada .ehoje::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.8));pointer-events:none}
-#entrada .ehoje .t{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:30px 34px}
-#entrada .ehoje .k{color:#ffd7a8}
-#entrada .ehoje h2{font:600 clamp(32px,4.2vw,58px)/1.02 Fraunces,serif;margin:10px 0 12px;color:#fff}
-#entrada .ehoje p{max-width:36em;font-size:16.5px;line-height:1.5;margin:0 0 18px;color:#f3eee6}
-#entrada .ehoje .acts{display:flex;gap:10px;flex-wrap:wrap}#entrada .ehoje .ebtn.sec{color:#fff}
-/* números e faixa do mapa por descobrir */
-#entrada .enum{display:flex;flex-wrap:wrap;gap:8px 34px;padding:24px 0;margin-top:30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-#entrada .enum div{display:flex;align-items:baseline;gap:8px}#entrada .enum b{font:600 28px Fraunces,serif;color:var(--ink)}#entrada .enum span{color:var(--mut);font-size:14px}
-#entrada .eriscar{display:flex;align-items:center;gap:24px;margin-top:22px;padding:18px 26px;border-radius:8px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:inherit;box-shadow:var(--sh)}
-#entrada .eriscar:hover{border-color:var(--acc)}#entrada .eriscar svg{width:56px;flex:none}#entrada .eriscar>span:nth-child(2){flex:1}
-#entrada .eriscar b{display:block;font:600 24px/1.15 Fraunces,serif;margin:6px 0 2px}#entrada .eriscar small{color:var(--mut);font-size:14.5px}
+#entrada #esf input{flex:1;min-width:0;font:400 17px Inter,sans-serif;height:52px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#entrada .eopc{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+#entrada .eopc:hover{border-color:var(--acc2)}
+#entrada .eopc .ic{width:26px;height:26px;color:var(--acc)}
+#entrada .eopc b{display:block;font-weight:600;font-size:15.5px}
+#entrada .eopc small{display:block;font-size:13.5px;color:var(--mut);line-height:1.35}
+#entrada .eou{color:var(--mut);font-size:14.5px;margin:2px 0 0;line-height:1.7}
+#entrada .elnk{all:unset;cursor:pointer;color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1.5px;text-underline-offset:4px}
+#entrada .elnk:hover{text-decoration-color:var(--acc)}
+#entrada .elnk:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+#entrada .ehoje{position:relative;display:block;border-radius:16px;overflow:hidden;height:440px;color:#fff;text-decoration:none;background:#2b2622;margin-top:6px}
+#entrada .ehoje .efoto{position:absolute;inset:0;background:#2b2622}
+#entrada .ehoje::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,17,0) 25%,rgba(15,20,17,.55) 55%,rgba(15,20,17,.9));pointer-events:none}
+#entrada .ehoje .t{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:24px 26px}
+#entrada .ehoje .k{color:#f3c9a6}
+#entrada .ehoje h2{font:600 clamp(26px,2.8vw,38px)/1.05 Fraunces,serif;margin:8px 0 8px;color:#fff}
+#entrada .ehoje p{max-width:36em;font-size:15px;line-height:1.5;margin:0 0 14px;color:#f1ece3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#entrada .ehoje .acts{display:flex;gap:10px;flex-wrap:wrap}
+#entrada .ehoje .ebtn{min-height:44px;padding:0 18px;font-size:15px}
+#entrada .ehoje .ebtn.sec{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+/* «Continuar» e «Para ti»: só para quem volta */
+#entrada .econt{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px;padding:14px 20px;border-radius:12px;border:1.5px dashed var(--acc2);color:var(--ink);text-decoration:none}
+#entrada .econt b{flex:1;font:600 17px/1.25 Fraunces,serif;min-width:12em}#entrada .econt em{flex:1 1 100%;font-style:normal;font-weight:500;font-size:14px;line-height:1.45;color:var(--mut)}
+#entrada .econt:hover{border-style:solid}
 /* secções */
-#entrada .es{padding:60px 0 6px}
-#entrada .esh{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
-#entrada .esh h2{font:600 clamp(28px,3vw,42px)/1.05 Fraunces,serif;margin-top:8px}
-#entrada .esh p{color:var(--mut);margin:8px 0 0;max-width:42em;font-size:16px}
-#entrada .esh .emais{flex:none;font-weight:600;color:var(--acc);text-decoration:none;white-space:nowrap}
-#entrada .efila{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:16px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
-#entrada .efila>*{scroll-snap-align:start}
-#entrada .ecf{display:block;text-decoration:none;color:inherit;background:none;border:0;padding:0;text-align:left;font:inherit;cursor:pointer}
-#entrada .ecf .efoto{aspect-ratio:4/5;border-radius:6px}
-#entrada .ecf b{display:block;font:600 18px/1.2 Fraunces,serif;margin-top:10px;color:var(--ink)}#entrada .ecf small{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
-#entrada .edia{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-#entrada .ecd{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:6px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:inherit;box-shadow:var(--sh);min-height:250px}
-#entrada .ecd:hover{border-color:var(--acc)}
-#entrada .ecd .k{color:var(--acc2)}#entrada .ecd h3{font:600 22px/1.15 Fraunces,serif}#entrada .ecd p{margin:0;color:var(--mut);font-size:14.5px;flex:1}#entrada .ecd em{font-style:normal;font-weight:600;color:var(--acc);font-size:14px}
-#entrada .ecd.fq{padding:0;overflow:hidden;color:#fff;position:relative;border:0;background:#2b2622}#entrada .ecd.fq .efoto{position:absolute;inset:0}#entrada .ecd.fq img{filter:blur(1.5px)}
-#entrada .ecd.fq .t{position:relative;z-index:1;margin-top:auto;padding:20px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82))}#entrada .ecd.fq .k{color:#ffd7a8}#entrada .ecd.fq h3{color:#fff}#entrada .ecd.fq p{color:#eee}
-#entrada .eler2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:36px;align-items:center;padding:36px;border-radius:8px;background:var(--soft)}
-#entrada .eler2 svg{width:100%;height:auto;color:var(--ink)}#entrada .eler2 .n{fill:var(--acc)}#entrada .eler2 text{font:700 13px Inter,sans-serif;fill:#fff}
-#entrada .eler2 h2{font:600 clamp(28px,3vw,42px)/1.05 Fraunces,serif;margin:8px 0 10px}#entrada .eler2 p{color:var(--mut)}
-#entrada .echips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}#entrada .echips a,#entrada .echips button{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);font:500 14.5px Inter,sans-serif;cursor:pointer}
-#entrada .echips a:hover,#entrada .echips button:hover{border-color:var(--acc);color:var(--acc)}
-#entrada .elendas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-#entrada .eld{padding:26px;border-radius:6px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit}
-#entrada .eld:first-child{grid-row:span 2;background:var(--acc2);color:#fff;border:0}#entrada .eld:first-child h3{font-size:34px;color:#fff}#entrada .eld:first-child p{color:#e8f1f1;font-size:17px}#entrada .eld:first-child small{color:#cfe0e0}
-#entrada .eld h3{font:600 22px/1.15 Fraunces,serif}#entrada .eld p{margin:0;color:var(--mut);font-size:15px}#entrada .eld small{color:var(--mut);font-size:12px;margin-top:auto}
-#entrada .eterra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-#entrada .ept{padding:18px;border-radius:6px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:inherit}
-#entrada .ept .selo{display:inline-block;font:700 11px Inter,sans-serif;letter-spacing:.06em;padding:4px 8px;border-radius:999px;background:#e7c35a;color:#2a2118}
-#entrada .ept b{display:block;font:600 18px/1.2 Fraunces,serif;margin:10px 0 4px}#entrada .ept small{color:var(--mut);font-size:13.5px}
-#entrada .eexs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
-#entrada .excard{background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:var(--sh);overflow:hidden}
-#entrada .exh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px 6px}#entrada .exh b{font:600 18px Fraunces,serif}
-#entrada .extag{font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--soft);color:var(--acc2);border-radius:999px;padding:3px 9px}
-#entrada .exmap svg{display:block;width:100%;height:auto}#entrada .exlst{padding:6px 18px 12px}#entrada .exw{font-size:14px;color:var(--mut);padding:10px 0}
-#entrada .exs{display:flex;gap:12px;align-items:center;padding:10px 0}#entrada .exs+.exs{border-top:1px solid var(--line)}#entrada .exs i{flex:none;width:14px;height:14px;border-radius:50%}
-#entrada .exs b{display:block;font:600 15.5px/1.25 Fraunces,serif;color:var(--ink)}#entrada .exs small{display:block;font-size:12.5px;color:var(--mut)}
-#entrada .exs .r{margin-left:auto;text-align:right;font-size:12.5px;color:var(--mut);white-space:nowrap}#entrada .exs .r strong{display:block;font-size:14px;color:var(--ink)}
-#entrada .ab{color:var(--okc);font-weight:600}#entrada .fe{color:var(--acc);font-weight:600}
-#entrada .exf{display:flex;gap:12px;align-items:center;padding:0 18px 16px;font-size:12px;color:var(--mut)}#entrada .exf button{flex:none}
-#entrada .leva{display:flex;gap:18px;align-items:center;padding:20px;border:1px dashed var(--line);border-radius:8px}
-#entrada .leva .qr{flex:none;width:110px;height:110px;background:#fff;padding:6px;border-radius:6px}
-#entrada .leva .qr img,#entrada .leva .qr canvas{display:block;width:100%!important;height:100%!important}
-#entrada .leva b{display:block;font:600 20px Fraunces,serif;margin-bottom:4px}#entrada .leva span{font-size:14.5px;color:var(--mut)}
-#entrada #extel{cursor:pointer}
-#entrada .einst{display:flex;gap:12px;align-items:center;margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px 13px;font-size:13.5px;color:var(--mut)}
+#entrada .es{padding-top:40px}
+#entrada [data-portas].fora{display:none!important}
+#entrada .egt{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font:600 clamp(22px,2.2vw,28px)/1.1 Fraunces,serif;margin:0 0 14px}
+#entrada .egt a{display:inline-flex;align-items:center;gap:4px;font:600 14px Inter,sans-serif;color:var(--acc2);text-decoration:none;white-space:nowrap}
+#entrada .egt a .ic{width:16px;height:16px}
+#entrada .egt{flex-wrap:wrap}#entrada .egt #eagp{flex:1 1 100%;font:500 14px/1.4 Inter,sans-serif;color:var(--mut);text-transform:none;letter-spacing:0}
+#entrada .egrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#entrada .egrid>.ecd{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;min-width:0}
+#entrada .egrid>.ecd:hover{border-color:var(--acc2)}
+#entrada .egrid>.ecd .k{font-size:11px;letter-spacing:.08em}
+#entrada .egrid>.ecd h3{font:600 17px/1.25 Fraunces,serif;margin:0}
+#entrada .egrid>.ecd p{font-size:13.5px;line-height:1.35;color:var(--mut);margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#entrada .egrid>.eagv{grid-column:1/-1;margin:0;color:var(--mut)}
+/* idas prontas: fotografia pequena com o nome por cima */
+#entrada .eidas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#entrada .eida{position:relative;display:block;height:170px;border-radius:14px;overflow:hidden;background:var(--acc2);color:#fff;text-decoration:none}
+#entrada .eida .ef{position:absolute;inset:0}
+#entrada .eida .ef img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+#entrada .eida:hover .ef img{transform:scale(1.04)}
+#entrada .eida::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,17,0) 30%,rgba(15,20,17,.82))}
+#entrada .eida .et{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:12px 14px}
+#entrada .eida small{display:block;font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f3c9a6}
+#entrada .eida b{display:block;font:600 19px/1.15 Fraunces,serif}
+/* a linha de confiança */
+#entrada .econf{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px;margin:40px 0 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+#entrada .econf li{display:flex;align-items:center;gap:8px;margin:0}
+#entrada .econf .ic{width:18px;height:18px;color:var(--acc2)}
+#entrada .etudo2{text-align:center;margin:28px 0 0}
+#entrada .etudo2 a{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--acc2);text-decoration:none;font-size:16px;padding:12px 22px;border-radius:999px;border:1.5px solid var(--acc2)}
+#entrada .etudo2 a:hover{background:var(--acc2);color:#fff}
+#entrada .erod{margin-top:34px;padding-top:6px}
+#entrada .efim{max-width:60em;margin:10px auto 0;font-size:12.5px;color:var(--mut);text-align:center}#entrada .efim a{color:var(--mut)}
+#entrada .einst{display:flex;gap:12px;align-items:center;max-width:640px;margin:0 auto 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13.5px;color:var(--mut)}
 #entrada .einst[hidden]{display:none}#entrada .einst b{color:var(--ink)}#entrada .eplus{flex:none;width:30px;height:30px;border-radius:8px;background:var(--soft);color:var(--acc);display:grid;place-items:center;font-size:20px;font-weight:700}
-#entrada .emapa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding:44px;border-radius:8px;background:#17252a;color:#eef3f2}
-#entrada .emapa h2{font:600 clamp(28px,3vw,42px)/1.05 Fraunces,serif;color:#fff;margin:8px 0 10px}#entrada .emapa p{color:#bcd0cf;margin-bottom:18px}#entrada .emapa .k{color:#f0a24a}#entrada .emapa svg{width:100%;max-width:300px;height:auto;justify-self:center}
-#entrada .emapa .ebtn{background:#f0a24a;color:#1a1206}
-#entrada .eagora .esh{flex-wrap:wrap}#entrada .eagb{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#entrada .eagb form{display:flex;gap:6px}#entrada .eagb input{padding:9px 12px;border:1px solid var(--line);border-radius:6px;font:inherit;width:11em;background:var(--card);color:inherit}#entrada .eag{min-height:0}#entrada .eagv{color:var(--mut);grid-column:1/-1}
+/* barra em baixo (telemóvel): Início, Mapa, Explorar, Caderno */
+#entrada .ebarra{display:none}
+/* leitor de áudio: aparece em baixo quando se ouve a paragem de hoje */
+#entrada .eaudio{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:min(560px,calc(100% - 24px));display:flex;align-items:center;gap:12px;padding:8px 10px 8px 8px;border-radius:16px;background:#1f2a24;color:#f4efe6;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+#entrada .eaudio[hidden]{display:none}
+#entrada .eaudio button{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:0;background:var(--acc);color:#fff;cursor:pointer}
+#entrada .eaudio .eaux{background:transparent;color:#cfd8d2;width:36px;height:36px}
+#entrada .eaut{flex:1;min-width:0}#entrada .eaut small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a9bdb2}
+#entrada .eaut b{display:block;font:600 15px/1.2 Fraunces,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#entrada .eauo{display:flex;align-items:center;gap:3px;height:22px}
+#entrada .eauo i{display:block;width:3px;height:30%;border-radius:2px;background:#e7a07c;animation:eon 1s ease-in-out infinite}
+#entrada .eauo i:nth-child(2){animation-delay:.15s}#entrada .eauo i:nth-child(3){animation-delay:.3s}#entrada .eauo i:nth-child(4){animation-delay:.45s}#entrada .eauo i:nth-child(5){animation-delay:.6s}
+#entrada .eaudio.pausa .eauo i{animation-play-state:paused}
+@keyframes eon{0%,100%{height:25%}50%{height:100%}}
+@media (prefers-reduced-motion:reduce){#entrada .eauo i{animation:none;height:60%}}
+@media (max-width:980px){
+  #entrada .ehero{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:22px}
+  #entrada .ehoje{height:340px}
+  #entrada .eidas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #entrada .egrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  #entrada .enav{display:none}
+  #entrada .ebarra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  #entrada .ebarra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--mut);font:600 11.5px Inter,sans-serif;text-decoration:none;padding:4px 2px}
+  #entrada .ebarra .ic{width:24px;height:24px}
+  #entrada .ebarra a[aria-current]{color:var(--acc2)}
+  #entrada .ew{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  #entrada .eaudio{bottom:calc(74px + env(safe-area-inset-bottom))}
+}
+@media (max-width:560px){
+  #entrada .ew{padding-left:16px;padding-right:16px}#entrada .etop{margin:0 -16px;padding-left:16px;padding-right:16px}
+  #entrada .etop .brand small{display:none}
+  #entrada .eperg{font-size:38px;margin:6px 0 16px}
+  #entrada .eportas{gap:8px}
+  #entrada .eportas button{min-height:104px;padding:12px 10px 10px}
+  #entrada .eportas button b{font-size:16.5px}
+  #entrada .eportas button small{font-size:12px}
+  #entrada .ehoje{height:300px}#entrada .ehoje .t{padding:18px}
+  #entrada .ehoje p{-webkit-line-clamp:2;font-size:14.5px}
+  #entrada .ehoje .ebtn{min-height:40px;padding:0 14px;font-size:14px}
+  #entrada .egrid{grid-template-columns:minmax(0,1fr)}
+  #entrada .eida{height:132px}#entrada .eida b{font-size:17px}
+  #entrada .es{padding-top:32px}
+  #entrada .econf{justify-content:flex-start;gap:10px 18px}
+}
+/* topo: a pergunta e a paragem do dia */
+/* números e faixa do mapa por descobrir */
+/* secções */
 .navl{display:flex;flex-direction:column;gap:4px;max-height:220px;overflow:auto;margin:6px 0;font-size:14px}.idanav{margin-top:10px}
 .radio{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));z-index:3100;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 12px;border-radius:14px;background:var(--ink);color:var(--bg);box-shadow:0 6px 24px rgba(0,0,0,.3)}.radio .rk{font-size:12px;opacity:.8}.radio .rt{flex:1;min-width:0;text-align:left;background:none;border:0;color:inherit;font:600 15px/1.2 Inter,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}.radio .rt small{font-weight:400;opacity:.75}.radio .rb{display:flex;gap:4px}.radio .rb button{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:inherit;font-size:17px;cursor:pointer}.radio .rn{flex-basis:100%;opacity:.8}@media(min-width:761px){.radio{left:auto;right:24px;width:460px}}
-#entrada .epass{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#entrada .epass .ecd{min-height:0}
-#entrada .eler[hidden],#entrada .eepoca[hidden]{display:none}
-#entrada .eler{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:36px 0}#entrada .eler h3{font:600 30px/1.15 Fraunces,serif;margin:0 0 10px}
-#entrada .eepoca{padding:28px 0 0}
-#entrada .econtrib{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:60px;background:var(--soft);border-radius:8px;padding:24px 28px}
-#entrada .econtrib>div{flex:1 1 320px}#entrada .econtrib h3{font:600 22px/1.25 Fraunces,serif;margin-bottom:4px}#entrada .econtrib p{font-size:15px;color:var(--mut)}
-#entrada .erod{margin:60px -28px 0;padding:46px 28px calc(30px + env(safe-area-inset-bottom));background:var(--soft);border-top:1px solid var(--line)}
-#entrada .esite{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;max-width:1184px;margin:0 auto}
-#entrada .esite h4{margin:0 0 10px;font:600 12.5px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
-#entrada .esite a{display:block;padding:4px 0;text-decoration:none;font-size:14.5px;color:var(--ink)}#entrada .esite a:hover{color:var(--acc)}
-#entrada .efim{max-width:1184px;margin:28px auto 0;font-size:12.5px;color:var(--mut)}#entrada .efim a{color:var(--mut)}
 .brand.vol{cursor:pointer}
 .so-tel{display:none}
 @media (max-width:760px){.so-pc{display:none!important}.so-tel{display:block}}
-@media (max-width:980px){
-  #entrada .ehero{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:22px}#entrada .ehoje{min-height:440px}
-  #entrada .edia{grid-template-columns:1fr 1fr}#entrada .elendas{grid-template-columns:1fr}#entrada .eld:first-child{grid-row:auto}
-  #entrada .eterra{grid-template-columns:1fr 1fr}#entrada .eler2,#entrada .emapa,#entrada .eexs,#entrada .eler{grid-template-columns:1fr;padding:24px}
-  #entrada .epass{grid-template-columns:1fr}#entrada .esite{grid-template-columns:1fr 1fr}
-}
-@media (max-width:560px){
-  #entrada .ew{padding:0 16px}#entrada .etop{margin:0 -16px;padding-left:16px;padding-right:16px}#entrada .erod{margin:50px -16px 0;padding-left:16px;padding-right:16px}
-  #entrada .etop .brand small{display:none}#entrada .eperg{font-size:44px}#entrada .elema{font-size:18px}
-  #entrada .ehoje .t{padding:20px}#entrada .ehoje p{font-size:15px}#entrada .edia{grid-template-columns:1fr}#entrada .ecd{min-height:0}
-  #entrada .efila{grid-auto-columns:72%}#entrada .eterra{grid-template-columns:1fr}#entrada .esh{flex-direction:column;align-items:start}
-  #entrada .eriscar{flex-wrap:wrap;padding:16px}#entrada .eriscar .ebtn{width:100%}#entrada .es{padding-top:46px}
-}
 
-/* Entrada por momento: três portas (21 nov 2026) */
-#entrada .eportas{display:flex;gap:4px;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:4px;margin:22px 0 16px;max-width:520px}
-#entrada .eportas button{flex:1;min-height:44px;border:0;border-radius:999px;background:transparent;color:var(--mut);font:600 15px Inter,sans-serif;cursor:pointer;padding:0 10px}
-#entrada .eportas button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.14)}
-#entrada .eportas button:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
-#entrada .eporta>.ebtn{width:100%;min-height:56px;font-size:16.5px}
-#entrada #ego{margin-top:0}#entrada .eporta #esf{margin-top:10px}
-#entrada .econt{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px;padding:16px 22px;border-radius:8px;border:1.5px dashed var(--acc2);color:var(--ink);text-decoration:none}
-#entrada .econt b{flex:1;font:600 18px/1.25 Fraunces,serif;min-width:12em}#entrada .econt .k{color:var(--acc2)}#entrada .econt em{font-style:normal;font-weight:600;color:var(--acc)}
-#entrada .econt:hover{border-style:solid}
-#entrada .esh.esub{margin-top:34px}#entrada .esub h3{font:600 24px/1.1 Fraunces,serif;margin:0}
-#entrada .eler3{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 0}
-#entrada .es .eou a{color:var(--ink);font-weight:500;text-underline-offset:3px}
-#entrada .efaz{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}#entrada .efaz>div{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px 12px}#entrada .efaz b{font-size:14px}#entrada .efaz p{margin:4px 0 0;font-size:13px;line-height:1.4;color:var(--mut)}
-#entrada .eint-k{margin:0 0 8px;font-weight:600;font-size:15px}
-#entrada .eint{display:flex;flex-direction:column;gap:8px;margin:0 0 12px}#entrada .eint>*{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;min-height:56px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;font:inherit;cursor:pointer}#entrada .eint b{font-size:16px}#entrada .eint span{font-size:13px;color:var(--mut)}#entrada .eint>*:hover{border-color:var(--acc)}
-@media (max-width:400px){#entrada .efaz{grid-template-columns:1fr}}
-#entrada .etudo2{text-align:center;margin:56px 0 0}#entrada .etudo2 a{font-weight:600;color:var(--acc);text-decoration:none;font-size:17px}
-#entrada .erodt{max-width:1184px;margin:0 auto 22px;font:600 clamp(24px,2.6vw,34px)/1.1 Fraunces,serif}
-#entrada .erod .einst{max-width:1184px;margin:24px auto 0}
-@media (max-width:560px){#entrada .ehoje{min-height:300px}#entrada .ehoje p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}#entrada .eportas button{font-size:14px;padding:0 6px}#entrada .eportas{margin-top:18px}}
 
-/* Conteúdo por porta e barra em baixo (21 nov 2026, 2.ª volta) */
-#entrada [data-portas].fora{display:none!important}
-#entrada .eidas{display:flex;flex-wrap:wrap;gap:10px}
-#entrada .eidas a{padding:12px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;box-shadow:var(--sh)}
-#entrada .eidas a:hover{border-color:var(--acc)}
-#entrada .epass{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-#entrada button.ecd{font:inherit;text-align:left;cursor:pointer;width:100%;background:var(--card);color:inherit}
-#entrada .etop nav>a{color:var(--ink);text-decoration:none;font-weight:500;margin-left:14px}
-#entrada .etop nav>a.dmap{color:var(--acc);border:1.5px solid var(--acc);border-radius:999px;padding:6px 14px}
-#entrada .ebarra{display:none}
-@media (max-width:980px){#entrada .epass{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){
-  #entrada .ebarra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -2px 10px rgba(0,0,0,.08)}
-  #entrada .ebarra>*{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--mut);font:600 11.5px Inter,sans-serif;text-decoration:none;padding:4px 2px;cursor:pointer}
-  #entrada .ebarra svg{width:22px;height:22px}
-  #entrada .ebarra [aria-selected="true"]{color:var(--acc)}
-  #entrada .erod{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
-  #entrada .epass{grid-template-columns:1fr}
-}
 
-/* Grelha de cartões pequenos por porta (21 nov 2026, opção A) */
-#entrada .egr{padding-top:40px}
-#entrada .egt{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font:600 12.5px Inter,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--acc);margin:26px 0 10px}
-#entrada .egr .egt:first-child{margin-top:0}
-#entrada .egt a{font-size:13px;letter-spacing:0;text-transform:none;color:var(--acc);text-decoration:none}
-#entrada .egt #eagp{flex:1;font-weight:500;letter-spacing:0;text-transform:none;color:var(--mut)}
-#entrada .egrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-#entrada .etl,#entrada .egrid>.ecd{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:3px;min-height:84px;padding:12px 13px;border-radius:8px;background:var(--card);border:1px solid var(--line);cursor:pointer;color:var(--ink);min-width:0;position:relative;overflow:hidden}
-#entrada .etl:hover,#entrada .egrid>.ecd:hover{border-color:var(--acc)}
-#entrada .etl:focus-visible,#entrada .egrid>.ecd:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
-#entrada .etl i{font-style:normal;font-size:18px;line-height:1}
-#entrada .etl b{font:600 15px/1.25 Inter,sans-serif}
-#entrada .etl small{font-size:12.5px;line-height:1.3;color:var(--mut)}
-#entrada .egrid>.ecd .efoto,#entrada .egrid>.ecd em{display:none}
-#entrada .egrid>.ecd .t{all:unset;display:flex;flex-direction:column;gap:3px}
-#entrada .egrid>.ecd .k{font-size:10.5px;color:var(--acc2)!important;letter-spacing:.08em}
-#entrada .egrid>.ecd h3{font:600 15px/1.25 Inter,sans-serif!important;color:var(--ink)!important;margin:0}
-#entrada .egrid>.ecd p{font-size:12.5px!important;line-height:1.3;color:var(--mut)!important;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none}
-#entrada .egrid>.eagv{grid-column:1/-1;margin:0;color:var(--mut)}
-#entrada #eagl>*:nth-child(n+5),#entrada #ecidades>*:nth-child(n+5){display:none}
-@media (max-width:760px){
-  #entrada .egrid{grid-template-columns:1fr 1fr;gap:8px}
-  #entrada .etl,#entrada .egrid>.ecd{min-height:78px;padding:10px 11px}
-  #entrada .etl b,#entrada .egrid>.ecd h3{font-size:14px!important}
-  #entrada .egr{padding-top:30px}
-}
 
-/* Topo mais baixo e cartões maiores (21 nov 2026, 4.ª volta) */
-@media (min-width:761px){
-  #entrada .ehero{align-items:start;gap:36px;padding:28px 0 0}
-  #entrada .eperg{font-size:clamp(40px,4.4vw,60px);margin:6px 0 6px}
-  #entrada .elema{font-size:19px;margin:0}
-  #entrada .eportas{margin:18px 0 12px}
-  #entrada .ehoje{min-height:0;height:340px}
-  #entrada .ehoje .t{padding:22px 26px}
-  #entrada .ehoje h2{font-size:clamp(26px,2.6vw,36px);margin:6px 0 8px}
-  #entrada .ehoje p{font-size:15px;margin:0 0 12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  #entrada .ehoje .ebtn{min-height:40px;padding:0 16px;font-size:14.5px}
-  #entrada .egr{padding-top:34px}
-  #entrada .egrid{gap:14px}
-  #entrada .etl,#entrada .egrid>.ecd{min-height:124px;padding:18px 18px 16px;gap:6px;border-radius:10px;box-shadow:var(--sh)}
-  #entrada .etl i{font-size:26px;margin-bottom:4px}
-  #entrada .etl b,#entrada .egrid>.ecd h3{font:600 18px/1.25 Fraunces,serif!important}
-  #entrada .etl small,#entrada .egrid>.ecd p{font-size:14px!important}
-  #entrada .egt{font-size:13px;margin:30px 0 12px}
-}
-@media (max-width:760px){
-  #entrada .etl b,#entrada .egrid>.ecd h3{font:600 15.5px/1.25 Fraunces,serif!important}
-  #entrada .etl i{font-size:21px}
-}
 
-/* Cartões com imagem (21 nov 2026): fotografia, esquema ou desenho em cada cartão */
-#entrada .etl .em{display:flex;align-items:center;justify-content:center;margin:-12px -13px 8px;height:96px;background:var(--soft);overflow:hidden;color:var(--ink);position:relative}
-#entrada .etl .em img{width:100%;height:100%;object-fit:cover;display:block}
-#entrada .etl .em img.zoom{transform:scale(2.2);transform-origin:35% 40%;filter:saturate(1.1)}
-#entrada .etl .em svg{height:84%;width:auto;max-width:90%}
-#entrada .etl .em i{font-style:normal;font-size:30px}
-#entrada .etl .em .ini{font:600 52px/1 Fraunces,serif;color:var(--acc)}
-#entrada .etl .em .q{position:absolute;right:8px;bottom:6px;background:var(--acc);color:#fff;font:700 12px Inter,sans-serif;border-radius:99px;padding:2px 8px}
-#entrada .etl .k{font:600 10.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
-@media (min-width:761px){#entrada .etl .em{margin:-18px -18px 10px;height:132px}}
 /* Palavras do caminho, esquemas e «A minha visita» (16 nov 2026) */
 .pal{all:unset;cursor:pointer;color:inherit;text-decoration:underline dotted var(--acc2) 1.5px;text-underline-offset:3px}
 .pal.sab{text-decoration-style:solid;text-decoration-color:color-mix(in srgb,var(--acc2) 45%,transparent)}
@@ -587,7 +515,6 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 .vigo label{display:block;margin:.2rem 0}.vigiar textarea{display:block;width:100%;margin:.3rem 0;font:inherit}
 .semfoto,.epf,.acs{font-size:.92rem}
 .acs .ab{color:#2e7d32}.acs .fe{color:#b3261e}
-#entrada .eepoca{padding:28px 0 0}
 .epoca{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:10px}
 .epi p{margin:.3rem 0}.lnk{background:none;border:0;padding:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer}
 .frmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;margin:8px 0}.frmi{display:flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;color:inherit;border:1px solid var(--line,#ddd);border-radius:10px;padding:6px;background:var(--card,transparent)}.frmi svg{width:100%;max-width:90px;height:auto}.frmi b{font-size:.85em;margin-top:2px}.frmi small{font-size:.75em;opacity:.75}
@@ -595,54 +522,82 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 </head>
 <body>
 <section id="entrada" aria-label="Entrada do De Caminho" hidden>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><defs>
+<symbol id="i-estrada" viewBox="0 0 24 24"><path d="M8 3 4 21M16 3l4 18M12 4v2.5M12 10v3M12 17v3"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></symbol>
+<symbol id="i-casa" viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5M10 20v-5.5h4V20"/></symbol>
+<symbol id="i-mapa" viewBox="0 0 24 24"><path d="M3.5 6.5 9 4l6 2.5L20.5 4v13.5L15 20l-6-2.5-5.5 2.5zM9 4v13.5M15 6.5V20"/></symbol>
+<symbol id="i-bussola" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+<symbol id="i-caderno" viewBox="0 0 24 24"><path d="M6 3.5h11.5a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1.5 1.5 0 0 1-1.5-1.5v-14A1.5 1.5 0 0 1 6 3.5zM8.5 3.5v17M11.5 8h4.5M11.5 11h4.5"/></symbol>
+<symbol id="i-ouvir" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><circle cx="9" cy="14.5" r="2.6"/><path d="M14 13h3.5M14 16h3.5M7 9l10-5"/></symbol>
+<symbol id="i-pe" viewBox="0 0 24 24"><path d="M8.5 13.5c-1.6 0-2.5-1.8-2.5-4.2S6.9 4 8.6 4s2.4 2.3 2.2 5.2c-.2 2.6-.8 4.3-2.3 4.3zM7 16.5l3.2.4-.3 2.3a1.6 1.6 0 0 1-3.2-.4zM15.5 10.5c1.6 0 2.5-1.8 2.5-4.2S17.1 1 15.4 1s-2.4 2.3-2.2 5.2c.2 2.6.8 4.3 2.3 4.3zM17 13.5l-3.2.4.3 2.3a1.6 1.6 0 0 0 3.2-.4z"/></symbol>
+<symbol id="i-castelo" viewBox="0 0 24 24"><path d="M4 20.5V8h3v2h2.5V8h5v2H17V8h3v12.5zM10 20.5v-4a2 2 0 0 1 4 0v4M3 20.5h18"/></symbol>
+<symbol id="i-igreja" viewBox="0 0 24 24"><path d="M12 2.5v4M10.3 4.2h3.4M7.5 11 12 6.5l4.5 4.5M7.5 11v9.5h9V11M4 20.5v-6l3.5-2.5M20 20.5v-6L16.5 12M10.5 20.5v-3.5a1.5 1.5 0 0 1 3 0v3.5M3 20.5h18"/></symbol>
+<symbol id="i-arco" viewBox="0 0 24 24"><path d="M4 20.5V10a8 8 0 0 1 16 0v10.5M8 20.5V10.5a4 4 0 0 1 8 0v10M3 20.5h18M12 2v2"/></symbol>
+<symbol id="i-livro" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5V20"/></symbol>
+<symbol id="i-pergaminho" viewBox="0 0 24 24"><path d="M7 4h11a2 2 0 0 1 0 4h-1.5v10.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1h10.5v1a2 2 0 0 0 2 2M7 4a2 2 0 0 0-2 2v11.5M7 4a2 2 0 0 1 2 2v.5M9 10h5M9 13h5"/></symbol>
+<symbol id="i-jogo" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="8.5" cy="8.5" r=".9"/><circle cx="15.5" cy="8.5" r=".9"/><circle cx="12" cy="12" r=".9"/><circle cx="8.5" cy="15.5" r=".9"/><circle cx="15.5" cy="15.5" r=".9"/></symbol>
+<symbol id="i-selo" viewBox="0 0 24 24"><path d="M5 4h14v16H5z" stroke-dasharray="1.6 1.4"/><rect x="7.5" y="6.5" width="9" height="11"/><path d="m9.5 15 2-3 1.5 2 1-1.2 1 2.2"/></symbol>
+<symbol id="i-pote" viewBox="0 0 24 24"><path d="M8 3.5h8v3H8zM8.5 6.5C6 8 5 10.5 5 13c0 4.5 3 7.5 7 7.5s7-3 7-7.5c0-2.5-1-5-3.5-6.5M8 13h8"/></symbol>
+<symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></symbol>
+<symbol id="i-monte" viewBox="0 0 24 24"><path d="m2.5 19.5 6.5-11 4 6.5 2.5-3.5 6 8zM9 8.5l-1.6 2.7 1.6 1.2 1.7-1.3"/></symbol>
+<symbol id="i-rua" viewBox="0 0 24 24"><path d="M3 20.5V9l4-3 4 3v11.5M11 20.5V12h5l5 3v5.5M3 20.5h18M6 12h2M6 15h2M14 15h1.5M18 17h1"/></symbol>
+<symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></symbol>
+<symbol id="i-escola" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5zM6.5 11v5c2.8 2.4 8.2 2.4 11 0v-5M21.5 9v5"/></symbol>
+<symbol id="i-comboio" viewBox="0 0 24 24"><rect x="6" y="3.5" width="12" height="13" rx="2.5"/><path d="M6 10h12M9 13.5h.01M15 13.5h.01M8.5 16.5 6.5 20.5M15.5 16.5l2 4"/></symbol>
+<symbol id="i-concelhos" viewBox="0 0 24 24"><path d="M9 2.5c3 .5 6 1.5 7 3.5.6 3.5-.8 6 0 9.5.4 2.5-1.2 4.5-3.5 6-2.6-.4-4.5-1-5.5-2.5.4-3-1-5-.6-7.5.4-3-.4-5.5.6-9z"/><path d="M8.5 9h4.5M8 14h5"/></symbol>
+<symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 5 5.5v6c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5v-6zM9 12l2.2 2.2L15.5 10"/></symbol>
+<symbol id="i-semconta" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5M3.5 3.5l17 17"/></symbol>
+<symbol id="i-semrede" viewBox="0 0 24 24"><path d="M2.5 8.5a14 14 0 0 1 19 0M5.5 12a9.5 9.5 0 0 1 13 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r=".9"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+<symbol id="i-pausa" viewBox="0 0 24 24"><path d="M8.5 5.5v13M15.5 5.5v13"/></symbol>
+<symbol id="i-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-volante" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2"/><path d="M3.8 10.5c5.5-1.5 10.9-1.5 16.4 0M12 14v6.5M10.3 13.2 5.5 17.5M13.7 13.2l4.8 4.3"/></symbol>
+</defs></svg>
   <div class="ew">
     <div class="etop">
       <a class="brand" href="./" aria-label="De Caminho, início">
         <svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#fff8ea" stroke="#7a2e1f" stroke-width="3"/><path d="M26 82C33 70 38 58 42 46C46 36 62 30 88 30" stroke="#7a2e1f" stroke-width="2.6" stroke-dasharray="3.2 3.6" stroke-linecap="round" fill="none"/><circle cx="30" cy="74" r="5" fill="#d9913a"/><circle cx="43" cy="43" r="12.5" fill="#7a2e1f"/><circle cx="70" cy="31" r="8" fill="#b4532a"/></svg>
         <div><b class="bnm">De Caminho</b><small>Aproveita cada ida.</small></div>
       </a>
-      <nav aria-label="Páginas"><a href="biblioteca/">Biblioteca</a> <a href="caderno/">O teu caderno</a> <a class="dmap" href="#mapa">Mapa</a></nav>
+      <nav class="enav" aria-label="Páginas"><a href="#inicio" aria-current="page">Início</a><a href="#mapa">Mapa</a><a href="explorar/">Explorar</a><a href="caderno/">Caderno</a></nav>
     </div>
 
+    <!-- Entrada simplificada (25 nov 2026): uma pergunta, três cartões, a paragem de hoje, idas prontas e uma linha de confiança. O resto está em explorar/. -->
     <div class="ehero">
       <div class="etxt">
         <div class="k">Património de Portugal, em voz alta</div>
         <h1 class="eperg">Onde estás agora?</h1>
-        <p class="elema">Tudo o que vale a pena ver no caminho, e porquê.</p>
         <div class="eportas" role="tablist" aria-label="Onde estás agora">
-          <button type="button" role="tab" id="ep-casa" data-porta="casa" aria-controls="epn-casa" aria-selected="false">Em casa</button>
-          <button type="button" role="tab" id="ep-ir" data-porta="ir" aria-controls="epn-ir" aria-selected="false">A caminho</button>
-          <button type="button" role="tab" id="ep-aqui" data-porta="aqui" aria-controls="epn-aqui" aria-selected="false">Estou aqui</button>
+          <button type="button" role="tab" id="ep-ir" data-porta="ir" aria-controls="epn-ir" aria-selected="false"><svg class="ic"><use href="#i-estrada"/></svg><b>A caminho</b><small>De A a B, ou já na estrada</small></button>
+          <button type="button" role="tab" id="ep-aqui" data-porta="aqui" aria-controls="epn-aqui" aria-selected="false"><svg class="ic"><use href="#i-pin"/></svg><b>Estou aqui</b><small>O que há perto, a pé</small></button>
+          <button type="button" role="tab" id="ep-casa" data-porta="casa" aria-controls="epn-casa" aria-selected="false"><svg class="ic"><use href="#i-casa"/></svg><b>Em casa</b><small>Explorar, ouvir, jogar</small></button>
         </div>
         <div class="eporta" id="epn-ir" role="tabpanel" aria-labelledby="ep-ir">
           <form id="eab" class="eab" autocomplete="off">
             <label class="eabl"><span>De</span><input id="ea" placeholder="Ex.: Lisboa" aria-label="De onde partes"></label>
             <label class="eabl"><span>Para</span><input id="eb" placeholder="Ex.: Viseu, Tomar, Serra da Estrela" aria-label="Para onde vais"></label>
-            <fieldset class="etm"><legend>Tempo para paragens:</legend>
+            <fieldset class="etm"><legend>Tempo para paragens</legend>
               <label><input type="radio" name="etm" value="1">Pouco</label><label><input type="radio" name="etm" value="2" checked>Umas horas</label><label><input type="radio" name="etm" value="3">O dia todo</label>
             </fieldset>
             <p class="eerr" id="eerr" role="alert" hidden></p>
-            <button class="ebtn">Ver o que há no caminho</button>
+            <button class="ebtn">Ver o que há no caminho <svg class="ic"><use href="#i-seta"/></svg></button>
           </form>
-          <p class="eou">Já vais a conduzir? <button type="button" class="elnk" data-modo="gps">Avisa-me do que vem à frente</button> · <button type="button" class="elnk" id="exabgo">Ver um exemplo: Lisboa → Porto</button></p>
+          <button type="button" class="eopc" data-modo="gps"><svg class="ic"><use href="#i-volante"/></svg><span><b>Já vou a conduzir</b><small>Avisa-me em voz alta do que vem à frente</small></span></button>
+          <p class="eou"><button type="button" class="elnk" id="exabgo">Ver um exemplo: Lisboa → Porto</button></p>
         </div>
         <div class="eporta" id="epn-aqui" role="tabpanel" aria-labelledby="ep-aqui" hidden>
-          <button type="button" class="ebtn" id="ego"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg> O que há perto de mim</button>
+          <button type="button" class="ebtn" id="ego"><svg class="ic"><use href="#i-pin"/></svg> O que há perto de mim</button>
           <form id="esf" role="search"><input id="eq" placeholder="Ou escreve uma terra" aria-label="Uma terra ou um monumento" autocomplete="off"><button class="ebtn sec">Ver</button></form>
+          <button type="button" class="eopc" data-modo="pe"><svg class="ic"><use href="#i-pe"/></svg><span><b>Quero passear a pé</b><small>Um passeio de 1 a 3 horas pelo centro histórico</small></span></button>
         </div>
         <div class="eporta" id="epn-casa" role="tabpanel" aria-labelledby="ep-casa" hidden>
-          <div class="efaz">
-            <div><b>O que o De Caminho faz</b><p>Diz-te o que vale a pena ver no caminho e porquê, em voz alta, a partir do património oficial.</p></div>
-            <div><b>O que não faz</b><p>Não guarda onde estás, não vende nada e não te pede conta.</p></div>
-          </div>
-          <p class="eint-k">O que te apetece fazer?</p>
-          <div class="eint">
-            <a href="biblioteca/"><b>Explorar sem pressa</b><span>Terras, histórias, lendas, natureza</span></a>
-            <button type="button" data-porta="ir"><b>Preparar uma ida</b><span>De A a B, com paragens</span></button>
-            <a href="biblioteca/#outros"><b>Preparar para outros</b><span>Professor, guia em papel, postal</span></a>
-          </div>
-          <a class="ebtn sec" href="dia/">Jogar o desafio de hoje</a>
-          <p class="eou"><button type="button" class="elnk" data-jogar>Fazer uma viagem de ensaio</button> · <button type="button" class="elnk" data-radio>Ouvir a rádio do caminho</button> · <button type="button" class="elnk" id="emap">Explorar o mapa</button></p>
+          <a class="eopc" href="explorar/"><svg class="ic"><use href="#i-bussola"/></svg><span><b>Explorar sem pressa</b><small>Lendas, séries, esquemas, ruas com história</small></span></a>
+          <button type="button" class="eopc" data-radio><svg class="ic"><use href="#i-radio"/></svg><span><b>Ouvir a rádio do caminho</b><small>Histórias em voz alta, umas atrás das outras</small></span></button>
+          <a class="eopc" href="dia/"><svg class="ic"><use href="#i-jogo"/></svg><span><b>Jogar o desafio de hoje</b><small>Onde é isto? Uma fotografia, poucas tentativas</small></span></a>
+          <p class="eou"><button type="button" class="elnk" data-porta="ir">Preparar uma ida</button> · <button type="button" class="elnk" data-jogar>Fazer uma viagem de ensaio</button></p>
         </div>
       </div>
       <a class="ehoje" id="ehoje" href="#mapa"><div class="t"><div class="k">A paragem de hoje</div><h2>…</h2></div></a>
@@ -651,73 +606,53 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
     <a class="econt" id="econt" href="caderno/" hidden></a>
     <a class="econt" id="eparati" data-base="" href="#mapa" hidden></a>
 
-    <section class="es egr" data-portas="ir" aria-label="Para quem vai a caminho">
-      <h2 class="egt">Idas prontas <a href="caminhos/">Todas →</a></h2>
-      <div class="egrid">
-        <a class="etl" href="caminhos/lisboa-porto/"><span class="em" data-mid="c:Porto" aria-hidden="true"><i>🛣️</i></span><b>Lisboa → Porto</b><small>O que vale o desvio pela A1</small></a>
-        <a class="etl" href="caminhos/coimbra-lisboa/"><span class="em" data-mid="c:Coimbra" aria-hidden="true"><i>🛣️</i></span><b>Lisboa → Coimbra</b><small>Paragens pelo caminho</small></a>
-        <a class="etl" href="caminhos/evora-lisboa/"><span class="em" data-mid="c:Évora" aria-hidden="true"><i>🛣️</i></span><b>Lisboa → Évora</b><small>Pelo Alentejo</small></a>
-        <a class="etl" href="caminhos/braga-porto/"><span class="em" data-mid="c:Braga" aria-hidden="true"><i>🛣️</i></span><b>Porto → Braga</b><small>Pelo Minho</small></a>
-      </div>
-      <h2 class="egt">Na estrada</h2>
-      <div class="egrid">
-        <button type="button" class="etl" data-modo="gps"><span class="em" data-mid="gps" aria-hidden="true"><i>🔊</i></span><b>Avisa-me do que vem</b><small>Com GPS, em voz alta</small></button>
-        <button type="button" class="etl" data-radio><span class="em" data-mid="radio" aria-hidden="true"><i>📻</i></span><b>Rádio do caminho</b><small>Histórias umas atrás das outras</small></button>
-        <a class="etl" href="estradas/"><span class="em" data-mid="t:estradas/" aria-hidden="true"><i>🚗</i></span><b>Saída a saída</b><small>A1, A2, A25 e as outras</small></a>
-        <a class="etl" href="caminhos-laicos/"><span class="em" data-mid="t:caminhos-laicos/" aria-hidden="true"><i>🥾</i></span><b>Caminhos a pé</b><small>Oito caminhos com passaporte</small></a>
-      </div>
-    </section>
-
-    <section class="es egr eagora" data-portas="aqui" id="eagora" aria-label="Para quem está por aqui" hidden>
+    <section class="es eagora" data-portas="aqui" id="eagora" aria-label="Agora, perto" hidden>
       <h2 class="egt" id="t-ago">Agora, perto <span id="eagp"></span></h2>
-      <div class="eagb" hidden><button type="button" class="ebtn sec" id="eaggps">📍 Perto de mim</button><form id="eagf" autocomplete="off"><input id="eagq" placeholder="Ou a tua terra" aria-label="A tua terra"><button class="ebtn sec">Ver</button></form></div>
+      <div class="eagb" hidden><button type="button" id="eaggps">Perto de mim</button><form id="eagf" autocomplete="off"><input id="eagq" aria-label="A tua terra"><button>Ver</button></form></div>
       <div class="egrid" id="eagl"></div>
-      <h2 class="egt">A pé <a href="percurso/#cidade">Todos os passeios →</a></h2>
-      <div class="egrid" id="ecidades"></div>
-      <h2 class="egt">Mais por aqui</h2>
-      <div class="egrid">
-        <button type="button" class="etl" data-sabado><span class="em" data-mid="sabado" aria-hidden="true"><i>☀️</i></span><b>O meu sábado</b><small>O dia todo, pronto</small></button>
-        <a class="etl" href="missoes/"><span class="em" data-mid="t:missoes/" aria-hidden="true"><i>🧩</i></span><b>Missões de vila</b><small>Um enigma em cada paragem</small></a>
-        <a class="etl" href="da-terra/"><span class="em" data-mid="daterra" aria-hidden="true"><i>🍯</i></span><b>Da terra</b><small>Doces, queijos e onde provar</small></a>
-        <a class="etl" href="percurso/"><span class="em" data-mid="t:percurso/" aria-hidden="true"><i>🌳</i></span><b>Percursos pedestres</b><small>Trilhos com GPS e voz</small></a>
+    </section>
+
+    <section class="es" aria-label="Idas prontas">
+      <h2 class="egt">Idas prontas <a href="caminhos/">Todas <svg class="ic"><use href="#i-seta"/></svg></a></h2>
+      <div class="eidas">
+        <a class="eida" href="caminhos/lisboa-porto/"><span class="ef" data-mid="c:Porto"></span><span class="et"><small>Pela A1</small><b>Lisboa → Porto</b></span></a>
+        <a class="eida" href="caminhos/coimbra-lisboa/"><span class="ef" data-mid="c:Coimbra"></span><span class="et"><small>Pelo Ribatejo</small><b>Lisboa → Coimbra</b></span></a>
+        <a class="eida" href="caminhos/evora-lisboa/"><span class="ef" data-mid="c:Évora"></span><span class="et"><small>Pelo Alentejo</small><b>Lisboa → Évora</b></span></a>
+        <a class="eida" href="caminhos/braga-porto/"><span class="ef" data-mid="c:Braga"></span><span class="et"><small>Pelo Minho</small><b>Porto → Braga</b></span></a>
       </div>
     </section>
 
-    <section class="es egr" data-portas="casa" aria-label="Para quem fica em casa">
-      <h2 class="egt">Jogos de hoje <a href="dia/">Todos →</a></h2>
-      <div class="egrid" id="edia"></div>
-      <h2 class="egt">Aprender a ver</h2>
-      <div class="egrid">
-        <a class="etl" href="ler/"><span class="em" data-mid="ler" aria-hidden="true"><i>⛪</i></span><b>Ler um monumento</b><small>92 esquemas para tocar e ouvir</small></a>
-        <a class="etl" href="series/"><span class="em" data-mid="series" aria-hidden="true"><i>🏰</i></span><b>Séries pelo país</b><small>Castelos da raia, pelourinhos…</small></a>
-        <a class="etl" href="estilos/"><span class="em" data-mid="estilo" aria-hidden="true"><i>🎨</i></span><b>Que estilo é isto?</b><small>Românico, gótico, manuelino…</small></a>
-        <button type="button" class="etl" data-jogar><span class="em" data-mid="ensaio" aria-hidden="true"><i>🧭</i></span><b>Viagem de ensaio</b><small>Faz a ida sem sair de casa</small></button>
-        <a class="etl" href="lendas/"><span class="em" data-mid="lendas" aria-hidden="true"><i>🐉</i></span><b>Lendas de cada terra</b><small>247, com a fonte</small></a>
-        <a class="etl" href="descobrir/"><span class="em" data-mid="concelhos" aria-hidden="true"><i>🗺️</i></span><b>Os teus concelhos</b><small>Quantos dos 308 já conheces?</small></a>
-        <a class="etl" href="ruas/"><span class="em" data-mid="ruas" aria-hidden="true"><i>🏘️</i></span><b>Ruas com história</b><small>Quem viveu e o que aconteceu</small></a>
-        <a class="etl" href="paragens/"><span class="em" data-mid="paragens" aria-hidden="true"><i>📜</i></span><b>Portugal em 100 paragens</b><small>A história por ordem do tempo</small></a>
-      </div>
-    </section>
+    <ul class="econf" aria-label="O que prometemos">
+      <li><svg class="ic"><use href="#i-escudo"/></svg>Sem anúncios</li>
+      <li><svg class="ic"><use href="#i-semconta"/></svg>Sem registo</li>
+      <li><svg class="ic"><use href="#i-semrede"/></svg>Funciona com pouca rede</li>
+      <li><svg class="ic"><use href="#i-pin"/></svg>A tua posição fica no teu aparelho</li>
+    </ul>
 
-    <nav class="ebarra" aria-label="Portas">
-      <button type="button" data-porta="ir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 L12 4 L20 20 L12 15 Z" fill="currentColor"/></svg>A caminho</button>
-      <button type="button" data-porta="aqui"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>Aqui</button>
-      <button type="button" data-porta="casa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 L12 3 L21 11 V21 H14 V15 H10 V21 H3 Z" fill="currentColor"/></svg>Em casa</button>
-      <a href="caderno/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12v20l-6-4-6 4z" fill="currentColor"/></svg>Caderno</a>
-    </nav>
-
-    <p class="etudo2"><a href="biblioteca/" id="etudo2">Ver tudo o que há no De Caminho</a></p>
+    <p class="etudo2"><a href="explorar/" id="etudo2"><svg class="ic"><use href="#i-bussola"/></svg> Explorar tudo o que há</a></p>
 
     <footer class="erod">
-      <h2 class="erodt">Tudo o que há no De Caminho</h2>
-      <div class="esite" id="esite"></div>
       <div class="einst" id="einst" hidden><span class="eplus" aria-hidden="true">+</span><span><b>Junta ao ecrã principal</b> e abre como uma aplicação, mesmo com pouca rede. <span id="einstt"></span></span><button type="button" id="einstb" hidden>Juntar</button></div>
-      <p class="efim">De Caminho · decaminho.pt · Sem registo e sem anúncios: a tua posição fica no teu aparelho. Tens dados sobre a tua terra? <a href="contribuir/">Contribui</a>. Fotografias: Wikimedia Commons, com autor e licença em cada ficha. Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap.</p>
+      <p class="efim"><a href="sobre/">Sobre</a> · <a href="contacto/">Contacto</a> · <a href="privacidade/">Privacidade</a> · <a href="contribuir/">Contribuir com dados</a> · <a href="biblioteca/">Biblioteca</a></p>
+      <p class="efim">Fotografias: Wikimedia Commons, com autor e licença em cada ficha. Dados: Património Cultural, I.P. (Ulysses, Atlas), Wikidata, Wikipédia, OpenStreetMap.</p>
     </footer>
+
+    <nav class="ebarra" aria-label="Navegação">
+      <a href="#inicio" aria-current="page"><svg class="ic"><use href="#i-casa"/></svg>Início</a>
+      <a href="#mapa"><svg class="ic"><use href="#i-mapa"/></svg>Mapa</a>
+      <a href="explorar/"><svg class="ic"><use href="#i-bussola"/></svg>Explorar</a>
+      <a href="caderno/"><svg class="ic"><use href="#i-caderno"/></svg>Caderno</a>
+    </nav>
+    <div class="eaudio" id="eaudio" hidden>
+      <button type="button" class="eaub" id="eaub" aria-label="Pausa"><svg class="ic"><use href="#i-pausa"/></svg></button>
+      <span class="eaut"><small>A ouvir</small><b id="eaun"></b></span>
+      <span class="eauo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <button type="button" class="eaux" id="eaux" aria-label="Parar"><svg class="ic"><use href="#i-fechar"/></svg></button>
+    </div>
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=7"></script>
+<script src="entrada.js?v=8"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
@@ -802,14 +737,14 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="segue.js?v=298e82b1be" defer></script>
 <script src="ouvir.js?v=bdaea66a38" defer></script>
 <script src="roteiro.js?v=da1b6cf5d0" defer></script>
-<script src="parati.js?v=1" defer></script>
+<script src="parati.js?v=831fb1bff5" defer></script>
 <script src="desvio.js"></script>
 <script src="voz.js?v=04d6c89665"></script>
 <script src="visita.js?v=f7c1e99a34"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=fe333c30df',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=fd9940b29c',sabado:'sabado.js?v=07d096ac04',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=7d6037dc31',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=c095875880',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=fe333c30df',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=e5a250456e',sabado:'sabado.js?v=07d096ac04',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -2905,7 +2840,7 @@ function idaDoEndereco(){
   const ir=q=>{fechar();$('q').value=q;$('sf').requestSubmit();};
   $('esf').addEventListener('submit',e=>{e.preventDefault();const q=$('eq').value.trim();if(q)ir(q);else $('eq').focus();});
   E.addEventListener('click',e=>{const b=e.target.closest('[data-eq]');if(b)ir(b.dataset.eq);});
-  $('emap').onclick=fechar;
+  
   $('ego').onclick=()=>{fechar();if(watch==null)$('go').click();};
   // «Jogar em casa» (jogo.js, 17 nov 2026): viagem de ensaio, professor, aluno, visitante, só brincar
   const jogar=()=>{ if(typeof JOGO!=='undefined') JOGO.abrir(); else { try{ history.replaceState(null,'','#jogar'); }catch(e){} toast('Um momento, o Jogar está a carregar.'); } };

@@ -10,6 +10,7 @@
 
   var GRUPOS = [
     { id: 'descobrir', t: 'Descobrir', d: 'Tudo o que fizemos, à vista, sem precisar de mapa.', itens: [
+      ['Explorar', 'explorar/', 'O que saiu da entrada, em cinco grupos: na estrada, por aqui, aprender a ver, jogar e para outros.'],
       ['Biblioteca', 'biblioteca/', 'Tudo o que há no site, em 12 prateleiras, com pesquisa.'],
       ['Ler um monumento', 'ler/', '92 esquemas interativos e o esquema do dia.'],
       ['Como era', 'comoera/', '14 esquemas: a casa, a mesa, um dia na vida, o mosteiro, o mapa no tempo…'],
@@ -173,7 +174,8 @@
   }
 
   if (naEntrada) {
-    montar(document.querySelector('#entrada .etop nav'));
+    // 25 nov 2026: a entrada tem a sua barra simples (Início, Mapa, Explorar, Caderno); o menu comum só onde ainda não há .enav
+    var en = document.querySelector('#entrada .etop nav'); if (en && !en.classList.contains('enav')) montar(en);
     entrada();
     document.getElementById('entrada').addEventListener('click', function (e) { var b = e.target.closest('[data-perfil]'); if (b) escolher(b.dataset.perfil); });
     // no mapa: «Início» volta à entrada
@@ -181,6 +183,26 @@
   } else {
     montar(document.querySelector('body > header nav'));
     revista();
+    barra();
+  }
+
+  // ---------- barra em baixo no telemóvel (25 nov 2026): Início, Mapa, Explorar, Caderno, igual em todas as páginas ----------
+  function barra() {
+    if (document.querySelector('.dcbar') || document.body.dataset.semBarra != null) return;
+    var I = { inicio: '<path d="M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5M10 20v-5.5h4V20"/>', mapa: '<path d="M3.5 6.5 9 4l6 2.5L20.5 4v13.5L15 20l-6-2.5-5.5 2.5zM9 4v13.5M15 6.5V20"/>',
+      explorar: '<circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>', caderno: '<path d="M6 3.5h11.5a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H6a1.5 1.5 0 0 1-1.5-1.5v-14A1.5 1.5 0 0 1 6 3.5zM8.5 3.5v17M11.5 8h4.5M11.5 11h4.5"/>' };
+    var raiz = B.replace(/^https?:\/\/[^/]+/, '');
+    var L = [['inicio', 'Início', B + '#inicio'], ['mapa', 'Mapa', B + '#mapa'], ['explorar', 'Explorar', B + 'explorar/'], ['caderno', 'Caderno', B + 'caderno/']];
+    var nav = document.createElement('nav'); nav.className = 'dcbar'; nav.setAttribute('aria-label', 'Navegação');
+    nav.innerHTML = L.map(function (x) {
+      var cur = (x[0] === 'explorar' || x[0] === 'caderno') && aqui.indexOf(raiz + x[0] + '/') === 0;
+      return '<a href="' + x[2] + '"' + (cur ? ' aria-current="page"' : '') + '><svg viewBox="0 0 24 24" aria-hidden="true">' + I[x[0]] + '</svg>' + x[1] + '</a>';
+    }).join('');
+    var st = document.createElement('style');
+    st.textContent = '.dcbar{display:none}@media (max-width:760px){.dcbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1500;background:color-mix(in srgb,var(--card) 94%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}' +
+      '.dcbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--mut);font:600 11.5px Inter,sans-serif;text-decoration:none;padding:4px 2px;border-radius:0}.dcbar a[aria-current]{color:var(--acc2);background:none}' +
+      '.dcbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.dcm .dmap{display:none!important}body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}}';
+    document.head.appendChild(st); document.body.appendChild(nav);
   }
 
   // ---------- estilo «Revista» nas páginas (18 nov 2026) ----------

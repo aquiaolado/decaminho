@@ -1,8 +1,9 @@
 /* Estilo de todas as páginas do De Caminho: «Revista» (18 nov 2026, escolhido pelo Paulo).
+   Cores de papel, verde-pinho (--acc2) e telha (--acc) desde 25 nov 2026.
    Fundo claro, tinta quase preta, um só vermelho de destaque, títulos grandes em Fraunces, fotografias grandes, muito espaço.
    As mesmas cores da página principal (index.html). A faixa com fotografia no topo de cada secção vem do menu.js. */
-:root{--okc:#2f6b2f;--bg:#faf8f4;--card:#fff;--ink:#1b1916;--mut:#665e54;--acc:#a8381f;--acc2:#1f4d5c;--line:#e4ddd1;--soft:#f1ece3;--sh:0 1px 2px rgba(0,0,0,.05),0 10px 30px rgba(40,30,15,.08);--on:#fff}
-@media (prefers-color-scheme:dark){:root{--okc:#86c98a;--bg:#141311;--card:#1d1b18;--ink:#f3eee6;--mut:#a9a194;--acc:#ef8f6c;--acc2:#7cc3c9;--line:#2f2c28;--soft:#24211d;--sh:none;--on:#1a1206}}
+:root{--okc:#2f6b2f;--bg:#f8f5ee;--card:#fffdf8;--ink:#1d1f1b;--mut:#5f5a50;--acc:#b5502c;--acch:#9c4324;--acc2:#1e463a;--line:#e5ddcd;--soft:#efe9dc;--sh:0 1px 2px rgba(30,40,30,.05),0 10px 30px rgba(40,35,20,.07);--on:#fff}
+@media (prefers-color-scheme:dark){:root{--okc:#86c98a;--bg:#181a18;--card:#212421;--ink:#f1ede4;--mut:#a8a296;--acc:#e08a63;--acch:#ea9c78;--acc2:#8cc5ae;--line:#323631;--soft:#272b27;--sh:none;--on:#1a1206}}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-underline-offset:2px}
