@@ -685,7 +685,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="entrada-dados.js?v=1"></script>
 <script src="entrada.js?v=9"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
-(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
+(()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto|q)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
 <header>
   <a class="brand" href="#inicio" title="Voltar à entrada" style="text-decoration:none">
@@ -3004,6 +3004,7 @@ function idaDoEndereco(){
   function rota(){ const h=location.hash; let r;
     if(h==='#mapa'){ fechar(); limpa(); return; }
     if(h==='#inicio'){ limpa(); mostrar(); return; }
+    if((r=h.match(/^#q=(.+)$/))){ let t=''; try{ t=decodeURIComponent(r[1]); }catch(e){} limpa(); fechar(); $('q').value=t; setTimeout(()=>$('sf').requestSubmit(),50); return; } // 25 nov 2026: procura vinda de outras páginas
     if(h==='#agora'){ limpa(); mostrar(); setTimeout(()=>{ const a=$('eagora'); if(a&&!a.hidden) a.scrollIntoView({block:'start'}); },400); return; }
     if((r=h.match(/^#ir=(ab|gps|pe|surp)$/))){ limpa(); modo(r[1]); return; }
     if((r=h.match(/^#ponto=(-?[\d.]+),(-?[\d.]+)(?:,(.*))?$/))){ fechar(); let n=''; try{ n=decodeURIComponent(r[3]||''); }catch(e){} goTo({lat:+r[1],lon:+r[2],focus:true},n||'Aqui'); return; }

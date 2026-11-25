@@ -18,6 +18,8 @@ ESTANTES = [
         ('Companhia de viagem', '#ir=gps', 'Uma coisa de cada vez pelo caminho, com silêncios pelo meio.'),
         ('Rádio do caminho', '#radio', 'As histórias gravadas, umas atrás das outras.'),
         ('O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'),
+        ('De comboio', 'estacoes/', 'O que ver a pé desde cada estação de comboio.'),
+        ('Saída a saída', 'estradas/', 'A1, A2, A25 e as outras: o que há perto de cada saída.'),
         ('Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída das autoestradas.'),
         ('Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos com passaporte, carimbos e certificado.'),
         ('Passeios a pé na cidade', 'percurso/#cidade', 'De 1 a 3 horas pelos centros históricos, com GPS e voz.'),
@@ -66,6 +68,7 @@ ESTANTES = [
         ('O mapa todo, livre', '#mapa', 'Para explorar à vontade.'),
     ]),
     ('outros', 'Preparar para outros', 'Vou levar alguém.', [
+        ('Visita de estudo, hora a hora', 'escolas/', 'Para professores: a visita montada, as folhas para imprimir e o QR para os alunos.'),
         ('Prepara a minha visita', '#jogar=professor', 'Para professores: jogo pronto, QR e ficha para imprimir.'),
         ('Sou aluno', '#jogar=aluno', 'O jogo de um monumento antes de lá ir.'),
         ('Guia em papel', 'guia/', 'As paragens de uma vila ou concelho, para imprimir.'),
@@ -121,12 +124,16 @@ def main():
     for i, t, d, itens in ESTANTES:
         o.append(f'<section class="bib-est" id="{i}"><h3>{e(t)}</h3><p>{e(d)}</p><ul>' +
                  ''.join(f'<li><a href="../{h}"><b>{e(n)}</b><small>{e(x)}</small></a></li>' for n, h, x in itens) + '</ul></section>')
-    o.append('<p class="bib-nada" id="bibnada" hidden>Não encontrámos nada com essa palavra. Experimenta outra, ou <a href="../#mapa">procura no mapa</a>.</p>')
-    o.append('<script>(function(){var q=document.getElementById("bibq"),n=document.getElementById("bibnada");'
+    # 25 nov 2026 (teste com personas): sinónimos («escola» → visita de estudo), todas as palavras em qualquer ordem
+    # e, sem resultados, procura a palavra nos sítios e terras (../#q=)
+    o.append('<p class="bib-nada" id="bibnada" hidden>Não há nenhuma página com essa palavra. <a id="bibmapa" href="../#mapa">Procurar nos sítios e nas terras</a>.</p>')
+    o.append('<script>(function(){var q=document.getElementById("bibq"),n=document.getElementById("bibnada"),am=document.getElementById("bibmapa");'
              'function s(t){return (t||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();}'
-             'q.addEventListener("input",function(){var v=s(q.value.trim()),tot=0;document.querySelectorAll(".bib-est").forEach(function(sec){var k=0;'
-             'sec.querySelectorAll("li").forEach(function(li){var ok=!v||s(li.textContent+" "+sec.querySelector("h3").textContent).indexOf(v)>=0;li.hidden=!ok;if(ok)k++;});'
-             'sec.hidden=!k;tot+=k;});n.hidden=tot>0;});})();</script>')
+             'var SIN={escola:"estudo",escolas:"estudo",professor:"estudo",professores:"estudo",alunos:"estudo",turma:"estudo",comboio:"a pe desde cada estacao",estacao:"estacao",criancas:"jogar",crianca:"jogar",miudos:"jogar",familia:"jogar",filhos:"jogar",doces:"doces",comer:"mesa e terra",comida:"mesa e terra",gastronomia:"mesa e terra",trilhos:"percursos",caminhadas:"percursos",caminhar:"percursos",ouvir:"voz",audio:"voz",imprimir:"papel",carro:"estrada",conduzir:"estrada",feiras:"feiras",festas:"feiras"};'
+             'q.addEventListener("input",function(){var v=s(q.value.trim()),tot=0;var w=v.split(/\\s+/).filter(function(x){return x&&!/^(de|da|do|das|dos|e|o|a|em|para)$/.test(x);}).map(function(x){return SIN[x]||x;});'
+             'document.querySelectorAll(".bib-est").forEach(function(sec){var k=0;'
+             'sec.querySelectorAll("li").forEach(function(li){var t=s(li.textContent+" "+sec.querySelector("h3").textContent);var ok=!w.length||w.every(function(x){return t.indexOf(x)>=0;});li.hidden=!ok;if(ok)k++;});'
+             'sec.hidden=!k;tot+=k;});n.hidden=tot>0;am.href="../#q="+encodeURIComponent(q.value.trim());});})();</script>')
     o.append(pe)
     (raiz / 'biblioteca').mkdir(exist_ok=True)
     (raiz / 'biblioteca' / 'index.html').write_text('\n'.join(o), encoding='utf-8')
