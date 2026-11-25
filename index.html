@@ -2323,6 +2323,9 @@ function makePlan(){
   if(plan.stops.length<2 && $('ptema').value){ const t=$('ptema').selectedOptions[0].textContent.toLowerCase(); $('ptema').value=''; plan.stops=buildRoute(plan.start,budget,planEnd(),$('pfoc').value==='top',new Set()); toast('Há pouco de «'+t+'» por perto, por isso juntámos tudo.'); }
   plan.real=null; schedule(); renderPlan(); drawPlan(true); refineWalk(budget,planEnd()); sugPasseios();
   // 25 nov 2026: as histórias (contos.js) chegam depois; quando chegarem, refaz o passeio (se ainda não começou) para as «âncoras» saberem o que é famoso
+  // 25 nov 2026: no telemóvel, o resultado vem para o ecrã (antes ficava 1 100 px abaixo e parecia que nada acontecera); avisa se acaba de noite
+  if(!makePlan.refaz){ if(matchMedia('(max-width:760px)').matches) setTimeout(()=>{ const o=$('pout'); if(o) o.scrollIntoView({block:'start',behavior:'smooth'}); },120);
+    try{ if(typeof HORA!=='undefined'&&plan.stops.length){ const d=new Date(), so=HORA.sol(d,plan.start.lat,plan.start.lon); if(so.poe){ const pm=so.poe.getHours()*60+so.poe.getMinutes(); if(plan.finish>pm+10) toast(plan.startMin>=pm?'Já é de noite: muitos monumentos ficam iluminados, mas os interiores estão fechados.':'O sol põe-se às '+HORA.h(so.poe,plan.start.lon)+': a última parte do passeio é já de noite.'); } } }catch(e){} }
   if(typeof CONTOS_MAIS==='undefined'&&!plan.espera){ plan.espera=true; let n=0; const t=setInterval(()=>{ if(typeof CONTOS_MAIS!=='undefined'||++n>40){ clearInterval(t); plan.espera=false; if(typeof CONTOS_MAIS!=='undefined'&&!plan.run&&plan.stops&&plan.stops.length){ M.forEach(m=>{m._fa=null;}); makePlan.refaz=true; try{ makePlan(); }finally{ makePlan.refaz=false; } } } },500); }
   try{ const t=peLabel(); history.replaceState(null,'',t?location.pathname+peHash(t):location.pathname); }catch(e){}
 }
@@ -2992,6 +2995,7 @@ function idaDoEndereco(){
     fechar();
     if(m==='gps'){ if(watch==null) $('go').click(); return; }
     document.querySelector('.tabs [data-tab=plan]').click();
+    if(m==='plan'&&navigator.permissions&&$('pme')){ navigator.permissions.query({name:'geolocation'}).then(r=>{ if(r.state==='granted') $('pme').click(); }).catch(()=>{}); } // 25 nov 2026
     if(m==='surp') toast('Escolhe onde começas (escreve uma localidade, usa o GPS ou toca no mapa) e carrega em «Surpreende-me».');
     else setTimeout(()=>$('q').focus({preventScroll:true}),50);
   }
