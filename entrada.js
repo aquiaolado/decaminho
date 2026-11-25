@@ -47,7 +47,8 @@
     });
     // o resto da página muda com a porta; a paragem de hoje e «Continuar» ficam sempre
     secs.forEach(function (x) { x.classList.toggle('fora', x.dataset.portas.split(' ').indexOf(id) < 0); });
-    if (guardar) try { localStorage.setItem('dc_porta', id); } catch (e) {}
+    if (guardar) try { localStorage.setItem('dc_porta', id); localStorage.setItem('dc_porta_t', Date.now()); } catch (e) {}
+    var nm = $('emom'); if (nm && guardar) nm.hidden = true;
   }
   if (portas.length) {
     var ini = null; try { ini = localStorage.getItem('dc_porta'); } catch (e) {}
@@ -65,21 +66,22 @@
         var nb = tabs[(i + k + tabs.length) % tabs.length]; porta(nb.dataset.porta, true); nb.focus(); e.preventDefault();
       });
     });
-    window.dcPorta = function (id) { porta(id, true); };
+    window.dcPorta = function (id, guardar) { porta(id, guardar !== false); };
   }
 
-  // «Continuar»: só para quem já tem coisas neste aparelho
+  // Quem volta vê o que é seu, no topo (25 nov 2026): continuar a última ida, os sítios que quer ver e o passaporte. Só com o que está neste aparelho.
   (function () {
-    var el = $('econt'); if (!el) return;
-    var ler = function (k, v) { try { return JSON.parse(localStorage.getItem(k)) || v; } catch (e) { return v; } };
-    var vis = ler('dc_known', []).length, sel = Object.keys(ler('dc_selos', {})).length, fav = Object.keys(ler('dc_favoritos', {}) || {}).length;
-    if (!vis && !sel && !fav) return;
-    var bits = [];
-    if (vis) bits.push(n(vis) + (vis === 1 ? ' sítio visto' : ' sítios vistos'));
-    if (sel) bits.push(n(sel) + (sel === 1 ? ' selo' : ' selos'));
-    if (fav) bits.push(n(fav) + (fav === 1 ? ' favorito' : ' favoritos'));
-    el.innerHTML = '<span class="k">Continuar</span><b>O teu caminho: ' + esc(bits.join(' · ')) + '</b><em>Abrir →</em>';
-    el.hidden = false;
+    var el = $('evolta'); if (!el) return;
+    var ler = function (k, v) { try { var x = JSON.parse(localStorage.getItem(k)); return x == null ? v : x; } catch (e) { return v; } };
+    var h = '', ci = ler('dc_continuar', null), qv = (ler('dc_querover', []) || []).length, vis = ler('dc_known', []).length, sel = Object.keys(ler('dc_selos', {}) || {}).length;
+    if (ci && ci.la && ci.lb && Date.now() - ci.t < 60 * 864e5)
+      h += '<a href="#ida=' + encodeURIComponent(ci.la) + ';' + encodeURIComponent(ci.lb) + ';' + (ci.f || 2) + '" data-ida><small>Continuar onde ficaste</small><b>' + esc(ci.la) + ' → ' + esc(ci.lb) + '</b></a>';
+    if (qv) h += '<a href="caderno/#querover"><small>Quero ver</small><b>' + n(qv) + (qv === 1 ? ' sítio guardado' : ' sítios guardados') + '</b></a>';
+    if (vis || sel) h += '<a href="passaporte/"><small>O teu passaporte</small><b>' + n(vis) + (vis === 1 ? ' sítio' : ' sítios') + (sel ? ' · ' + n(sel) + (sel === 1 ? ' selo' : ' selos') : '') + '</b></a>';
+    if (!h) return;
+    el.innerHTML = h; el.hidden = false;
+    // #ida= abre a ida no mapa: o index.html lê o endereço ao carregar; aqui basta recarregar com ele
+    var li = el.querySelector('[data-ida]'); if (li) li.addEventListener('click', function (e) { e.preventDefault(); location.hash = li.getAttribute('href'); location.reload(); });
   })();
 
   // «Desde a tua última visita» e «Este fim de semana» (24 nov 2026): compara os números do site com os da última visita, guardados só neste aparelho

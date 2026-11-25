@@ -432,9 +432,23 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
 #entrada .eaudio.pausa .eauo i{animation-play-state:paused}
 @keyframes eon{0%,100%{height:25%}50%{height:100%}}
 @media (prefers-reduced-motion:reduce){#entrada .eauo i{animation:none;height:60%}}
+/* 25 nov 2026, 2.ª volta: ouvir já, «continuar» no topo, o momento adivinhado, paragem de hoje maior */
+#entrada .eouvir{display:flex;align-items:center;gap:14px;width:100%;margin:0 0 16px;padding:12px 16px 12px 12px;border:0;border-radius:16px;background:var(--acc2);color:#fff;font:inherit;text-align:left;cursor:pointer}
+#entrada .eouvir:hover{filter:brightness(1.08)}#entrada .eouvir:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#entrada .eouvir .eoi{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--acc)}
+#entrada .eouvir .ic{width:26px;height:26px;color:#fff}
+#entrada .eouvir b{display:block;font:600 19px/1.2 Fraunces,serif}#entrada .eouvir small{display:block;font-size:13.5px;color:#cfe2d8}
+#entrada .evolta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+#entrada .evolta a{display:flex;flex-direction:column;flex:1 1 140px;min-width:0;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
+#entrada .evolta a:hover{border-color:var(--acc2)}#entrada .evolta small{font:600 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}
+#entrada .evolta b{font:600 15.5px/1.25 Fraunces,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#entrada .emom{margin:-8px 0 4px;font-size:13.5px;color:var(--mut)}
+@media (max-width:760px){html:has(#entrada:not([hidden])) .radio{bottom:calc(74px + env(safe-area-inset-bottom))}#entrada .evolta a{flex-basis:120px;padding:8px 12px}#entrada .evolta b{font-size:14.5px}#entrada .evolta small{font-size:10px}}
+#entrada .ehoje{height:520px}
+@media (max-width:980px){#entrada .ehoje{height:min(62vh,480px)}}
+@media (max-width:560px){#entrada .ehoje{height:min(60vh,440px)}#entrada .eouvir b{font-size:17px}}
 @media (max-width:980px){
   #entrada .ehero{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:22px}
-  #entrada .ehoje{height:340px}
   #entrada .eidas{grid-template-columns:repeat(2,minmax(0,1fr))}
   #entrada .egrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -455,7 +469,7 @@ footer .fl a{color:var(--acc);font-weight:500;text-decoration:none}
   #entrada .eportas button{min-height:104px;padding:12px 10px 10px}
   #entrada .eportas button b{font-size:16.5px}
   #entrada .eportas button small{font-size:12px}
-  #entrada .ehoje{height:300px}#entrada .ehoje .t{padding:18px}
+  #entrada .ehoje .t{padding:18px}
   #entrada .ehoje p{-webkit-line-clamp:2;font-size:14.5px}
   #entrada .ehoje .ebtn{min-height:40px;padding:0 14px;font-size:14px}
   #entrada .egrid{grid-template-columns:minmax(0,1fr)}
@@ -570,11 +584,14 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <div class="etxt">
         <div class="k">Património de Portugal, em voz alta</div>
         <h1 class="eperg">Onde estás agora?</h1>
+        <div class="evolta" id="evolta" hidden></div>
+        <button type="button" class="eouvir" id="eouvir"><span class="eoi"><svg class="ic"><use href="#i-ouvir"/></svg></span><span><b>Ouve uma história daqui perto</b><small>Começa já, em voz alta</small></span></button>
         <div class="eportas" role="tablist" aria-label="Onde estás agora">
           <button type="button" role="tab" id="ep-ir" data-porta="ir" aria-controls="epn-ir" aria-selected="false"><svg class="ic"><use href="#i-estrada"/></svg><b>A caminho</b><small>De A a B, ou já na estrada</small></button>
           <button type="button" role="tab" id="ep-aqui" data-porta="aqui" aria-controls="epn-aqui" aria-selected="false"><svg class="ic"><use href="#i-pin"/></svg><b>Estou aqui</b><small>O que há perto, a pé</small></button>
           <button type="button" role="tab" id="ep-casa" data-porta="casa" aria-controls="epn-casa" aria-selected="false"><svg class="ic"><use href="#i-casa"/></svg><b>Em casa</b><small>Explorar, ouvir, jogar</small></button>
         </div>
+        <p class="emom" id="emom" hidden></p>
         <div class="eporta" id="epn-ir" role="tabpanel" aria-labelledby="ep-ir">
           <form id="eab" class="eab" autocomplete="off">
             <label class="eabl"><span>De</span><input id="ea" placeholder="Ex.: Lisboa" aria-label="De onde partes"></label>
@@ -652,7 +669,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=8"></script>
+<script src="entrada.js?v=9"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)&&(matchMedia('(min-width:761px)').matches||Date.now()-v>7*864e5)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
@@ -2708,6 +2725,7 @@ const idaHash=(la,lb,f)=>'#ida='+encodeURIComponent(la)+';'+encodeURIComponent(l
 const idaUrl=()=>location.origin+location.pathname+idaHash(ida.la,ida.lb,ida.f);
 const hmin=v=>{v=Math.round(v);return v<60?v+' min':Math.floor(v/60)+' h'+(v%60?' '+String(v%60).padStart(2,'0'):'');};
 async function abrirIda(A,B,la,lb,f,ens){
+  try{ localStorage.setItem('dc_continuar',JSON.stringify({la,lb,f:f||2,t:Date.now()})); }catch(e){} // «Continuar onde ficaste» na entrada (25 nov 2026)
   if(plan.on) document.querySelector('.tabs [data-tab=road]').click();
   conta('ida');
   const me={A,B,la,lb,f,ens}; if(ida) limparIda(); ida=me;
@@ -2869,6 +2887,38 @@ function idaDoEndereco(){
   addEventListener('hashchange',rota);
   // o Jogar avisa quando passa para o mapa (viagem de ensaio, «ver no mapa»)
   addEventListener('dc-mapa',fechar);
+  // «Ouve uma história daqui perto» (25 nov 2026): um toque e a rádio do caminho começa logo à volta de onde estás
+  // (ou da terra que escolheste, ou da paragem de hoje). A posição fica no aparelho, como sempre.
+  const ouvirJa=p=>{ if(typeof RADIO==='undefined'){ toast('Um momento, as histórias estão a carregar.'); setTimeout(()=>ouvirJa(p),1500); return; } RADIO.tocar({p}); };
+  const bo=$('eouvir'); if(bo) bo.onclick=()=>{
+    let p=null; try{ p=JSON.parse(localStorage.getItem('dc_agora_p')); }catch(e){}
+    const resto=()=>{ if(!p&&typeof ENTRADA!=='undefined'&&ENTRADA.hoje){ const H=ENTRADA.hoje, d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5), h=H[d%H.length]; p={lat:h.lat,lon:h.lon}; } ouvirJa(p||{lat:39.6,lon:-8.4}); };
+    if(!navigator.geolocation) return resto();
+    bo.disabled=true;
+    navigator.geolocation.getCurrentPosition(g=>{ bo.disabled=false; p={lat:g.coords.latitude,lon:g.coords.longitude}; ouvirJa(p); },()=>{ bo.disabled=false; resto(); },{maximumAge:3e5,timeout:8000,enableHighAccuracy:false});
+  };
+  // A entrada adivinha o momento (25 nov 2026), só se o aparelho já deu licença de localização (nunca pede ao abrir)
+  // e só se não escolheste uma porta na última meia hora. Em andamento: «A caminho»; perto de um monumento: «Estou aqui»;
+  // à noite e parado: «Em casa». Nada sai do aparelho.
+  (async()=>{
+    try{
+      if(!navigator.geolocation||!navigator.permissions||E.hidden) return;
+      const st=await navigator.permissions.query({name:'geolocation'}); if(st.state!=='granted') return;
+      if(Date.now()-(+localStorage.getItem('dc_porta_t')||0)<18e5) return;
+      const ler1=()=>new Promise((ok,ko)=>navigator.geolocation.getCurrentPosition(ok,ko,{maximumAge:0,timeout:10000,enableHighAccuracy:true}));
+      const a=await ler1(); let v=a.coords.speed;
+      if(v==null){ await new Promise(r=>setTimeout(r,6000)); const b=await ler1(); const s=(b.timestamp-a.timestamp)/1000; v=s>0?dist(a.coords.latitude,a.coords.longitude,b.coords.latitude,b.coords.longitude)*1000/s:0; }
+      if(Date.now()-(+localStorage.getItem('dc_porta_t')||0)<18e5||!window.dcPorta) return;
+      const la=a.coords.latitude, lo=a.coords.longitude, hr=new Date().getHours();
+      let id=null, txt='';
+      if(v>6){ id='ir'; txt='Parece que vais em andamento, por isso abrimos «A caminho».'; }
+      else{ let perto=null; for(const m of M){ if(Math.abs(m.lat-la)>.005||Math.abs(m.lon-lo)>.007) continue; const d=dist(la,lo,m.lat,m.lon); if(d<.35&&(!perto||d<perto.d)) perto={m,d}; }
+        if(perto){ id='aqui'; txt='Estás perto de '+nomeVis(perto.m)+', por isso abrimos «Estou aqui».'; }
+        else if(hr>=20||hr<7){ id='casa'; txt='Já é noite: abrimos «Em casa». A paragem de hoje está aqui ao lado.'; } }
+      if(!id) return;
+      dcPorta(id,false); const n=$('emom'); if(n){ n.textContent=txt+' Muda à vontade.'; n.hidden=false; }
+    }catch(e){}
+  })();
   // passeios a pé prontos: abre logo o passeio dessa terra
   E.addEventListener('click',e=>{ const b=e.target.closest('[data-epe]'); if(!b) return; fechar(); document.querySelector('.tabs [data-tab=plan]').click(); $('q').value=b.dataset.epe; const P=findPlace(norm(b.dataset.epe)); if(P) goTo(P,b.dataset.epe); });
   // PC: De / Para
