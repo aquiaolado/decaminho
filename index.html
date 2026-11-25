@@ -44,6 +44,7 @@ header{padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;alig
 .acoes .acq .q1,.acoes .acq[aria-pressed=true] .q0{display:none}.acoes .acq[aria-pressed=true] .q1{display:inline}.acoes .acq[aria-pressed=true]{background:var(--soft,#f1e7d6)}
 /* 25 nov 2026 (teste com personas): no mapa, a mesma barra de baixo da entrada; o logótipo leva à entrada */
 .mbarra{display:none}
+body:has(#entrada:not([hidden])) .mbarra{display:none!important}
 @media (max-width:760px){
   .mbarra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1400;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
   .mbarra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--mut);font:600 11.5px Inter,sans-serif;text-decoration:none;padding:4px 2px}
