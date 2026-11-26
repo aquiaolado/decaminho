@@ -391,9 +391,11 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 4.39	4	1889	1889	D. Carlos	Começa o reinado de D. Carlos, o último rei que morre no trono.	crown	0	D	230	M5 660; M6 180, 140; OM2 41, ~420; RR 775; DE 321; FA6 ~414, 328	
 4.40	4	1890	1890	O Ultimato	A Inglaterra obriga Portugal a abandonar o Mapa Cor-de-Rosa. O país sente-se humilhado.	scroll	1	D	234	M5 310, 238; M6 360, 302; OM2 ~108, 111; RR 764, 765; HG 1884; DE 14, 81	
 5.35	5	1890	1890	A Portuguesa	Na onda de indignação contra o Ultimato, Alfredo Keil e Henrique Lopes de Mendonça compõem «A Portuguesa». Em 1910 a República faz dela o hino nacional.	flag	0	D	234	RR 765, 1186; OM2 ~244, ~265	
+5.42	5	1890	1890	O tratado de agosto	Depois do Ultimato, um tratado com a Inglaterra fixa as fronteiras em África. A oposição é tanta que o governo cai e o tratado não é aprovado.	scroll	0	D	235	OM2 ~172; TG 16; CH11 585	
 5.01	5	1891	1891	O 31 de Janeiro	No Porto, a primeira revolta republicana é derrotada.	flag	1	D	236	M6 364, 262; OM2 ~108; RR 761, 766; HG 1910; DE 22; TG 276, 288	
 5.02	5	1892	1892	A bancarrota	O Estado declara que não consegue pagar toda a dívida externa.	coin	1	D	239	RR 1186	Só confirmado na cronologia de Rui Ramos (bancarrota parcial, 13 de junho de 1892).
 5.03	5	1895	1895	Gungunhana	Mouzinho de Albuquerque captura o imperador de Gaza, em Moçambique.	swords	1	D	243	OM2 180; RR 780, 1186; DE 62	
+5.43	5	1895	1895	Os painéis de S. Vicente	Joaquim de Vasconcelos identifica em S. Vicente de Fora os painéis do século XV atribuídos a Nuno Gonçalves.	church	0	D	244	M3 127; M6 233; OM2 33; FA6 433	
 5.04	5	1898	1898	O centenário da Índia	O país celebra os 400 anos da viagem de Vasco da Gama.	ship	0	D	245	M6 305, 104	Só confirmado no vol. VI do Mattoso.
 5.05	5	1899	1899	A aliança renovada	Uma declaração secreta em Windsor confirma a aliança inglesa e as fronteiras das colónias.	scroll	0	W,D	246	OM2 111, 177; RR 778, 1186; DE 154, 386	
 5.06	5	1906	1906	João Franco	João Franco chega ao governo com a promessa de «engrandecer» a monarquia.	scroll	0	D	254	M6 284, 281; RR 799, 1186; DE 62, 228; TG 278, 279; FA6 510	
@@ -410,6 +412,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 5.16	5	1912	1912	Manufahi	Uma grande revolta em Timor contra o domínio português é esmagada.	helmet	0	W,D	272	OM2 ~372; DE ~285	Confirmado em Oliveira Marques e no Dicionário Enciclopédico.
 5.17	5	1913	1913	Afonso Costa	O líder do Partido Democrático chega ao governo e equilibra as contas do Estado.	coin	0	W,D	273	M6 397, 656; OM2 ~189, ~201; RR 816, 828; DE 230	
 5.37	5	1914	1914	Naulila	Ainda antes de Portugal entrar na guerra, tropas alemãs vindas do Sudoeste Africano atacam o Sul de Angola.	swords	0	D	277	OM2 ~372; RR 843; DE 1	
+5.44	5	1914	1914	Ao lado da Inglaterra	Em agosto, o Congresso declara que Portugal cumprirá a aliança inglesa, embora sem entrar logo na guerra.	flag	0	D	277	M6 498; M7 304; RR 925; TG 238	
 5.18	5	1915	1915	Orpheu	Fernando Pessoa, Mário de Sá-Carneiro e Almada lançam a revista «Orpheu».	book	0	D	279	M6 649, ~642; OM2 ~236; RR 834, 1187; DE 107, 126	
 5.19	5	1915	1915	O 14 de Maio	Uma revolta sangrenta derruba a ditadura de Pimenta de Castro.	flame	0	D	278	M6 77, 624; M7 206; OM2 270, ~271; RR 824, 1187; DE 180, 192	
 5.38	5	1915	1915	Arriaga resigna	Depois do 14 de Maio, o primeiro Presidente da República, Manuel de Arriaga, é forçado a deixar o cargo.	ballot	0	D	278	M6 ~510; OM2 270, ~271; RR 1187	
@@ -422,6 +425,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 5.25	5	1919	1919	A Monarquia do Norte	Durante um mês, monárquicos restauram a monarquia no Porto.	crown	1	D	290	OM2 ~422; RR 1187; DE 74	
 5.26	5	1919	1919	Monsanto	Monárquicos revoltam-se em Lisboa, na serra de Monsanto, e rendem-se em poucos dias.	crown	0	W,D	290	M7 206; DE 62, 99; TG 308	
 5.40	5	1919	1919	A Conferência de Paz	Em Versalhes, Afonso Costa representa Portugal entre os vencedores. O tratado confirma Quionga como território de Moçambique.	scroll	0	D	289	OM2 248; RR 855; DE 136	
+5.45	5	1919	1919	A CGT	O congresso operário funda a Confederação Geral do Trabalho, de orientação sindicalista revolucionária.	factory	0	D	291	M6 674; M8 54; OM2 ~216; RR 829; TG 296; DE 82	
 5.41	5	1920	1920	Norton de Matos em Angola	O general Norton de Matos parte para Angola como alto-comissário, com amplos poderes para desenvolver a colónia.	map	0	D	294	OM2 395, ~398; RR 854, 1187	O Em Datas dá a chegada de Norton de Matos a Luanda em abril de 1921.
 5.27	5	1921	1921	A Noite Sangrenta	O chefe do governo, António Granjo, e outros políticos são assassinados em Lisboa.	flame	1	D	294	M6 624, 620; M7 154; RR 856, 1187; DE 42, 43; TG 308	
 5.28	5	1921	1921	O Partido Comunista	É fundado o Partido Comunista Português.	flag	0	W,D	294	M7 566; OM2 250; TG 296	
