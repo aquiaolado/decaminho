@@ -134,113 +134,654 @@ hd126	0	1092	1092	A liturgia romana	Com o novo bispo de Coimbra, Crescónio, a l
 0.58	0	1093	1093	Santarém e Lisboa	O rei de Badajoz entrega Santarém e Lisboa a Afonso VI.	castle	0	D	16	M1 ~562; M2 30, 34; OM1 61; RR 38, 45; FA1 121, 127; CH1 4		
 0.59	0	1094	1094	Os almorávidas em Lisboa	Depois de vencerem a taifa de Badajoz, os almorávidas tiram Lisboa ao conde Raimundo, que a recebera pouco antes.	arch	0	D	16	RR 45; OM1 55; DE 138; FA1 128; CH1 4	Data revista (antes 1095): Rui Ramos, Oliveira Marques e o Dicionário Enciclopédico dão 1094; Fortunato de Almeida e Pinheiro Chagas dão 1095. O Em Datas também dá 1095.	
 1.01	1	1096	1096	O Condado Portucalense	D. Henrique de Borgonha casa com D. Teresa e recebe o governo do condado.	shield	1	D	16	M2 35, 38; RR 45, 1167		
+hd130	1	1096	1096	Geraldo, arcebispo de Braga	Em Santarém, o primaz de Toledo sagra Geraldo de Moissac arcebispo de Braga.	church	0	D	16	M2 ~40; RR 42; HG 1089		auto
+hd131	1	1099	1099	Maurício Burdino	Maurício Burdino é escolhido bispo de Coimbra, depois de Crescónio.	church	0	D	17	M2 ~40; M8 296; RR 42		auto
+hd177	1	1100	1100	Braga metropolitana	O arcebispo D. Geraldo vai a Roma pedir ao papa que Braga seja de vez sede metropolitana.	church	0	D	22	M2 34; OM1 68; RR 47		auto
+hd178	1	1101	1101	As fronteiras da diocese	O papa fixa os limites da diocese de Coimbra.	church	0	D	22			a confirmar
+hd179	1	1102	1102	Gelmírez em Compostela	Diego Gelmírez, antigo escrivão do conde Raimundo, é eleito arcebispo de Santiago de Compostela.	church	0	D	22	M2 38; OM1 61; RR 49		auto
+hd180	1	1102	1102	O roubo das relíquias	Gelmírez manda levar de Braga as relíquias mais veneradas, para tirar peregrinos à rival.	church	0	D	22	M2 38; RR 49		auto
+hd181	1	1103	1103	Braga e a Galiza	D. Geraldo obtém em Roma autoridade sobre as dioceses da Galiza.	church	0	D	22			a confirmar
+hd182	1	1103	1103	Vatalandi	Perto de Santarém, cristãos e muçulmanos combatem em Vatalandi. Morre Soeiro Fromarigues, senhor de Grijó.	swords	0	D	22	M2 35		auto
+hd183	1	1105	1105	O pacto dos primos	Henrique e Raimundo combinam a sucessão de Afonso VI: Henrique apoiará Raimundo em troca de terras.	scroll	0	D	22			a confirmar
+hd184	1	1105	1105	Nasce Afonso Raimundes	Nasce o filho de Raimundo e Urraca, futuro Afonso VII, rei e imperador.	crown	0	D	22	DE 138		auto
+hd185	1	1107	1107	Morre Raimundo	Morre o conde Raimundo de Borgonha.	crown	0	D	22	HG 1128; DE 138		auto
+hd186	1	1108	1108	Morre Soeiro Mendes	Morre Soeiro Mendes da Maia, o mais importante colaborador do conde D. Henrique.	crown	0	D	22	M2 35; M8 296; HG 1128		auto
+hd187	1	1108	1108	Morre D. Geraldo	Morre o arcebispo D. Geraldo, que reorganizou a escola e o cabido da Sé de Braga.	church	0	D	22	M2 42; M8 296; RR 42		auto
+hd188	1	1109	1109	Morre Afonso VI	Morre Afonso VI, rei de Leão, Castela e Galiza, que se intitulava imperador da Hispânia.	crown	0	D	22	M1 ~547; RR 38		auto
+hd189	1	1109	1109	D. Henrique em Cluny	O conde D. Henrique vai a França aconselhar-se com o abade de Cluny sobre a sucessão de Afonso VI.	church	0	D	23	M2 44; RR 48; HG 1128		auto
+hd190	1	1110	1110	Gelmírez contra Braga	O arcebispo de Compostela continua a intrigar para tirar importância a Braga.	church	0	D	23			a confirmar
+hd191	1	1111	1111	A revolta de Coimbra	Os moçárabes de Coimbra, com Martim Moniz à frente, revoltam-se contra o conde D. Henrique, que cede.	flame	0	D	23	M1 533; M2 42		auto
+hd192	1	1111	1111	Santarém perdida	Uma ofensiva almorávida retoma Santarém e ameaça Coimbra.	swords	0	D	23	M2 ~45		auto
 1.02	1	1112	1112	D. Teresa	Morre o conde D. Henrique e D. Teresa governa o condado.	crown	0	D	23	M2 ~45, 308; OM1 64; RR 48, 1167; HG 1128; DE 179, 283; TG 10		
+hd194	1	1113	1113	A diocese do Porto	É restaurada a diocese do Porto, com Hugo, clérigo de confiança de Gelmírez, como bispo.	church	0	D	23	M2 47		auto
+hd195	1	1115	1115	D. Teresa na corte de Leão	A viúva do conde D. Henrique participa na cúria régia de Leão.	crown	0	D	24			a confirmar
+hd196	1	1116	1116	Lamego e o Porto	O bispo do Porto consegue do papa a administração da diocese de Lamego.	church	0	D	24	M1 ~547; M2 ~48		auto
+hd197	1	1117	1117	Soure cai	Os almorávidas ameaçam Coimbra e obrigam os defensores de Soure a abandonar o castelo.	castle	0	D	24	DE 283; CH1 13		auto
+hd198	1	1117	1117	D. Teresa, rainha	D. Teresa começa a usar o título de rainha nos documentos.	crown	0	D	24			a confirmar
+hd199	1	1118	1118	Paio Mendes, arcebispo	Um nobre portucalense, Paio Mendes, é eleito arcebispo de Braga.	church	0	D	24	HG 1128		auto
+hd200	1	1120	1120	Compostela contra Braga	O papa dá ao arcebispo de Compostela direitos sobre dioceses da antiga Lusitânia, o que vai gerar longas disputas.	church	0	D	24	M2 38		auto
 1.101	1	1121	1121	Fernão Peres de Trava	O fidalgo galego Fernão Peres de Trava passa a governar o condado ao lado de D. Teresa, o que afasta os barões portucalenses.	crown	0	D	24	RR 50; HG 1128; DE 104		
+hd203	1	1121	1121	A invasão de Urraca	Tropas da rainha D. Urraca e de Gelmírez invadem e saqueiam o condado.	flame	0	D	24	M2 ~50; FA1 135; CH1 14		auto
+hd204	1	1121	1121	Paio Mendes em Roma	O arcebispo de Braga vai a Roma defender os seus direitos contra Compostela.	church	0	D	24	M2 ~52; HG 1128		auto
+hd205	1	1121	1121	Os barões afastados	D. Teresa afasta da corte as grandes famílias portucalenses, que se vão juntar ao filho.	crown	0	D	24	M2 ~6; RR 51; HG 1128; DE 209		auto
+hd207	1	1125	1125	Afonso Henriques armado cavaleiro	Por esta altura, o jovem Afonso Henriques arma-se cavaleiro em Zamora.	helmet	0	D	24	M2 54; RR 1167; HG 1128		auto
+hd208	1	1126	1126	Afonso VII rei	Morre D. Urraca e o filho é coroado rei de Leão e Castela.	crown	0	D	24	OM1 64		auto
 1.91	1	1127	1127	Guimarães cercada	Afonso VII de Leão cerca Guimarães para obrigar o jovem Afonso Henriques a reconhecê-lo. Segundo a tradição, Egas Moniz garante a promessa.	castle	0	D	24	M2 ~56; RR 51, 1167; FA1 136		
+hd209	1	1127	1127	Trégua de Zamora	D. Teresa, Fernão Peres de Trava e Afonso VII fazem uma trégua em Zamora.	scroll	0	D	24	M2 54; M8 299; RR 1167; HG 1128		auto
+hd210	1	1127	1127	Afonso VII na Galiza	Afonso VII submete as forças de D. Teresa, que se recusava a reconhecê-lo como senhor.	swords	0	D	24			a confirmar
+hd212	1	1127	1127	Neiva e Feira	Afonso Henriques tira à mãe os castelos de Neiva e da Feira.	castle	0	D	24			a confirmar
 1.03	1	1128	1128	São Mamede	D. Afonso Henriques vence os partidários da mãe e toma o governo do condado.	swords	1	D	25	M2 ~56, ~57; OM1 64; RR 51, 1167; HG 1128; DE 209, 283; TG 11		
+hd213	1	1128	1128	Tentativa de paz	Procura-se, sem êxito, um entendimento entre D. Teresa, Fernão Peres e os barões revoltados.	scroll	0	D	25	M2 ~6; OM1 64; RR 51; HG 1128		auto
+hd215	1	1129	1129	Soure para os Templários	Afonso Henriques entrega aos Templários o castelo de Soure, defesa de Coimbra.	castle	0	D	25	M2 68; M8 299; HG 1128		auto
+hd216	1	1130	1130	Afonso VII ameaça	Afonso VII, com Gelmírez e condes galegos, entra em Portugal a exigir vassalagem.	swords	0	D	25	M2 46; HG 1140		auto
+hd217	1	1130	1130	Morre D. Teresa	Morre a condessa D. Teresa, mãe de Afonso Henriques.	crown	0	D	25			a confirmar
 1.04	1	1131	1131	Coimbra, a capital	D. Afonso Henriques instala-se em Coimbra, onde nasce o mosteiro de Santa Cruz.	church	0	D	25	M2 ~185, ~262; RR 53, 1167; HG 1153; DE 90, 282		
+hd221	1	1134	1134	Os cónegos regrantes	Muitos mosteiros antigos do Norte adotam a regra de Santo Agostinho.	church	0	D	26			a confirmar
 1.05	1	1135	1135	Leiria	É construído o castelo de Leiria, na fronteira com os muçulmanos.	castle	0	D	26	M2 69; OM1 89, 111; HG 1140		
+hd223	1	1135	1135	Morre Ermígio Moniz	Morre Ermígio Moniz, irmão de Egas Moniz, figura central do governo do condado.	crown	0	D	26	M2 65; DE 327		auto
+hd224	1	1136	1136	Egas Moniz	Egas Moniz, de uma das grandes famílias de Entre Douro e Minho, ganha peso junto de Afonso Henriques.	crown	0	D	26	M2 81		auto
 1.92	1	1137	1137	A paz de Tui	Depois de entradas na Galiza, Afonso Henriques faz a paz com Afonso VII em Tui e promete-lhe fidelidade. A trégua durará pouco.	scroll	0	D	26	M2 ~60; OM1 67; RR 53, 1167; DE 300; FA1 142		
 1.06	1	1139	1139	Ourique	Depois da vitória sobre os muçulmanos em Ourique, D. Afonso Henriques começa a usar o título de rei.	swords	1	D	26	M2 ~61, 62; OM1 89, 111; RR 53, 1167; HG 1140; DE 66; CH1 24, 27		
+hd229	1	1140	1140	Leiria destruída	Os muçulmanos destroem o castelo de Leiria.	flame	0	D	26	M8 299		auto
 1.07	1	1141	1141	Arcos de Valdevez	O recontro com as tropas leonesas termina sem vencido e abre caminho à paz.	swords	0	D	26	M2 ~61, ~71; CH1 27	O vol. II do Mattoso vê-o mais como um «bafordo», um combate quase de torneio, do que como uma batalha.	
 1.08	1	1143	1143	Tratado de Zamora	Afonso VII de Leão aceita que o primo use o título de rei.	scroll	1	D	26	M2 62, ~71; RR 55, 1167; HG 1140; DE 353		
+hd233	1	1143	1143	Vassalo do papa	Afonso Henriques põe-se a si e ao reino sob a proteção de Roma, a troco de um tributo anual.	scroll	0	D	26			a confirmar
+hd234	1	1144	1144	Soure atacada	Os muçulmanos voltam a atacar o castelo de Soure.	swords	0	D	26	M2 69; HG 1128		auto
+hd235	1	1145	1145	D. Mafalda	Afonso Henriques casa com Mafalda, filha do conde de Saboia.	crown	0	D	27	M8 299; RR 71; CH1 30		auto
 1.09	1	1147	1147	Santarém e Lisboa	Santarém cai em março; Lisboa, com a ajuda de cruzados, em outubro, após um longo cerco.	castle	1	D	27	M2 ~75, ~80; OM1 108, 109; RR 56, 87; HG 1089; DE ~63, 90; FA1 154, 362		
+hd238	1	1148	1148	As dioceses restauradas	A conselho de D. João Peculiar, o rei restaura as dioceses de Lisboa, Viseu e Lamego.	church	0	D	27	M2 73		auto
+hd239	1	1151	1151	Alcácer resiste	Falha uma tentativa de conquistar Alcácer do Sal.	swords	0	D	27			a confirmar
+hd240	1	1151	1151	Ibn Qasi	O governador de Silves tenta aliar-se a Afonso Henriques contra os almóadas.	scroll	0	D	27	M1 398; OM1 ~90		auto
 1.10	1	1153	1153	Alcobaça	Os monges de Cister recebem terras para fundar o mosteiro de Alcobaça.	church	1	D	27	M2 76, 85; RR 58, 130; HG 1153; FA1 161		
+hd242	1	1154	1154	Braga contra Compostela	Um legado do papa tenta em Tui, sem êxito, pôr fim à disputa entre Braga e Santiago.	church	0	D	27	M2 ~84		auto
+hd243	1	1157	1157	Forais na fronteira	O rei dá forais a vários concelhos junto à fronteira com Leão, para a defender.	scroll	0	D	27			a confirmar
 1.11	1	1158	1158	Alcácer do Sal	Primeira conquista de Alcácer do Sal, que voltará a perder-se.	castle	0	D	27	M2 76; OM1 ~90; RR 86, 1168; FA1 158; CH1 24		
+hd245	1	1159	1159	Tui e Ceras	Afonso Henriques volta a ocupar Tui e doa aos Templários o castelo de Ceras.	castle	0	D	28	M2 76; RR 1168; HG 1128; DE 59		auto
+hd246	1	1160	1160	Os colonos francos	O rei doa povoações do Centro a colonos vindos de França.	scroll	0	D	28			a confirmar
+hd247	1	1160	1160	O castelo de Tomar	Os Templários começam o castelo de Tomar.	castle	0	D	28			a confirmar
+hd248	1	1160	1160	A Sé de Lisboa	Começa a construção da Sé de Lisboa.	church	0	D	28			a confirmar
+hd250	1	1160	1160	A paz de Celanova	Afonso Henriques e Fernando II de Leão fazem a paz no mosteiro de Celanova.	scroll	0	D	28	M2 ~87; RR 1168		auto
+hd251	1	1162	1162	Límia	O rei de Portugal ocupa a terra galega de Límia.	map	0	D	28	M2 ~87; M8 299; HG 1297		auto
+hd252	1	1163	1163	Salamanca	Afonso Henriques ocupa Salamanca.	castle	0	D	28	M2 ~87; M8 299; RR 1168; HG 1140		auto
 1.12	1	1165	1165	Geraldo Sem Pavor	O guerreiro conhecido por Geraldo Sem Pavor toma Évora de surpresa.	castle	0	D	28	M2 ~77; OM1 92; RR 62, 1168; HG 1140		
+hd253	1	1165	1165	A paz de Pontevedra	Portugal e Leão fazem a paz em Pontevedra, com a promessa de casamento de uma filha de Afonso Henriques com Fernando II.	scroll	0	D	28	M8 299; RR 1168		auto
+hd255	1	1166	1166	O foral de Évora	Évora recebe foral, para atrair moradores à fronteira com os mouros.	scroll	0	D	28			a confirmar
+hd257	1	1166	1166	Urraca rainha de Leão	A filha de Afonso Henriques, Urraca, casa com Fernando II de Leão.	crown	0	D	28			a confirmar
+hd258	1	1166	1166	Um terço para os Templários	Afonso Henriques promete aos Templários um terço das terras que conquistassem no Alentejo.	scroll	0	D	28			a confirmar
+hd260	1	1166	1166	O infante D. Sancho	O infante D. Sancho começa a participar no governo do reino.	crown	0	D	28			a confirmar
+hd261	1	1166	1166	Pêro Pais afastado	Pêro Pais da Maia perde o cargo de alferes-mor do rei.	crown	0	D	28			a confirmar
 1.13	1	1169	1169	O desastre de Badajoz	D. Afonso Henriques fica ferido e é preso em Badajoz. Já não voltará a combater.	swords	0			M2 ~77, ~80; RR 62, 1168; HG 1140; DE 203; TG 12; FA1 164		
+hd262	1	1170	1170	O foral dos mouros	Os muçulmanos livres de Lisboa e de outras terras a sul do Tejo recebem foral.	scroll	0	D	28			a confirmar
+hd263	1	1172	1172	A Ordem de Santiago	A Ordem de Santiago instala-se em Portugal e recebe Arruda.	church	0	D	28	HG 1128; DE 396; FA1 367		auto
+hd264	1	1172	1172	Beja assaltada	Geraldo Sem Pavor toma Beja de surpresa. A cidade é arrasada e abandonada no ano seguinte.	flame	0	D	28	M1 ~429; M2 ~78		auto
+hd266	1	1172	1172	D. Sancho associado	Afonso Henriques associa o filho, D. Sancho, ao governo.	crown	0	D	29			a confirmar
 1.14	1	1173	1173	S. Vicente	As relíquias de S. Vicente chegam a Lisboa, que o adota como padroeiro.	ship	0		30	RR 246	Os livros consultados falam do culto e da lenda das relíquias, mas não confirmam o ano.	
+hd267	1	1173	1173	Tréguas com os almóadas	Portugal faz tréguas com o califa almóada Iúçufe I.	scroll	0	D	29	M2 79; M8 300; RR 69		auto
+hd268	1	1174	1174	D. Sancho e D. Dulce	O herdeiro casa com Dulce, filha do conde de Barcelona e príncipe de Aragão.	crown	0	D	29	M2 ~88; FA1 187		auto
+hd269	1	1174	1174	Beja almóada	Os almóadas repovoam Beja e reconstroem as muralhas.	castle	0	D	29	M2 ~6; DE 59		auto
+hd270	1	1175	1175	Um casamento desfeito	Por pressão de Roma, Fernando II de Leão separa-se de Urraca, filha de Afonso Henriques.	crown	0	D	29	M8 300		auto
+hd271	1	1175	1175	A Ordem de Évora	Nasce em Évora uma ordem militar portuguesa, com regras da Ordem de Calatrava. Será a Ordem de Avis.	church	0	D	29	DE 59		auto
 1.102	1	1178	1178	A expedição a Sevilha	O infante D. Sancho comanda uma incursão funda em terra muçulmana, que chega aos arredores de Sevilha.	swords	0	D	29	M2 91; OM1 92; RR 73; DE 203; FA1 165		
 1.15	1	1179	1179	A bula do papa	Alexandre III reconhece D. Afonso Henriques como rei. O reino existe aos olhos da Cristandade.	scroll	1	D	29	M2 ~90; OM1 67; RR 63, 73; HG 1140; DE 396; FA1 148, 181		
+hd274	1	1179	1179	A defesa de Lisboa	Os freires de Évora passam a defender Lisboa dos ataques muçulmanos por mar.	castle	0	D	29	M2 92		auto
+hd275	1	1179	1179	Os forais de 1179	Lisboa, Évora e Santarém recebem novos forais, segundo o modelo de Santarém.	scroll	0	D	29			a confirmar
+hd276	1	1179	1179	Ataques mouros	Os muçulmanos atacam Abrantes, Coruche, Évora e Lisboa.	swords	0	D	29	M2 ~90; M8 300; HG 1128; DE 188		auto
+hd277	1	1180	1180	Arganal	O infante D. Sancho é derrotado pelos leoneses em Arganal, junto a Ciudad Rodrigo.	swords	0	D	30	M2 ~90		auto
+hd278	1	1182	1182	Julião Pais, chanceler	Julião Pais torna-se chanceler-mor do rei.	scroll	0	D	30	M8 300		auto
 1.16	1	1184	1184	O cerco de Santarém	Um grande exército almóada cerca Santarém e é repelido.	castle	0	D	30	M2 ~77, ~80; OM1 92; RR 69, 1168; DE 188, 203; FA1 169		
 1.17	1	1185	1185	O Povoador	Morre D. Afonso Henriques. D. Sancho I dedica o reinado a povoar e dar forais às terras.	crown	1	D	30	M2 266, 273; OM1 75; RR 65, 73; HG 1128; DE 383, 396; FA1 ~140, 168		
+hd281	1	1185	1185	A diocese de Évora	É criada a diocese de Évora.	church	0	D	30			a confirmar
+hd282	1	1186	1186	Doações a Santiago	D. Sancho I dá Almada, Palmela e Alcácer do Sal à Ordem de Santiago.	scroll	0	D	30			a confirmar
+hd283	1	1186	1186	Povoar a fronteira	D. Sancho I procura atrair moradores para as terras da fronteira.	scroll	0	D	30	M2 93; HG 1128; DE 59; FA1 172		auto
 1.18	1	1189	1189	Silves	Com cruzados, D. Sancho I toma Silves, que os almóadas recuperam dois anos depois.	castle	1	D	31	M2 93, 94; OM1 93, 108; RR 62, 74; HG 1128; DE 327, 396; FA1 174, 175		
+hd286	1	1189	1189	Rei dos Algarves	Depois de Silves, D. Sancho I passa a chamar-se rei de Portugal e dos Algarves.	crown	0	D	31			a confirmar
 1.19	1	1190	1190	A contra-ofensiva almóada	Os almóadas recuperam as terras a sul do Tejo, menos Évora.	flame	0	D	31	M2 79, 95; OM1 93; RR 69, 74; DE 73, 203; FA1 176		
+hd288	1	1191	1191	Almançor no Sul	Os almóadas recuperam Silves, Alcácer, Palmela e Almada.	flame	0	D	31	M2 98		auto
+hd289	1	1192	1192	Fomes e pestes	Fomes e epidemias assolam o reino, num tempo de guerras.	bell	0	D	31			a confirmar
+hd292	1	1192	1192	Estudos em Paris	D. Sancho I dá dinheiro a Santa Cruz de Coimbra para os cónegos estudarem em França.	book	0	D	32			a confirmar
+hd293	1	1192	1192	Mais forais	D. Sancho I dá forais a várias povoações da Beira e do Ribatejo.	scroll	0	D	32	FA1 178		auto
+hd294	1	1194	1194	Rumo a Bruges	Um navio português naufraga a caminho da Flandres: sinal do comércio com o Norte da Europa.	ship	0	D	32			a confirmar
+hd295	1	1195	1195	Francos e flamengos	O rei faz doações a colonos estrangeiros para povoar terras estratégicas.	scroll	0	D	32	M2 101; RR 59; FA1 178		auto
+hd296	1	1195	1195	Nasce Santo António	Nasce em Lisboa Fernando Martins, o futuro Santo António.	church	0	D	32			a confirmar
+hd297	1	1196	1196	Aliança contra Leão	D. Sancho I alia-se a Castela, Aragão e Navarra e entra em guerra com Leão.	swords	0	D	32	HG 1174; FA1 179		auto
+hd299	1	1197	1197	Tui e Pontevedra	D. Sancho I toma Tui e Pontevedra.	castle	0	D	32	M2 98; RR 1168; DE 203		auto
+hd300	1	1197	1197	Templários na fronteira	O rei entrega aos Templários várias povoações da fronteira.	castle	0	D	32	M2 101; M8 300; FA1 173		auto
+hd301	1	1198	1198	Combates com Leão	Há combates na Beira e em Trás-os-Montes contra os leoneses.	swords	0	D	32	M2 98; RR 1168		auto
+hd302	1	1199	1199	Braga e Compostela	O papa Inocêncio III reparte as dioceses entre Braga e Santiago.	church	0	D	32	DE 131; FA1 180		auto
+hd303	1	1199	1199	O foral da Guarda	A Guarda recebe foral.	scroll	0	D	32	M2 101; OM1 44; DE 132; FA1 178		auto
+hd304	1	1199	1199	Embaixada inglesa	João Sem-Terra manda pedir a mão de uma infanta portuguesa.	ship	0	D	32	OM1 ~133		auto
+hd305	1	1200	1200	Benavente	A Ordem de Calatrava povoa Benavente.	scroll	0	D	32	M2 101; FA1 327		auto
+hd306	1	1207	1207	O rei e os bispos	D. Sancho I entra em conflito com a nobreza e com os bispos do Porto e de Coimbra.	church	0	D	32	M8 300		auto
+hd307	1	1210	1210	O testamento de D. Sancho I	O rei isenta o clero do serviço militar e reconcilia-se com os bispos.	scroll	0	D	33	M2 106; FA1 ~365		auto
 1.20	1	1211	1211	As primeiras leis gerais	Nas Cortes de Coimbra, D. Afonso II faz aprovar leis válidas para todo o reino.	scroll	1	D	33	M2 ~112, 274; OM1 70, 94; RR 75, 78; HG 1174; DE 170, 179; TG 14		
+hd309	1	1211	1211	O inventário da coroa	A chancelaria de D. Afonso II faz o inventário dos bens da coroa, para travar abusos dos senhores.	scroll	0	D	33			a confirmar
+hd310	1	1211	1211	As confirmações	D. Afonso II exige que as doações e privilégios dos reis anteriores lhe sejam apresentados para confirmação.	scroll	0	D	33			a confirmar
 1.21	1	1212	1212	Navas de Tolosa	Reis cristãos da Península derrotam os almóadas numa batalha decisiva.	swords	0		34	M2 ~97, ~117; OM1 93, 108; RR 70; HG 1297; DE 29, 60; FA1 194, 198		
+hd313	1	1212	1212	O rei excomungado	Na disputa com as irmãs sobre o testamento de D. Sancho I, o rei é excomungado e o reino posto sob interdito.	church	0	D	33			a confirmar
+hd314	1	1212	1212	Paz com Leão	D. Afonso II e o rei de Leão assinam a paz.	scroll	0	D	33			a confirmar
+hd316	1	1215	1215	Morre Julião Pais	Morre o chanceler Julião Pais e sucede-lhe o discípulo Gonçalo Mendes.	scroll	0	D	33	M2 ~108		auto
 1.22	1	1217	1217	Alcácer do Sal	Uma nova vaga de cruzados ajuda a conquistar Alcácer do Sal.	castle	1		34	M2 ~117, ~118; OM1 94, 108; RR 85, 87; HG 1128; FA1 194, 196		
 1.23	1	1217	1217	Os Dominicanos	É fundado em Montejunto o primeiro convento dominicano em Portugal.	church	0	P,D	34	M2 ~116; DE 398		
+hd318	1	1217	1217	O rei e Roma	Começam os conflitos de D. Afonso II com a Santa Sé por causa dos direitos fiscais e judiciais.	church	0	D	34			a confirmar
+hd319	1	1217	1217	O primeiro registo	Começa o primeiro livro de registo dos diplomas régios.	book	0	D	34			a confirmar
 1.24	1	1218	1218	A bula renovada	O papa Honório III volta a confirmar o reino com a bula «Manifestis probatum».	scroll	0	P,D	34	M2 ~118, ~119; RR 88; DE 206		
+hd321	1	1218	1218	O dízimo do rei	D. Afonso II aceita pagar o dízimo eclesiástico dos seus rendimentos nas dioceses do reino.	church	0	D	34			a confirmar
+hd322	1	1218	1218	Leão ataca	O rei de Leão volta a atacar a fronteira de Trás-os-Montes.	swords	0	D	34			a confirmar
+hd324	1	1219	1219	O tratado de Boronal	D. Afonso II alia-se a Afonso IX de Leão contra o novo rei de Castela.	scroll	0	D	34	M2 ~119		auto
 1.25	1	1220	1220	As Inquirições	D. Afonso II manda inquirir os direitos da coroa em todo o reino.	scroll	0	P		M2 ~111, ~159; OM1 78; RR 81, 82; HG 1128; FA1 195, 385		
 1.26	1	1220	1220	Santo António parte	O cónego de Lisboa, já franciscano, parte para Marrocos.	church	0	P		M2 ~119, ~141; HG 1231		
 1.28	1	1223	1223	D. Sancho II	Começa o reinado de D. Sancho II, que conquista muitas terras no Alentejo e Algarve.	crown	0	D	34	M2 125, 128; OM1 70, 79; RR 89, 94; DE 203, 243; TG 14; FA1 ~202, 202		
+hd328	1	1226	1226	Elvas resiste	D. Sancho II tenta tomar Elvas, sem êxito.	swords	0	D	34			a confirmar
 1.29	1	1229	1229	A primeira feira	O foral de Castelo Mendo traz a primeira referência a uma feira portuguesa.	coin	0	P	36	FA1 208; DE 398		
+hd330	1	1229	1229	Badajoz leonesa	Os leoneses tomam Badajoz, o que abre caminho às conquistas cristãs no Alentejo.	castle	0	D	35	M2 ~123; RR 95; TG 12		auto
 1.30	1	1230	1230	Juromenha	D. Sancho II conquista Juromenha, no Guadiana.	castle	0	P,D	35	M2 ~123; CH1 67	O Em Datas põe a tomada de Juromenha em 1229.	
+hd332	1	1231	1231	O acordo do Sabugal	Por acordo com Fernando III, Chaves volta a Portugal.	scroll	0	D	35	M2 ~119; M8 303; HG 1231		auto
 1.31	1	1232	1232	Santo António, santo	Um ano depois de morrer em Pádua, Santo António é canonizado.	church	0	P	36	HG 1231		
 1.32	1	1232	1232	Serpa e Moura	D. Sancho II retoma Serpa e Moura.	castle	0	P,D	35	M2 ~124; RR 96, 1169; DE 204, 398		
 1.33	1	1238	1238	Mértola	As forças de D. Sancho II e da Ordem de Santiago tomam Mértola, no Guadiana. Aiamonte e Cacela caem um ou dois anos depois.	castle	0	P,D	35	M2 ~124; RR 96, 1169; DE 104; FA1 208; CH1 77	Texto revisto: Aiamonte foi tomada em 1239 ou 1240 (Mattoso, Rui Ramos, Dicionário).	
 1.34	1	1242	1242	Tavira	A Ordem de Santiago conquista Tavira. Algumas cronologias põem esta conquista em 1239.	castle	0	D	35	M2 ~124; RR 96, 1169; DE 104	Mattoso, Rui Ramos e o Dicionário dão 1242 («talvez», «provavelmente»); Pinheiro Chagas dá 1239 e Fortunato de Almeida 1244.	
+hd337	1	1243	1243	Queixas ao papa	Os bispos queixam-se a Inocêncio IV da desordem do reino e dos abusos dos oficiais régios.	church	0	D	35	M2 129; M8 303; RR 1169; FA1 209		auto
 1.35	1	1245	1245	Um rei deposto	O papa declara D. Sancho II incapaz e entrega o governo ao irmão, D. Afonso III.	scroll	0	D	35	M2 129, 130; OM1 70; RR 92, 93; DE 65, 104; TG 15; FA1 211, 368		
+hd338	1	1245	1245	Separação ordenada	O papa manda separar D. Sancho II de D. Mécia Lopes de Haro, por serem parentes.	church	0	D	35	M2 129; RR 1169		auto
 1.36	1	1247	1247	O rei exilado	D. Sancho II deixa o reino e retira-se para Toledo, onde morrerá no ano seguinte.	crown	0	P,D	36	M2 ~132, ~136; RR 92, 94; DE 200, 204		
 1.37	1	1248	1248	D. Afonso III rei	Com a morte do irmão, o conde de Bolonha passa a rei.	crown	0	P,D	36	M2 133, ~136; OM1 70, 94; RR 94, 97; HG 1196; DE 204; TG 14, 15		
 1.38	1	1249	1249	O Algarve	D. Afonso III conquista Faro e completa a Reconquista portuguesa.	castle	1	D	37	M2 ~134; OM1 94; RR 1169; FA1 ~215		
+hd343	1	1250	1250	Guerra pelo Algarve	Portugal e Castela entram em guerra pela posse do Algarve.	swords	0	D	37			a confirmar
+hd344	1	1250	1250	As Cortes de Guimarães	Nas Cortes de Guimarães, o clero queixa-se da desordem e dos abusos dos oficiais do rei.	ballot	0	D	37			a confirmar
 1.27	1	1252	1252	Alcobaça consagrada	É consagrada a igreja do mosteiro de Alcobaça, que será panteão real.	church	0	P	35	RR 192	Data revista (antes 1222): Rui Ramos dá a consagração em 1252.	
+hd345	1	1252	1252	O rei e os bispos	Os bispos do Porto e de Coimbra e o mestre do Templo entram em conflito com D. Afonso III.	church	0	D	37	M2 ~134		auto
 1.39	1	1253	1253	Beatriz de Castela	D. Afonso III casa com a filha de Afonso X, ainda casado com Matilde de Bolonha.	crown	0	P,D	37	M2 137; OM1 111, ~174; RR 162, 1169; FA1 217; CH1 90		
+hd346	1	1253	1253	Paz com Castela	A pedido do papa, Portugal e Castela fazem a paz.	scroll	0	D	37			a confirmar
+hd347	1	1253	1253	A lei dos preços	O rei tabela os preços dos produtos, num tempo de crise.	coin	0	D	37	M2 135; OM1 ~140; RR 192		auto
 1.40	1	1254	1254	O povo nas Cortes	Nas Cortes de Leiria aparecem pela primeira vez representantes dos concelhos.	scroll	1	D	37	M2 135, 276; OM1 144; RR 115, 133; DE 279; FA1 220, 221; CH1 92		
+hd349	1	1254	1254	Bispos de confiança	D. Afonso III procura pôr homens da sua confiança à frente das dioceses.	church	0	D	37			a confirmar
 1.41	1	1255	1255	Lisboa, cidade da corte	O rei passa cada vez mais tempo em Lisboa e para lá muda, aos poucos, os arquivos.	palace	0	P	37	M2 139, 253; RR 1170		
+hd351	1	1255	1255	O foral de Gaia	Vila Nova de Gaia recebe foral para desenvolver o seu porto e o comércio.	ship	0	D	37	M2 139; FA1 381		auto
 1.93	1	1258	1258	As inquirições gerais	D. Afonso III manda inquirir em todo o Norte quem tem as terras e que direitos se devem à coroa. Muitos abusos dos senhores ficam registados.	scroll	0	D	37	M2 139, ~140; RR 160, 1170; FA1 224, 226; CH1 104		
+hd352	1	1258	1258	As feiras	D. Afonso III dá privilégios a várias feiras e isenta de impostos quem as frequenta.	coin	0	D	37	M2 284; M8 303; RR 160		auto
 1.42	1	1261	1261	Nasce D. Dinis	Nasce o futuro rei D. Dinis.	crown	0	P,D	38	M2 137, 279; HG 1174; CH1 95, ~101		
+hd356	1	1261	1261	O meirinho-mor	É nomeado o primeiro meirinho-mor, que representa a justiça do rei em todo o reino.	scroll	0	D	38			a confirmar
+hd357	1	1261	1261	As Cortes de Coimbra	Novas Cortes em Coimbra aprovam muitas leis.	ballot	0	D	38			a confirmar
 1.43	1	1262	1262	Os moinhos de vento	Primeira referência escrita a moinhos de vento em Portugal.	grapes	0	P,D	38	DE 400	Só confirmado na cronologia do Dicionário Enciclopédico, que também refere moinhos de vento num foral de 1191.	
+hd358	1	1262	1262	Os juros	Leis passam a regular e a limitar os juros.	coin	0	D	38			a confirmar
+hd359	1	1262	1262	O casamento a legitimar	Os bispos pedem ao papa que legitime o casamento de D. Afonso III com D. Beatriz.	church	0	D	38			a confirmar
+hd360	1	1262	1262	Nobres afastados	Vários nobres abandonam a corte e reforçam-se as fações fiéis ao rei.	crown	0	D	38	M2 142; M8 303		auto
+hd361	1	1263	1263	A moeda desvalorizada	O rei desvaloriza a moeda em cerca de um quarto.	coin	0	D	38	M8 303		auto
+hd362	1	1263	1263	Acordo sobre o Algarve	Afonso III e o rei de Castela chegam a um acordo provisório sobre o Algarve.	scroll	0	D	38	M2 ~138		auto
+hd363	1	1263	1263	O casamento legitimado	O papa legitima o casamento de D. Afonso III com D. Beatriz.	church	0	D	38	RR 162		auto
+hd364	1	1264	1264	Castela renuncia	Afonso X de Castela renuncia aos seus direitos sobre o Algarve.	scroll	0	D	38	M2 ~138; M8 303; RR 161		auto
+hd365	1	1265	1265	Ajuda a Castela	D. Afonso III ajuda o rei de Castela contra a revolta dos mudéjares.	swords	0	D	38	M8 303		auto
+hd366	1	1265	1265	A justiça do rei	Começa a reforma da justiça régia.	scroll	0	D	38			a confirmar
 1.44	1	1267	1267	Tratado de Badajoz	Castela reconhece que o Algarve pertence a Portugal.	scroll	0	D	38	M2 139; RR 1170; HG 1297; FA1 219		
+hd368	1	1268	1268	O interdito	Os bispos acusam D. Afonso III junto do papa e o rei é posto sob interdito.	church	0	D	38	M8 303		auto
 1.45	1	1269	1269	Artes em Alcobaça	Os monges de Alcobaça abrem um curso de Artes.	book	0	P		HG 1290		
+hd369	1	1270	1270	O infante D. Afonso	O irmão de D. Dinis recebe o senhorio de Portalegre, Marvão, Arronches e Castelo de Vide.	castle	0	D	38	M2 143; M8 303		auto
+hd370	1	1272	1272	Feiras francas	O rei renova os privilégios das feiras.	coin	0	D	39			a confirmar
+hd371	1	1272	1272	A lei dos padroeiros	D. Afonso III limita os abusos dos padroeiros das igrejas.	scroll	0	D	39			a confirmar
+hd372	1	1273	1273	A bula do papa	Gregório X lembra ao rei as acusações dos bispos e exige reparação.	church	0	D	39	M2 ~145; M8 303; RR 1170; HG 1276		auto
+hd373	1	1273	1273	As Cortes de Santarém	Perante os enviados do papa, o rei cria uma comissão para resolver o conflito com a Igreja.	ballot	0	D	39			a confirmar
+hd374	1	1275	1275	A ameaça de Roma	Uma constituição do papa ameaça o reino com interdito se a Igreja não for reparada.	church	0	D	39	M2 ~145; M8 303		auto
 1.46	1	1276	1276	Um papa português	Pedro Hispano, médico e filósofo de Lisboa, é eleito papa com o nome de João XXI.	church	0	P,D	39	OM1 71; RR 1170; HG 1276		
+hd377	1	1278	1278	D. Dinis governa	D. Afonso III entrega o governo ao filho, D. Dinis.	crown	0	D	40			a confirmar
 1.47	1	1279	1279	D. Dinis	Começa o reinado do rei poeta, que manda plantar o pinhal de Leiria e torna o português língua oficial dos documentos.	crown	1	D	40	M2 147, 307; OM1 70, 129; RR 165, 193; HG 1174; DE 109; TG 15		
+hd378	1	1279	1279	A submissão do rei	Excomungado e doente, D. Afonso III declara submeter-se à Santa Sé.	church	0	D	40			a confirmar
+hd379	1	1281	1281	O contrato de casamento	Acerta-se o casamento de D. Dinis com Isabel de Aragão.	crown	0	D	40			a confirmar
+hd380	1	1281	1281	Conversações na Guarda	Começam na Guarda as negociações com os bispos.	church	0	D	40	M2 147; M8 303		auto
+hd381	1	1281	1281	Os irmãos em guerra	D. Dinis entra em guerra com o irmão, o infante D. Afonso.	swords	0	D	40	M2 ~159; RR 169; FA1 236		auto
 1.48	1	1282	1282	A Rainha Santa	D. Dinis casa com Isabel de Aragão.	crown	0	D	40	M2 ~153; RR 1170; FA1 255; CH1 166		
+hd382	1	1282	1282	A concordata de 1282	O rei e os bispos assinam uma concordata, que o papa aprova em 1289 depois de alterada.	church	0	D	40			a confirmar
+hd383	1	1282	1282	Acordo de Badajoz	D. Dinis e o irmão chegam a acordo: o infante tem de derrubar as muralhas que levantara sem licença.	scroll	0	D	40			a confirmar
+hd384	1	1282	1282	Forais e aforamentos	O reinado de D. Dinis é um tempo de muitos forais, feiras e contratos para pôr terras a cultivar.	scroll	0	D	40	M8 303; OM1 ~195		auto
+hd386	1	1284	1284	As inquirições de D. Dinis	D. Dinis manda fazer novas inquirições gerais contra os abusos dos senhores.	scroll	0	D	40	M8 303; RR 170		auto
+hd387	1	1284	1284	O papa quer mudanças	O papa exige alterações à concordata de 1282.	church	0	D	40	M2 147; M8 303		auto
+hd388	1	1284	1284	Feiras francas	D. Dinis multiplica as feiras francas, livres de impostos.	coin	0	D	40			a confirmar
+hd389	1	1285	1285	As Cortes de Lisboa	Os nobres protestam nas Cortes contra as inquirições.	ballot	0	D	40			a confirmar
+hd390	1	1285	1285	Os tabeliães	O rei fixa o que os tabeliães podem cobrar.	scroll	0	D	40			a confirmar
+hd391	1	1285	1285	O Livro Velho de Linhagens	Começa a ser escrito o Livro Velho de Linhagens, com as genealogias das grandes famílias.	book	0	D	41	M8 304		auto
 1.49	1	1286	1286	Travar a Igreja	A Igreja e as ordens religiosas ficam proibidas de comprar bens de raiz.	scroll	0	P,D	41	M2 286; RR 166, 1170; FA1 249, 373		
+hd393	1	1286	1286	A Teologia em Lisboa	O rei manda ensinar Teologia em Lisboa.	book	0	D	41	FA1 472		auto
+hd394	1	1286	1286	O infante conspira	O infante D. Afonso alia-se a Álvaro Nunes de Lara contra o rei de Castela.	swords	0	D	41	M2 ~159; FA1 237		auto
+hd395	1	1287	1287	O cerco de Arronches	D. Dinis cerca Arronches, do irmão.	castle	0	D	41	M2 ~150; M8 304; RR 169		auto
+hd396	1	1287	1287	Nova paz de Badajoz	D. Dinis e o irmão renovam os compromissos de 1282.	scroll	0	D	41	M2 ~150; M8 304; RR 169		auto
 1.50	1	1288	1288	O papel	Primeira utilização de papel em Portugal.	paper	0	P	42	HG 882	A História Global data de 1268 o documento em papel mais antigo da Torre do Tombo.	
+hd397	1	1288	1288	As Cortes de Guimarães	Uma comissão é nomeada para ver os protestos dos senhores contra as inquirições.	ballot	0	D	41			a confirmar
+hd398	1	1288	1288	Mais inquirições	Fazem-se novas inquirições gerais.	scroll	0	D	41	RR 170		auto
+hd399	1	1288	1288	O pedido de universidade	Pede-se ao papa licença para fundar uma universidade em Portugal.	book	0	D	41	M2 ~155		auto
+hd401	1	1288	1288	Santiago portuguesa	O papa autoriza a Ordem de Santiago em Portugal a ter um chefe próprio.	church	0	D	42	M2 ~148; OM1 175; RR 170; HG 1290		auto
+hd402	1	1289	1289	A concordata dos 40 artigos	O papa aprova o acordo definitivo com o rei.	church	0	D	42	M8 304		auto
 1.51	1	1290	1290	A universidade	D. Dinis cria em Lisboa o Estudo Geral, origem da Universidade de Coimbra.	book	1	D	42	M2 ~534; RR 1170; HG 1290; DE 281, 306; FA1 240, 472; CH1 170, 204		
+hd404	1	1290	1290	Mercadores em França	O rei de França concede privilégios aos mercadores portugueses.	coin	0	D	42			a confirmar
+hd405	1	1290	1290	A sentença das inquirições	É publicada a sentença sobre as inquirições de 1288.	scroll	0	D	42			a confirmar
+hd406	1	1291	1291	Encontro em Ciudad Rodrigo	D. Dinis e Sancho IV acertam o casamento da infanta D. Constança com o herdeiro de Castela.	crown	0	D	42	M2 ~150; HG 1297		auto
+hd407	1	1291	1291	Cortes de Coimbra	Os senhores protestam nas Cortes contra a aplicação da sentença das inquirições.	ballot	0	D	42			a confirmar
+hd409	1	1291	1291	Concordata com quatro bispos	O rei assina uma concordata com os bispos do Porto, Guarda, Lamego e Viseu.	church	0	D	42			a confirmar
 1.52	1	1293	1293	Comércio com Inglaterra	Portugal e Inglaterra acordam a liberdade de comércio. Nasce uma bolsa de mercadores.	ship	0	P,D	42	M2 ~158, ~254; OM1 ~134; RR 167, 1171; HG 1293		
+hd412	1	1293	1293	Relações frias com Castela	D. Dinis protege João Nunes de Lara e as relações com Castela esfriam.	scroll	0	D	42	M2 ~150; RR 167; HG 409-411		auto
+hd413	1	1295	1295	Moura e Serpa	Castela promete entregar Moura, Serpa, Aroche e Aracena a Portugal em troca da neutralidade.	map	0	D	42	M2 ~150; M8 304; HG 1297; FA1 243		auto
 1.53	1	1296	1296	Riba Côa	Numa campanha contra Castela, D. Dinis ocupa as terras de Riba Côa, entre o Côa e a fronteira atual.	map	0	P,D	42	FA1 237, 243; HG 1297		
+hd414	1	1296	1296	D. Dinis em Castela	D. Dinis apoia os adversários do rei de Castela e ocupa Salamanca, Tordesilhas e Simancas.	swords	0	D	42	M2 ~226; M8 304; RR 1171; HG 1297		auto
+hd415	1	1296	1296	O português oficial	A chancelaria régia passa a escrever em português.	book	0	D	42	M2 ~155; RR 1171		auto
 1.54	1	1297	1297	Tratado de Alcanizes	As fronteiras com Castela ficam traçadas quase como hoje as conhecemos.	map	1	D	42	M2 ~151; RR 1171; HG 1297; DE 286		
+hd417	1	1298	1298	O primeiro condado	D. Dinis cria o condado de Barcelos, o primeiro de Portugal.	crown	0	D	42	M2 ~161; M8 304; DE 201		auto
+hd418	1	1298	1298	Entrada em Castela	D. Dinis entra em Castela, sem combates.	swords	0	D	42			a confirmar
+hd419	1	1299	1299	Troca de terras	O infante D. Afonso troca os senhorios da fronteira por outras terras.	scroll	0	D	42	M2 ~161; M8 304		auto
+hd421	1	1300	1300	Os besteiros do conto	Os concelhos passam a fornecer corpos de besteiros ao exército do rei.	helmet	0	D	43			a confirmar
+hd423	1	1301	1301	Inquirições no Minho	Novas inquirições em quase todo o Minho e parte da Beira.	scroll	0	D	43	M8 304; RR 170		auto
+hd425	1	1302	1302	Constança, rainha de Castela	A infanta D. Constança casa com Fernando IV de Castela.	crown	0	D	43			a confirmar
+hd426	1	1303	1303	O empréstimo a Castela	D. Dinis empresta um milhão de maravedis ao genro, o rei de Castela.	coin	0	D	43	M2 ~152; M8 304		auto
+hd427	1	1303	1303	As Cortes de 1303	Nas Cortes de Coimbra sai uma lei sobre os tabeliães e os selos dos concelhos.	ballot	0	D	43			a confirmar
+hd428	1	1304	1304	D. Dinis árbitro	D. Dinis serve de árbitro entre Castela e Aragão.	scroll	0	D	43	M2 ~152; RR 1171		auto
+hd429	1	1305	1305	Só o rei arma cavaleiros	Os nobres deixam de poder armar cavaleiros os vilãos dos concelhos.	scroll	0	D	43			a confirmar
+hd430	1	1307	1307	Novo empréstimo	D. Dinis volta a ajudar Fernando IV com dinheiro e soldados.	coin	0	D	44	M2 ~152; CH1 172		auto
+hd431	1	1307	1307	O primeiro almirante	Nuno Fernandes Cogominho torna-se o primeiro almirante português.	ship	0	D	44	M2 154; RR 1171		auto
+hd432	1	1307	1307	O bispo de Tui	D. Dinis entra em conflito com o bispo de Tui, cuja diocese chegava ao Lima.	church	0	D	44	M2 ~153		auto
 1.94	1	1308	1308	A universidade vai para Coimbra	Com licença do papa, D. Dinis muda o Estudo Geral de Lisboa para Coimbra. Andará entre as duas cidades até se fixar em Coimbra em 1537.	book	0			M2 ~534; OM1 ~170; HG 1290; FA1 240, 244	Rui Ramos põe a transferência em 1309.	
 1.95	1	1308	1308	Comércio com Inglaterra	D. Dinis e Eduardo II de Inglaterra assinam um tratado de comércio, que protege os mercadores dos dois reinos.	ship	0	D	44	M2 ~153; RR 167, 1171		
+hd434	1	1308	1308	Os bens do Templo	O rei impede que os bens dos Templários extintos passem para outras mãos.	castle	0	D	44	M2 ~153; RR 167		auto
+hd435	1	1309	1309	Concordata com Lisboa	O rei assina uma concordata com o bispo e o cabido de Lisboa.	church	0	D	44			a confirmar
+hd436	1	1309	1309	O herdeiro casa	O infante D. Afonso casa com D. Beatriz de Castela.	crown	0	D	44			a confirmar
+hd438	1	1310	1310	Pacto sobre os Templários	D. Dinis e Fernando IV combinam não deixar dispersar os bens dos Templários.	scroll	0	D	44			a confirmar
+hd439	1	1312	1312	A herança de Albuquerque	O rei decide a disputa pela herança de João Afonso de Albuquerque.	scroll	0	D	44	M2 ~155; M8 304; DE 201		auto
+hd440	1	1312	1312	Embaixada de Aragão	Aragão manda embaixada para tratar de fronteiras e casamentos.	scroll	0	D	44			a confirmar
+hd441	1	1314	1314	A fronteira de Moura	Demarca-se a fronteira com Castela na zona de Moura e Noudar.	map	0	D	44	M2 ~153; M8 304		auto
+hd442	1	1314	1314	Pedro Afonso, conde	Pedro Afonso, filho bastardo do rei, recebe o condado de Barcelos.	crown	0	D	45	M2 162; DE 201; FA1 252		auto
+hd443	1	1315	1315	Chuva, fome e peste	Anos de chuvas excessivas apodrecem as sementes e trazem fome e peste.	bell	0	D	45	DE 406		auto
+hd444	1	1316	1316	Raimundo de Cardona exilado	O mordomo-mor do herdeiro vai para o exílio, o que agrava a tensão na corte.	crown	0	D	45	M2 162; M8 304		auto
+hd445	1	1316	1316	O rei e os bispos	D. Dinis entra em conflito com os bispos do Porto e de Lisboa.	church	0	D	45			a confirmar
+hd446	1	1316	1316	A sentença de 1307	É confirmada a sentença sobre as inquirições de 1307.	scroll	0	D	45			a confirmar
 1.55	1	1317	1317	A marinha	O genovês Manuel Pessanha torna-se almirante do reino.	ship	0	D	45	M2 154, ~254; RR 168; DE 106; FA1 429		
 1.56	1	1319	1319	A Ordem de Cristo	Com os bens dos Templários extintos nasce a Ordem de Cristo, que financiará a expansão.	shield	1	D	45	M2 ~153, ~155; RR 61, 166; HG 1128; DE 60	O Em Datas regista em 1318 o pedido ao papa para criar a ordem.	
 1.57	1	1319	1319	Pai contra filho	Começa a guerra civil entre D. Dinis e o infante D. Afonso.	swords	0	D	45	M2 149, ~153; RR 170, 193; DE 101, 172		
+hd450	1	1320	1320	O dízimo para a armada	O papa deixa usar o dízimo das rendas da Igreja para pagar uma armada contra os mouros.	ship	0	D	46			a confirmar
+hd451	1	1321	1321	Os estatutos da Ordem de Cristo	São aprovados os primeiros estatutos da Ordem de Cristo.	church	0	D	46			a confirmar
+hd452	1	1321	1321	Um bispo assassinado	Partidários do infante D. Afonso matam o bispo de Évora.	flame	0	D	46			a confirmar
+hd453	1	1321	1321	Os manifestos do rei	D. Dinis publica manifestos contra o filho para ganhar apoio popular.	paper	0	D	46			a confirmar
+hd454	1	1322	1322	A primeira paz	Pela mediação da rainha Santa Isabel, pai e filho fazem um primeiro acordo.	scroll	0	D	46	FA1 254		auto
+hd455	1	1323	1323	A guerra recomeça	Nas Cortes de Lisboa, o infante não vê satisfeitas as suas exigências e a guerra volta.	swords	0	D	46	M8 304; RR 1171		auto
+hd456	1	1324	1324	O combate de Santarém	Depois de um combate em Santarém, o rei cede a algumas exigências do filho.	swords	0	D	46	M2 162; M8 304; RR 172; DE 201		auto
 1.96	1	1325	1325	D. Afonso IV	Morre D. Dinis e sobe ao trono o filho, D. Afonso IV, o mesmo infante que se revoltara contra ele.	crown	0	D	46	M2 298; OM1 129; RR 178, 1171; TG 56; FA1 257		
+hd458	1	1325	1325	Cortes de Évora	D. Afonso IV reúne Cortes em Évora para lhe jurarem obediência.	ballot	0	D	46			a confirmar
+hd459	1	1326	1326	Afonso Sanches	D. Afonso IV persegue os meios-irmãos e condena Afonso Sanches por traição.	crown	0	D	46	M2 ~485; M8 304; RR 174; HG 1128		auto
+hd460	1	1326	1326	Afonso Sanches invade	Afonso Sanches entra em Portugal com tropas castelhanas e devasta a fronteira.	flame	0	D	46	M2 ~485; RR 174		auto
+hd462	1	1327	1327	Os juízes de fora	O rei passa a nomear juízes de fora, letrados vindos de fora das terras.	scroll	0	D	46			a confirmar
+hd463	1	1328	1328	Maria, rainha de Castela	A infanta D. Maria casa com Afonso XI de Castela.	crown	0	D	46			a confirmar
+hd464	1	1329	1329	Aliança perpétua	D. Afonso IV confirma uma aliança perpétua com Castela e Aragão.	scroll	0	D	46			a confirmar
+hd465	1	1331	1331	As Cortes de Santarém	O rei muda a forma de participação dos procuradores do povo nas Cortes.	ballot	0	D	46			a confirmar
+hd466	1	1331	1331	O desembargo	Começa a organizar-se o desembargo régio, tribunal supremo junto do rei.	scroll	0	D	46			a confirmar
+hd468	1	1332	1332	Os corregedores	É regulamentado o cargo de corregedor, que fiscaliza a justiça nas comarcas.	scroll	0	D	46	M8 306; RR 175; TG 50		auto
+hd470	1	1335	1335	Inquirições em Trás-os-Montes	Fazem-se inquirições em Trás-os-Montes.	scroll	0	D	47			a confirmar
 1.97	1	1336–1339	1336	Guerra com Castela	Questões de família entre as duas cortes levam a uma guerra de fronteira com Castela, que só acaba com a paz de 1339.	swords	0	D	47	M2 486; RR 179, 1171; FA1 256, 270		
+hd474	1	1338	1338	Privilégios aos mercadores	Os mercadores ingleses e italianos recebem privilégios em Portugal.	coin	0	D	47			a confirmar
+hd477	1	1339	1339	Inquirições no Porto	D. Afonso IV manda fazer inquirições na região do Porto, que duram nove anos.	scroll	0	D	47			a confirmar
 1.58	1	1340	1340	O Salado	Portugueses e castelhanos derrotam juntos um grande exército muçulmano.	swords	1	D	48	M2 486; OM1 108, ~179; RR 1172; HG 1146; DE 70, 91; CH1 226		
+hd479	1	1340	1340	A lei pragmática	D. Afonso IV publica uma lei contra o luxo nos trajes e nos banquetes.	scroll	0	D	48	HG 1146		auto
+hd480	1	1340	1340	O tesouro	O rei toma medidas para refazer o tesouro gasto na guerra.	coin	0	D	48			a confirmar
+hd482	1	1340	1340	Os concelhos	D. Afonso IV reforma a administração dos concelhos.	scroll	0	D	48			a confirmar
 1.59	1	1341	1341	As Canárias	Uma expedição com apoio português chega às Canárias.	ship	0			M2 486; RR 1171; FA1 271	Rui Ramos regista uma armada de reconhecimento às Canárias por volta de 1336.	
+hd483	1	1343	1343	Inquirições no Minho	Novas inquirições em Entre Douro e Minho.	scroll	0	D	48			a confirmar
+hd484	1	1345	1345	O rei e o bispo do Porto	D. Afonso IV entra em conflito com o bispo do Porto sobre o senhorio da cidade.	church	0	D	48			a confirmar
+hd485	1	1345	1345	As Canárias e o papa	Portugal tenta que o papa reconheça os seus direitos sobre as Canárias.	map	0	D	48			a confirmar
+hd486	1	1345	1345	Nasce D. Fernando	Nasce em Coimbra o infante D. Fernando, filho de D. Pedro.	crown	0	D	48			a confirmar
+hd488	1	1347	1347	A população diminui	A fome e a carestia fazem diminuir a população.	bell	0	D	48	M2 340		auto
 1.60	1	1348	1348	A Peste Negra	A epidemia chega ao reino e mata uma parte enorme da população.	bell	1	D	48	M2 249, 340; M3 215; OM1 ~158, ~179; RR 123, 124; HG 1348; DE 224	O Em Datas descreve a epidemia logo em 1347.	
+hd489	1	1349	1349	A lei dos trabalhadores	Depois da peste, a lei procura obrigar os trabalhadores rurais a servir pelos salários antigos.	scroll	0	D	48			a confirmar
+hd490	1	1349	1349	Travar a Igreja	O rei limita a passagem de terras para as mãos dos eclesiásticos.	scroll	0	D	48			a confirmar
+hd491	1	1353	1353	Comércio com Inglaterra	Um acordo alarga os privilégios dos mercadores portugueses em Inglaterra.	ship	0	D	48			a confirmar
 1.61	1	1355	1355	Inês de Castro	Inês de Castro é morta por ordem de D. Afonso IV. D. Pedro nunca o perdoará.	crown	1	D	48	M2 ~487, 488; OM1 ~179; RR 182, 184; HG 1385; DE 93, 99; FA1 273, 281		
+hd493	1	1355	1355	Pai contra filho	Depois da morte de Inês de Castro, D. Pedro revolta-se contra o pai. A guerra acaba em agosto.	swords	0	D	48	M2 ~487; RR 1172		auto
+hd495	1	1355	1355	Fome e peste	Voltam a fome e uma nova vaga de peste negra.	bell	0	D	49			a confirmar
 1.62	1	1357	1357	D. Pedro I	O rei justiceiro sobe ao trono e vinga a morte de Inês de Castro.	crown	0	D	49	OM1 ~140, ~180; RR 185, 194; FA1 ~278, 279		
+hd496	1	1357	1357	Nasce D. João	Nasce em Lisboa o futuro D. João I, filho natural de D. Pedro I.	crown	0	D	49	M2 495; RR 1048; FA1 283		auto
+hd498	1	1357	1357	O conde de Barcelos	D. Pedro I dá o condado de Barcelos a João Afonso Telo, com privilégios invulgares.	crown	0	D	49	M2 489		auto
+hd499	1	1358	1358	Paz com Castela	Os reis de Portugal e Castela reforçam a paz.	scroll	0	D	49	M8 306; RR 1172		auto
 1.103	1	1361	1361	O beneplácito régio	Nas Cortes de Elvas, D. Pedro I determina que os documentos do papa só valem no reino com autorização do rei.	scroll	0	D	49	M2 ~490; OM1 ~180; FA1 281		
+hd501	1	1361	1361	Nova peste	Novos surtos de peste negra fazem subir a mortalidade.	bell	0	D	49			a confirmar
+hd502	1	1363	1363	O Mestre de Avis	Com seis anos, o futuro D. João I é feito mestre da Ordem de Avis.	church	0	D	49			a confirmar
+hd503	1	1366	1366	Laços com Castela	D. Pedro I acerta casamentos para reforçar os laços com Castela.	crown	0	D	49	M8 306; RR 186		auto
 1.98	1	1367	1367	D. Fernando	Morre D. Pedro I e sobe ao trono o filho, D. Fernando. O seu reinado vai ser marcado pelas guerras com Castela.	crown	0	D	49	M2 ~490; RR 185, 1172; FA1 282; CH1 280		
 1.63	1	1369	1369	As guerras fernandinas	D. Fernando entra na primeira de três guerras contra Castela.	swords	0	D	50	M2 343, 491; OM1 ~163, ~180; RR 187, 1172; HG 1385; DE 150, 311; FA1 285, 286		
+hd506	1	1369	1369	A moeda quebrada	D. Fernando desvaloriza a moeda para pagar a guerra.	coin	0	D	50	M8 306; OM1 ~180; RR 1172		auto
 1.104	1	1371	1371	Leonor Teles	D. Fernando casa com D. Leonor Teles, já casada com um fidalgo. Lisboa revolta-se contra o casamento.	crown	0	D	50	M2 491; RR 187; HG 1385		
+hd507	1	1371	1371	A paz de Alcoutim	Portugal e Castela fazem a paz em Alcoutim.	scroll	0	D	50	M2 492; M8 306; RR 1172		auto
+hd510	1	1372	1372	O povo nas Cortes	Nas Cortes de Leiria, os procuradores do povo ganham um papel reconhecido.	ballot	0	D	50			a confirmar
+hd511	1	1372	1372	A paz de Tui	Portugal e Castela assinam nova paz em Tui.	scroll	0	D	51	M2 492; RR 1172		auto
+hd513	1	1372	1372	A segunda guerra fernandina	Pelo apoio à Inglaterra, Portugal volta à guerra com Castela.	swords	0	D	51			a confirmar
 1.64	1	1373	1373	A muralha de Lisboa	Depois de os castelhanos queimarem Lisboa, começa a muralha fernandina.	castle	0		51	M2 492, ~494; RR 1049, 1172; DE 155; FA1 291; CH1 342, 344		
 1.99	1	1373	1373	Tratado de Londres	No meio das guerras fernandinas, Portugal e Inglaterra assinam em Londres o primeiro tratado de aliança entre os dois reinos.	scroll	0	D	51	M2 492; RR 188, 1172; DE 350; FA1 ~290	Rui Ramos chama-lhe Tratado de Westminster. No ano anterior, o Tratado de Tagilde ligara D. Fernando ao duque de Lencastre.	
+hd514	1	1373	1373	A paz de Santarém	Derrotado, D. Fernando assina em Santarém uma paz humilhante com Castela.	scroll	0	D	51			a confirmar
+hd517	1	1373	1373	Revoltas nas cidades	Há protestos contra as guerras, a moeda desvalorizada e os impostos.	flame	0	D	51	M2 492		auto
+hd518	1	1373	1373	As muralhas	D. Fernando manda erguer ou reforçar muralhas nas principais cidades.	castle	0	D	51	M2 492		auto
+hd519	1	1374	1374	Concessões aos concelhos	O rei atende algumas exigências das elites dos concelhos.	scroll	0	D	52			a confirmar
 1.65	1	1375	1375	Lei das Sesmarias	D. Fernando obriga a cultivar as terras abandonadas depois da peste.	scroll	1	D	52	M2 470, 492; OM1 ~158; RR 1172; DE 224, 311; FA1 293		
+hd522	1	1377	1377	A marinha mercante	D. Fernando apoia a marinha mercante com leis e seguros para os navios.	ship	0	D	52	M2 ~383		auto
+hd523	1	1377	1377	A universidade em Lisboa	A universidade fixa-se em Lisboa, onde ficará até 1537.	book	0	D	52			a confirmar
+hd524	1	1380	1380	O tratado de Estremoz	Em Estremoz confirma-se a aliança com a Inglaterra.	scroll	0	D	52	M2 ~493; M8 386		auto
+hd526	1	1380	1380	O Grande Cisma	D. Fernando muda o apoio da Igreja portuguesa do papa de Avinhão para o de Roma.	church	0	D	52	RR 188		auto
+hd527	1	1381	1381	A terceira guerra fernandina	O rei de Castela invade Portugal.	swords	0	D	52			a confirmar
+hd528	1	1381	1381	Os ingleses em Portugal	Mercenários ingleses chegam para ajudar, mas pouco combatem e muito pilham.	helmet	0	D	52	M2 ~493; OM1 ~184; RR 1172; HG 1385		auto
 1.66	1	1383	1383	A crise	Morre D. Fernando sem filho varão. Lisboa revolta-se e o Mestre de Avis é chamado a defender o reino.	swords	1	D	52	M2 443, ~472; M3 312; OM1 ~140, ~186; RR 157, 187; HG 1385; DE 65, ~72		
 1.105	1	1383	1383	Tratado de Salvaterra	Em abril, D. Fernando casa a filha única, D. Beatriz, com o rei de Castela. Se o rei morrer sem filho varão, o reino pode passar para Castela.	scroll	0	D	52	M2 ~494; RR 189; HG 1385; DE 168; FA1 302		
+hd532	1	1383	1383	Os judeus afastados	A pedido dos concelhos, a regente D. Leonor Teles tira os judeus dos cargos públicos.	scroll	0	D	53	M2 ~6; OM1 ~186; RR 196; HG 1385		auto
+hd534	1	1383	1383	O bispo de Lisboa morto	Acusado de apoiar a regente e Castela, o bispo de Lisboa é assassinado pela população.	flame	0	D	53	FA3 318		auto
 1.67	1	1384	1384	Atoleiros e o cerco	Nuno Álvares vence em Atoleiros; Lisboa resiste a meses de cerco castelhano.	castle	0	D	54	M2 ~527; OM1 ~186; RR 200, 1173; HG 1385; DE 101, 168; CH1 578		
+hd535	1	1384	1384	O cerco de Lisboa	O rei de Castela cerca Lisboa, que resiste meses até a peste obrigar os sitiantes a partir.	castle	0	D	54			a confirmar
+hd537	1	1384	1384	Revoltas no Alentejo	Camponeses do Alentejo levantam-se contra os senhores que apoiavam Castela.	flame	0	D	54			a confirmar
 1.68	1	1385	1385	Aljubarrota	D. João I, aclamado nas Cortes de Coimbra, e Nuno Álvares Pereira vencem Castela.	swords	1	D	54	M2 367, 476; OM1 ~188; RR 202, 218; HG 1385; DE 169, 247; FA2 10, 21		
 1.69	1	1386	1386	Tratado de Windsor	Portugal e Inglaterra firmam a aliança mais antiga ainda em vigor.	scroll	1	D	54	M2 499, 524; RR 203, 1173; HG 1385; DE 151, 350; TG 109; FA2 19		
+hd542	1	1386	1386	O regente de Castela	Os reis de Castela, que se diziam reis de Portugal, nomeiam um regente em seu nome.	crown	0	D	54			a confirmar
+hd544	1	1386	1386	Recompensar os fiéis	D. João I dá terras e cargos aos que o apoiaram na crise.	crown	0	D	54			a confirmar
 1.70	1	1387	1387	Filipa de Lencastre	D. João I casa com a princesa inglesa, mãe da «ínclita geração».	crown	0	D	54	RR 1173; HG 1385; DE 102; FA2 20		
 1.71	1	1388	1388	O mosteiro da Batalha	Começa a construção do mosteiro que celebra Aljubarrota.	church	0	D	54	M2 ~498; OM1 ~154		
+hd548	1	1389	1389	As Cortes de 1389	Nas Cortes de Lisboa, D. João I faz aprovar leis que reforçam o poder do rei.	ballot	0	D	55	M2 414; OM1 129		auto
+hd549	1	1391	1391	Leis de costumes	O rei renova as leis que separavam cristãos, judeus e mouros.	scroll	0	D	55			a confirmar
+hd550	1	1391	1391	Nasce D. Duarte	Nasce em Viseu o infante D. Duarte, herdeiro do trono.	crown	0	D	55			a confirmar
+hd551	1	1392	1392	A administração do rei	Continua a organização dos serviços da coroa.	scroll	0	D	55	M8 306; FA3 341		auto
+hd552	1	1393	1393	O papa recompensa	O papa de Roma concede favores ao rei em troca do apoio na luta contra Avinhão.	church	0	D	56	DE 132; FA1 356		auto
+hd553	1	1395	1395	Confirmar os títulos	O rei manda verificar os títulos de propriedade e os direitos dos senhores.	scroll	0	D	56			a confirmar
+hd554	1	1396	1396	Tréguas com Castela	Depois de anos de pequenos combates na fronteira, Portugal e Castela fazem tréguas.	scroll	0	D	56			a confirmar
+hd555	1	1401	1401	A Casa de Bragança	O casamento do conde de Barcelos com a filha de Nuno Álvares dá origem ao maior património senhorial do reino.	crown	0	D	56	M8 306; RR 205		auto
+hd557	1	1402	1402	O bom governo	O rei toma medidas sobre preços e abastecimento, segundo os costumes medievais de bom governo.	coin	0	D	57			a confirmar
+hd558	1	1402	1402	Novas tréguas	Portugal e Castela prolongam as tréguas.	scroll	0	D	57	M2 499; HG 1415		auto
+hd559	1	1402	1402	O Porto para o rei	Acaba o senhorio do bispo sobre o Porto: a cidade passa para o rei.	church	0	D	57			a confirmar
+hd561	1	1404	1404	Coutos de homiziados	O rei cria coutos onde criminosos podem viver a salvo, para povoar terras de fronteira.	scroll	0	D	58	FA3 491		auto
+hd562	1	1408	1408	O pedido nas Cortes	A partir das Cortes de Évora, a coroa passa a pedir regularmente subsídios aos povos.	ballot	0	D	58			a confirmar
 1.72	1	1411	1411	A paz com Castela	Portugal e Castela fazem as pazes de Ayllón.	scroll	0	D	58	M2 497; RR 206, 243; HG 1385; DE 315		
+hd563	1	1411	1411	A paz de Segóvia	Portugal e Castela assinam em Segóvia a paz que termina a longa guerra.	scroll	0	D	58	M8 529; HG 1415		auto
+hd564	1	1411	1411	O primeiro engenho de papel	É dada licença para um engenho de papel no rio Lis, em Leiria.	paper	0	D	58			a confirmar
+hd565	1	1412	1412	D. Duarte no governo	D. Duarte começa a governar ao lado do pai.	crown	0	D	58			a confirmar
+hd566	1	1412	1412	Granada	D. João I oferece-se para ajudar na conquista de Granada.	swords	0	D	58			a confirmar
+hd567	1	1412	1412	Falta pão	Uma crise de cereais traz carestia e fome.	bell	0	D	58			a confirmar
+hd568	1	1412	1412	O livro de D. Duarte	D. Duarte escreve o Livro da Ensinança de Bem Cavalgar Toda a Sela.	book	0	D	58			a confirmar
+hd569	1	1413	1413	Espiões em Ceuta	O prior do Hospital passa por Ceuta e traz informações que animam o rei a atacar.	ship	0	D	58			a confirmar
+hd570	1	1414	1414	Proibido vender aos mouros	Fica proibido levar alimentos e outros bens para terras de mouros.	scroll	0	D	58			a confirmar
+hd571	1	1414	1414	Preparativos secretos	Os infantes preparam em segredo a expedição contra Ceuta.	ship	0	D	58			a confirmar
 1.73	1	1415	1415	Conquista de Ceuta	A tomada da cidade no Norte de África abre a expansão portuguesa.	ship	1	D	58	M2 370, ~393; M3 ~42, 237; OM1 ~191; RR 208, 221; DE 44, 92; TG 66, 110		
+hd573	1	1415	1415	Morre D. Filipa	Em vésperas da partida para Ceuta, a rainha D. Filipa de Lencastre morre de peste.	crown	0	D	58	RR 259; HG 1089; DE 344		auto
+hd574	1	1415	1415	A armada parte	Mais de duzentos navios saem de Lisboa rumo a Ceuta.	ship	0	D	58	RR 259		auto
+hd578	1	1415	1415	A mesquita de Ceuta	A mesquita de Ceuta é convertida em igreja e o rei arma cavaleiros os filhos.	church	0	D	58			a confirmar
+hd579	1	1415	1415	D. Pedro de Meneses	D. Pedro de Meneses fica a defender Ceuta.	castle	0	D	58			a confirmar
+hd580	1	1415	1415	Os primeiros duques	D. Pedro e D. Henrique tornam-se duques de Coimbra e de Viseu, os primeiros do reino.	crown	0	D	58	DE 92; FA3 169		auto
+hd581	1	1415	1415	Os cambistas	Uma lei restringe os cambistas a Lisboa e ao Porto.	coin	0	D	58			a confirmar
+hd583	1	1415	1415	Expedições às Canárias	O infante D. Henrique manda expedições às Canárias.	ship	0	D	59			a confirmar
+hd584	1	1415	1415	O Livro da Montaria	Fica escrito o Livro da Montaria, atribuído a D. João I.	book	0	D	59	M8 308; OM1 ~168		auto
+hd585	1	1416	1416	D. Henrique e Ceuta	O infante D. Henrique fica encarregado de abastecer e defender Ceuta.	castle	0	D	59			a confirmar
 1.74	1	1418	1418	Porto Santo	João Gonçalves Zarco e Tristão Vaz chegam a Porto Santo.	ship	0	D	60	FA2 30	Fortunato de Almeida diz que Zarco e Tristão Vaz voltaram a Porto Santo em 1419, o que pressupõe a viagem anterior.	
+hd587	1	1418	1418	Fome	Nova crise de cereais e fome.	bell	0	D	59			a confirmar
+hd588	1	1418	1418	Ceuta cercada	Forças marroquinas cercam Ceuta.	castle	0	D	59			a confirmar
+hd589	1	1418	1418	Os corregedores	É revisto o regimento dos corregedores.	scroll	0	D	59	M2 ~518		auto
+hd590	1	1418	1418	A diocese de Ceuta	O papa cria a diocese de Ceuta.	church	0	D	59	RR 216; FA3 85		auto
+hd591	1	1418	1418	Cruzada em África	O papa pede à cristandade que ajude D. João I na guerra em África.	church	0	D	59	RR 216; FA3 85		auto
+hd592	1	1418	1418	Fernão Lopes	Fernão Lopes já guarda o arquivo da Torre do Tombo.	book	0	D	59			a confirmar
+hd593	1	1418	1418	A Virtuosa Benfeitoria	O infante D. Pedro escreve o Livro da Virtuosa Benfeitoria.	book	0	D	59			a confirmar
 1.75	1	1419	1419	A Madeira	Navegadores ao serviço do infante D. Henrique chegam à Madeira e começa o povoamento.	ship	1	D	60	M2 499; OM1 ~214; RR 1173; HG 1425; TG 110		
+hd595	1	1419	1419	Indulgências para Ceuta	O papa dá indulgências a quem for defender Ceuta.	church	0	D	60	FA3 85		auto
+hd597	1	1419	1419	Gibraltar	D. Henrique pensa tomar Gibraltar, mas o mau tempo impede-o.	ship	0	D	60	M2 ~215; DE 109		auto
+hd598	1	1419	1419	Os Sete Primeiros Reis	É escrita a Crónica dos Sete Primeiros Reis de Portugal.	book	0	D	60			a confirmar
+hd600	1	1420	1420	D. Henrique e a Ordem de Cristo	O papa entrega a D. Henrique a administração da Ordem de Cristo, cujas rendas vão pagar as viagens.	church	0	D	60			a confirmar
+hd601	1	1420	1420	Jácome de Maiorca	Chega a Portugal o cartógrafo Jácome de Maiorca.	map	0	D	60			a confirmar
+hd602	1	1420	1420	O bispado de Ceuta	Uma bula fixa os limites do bispado de Ceuta.	church	0	D	60	OM1 ~208; HG 1514		auto
+hd603	1	1421	1421	Além do cabo Não	Começam as tentativas de passar o cabo Não.	ship	0	D	60			a confirmar
+hd604	1	1421	1421	A catedral de Ceuta	A igreja de Ceuta é elevada a catedral.	church	0	D	60	FA3 87		auto
+hd605	1	1421	1421	Monopólios do infante	D. Henrique recebe o monopólio de uma pescaria no Tejo.	coin	0	D	60			a confirmar
+hd606	1	1422	1422	A era de Cristo	Os documentos deixam de contar os anos pela era de César e passam a contá-los a partir do nascimento de Cristo.	scroll	0	D	60	M8 308; FA2 38		auto
+hd607	1	1422	1422	Ceuta e o papa	O papa põe Ceuta sob proteção pontifícia.	church	0	D	60			a confirmar
+hd608	1	1422	1422	Sesmarias do infante	D. Henrique pode dar terras suas e da Ordem de Cristo em sesmaria.	scroll	0	D	60			a confirmar
+hd609	1	1422	1422	O rol dos besteiros	É reformado o rol dos besteiros do conto, que mostra quantos moradores tinha cada terra.	scroll	0	D	60	M2 350; RR 1051; FA3 ~240		auto
+hd611	1	1424	1424	Grã-Canária	Uma frota de D. Henrique tenta, sem êxito, conquistar a Grã-Canária.	ship	0	D	60	M8 308; FA2 91; FA3 ~759		auto
+hd612	1	1424	1424	As Canárias e o papa	O papa reconhece direitos a Portugal sobre as ilhas das Canárias ainda não cristianizadas.	church	0	D	60	M8 308		auto
+hd613	1	1424	1424	As Sete Partidas	O infante D. Pedro parte numa longa viagem pela Europa, que dura quatro anos.	map	0	D	60			a confirmar
+hd614	1	1424	1424	A carta de Pizzigano	Uma carta náutica italiana mostra as costas da Europa e de África e as ilhas atlânticas.	map	0	D	60			a confirmar
+hd616	1	1425	1425	Mais Canárias	Nova expedição às Canárias.	ship	0	D	60			a confirmar
+hd617	1	1425	1425	Povoar a Madeira	Começa o povoamento efetivo da Madeira e do Porto Santo.	ship	0	D	60			a confirmar
+hd618	1	1425	1425	A carta de Bruges	O infante D. Pedro escreve a D. Duarte uma carta com conselhos de governo.	paper	0	D	60			a confirmar
+hd619	1	1426	1426	O papa queixa-se	O papa estranha que os bispos não reajam às interferências do rei.	church	0	D	60			a confirmar
+hd620	1	1426	1426	Concílio de Braga	Reúne-se em Braga um concílio em defesa das liberdades da Igreja.	church	0	D	60			a confirmar
+hd621	1	1426	1426	Gonçalo Velho	Frei Gonçalo Velho navega pela costa africana.	ship	0	D	61	FA3 766		auto
 1.76	1	1427	1427	Os Açores	As primeiras ilhas dos Açores são avistadas; o povoamento começa poucos anos depois.	ship	1	D	61	M2 499; OM1 ~214; RR 273, 1173; DE 414		
+hd622	1	1427	1427	Antão Gonçalves	Nova expedição contra a Grã-Canária.	ship	0	D	61	OM1 ~214		auto
+hd624	1	1427	1427	A concordata de 1427	Uma concordata de 94 artigos resolve as questões entre o rei e os bispos.	church	0	D	61			a confirmar
+hd625	1	1428	1428	D. Duarte casa	D. Duarte casa com D. Leonor de Aragão.	crown	0	D	61			a confirmar
+hd626	1	1428	1428	O livro de Marco Polo	O infante D. Pedro traz de Veneza o livro de Marco Polo e um mapa-múndi.	book	0	D	61			a confirmar
+hd627	1	1428	1428	O sabão	D. Henrique recebe facilidades para fazer sabão em Lisboa.	coin	0	D	61			a confirmar
+hd628	1	1430	1430	A Prússia	Começa o comércio com a Prússia.	ship	0	D	61			a confirmar
+hd629	1	1431	1431	Medina del Campo	Portugal e Castela assinam a paz de Medina del Campo.	scroll	0	D	61	DE 414		auto
+hd630	1	1431	1431	Santa Maria	Gonçalo Velho reconhece a ilha de Santa Maria, nos Açores.	map	0	D	61			a confirmar
+hd631	1	1431	1431	Morre Nuno Álvares	Morre D. Nuno Álvares Pereira, o Santo Condestável.	church	0	D	61			a confirmar
+hd632	1	1431	1431	D. Duarte assina	O infante D. Duarte já assina cartas em nome do rei.	crown	0	D	61			a confirmar
+hd633	1	1431	1431	A crónica do Condestável	Um autor anónimo escreve a Crónica do Condestável.	book	0	D	61	DE 101		auto
+hd635	1	1432	1432	Os aforamentos	Os aforamentos perpétuos de bens da coroa não podem ser divididos.	scroll	0	D	61			a confirmar
+hd636	1	1432	1432	Nasce D. Afonso V	Nasce em Sintra o futuro D. Afonso V.	crown	0	D	61			a confirmar
+hd637	1	1432	1432	São Miguel	É provavelmente descoberta a ilha de São Miguel.	map	0	D	61			a confirmar
+hd638	1	1432	1432	O povoamento dos Açores	Gonçalo Velho desembarca em Santa Maria para começar o povoamento.	ship	0	D	61			a confirmar
 1.77	1	1433	1433	D. Duarte	Começa o reinado do rei filósofo, autor do «Leal Conselheiro».	book	0	D	62	M2 387, 415; OM1 ~191; RR 214, 263; DE 414; FA2 ~48, 62		
+hd641	1	1433	1433	Cortes de Leiria-Santarém	D. Duarte reúne as suas primeiras Cortes.	ballot	0	D	62	M2 ~342; FA3 508		auto
+hd642	1	1433	1433	Gil Eanes falha	Gil Eanes tenta dobrar o Bojador, sem conseguir.	ship	0	D	62			a confirmar
+hd643	1	1433	1433	As presas	D. Henrique fica com as presas dos navios que armar.	ship	0	D	62			a confirmar
+hd644	1	1433	1433	A Madeira do infante	D. Duarte doa a Madeira, o Porto Santo e as Desertas ao infante D. Henrique.	map	0	D	62	DE 414		auto
+hd645	1	1433	1433	Nasce D. Fernando	Nasce o infante D. Fernando, que D. Henrique virá a adotar.	crown	0	D	62			a confirmar
+hd646	1	1433	1433	Gil Eanes, escrivão	Gil Eanes é feito escrivão dos navios do porto de Lisboa.	ship	0	D	62			a confirmar
+hd647	1	1433	1433	O exclusivo do sabão	D. Henrique obtém o exclusivo do sabão.	coin	0	D	62			a confirmar
 1.78	1	1434	1434	O Cabo Bojador	Gil Eanes passa o cabo que se julgava intransponível.	ship	1	D	62	OM1 ~215; RR 267, 269; HG 1415		
 1.106	1	1434	1434	A Lei Mental	D. Duarte promulga a lei que impede as terras doadas pela coroa de passar a filhas e a parentes afastados.	scroll	0	D	62	M2 529; OM1 129; RR 206; TG 52; DE 130		
+hd649	1	1434	1434	Fernão Lopes, cronista	D. Duarte encarrega Fernão Lopes de escrever as crónicas dos reis de Portugal.	book	0	D	62	RR 25		auto
+hd650	1	1434	1434	Canárias outra vez	D. Henrique promove nova expedição às Canárias.	ship	0	D	62			a confirmar
+hd651	1	1434	1434	Em busca do Preste João	Três portugueses viajam pelo interior africano à procura do Preste João.	map	0	D	62			a confirmar
+hd652	1	1434	1434	Os capitães de Ceuta	É dado regimento aos capitães de Ceuta.	scroll	0	D	62			a confirmar
+hd654	1	1434	1434	O infante no Algarve	D. Henrique fixa-se no Sul do país.	castle	0	D	62			a confirmar
+hd655	1	1435	1435	Angra dos Ruivos	Gil Eanes e Baldaia passam de novo o Bojador e chegam à Angra dos Ruivos.	ship	0	D	62			a confirmar
+hd656	1	1436	1436	As Cortes de Évora	Nas Cortes de Évora anuncia-se uma expedição militar a África.	ballot	0	D	62			a confirmar
+hd657	1	1436	1436	Rio do Ouro	Baldaia chega à Pedra da Galé e explora o Rio do Ouro.	ship	0	D	62	M8 308; FA3 1		auto
+hd658	1	1436	1436	O herdeiro do infante	D. Henrique adota o sobrinho D. Fernando e faz dele herdeiro.	crown	0	D	62			a confirmar
+hd659	1	1436	1436	Bula sobre Marrocos	O papa estimula a conquista de Marrocos e reconhece as Canárias a Castela.	church	0	D	62			a confirmar
+hd660	1	1436	1436	Fome	Nova crise de cereais.	bell	0	D	62			a confirmar
 1.79	1	1437	1437	O desastre de Tânger	O ataque a Tânger falha e o infante D. Fernando fica refém, até morrer em Fez.	swords	1	D	62	M2 ~330, ~526; OM1 ~191, ~292; RR 215, 256; DE 319, 414		
+hd662	1	1437	1437	O Leal Conselheiro	D. Duarte escreve o Leal Conselheiro.	book	0	D	63			a confirmar
 1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0	D	63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62		
+hd663	1	1438	1438	D. Fernando em Fez	O infante D. Fernando, refém, é levado para Fez.	castle	0	D	63			a confirmar
+hd664	1	1438	1438	As Cortes de Leiria	As Cortes discutem o que fazer depois de Tânger: devolver Ceuta ou deixar o infante cativo.	ballot	0	D	63			a confirmar
+hd665	1	1438	1438	Morre D. Duarte	D. Duarte morre em Tomar, provavelmente de peste.	crown	0	D	63			a confirmar
+hd666	1	1438	1438	A regência de D. Leonor	Por testamento, a rainha D. Leonor fica regente.	crown	0	D	63			a confirmar
+hd667	1	1438	1438	Contra a rainha	Os concelhos e parte da nobreza opõem-se à regência de D. Leonor.	flame	0	D	63	DE 92		auto
+hd668	1	1438	1438	As Cortes de Torres Novas	As Cortes juram D. Afonso V e discutem a regência, sem solução que agrade.	ballot	0	D	63	M2 446; RR 220; DE 92; FA3 64		auto
+hd670	1	1438	1438	André Dias	Morre por esta altura Mestre André Dias, autor de poesia religiosa.	book	0	D	63	M2 ~502		auto
+hd672	1	1439	1439	Estudar lá fora	Muitos estudantes vão acabar os estudos em Bolonha, Paris ou Oxford.	book	0	D	63	M2 ~502; RR 228; FA3 299		auto
+hd673	1	1439	1439	Madeira para os navios	D. Henrique pode cortar madeira nos pinhais para os seus navios.	ship	0	D	63			a confirmar
+hd674	1	1439	1439	A carta de Valseca	Uma carta náutica de Maiorca já mostra as nove ilhas dos Açores.	map	0	D	63	DE 235; FA2 73		auto
+hd676	1	1439	1439	Isenções na Madeira	Os moradores da Madeira, Porto Santo e Desertas ficam isentos de sisas.	scroll	0	D	64			a confirmar
+hd677	1	1439	1439	Ovelhas nos Açores	O infante manda lançar ovelhas nas ilhas dos Açores antes do povoamento.	ship	0	D	64			a confirmar
+hd678	1	1439	1439	O regente confirmado	O jovem D. Afonso V confirma a regência do tio D. Pedro.	crown	0	D	64			a confirmar
+hd679	1	1440	1440	Alcaide de Lisboa	D. Pedro entrega a alcaidaria de Lisboa ao amigo Álvaro Vaz de Almada.	castle	0	D	64	FA3 333		auto
+hd680	1	1440	1440	Mais Canárias	Nova expedição às Canárias.	ship	0	D	64			a confirmar
+hd681	1	1440	1440	O primeiro convento da Madeira	Os franciscanos fundam o primeiro convento na Madeira.	church	0	D	64			a confirmar
+hd682	1	1440	1440	Machico	Tristão Vaz Teixeira recebe a capitania de Machico, na Madeira.	map	0	D	64	M4 355; RR 272; DE 320		auto
 1.107	1	1441	1441	O cabo Branco	Nuno Tristão chega ao cabo Branco. No mesmo ano, as primeiras pessoas capturadas na costa africana são levadas para Portugal.	ship	0	D	64	M2 354; OM1 ~217; HG 1425; DE 300		
+hd684	1	1441	1441	A caravela	Começa a usar-se a caravela nas viagens de descoberta.	ship	0	D	64			a confirmar
+hd686	1	1441	1441	O moinho de papel	Começa a funcionar em Leiria o primeiro moinho de papel.	paper	0	D	64			a confirmar
+hd687	1	1442	1442	Indulgências	O papa concede indulgências a quem defenda Ceuta.	church	0	D	64			a confirmar
+hd688	1	1442	1442	A Ordem de Cristo em África	Novas indulgências para as expedições da Ordem de Cristo.	church	0	D	64			a confirmar
+hd689	1	1442	1442	O duque de Bragança	O conde de Barcelos recebe Bragança e o título de duque.	crown	0	D	64	M8 308; RR 1173		auto
+hd690	1	1442	1442	Morre o infante D. João	Morre o infante D. João, filho de D. João I.	crown	0	D	64			a confirmar
+hd691	1	1442	1442	A feira de Pombal	É criada uma feira franca anual em Pombal.	coin	0	D	64			a confirmar
+hd692	1	1442	1442	O primeiro ouro	Antão Gonçalves volta do Rio do Ouro com ouro e cativos.	gold	0	D	64	M8 308		auto
+hd693	1	1443	1443	Arguim	Nuno Tristão chega às ilhas do golfo de Arguim.	ship	0	D	64	FA2 76		auto
+hd694	1	1443	1443	Colonos nos Açores	Já há colonos nos Açores, isentos de impostos por cinco anos.	ship	0	D	64			a confirmar
+hd695	1	1443	1443	Morre o infante cativo	D. Fernando morre em Fez, sem ter sido resgatado.	church	0	D	64			a confirmar
+hd696	1	1443	1443	O monopólio do infante	Ninguém pode passar o Bojador sem licença de D. Henrique.	scroll	0	D	64	OM1 ~225; RR 270; HG 1468; DE 414		auto
+hd698	1	1443	1443	Sagres	D. Henrique recebe Gouveia e o promontório de Sagres.	castle	0	D	65			a confirmar
 1.82	1	1444	1444	Lagos, 1444	São vendidos em Lagos africanos escravizados trazidos pelas caravelas. Começa o tráfico atlântico.	scroll	1	D	65	M3 468; DE 414; FA2 77		
+hd699	1	1444	1444	A companhia de Lagos	Lançarote de Lagos forma uma companhia para o comércio africano.	ship	0	D	65	FA3 766		auto
+hd700	1	1444	1444	Rumo a Arguim	Seis caravelas partem de Lagos para o golfo de Arguim.	ship	0	D	65	FA3 766		auto
+hd703	1	1444	1444	Lançarote, almirante	Lançarote Pessanha recebe o almirantado.	ship	0	D	65			a confirmar
+hd705	1	1444	1444	Cabo Verde	Dinis Dias chega ao cabo Verde.	ship	0	D	65	RR 1173		auto
+hd706	1	1444	1444	Isenções nas ilhas	Os moradores das ilhas do infante recebem privilégios.	scroll	0	D	65			a confirmar
+hd707	1	1444	1444	De novo ao Rio do Ouro	D. Henrique manda três caravelas ao Rio do Ouro.	ship	0	D	65			a confirmar
+hd708	1	1444	1444	Primaz de África	O bispo de Ceuta recebe o título de primaz de África.	church	0	D	65			a confirmar
+hd709	1	1444	1444	A feira de Viseu	É criada uma feira franca em Viseu.	coin	0	D	65			a confirmar
+hd710	1	1444	1444	Só com licença	Nenhum navio pode ir às Canárias sem licença do infante.	scroll	0	D	66			a confirmar
+hd711	1	1444	1444	Avis independente	A Ordem de Avis separa-se da ordem castelhana de Calatrava.	church	0	D	66			a confirmar
 1.81	1	1445	1445	Arguim	Na ilha de Arguim, na costa da atual Mauritânia, nasce a primeira feitoria portuguesa em África. A fortaleza começa a ser erguida em 1449.	ship	0	D	66	HG 1425; FA2 77	Data revista (antes 1443, ano em que as caravelas lá chegaram): a História Global dá 1445 para a feitoria e Fortunato de Almeida 1449 para a fortaleza.	
+hd712	1	1445	1445	Morre D. Leonor	Morre em Toledo a rainha D. Leonor, que fugira para Castela.	crown	0	D	66			a confirmar
+hd713	1	1445	1445	Cabo dos Mastros	Álvaro Fernandes chega ao cabo dos Mastros.	ship	0	D	66			a confirmar
+hd714	1	1445	1445	Pelo Rio do Ouro	João Fernandes entra pelo Rio do Ouro à procura de notícias do Preste João.	map	0	D	66	FA2 78		auto
+hd716	1	1445	1445	Gonçalo de Sintra	Gonçalo de Sintra descobre uma angra onde morre a combater.	ship	0	D	66	FA3 766		auto
+hd717	1	1445	1445	Rendas para Ceuta	O papa dá rendas de outras igrejas à de Ceuta.	church	0	D	66	HG 1514		auto
+hd718	1	1445	1445	O rio Gâmbia	Vicente Dias leva Cadamosto e chega ao rio Gâmbia.	ship	0	D	66	FA2 79; FA3 214		auto
+hd719	1	1445	1445	O pastel	D. Henrique recebe o monopólio vitalício do pastel, planta para tingir.	coin	0	D	66			a confirmar
+hd720	1	1445	1445	Tider	Uma expedição sai de Lagos contra a ilha de Tider.	swords	0	D	66	FA3 766		auto
+hd721	1	1445	1445	Governador de Ceuta	O conde de Arraiolos torna-se governador de Ceuta.	castle	0	D	66			a confirmar
+hd722	1	1445	1445	Bragança contra D. Pedro	O duque de Bragança rompe com o meio-irmão, o regente D. Pedro.	crown	0	D	66			a confirmar
+hd723	1	1445	1445	Fome	Nova crise de cereais, até 1446.	bell	0	D	66			a confirmar
 1.83	1	1446	1446	Ordenações Afonsinas	Fica pronta a primeira grande compilação das leis do reino.	book	0	D	66	M3 ~80; RR 1173; DE 414	O Em Datas dá a publicação em 1447.	
+hd724	1	1446	1446	O rei maior	Aos 14 anos, D. Afonso V atinge a maioridade.	crown	0	D	66			a confirmar
+hd725	1	1446	1446	Louvor ao regente	D. Afonso V agradece ao tio D. Pedro o modo como governou.	scroll	0	D	66			a confirmar
+hd726	1	1446	1446	O casamento do rei	As Cortes de Lisboa aprovam o casamento de D. Afonso V com D. Isabel, filha de D. Pedro.	crown	0	D	66			a confirmar
+hd727	1	1446	1446	Os Mandingas	Estêvão Afonso chega ao rio Gâmbia, terra dos Mandingas.	ship	0	D	66			a confirmar
+hd728	1	1446	1446	Casamansa	Álvaro Fernandes chega ao rio Casamansa.	ship	0	D	66	M8 308; RR 1173; FA2 80		auto
+hd730	1	1446	1446	O rio Geba	João Infante descobre o rio Geba, na atual Guiné-Bissau.	ship	0	D	66	FA2 87		auto
+hd731	1	1446	1446	Morre Nuno Tristão	Nuno Tristão chega ao rio Nunez, onde morre em combate.	ship	0	D	66	FA2 87		auto
+hd732	1	1446	1446	Convento em Santa Maria	Os franciscanos fundam o primeiro convento dos Açores.	church	0	D	66			a confirmar
+hd733	1	1446	1446	Cinquenta caravelas	Segundo Zurara, 51 caravelas foram nesse ano à Guiné.	ship	0	D	66			a confirmar
+hd734	1	1446	1446	Perestrelo	Bartolomeu Perestrelo recebe a capitania do Porto Santo.	map	0	D	66	DE 105		auto
+hd735	1	1447	1447	As Cortes de Évora	As Cortes votam dinheiro para o casamento real.	ballot	0	D	66			a confirmar
+hd736	1	1447	1447	Isenções para D. Pedro	O antigo regente recebe isenções para as mercadorias dos seus moradores.	scroll	0	D	66			a confirmar
+hd738	1	1447	1447	Ilha dos Bancos	Álvaro Fernandes chega à ilha dos Bancos.	ship	0	D	66			a confirmar
+hd739	1	1447	1447	André Bianco	O cartógrafo André Bianco passa por Lisboa.	map	0	D	66			a confirmar
+hd740	1	1448	1448	Bragança ganha força	O duque de Bragança e o filho ganham influência junto do rei.	crown	0	D	66	FA2 ~63		auto
+hd741	1	1448	1448	D. Pedro afastado	O antigo regente é afastado do governo.	crown	0	D	66			a confirmar
+hd742	1	1448	1448	D. Pedro em Coimbra	D. Pedro retira-se para o ducado de Coimbra e as relações com o rei degradam-se.	castle	0	D	67			a confirmar
+hd743	1	1448	1448	Sagres confirmada	É confirmada a doação de Sagres ao infante.	scroll	0	D	67			a confirmar
 1.84	1	1449	1449	Alfarrobeira	O infante D. Pedro, antigo regente, morre na batalha contra as tropas de D. Afonso V.	swords	1	D	67	M2 418, 480; OM1 ~193; RR 223, 225; DE 39, 92; FA2 45		
+hd747	1	1449	1449	As Berlengas	O rei dá as Berlengas e o Baleal a D. Henrique.	map	0	D	67			a confirmar
+hd749	1	1449	1449	O filho de D. Pedro foge	O filho do antigo regente parte para Castela e perde os seus cargos.	crown	0	D	67			a confirmar
+hd750	1	1450	1450	Bula de Nicolau V	O papa concede a D. Afonso V as terras descobertas por D. Henrique.	church	0	D	67			a confirmar
+hd751	1	1450	1450	Jácome de Bruges	Um flamengo, Jácome de Bruges, recebe a capitania da Terceira.	map	0	D	67	FA3 478		auto
+hd752	1	1450	1450	O Funchal	João Gonçalves Zarco recebe a capitania do Funchal.	map	0	D	67			a confirmar
+hd753	1	1450	1450	O coral	D. Henrique recebe o exclusivo da pesca do coral.	coin	0	D	67			a confirmar
+hd754	1	1450	1450	D. Henrique em Ceuta	O infante passa a governar Ceuta.	castle	0	D	67			a confirmar
+hd755	1	1450	1450	O papa censura	O papa estranha a forma desumana como fora tratado o corpo do infante D. Pedro.	church	0	D	67			a confirmar
+hd756	1	1450	1450	Zurara, cronista	Gomes Eanes de Zurara sucede a Fernão Lopes como cronista do reino.	book	0	D	68	M8 308; OM1 ~168; RR 251; DE 358		auto
+hd757	1	1450	1450	A tomada de Ceuta	Zurara escreve a Crónica da Tomada de Ceuta.	book	0	D	68	M8 308; OM1 ~168		auto
+hd760	1	1451	1451	Moinhos de vento	O infante pode construir moinhos de vento em Santarém.	scroll	0	D	68			a confirmar
+hd761	1	1451	1451	As Cortes de Santarém	D. Afonso V reúne Cortes para pedir dinheiro para o casamento da irmã com o imperador.	ballot	0	D	68	FA2 58		auto
+hd762	1	1451	1451	Contra o luxo	Os procuradores pedem uma lei contra o luxo.	scroll	0	D	68			a confirmar
+hd763	1	1451	1451	Os recursos dos fidalgos	Os recursos das terras dos fidalgos passam a ser julgados na Casa do Cível.	scroll	0	D	68			a confirmar
 1.108	1	1452	1452	As Flores e o Corvo	Diogo de Teive reconhece as ilhas mais ocidentais dos Açores, as Flores e o Corvo.	map	0	D	68	M2 479; OM1 ~221; RR 273		
+hd764	1	1452	1452	Convento em Angra	Os franciscanos fundam um convento em Angra.	church	0	D	68			a confirmar
+hd765	1	1452	1452	As Canárias	Castela manda negociar a questão das Canárias.	scroll	0	D	68	RR 1053		auto
+hd768	1	1452	1452	Santa Maria de Belém	D. Henrique manda erguer a ermida de Santa Maria de Belém, no Restelo.	church	0	D	68			a confirmar
+hd769	1	1452	1452	O perdão	D. Afonso V perdoa aos populares das terras do antigo regente.	scroll	0	D	68	M4 331; FA3 736		auto
+hd770	1	1452	1452	Conquistar aos infiéis	O papa autoriza D. Afonso V a conquistar terras de infiéis.	church	0	D	68	HG 1514; FA3 98		auto
+hd773	1	1452	1452	Fome	Crise de cereais e fome, até 1455.	bell	0	D	68			a confirmar
+hd774	1	1453	1453	O regresso do filho	O filho de D. Pedro volta a Portugal e recupera o mestrado de Avis.	church	0	D	68			a confirmar
+hd775	1	1453	1453	Cid de Sousa	Uma expedição não passa além do cabo dos Mastros.	ship	0	D	68			a confirmar
+hd777	1	1453	1453	A crónica da Guiné	Zurara escreve a Crónica do Descobrimento e Conquista da Guiné.	book	0	D	68			a confirmar
+hd778	1	1453	1453	O Estudo de S. Francisco	O estudo dos franciscanos de Lisboa é equiparado à universidade.	book	0	D	68	M2 ~539; M8 308		auto
+hd779	1	1453	1453	Constantinopla	A queda de Constantinopla lança na Europa um apelo à cruzada.	church	0	D	68	M2 ~505; OM1 ~292; RR 232; HG 711		auto
+hd780	1	1454	1454	Fernão Lopes reforma-se	Velho e cansado, Fernão Lopes deixa o cargo.	book	0	D	68	DE 354		auto
+hd781	1	1454	1454	Cadamosto	O infante contrata o veneziano Cadamosto para as suas viagens.	ship	0	D	68	FA2 93		auto
+hd783	1	1454	1454	A Guiné e Castela	Castela envia uma embaixada sobre a conquista da Guiné.	scroll	0	D	68			a confirmar
 1.100	1	1455	1455	A bula Romanus Pontifex	O papa Nicolau V reconhece aos reis de Portugal o exclusivo da navegação e do comércio na costa africana já descoberta e na que se viesse a descobrir.	scroll	0	D	69	RR 1174; HG 1514; TG 67		
+hd787	1	1455	1455	O corso	D. Afonso V legaliza o corso.	ship	0	D	69			a confirmar
+hd788	1	1455	1455	Reabilitar os vencidos	O rei limpa da acusação de traição os partidários de D. Pedro.	scroll	0	D	69	RR 1174		auto
+hd790	1	1455	1455	As Cortes de 1455	É a última vez que as Cortes se queixam da falta de população.	ballot	0	D	69			a confirmar
+hd791	1	1455	1455	Nasce D. João II	Nasce em Lisboa o infante D. João, futuro D. João II.	crown	0	D	69			a confirmar
+hd792	1	1455	1455	O herdeiro jurado	Novas Cortes juram o príncipe herdeiro.	ballot	0	D	69			a confirmar
+hd793	1	1455	1455	Morre D. Isabel	Morre a rainha D. Isabel, mulher de D. Afonso V.	crown	0	D	69			a confirmar
+hd794	1	1456	1456	Cabo Verde	Descobrem-se algumas ilhas de Cabo Verde: Boavista, Santiago, Maio e Sal.	map	0	D	69			a confirmar
+hd795	1	1456	1456	As Bijagós	Diogo Gomes chega ao rio Geba e às ilhas Bijagós.	ship	0	D	69			a confirmar
+hd796	1	1456	1456	A malagueta	Os portugueses começam a obter malagueta na região do Geba.	coin	0	D	69			a confirmar
+hd797	1	1456	1456	Conventos em Ceuta	O papa autoriza quatro conventos em Ceuta.	church	0	D	69			a confirmar
+hd798	1	1456	1456	Capitão-mor	D. Fernando de Almada é feito capitão-mor do reino.	helmet	0	D	69	M2 438; FA3 485		auto
+hd799	1	1456	1456	A bula Inter caetera	O papa confirma à Ordem de Cristo o poder espiritual sobre as terras descobertas.	church	0	D	69	FA2 104; FA3 85		auto
+hd801	1	1456	1456	Cruzada contra os Turcos	As Cortes juntam dinheiro para a cruzada do papa contra os Turcos.	ballot	0	D	70	RR 232		auto
+hd802	1	1457	1457	O mapa de Frei Mauro	Em Veneza, Frei Mauro faz para D. Afonso V um mapa-múndi que mostra a África contornável.	map	0	D	70			a confirmar
+hd803	1	1457	1457	A vintena da Ordem	D. Henrique doa à Ordem de Cristo uma parte dos lucros da Guiné.	church	0	D	70			a confirmar
+hd804	1	1457	1457	O cruzado	Aparece o cruzado, moeda de ouro muito usada no comércio internacional.	coin	0	D	70			a confirmar
+hd805	1	1457	1457	O couro	É proibido exportar couro, que fazia encarecer o calçado.	scroll	0	D	70			a confirmar
+hd806	1	1457	1457	Pausa nas viagens	As viagens de exploração são interrompidas.	ship	0	D	70			a confirmar
 1.85	1	1458	1458	Alcácer Ceguer	D. Afonso V conquista a praça de Alcácer Ceguer, em Marrocos.	castle	0	D	71	M2 ~506; OM1 ~208, ~292; RR 257, 1174; DE 70, 345		
+hd815	1	1459	1459	As Cortes de 1459	As Cortes criticam as grandes doações do rei à nobreza.	ballot	0	D	71			a confirmar
+hd816	1	1459	1459	A Ordem da Espada	D. Afonso V cria a Ordem da Espada para premiar os serviços em África.	helmet	0	D	71			a confirmar
 1.86	1	1460	1460	Morre o infante	Morre o infante D. Henrique. Nesse tempo chega-se a Cabo Verde.	ship	1	D	71	OM1 ~217, ~222; RR 267, 271; HG 1290; DE 281; FA2 29, 31		
+hd818	1	1460	1460	Ilhas de Cabo Verde	Diogo Gomes e António da Noli descobrem cinco ilhas de Cabo Verde.	map	0	D	71	FA2 ~101		auto
+hd819	1	1460	1460	A Ribeira Grande	António da Noli recebe a capitania da Ribeira Grande, em Cabo Verde.	map	0	D	71	M3 180		auto
+hd820	1	1460	1460	A Serra Leoa	Pedro de Sintra chega à Serra Leoa.	ship	0	D	71	HG 1468		auto
+hd821	1	1460	1460	Terceira e Graciosa	D. Henrique doa a Terceira e a Graciosa ao sobrinho D. Fernando.	map	0	D	71			a confirmar
+hd825	1	1460	1460	O testamento do infante	D. Henrique faz testamento a favor do sobrinho D. Fernando.	scroll	0	D	71	FA3 169		auto
+hd827	1	1460	1460	As ilhas para D. Fernando	D. Afonso V dá ao irmão D. Fernando as ilhas que tinham sido de D. Henrique.	map	0	D	71			a confirmar
+hd829	1	1461	1461	O mestrado de Cristo	O papa entrega ao rei o mestrado da Ordem de Cristo.	church	0	D	72	FA3 100		auto
+hd831	1	1461	1461	Cabo de Santana	Pedro de Sintra chega ao cabo de Santana.	ship	0	D	72			a confirmar
+hd832	1	1461	1461	Santa Luzia e S. Nicolau	Diogo Afonso descobre mais ilhas de Cabo Verde.	map	0	D	72			a confirmar
+hd833	1	1462	1462	Povoar Santiago	Começa o povoamento da ilha de Santiago, com escravos trazidos da Guiné.	ship	0	D	72			a confirmar
+hd834	1	1462	1462	Santo Antão e S. Vicente	São descobertas as ilhas de Santo Antão e São Vicente.	map	0	D	72			a confirmar
+hd836	1	1462	1462	Nasce Albuquerque	Nasce Afonso de Albuquerque.	crown	0	D	72			a confirmar
+hd837	1	1463	1463	Crónica de D. Pedro de Meneses	Zurara escreve a crónica do primeiro capitão de Ceuta.	book	0	D	72			a confirmar
+hd839	1	1463	1463	A Navigazione	Cadamosto publica o relato das suas viagens.	book	0	D	72			a confirmar
+hd840	1	1463	1463	O trato de Arguim	A feitoria do comércio de Arguim passa de Lagos para Lisboa.	ship	0	D	72	M8 308; HG 1468		auto
+hd841	1	1463	1463	Nova expedição	D. Afonso V parte para Marrocos com o irmão.	ship	0	D	72			a confirmar
+hd842	1	1464	1464	Tânger outra vez	Falha nova tentativa de conquistar Tânger.	swords	0	D	72			a confirmar
+hd843	1	1464	1464	Capitão de Arguim	Soeiro Mendes é feito capitão de Arguim.	castle	0	D	72			a confirmar
+hd844	1	1464	1464	Bragança, cidade	Bragança é a primeira terra a receber o título de cidade sem ser sede de bispado.	castle	0	D	72			a confirmar
+hd845	1	1465	1465	As Cortes da Guarda	Reúnem-se Cortes na Guarda.	ballot	0	D	72	M2 ~413; M8 ~466; RR 1037; FA3 ~76		auto
+hd846	1	1466	1466	Privilégios em Santiago	Os moradores da ilha de Santiago recebem privilégios.	scroll	0	D	72			a confirmar
+hd847	1	1467	1467	Fome	Crise de cereais e fome.	bell	0	D	72			a confirmar
+hd848	1	1468	1468	O mapa de Benincasa	Uma carta italiana mostra pela primeira vez as ilhas de Cabo Verde.	map	0	D	72			a confirmar
+hd849	1	1468	1468	O Faial	O rei manda povoar a ilha do Faial.	ship	0	D	72	M8 308		auto
+hd850	1	1468	1468	Crónica de D. Duarte de Meneses	Zurara escreve a crónica do capitão de Alcácer Ceguer.	book	0	D	72			a confirmar
+hd851	1	1468	1468	Os flamengos no Faial	O flamengo Josse van Huerter recebe a capitania do Faial.	map	0	D	72	M8 308		auto
 1.87	1	1469	1469	Fernão Gomes	A coroa arrenda a exploração da costa africana a um mercador de Lisboa.	scroll	0	D	72	RR 271, 295; HG 1468		
+hd852	1	1469	1469	Nasce D. Manuel	Nasce o infante D. Manuel, futuro rei.	crown	0	D	72			a confirmar
+hd853	1	1469	1469	Anafé	Os portugueses atacam Anafé, a atual Casablanca.	swords	0	D	72	M2 ~506		auto
+hd854	1	1469	1469	A urzela	É concedido o comércio da urzela de Cabo Verde, planta para tingir.	coin	0	D	72			a confirmar
+hd856	1	1470	1470	Soeiro da Costa	As explorações avançam do cabo Mesurado às Três Pontas.	ship	0	D	72			a confirmar
+hd857	1	1470	1470	Morre D. Fernando	Morre em Setúbal o infante D. Fernando, herdeiro de D. Henrique.	crown	0	D	72			a confirmar
+hd858	1	1470	1470	Câmbios	Um estrangeiro é autorizado a cambiar moeda.	coin	0	D	72			a confirmar
+hd859	1	1470	1470	Nuno Gonçalves	O pintor Nuno Gonçalves pinta um retábulo para o paço de Sintra.	church	0	D	72	M3 424		auto
 1.88	1	1471	1471	Arzila e Tânger	D. Afonso V, «o Africano», conquista Arzila e ocupa Tânger.	castle	1	D	72	M2 ~506; OM1 ~292; RR 231, 258; HG 1415; DE ~177, 267; FA2 115		
+hd864	1	1471	1471	São Tomé e Príncipe	João de Santarém e Pedro Escobar descobrem São Tomé e Príncipe.	map	0	D	72			a confirmar
+hd865	1	1472	1472	Convento em Tânger	Os franciscanos fundam um convento em Tânger.	church	0	D	72			a confirmar
+hd866	1	1472	1472	Bispados em África	O papa autoriza bispados em Tânger, Arzila e Alcácer Ceguer.	church	0	D	72	FA3 85		auto
+hd867	1	1472	1472	Fernão do Pó	Fernão do Pó chega aos Camarões e à ilha que terá o seu nome.	ship	0	D	73	OM1 ~306		auto
+hd868	1	1472	1472	Mais gente	As Cortes de Coimbra-Évora celebram o aumento da população.	ballot	0	D	73	M2 340; M8 ~545		auto
+hd869	1	1472	1472	Fome	Crise de cereais e fome.	bell	0	D	73			a confirmar
+hd870	1	1473	1473	As Desertas	O duque de Viseu recebe as Desertas e o Porto Santo.	map	0	D	73			a confirmar
+hd871	1	1473	1473	Fernão Gomes	É prolongado o arrendamento do comércio da Guiné a Fernão Gomes.	ship	0	D	73	OM1 ~306		auto
+hd872	1	1473	1473	Larache	O duque de Guimarães recebe Larache, no Norte de África.	castle	0	D	73			a confirmar
+hd874	1	1473	1473	O casamento de D. João	Acerta-se o casamento do príncipe D. João com D. Leonor.	crown	0	D	73	M8 310; OM1 ~306		auto
+hd875	1	1473	1473	Moços no Estudo	O Estudo de Lisboa tem 41 moços pagos pelo rei.	book	0	D	73	M2 424; RR 1054; DE 353		auto
+hd876	1	1473	1473	O Gabão	Lopo Gonçalves descobre o rio Gabão e o cabo com o seu nome.	ship	0	D	73			a confirmar
+hd877	1	1474	1474	Ilhas por achar	Fernão Teles recebe as ilhas que viesse a encontrar no oceano.	map	0	D	73	FA2 111		auto
+hd878	1	1474	1474	São Miguel vendida	A capitania de São Miguel passa para Rui Gonçalves da Câmara.	map	0	D	73	OM1 ~306; RR 1054		auto
+hd879	1	1474	1474	A Terceira dividida	A Terceira fica dividida em duas capitanias, Praia e Angra.	map	0	D	73	OM1 ~311; FA2 230		auto
+hd880	1	1474	1474	O monopólio da Guiné	O comércio da Guiné fica reservado ao príncipe D. João.	scroll	0	D	73			a confirmar
+hd882	1	1474	1474	D. João e o Atlântico	O príncipe D. João passa a dirigir a política atlântica.	ship	0	D	73			a confirmar
+hd883	1	1474	1474	As naus	O rei dá facilidades a quem construir naus.	ship	0	D	73			a confirmar
+hd884	1	1475	1475	Contar os moradores	Pensa-se fazer um recenseamento geral do reino.	scroll	0	D	73	M2 ~516; OM1 ~239; FA2 161		auto
+hd885	1	1475	1475	As Cortes de Évora	As Cortes dão ao rei meios para invadir Castela.	ballot	0	D	73			a confirmar
+hd886	1	1475	1475	Nasce o príncipe D. Afonso	Nasce o filho de D. João II.	crown	0	D	74			a confirmar
+hd887	1	1475	1475	D. Afonso V em Castela	O rei entra em Castela para defender os direitos de D. Joana, a sobrinha com quem ia casar.	swords	0	D	74	M2 332; OM1 ~294; FA2 161		auto
+hd888	1	1475	1475	A carta de Soligo	Uma carta náutica mostra os Açores com grande precisão.	map	0	D	74			a confirmar
+hd889	1	1475	1475	O almirante	Lopo Vaz de Castelo Branco recebe o almirantado.	ship	0	D	74			a confirmar
+hd890	1	1475	1475	As Sete Cidades	Fernão Teles pode procurar ilhas povoadas, incluindo a lendária ilha das Sete Cidades.	map	0	D	74			a confirmar
+hd891	1	1475	1475	Cabo de Santa Catarina	Rui de Sequeira chega ao cabo de Santa Catarina.	ship	0	D	74			a confirmar
+hd892	1	1475	1475	Fim do contrato	Acaba o contrato de Fernão Gomes para o comércio da Guiné.	ship	0	D	74	M2 332; FA2 127		auto
+hd893	1	1475	1475	O título de barão	O título de barão passa a ser nobiliárquico.	crown	0	D	74	M2 447; M4 331; FA3 171		auto
+hd894	1	1475	1475	Fome	Crise de cereais e fome, até 1478.	bell	0	D	74			a confirmar
 1.89	1	1476	1476	Toro	D. Afonso V perde a batalha de Toro na guerra pela coroa de Castela.	swords	0	D	74	OM1 ~294; RR 235, 1174; DE 156, 291		
+hd896	1	1476	1476	D. Afonso V em França	O rei vai a França pedir a ajuda de Luís XI.	ship	0	D	74			a confirmar
+hd897	1	1476	1476	Carlos, o Temerário	Em França, D. Afonso V encontra-se com o duque da Borgonha.	crown	0	D	74	OM1 ~294; FA2 130		auto
+hd898	1	1476	1476	O herdeiro jurado	O príncipe D. Afonso, filho de D. João, é jurado herdeiro.	ballot	0	D	74			a confirmar
+hd899	1	1476	1476	D. Jorge da Costa	D. Jorge da Costa é nomeado cardeal.	church	0	D	74			a confirmar
+hd900	1	1476	1476	Tetuão	Álvaro Teixeira recebe Tetuão para a povoar.	castle	0	D	74			a confirmar
+hd901	1	1476	1476	O título de visconde	Aparece o título de visconde.	crown	0	D	74			a confirmar
+hd902	1	1477	1477	As Cortes de Montemor	As Cortes preocupam-se com o estado do tesouro.	ballot	0	D	74	M2 387; M3 ~198; M8 ~466; FA3 112		auto
+hd903	1	1477	1477	D. João regente	O príncipe D. João governa na ausência do pai e reúne Cortes.	crown	0	D	74	M2 ~514; M8 310		auto
+hd904	1	1477	1477	O regresso do rei	D. Afonso V volta de França sem a ajuda que procurava.	ship	0	D	74			a confirmar
+hd906	1	1477	1477	As primeiras contas	Fazem-se as primeiras contas públicas sistemáticas.	coin	0	D	74			a confirmar
+hd907	1	1478	1478	D. João com poderes	D. Afonso V dá ao filho poderes para nomear e afastar oficiais.	crown	0	D	74	M3 474; OM1 ~289; RR 236		auto
+hd908	1	1478	1478	O primeiro orçamento	É feito o primeiro orçamento sistemático da coroa.	coin	0	D	74			a confirmar
 1.90	1	1479	1479	Tratado de Alcáçovas	Portugal e Castela dividem o Atlântico: as Canárias para Castela, o resto da costa africana para Portugal.	scroll	1	D	74	M3 ~42, ~515; OM1 ~296, 308; RR 236, 281; HG 1297; DE 289; FA2 92, 133		
+hd912	1	1479	1479	Cacheu	É fundada uma feitoria em Cacheu, na Guiné.	ship	0	D	74			a confirmar
 2.01	2	1481	1481	D. João II	Começa o reinado do «Príncipe Perfeito», que trava o poder da alta nobreza.	crown	0	D	77	M3 74, 245; RR 271, 281; HG 1645; DE 370; TG 69; FA2 ~138, 143		
 2.02	2	1482	1482	São Jorge da Mina	Começa a construção da fortaleza da Mina, na costa do ouro africana.	castle	1	D	78	M3 312, 367; OM1 ~336; RR 282, 287; HG 1425; DE 70; TG 26, 39		
 2.03	2	1483	1483	Diogo Cão no Congo	Diogo Cão chega à foz do rio Congo e ergue padrões de pedra na costa.	ship	1	D	78	M3 ~42; OM1 308; TG 26; DE 420; FA2 149, 150		
