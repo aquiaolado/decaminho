@@ -70,6 +70,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.59	0	1094	1094	Os almorávidas em Lisboa	Depois de vencerem a taifa de Badajoz, os almorávidas tiram Lisboa ao conde Raimundo, que a recebera pouco antes.	arch	0	D	16	RR 45; OM1 55; DE 138; FA1 128; CH1 4	Data revista (antes 1095): Rui Ramos, Oliveira Marques e o Dicionário Enciclopédico dão 1094; Fortunato de Almeida e Pinheiro Chagas dão 1095. O Em Datas também dá 1095.
 1.01	1	1096	1096	O Condado Portucalense	D. Henrique de Borgonha casa com D. Teresa e recebe o governo do condado.	shield	1	D	16	M2 35, 38; RR 45, 1167	
 1.02	1	1112	1112	D. Teresa	Morre o conde D. Henrique e D. Teresa governa o condado.	crown	0	D	23	M2 ~45, 308; OM1 64; RR 48, 1167; HG 1128; DE 179, 283; TG 10	
+1.101	1	1121	1121	Fernão Peres de Trava	O fidalgo galego Fernão Peres de Trava passa a governar o condado ao lado de D. Teresa, o que afasta os barões portucalenses.	crown	0	D	24	RR 50; HG 1128; DE 104	
 1.91	1	1127	1127	Guimarães cercada	Afonso VII de Leão cerca Guimarães para obrigar o jovem Afonso Henriques a reconhecê-lo. Segundo a tradição, Egas Moniz garante a promessa.	castle	0	D	24	M2 ~56; RR 51, 1167; FA1 136	
 1.03	1	1128	1128	São Mamede	D. Afonso Henriques vence os partidários da mãe e toma o governo do condado.	swords	1	D	25	M2 ~56, ~57; OM1 64; RR 51, 1167; HG 1128; DE 209, 283; TG 11	
 1.04	1	1131	1131	Coimbra, a capital	D. Afonso Henriques instala-se em Coimbra, onde nasce o mosteiro de Santa Cruz.	church	0	D	25	M2 ~185, ~262; RR 53, 1167; HG 1153; DE 90, 282	
@@ -84,6 +85,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 1.12	1	1165	1165	Geraldo Sem Pavor	O guerreiro conhecido por Geraldo Sem Pavor toma Évora de surpresa.	castle	0	D	28	M2 ~77; OM1 92; RR 62, 1168; HG 1140	
 1.13	1	1169	1169	O desastre de Badajoz	D. Afonso Henriques fica ferido e é preso em Badajoz. Já não voltará a combater.	swords	0			M2 ~77, ~80; RR 62, 1168; HG 1140; DE 203; TG 12; FA1 164	
 1.14	1	1173	1173	S. Vicente	As relíquias de S. Vicente chegam a Lisboa, que o adota como padroeiro.	ship	0		30	RR 246	Os livros consultados falam do culto e da lenda das relíquias, mas não confirmam o ano.
+1.102	1	1178	1178	A expedição a Sevilha	O infante D. Sancho comanda uma incursão funda em terra muçulmana, que chega aos arredores de Sevilha.	swords	0	D	29	M2 91; OM1 92; RR 73; DE 203; FA1 165	
 1.15	1	1179	1179	A bula do papa	Alexandre III reconhece D. Afonso Henriques como rei. O reino existe aos olhos da Cristandade.	scroll	1	D	29	M2 ~90; OM1 67; RR 63, 73; HG 1140; DE 396; FA1 148, 181	
 1.16	1	1184	1184	O cerco de Santarém	Um grande exército almóada cerca Santarém e é repelido.	castle	0	D	30	M2 ~77, ~80; OM1 92; RR 69, 1168; DE 188, 203; FA1 169	
 1.17	1	1185	1185	O Povoador	Morre D. Afonso Henriques. D. Sancho I dedica o reinado a povoar e dar forais às terras.	crown	1	D	30	M2 266, 273; OM1 75; RR 65, 73; HG 1128; DE 383, 396; FA1 ~140, 168	
@@ -137,12 +139,15 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 1.60	1	1348	1348	A Peste Negra	A epidemia chega ao reino e mata uma parte enorme da população.	bell	1	D	48	M2 249, 340; M3 215; OM1 ~158, ~179; RR 123, 124; HG 1348; DE 224	O Em Datas descreve a epidemia logo em 1347.
 1.61	1	1355	1355	Inês de Castro	Inês de Castro é morta por ordem de D. Afonso IV. D. Pedro nunca o perdoará.	crown	1	D	48	M2 ~487, 488; OM1 ~179; RR 182, 184; HG 1385; DE 93, 99; FA1 273, 281	
 1.62	1	1357	1357	D. Pedro I	O rei justiceiro sobe ao trono e vinga a morte de Inês de Castro.	crown	0	D	49	OM1 ~140, ~180; RR 185, 194; FA1 ~278, 279	
+1.103	1	1361	1361	O beneplácito régio	Nas Cortes de Elvas, D. Pedro I determina que os documentos do papa só valem no reino com autorização do rei.	scroll	0	D	49	M2 ~490; OM1 ~180; FA1 281	
 1.98	1	1367	1367	D. Fernando	Morre D. Pedro I e sobe ao trono o filho, D. Fernando. O seu reinado vai ser marcado pelas guerras com Castela.	crown	0	D	49	M2 ~490; RR 185, 1172; FA1 282; CH1 280	
 1.63	1	1369	1369	As guerras fernandinas	D. Fernando entra na primeira de três guerras contra Castela.	swords	0	D	50	M2 343, 491; OM1 ~163, ~180; RR 187, 1172; HG 1385; DE 150, 311; FA1 285, 286	
+1.104	1	1371	1371	Leonor Teles	D. Fernando casa com D. Leonor Teles, já casada com um fidalgo. Lisboa revolta-se contra o casamento.	crown	0	D	50	M2 491; RR 187; HG 1385	
 1.64	1	1373	1373	A muralha de Lisboa	Depois de os castelhanos queimarem Lisboa, começa a muralha fernandina.	castle	0		51	M2 492, ~494; RR 1049, 1172; DE 155; FA1 291; CH1 342, 344	
 1.99	1	1373	1373	Tratado de Londres	No meio das guerras fernandinas, Portugal e Inglaterra assinam em Londres o primeiro tratado de aliança entre os dois reinos.	scroll	0	D	51	M2 492; RR 188, 1172; DE 350; FA1 ~290	Rui Ramos chama-lhe Tratado de Westminster. No ano anterior, o Tratado de Tagilde ligara D. Fernando ao duque de Lencastre.
 1.65	1	1375	1375	Lei das Sesmarias	D. Fernando obriga a cultivar as terras abandonadas depois da peste.	scroll	1	D	52	M2 470, 492; OM1 ~158; RR 1172; DE 224, 311; FA1 293	
 1.66	1	1383	1383	A crise	Morre D. Fernando sem filho varão. Lisboa revolta-se e o Mestre de Avis é chamado a defender o reino.	swords	1	D	52	M2 443, ~472; M3 312; OM1 ~140, ~186; RR 157, 187; HG 1385; DE 65, ~72	
+1.105	1	1383	1383	Tratado de Salvaterra	Em abril, D. Fernando casa a filha única, D. Beatriz, com o rei de Castela. Se o rei morrer sem filho varão, o reino pode passar para Castela.	scroll	0	D	52	M2 ~494; RR 189; HG 1385; DE 168; FA1 302	
 1.67	1	1384	1384	Atoleiros e o cerco	Nuno Álvares vence em Atoleiros; Lisboa resiste a meses de cerco castelhano.	castle	0	D	54	M2 ~527; OM1 ~186; RR 200, 1173; HG 1385; DE 101, 168; CH1 578	
 1.68	1	1385	1385	Aljubarrota	D. João I, aclamado nas Cortes de Coimbra, e Nuno Álvares Pereira vencem Castela.	swords	1	D	54	M2 367, 476; OM1 ~188; RR 202, 218; HG 1385; DE 169, 247; FA2 10, 21	
 1.69	1	1386	1386	Tratado de Windsor	Portugal e Inglaterra firmam a aliança mais antiga ainda em vigor.	scroll	1	D	54	M2 499, 524; RR 203, 1173; HG 1385; DE 151, 350; TG 109; FA2 19	
@@ -155,12 +160,15 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 1.76	1	1427	1427	Os Açores	As primeiras ilhas dos Açores são avistadas; o povoamento começa poucos anos depois.	ship	1	D	61	M2 499; OM1 ~214; RR 273, 1173; DE 414	
 1.77	1	1433	1433	D. Duarte	Começa o reinado do rei filósofo, autor do «Leal Conselheiro».	book	0	D	62	M2 387, 415; OM1 ~191; RR 214, 263; DE 414; FA2 ~48, 62	
 1.78	1	1434	1434	O Cabo Bojador	Gil Eanes passa o cabo que se julgava intransponível.	ship	1	D	62	OM1 ~215; RR 267, 269; HG 1415	
+1.106	1	1434	1434	A Lei Mental	D. Duarte promulga a lei que impede as terras doadas pela coroa de passar a filhas e a parentes afastados.	scroll	0	D	62	M2 529; OM1 129; RR 206; TG 52; DE 130	
 1.79	1	1437	1437	O desastre de Tânger	O ataque a Tânger falha e o infante D. Fernando fica refém, até morrer em Fez.	swords	1	D	62	M2 ~330, ~526; OM1 ~191, ~292; RR 215, 256; DE 319, 414	
 1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0	D	63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62	
+1.107	1	1441	1441	O cabo Branco	Nuno Tristão chega ao cabo Branco. No mesmo ano, as primeiras pessoas capturadas na costa africana são levadas para Portugal.	ship	0	D	64	M2 354; OM1 ~217; HG 1425; DE 300	
 1.82	1	1444	1444	Lagos, 1444	São vendidos em Lagos africanos escravizados trazidos pelas caravelas. Começa o tráfico atlântico.	scroll	1	D	65	M3 468; DE 414; FA2 77	
 1.81	1	1445	1445	Arguim	Na ilha de Arguim, na costa da atual Mauritânia, nasce a primeira feitoria portuguesa em África. A fortaleza começa a ser erguida em 1449.	ship	0	D	66	HG 1425; FA2 77	Data revista (antes 1443, ano em que as caravelas lá chegaram): a História Global dá 1445 para a feitoria e Fortunato de Almeida 1449 para a fortaleza.
 1.83	1	1446	1446	Ordenações Afonsinas	Fica pronta a primeira grande compilação das leis do reino.	book	0	D	66	M3 ~80; RR 1173; DE 414	O Em Datas dá a publicação em 1447.
 1.84	1	1449	1449	Alfarrobeira	O infante D. Pedro, antigo regente, morre na batalha contra as tropas de D. Afonso V.	swords	1	D	67	M2 418, 480; OM1 ~193; RR 223, 225; DE 39, 92; FA2 45	
+1.108	1	1452	1452	As Flores e o Corvo	Diogo de Teive reconhece as ilhas mais ocidentais dos Açores, as Flores e o Corvo.	map	0	D	68	M2 479; OM1 ~221; RR 273	
 1.100	1	1455	1455	A bula Romanus Pontifex	O papa Nicolau V reconhece aos reis de Portugal o exclusivo da navegação e do comércio na costa africana já descoberta e na que se viesse a descobrir.	scroll	0	D	69	RR 1174; HG 1514; TG 67	
 1.85	1	1458	1458	Alcácer Ceguer	D. Afonso V conquista a praça de Alcácer Ceguer, em Marrocos.	castle	0	D	71	M2 ~506; OM1 ~208, ~292; RR 257, 1174; DE 70, 345	
 1.86	1	1460	1460	Morre o infante	Morre o infante D. Henrique. Nesse tempo chega-se a Cabo Verde.	ship	1	D	71	OM1 ~217, ~222; RR 267, 271; HG 1290; DE 281; FA2 29, 31	
