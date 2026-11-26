@@ -29,3 +29,4 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 | 4 · O Liberalismo | revista a 26/11/2026: 57 momentos (17 novos); nenhuma data mudou, 3 notas |
 | 5 · A Segunda Fundação | revista a 26/11/2026: 41 momentos (7 novos); nenhuma data mudou, 5 notas |
 | 6 · O Estado Novo | revista a 26/11/2026: 63 momentos (7 novos); nenhuma data mudou, 5 notas |
+| 7 · Portugal em Transe (até 1994) | revista a 26/11/2026: 37 momentos (8 novos); nenhuma data mudou, 4 notas |

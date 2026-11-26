@@ -452,35 +452,43 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 6.62	6	1973	1973	O Movimento dos Capitães	Oficiais do quadro, descontentes com uma lei sobre promoções e com a guerra sem fim, começam a reunir-se. Daqui sairá o MFA.	helmet	0			M7 ~556; M8 224; 20A 50; RR 997; HG 1974	
 6.56	6	1974	1974	As Caldas	A 16 de março falha um levantamento militar nas Caldas da Rainha.	helmet	0		369	M7 558; M8 252, 30; 20A 13; OM2 ~412; HG 1974	
 6.63	6	1974	1974	Portugal e o Futuro	Em fevereiro, o general Spínola publica um livro a defender que a guerra não tem solução militar. Caetano percebe que o regime está ferido.	book	0			M7 ~556; M8 46; 20A 13; HG 1974; DE 257	
-7.01	7	1974	1974	O 25 de Abril	O Movimento das Forças Armadas derruba a ditadura; a revolução fica conhecida pelos cravos.	carnation	1		385		
-7.02	7	1974	1974	O 1.º de Maio	Uma multidão enche as ruas de Lisboa na primeira festa do trabalhador em liberdade.	flag	1		385		
-7.03	7	1974	1974	Spínola Presidente	A Junta de Salvação Nacional nomeia o general Spínola Presidente da República.	scroll	0		385		
-7.04	7	1974	1974	O 28 de Setembro	A «maioria silenciosa» falha e Spínola demite-se. Costa Gomes sucede-lhe.	flag	0		385		
-7.05	7	1974	1974	A Guiné-Bissau reconhecida	Portugal reconhece a independência da Guiné-Bissau, em setembro.	flag	0	D	385		
-7.06	7	1975	1975	As primeiras eleições livres	A 25 de abril, quase todos votam para a Assembleia Constituinte.	ballot	1		394		
-7.07	7	1975	1975	As independências	Moçambique, Cabo Verde, São Tomé e Príncipe e Angola tornam-se independentes. Centenas de milhares de retornados chegam a Portugal.	map	1		394		
-7.08	7	1975	1975	O 25 de Novembro	Uma operação militar trava a radicalização e abre caminho à democracia parlamentar.	helmet	1		394		
-7.09	7	1975	1975	O 11 de Março	Um golpe spinolista falha; seguem-se as nacionalizações da banca e dos seguros.	factory	0		394		
-7.10	7	1975	1975	A Reforma Agrária	Trabalhadores ocupam herdades no Alentejo.	grapes	0		394		
-7.11	7	1975	1975	O Verão Quente	O país divide-se entre o Norte e o Sul; sedes de partidos são atacadas.	flame	0		394		
-7.12	7	1975	1975	Timor-Leste invadido	A Indonésia invade Timor-Leste, semanas depois da declaração de independência.	helmet	0	W,D	394		
-7.13	7	1976	1976	A Constituição	É aprovada a constituição democrática. Ramalho Eanes é eleito Presidente da República.	scroll	1		403		
-7.14	7	1976	1976	As autonomias e o poder local	Açores e Madeira ganham governos próprios e realizam-se as primeiras eleições autárquicas.	ballot	0		403		
-7.15	7	1977	1977	O pedido de adesão	Portugal pede para entrar na Comunidade Económica Europeia.	stars	1		407		
-7.16	7	1977	1977	O FMI	Portugal pede a primeira ajuda ao Fundo Monetário Internacional.	coin	0		407		
-7.17	7	1979	1979	O Serviço Nacional de Saúde	É criado o SNS. Maria de Lourdes Pintasilgo é a primeira mulher chefe de governo.	church	0		416		
-7.18	7	1980	1980	Camarate	O primeiro-ministro Sá Carneiro morre na queda do avião em que seguia.	plane	1		421		
-7.19	7	1982	1982	Revisão constitucional	Acaba o Conselho da Revolução: o poder fica todo nas mãos dos civis eleitos.	scroll	1		429		
-7.20	7	1983	1983	O Bloco Central	PS e PSD governam juntos e Portugal volta ao FMI.	coin	0		436		
-7.21	7	1984	1984	Carlos Lopes	Ganha a maratona olímpica de Los Angeles, primeira medalha de ouro portuguesa.	stars	0	W	441		
-7.22	7	1985	1985	A assinatura	Portugal assina o tratado de adesão às Comunidades Europeias, nos Jerónimos.	stars	0		386		
-7.23	7	1986	1986	Entrada na CEE	Portugal torna-se membro das Comunidades Europeias. Mário Soares é eleito Presidente.	stars	1		452		
-7.24	7	1987	1987	A maioria absoluta	O PSD de Cavaco Silva conquista a primeira maioria absoluta de um só partido.	ballot	0		454		
-7.25	7	1987	1987	O acordo de Macau	Portugal e a China acordam a transferência de Macau para 1999.	scroll	0	W,D	454		
-7.26	7	1988	1988	O incêndio do Chiado	Um fogo destrói parte da Baixa e do Chiado, em Lisboa.	flame	1		456		
-7.27	7	1989	1989	A revisão de 1989	A Constituição deixa de impor que as nacionalizações sejam irreversíveis.	scroll	0		458		
-7.28	7	1992	1992	A primeira presidência	Portugal preside pela primeira vez ao Conselho das Comunidades Europeias.	stars	1		463		
-7.29	7	1994	1994	Capital da Cultura	Lisboa é Capital Europeia da Cultura.	palace	1		466		
+7.01	7	1974	1974	O 25 de Abril	O Movimento das Forças Armadas derruba a ditadura; a revolução fica conhecida pelos cravos.	carnation	1		385	M8 ~282, 281; 20A 365, ~363; OM2 312, ~412; RR 992; HG 1807	
+7.02	7	1974	1974	O 1.º de Maio	Uma multidão enche as ruas de Lisboa na primeira festa do trabalhador em liberdade.	flag	1		385	M8 38, 36; 20A 178, ~161; DE 487	
+7.03	7	1974	1974	Spínola Presidente	A Junta de Salvação Nacional nomeia o general Spínola Presidente da República.	scroll	0		385	M8 350, ~282; 20A 366, ~138; OM2 ~412, ~416; RR 978, 987; HG 1974; DE ~77, 257	
+7.04	7	1974	1974	O 28 de Setembro	A «maioria silenciosa» falha e Spínola demite-se. Costa Gomes sucede-lhe.	flag	0		385	M8 252, 240; 20A 181, 178; RR 1050; TG 354, 365	
+7.05	7	1974	1974	A Guiné-Bissau reconhecida	Portugal reconhece a independência da Guiné-Bissau, em setembro.	flag	0	D	385	M8 278, 83; 20A 54, 52; OM2 ~412; RR 954, 978; HG 1807; DE 211	
+7.30	7	1974	1974	O primeiro governo provisório	Em maio toma posse o I Governo Provisório, chefiado por Adelino da Palma Carlos, com ministros do PS, do PPD e do PCP.	ballot	0			M8 252; 20A 181; OM2 ~416; RR 1007	
+7.31	7	1974	1974	Vasco Gonçalves	Em julho, o coronel Vasco Gonçalves, próximo do PCP, passa a chefiar o governo. Ficará até setembro de 1975.	ballot	0			20A 23; OM2 ~416; RR 1022, 1037	
+7.06	7	1975	1975	As primeiras eleições livres	A 25 de abril, quase todos votam para a Assembleia Constituinte.	ballot	1		394	M8 278, 264; 20A 379, ~375; OM2 ~417; RR 1012; HG 1974; DE 79	
+7.07	7	1975	1975	As independências	Moçambique, Cabo Verde, São Tomé e Príncipe e Angola tornam-se independentes. Centenas de milhares de retornados chegam a Portugal.	map	1		394	M8 ~282, 281; 20A 190, 187; OM2 ~418; RR 839, 930; HG 1807; DE 34, 148	
+7.08	7	1975	1975	O 25 de Novembro	Uma operação militar trava a radicalização e abre caminho à democracia parlamentar.	helmet	1		394	M8 281, 278; 20A ~387, 379; RR 1053, 1055; TG 355, 361	
+7.09	7	1975	1975	O 11 de Março	Um golpe spinolista falha; seguem-se as nacionalizações da banca e dos seguros.	factory	0		394	M8 278, 276; 20A 371, 368; RR 1025, 1052; HG 1807; DE 219, 257; TG 355, 356	
+7.10	7	1975	1975	A Reforma Agrária	Trabalhadores ocupam herdades no Alentejo.	grapes	0		394	M8 206, 136; 20A ~215, ~198; RR 1026, 1040; HG 1807; TG 365	
+7.11	7	1975	1975	O Verão Quente	O país divide-se entre o Norte e o Sul; sedes de partidos são atacadas.	flame	0		394	M8 262, ~254; 20A 379, ~192; HG 1986	
+7.12	7	1975	1975	Timor-Leste invadido	A Indonésia invade Timor-Leste, semanas depois da declaração de independência.	helmet	0	W,D	394	M8 83, 81; 20A 69; OM2 ~418; RR 1013, 1043; TG 343, 359	
+7.32	7	1975	1975	O Acordo de Alvor	Portugal e os três movimentos angolanos marcam a independência de Angola para 11 de novembro. O acordo depressa se desfaz em guerra.	scroll	0			M8 84, 87; 20A 59, 61; RR 1013, 1050; DE 304; TG 355	
+7.33	7	1975	1975	O VI Governo	Em setembro, o almirante Pinheiro de Azevedo forma um governo mais moderado, que chega a fazer greve contra a agitação de Lisboa.	ballot	0			M8 247; 20A 207; OM2 ~417	
+7.13	7	1976	1976	A Constituição	É aprovada a constituição democrática. Ramalho Eanes é eleito Presidente da República.	scroll	1		403	M8 352, ~282; 20A ~393, 382; RR 1047, 1064; DE 86; TG 363	
+7.14	7	1976	1976	As autonomias e o poder local	Açores e Madeira ganham governos próprios e realizam-se as primeiras eleições autárquicas.	ballot	0		403	M8 281, 278; 20A 253, 205; RR 1190	
+7.34	7	1976	1976	O I Governo Constitucional	Depois de vencer as eleições, o PS de Mário Soares forma sozinho o primeiro governo saído da nova Constituição.	ballot	0			M8 232; RR 1190; TG 363	
+7.15	7	1977	1977	O pedido de adesão	Portugal pede para entrar na Comunidade Económica Europeia.	stars	1		407	M8 276, ~272; 20A ~209; RR 983, 1057; HG 1986	
+7.16	7	1977	1977	O FMI	Portugal pede a primeira ajuda ao Fundo Monetário Internacional.	coin	0		407	M8 ~146, 144; 20A ~242, ~221; RR 1190; HG 1986	A cronologia de Rui Ramos situa em 1978 o primeiro acordo com o FMI.
+7.17	7	1979	1979	O Serviço Nacional de Saúde	É criado o SNS. Maria de Lourdes Pintasilgo é a primeira mulher chefe de governo.	church	0		416	20A 395, ~225; RR 1190	
+7.35	7	1979	1979	A Aliança Democrática	Em dezembro, a coligação de Sá Carneiro, Freitas do Amaral e Ribeiro Telles ganha as eleições com maioria absoluta.	ballot	0			M8 239; RR 1054, 1068; DE 192	
+7.18	7	1980	1980	Camarate	O primeiro-ministro Sá Carneiro morre na queda do avião em que seguia.	plane	1		421	M8 252, 194; 20A ~249; RR 1070, 1190; DE 192	
+7.19	7	1982	1982	Revisão constitucional	Acaba o Conselho da Revolução: o poder fica todo nas mãos dos civis eleitos.	scroll	1		429	M8 278, 276; 20A ~393, 382; RR 1070, 1190; DE 488	
+7.20	7	1983	1983	O Bloco Central	PS e PSD governam juntos e Portugal volta ao FMI.	coin	0		436	M8 250, ~146; 20A ~242, 237; RR 1070, 1190	
+7.21	7	1984	1984	Carlos Lopes	Ganha a maratona olímpica de Los Angeles, primeira medalha de ouro portuguesa.	stars	0	W	441	RR 1087, 1190	Confirmado só em Rui Ramos.
+7.22	7	1985	1985	A assinatura	Portugal assina o tratado de adesão às Comunidades Europeias, nos Jerónimos.	stars	0		386	M8 188, 166; 20A ~357, 292; RR 1057, 1089; HG 1986	
+7.36	7	1985	1985	Cavaco Silva	O PSD de Cavaco Silva vence as eleições e forma governo minoritário. Começam dez anos de governos do PSD.	ballot	0			M8 250; 20A 242; RR 1061, 1070; DE 488	
+7.23	7	1986	1986	Entrada na CEE	Portugal torna-se membro das Comunidades Europeias. Mário Soares é eleito Presidente.	stars	1		452	M8 ~272, 194; 20A 292, 281; RR 982, 986; HG 1986; DE 131	
+7.24	7	1987	1987	A maioria absoluta	O PSD de Cavaco Silva conquista a primeira maioria absoluta de um só partido.	ballot	0		454	20A 259, 337; RR 1071, 1191	
+7.25	7	1987	1987	O acordo de Macau	Portugal e a China acordam a transferência de Macau para 1999.	scroll	0	W,D	454	M8 79; 20A 70	
+7.26	7	1988	1988	O incêndio do Chiado	Um fogo destrói parte da Baixa e do Chiado, em Lisboa.	flame	1		456	20A 478, 472	Confirmado só em 20 Anos de Democracia.
+7.27	7	1989	1989	A revisão de 1989	A Constituição deixa de impor que as nacionalizações sejam irreversíveis.	scroll	0		458	M8 194; 20A 279, 337; RR 1072, 1191	
+7.28	7	1992	1992	A primeira presidência	Portugal preside pela primeira vez ao Conselho das Comunidades Europeias.	stars	1		463	20A 337; RR 1059; HG 1986	
+7.37	7	1992	1992	Maastricht	A Assembleia da República aprova o Tratado da União Europeia, com os votos do PSD e do PS.	stars	0			20A 282, 292; RR 1059, 1191; HG 1986	
+7.29	7	1994	1994	Capital da Cultura	Lisboa é Capital Europeia da Cultura.	palace	1		466		Não encontrada nos livros consultados.
 8.01	8	1995	1995	António Guterres	O PS vence as eleições e termina uma década de governos do PSD.	ballot	0	W			
 8.02	8	1996	1996	Jorge Sampaio	Jorge Sampaio é eleito Presidente da República.	ballot	0				
 8.03	8	1998	1998	A Expo 98	Lisboa recebe a exposição mundial dedicada aos oceanos.	ship	1				
