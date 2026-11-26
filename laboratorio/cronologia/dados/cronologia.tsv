@@ -192,12 +192,16 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 2.47	2	1499	1499	Gama regressa	Os navios de Vasco da Gama voltam a Lisboa carregados de especiarias. Metade dos homens morreu na viagem.	ship	0	D	82	OM1 ~316; RR 291, 1174; FA2 221	
 2.12	2	1500	1500	O Brasil	A frota de Pedro Álvares Cabral chega à costa do Brasil.	ship	1	D	82	M3 48, 188; OM1 ~316, ~324; RR 500, 1174; HG 1498-1500; DE 70, 192; TG 164, 166	
 2.48	2	1500	1500	A Terra Nova	Gaspar Corte-Real navega até às terras do Atlântico Norte, onde os pescadores portugueses vão buscar bacalhau.	ship	0	D	82	OM1 ~316; RR 1174; HG 1502; DE 284	
+2.67	2	1500	1500	A carta de Pêro Vaz de Caminha	Da nova terra, o escrivão da armada de Cabral escreve ao rei uma longa carta a descrever o Brasil e os seus habitantes.	paper	0	D	82	M3 ~76; RR 1174; FA2 225	
 2.13	2	1502	1502	Os Jerónimos	Começa a construção do mosteiro de Santa Maria de Belém, joia do manuelino.	church	1		83	M3 435; RR 293	Só dois dos livros consultados datam o início da obra.
 2.49	2	1503	1503	A fortaleza de Cochim	Em Cochim, aliado de Portugal, os portugueses erguem a primeira fortaleza europeia na Índia.	castle	0	D	84	M3 339; RR 1175; FA3 434	
 2.14	2	1505	1505	Vice-rei da Índia	D. Francisco de Almeida parte para a Índia como primeiro vice-rei.	ship	0	D	84	M3 340; OM1 ~324, ~326; RR 303; HG 1519; DE 47, 100; FA2 236, 237	
+2.68	2	1505	1505	Quíloa e Mombaça	A caminho da Índia, D. Francisco de Almeida conquista Quíloa e saqueia Mombaça, na costa oriental africana.	ship	0	D	85	M3 340; OM1 ~326; RR 1175; FA3 434	
 2.15	2	1506	1506	O massacre de Lisboa	Durante três dias, centenas de cristãos-novos são mortos nas ruas de Lisboa.	flame	1		85	M3 182; RR 331; HG 1496	
 2.50	2	1507	1507	Socotorá e Ormuz	Afonso de Albuquerque toma Socotorá, à entrada do mar Vermelho, e ataca pela primeira vez Ormuz.	ship	0	D	86	OM1 ~326; DE 247; FA2 240, 241	
+2.69	2	1508	1508	Safim	Os portugueses tomam Safim, na costa de Marrocos, que manterão até 1541.	castle	0	D	86	M3 48; OM1 ~302; DE 197; FA3 79	
 2.16	2	1509	1509	Diu	A armada portuguesa vence a frota egípcia e guzerate em Diu.	ship	0		86	M3 527; OM1 ~345; RR 304	
+2.70	2	1509–1510	1509	O Livro das Fortalezas	Duarte de Armas desenha, uma a uma, as fortalezas da raia com Castela. É o retrato mais antigo de muitas vilas.	castle	0	D	86	M2 220; M8 312; FA2 251; FA3 423	
 2.17	2	1510	1510	Goa	Afonso de Albuquerque conquista Goa, que será a capital do Estado da Índia.	castle	1	D	86	M3 44, 342; OM1 ~326, ~328; RR 304, 1175; HG 1519; CH5 625	
 2.18	2	1511	1511	Malaca	Albuquerque toma Malaca, porta do comércio das especiarias do Oriente.	castle	1	D	86	M3 525; OM1 ~326, ~327; RR 1175; HG 1494; DE 114, 284; FA2 268	
 2.51	2	1512	1512	Ordenações Manuelinas	Começam a ser impressas as novas leis do reino, que substituem as Ordenações Afonsinas. A versão final sai em 1521.	scroll	0	D	86	RR 319; DE 424; FA3 23, 24	
@@ -206,11 +210,13 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 2.20	2	1515	1515	Ormuz e Belém	Albuquerque toma Ormuz; em Lisboa começa a Torre de Belém.	castle	0	D	88	M3 342, 525; OM1 282, ~326; RR 305, 1175; HG 1519; DE 424; FA2 272	
 2.53	2	1516	1516	O Cancioneiro Geral	Garcia de Resende publica o Cancioneiro Geral, com centenas de poemas da corte do século XV.	book	0			M3 357; DE 172, 194; FA3 265	
 2.21	2	1517	1517	A China	Uma armada portuguesa chega a Cantão.	ship	0	D	88	M3 ~528; RR 1175; DE 424	
+2.71	2	1518	1518	Colombo	Lopo Soares de Albergaria levanta uma fortaleza e uma feitoria em Colombo, no Ceilão, terra da canela.	castle	0	D	88	M3 344; RR 1175; DE 424; FA2 278	
 2.22	2	1519	1519	Fernão de Magalhães	Ao serviço de Espanha, parte na viagem que dará a primeira volta ao mundo.	ship	1	D	88	M3 344; OM1 319; RR 312; HG 1519; DE 424; FA2 284, 287	
 2.23	2	1521	1521	D. João III	Começa o reinado de D. João III.	crown	0		90	M3 234, 317; OM1 ~240, ~303; RR 311; HG 1496; DE 230; FA2 ~301, 308	
 2.54	2	1527	1527	O numeramento	D. João III manda contar os moradores de todo o reino. É o primeiro recenseamento geral da população.	scroll	0	D	91	M3 40; RR 120, 321; FA3 243, 246	
 2.24	2	1529	1529	Tratado de Saragoça	Portugal e Espanha resolvem a disputa das ilhas Molucas.	scroll	0	D	91	M3 46, 535; OM1 ~305; RR 312, 1176; HG 1494; TG 112; FA2 188, 304	
 2.25	2	1531	1531	Terramoto de 1531	Um sismo provoca grande destruição em Lisboa.	quake	0	D	92	DE 241; CH5 181	Só confirmado no Dicionário Enciclopédico e em Pinheiro Chagas.
+2.72	2	1532	1532	A Mesa da Consciência	D. João III cria a Mesa da Consciência e Ordens, tribunal para os assuntos de consciência do rei e das ordens militares.	scroll	0	D	92	M3 39; M4 149; RR 325; DE 299; FA3 55	
 2.26	2	1534	1534	As capitanias	O Brasil é dividido em capitanias hereditárias para ser povoado.	map	1	D	92	RR 314, 1176; HG 1645; DE 100, 252	
 2.27	2	1536	1536	A Inquisição	O Santo Ofício é instituído em Portugal e marcará o país durante quase três séculos.	flame	1	D	92	M3 ~158, ~388; OM1 ~289, ~303; RR 318, 1176; HG 1415; DE 162, 299; FA2 325, 328	
 2.28	2	1537	1537	Coimbra	A universidade passa de vez para Coimbra.	book	1	D	92	M3 ~37, 168; RR 337, 1176; DE 306, ~404; FA3 653, 654; CH5 624	
@@ -224,7 +230,10 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 2.32	2	1557	1557	Macau	Os portugueses começam a instalar-se em Macau, às portas da China.	ship	1	D	98	M3 46, ~156; OM1 ~327; RR 1176; DE ~71; FA3 458	O Em Datas regista o início da feitoria de Macau em 1555.
 2.33	2	1557	1557	Um rei com três anos	Morre D. João III e o neto, D. Sebastião, herda o trono ainda criança.	crown	0		99	M3 ~76, 144; OM1 ~436; RR 325, 387; DE ~55, 338; TG 114; FA2 ~372, 278	
 2.59	2	1559	1559	A universidade de Évora	O cardeal D. Henrique funda em Évora uma universidade entregue aos jesuítas.	book	0	D	100	M3 125; HG 1540; FA3 642, 658	
+2.73	2	1561	1561	O primeiro mapa de Portugal	É impresso o mapa do reino de Fernando Álvares Seco, o mais antigo que se conhece de todo o país.	map	0	D	100	M8 ~314; RR 1176; DE 218	
 2.60	2	1562	1562	O cerco de Mazagão	Um grande exército marroquino cerca Mazagão durante meses. A praça resiste.	castle	0	D	100	M3 108; OM1 ~499; DE 217; FA2 378, 385	
+2.74	2	1563	1563	Os Colóquios de Garcia da Orta	Em Goa, Garcia da Orta publica os Colóquios dos Simples e Drogas da Índia, obra pioneira sobre as plantas medicinais do Oriente.	book	0	D	101	M3 102; OM1 ~502; RR 361; DE ~63; FA2 250	
+2.75	2	1564	1564	Os decretos de Trento	Os decretos do Concílio de Trento passam a ser lei do reino. Portugal é dos primeiros a aceitá-los sem reservas.	church	0	D	101	M3 ~158; M8 ~314; OM1 ~389; RR 1176; DE 40; FA2 383	
 2.34	2	1565	1565	Rio de Janeiro	Estácio de Sá funda a cidade do Rio de Janeiro.	castle	0	D	101	M3 539; HG 1540	
 2.61	2	1568	1568	D. Sebastião governa	Aos catorze anos, D. Sebastião assume o governo e afasta a avó e o tio-avô, que tinham sido regentes.	crown	0	D	102	M3 144; RR 356, 357; TG 114; FA2 386	
 2.35	2	1569	1569	A peste grande	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0		103	M3 55, 214; DE 231; FA2 344; FA3 256, 620	
@@ -235,7 +244,9 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 2.39	2	1580	1580	Monarquia dual	Filipe II de Espanha torna-se rei de Portugal; jura nas Cortes de Tomar respeitar a autonomia do reino.	crown	1	D	106	M3 ~58, ~76; RR 370, 371; HG 1580; DE 165; TG 149; FA2 406, 454	
 2.40	2	1580	1580	Alcântara	O duque de Alba derrota D. António, prior do Crato. Nesse ano morre Camões.	swords	0	D	106	M3 ~58, ~110; OM1 ~437; RR 374, 391; HG 1580; DE ~125; FA4 13, 39	
 2.63	2	1580	1580	Morre o cardeal-rei	D. Henrique morre em janeiro sem escolher sucessor. Filipe II, D. António e a duquesa de Bragança disputam a coroa.	crown	0	D	106	RR 370, 377; HG 1580; DE 165; FA2 ~430	
+2.76	2	1580	1580	D. António aclamado	Em junho, D. António, prior do Crato, é aclamado rei em Santarém, contra Filipe II.	crown	0	D	106	M3 559; RR 1177; HG 1580	
 2.41	2	1583	1583	A Terceira	Cai a ilha Terceira, último reduto de D. António nos Açores.	ship	0	D	106	M3 ~58, 559; OM1 485, ~504; RR 380; DE 232; FA4 46	
+2.77	2	1583	1583	O cardeal-arquiduque	Filipe II regressa a Madrid e deixa o governo de Portugal ao sobrinho, o cardeal-arquiduque Alberto de Áustria.	crown	0	D	106	M3 72; OM1 ~390; RR 389; DE 432	
 2.42	2	1588	1588	A Invencível Armada	A grande armada de Filipe II parte de Lisboa contra a Inglaterra e é desfeita.	ship	1	D	107	M3 221, 294; RR 380, 394; DE 432; FA4 51, 57	
 2.64	2	1589	1589	A armada inglesa	Uma expedição inglesa desembarca em Peniche com D. António, mas não consegue tomar Lisboa.	ship	0	D	107	M3 ~563; RR 1177; FA4 60	
 2.65	2	1598	1598	Filipe III	Morre Filipe II e o filho torna-se rei de Espanha e de Portugal.	crown	0	D	108	RR 389, 390; DE 432; FA4 63	
