@@ -24,6 +24,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.23	0	212	212	Todos cidadãos	O édito de Caracala dá a cidadania romana a todos os habitantes livres do Império.	scroll	1	D	10	M1 ~242, 279	
 0.22	0	Século III	254	Os primeiros cristãos	Uma carta de S. Cipriano mostra comunidades cristãs já com bispos na Hispânia. As primeiras notícias seguras do atual território português, os bispos de Ossónoba e de Évora, surgem por volta do ano 300, no Concílio de Elvira.	church	0			M1 284, 286	Data revista: a versão anterior dizia c. 185; o vol. I do Mattoso só dá notícias seguras a partir do século III.
 0.24	0	297	297	A Galécia	O Noroeste torna-se uma província à parte, onde Braga é um dos centros principais.	map	0	D	10	M1 ~243; HG Século IV; DE 131	
+0.65	0	303–305	303	A perseguição de Diocleciano	O imperador Diocleciano manda perseguir os cristãos. Há mártires também na Península Ibérica.	flame	0	D	10	HG Século IV; DE 131	
 0.25	0	c. 380	380	Prisciliano	As ideias do bispo Prisciliano espalham-se pelo Noroeste e são perseguidas pela Igreja.	church	0		11	M1 ~287, 288, 289	
 0.26	0	409	409	Os povos germânicos	Suevos, Vândalos e Alanos atravessam os Pirenéus e espalham-se pela Península.	swords	1	D	10	M1 289, ~305; RR 1166; HG 409-411; FA1 ~78	
 0.27	0	411	411	O reino dos Suevos	Os Suevos fixam-se no Noroeste e fazem de Braga a capital de um reino que dura mais de um século.	crown	1	D	10	M1 289, ~305; OM1 ~41; HG 409-411; DE 258; FA1 ~78	
@@ -54,13 +55,17 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.50	0	1028	1028	O cerco de Viseu	Afonso V de Leão morre a cercar Viseu.	castle	0	D	15	M1 538, 541	
 0.63	0	1031	1031	As taifas	O califado de Córdova desaparece e o al-Andalus parte-se em pequenos reinos rivais. A oeste, o mais forte é a taifa de Badajoz.	map	0			OM1 56; RR 1166; DE 264	
 0.51	0	1035	1035	A batalha de César	Bermudo III derrota os muçulmanos em território hoje português.	swords	0	D	15		
+0.66	0	1037	1037	Tamarón	Fernando, conde de Castela, vence e mata Bermudo III na batalha de Tamarón e torna-se rei de Leão.	swords	0	D	15	M1 541; DE 150	
 0.52	0	1057	1057	Lamego e Viseu	Fernando Magno conquista Lamego e, no ano seguinte, Viseu.	castle	0	D	15	M1 ~426; OM1 44; FA1 119	
 0.53	0	1064	1064	Coimbra de vez	Fernando Magno, rei de Leão e Castela, reconquista Coimbra definitivamente.	castle	1	D	15	M1 409, ~426, 545; OM1 44, 51; RR 38, 1166; DE 224, 265; FA1 119, 126	
+0.67	0	1064	1064	Sisnando em Coimbra	Fernando Magno entrega o governo de Coimbra ao moçárabe Sisnando, que conhecia bem o mundo muçulmano.	castle	0	D	15	M1 ~426; RR 1166; CH1 3	
 0.64	0	1065	1065	A partilha de Fernando Magno	Morre Fernando Magno e os reinos são divididos pelos filhos. Garcia recebe a Galiza, com as terras de Portucale e de Coimbra.	crown	0	D	16	M2 26; OM1 47; RR 37, 38; TG 10; FA1 119	
 0.54	0	1070	1070	A Sé de Braga	É restaurada a diocese de Braga.	church	0	D	16	M1 545; M2 ~50; OM1 44	
 0.55	0	1071	1071	Pedroso	O conde de Portucale, Nuno Mendes, morre na batalha de Pedroso contra o rei da Galiza.	swords	0	D	16	M1 ~560; RR 38, 1166	
+0.68	0	1080	1080	O Concílio de Burgos	A Igreja da Península abandona oficialmente o rito moçárabe e adota a liturgia romana.	church	0	D	16	M1 409; RR 41; DE 224	
 0.56	0	1085	1085	Toledo	Afonso VI conquista Toledo, a antiga capital visigoda.	castle	0	D	16	M1 ~426, 545; RR 38, 67; DE 15, 224; FA1 120	
 0.57	0	1086	1086	Zalaca	Os almorávidas, vindos de Marrocos, derrotam Afonso VI.	swords	0	D	16	M1 ~426, ~560; RR 40, 68; DE 138; FA1 120, 127	
+0.69	0	1090–1091	1090	Raimundo e Urraca	Raimundo de Borgonha casa com Urraca, filha de Afonso VI, e recebe o governo da Galiza, com Portucale e Coimbra.	crown	0	D	16	M2 26; OM1 61; RR 45; HG 1128; DE 308	
 0.58	0	1093	1093	Santarém e Lisboa	O rei de Badajoz entrega Santarém e Lisboa a Afonso VI.	castle	0	D	16	M1 ~562; M2 30, 34; OM1 61; RR 38, 45; FA1 121, 127; CH1 4	
 0.59	0	1094	1094	Os almorávidas em Lisboa	Depois de vencerem a taifa de Badajoz, os almorávidas tiram Lisboa ao conde Raimundo, que a recebera pouco antes.	arch	0	D	16	RR 45; OM1 55; DE 138; FA1 128; CH1 4	Data revista (antes 1095): Rui Ramos, Oliveira Marques e o Dicionário Enciclopédico dão 1094; Fortunato de Almeida e Pinheiro Chagas dão 1095. O Em Datas também dá 1095.
 1.01	1	1096	1096	O Condado Portucalense	D. Henrique de Borgonha casa com D. Teresa e recebe o governo do condado.	shield	1	D	16	M2 35, 38; RR 45, 1167	
