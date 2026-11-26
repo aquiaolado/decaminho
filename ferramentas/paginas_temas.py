@@ -137,11 +137,13 @@ TIPOS_RUA = {'ja-nao-existe': 'O que já não existe', 'nome': 'O nome', 'viveu'
 
 def ruas():
     R = dados('ruas.js')
+    try: LIGA = json.load(open(raiz / 'dados' / 'ruas' / 'historia_paginas.json', encoding='utf-8'))  # ruas_pais_site.py (26 nov 2026)
+    except (OSError, ValueError): LIGA = {}
     por = defaultdict(list)
     for r in R['r']:
         por[r[1]].append(r)
     corpo = [f'<h2>Ruas com história</h2><p class="lead">{len(R["r"])} ruas e largos em {len(R["c"])} cidades: quem viveu aqui, o que aconteceu, o que já não existe e de onde vem o nome.</p>',
-             '<p class="note">A pé, com o GPS ligado, avisamos-te quando entras numa destas ruas.</p>',
+             '<p class="note">A pé, com o GPS ligado, avisamos-te quando entras numa destas ruas. E qualquer rua do país, mesmo sem história escrita, tem cartão em <a href="../rua/">A tua rua</a>.</p>',
              filtro('Procurar uma rua, uma pessoa, um acontecimento…'),
              '<div class="idx">' + ''.join(f'<a href="#{slug(c)}">{e(c)} ({len(por[i])})</a>' for i, c in sorted(enumerate(R['c']), key=lambda x: norm(x[1]))) + '</div>']
     for i, c in sorted(enumerate(R['c']), key=lambda x: norm(x[1])):
@@ -154,7 +156,9 @@ def ruas():
             except (IndexError, TypeError):
                 pass
             mp = f' · <a href="{e(mapa(pt[0], pt[1], r[0]))}">Ver no mapa</a>' if pt else ''
-            its.append(f'<div class="it" data-f><h4>{e(r[0])}</h4>{tg}<p>{e(r[3])}</p><div class="m">{e(c)}{mp}</div></div>')
+            sl = LIGA.get(f'{r[1]}|{r[0]}')
+            h4 = f'<a href="{sl}/">{e(r[0])}</a>' if sl else e(r[0])
+            its.append(f'<div class="it" data-f><h4>{h4}</h4>{tg}<p>{e(r[3])}</p><div class="m">{e(c)}{mp}</div></div>')
         # 26 nov 2026: 22 cidades e milhares de ruas, cada cidade fecha-se (abre ao tocar ou ao procurar)
         corpo.append(f'<details class="g" id="{slug(c)}"><summary>{e(c)} <small>{len(its)}</small></summary>' + ''.join(its) + '</details>')
     corpo.append('<script>(function(){function ab(){var d=document.getElementById(decodeURIComponent(location.hash.slice(1)));'
