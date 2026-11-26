@@ -4795,6 +4795,65 @@ hd5536	6	28 de outubro de 1973	1973	Eleições de 1973	A ANP elege todos os depu
 7.05	7	1974	1974	A Guiné-Bissau reconhecida	Portugal reconhece a independência da Guiné-Bissau, em setembro.	flag	0	D	386	M8 278, 83; 20A 54, 52; OM2 ~412; RR 954, 978; HG 1807; DE 211		
 7.30	7	1974	1974	O primeiro governo provisório	Em maio toma posse o I Governo Provisório, chefiado por Adelino da Palma Carlos, com ministros do PS, do PPD e do PCP.	ballot	0	D	389	M8 252; 20A 181; OM2 ~416; RR 1007		
 7.31	7	1974	1974	Vasco Gonçalves	Em julho, o coronel Vasco Gonçalves, próximo do PCP, passa a chefiar o governo. Ficará até setembro de 1975.	ballot	0	D	386	20A 23; OM2 ~416; RR 1022, 1037		
+hd5540	7	14 de janeiro de 1974	1974	Protestos na Beira	A morte da mulher de um fazendeiro leva colonos a protestar contra o exército na Beira.	flame	0	D	381			a confirmar
+hd5547	7	24 de março de 1974	1974	A decisão do MFA	A Comissão Coordenadora do MFA decide derrubar o regime.	helmet	0	D	383	M8 84; 20A 23; RR 1015; TG 349		auto
+hd5548	7	29 de março de 1974	1974	O comício do Coliseu	Comício no Coliseu com forte aparato policial.	ballot	0	D	383	20A ~447		auto
+hd5556	7	26 de abril de 1974	1974	A PIDE rende-se	Cercada pela multidão, a polícia política rende-se.	flag	0	D	386	M7 536; M8 17; 20A ~447; RR 1048		auto
+hd5558	7	28 de abril de 1974	1974	Os socialistas regressam	Mário Soares e outros dirigentes do PS regressam do exílio.	ballot	0	D	387	M1 442; M3 585; M7 ~552; M8 166		auto
+hd5560	7	30 de abril de 1974	1974	O reconhecimento	Vários países reconhecem a Junta de Salvação Nacional.	scroll	0	D	388	M3 144; M4 ~30; M7 582; M8 281		auto
+hd5562	7	2 de maio de 1974	1974	Generais na reserva	24 generais passam à reserva.	helmet	0	D	388	M8 281; 20A 365; RR 981; DE 237		auto
+hd5563	7	3 de maio de 1974	1974	Presos libertados em Angola	São libertados 1200 presos políticos em Angola.	scroll	0	D	388			a confirmar
+hd5564	7	5 de maio de 1974	1974	O MRPP	Militantes do MRPP tentam impedir o embarque de tropas.	flame	0	D	388	M8 140; 20A 347; RR 1019; DE 308		auto
+hd5565	7	6 de maio de 1974	1974	O PPD	Sá Carneiro, Balsemão e Magalhães Mota fundam o PPD.	ballot	0	D	388	M2 ~550; M8 ~274; 20A 7; OM2 ~416		auto
+hd5567	7	10 de maio de 1974	1974	A ONU apela	A ONU pede a Portugal que negoceie com os movimentos.	stars	0	D	388			a confirmar
+hd5568	7	11 de maio de 1974	1974	O canto livre	Primeiro espetáculo de canto livre.	book	0	D	388	M7 562; M8 264; 20A 205; OM2 ~416		auto
+hd5569	7	1974	1974	A Intersindical	A Intersindical reúne 56 sindicatos.	factory	0	D	389	M4 338; M8 121; 20A ~312		auto
+hd5570	7	13 de maio de 1974	1974	O bispo de Nampula	Os padres pedem o regresso do bispo de Nampula.	church	0	D	389			a confirmar
+hd5571	7	14 de maio de 1974	1974	As bases legais	São definidas as bases legais da nova sociedade.	scroll	0	D	389			a confirmar
+hd5573	7	17 de maio de 1974	1974	Cannes	A revolução portuguesa é notícia em Cannes.	tv	0	D	389			a confirmar
+hd5574	7	20 de maio de 1974	1974	Angola	Os movimentos angolanos procuram uma frente unida.	flag	0	D	390	M8 17; RR 1048		auto
+hd5575	7	22 de maio de 1974	1974	Soares e as colónias	Mário Soares diz que Portugal reconhece a autodeterminação.	scroll	0	D	390			a confirmar
+hd5576	7	25 de maio de 1974	1974	O comício do PCP	O PCP realiza um comício em Lisboa.	ballot	0	D	390	M8 ~254		auto
+hd5577	7	28 de maio de 1974	1974	Ocupações de casas	Moradores ocupam casas no Porto.	flame	0	D	390	M3 320; M7 ~484; M8 ~4; 20A 347		auto
+hd5579	7	1 de junho de 1974	1974	Greves	Depois de muitas greves, cria-se uma comissão para o salário mínimo.	factory	0	D	390	M7 554; M8 205; 20A 164; RR 993		auto
+hd5580	7	3 de junho de 1974	1974	Lusaca	Portugal e a FRELIMO reúnem-se em Lusaca.	scroll	0	D	390	M8 84; 20A 54; TG 345		auto
+hd5581	7	4 de junho de 1974	1974	A Madeira	Um manifesto pede a autonomia da Madeira.	map	0	D	390			a confirmar
+hd5582	7	6 de junho de 1974	1974	O ambiente	Congresso sobre a degradação do ambiente.	grapes	0	D	390	M8 239; 20A ~2; RR 991; HG 1961		auto
+hd5584	7	11 de junho de 1974	1974	Governadores	Tomam posse os novos governadores de Angola e Moçambique.	crown	0	D	390			a confirmar
+hd5585	7	13 de junho de 1974	1974	Argel	Continuam em Argel as negociações com o PAIGC.	scroll	0	D	390	M7 562; M8 87; 20A 54; RR 1012		auto
+hd5586	7	14 de junho de 1974	1974	A UNITA	Acordo com a UNITA para pôr fim aos combates.	scroll	0	D	390			a confirmar
+hd5587	7	17 de junho de 1974	1974	PS contra PCP	Primeiro choque entre PS e PCP no campo sindical.	ballot	0	D	390			a confirmar
+hd5588	7	18 de junho de 1974	1974	Spínola e Nixon	Spínola encontra-se com Nixon nos Açores.	crown	0	D	390	RR 1050; HG 1807		auto
+hd5590	7	27 de junho de 1974	1974	Jaime	O filme Jaime ganha o prémio de Toulon.	tv	0	D	390	M2 ~550; M7 ~584; M8 281; 20A 25		auto
+hd5592	7	29 de junho de 1974	1974	Morre Ferreira de Castro	Morre o escritor Ferreira de Castro.	book	0	D	391	20A ~161		auto
+hd5593	7	1 de julho de 1974	1974	A CIP	A Confederação da Indústria apresenta um plano.	factory	0	D	391	M8 36; 20A ~161		auto
+hd5594	7	3 de julho de 1974	1974	O comício do PS	O PS realiza um comício no Porto.	ballot	0	D	391	M8 242		auto
+hd5595	7	9 de julho de 1974	1974	A crise de julho	Sobe a tensão entre os responsáveis do processo.	ballot	0	D	391			a confirmar
+hd5597	7	13 de julho de 1974	1974	Otelo	Otelo Saraiva de Carvalho é promovido e comanda o COPCON.	helmet	0	D	392	M8 350; 20A ~9; RR 1001		auto
+hd5599	7	19 de julho de 1974	1974	O CDS	Freitas do Amaral e Amaro da Costa fundam o CDS.	ballot	0	D	392	M1 ~357; M2 ~398; M3 583; M4 15		auto
+hd5600	7	24 de julho de 1974	1974	O regime de transição	É definido o regime de transição para Angola e Moçambique.	map	0	D	392	M8 ~282; 20A 54; DE 297		auto
+hd5601	7	2 de agosto de 1974	1974	Waldheim em Lisboa	O secretário-geral da ONU visita Lisboa.	stars	0	D	392			a confirmar
+hd5602	7	4 de agosto de 1974	1974	Contra o caos	A JSN alerta contra o caos.	scroll	0	D	392	M3 590; M8 278; 20A 366; RR 925		auto
+hd5604	7	22 de agosto de 1974	1974	Manobras reacionárias	O CEMGFA alerta para manobras reacionárias.	helmet	0	D	392	M8 278; 20A ~104		auto
+hd5605	7	27 de agosto de 1974	1974	A greve regulada	É regulamentado o direito à greve.	factory	0	D	392			a confirmar
+hd5606	7	29 de agosto de 1974	1974	A Guiné reconhecida	É ratificado o acordo de independência da Guiné-Bissau.	flag	0	D	392			a confirmar
+hd5607	7	1 de setembro de 1974	1974	O Senegal	Portugal e o Senegal estabelecem relações.	scroll	0	D	392			a confirmar
+hd5608	7	6 de setembro de 1974	1974	Os antigos governantes	São libertados os antigos governantes.	scroll	0	D	392			a confirmar
+hd5609	7	8 de setembro de 1974	1974	O acordo de Lusaca	É ratificado o acordo com a FRELIMO.	scroll	0	D	392			a confirmar
+hd5610	7	12 de setembro de 1974	1974	A UNESCO	Portugal volta à UNESCO.	stars	0	D	392			a confirmar
+hd5611	7	13 de setembro de 1974	1974	Relações diplomáticas	Soares negoceia relações com novos países.	scroll	0	D	392			a confirmar
+hd5612	7	17 de setembro de 1974	1974	Partidos proibidos	São proibidos partidos de extrema-direita.	ballot	0	D	392			a confirmar
+hd5613	7	18 de setembro de 1974	1974	A ONU felicita	A Assembleia Geral da ONU felicita Portugal.	stars	0	D	392	HG 1955; TG 342		auto
+hd5614	7	23 de setembro de 1974	1974	A Commonwealth	Portugal é recebido no concerto das nações.	scroll	0	D	392	M2 363; M3 31; M4 240; M5 265		auto
+hd5616	7	29 de setembro de 1974	1974	Soares no Conselho da Europa	Soares discursa no Conselho da Europa.	stars	0	D	393	M8 ~274; 20A ~352; HG 1986		auto
+hd5619	7	5 de outubro de 1974	1974	Dia de trabalho	Um dia de trabalho voluntário apoia o país.	factory	0	D	393			a confirmar
+hd5621	7	17 de outubro de 1974	1974	Costa Gomes na ONU	O Presidente discursa na ONU.	stars	0	D	394			a confirmar
+hd5622	7	23 de outubro de 1974	1974	A dinamização cultural	O MFA anuncia campanhas de dinamização cultural.	book	0	D	394			a confirmar
+hd5623	7	2 de novembro de 1974	1974	O MDP/CDE	O MDP/CDE torna-se partido.	ballot	0	D	394			a confirmar
+hd5624	7	7 de novembro de 1974	1974	Os partidos	É regulamentada a atividade dos partidos.	ballot	0	D	394			a confirmar
+hd5625	7	15 de novembro de 1974	1974	A Lei Eleitoral	É aprovada a Lei Eleitoral.	ballot	0	D	394	M7 ~327; M8 242; 20A ~213; DE 192		auto
+hd5626	7	13 de dezembro de 1974	1974	Prisões	O COPCON prende capitalistas acusados de sabotagem.	flame	0	D	394			a confirmar
+hd5627	7	15 de dezembro de 1974	1974	Soares reeleito	Mário Soares é reeleito secretário-geral do PS.	ballot	0	D	394			a confirmar
 7.06	7	1975	1975	As primeiras eleições livres	A 25 de abril, quase todos votam para a Assembleia Constituinte.	ballot	1	D	394	M8 278, 264; 20A 379, ~375; OM2 ~417; RR 1012; HG 1974; DE 79		
 7.07	7	1975	1975	As independências	Moçambique, Cabo Verde, São Tomé e Príncipe e Angola tornam-se independentes. Centenas de milhares de retornados chegam a Portugal.	map	1	D	394	M8 ~282, 281; 20A 190, 187; OM2 ~418; RR 839, 930; HG 1807; DE 34, 148		
 7.08	7	1975	1975	O 25 de Novembro	Uma operação militar trava a radicalização e abre caminho à democracia parlamentar.	helmet	1	D	394	M8 281, 278; 20A ~387, 379; RR 1053, 1055; TG 355, 361		
@@ -4804,28 +4863,1250 @@ hd5536	6	28 de outubro de 1973	1973	Eleições de 1973	A ANP elege todos os depu
 7.12	7	1975	1975	Timor-Leste invadido	A Indonésia invade Timor-Leste, semanas depois da declaração de independência.	helmet	0	W,D	394	M8 83, 81; 20A 69; OM2 ~418; RR 1013, 1043; TG 343, 359		
 7.32	7	1975	1975	O Acordo de Alvor	Portugal e os três movimentos angolanos marcam a independência de Angola para 11 de novembro. O acordo depressa se desfaz em guerra.	scroll	0	D	394	M8 84, 87; 20A 59, 61; RR 1013, 1050; DE 304; TG 355		
 7.33	7	1975	1975	O VI Governo	Em setembro, o almirante Pinheiro de Azevedo forma um governo mais moderado, que chega a fazer greve contra a agitação de Lisboa.	ballot	0	D	399	M8 247; 20A 207; OM2 ~417		
+hd5628	7	2 de janeiro de 1975	1975	A unicidade sindical	O MFA defende a unicidade sindical.	factory	0	D	394	M8 350; 20A ~213; RR 1022		auto
+hd5629	7	6 de janeiro de 1975	1975	O Serviço Cívico	Cria-se o Serviço Cívico Estudantil.	book	0	D	394			a confirmar
+hd5630	7	8 de janeiro de 1975	1975	O recenseamento	Conclui-se o recenseamento eleitoral.	ballot	0	D	394			a confirmar
+hd5632	7	14 de janeiro de 1975	1975	Primeiras nacionalizações	Começam as nacionalizações.	coin	0	D	394			a confirmar
+hd5633	7	17 de janeiro de 1975	1975	Os bispos	Os bispos denunciam o anticlericalismo.	church	0	D	394	M8 262; 20A 187		auto
+hd5634	7	19 de janeiro de 1975	1975	Eleições livres	O MFA reafirma o compromisso de eleições livres.	ballot	0	D	394			a confirmar
+hd5635	7	22 de janeiro de 1975	1975	O congresso do CDS	O congresso do CDS no Porto é cercado.	ballot	0	D	394	M3 182; M8 278; 20A ~145; RR 409		auto
+hd5636	7	23 de janeiro de 1975	1975	Humberto Delgado	Os restos de Humberto Delgado são trasladados.	church	0	D	394			a confirmar
+hd5637	7	26 de janeiro de 1975	1975	Poderes legislativos	Uma lei constitucional dá poderes à Junta.	scroll	0	D	394			a confirmar
+hd5638	7	31 de janeiro de 1975	1975	Manifestações proibidas	O MFA proíbe manifestações.	flame	0	D	394			a confirmar
+hd5639	7	9 de fevereiro de 1975	1975	Os trabalhadores agrícolas	Conferência dos Trabalhadores Agrícolas do Sul.	grapes	0	D	394	M8 ~248; 20A 120; RR 1053; HG 1986		auto
+hd5641	7	13 de fevereiro de 1975	1975	A Concordata revista	Portugal e a Santa Sé permitem o divórcio civil.	church	0	D	394			a confirmar
+hd5642	7	17 de fevereiro de 1975	1975	O Conselho dos Vinte	Proposta de institucionalização do MFA.	helmet	0	D	394	M2 ~550; M3 592; M7 131; M8 205		auto
+hd5643	7	20 de fevereiro de 1975	1975	MFA e partidos	O MFA reúne-se com os partidos.	ballot	0	D	395			a confirmar
+hd5644	7	22 de fevereiro de 1975	1975	Estudantes-trabalhadores	Primeiro encontro de estudantes-trabalhadores.	book	0	D	395			a confirmar
+hd5645	7	26 de fevereiro de 1975	1975	A Lei de Imprensa	É publicada a Lei de Imprensa.	paper	0	D	395			a confirmar
+hd5646	7	9 de março de 1975	1975	A UDP	Congresso da UDP no Montijo.	ballot	0	D	395			a confirmar
+hd5648	7	1975	1975	Sedes assaltadas	Assaltam-se sedes de partidos e da CIP.	flame	0	D	396			a confirmar
+hd5650	7	7 de abril de 1975	1975	A opção socialista	O MFA proclama a opção socialista.	helmet	0	D	396			a confirmar
+hd5651	7	9 de abril de 1975	1975	O pacto MFA-partidos	O MFA e os partidos assinam o primeiro pacto.	scroll	0	D	396			a confirmar
+hd5652	7	12 de abril de 1975	1975	Os bispos em Fátima	Os bispos denunciam o monopólio da informação.	church	0	D	396	M8 262; 20A 187; RR 986		auto
+hd5654	7	1975	1975	O teatro	Projeto para tornar o teatro serviço público.	book	0	D	396			a confirmar
+hd5655	7	1 de maio de 1975	1975	O 1.º de Maio de 1975	O Dia do Trabalhador fica marcado pela divisão.	factory	0	D	396			a confirmar
+hd5657	7	9 de maio de 1975	1975	Uma exposição	Exposição retrospetiva na Galeria de Arte Moderna.	book	0	D	396	20A ~447		auto
+hd5658	7	15 de maio de 1975	1975	A 5.ª Divisão	A 5.ª Divisão do EMGFA lidera a dinamização cultural.	helmet	0	D	396	M3 ~110; M8 264; 20A 379; RR 1016		auto
+hd5659	7	28 de maio de 1975	1975	O MRPP	O COPCON ocupa sedes do MRPP.	flame	0	D	396			a confirmar
+hd5660	7	2 de junho de 1975	1975	A Constituinte abre	Abre a Assembleia Constituinte, com 250 deputados.	ballot	0	D	397			a confirmar
+hd5661	7	9 de junho de 1975	1975	Henrique de Barros	O socialista Henrique de Barros preside à Constituinte.	ballot	0	D	397			a confirmar
+hd5662	7	10 de junho de 1975	1975	Uma ópera	Estreia em São Carlos uma ópera de Vitorino de Almeida.	book	0	D	397	M2 ~550; M3 592; M5 702; M7 576		auto
+hd5663	7	12 de junho de 1975	1975	Cabo Verde	Começam as conversações com Cabo Verde.	scroll	0	D	397	20A 482		auto
+hd5664	7	17 de junho de 1975	1975	Ponta Delgada	Grande manifestação em Ponta Delgada.	flame	0	D	397	M8 182; 20A ~104; DE 148		auto
+hd5665	7	27 de junho de 1975	1975	Missão na UNESCO	Cria-se a missão de Portugal na UNESCO.	stars	0	D	397			a confirmar
+hd5666	7	30 de junho de 1975	1975	O plano político	O Conselho da Revolução prepara um plano.	scroll	0	D	397			a confirmar
+hd5667	7	7 de julho de 1975	1975	Constância	O povo de Constância pede a reconstrução da Casa de Camões.	book	0	D	397			a confirmar
+hd5668	7	8 de julho de 1975	1975	A Aliança Povo-MFA	O documento-guia da Aliança Povo-MFA provoca uma crise.	helmet	0	D	397	M8 36; 20A ~35		auto
+hd5670	7	1975	1975	O caso República	Os ministros do PS saem do governo por causa do jornal República.	paper	0	D	397			a confirmar
+hd5671	7	12 de julho de 1975	1975	Cabo Verde independente	Cabo Verde torna-se independente.	flag	0	D	397	M8 ~248; 20A 120; HG 1986		auto
+hd5673	7	16 de julho de 1975	1975	Contra a Constituinte	Manifestações pedem a dissolução da Constituinte.	flame	0	D	397			a confirmar
+hd5679	7	9 de agosto de 1975	1975	O aproveitamento escolar	Legislação sobre a avaliação escolar.	book	0	D	398			a confirmar
+hd5680	7	10 de agosto de 1975	1975	Timor dividido	Os partidos de Timor desentendem-se.	map	0	D	398			a confirmar
+hd5681	7	1975	1975	O golpe da UDT	A UDT faz um golpe armado em Díli.	flame	0	D	398			a confirmar
+hd5682	7	12 de agosto de 1975	1975	O tribunal revolucionário	É criado um tribunal militar revolucionário.	scroll	0	D	398			a confirmar
+hd5683	7	15 de agosto de 1975	1975	O Norte contra o PCP	No Norte e Centro há ataques a sedes comunistas.	flame	0	D	399	M8 260		auto
+hd5686	7	21 de agosto de 1975	1975	Timor perdido	As autoridades portuguesas perdem o controlo de Timor.	flag	0	D	399			a confirmar
+hd5688	7	25 de agosto de 1975	1975	Pinheiro de Azevedo	Pinheiro de Azevedo é indigitado primeiro-ministro.	ballot	0	D	399	M5 705; M8 ~272; 20A ~375; RR 1058		auto
+hd5690	7	30 de agosto de 1975	1975	O acesso ao superior	Muda o acesso ao Ensino Superior.	book	0	D	399			a confirmar
+hd5691	7	1 de setembro de 1975	1975	Os retornados	Os retornados ocupam o Banco de Angola.	flame	0	D	399			a confirmar
+hd5692	7	5 de setembro de 1975	1975	A FRETILIN	A FRETILIN domina Timor.	flag	0	D	399	M3 318; M8 216; 20A 187		auto
+hd5693	7	13 de setembro de 1975	1975	O programa do VI Governo	É elaborado o programa do VI Governo.	ballot	0	D	399			a confirmar
+hd5694	7	15 de setembro de 1975	1975	Soares em Bona	Mário Soares participa numa cimeira em Bona.	ballot	0	D	399	M8 ~186; 20A ~363; RR 1013; HG 1807		auto
+hd5695	7	21 de setembro de 1975	1975	Os SUV	Aparecem no Porto os Soldados Unidos Vencerão.	helmet	0	D	399	20A ~155		auto
+hd5696	7	22 de setembro de 1975	1975	Os deficientes	Deficientes das Forças Armadas manifestam-se.	flame	0	D	399			a confirmar
+hd5698	7	23 de setembro de 1975	1975	Sá Carneiro volta	Sá Carneiro retoma a liderança do PPD.	ballot	0	D	400			a confirmar
+hd5699	7	30 de setembro de 1975	1975	Kampala	Cimeira de Kampala sobre Angola.	scroll	0	D	400	M8 83; 20A ~59; TG 355		auto
+hd5701	7	2 de outubro de 1975	1975	O Jornal Novo	Um comunicado do PS alerta para riscos de golpe.	paper	0	D	400	20A ~380		auto
+hd5702	7	9 de outubro de 1975	1975	O AMI	É criado o Agrupamento Militar de Intervenção.	helmet	0	D	400			a confirmar
+hd5703	7	13 de outubro de 1975	1975	Pinheiro de Azevedo fala	O primeiro-ministro fala ao país.	tv	0	D	400	M8 262; RR 986		auto
+hd5704	7	16 de outubro de 1975	1975	A Indonésia entra	Tropas indonésias invadem a fronteira de Timor.	swords	0	D	400			a confirmar
+hd5705	7	17 de outubro de 1975	1975	O seguro escolar	O seguro escolar torna-se obrigatório.	book	0	D	400	M4 45; M8 262; 20A ~213; RR 956		auto
+hd5706	7	19 de outubro de 1975	1975	O MPLA avança	Em Angola o MPLA avança.	swords	0	D	400			a confirmar
+hd5707	7	20 de outubro de 1975	1975	Os bispos	Uma nota pastoral sobre a situação.	church	0	D	400			a confirmar
+hd5708	7	21 de outubro de 1975	1975	A Rádio Renascença	A Rádio Renascença é ocupada pela extrema-esquerda.	tv	0	D	400	M8 264; 20A 379; RR 1053		auto
+hd5709	7	22 de outubro de 1975	1975	A liberdade de ensino	Nota do episcopado sobre o ensino.	church	0	D	400	M8 262; 20A 187		auto
+hd5710	7	23 de outubro de 1975	1975	O Poder Popular	Manifestação de apoio ao Poder Popular.	flame	0	D	400	M8 242; 20A ~155		auto
+hd5711	7	25 de outubro de 1975	1975	O poder local	É regulamentado o poder local.	ballot	0	D	400			a confirmar
+hd5712	7	27 de outubro de 1975	1975	Os gonçalvistas	Agitação entre gonçalvistas e moderados.	helmet	0	D	400	M3 132		auto
+hd5713	7	29 de outubro de 1975	1975	As habilitações	Comissão para apreciar habilitações.	book	0	D	400			a confirmar
+hd5714	7	2 de novembro de 1975	1975	Roma	Portugal e a Indonésia negociam em Roma.	scroll	0	D	400			a confirmar
+hd5715	7	4 de novembro de 1975	1975	Combates em Angola	Combates violentos em Angola.	swords	0	D	400			a confirmar
+hd5716	7	9 de novembro de 1975	1975	O Terreiro do Paço	Manifestação de apoio ao VI Governo.	flag	0	D	400	M8 350; 20A ~377; RR 1049		auto
+hd5717	7	10 de novembro de 1975	1975	FNLA e UNITA	A FNLA e a UNITA criam o seu próprio governo.	flag	0	D	400			a confirmar
+hd5719	7	12 de novembro de 1975	1975	A agitação	A agitação política continua.	flame	0	D	400			a confirmar
+hd5720	7	16 de novembro de 1975	1975	A cintura industrial	Trabalhadores da cintura industrial manifestam-se.	factory	0	D	400	M8 242; 20A ~155		auto
+hd5721	7	20 de novembro de 1975	1975	O governo em greve	O VI Governo suspende funções.	ballot	0	D	400			a confirmar
+hd5723	7	23 de novembro de 1975	1975	O comício do PS	Grande comício do PS de apoio ao governo.	ballot	0	D	400			a confirmar
+hd5726	7	28 de novembro de 1975	1975	O governo retoma	O governo retoma funções.	ballot	0	D	401			a confirmar
+hd5727	7	1 de dezembro de 1975	1975	Fim do estado de sítio	O estado de sítio é levantado.	scroll	0	D	401			a confirmar
+hd5728	7	6 de dezembro de 1975	1975	A Universidade do Minho	Começam cursos na Universidade do Minho.	book	0	D	401			a confirmar
+hd5730	7	9 de dezembro de 1975	1975	Dissidentes do PSD	Deputados do PSD passam a independentes.	ballot	0	D	401			a confirmar
+hd5731	7	11 de dezembro de 1975	1975	Vitorino Nemésio	Nemésio dirige o jornal O Dia.	paper	0	D	401	M8 74		auto
+hd5732	7	17 de dezembro de 1975	1975	Os tribunais especiais	São proibidos os tribunais especiais.	scroll	0	D	401			a confirmar
+hd5733	7	22 de dezembro de 1975	1975	O Diário de Notícias	O Diário de Notícias volta a publicar-se.	paper	0	D	401	M2 387; M3 65; M7 208; M8 256		auto
+hd5734	7	23 de dezembro de 1975	1975	Combates	Prosseguem os combates em Angola.	swords	0	D	401			a confirmar
+hd5735	7	28 de dezembro de 1975	1975	A Renascença devolvida	A Rádio Renascença volta à Igreja.	tv	0	D	401	M8 264; 20A 379; RR 1053		auto
+hd5736	7	29 de dezembro de 1975	1975	Ataúro	Cai Ataúro, o último bastião português em Timor.	flag	0	D	402	M8 83		auto
 7.13	7	1976	1976	A Constituição	É aprovada a constituição democrática. Ramalho Eanes é eleito Presidente da República.	scroll	1	D	402	M8 352, ~282; 20A ~393, 382; RR 1047, 1064; DE 86; TG 363		
 7.14	7	1976	1976	As autonomias e o poder local	Açores e Madeira ganham governos próprios e realizam-se as primeiras eleições autárquicas.	ballot	0	D	403	M8 281, 278; 20A 253, 205; RR 1190		
 7.34	7	1976	1976	O I Governo Constitucional	Depois de vencer as eleições, o PS de Mário Soares forma sozinho o primeiro governo saído da nova Constituição.	ballot	0	D	403	M8 232; RR 1190; TG 363		
+hd5737	7	4 de janeiro de 1976	1976	A RDP	Começa a Radiodifusão Portuguesa.	tv	0	D	402	20A 391; RR 1053		auto
+hd5738	7	13 de janeiro de 1976	1976	O Presidente eleito	O Presidente passa a ser eleito por sufrágio universal.	ballot	0	D	402			a confirmar
+hd5739	7	14 de janeiro de 1976	1976	As regiões	A Constituinte cria regiões administrativas.	map	0	D	402			a confirmar
+hd5740	7	26 de janeiro de 1976	1976	A Madeira	Junta Governativa da Madeira.	map	0	D	403	20A ~104		auto
+hd5741	7	28 de janeiro de 1976	1976	Vieira da Silva	Exposição de Vieira da Silva em Évora.	book	0	D	403			a confirmar
+hd5742	7	29 de janeiro de 1976	1976	A estatística do terror	O PCP divulga ataques contra o partido.	paper	0	D	403	M7 168; M8 247; 20A ~215; RR 1048		auto
+hd5744	7	2 de fevereiro de 1976	1976	Separatistas	Os separatistas açorianos manifestam-se.	flame	0	D	403	M8 281; DE 141		auto
+hd5745	7	7 de fevereiro de 1976	1976	Cooperação	Acordo de cooperação científica.	scroll	0	D	403	M8 252; 20A ~209		auto
+hd5746	7	9 de fevereiro de 1976	1976	A Universidade dos Açores	É criado o Instituto Universitário dos Açores.	book	0	D	403	DE 141		auto
+hd5747	7	11 de fevereiro de 1976	1976	Melo Antunes	Melo Antunes encontra-se com o ministro espanhol.	scroll	0	D	403	M8 79; RR 1055; HG 1986; TG 358		auto
+hd5749	7	21 de fevereiro de 1976	1976	Reconhecimentos	Portugal reconhece novos Estados.	scroll	0	D	403	M8 148; 20A 412		auto
+hd5750	7	26 de fevereiro de 1976	1976	O segundo pacto	Segundo pacto MFA-partidos.	scroll	0	D	403			a confirmar
+hd5751	7	27 de fevereiro de 1976	1976	Timor	As tropas indonésias avançam.	swords	0	D	403	20A ~92		auto
+hd5753	7	3 de março de 1976	1976	Otelo	Otelo passa a residência fixa.	helmet	0	D	403	M8 281; 20A 39; RR 1065; DE 141		auto
+hd5754	7	8 de março de 1976	1976	Angola	Portugal e Angola estabelecem relações.	scroll	0	D	403			a confirmar
+hd5755	7	11 de março de 1976	1976	O RALIS	Cerimónia no RALIS.	helmet	0	D	403	M4 337; M7 168; M8 242; 20A 291		auto
+hd5756	7	13 de março de 1976	1976	A Europa connosco	O PS faz uma cimeira socialista no Porto.	ballot	0	D	403	M8 247; 20A ~1; HG 1986		auto
+hd5757	7	14 de março de 1976	1976	Conferência do PCP	Conferência Nacional do PCP.	ballot	0	D	403	M8 ~265; 20A 188; HG 1986		auto
+hd5758	7	18 de março de 1976	1976	O provedor de Justiça	Costa Brás é o primeiro provedor de Justiça.	scroll	0	D	404			a confirmar
+hd5759	7	25 de março de 1976	1976	O INIC	É criado o Instituto Nacional de Investigação Científica.	book	0	D	404	20A 405		auto
+hd5760	7	30 de março de 1976	1976	Críticos literários	Congresso internacional de críticos.	book	0	D	404	M4 15; M5 705; M8 281; 20A 292		auto
+hd5761	7	31 de março de 1976	1976	Manifestações no Alentejo	Manifestações do PCP no Alentejo.	flame	0	D	404			a confirmar
+hd5762	7	2 de abril de 1976	1976	O fim da Constituinte	Sessão de encerramento da Constituinte.	ballot	0	D	404	M8 ~265; 20A 188; HG 1986		auto
+hd5763	7	23 de abril de 1976	1976	Timor integrado	A Indonésia declara Timor integrado.	flag	0	D	404			a confirmar
+hd5764	7	25 de abril de 1976	1976	Eleições legislativas	Primeiras eleições para a Assembleia da República. O PS vence.	ballot	0	D	404			a confirmar
+hd5765	7	27 de abril de 1976	1976	A Carta Aberta	Direções sindicais contestam a Intersindical.	factory	0	D	404	M8 7; 20A ~1		auto
+hd5766	7	1 de maio de 1976	1976	O 1.º de Maio de 1976	Comícios separados no 1.º de Maio.	factory	0	D	404			a confirmar
+hd5767	7	4 de maio de 1976	1976	As presidenciais	São marcadas as eleições presidenciais.	ballot	0	D	404			a confirmar
+hd5768	7	1976	1976	Eanes candidato	Ramalho Eanes é apresentado como candidato.	ballot	0	D	404			a confirmar
+hd5769	7	27 de maio de 1976	1976	A NATO	Deputados participam na assembleia da NATO.	stars	0	D	404			a confirmar
+hd5771	7	1 de junho de 1976	1976	As regionais	São marcadas as eleições regionais.	ballot	0	D	404			a confirmar
+hd5772	7	2 de junho de 1976	1976	Raul Rego	Raul Rego volta ao República.	paper	0	D	404	M3 318; M4 229; M6 680; M8 ~282		auto
+hd5773	7	6 de junho de 1976	1976	Semana africana	Semana Cultural Africana em Lisboa.	book	0	D	404			a confirmar
+hd5775	7	6 de julho de 1976	1976	Eanes proclamado	Eanes é proclamado Presidente.	ballot	0	D	404			a confirmar
+hd5776	7	14 de julho de 1976	1976	Eanes investido	Eanes toma posse.	ballot	0	D	404			a confirmar
+hd5777	7	16 de julho de 1976	1976	A Serra da Estrela	É criado o Parque Natural da Serra da Estrela.	grapes	0	D	404	M2 481; M4 ~14; 20A ~514; RR 219		auto
+hd5778	7	21 de julho de 1976	1976	Os sindicatos democráticos	Primeiro encontro dos sindicatos democráticos.	factory	0	D	404	M8 7; 20A ~161		auto
+hd5779	7	22 de julho de 1976	1976	Amália	Amália é aplaudida num sarau.	book	0	D	404			a confirmar
+hd5781	7	27 de julho de 1976	1976	Vasco da Gama Fernandes	É eleito presidente da Assembleia.	ballot	0	D	404			a confirmar
+hd5782	7	4 de agosto de 1976	1976	A Universidade da Madeira	É criado o Instituto Universitário da Madeira.	book	0	D	404	DE 141		auto
+hd5784	7	11 de agosto de 1976	1976	O programa do governo	A Assembleia aprova o programa.	ballot	0	D	404	M7 410; M8 278; 20A 337; RR 837		auto
+hd5785	7	12 de agosto de 1976	1976	O Conselho da Europa	Portugal pede a entrada no Conselho da Europa.	stars	0	D	404			a confirmar
+hd5786	7	18 de agosto de 1976	1976	A Carta Aberta	O movimento Carta Aberta rompe com a Intersindical.	factory	0	D	405	M8 7; 20A 219; RR 1067		auto
+hd5787	7	23 de agosto de 1976	1976	Hegel	Congresso internacional sobre Hegel.	book	0	D	405	M4 15; M5 705; M8 281; 20A 292		auto
+hd5788	7	6 de setembro de 1976	1976	Um prémio de poesia	Prémio internacional para um poeta português.	book	0	D	405	M4 15; M5 705; M8 281; 20A 292		auto
+hd5790	7	23 de setembro de 1976	1976	Os governadores civis	Tomam posse os governadores civis.	ballot	0	D	405	M7 38; M8 196; 20A 303; DE ~111		auto
+hd5791	7	26 de setembro de 1976	1976	Os livros escolares	Os professores passam a escolher os manuais.	book	0	D	405			a confirmar
+hd5792	7	30 de setembro de 1976	1976	O Tarrafal lembrado	Evoca-se o Tarrafal.	flame	0	D	405	20A 147		auto
+hd5793	7	4 de outubro de 1976	1976	O Museu da República	É criado o Museu da República e da Resistência.	book	0	D	405	M7 114; M8 ~282; 20A ~203; RR 1054		auto
+hd5794	7	5 de outubro de 1976	1976	O 5 de Outubro	O Presidente preside às comemorações.	flag	0	D	405	M8 196; 20A 337		auto
+hd5795	7	23 de outubro de 1976	1976	A Assembleia da Madeira	Abre a Assembleia Regional da Madeira.	ballot	0	D	405			a confirmar
+hd5796	7	29 de outubro de 1976	1976	A gestão das escolas	Define-se a gestão das escolas.	book	0	D	405			a confirmar
+hd5798	7	1 de novembro de 1976	1976	Congresso do PPD	Sá Carneiro é eleito no congresso do PPD.	ballot	0	D	405	M8 ~265; 20A 188; HG 1986		auto
+hd5799	7	2 de novembro de 1976	1976	A Comissão Constitucional	Toma posse a Comissão Constitucional.	scroll	0	D	405	M8 192; RR 1055; HG 1986; TG 358		auto
+hd5800	7	10 de novembro de 1976	1976	Provedor	Um deputado é eleito para um cargo.	ballot	0	D	405	M3 91; TG 164		auto
+hd5801	7	11 de novembro de 1976	1976	Congresso do PCP	VIII Congresso do PCP.	ballot	0	D	405			a confirmar
+hd5802	7	18 de novembro de 1976	1976	A ONU e Timor	A ONU rejeita a integração de Timor.	stars	0	D	405			a confirmar
+hd5803	7	21 de novembro de 1976	1976	Os GDUP	Congresso dos Grupos Dinamizadores.	ballot	0	D	405	M8 ~282; 20A 188; HG 1986		auto
+hd5804	7	25 de novembro de 1976	1976	Um voto de congratulação	A Assembleia aprova um voto.	ballot	0	D	406			a confirmar
+hd5805	7	28 de novembro de 1976	1976	O movimento Carta Aberta	Apelo aos sindicatos.	factory	0	D	406	M8 7; 20A 219; RR 1067		auto
+hd5806	7	29 de novembro de 1976	1976	Ratificação	A Assembleia ratifica uma decisão.	ballot	0	D	406	M8 247; 20A ~335; DE 86		auto
+hd5807	7	2 de dezembro de 1976	1976	Os desalojados	Medidas para integrar os desalojados.	scroll	0	D	406			a confirmar
+hd5808	7	4 de dezembro de 1976	1976	Um concerto	Concerto de homenagem a um compositor.	book	0	D	406			a confirmar
+hd5810	7	28 de dezembro de 1976	1976	O Orçamento	A Assembleia aprova o Plano e o Orçamento.	coin	0	D	406			a confirmar
+hd5811	7	29 de dezembro de 1976	1976	O Instituto António Sérgio	É criado o Instituto António Sérgio, para as cooperativas.	factory	0	D	406	20A ~514; RR 219; DE 249		auto
 7.15	7	1977	1977	O pedido de adesão	Portugal pede para entrar na Comunidade Económica Europeia.	stars	1	D	407	M8 276, ~272; 20A ~209; RR 983, 1057; HG 1986		
 7.16	7	1977	1977	O FMI	Portugal pede a primeira ajuda ao Fundo Monetário Internacional.	coin	0	D	408	M8 ~146, 144; 20A ~242, ~221; RR 1190; HG 1986	A cronologia de Rui Ramos situa em 1978 o primeiro acordo com o FMI.	
+hd5812	7	3 de janeiro de 1977	1977	Os autarcas	Tomam posse os autarcas eleitos.	ballot	0	D	406	20A 493		auto
+hd5813	7	7 de janeiro de 1977	1977	Os retornados	Já vieram mais de 400 mil desalojados das colónias.	ship	0	D	406	20A 420		auto
+hd5814	7	13 de janeiro de 1977	1977	Inquérito em Coimbra	Inquérito na Universidade de Coimbra.	book	0	D	406			a confirmar
+hd5815	7	20 de janeiro de 1977	1977	Distúrbios nos Açores	Separatistas provocam distúrbios.	flame	0	D	406	M3 180		auto
+hd5816	7	27 de janeiro de 1977	1977	Conselho da Europa	Portugal anuncia a adesão à Convenção dos Direitos Humanos.	stars	0	D	406			a confirmar
+hd5817	7	1 de fevereiro de 1977	1977	O pré-escolar	É criado o ensino pré-escolar público.	book	0	D	406	M1 64; M2 313; M3 ~18; M4 251		auto
+hd5818	7	10 de fevereiro de 1977	1977	As notas	Volta a classificação numérica no acesso ao superior.	book	0	D	406			a confirmar
+hd5819	7	13 de fevereiro de 1977	1977	A Condição Feminina	Toma posse a comissão da Condição Feminina.	scroll	0	D	406	20A 506		auto
+hd5820	7	14 de fevereiro de 1977	1977	Soares na Europa	Soares visita capitais europeias.	stars	0	D	407			a confirmar
+hd5821	7	18 de fevereiro de 1977	1977	O PCP e a CEE	O PCP opõe-se à adesão à CEE.	ballot	0	D	407			a confirmar
+hd5822	7	25 de fevereiro de 1977	1977	O primeiro pacote	O governo toma medidas económicas de austeridade.	coin	0	D	407			a confirmar
+hd5823	7	28 de fevereiro de 1977	1977	O PS	O Conselho Nacional do PS reúne.	ballot	0	D	407	M2 ~357; M3 ~2; M8 278; 20A 304		auto
+hd5824	7	1 de março de 1977	1977	O acesso à universidade	Regulamenta-se o acesso.	book	0	D	407			a confirmar
+hd5825	7	2 de março de 1977	1977	Um escultor premiado	A CEE distingue um escultor português.	book	0	D	407			a confirmar
+hd5826	7	4 de março de 1977	1977	O 10 de Junho	O 10 de Junho passa a ser também das comunidades.	flag	0	D	407			a confirmar
+hd5827	7	7 de março de 1977	1977	Soares na Europa	Nova série de visitas.	stars	0	D	407			a confirmar
+hd5828	7	11 de março de 1977	1977	Fim do Serviço Cívico	É extinto o Serviço Cívico.	book	0	D	407			a confirmar
+hd5829	7	18 de março de 1977	1977	As autarquias	Reforçam-se as verbas das autarquias.	coin	0	D	407			a confirmar
+hd5831	7	2 de abril de 1977	1977	A Constituição	Aniversário da Constituição.	scroll	0	D	407			a confirmar
+hd5832	7	5 de abril de 1977	1977	A CEE aceita	A CEE aprova o pedido de adesão.	stars	0	D	407			a confirmar
+hd5833	7	6 de abril de 1977	1977	Loureiro dos Santos	É nomeado para as Forças Armadas.	helmet	0	D	407			a confirmar
+hd5834	7	10 de abril de 1977	1977	Jorge de Sena	Jorge de Sena é condecorado.	book	0	D	407	M2 ~398; M3 264; M4 242; DE 146		auto
+hd5835	7	11 de abril de 1977	1977	A UDP e a CEE	A UDP pede um referendo.	ballot	0	D	407			a confirmar
+hd5836	7	12 de abril de 1977	1977	Acordo cultural	Acordo cultural com outro país.	scroll	0	D	407			a confirmar
+hd5837	7	19 de abril de 1977	1977	Um filme	Os Demónios de Alcácer Quibir é premiado.	tv	0	D	408			a confirmar
+hd5838	7	22 de abril de 1977	1977	Soares nos EUA	Soares é recebido por Carter.	scroll	0	D	408	M8 148; 20A ~9; RR 924; TG 127		auto
+hd5839	7	25 de abril de 1977	1977	O 25 de Abril	Eanes discursa no aniversário.	carnation	0	D	408			a confirmar
+hd5840	7	28 de abril de 1977	1977	Estrasburgo	Soares discursa no Conselho da Europa.	stars	0	D	408			a confirmar
+hd5841	7	1 de maio de 1977	1977	O documento Gonelha	Documento sobre a questão sindical.	factory	0	D	408	M8 7; 20A ~161		auto
+hd5842	7	3 de maio de 1977	1977	A apologia de Salazar	O Conselho de Imprensa condena uma apologia de Salazar.	paper	0	D	408			a confirmar
+hd5843	7	5 de maio de 1977	1977	Freitas do Amaral	Propõe uma plataforma de convergência.	ballot	0	D	408			a confirmar
+hd5844	7	6 de maio de 1977	1977	Os institutos	Os institutos comerciais mudam de nome.	book	0	D	408	M4 ~105; 20A ~249; RR 799		auto
+hd5845	7	9 de maio de 1977	1977	Eanes em Londres	Eanes vai à cimeira da NATO.	stars	0	D	408			a confirmar
+hd5846	7	15 de maio de 1977	1977	Os Açores	A Presidência condena incidentes nos Açores.	flame	0	D	408	M3 180		auto
+hd5847	7	16 de maio de 1977	1977	Mondale	O vice-presidente dos EUA visita Portugal.	scroll	0	D	408	M8 169; 20A 493		auto
+hd5848	7	17 de maio de 1977	1977	Vieira da Silva	Exposição na Gulbenkian.	book	0	D	408	M3 ~588; M8 278; 20A 512		auto
+hd5849	7	18 de maio de 1977	1977	Um crédito	Operação de crédito para o fomento.	coin	0	D	408	M7 379		auto
+hd5850	7	23 de maio de 1977	1977	Eanes em Espanha	Eanes visita oficialmente Espanha.	crown	0	D	408	20A 219; RR 924; DE 195		auto
+hd5851	7	25 de maio de 1977	1977	A lei orgânica	A Assembleia aprova a sua lei orgânica.	ballot	0	D	408	M3 245; M8 ~265; 20A ~1; RR 928		auto
+hd5852	7	31 de maio de 1977	1977	Acordo com a ONU	Acordo com o programa das Nações Unidas.	stars	0	D	408	M4 ~92; M7 ~584; M8 ~272; 20A ~352		auto
+hd5853	7	1 de junho de 1977	1977	PSD e CDS	Acordo de cooperação parlamentar.	ballot	0	D	408			a confirmar
+hd5854	7	5 de junho de 1977	1977	Conferência do PCP	Conferência sobre a economia.	ballot	0	D	408	20A ~514		auto
+hd5855	7	6 de junho de 1977	1977	Separatistas	Manifestação separatista.	flame	0	D	408			a confirmar
+hd5856	7	7 de junho de 1977	1977	Soviéticos	Uma delegação soviética visita Portugal.	scroll	0	D	408	DE 34		auto
+hd5857	7	8 de junho de 1977	1977	Coimbra reabre	A Universidade de Coimbra reabre.	book	0	D	408			a confirmar
+hd5858	7	10 de junho de 1977	1977	O 10 de Junho na Guarda	Comemorações na Guarda.	flag	0	D	408	M1 296; M2 ~541; M6 82; M8 26		auto
+hd5859	7	5 de julho de 1977	1977	Um encontro	Encontro internacional na Gulbenkian.	book	0	D	408	M3 ~588; M8 278; 20A 512; DE 23		auto
+hd5860	7	7 de julho de 1977	1977	A OIT	É ratificada a convenção sobre liberdade sindical.	factory	0	D	408			a confirmar
+hd5861	7	22 de julho de 1977	1977	Uma votação	PS, PSD e CDS votam juntos.	ballot	0	D	408	M8 ~282; 20A ~249		auto
+hd5862	7	23 de julho de 1977	1977	Os retornados	Medidas de apoio aos vindos das colónias.	scroll	0	D	408			a confirmar
+hd5863	7	26 de julho de 1977	1977	Autorização legislativa	O governo recebe autorização legislativa.	ballot	0	D	409			a confirmar
+hd5864	7	29 de julho de 1977	1977	Moçambique	O primeiro embaixador de Moçambique.	scroll	0	D	409			a confirmar
+hd5866	7	31 de agosto de 1977	1977	Morre Cerejeira	Morre o cardeal Cerejeira.	church	0	D	409	DE 34		auto
+hd5867	7	6 de setembro de 1977	1977	Críticos de arte	Congresso de críticos de arte.	book	0	D	409			a confirmar
+hd5868	7	9 de setembro de 1977	1977	Retornados em Belém	Retornados manifestam-se em Belém.	flame	0	D	409			a confirmar
+hd5869	7	17 de setembro de 1977	1977	A Lei da Reforma Agrária	É aprovada a Lei de Bases da Reforma Agrária.	grapes	0	D	409	M8 ~282; 20A ~249		auto
+hd5870	7	26 de setembro de 1977	1977	A NATO	O Comité Militar da NATO visita Portugal.	stars	0	D	409			a confirmar
+hd5871	7	28 de setembro de 1977	1977	O português lá fora	Regulamenta-se o ensino do português no estrangeiro.	book	0	D	409			a confirmar
+hd5872	7	30 de setembro de 1977	1977	Uma visita	O Presidente recebe um secretário-geral.	scroll	0	D	409			a confirmar
+hd5873	7	2 de outubro de 1977	1977	Anabela Chaves	Uma violinista ganha um prémio.	book	0	D	409	20A 291; HG 2700-1800 a.C.; DE 262		auto
+hd5874	7	4 de outubro de 1977	1977	O numerus clausus	Normas de acesso ao superior.	book	0	D	409			a confirmar
+hd5875	7	12 de outubro de 1977	1977	A Espanha	Portugal apoia a Espanha no Conselho da Europa.	stars	0	D	409			a confirmar
+hd5876	7	17 de outubro de 1977	1977	Tito	O marechal Tito visita Portugal.	crown	0	D	409			a confirmar
+hd5877	7	18 de outubro de 1977	1977	Trás-os-Montes	O filme Trás-os-Montes é premiado.	tv	0	D	409	M8 281; 20A ~249; RR 1051		auto
+hd5878	7	19 de outubro de 1977	1977	O propedêutico	É criado o ano propedêutico.	book	0	D	409			a confirmar
+hd5879	7	22 de outubro de 1977	1977	A Reforma Agrária	Conferência do PCP.	grapes	0	D	409	M8 ~282; 20A ~249		auto
+hd5880	7	25 de outubro de 1977	1977	As autarquias	Lei das atribuições das autarquias.	ballot	0	D	410			a confirmar
+hd5881	7	26 de outubro de 1977	1977	Os doutoramentos	Equivalência de doutoramentos estrangeiros.	book	0	D	410			a confirmar
+hd5882	7	29 de outubro de 1977	1977	Críticas	PSD e CDS criticam o governo.	ballot	0	D	410			a confirmar
+hd5883	7	8 de novembro de 1977	1977	Sá Carneiro	Critica o Presidente.	ballot	0	D	410	20A 147		auto
+hd5884	7	9 de novembro de 1977	1977	Ajuda americana	Os EUA dão ajuda a Portugal.	coin	0	D	410	M3 248; M8 ~272; 20A ~221; RR 994		auto
+hd5885	7	11 de novembro de 1977	1977	A ONU condena	A ONU condena a Indonésia.	stars	0	D	410			a confirmar
+hd5886	7	17 de novembro de 1977	1977	O memorando	Soares apresenta um memorando.	ballot	0	D	410			a confirmar
+hd5887	7	19 de novembro de 1977	1977	Uma indemnização	O Conselho da Revolução manda pagar uma indemnização.	coin	0	D	410			a confirmar
+hd5888	7	25 de novembro de 1977	1977	O 25 de Novembro	Comemorações em Tancos.	helmet	0	D	410			a confirmar
+hd5889	7	30 de novembro de 1977	1977	Sophia premiada	Sophia de Mello Breyner ganha um prémio.	book	0	D	410			a confirmar
+hd5890	7	6 de dezembro de 1977	1977	Sem acordo	Falham os acordos com os partidos.	ballot	0	D	410			a confirmar
+hd5891	7	9 de dezembro de 1977	1977	O governo cai	O primeiro governo constitucional cai.	ballot	0	D	410			a confirmar
+hd5892	7	10 de dezembro de 1977	1977	Eanes ouve os partidos	O Presidente pede propostas.	ballot	0	D	410			a confirmar
+hd5893	7	18 de dezembro de 1977	1977	Morre Rolão Preto	Morre o antigo chefe nacional-sindicalista.	flag	0	D	410	DE 180		auto
+hd5894	7	23 de dezembro de 1977	1977	Sousa Franco	Critica a convergência com o CDS.	ballot	0	D	410	20A 147		auto
+hd5895	7	28 de dezembro de 1977	1977	Soares indigitado	Soares é indigitado para o II Governo.	ballot	0	D	411			a confirmar
+hd5896	7	5 de janeiro de 1978	1978	Um abaixo-assinado	Milhares assinam um pedido ao Presidente.	paper	0	D	411			a confirmar
+hd5897	7	8 de janeiro de 1978	1978	A ria de Aveiro	Agricultores processam a Portucel pela poluição.	flame	0	D	411	20A ~332		auto
+hd5898	7	11 de janeiro de 1978	1978	PS-CDS	Soares e Freitas do Amaral fazem um acordo.	ballot	0	D	411			a confirmar
+hd5899	7	16 de janeiro de 1978	1978	A FEPU	PCP e MDP divergem.	ballot	0	D	411			a confirmar
+hd5901	7	20 de janeiro de 1978	1978	O II Governo	Toma posse o governo PS-CDS.	ballot	0	D	411			a confirmar
+hd5902	7	2 de fevereiro de 1978	1978	O programa	É apresentado o programa do governo.	ballot	0	D	411			a confirmar
+hd5903	7	8 de fevereiro de 1978	1978	Um prémio europeu	Portugal ganha um prémio das Comunidades.	stars	0	D	411			a confirmar
+hd5904	7	20 de fevereiro de 1978	1978	Morre Nemésio	Morre Vitorino Nemésio.	book	0	D	411	DE 30		auto
+hd5905	7	21 de fevereiro de 1978	1978	O rei da Noruega	O rei Olavo visita Portugal.	crown	0	D	411	HG 1934		auto
+hd5906	7	27 de fevereiro de 1978	1978	O Conselho de Segurança	Portugal candidata-se ao Conselho de Segurança.	stars	0	D	411	M8 ~265; TG 364		auto
+hd5907	7	2 de março de 1978	1978	O Dia de Portugal	O 10 de Junho passa a ser Dia de Portugal.	flag	0	D	411			a confirmar
+hd5908	7	14 de março de 1978	1978	Almeida e Sousa	Toma posse numa comissão.	scroll	0	D	411	M8 264; 20A ~1		auto
+hd5909	7	17 de março de 1978	1978	O Museu de História Natural	A Faculdade de Ciências e o seu museu.	book	0	D	412	20A ~468		auto
+hd5910	7	27 de março de 1978	1978	A União Interparlamentar	Reunião em Lisboa.	ballot	0	D	412			a confirmar
+hd5911	7	28 de março de 1978	1978	O 12.º ano	O 12.º ano substitui o propedêutico.	book	0	D	412			a confirmar
+hd5912	7	31 de março de 1978	1978	Madrid	O presidente da Assembleia vai a Madrid.	scroll	0	D	412			a confirmar
+hd5913	7	3 de abril de 1978	1978	Sá Carneiro e Eanes	Sá Carneiro critica Eanes.	ballot	0	D	412			a confirmar
+hd5914	7	6 de abril de 1978	1978	Um voto de protesto	A Assembleia protesta contra ataques.	ballot	0	D	412			a confirmar
+hd5915	7	18 de abril de 1978	1978	Cooperação	Acordo de cooperação no ensino.	scroll	0	D	412	20A ~242		auto
+hd5916	7	20 de abril de 1978	1978	Ponta Delgada	Distúrbios separatistas.	flame	0	D	412	M7 578; RR 717; DE 241		auto
+hd5917	7	21 de abril de 1978	1978	O Conselho da Revolução	O Conselho da Revolução comenta a situação política.	helmet	0	D	412			a confirmar
+hd5918	7	25 de abril de 1978	1978	O 25 de Abril de 1978	Eanes discursa na sessão comemorativa.	carnation	0	D	412			a confirmar
+hd5919	7	3 de maio de 1978	1978	Juan Carlos em Portugal	O rei de Espanha faz uma visita oficial a Portugal.	crown	0	D	412	M8 98; 20A ~470; TG 363		auto
+hd5920	7	4 de maio de 1978	1978	A Universidade do Algarve	A Assembleia aprova a criação da Universidade do Algarve.	book	0	D	412			a confirmar
+hd5921	7	11 de maio de 1978	1978	Um regresso autorizado	Por razões humanitárias, autoriza-se o regresso de um exilado.	scroll	0	D	412	20A 454		auto
+hd5922	7	17 de maio de 1978	1978	Torga em França	A tradução de Os Bichos é premiada em França.	book	0	D	412			a confirmar
+hd5923	7	21 de maio de 1978	1978	Eanes no Brasil	Eanes faz uma visita oficial ao Brasil.	ship	0	D	412			a confirmar
+hd5924	7	27 de maio de 1978	1978	Eanes na Venezuela	Eanes visita a Venezuela e assina acordos.	ship	0	D	413			a confirmar
+hd5925	7	30 de maio de 1978	1978	A carreira docente	A Assembleia ratifica o estatuto da carreira docente.	book	0	D	413			a confirmar
+hd5926	7	31 de maio de 1978	1978	A cimeira da NATO	Eanes participa na cimeira da NATO.	stars	0	D	413			a confirmar
+hd5927	7	1 de junho de 1978	1978	Eanes na ONU	Eanes discursa na Assembleia Geral da ONU.	stars	0	D	413			a confirmar
+hd5928	7	4 de junho de 1978	1978	Letras em quatro anos	Os cursos de Letras passam a quatro anos.	book	0	D	413	M2 ~398; M3 210; M8 264; RR 868		auto
+hd5929	7	10 de junho de 1978	1978	O 10 de Junho em Portalegre	O Dia de Portugal celebra-se em Portalegre.	flag	0	D	413			a confirmar
+hd5930	7	18 de junho de 1978	1978	Um centenário	Eanes preside a um centenário.	flag	0	D	413	M2 300; M4 271		auto
+hd5931	7	19 de junho de 1978	1978	Boicote aos exames	Os sindicatos de professores boicotam os exames.	book	0	D	413			a confirmar
+hd5932	7	20 de junho de 1978	1978	O PRP detido	A polícia detém dirigentes do PRP.	flame	0	D	413			a confirmar
+hd5933	7	26 de junho de 1978	1978	Bissau	Eanes e Agostinho Neto encontram-se em Bissau.	scroll	0	D	413	M8 98; 20A ~470; TG 363		auto
+hd5934	7	27 de junho de 1978	1978	Subsídios às autarquias	O governo subsidia as autarquias.	coin	0	D	413			a confirmar
+hd5936	7	1 de julho de 1978	1978	Congresso do PSD	Um congresso extraordinário elege a nova direção do PSD.	ballot	0	D	413	20A ~142		auto
+hd5937	7	7 de julho de 1978	1978	Debate em Mateus	Reunião de debate político na Casa de Mateus.	book	0	D	413	DE 114		auto
+hd5938	7	8 de julho de 1978	1978	O CDS	O CDS pede melhor articulação entre os órgãos de soberania.	ballot	0	D	414			a confirmar
+hd5939	7	10 de julho de 1978	1978	Portugal anos 80	Soares fala sobre o futuro do país.	ballot	0	D	414	M3 95; M4 107; 20A ~514; DE 330		auto
+hd5940	7	16 de julho de 1978	1978	O PS e o Presidente	O PS convida Eanes para as reuniões de governo.	ballot	0	D	414			a confirmar
+hd5941	7	17 de julho de 1978	1978	Salvação nacional	Sá Carneiro propõe um governo de salvação nacional.	ballot	0	D	414			a confirmar
+hd5942	7	24 de julho de 1978	1978	O CDS sai	Os ministros do CDS demitem-se.	ballot	0	D	414	M4 ~101; M8 ~146; 20A ~221		auto
+hd5943	7	27 de julho de 1978	1978	O governo demitido	Eanes demite o governo de Soares.	ballot	0	D	414			a confirmar
+hd5944	7	1 de agosto de 1978	1978	Eanes fala ao país	O Presidente explica a crise pela rádio e televisão.	tv	0	D	414	M8 264; 20A ~468; RR 1090; HG 1966		auto
+hd5945	7	7 de agosto de 1978	1978	Sem acordo	Eanes admite ter falhado um acordo entre partidos.	ballot	0	D	414			a confirmar
+hd5946	7	9 de agosto de 1978	1978	Nobre da Costa	Eanes indigita Nobre da Costa.	ballot	0	D	414	M4 294; M8 264; 20A 207		auto
+hd5947	7	10 de agosto de 1978	1978	Paulo VI	Eanes vai às exéquias de Paulo VI.	church	0	D	414	M8 205; 20A ~151		auto
+hd5948	7	22 de agosto de 1978	1978	Sessão extraordinária	A Assembleia reúne extraordinariamente.	ballot	0	D	415	M2 ~304		auto
+hd5949	7	28 de agosto de 1978	1978	O III Governo	Toma posse o governo de iniciativa presidencial de Nobre da Costa.	ballot	0	D	415	M4 294; 20A 207		auto
+hd5950	7	11 de setembro de 1978	1978	O programa rejeitado	A Assembleia debate e chumba o programa do III Governo.	ballot	0	D	415	M8 262; 20A 235; RR 1051		auto
+hd5951	7	24 de setembro de 1978	1978	Sem dissolução	Soares diz que não há condições para dissolver a Assembleia.	ballot	0	D	415			a confirmar
+hd5952	7	26 de setembro de 1978	1978	Novas consultas	Eanes volta a ouvir os partidos.	ballot	0	D	415			a confirmar
+hd5953	7	27 de setembro de 1978	1978	Jornalismo	A Universidade Nova cria o curso de Jornalismo.	book	0	D	415	M2 ~304		auto
+hd5954	7	1 de outubro de 1978	1978	A Internacional Socialista	Conferência da Internacional Socialista em Lisboa.	ballot	0	D	415	M8 7; 20A ~470		auto
+hd5955	7	25 de outubro de 1978	1978	Mota Pinto	Mota Pinto é indigitado primeiro-ministro.	ballot	0	D	415	20A ~1; DE ~11		auto
+hd5956	7	28 de outubro de 1978	1978	A UGT	Nasce a UGT, nova central sindical.	factory	0	D	415	M8 7; 20A ~209		auto
+hd5957	7	30 de outubro de 1978	1978	Teófilo Carvalho dos Santos	É eleito presidente da Assembleia.	ballot	0	D	415			a confirmar
+hd5958	7	31 de outubro de 1978	1978	O PSR	Nasce o Partido Socialista Revolucionário.	ballot	0	D	415	M8 262; DE 242		auto
+hd5959	7	3 de novembro de 1978	1978	O recenseamento	Nova lei do recenseamento eleitoral.	ballot	0	D	415			a confirmar
+hd5960	7	5 de novembro de 1978	1978	Mota Pinto explica	O primeiro-ministro explica a situação do país.	tv	0	D	415	20A ~1; DE ~11		auto
+hd5961	7	6 de novembro de 1978	1978	Herculano no Canadá	Exposição sobre Herculano em Toronto.	book	0	D	415			a confirmar
+hd5962	7	10 de novembro de 1978	1978	O Conselho de Segurança	Portugal é eleito pela primeira vez para o Conselho de Segurança.	stars	0	D	415	M8 ~265; TG 364		auto
+hd5963	7	14 de novembro de 1978	1978	Eanes em Inglaterra	Visita oficial a Inglaterra.	crown	0	D	416			a confirmar
+hd5964	7	19 de novembro de 1978	1978	Évora	A APU vence com maioria absoluta em Évora.	ballot	0	D	416			a confirmar
+hd5965	7	22 de novembro de 1978	1978	O IV Governo	Toma posse o governo de Mota Pinto.	ballot	0	D	416	20A ~1; DE ~11		auto
+hd5966	7	2 de dezembro de 1978	1978	A Reforma Agrária	Terceira conferência do PCP sobre a Reforma Agrária.	grapes	0	D	416	M8 281; 20A ~514; RR 1052		auto
+hd5967	7	4 de dezembro de 1978	1978	O programa do IV Governo	É apresentado o programa e o PCP tenta rejeitá-lo.	ballot	0	D	416	M8 262; 20A 235; RR 1067		auto
+hd5968	7	10 de dezembro de 1978	1978	Os Direitos Humanos	Celebram-se os 30 anos da Declaração Universal.	scroll	0	D	416	M3 174; M8 220; 20A ~9		auto
+hd5969	7	26 de dezembro de 1978	1978	Pinheiro de Azevedo	Deixa a presidência do seu partido.	ballot	0	D	416			a confirmar
 7.17	7	1979	1979	O Serviço Nacional de Saúde	É criado o SNS. Maria de Lourdes Pintasilgo é a primeira mulher chefe de governo.	church	0	D	416	20A 395, ~225; RR 1190		
 7.35	7	1979	1979	A Aliança Democrática	Em dezembro, a coligação de Sá Carneiro, Freitas do Amaral e Ribeiro Telles ganha as eleições com maioria absoluta.	ballot	0	D	416	M8 239; RR 1054, 1068; DE 192		
+hd5970	7	2 de janeiro de 1979	1979	As finanças locais	Lei das Finanças Locais.	coin	0	D	416			a confirmar
+hd5971	7	7 de janeiro de 1979	1979	O PS e a UGT	O PS aconselha a inscrição na UGT.	factory	0	D	416	20A 164		auto
+hd5972	7	11 de janeiro de 1979	1979	Torres Vedras cidade	Torres Vedras passa a cidade.	map	0	D	416			a confirmar
+hd5973	7	13 de janeiro de 1979	1979	Revisão constitucional	Sá Carneiro apresenta um projeto de revisão.	scroll	0	D	416			a confirmar
+hd5974	7	27 de janeiro de 1979	1979	Congresso da UGT	Primeiro congresso da UGT.	factory	0	D	416			a confirmar
+hd5975	7	29 de janeiro de 1979	1979	Conflitos no Alentejo	Confrontos por causa das devoluções de terras.	grapes	0	D	416	M7 ~62; M8 ~146; 20A ~225		auto
+hd5976	7	2 de fevereiro de 1979	1979	Melo Egídio em Macau	Melo Egídio é governador de Macau.	map	0	D	416			a confirmar
+hd5977	7	6 de fevereiro de 1979	1979	Perguntas ao governo	O governo responde a perguntas na Assembleia.	ballot	0	D	416	20A 227; DE ~11		auto
+hd5978	7	7 de fevereiro de 1979	1979	Manter o governo	Sá Carneiro defende o governo por causa da crise.	ballot	0	D	416			a confirmar
+hd5979	7	8 de fevereiro de 1979	1979	Relações com a China	Portugal e a China estabelecem relações diplomáticas.	scroll	0	D	416	M8 78		auto
+hd5980	7	16 de fevereiro de 1979	1979	Proposta do CDS	O CDS propõe um acordo ao PSD.	ballot	0	D	416			a confirmar
+hd5981	7	20 de fevereiro de 1979	1979	A CGTP	Conferência da CGTP contra a UGT e o governo.	factory	0	D	416			a confirmar
+hd5982	7	21 de fevereiro de 1979	1979	Meios para os municípios	Verbas para os municípios.	coin	0	D	416			a confirmar
+hd5983	7	3 de março de 1979	1979	Congresso do PS	Terceiro congresso do PS.	ballot	0	D	416			a confirmar
+hd5984	7	7 de março de 1979	1979	O Século à venda	Autoriza-se a venda do jornal O Século.	paper	0	D	416			a confirmar
+hd5985	7	10 de março de 1979	1979	Incidentes no Alentejo	Novos incidentes na zona da Reforma Agrária.	grapes	0	D	416	M7 ~62; M8 ~146; 20A ~225		auto
+hd5986	7	14 de março de 1979	1979	Carta pastoral	A Igreja publica uma carta pastoral.	church	0	D	416			a confirmar
+hd5987	7	16 de março de 1979	1979	O PSD retira o apoio	O PSD deixa de apoiar o IV Governo.	ballot	0	D	416			a confirmar
+hd5988	7	17 de março de 1979	1979	Manifestações	Pede-se nas ruas a queda do governo.	flame	0	D	416	20A 227; DE ~11		auto
+hd5989	7	19 de março de 1979	1979	Eanes no Leste	Eanes visita países do Leste europeu.	scroll	0	D	416	M1 430; 20A 72		auto
+hd5990	7	22 de março de 1979	1979	O Orçamento chumbado	A Assembleia rejeita o Plano e o Orçamento.	coin	0	D	416	20A ~142		auto
+hd5991	7	27 de março de 1979	1979	Cultura em Madrid	É criado em Madrid o Instituto de Cultura Portuguesa.	book	0	D	416	M1 435; M2 297; M7 576; M8 ~282		auto
+hd5992	7	28 de março de 1979	1979	O governo mantém-se	Eanes mantém Mota Pinto em funções.	ballot	0	D	416	20A 227; DE ~11		auto
+hd5993	7	1 de abril de 1979	1979	O PSD na Guarda	O Conselho Nacional do PSD reúne na Guarda.	ballot	0	D	416	M1 430; 20A 291; RR 836; DE 23		auto
+hd5994	7	2 de abril de 1979	1979	Aniversário da Constituição	A Assembleia celebra a Constituição.	scroll	0	D	417			a confirmar
+hd5995	7	4 de abril de 1979	1979	A lei eleitoral	Novo texto da lei eleitoral.	ballot	0	D	417	20A 147		auto
+hd5996	7	8 de abril de 1979	1979	As Horas de Maria	O bispo do Porto critica um filme.	tv	0	D	417			a confirmar
+hd5997	7	9 de abril de 1979	1979	Saídas do PSD	Barbosa de Melo e Costa Andrade saem do PSD.	ballot	0	D	417	M3 596		auto
+hd5998	7	11 de abril de 1979	1979	Frente eleitoral	Freitas do Amaral propõe uma frente democrática.	ballot	0	D	417	20A ~151; RR 1069; DE 192		auto
+hd5999	7	12 de abril de 1979	1979	O Manifesto Reformador	Medeiros Ferreira e António Barreto lançam o Manifesto Reformador.	paper	0	D	417	M8 239; RR 871		auto
+hd6000	7	16 de abril de 1979	1979	Novas universidades	Projeto de novas universidades.	book	0	D	417			a confirmar
+hd6001	7	25 de abril de 1979	1979	O 25 de Abril de 1979	Eanes discursa na Assembleia.	carnation	0	D	417	20A 227; DE ~11		auto
+hd6002	7	27 de abril de 1979	1979	A moral familiar	Os bispos defendem a família.	church	0	D	417			a confirmar
+hd6003	7	29 de abril de 1979	1979	Sá Carneiro e o PS	Sá Carneiro admite acordo com o PS.	ballot	0	D	417			a confirmar
+hd6004	7	1 de maio de 1979	1979	O 1.º de Maio de 1979	CGTP e UGT celebram separadas.	factory	0	D	417			a confirmar
+hd6005	7	2 de maio de 1979	1979	Acusação ao governo	Sá Carneiro acusa o governo de manipular a informação.	tv	0	D	417			a confirmar
+hd6006	7	5 de maio de 1979	1979	O Conselho da Europa	Trinta anos do Conselho da Europa.	stars	0	D	417			a confirmar
+hd6008	7	23 de maio de 1979	1979	A bula Manifestis Probatum	Evoca-se a bula que reconheceu o reino.	church	0	D	418			a confirmar
+hd6009	7	26 de maio de 1979	1979	Litografias	Exposição de litografias de Vieira da Silva.	book	0	D	418	M3 57; DE ~77		auto
+hd6010	7	30 de maio de 1979	1979	O Orçamento aprovado	A Assembleia aprova o Orçamento.	coin	0	D	418			a confirmar
+hd6011	7	31 de maio de 1979	1979	Congresso do PCP	Nono congresso do PCP no Barreiro.	ballot	0	D	418	20A 147		auto
+hd6012	7	1 de junho de 1979	1979	Jacinto Nunes sai	O vice-primeiro-ministro demite-se.	ballot	0	D	418	20A 291		auto
+hd6013	7	5 de junho de 1979	1979	Imposto rejeitado	A Assembleia recusa um imposto extraordinário.	coin	0	D	418			a confirmar
+hd6014	7	6 de junho de 1979	1979	Mota Pinto demite-se	O primeiro-ministro pede a demissão.	ballot	0	D	418	M7 ~62; M8 ~146; 20A 227; DE ~11		auto
+hd6015	7	10 de junho de 1979	1979	O 10 de Junho em Vila Real	Dia de Portugal em Vila Real.	flag	0	D	418	M3 ~150; TG 165; DE 23		auto
+hd6016	7	11 de junho de 1979	1979	Mota Pinto exonerado	Eanes exonera Mota Pinto.	ballot	0	D	418	20A 227; DE ~11		auto
+hd6017	7	16 de junho de 1979	1979	Congresso do PSD	O PSD recusa um governo presidencial.	ballot	0	D	418			a confirmar
+hd6018	7	26 de junho de 1979	1979	A Lei Sindical	Aprovam-se projetos sobre a Lei Sindical.	factory	0	D	418	20A 164		auto
+hd6019	7	27 de junho de 1979	1979	PSD, CDS e PPM	Os três partidos preparam uma plataforma comum.	ballot	0	D	418			a confirmar
+hd6020	7	2 de julho de 1979	1979	Os patrões	As confederações patronais contestam um governo presidencial.	factory	0	D	418			a confirmar
+hd6022	7	6 de julho de 1979	1979	Fernando Namora	Namora recebe uma medalha de ouro.	book	0	D	418	M1 434; M3 363; M4 ~104; M5 709		auto
+hd6023	7	11 de julho de 1979	1979	O PS pronto	O PS diz-se pronto para governar.	ballot	0	D	418			a confirmar
+hd6024	7	13 de julho de 1979	1979	A Assembleia dissolvida	Eanes dissolve a Assembleia e convoca eleições.	ballot	0	D	418			a confirmar
+hd6025	7	26 de julho de 1979	1979	Amadora cidade	A Amadora passa a cidade.	map	0	D	418			a confirmar
+hd6026	7	31 de julho de 1979	1979	O governo Pintassilgo	Maria de Lourdes Pintassilgo apresenta o seu governo.	ballot	0	D	419			a confirmar
+hd6027	7	1 de agosto de 1979	1979	O V Governo	Toma posse Maria de Lourdes Pintassilgo, a primeira mulher primeira-ministra.	ballot	0	D	419			a confirmar
+hd6028	7	2 de agosto de 1979	1979	Os médicos	A Ordem dos Médicos promove uma greve.	scroll	0	D	419	M3 63; M5 640; 20A 417		auto
+hd6029	7	3 de agosto de 1979	1979	Soares em viagem	Soares chefia uma delegação da Internacional Socialista.	ballot	0	D	419			a confirmar
+hd6030	7	9 de agosto de 1979	1979	As reservas	Fala-se da entrega de reservas de terra.	grapes	0	D	419			a confirmar
+hd6031	7	10 de agosto de 1979	1979	O 12.º ano	O 12.º ano substitui o propedêutico.	book	0	D	419			a confirmar
+hd6032	7	13 de agosto de 1979	1979	O programa do V Governo	O programa é apresentado na Assembleia.	ballot	0	D	419			a confirmar
+hd6033	7	20 de agosto de 1979	1979	Fogo em Oleiros	Grande incêndio florestal em Oleiros.	flame	0	D	419	20A ~332		auto
+hd6034	7	3 de setembro de 1979	1979	Portugal em Salamanca	Primeira Semana de Portugal em Salamanca.	book	0	D	419	M2 308; M3 53; M8 278; 20A ~470		auto
+hd6035	7	11 de setembro de 1979	1979	A Beira Interior	É criado o Instituto Superior da Beira Interior.	book	0	D	419	20A 395		auto
+hd6036	7	14 de setembro de 1979	1979	Formar professores	Legislação sobre a formação de professores.	book	0	D	419	20A ~422		auto
+hd6037	7	16 de setembro de 1979	1979	O funeral de Neto	Eanes vai a Angola ao funeral de Agostinho Neto.	church	0	D	419	DE 33		auto
+hd6038	7	21 de setembro de 1979	1979	A APU	PCP e MDP formam a coligação APU.	ballot	0	D	420			a confirmar
+hd6039	7	27 de setembro de 1979	1979	O Alentejo	Prosseguem os conflitos na Reforma Agrária.	grapes	0	D	420	M1 36; M2 340; M3 472; M6 77		auto
+hd6040	7	5 de outubro de 1979	1979	O 5 de Outubro	Comemora-se a República.	flag	0	D	420			a confirmar
+hd6041	7	8 de outubro de 1979	1979	Eanes em França	Visita oficial a França.	crown	0	D	420			a confirmar
+hd6042	7	21 de outubro de 1979	1979	Instabilidade	Atentados no Alentejo.	flame	0	D	420	M1 36; M2 340; M8 ~265; 20A ~142		auto
+hd6043	7	1 de novembro de 1979	1979	Arafat em Lisboa	Yasser Arafat vem a Lisboa.	scroll	0	D	420			a confirmar
+hd6044	7	5 de novembro de 1979	1979	Cinema em Santarém	Festival internacional de cinema.	tv	0	D	420	20A ~468		auto
+hd6045	7	9 de novembro de 1979	1979	A Psicologia	São criadas faculdades de Psicologia.	book	0	D	420	20A ~422		auto
+hd6046	7	10 de novembro de 1979	1979	Investimentos intermunicipais	Primeiros contratos no Porto.	coin	0	D	420			a confirmar
+hd6047	7	22 de novembro de 1979	1979	O Conselho de Ministros	Eanes preside ao Conselho de Ministros.	ballot	0	D	420			a confirmar
+hd6048	7	29 de novembro de 1979	1979	A Lei da Televisão	É publicada a Lei da Radiotelevisão.	tv	0	D	420	DE 278		auto
+hd6049	7	30 de novembro de 1979	1979	A UGT internacional	A UGT adere à confederação dos sindicatos livres.	factory	0	D	420			a confirmar
+hd6050	7	2 de dezembro de 1979	1979	Eleições intercalares	Eleições intercalares para a Assembleia.	ballot	0	D	420			a confirmar
+hd6051	7	6 de dezembro de 1979	1979	O fim de O Século	O governo decide extinguir O Século.	paper	0	D	420			a confirmar
+hd6052	7	9 de dezembro de 1979	1979	Acordo parlamentar	Sá Carneiro admite acordos com o PS.	ballot	0	D	420			a confirmar
+hd6053	7	17 de dezembro de 1979	1979	Um aqueduto romano	Descobre-se um aqueduto romano na Amadora.	temple	0	D	420			a confirmar
+hd6054	7	29 de dezembro de 1979	1979	O ensino à distância	É criado o Instituto Português de Ensino à Distância.	book	0	D	420	20A 417		auto
 7.18	7	1980	1980	Camarate	O primeiro-ministro Sá Carneiro morre na queda do avião em que seguia.	plane	1	D	422	M8 252, 194; 20A ~249; RR 1070, 1190; DE 192		
+hd6055	7	1 de janeiro de 1980	1980	Sismo nos Açores	Um forte sismo atinge a Terceira, a Graciosa e São Jorge.	quake	0	D	420			a confirmar
+hd6056	7	2 de janeiro de 1980	1980	O VI Governo	Toma posse o governo da AD, chefiado por Sá Carneiro.	ballot	0	D	420			a confirmar
+hd6057	7	8 de janeiro de 1980	1980	Ribeiro de Almeida	É eleito presidente da Assembleia.	ballot	0	D	420			a confirmar
+hd6058	7	12 de janeiro de 1980	1980	Frederico de Freitas	Morre o maestro e compositor.	book	0	D	421	M4 13; 20A ~456; DE 22		auto
+hd6059	7	17 de janeiro de 1980	1980	O programa aprovado	A Assembleia aprova o programa do governo.	ballot	0	D	421	M5 698; M8 236; 20A 229; RR 1190		auto
+hd6060	7	24 de janeiro de 1980	1980	O Afeganistão	O governo condena a invasão soviética.	swords	0	D	421			a confirmar
+hd6061	7	25 de janeiro de 1980	1980	Mourão-Ferreira	Recebe a Legião de Honra.	book	0	D	421			a confirmar
+hd6062	7	28 de janeiro de 1980	1980	A CEE	O governo quer acelerar a adesão.	stars	0	D	421			a confirmar
+hd6063	7	3 de fevereiro de 1980	1980	A Capital	Sousa Tavares volta à direção de A Capital.	paper	0	D	421	M3 234; M4 ~16; M8 182; 20A ~380		auto
+hd6065	7	12 de fevereiro de 1980	1980	Os reformadores	Os reformadores formam um agrupamento parlamentar.	ballot	0	D	421			a confirmar
+hd6066	7	21 de fevereiro de 1980	1980	O propedêutico	Exames do propedêutico.	book	0	D	421	M3 ~537; M8 ~146; 20A ~418		auto
+hd6067	7	6 de março de 1980	1980	Congresso da CGTP	Terceiro congresso da CGTP.	factory	0	D	421			a confirmar
+hd6068	7	7 de março de 1980	1980	Televisão a cores	Começam as emissões a cores.	tv	0	D	421	20A 474; RR 990; DE 278		auto
+hd6069	7	10 de março de 1980	1980	O PRP condenado	Militantes do PRP condenados em Matosinhos.	scroll	0	D	421	M2 392; M3 ~115; 20A ~387; DE 141		auto
+hd6070	7	14 de março de 1980	1980	Uma amnistia	Amnistia para pequenos delitos.	scroll	0	D	421			a confirmar
+hd6071	7	15 de março de 1980	1980	Uma faculdade	Eanes inaugura instalações.	book	0	D	421	M2 300; 20A 395		auto
+hd6072	7	28 de março de 1980	1980	A FUP	Nasce a Força de Unidade Popular.	ballot	0	D	421	M3 102; M4 25; M5 54; M8 240		auto
+hd6073	7	2 de abril de 1980	1980	A Constituição	Quarto aniversário da Constituição.	scroll	0	D	421			a confirmar
+hd6074	7	8 de abril de 1980	1980	Inconstitucional	O Conselho da Revolução trava um diploma do governo.	helmet	0	D	421			a confirmar
+hd6075	7	9 de abril de 1980	1980	O caso PRP	Condenação no julgamento do PRP.	scroll	0	D	421			a confirmar
+hd6076	7	11 de abril de 1980	1980	Spínola na reforma	Spínola passa à reforma.	helmet	0	D	422			a confirmar
+hd6077	7	12 de abril de 1980	1980	A Reforma Agrária	Quarta conferência do PCP.	grapes	0	D	422	M8 ~146; 20A 229		auto
+hd6078	7	14 de abril de 1980	1980	Visitas à CEE	O primeiro-ministro visita os governos da CEE.	stars	0	D	422			a confirmar
+hd6079	7	20 de abril de 1980	1980	As FP-25	As FP-25 lançam um manifesto.	flame	0	D	422			a confirmar
+hd6080	7	25 de abril de 1980	1980	O 25 de Abril de 1980	Sessão na Assembleia.	carnation	0	D	422			a confirmar
+hd6081	7	6 de maio de 1980	1980	A APU	PCP e MDP voltam a concorrer juntos.	ballot	0	D	422			a confirmar
+hd6082	7	9 de maio de 1980	1980	O Fundo de Fomento Cultural	É reestruturado.	book	0	D	422	M3 507; M8 232; 20A ~203; HG 1986		auto
+hd6083	7	13 de maio de 1980	1980	O recenseamento	Muda a lei do recenseamento.	ballot	0	D	422			a confirmar
+hd6084	7	14 de maio de 1980	1980	Eanes em Itália	Visita oficial a Itália.	crown	0	D	422	20A ~9		auto
+hd6085	7	20 de maio de 1980	1980	Novo chumbo	O Conselho da Revolução trava outra proposta.	helmet	0	D	422	M4 336; M8 232; 20A ~251; HG 1986		auto
+hd6086	7	27 de maio de 1980	1980	A Queima das Fitas	Volta a Queima das Fitas em Coimbra.	book	0	D	422	M1 39; M8 281; 20A ~418; TG 370		auto
+hd6087	7	29 de maio de 1980	1980	Morre Max	Morre o artista madeirense Max.	book	0	D	422			a confirmar
+hd6088	7	30 de maio de 1980	1980	Segurança nuclear	Acordo com Espanha.	scroll	0	D	422			a confirmar
+hd6089	7	1 de junho de 1980	1980	Eanes na Noruega	Visita oficial à Noruega.	crown	0	D	422			a confirmar
+hd6090	7	10 de junho de 1980	1980	A FRS	PS, UEDS e ASDI formam uma frente eleitoral.	ballot	0	D	422			a confirmar
+hd6091	7	14 de junho de 1980	1980	Senghor	O presidente do Senegal visita Portugal.	crown	0	D	422	M3 70; 20A 1		auto
+hd6092	7	17 de junho de 1980	1980	Visitas europeias	O primeiro-ministro continua as visitas.	stars	0	D	422			a confirmar
+hd6093	7	26 de junho de 1980	1980	Carter em Portugal	O presidente dos EUA visita Portugal.	crown	0	D	422			a confirmar
+hd6094	7	2 de julho de 1980	1980	A Arquitectura	O ensino da Arquitetura entra na universidade.	book	0	D	422	M4 140; 20A ~470; DE 308		auto
+hd6095	7	7 de julho de 1980	1980	A Igreja e o voto	A Igreja apela ao voto.	church	0	D	422			a confirmar
+hd6096	7	8 de julho de 1980	1980	A Europa	O primeiro-ministro defende a adesão.	stars	0	D	422			a confirmar
+hd6097	7	14 de julho de 1980	1980	Carstens	O presidente alemão visita Portugal.	crown	0	D	422			a confirmar
+hd6098	7	21 de julho de 1980	1980	José Guimarães	O artista é premiado.	book	0	D	422	DE 261		auto
+hd6099	7	23 de julho de 1980	1980	A exposição europeia	Prepara-se uma exposição europeia de arte.	book	0	D	422			a confirmar
+hd6100	7	23 de julho de 1980	1980	Soares Carneiro	A AD escolhe Soares Carneiro para as presidenciais.	ballot	0	D	422	M8 232; DE ~11		auto
+hd6101	7	24 de julho de 1980	1980	Eanes nos Açores	Eanes visita os Açores.	map	0	D	422	M3 190; M8 194; 20A ~431; TG 363		auto
+hd6102	7	1 de agosto de 1980	1980	O asilo	Lei do direito de asilo.	scroll	0	D	422			a confirmar
+hd6103	7	8 de agosto de 1980	1980	Leis eleitorais regionais	Leis eleitorais para as Assembleias Regionais.	ballot	0	D	422	M8 194		auto
+hd6104	7	14 de agosto de 1980	1980	Reintegrações póstumas	O governo reintegra figuras da cultura afastadas.	book	0	D	422	DE 21		auto
+hd6105	7	18 de agosto de 1980	1980	Eleições marcadas	Eanes marca as eleições.	ballot	0	D	422			a confirmar
+hd6106	7	20 de agosto de 1980	1980	Um diplomata expulso	Um diplomata soviético é declarado persona non grata.	scroll	0	D	422			a confirmar
+hd6107	7	23 de agosto de 1980	1980	O antigo Presidente	Retira-se um passaporte diplomático.	scroll	0	D	422	M2 478		auto
+hd6108	7	25 de agosto de 1980	1980	O PS e Eanes	O PS apoia Eanes.	ballot	0	D	422	M8 236; 20A 227		auto
+hd6109	7	29 de agosto de 1980	1980	Morre Bernardo Santareno	Morre o dramaturgo Bernardo Santareno.	book	0	D	422	M4 239; M7 576; M8 281; DE 276		auto
+hd6110	7	2 de setembro de 1980	1980	Recandidatura	Cidadãos pedem a Eanes que se recandidate.	ballot	0	D	422	20A ~402		auto
+hd6111	7	4 de setembro de 1980	1980	Portugal e Espanha	Um período delicado nas relações.	scroll	0	D	422			a confirmar
+hd6112	7	7 de setembro de 1980	1980	Terras do Estado	O governo entrega terras do Estado a novos agricultores.	grapes	0	D	422			a confirmar
+hd6114	7	10 de setembro de 1980	1980	Capitais europeias	Prosseguem as visitas.	stars	0	D	423			a confirmar
+hd6115	7	12 de setembro de 1980	1980	O balanço	Sá Carneiro faz o balanço do governo.	ballot	0	D	423			a confirmar
+hd6116	7	15 de setembro de 1980	1980	A campanha	Começa a campanha eleitoral.	ballot	0	D	423	M8 236; 20A 227		auto
+hd6117	7	16 de setembro de 1980	1980	Jacarta	A Indonésia impõe condições para negociar.	scroll	0	D	423	20A 72		auto
+hd6118	7	22 de setembro de 1980	1980	Cerro Maior	Um filme português é premiado.	tv	0	D	423	20A 474; TG 17; DE 107		auto
+hd6119	7	27 de setembro de 1980	1980	O INIC	É reestruturado.	book	0	D	423	M2 ~304; HG 1727; DE 334		auto
+hd6120	7	5 de outubro de 1980	1980	A AD reforça a maioria	A AD volta a ganhar as legislativas com maioria absoluta.	ballot	0	D	423			a confirmar
+hd6121	7	10 de outubro de 1980	1980	Timor na ONU	Freitas do Amaral fala de Timor na ONU.	stars	0	D	423			a confirmar
+hd6122	7	14 de outubro de 1980	1980	O eleitorado	Eanes comenta as presidenciais.	ballot	0	D	424	M8 236; 20A 227		auto
+hd6123	7	18 de outubro de 1980	1980	Presidenciais marcadas	As presidenciais ficam para 7 de dezembro.	ballot	0	D	424			a confirmar
+hd6124	7	27 de outubro de 1980	1980	Morre Marcelo Caetano	Morre no Rio de Janeiro o último chefe do governo do Estado Novo.	church	0	D	424			a confirmar
+hd6125	7	18 de novembro de 1980	1980	Ribeiro de Almeida	É reeleito presidente da Assembleia.	ballot	0	D	424			a confirmar
+hd6126	7	19 de novembro de 1980	1980	Moção de confiança	A Assembleia debate uma moção de confiança.	ballot	0	D	424			a confirmar
+hd6127	7	3 de dezembro de 1980	1980	A Nova Renascença	Nasce no Porto um movimento cultural.	book	0	D	424	20A 474; TG 17; DE 107		auto
+hd6129	7	6 de dezembro de 1980	1980	Os funerais	Funerais de Sá Carneiro e Amaro da Costa.	church	0	D	424	M1 297; M3 108; M8 281; 20A 229		auto
+hd6130	7	7 de dezembro de 1980	1980	Eanes reeleito	Eanes vence as presidenciais.	ballot	0	D	424			a confirmar
+hd6131	7	10 de dezembro de 1980	1980	Soares volta	Soares retoma a liderança do PS.	ballot	0	D	424			a confirmar
+hd6132	7	13 de dezembro de 1980	1980	Balsemão	Pinto Balsemão lidera o PSD.	ballot	0	D	424	20A ~142; RR 1070		auto
+hd6133	7	21 de dezembro de 1980	1980	Arqueologia em Évora	Novos cursos em Évora.	book	0	D	424	M1 295; M2 550; DE 86		auto
+hd6134	7	22 de dezembro de 1980	1980	Balsemão indigitado	Balsemão é indigitado primeiro-ministro.	ballot	0	D	424	20A ~142; RR 1070		auto
+hd6135	7	23 de dezembro de 1980	1980	Os Lusíadas	Uma edição bilingue fecha as comemorações camonianas.	book	0	D	424	M3 415; 20A 472; RR 32; DE 174		auto
+hd6136	7	9 de janeiro de 1981	1981	O VII Governo	Toma posse o governo de Balsemão.	ballot	0	D	425	M1 24; M3 282; M8 158; 20A ~330		auto
+hd6137	7	19 de janeiro de 1981	1981	Contra o ruído	Campanha contra o ruído.	scroll	0	D	425	M7 172		auto
+hd6138	7	22 de janeiro de 1981	1981	Confiança	O governo pede a confiança da Assembleia.	ballot	0	D	425			a confirmar
+hd6139	7	30 de janeiro de 1981	1981	Congresso da UGT	Segundo congresso da UGT.	factory	0	D	425			a confirmar
+hd6140	7	31 de janeiro de 1981	1981	Bancos privados	Balsemão defende bancos privados.	coin	0	D	425	20A ~231; RR 1070; DE 242		auto
+hd6141	7	1 de fevereiro de 1981	1981	Figueiredo	O presidente do Brasil visita Portugal.	crown	0	D	425			a confirmar
+hd6143	7	3 de fevereiro de 1981	1981	O provedor	Novo provedor de Justiça.	scroll	0	D	425	20A 478		auto
+hd6144	7	16 de fevereiro de 1981	1981	O PCP	O PCP exige a demissão do governo.	ballot	0	D	425	M7 566; M8 252		auto
+hd6145	7	17 de fevereiro de 1981	1981	Melo Egídio	É nomeado chefe do Estado-Maior.	helmet	0	D	425			a confirmar
+hd6146	7	20 de fevereiro de 1981	1981	Balsemão no PSD	Balsemão vence o congresso do PSD.	ballot	0	D	425	20A ~231; RR 1070; DE 242		auto
+hd6147	7	1981	1981	Contra o nuclear	Movimento contra armas nucleares em Portugal.	flame	0	D	426			a confirmar
+hd6148	7	23 de fevereiro de 1981	1981	Ordem Nova	Surge um movimento de extrema-direita.	flag	0	D	426			a confirmar
+hd6149	7	26 de fevereiro de 1981	1981	O Orçamento	É aprovado o Orçamento de 1981.	coin	0	D	426			a confirmar
+hd6150	7	3 de março de 1981	1981	Freitas na Europa	Freitas do Amaral preside a uma união europeia de partidos.	stars	0	D	426	M7 ~560		auto
+hd6151	7	7 de março de 1981	1981	A CAP	Casqueiro é reconduzido na CAP.	grapes	0	D	426			a confirmar
+hd6152	7	10 de março de 1981	1981	Prémio Montaigne	Torga recebe o Prémio Montaigne.	book	0	D	426			a confirmar
+hd6153	7	12 de março de 1981	1981	A avaliação	Normas de avaliação no secundário.	book	0	D	426			a confirmar
+hd6154	7	18 de março de 1981	1981	O embaixador cubano	É declarado persona non grata.	scroll	0	D	426			a confirmar
+hd6155	7	24 de março de 1981	1981	O Plano aprovado	A Assembleia aprova o Plano e o Orçamento.	coin	0	D	426			a confirmar
+hd6156	7	27 de março de 1981	1981	Congresso do CDS	Freitas do Amaral é reeleito.	ballot	0	D	426			a confirmar
+hd6157	7	28 de março de 1981	1981	O terrorismo	O PCP pede medidas contra o terrorismo.	flame	0	D	426			a confirmar
+hd6158	7	1 de abril de 1981	1981	Objetores	Proposta sobre objetores de consciência.	scroll	0	D	426	M1 ~422; M2 308; M3 46; M7 172		auto
+hd6159	7	5 de abril de 1981	1981	O MDP	Tengarrinha é reeleito.	ballot	0	D	426	M5 498; DE 79		auto
+hd6160	7	15 de abril de 1981	1981	Os arquivos de Salazar	O arquivo de Salazar passa para a Biblioteca Nacional.	book	0	D	426	M3 585; DE 237		auto
+hd6161	7	22 de abril de 1981	1981	A Póvoa de Varzim	O museu é premiado.	book	0	D	426	M1 297; M3 251; M8 87; 20A 349		auto
+hd6162	7	24 de abril de 1981	1981	Condecoração recusada	Eanes recusa condecorar Sá Carneiro.	ballot	0	D	426	20A ~231; RR 1070; DE 242		auto
+hd6163	7	25 de abril de 1981	1981	Revisão da AD	A AD propõe uma revisão constitucional.	scroll	0	D	426	20A ~231; RR 1070; DE 242		auto
+hd6164	7	28 de abril de 1981	1981	Um ministro	Novo ministro da Defesa.	helmet	0	D	426	20A 299		auto
+hd6165	7	29 de abril de 1981	1981	Escritores	Escritores portugueses são distinguidos.	book	0	D	426	M1 386; M3 46; 20A 461; DE 198		auto
+hd6166	7	7 de maio de 1981	1981	A Rádio	É rejeitada uma lei da Rádio.	tv	0	D	426			a confirmar
+hd6167	7	8 de maio de 1981	1981	Waldheim	O secretário-geral da ONU estuda Timor em Lisboa.	stars	0	D	426			a confirmar
+hd6168	7	10 de maio de 1981	1981	Congresso do PS	Vence a linha de Soares.	ballot	0	D	426			a confirmar
+hd6169	7	13 de maio de 1981	1981	Almeida e Costa	Novo governador de Macau.	map	0	D	426			a confirmar
+hd6170	7	16 de maio de 1981	1981	Simone Veil	A presidente do Parlamento Europeu visita Portugal.	stars	0	D	426			a confirmar
+hd6171	7	21 de maio de 1981	1981	Mais projetos	Outros partidos apresentam projetos de revisão.	scroll	0	D	426			a confirmar
+hd6172	7	23 de maio de 1981	1981	Uma sessão solene	O ministro da Educação preside.	book	0	D	426			a confirmar
+hd6173	7	30 de maio de 1981	1981	O bailado	A Companhia Nacional de Bailado atua no Porto.	book	0	D	426	M2 550; RR 1088; HG 1867		auto
+hd6174	7	5 de junho de 1981	1981	As Comunidades	Congresso das Comunidades.	ship	0	D	426			a confirmar
+hd6175	7	8 de junho de 1981	1981	Lei antiterrorista	É aprovada uma lei antiterrorista.	scroll	0	D	426			a confirmar
+hd6176	7	9 de junho de 1981	1981	Gaspar Simões	O crítico é premiado.	book	0	D	426			a confirmar
+hd6177	7	10 de junho de 1981	1981	O 10 de Junho no Funchal	Dia de Portugal no Funchal.	flag	0	D	427			a confirmar
+hd6178	7	14 de junho de 1981	1981	Apoio a Balsemão	O PSD reafirma o apoio.	ballot	0	D	427	20A ~231; RR 1070; DE 242		auto
+hd6179	7	18 de junho de 1981	1981	Mota Pinto volta	Mota Pinto regressa ao PSD.	ballot	0	D	427	DE 363		auto
+hd6180	7	22 de junho de 1981	1981	As promoções	Novas regras nas Forças Armadas.	helmet	0	D	427			a confirmar
+hd6181	7	24 de junho de 1981	1981	A Grécia	O presidente grego visita Lisboa.	crown	0	D	427	20A ~514		auto
+hd6182	7	29 de junho de 1981	1981	Tensões na AD	Comunicado polémico do PSD.	ballot	0	D	427	M1 296; M2 ~304; M3 127; M4 ~11		auto
+hd6183	7	1 de julho de 1981	1981	Os deputados	Estatuto dos deputados.	ballot	0	D	427			a confirmar
+hd6184	7	9 de julho de 1981	1981	Loures	A câmara de Loures cai.	ballot	0	D	427			a confirmar
+hd6185	7	11 de julho de 1981	1981	O bispo de Bragança	Critica o aumento dos deputados.	church	0	D	427			a confirmar
+hd6187	7	13 de julho de 1981	1981	O D. Maria II	Estatuto do Teatro Nacional.	book	0	D	427			a confirmar
+hd6188	7	17 de julho de 1981	1981	A unidade da AD	A AD renova a unidade.	ballot	0	D	427			a confirmar
+hd6189	7	18 de julho de 1981	1981	Outro chumbo	O Conselho da Revolução trava nova lei.	helmet	0	D	427	M3 544; M8 ~158; 20A ~231; RR 1071		auto
+hd6190	7	21 de julho de 1981	1981	Azeredo Perdigão	É condecorado.	book	0	D	427	M3 ~587; M7 578; M8 122; 20A 292		auto
+hd6191	7	30 de julho de 1981	1981	Entrevista à BBC	Eanes fala à BBC.	tv	0	D	427			a confirmar
+hd6192	7	1 de agosto de 1981	1981	Sem antecipadas	Soares recusa eleições antecipadas.	ballot	0	D	427	M7 566; M8 252; 20A ~231; RR 1070		auto
+hd6193	7	2 de agosto de 1981	1981	Greve de fome	Reclusos fazem greve de fome.	flame	0	D	427	M3 286		auto
+hd6194	7	10 de agosto de 1981	1981	Balsemão demite-se	Balsemão anuncia que vai sair.	ballot	0	D	427	20A ~231; RR 1070; DE 242		auto
+hd6195	7	12 de agosto de 1981	1981	Prémios de Mateus	A Casa de Mateus distingue escritores.	book	0	D	427	M8 ~282		auto
+hd6196	7	19 de agosto de 1981	1981	Sines	Descoberta arqueológica em Sines.	temple	0	D	428	M1 296; M7 172; 20A ~330		auto
+hd6197	7	20 de agosto de 1981	1981	Balsemão fica	Balsemão aceita formar novo governo.	ballot	0	D	428	20A ~231; RR 1070; DE 242		auto
+hd6198	7	21 de agosto de 1981	1981	O trabalhador-estudante	É publicado o estatuto.	book	0	D	428	20A 108; DE 86		auto
+hd6199	7	26 de agosto de 1981	1981	Angola invadida	Portugal condena a invasão de Angola pela África do Sul.	swords	0	D	428			a confirmar
+hd6200	7	4 de setembro de 1981	1981	O VIII Governo	Toma posse o segundo governo de Balsemão.	ballot	0	D	428	20A ~231; RR 1070; DE 242		auto
+hd6201	7	10 de setembro de 1981	1981	O calendário da revisão	A AD quer a revisão até 25 de Abril.	scroll	0	D	428			a confirmar
+hd6202	7	11 de setembro de 1981	1981	O Centro de Arte Moderna	Novo diretor do CAM.	book	0	D	428	M3 ~587; M7 578; M8 122; 20A 292		auto
+hd6203	7	18 de setembro de 1981	1981	Confiança aprovada	A Assembleia aprova a moção de confiança.	ballot	0	D	428			a confirmar
+hd6204	7	19 de setembro de 1981	1981	Convite ao PS	A AD convida o PS a negociar.	ballot	0	D	428			a confirmar
+hd6205	7	1 de outubro de 1981	1981	Soares critica	Soares critica o governo.	ballot	0	D	428			a confirmar
+hd6206	7	7 de outubro de 1981	1981	Grande Reportagem	Um programa da RTP causa polémica.	tv	0	D	428	20A ~402; DE 257		auto
+hd6207	7	10 de outubro de 1981	1981	Fim da FRS	O PS põe fim à FRS.	ballot	0	D	428			a confirmar
+hd6208	7	11 de outubro de 1981	1981	Loures	A APU ganha em Loures.	ballot	0	D	428			a confirmar
+hd6209	7	13 de outubro de 1981	1981	O relatório de Timor	O relatório vai para a Assembleia.	paper	0	D	428			a confirmar
+hd6210	7	15 de outubro de 1981	1981	Sintra-Cascais	Área de paisagem protegida.	grapes	0	D	428	M1 296; M3 95; M5 ~650; M8 252		auto
+hd6211	7	22 de outubro de 1981	1981	Oliveira Dias	É eleito presidente da Assembleia.	ballot	0	D	428			a confirmar
+hd6212	7	23 de outubro de 1981	1981	Pertini	O presidente italiano visita Portugal.	crown	0	D	428			a confirmar
+hd6213	7	28 de outubro de 1981	1981	As FP-25	Atentado contra um industrial.	flame	0	D	428			a confirmar
+hd6214	7	29 de outubro de 1981	1981	Vital Moreira	Deixa a direção parlamentar do PCP.	ballot	0	D	429			a confirmar
+hd6215	7	1 de novembro de 1981	1981	O FMI	Chega uma delegação do FMI.	coin	0	D	429			a confirmar
+hd6216	7	3 de novembro de 1981	1981	A dívida	A dívida pública sobe.	coin	0	D	429	M3 360; DE 107		auto
+hd6217	7	5 de dezembro de 1981	1981	Balsemão reeleito	Congresso do PSD.	ballot	0	D	429	20A ~231; RR 1070; DE 242		auto
+hd6218	7	9 de dezembro de 1981	1981	Londres	Balsemão em Londres.	scroll	0	D	429	20A ~231; RR 1070; DE 242		auto
+hd6219	7	14 de dezembro de 1981	1981	A Polónia	A Assembleia protesta contra o estado de sítio na Polónia.	ballot	0	D	429			a confirmar
+hd6220	7	16 de dezembro de 1981	1981	O Orçamento	É aprovado o Orçamento de 1982.	coin	0	D	429	M3 344		auto
+hd6221	7	17 de dezembro de 1981	1981	Marechais	Costa Gomes e outro general são promovidos a marechais.	helmet	0	D	429	20A ~402; DE 257		auto
+hd6222	7	23 de dezembro de 1981	1981	A família	Lei de Bases da Família.	scroll	0	D	429	M1 33; M3 46; M8 ~22; 20A ~249		auto
 7.19	7	1982	1982	Revisão constitucional	Acaba o Conselho da Revolução: o poder fica todo nas mãos dos civis eleitos.	scroll	1	D	430	M8 278, 276; 20A ~393, 382; RR 1070, 1190; DE 488		
+hd6223	7	4 de janeiro de 1982	1982	Balsemão em Espanha	Visita oficial a Espanha.	crown	0	D	429			a confirmar
+hd6224	7	5 de janeiro de 1982	1982	Objetores	Estatuto do objetor de consciência.	scroll	0	D	429			a confirmar
+hd6225	7	8 de janeiro de 1982	1982	Greve geral marcada	A CGTP marca uma greve geral.	factory	0	D	429	20A 157		auto
+hd6226	7	9 de janeiro de 1982	1982	Diálogo	Soares critica a falta de diálogo.	ballot	0	D	429			a confirmar
+hd6227	7	12 de janeiro de 1982	1982	A CIP	Pede revisão das leis do trabalho.	factory	0	D	430			a confirmar
+hd6228	7	14 de janeiro de 1982	1982	O sistema educativo	Proposta de Lei de Bases do Sistema Educativo.	book	0	D	430	20A 292		auto
+hd6229	7	16 de janeiro de 1982	1982	Marchas pela paz	Marchas contra armas nucleares.	flame	0	D	430			a confirmar
+hd6230	7	19 de janeiro de 1982	1982	Transportes parados	Greves nos transportes de Lisboa.	factory	0	D	430	20A 233		auto
+hd6231	7	21 de janeiro de 1982	1982	A Televisão	Proposta de lei da Televisão.	tv	0	D	430	M8 276; 20A ~393		auto
+hd6232	7	22 de janeiro de 1982	1982	O ano letivo	Atrasos no ensino superior.	book	0	D	430			a confirmar
+hd6233	7	25 de janeiro de 1982	1982	A CEE	Balsemão visita capitais europeias.	stars	0	D	430	M4 ~102; M8 333; 20A 233; RR 1070		auto
+hd6234	7	28 de janeiro de 1982	1982	Impugnação	PS e PCP contestam uma decisão.	ballot	0	D	430			a confirmar
+hd6235	7	3 de fevereiro de 1982	1982	Interpelação	O PS interpela o governo.	ballot	0	D	430			a confirmar
+hd6236	7	4 de fevereiro de 1982	1982	Projetos do PCP	O PCP apresenta projetos.	ballot	0	D	430			a confirmar
+hd6237	7	8 de fevereiro de 1982	1982	Os bispos	Os bispos criticam um projeto do PCP.	church	0	D	430			a confirmar
+hd6238	7	12 de fevereiro de 1982	1982	A greve geral	A CGTP faz uma greve geral.	factory	0	D	430			a confirmar
+hd6239	7	17 de fevereiro de 1982	1982	A investigação	Novo conselho para a investigação científica.	book	0	D	430	M3 392; HG 1174; DE 334		auto
+hd6240	7	18 de fevereiro de 1982	1982	D. António Ferreira Gomes	O bispo do Porto resigna.	church	0	D	430			a confirmar
+hd6241	7	19 de fevereiro de 1982	1982	Manifestações	A CGTP prepara manifestações.	factory	0	D	430	M3 236; M4 45; M6 678; M7 140		auto
+hd6242	7	20 de fevereiro de 1982	1982	Braga	Manifestação contra um projeto do PCP.	flame	0	D	430			a confirmar
+hd6243	7	21 de fevereiro de 1982	1982	Namora na URSS	Livros de Namora traduzidos.	book	0	D	430			a confirmar
+hd6244	7	23 de fevereiro de 1982	1982	Roma e Haia	Balsemão em capitais europeias.	stars	0	D	430	M8 333; 20A 233; RR 1070; DE 488		auto
+hd6245	7	25 de fevereiro de 1982	1982	A RDP	Acordo de saneamento financeiro.	tv	0	D	430			a confirmar
+hd6246	7	26 de fevereiro de 1982	1982	Moção de censura	O PS apresenta uma moção de censura.	ballot	0	D	430			a confirmar
+hd6247	7	1 de março de 1982	1982	Greve na CP	Os maquinistas param os comboios.	factory	0	D	430	M8 223; 20A ~402		auto
+hd6248	7	3 de março de 1982	1982	O debate	Debate da moção de censura.	ballot	0	D	430			a confirmar
+hd6249	7	4 de março de 1982	1982	Carta pastoral	Os bispos analisam a situação.	church	0	D	430			a confirmar
+hd6250	7	5 de março de 1982	1982	As pescas	Plano Nacional de Pescas.	ship	0	D	430			a confirmar
+hd6251	7	6 de março de 1982	1982	Manifestações	A Intersindical manifesta-se em 14 distritos.	factory	0	D	430			a confirmar
+hd6252	7	12 de março de 1982	1982	Contra Proença de Carvalho	Manifestantes pedem a saída do presidente da RTP.	tv	0	D	430	M8 276; 20A ~393		auto
+hd6253	7	15 de março de 1982	1982	Uma convenção europeia	Portugal ratifica uma convenção do Conselho da Europa.	stars	0	D	430			a confirmar
+hd6254	7	16 de março de 1982	1982	A CP requisitada	O governo requisita os grevistas da CP.	train	0	D	431			a confirmar
+hd6255	7	17 de março de 1982	1982	Balsemão na Grécia	Visita oficial à Grécia.	crown	0	D	431	M3 320; M4 284; M7 136; M8 223		auto
+hd6256	7	19 de março de 1982	1982	Amnistia proposta	Projeto de amnistia para crimes políticos.	scroll	0	D	431			a confirmar
+hd6257	7	21 de março de 1982	1982	A Convenção Democrática	Convenção Nacional Democrática em Lisboa.	ballot	0	D	431	M8 252; 20A 247; RR 870		auto
+hd6258	7	24 de março de 1982	1982	Os estudantes	Protesto junto ao Ministério da Educação.	book	0	D	431			a confirmar
+hd6259	7	28 de março de 1982	1982	A marcha contra o desemprego	Marcha a partir do Porto e de Évora.	factory	0	D	431			a confirmar
+hd6260	7	30 de março de 1982	1982	Uma exposição	Eanes inaugura uma exposição na Gulbenkian.	book	0	D	431	DE 140		auto
+hd6261	7	2 de abril de 1982	1982	Outra convenção	Nova convenção europeia ratificada.	stars	0	D	431			a confirmar
+hd6262	7	8 de abril de 1982	1982	Um encontro no Porto	Eanes abre um encontro no Porto.	book	0	D	431	M8 276		auto
+hd6263	7	14 de abril de 1982	1982	Gaston Thorn	O presidente da Comissão Europeia visita Portugal.	stars	0	D	431	M8 194; 20A ~145; RR 925		auto
+hd6264	7	1982	1982	A base das Lajes	Portugal e os EUA revêem o acordo das Lajes.	plane	0	D	432	M2 ~200; M3 ~118; M4 126; M7 255		auto
+hd6265	7	15 de abril de 1982	1982	Eanes em Angola	Visita oficial a Angola.	crown	0	D	432			a confirmar
+hd6266	7	19 de abril de 1982	1982	Concertação	Medidas económicas com os parceiros sociais.	coin	0	D	432			a confirmar
+hd6267	7	20 de abril de 1982	1982	Aviões	A Força Aérea recebe aviões alemães.	plane	0	D	432			a confirmar
+hd6268	7	23 de abril de 1982	1982	A Espanha na NATO	Portugal impõe condições à entrada da Espanha.	stars	0	D	432			a confirmar
+hd6269	7	29 de abril de 1982	1982	A revisão	Balsemão, a AD e Soares discutem a revisão.	scroll	0	D	432			a confirmar
+hd6270	7	30 de abril de 1982	1982	Vizela	Os de Vizela pedem o concelho.	flame	0	D	432	20A ~192; RR 991		auto
+hd6271	7	1 de maio de 1982	1982	O 1.º de Maio de 1982	UGT e CGTP celebram em locais diferentes.	factory	0	D	432	M1 ~350; M3 320; 20A 129; RR 193		auto
+hd6272	7	7 de maio de 1982	1982	Eanes e Balsemão	Analisam a situação política.	ballot	0	D	432			a confirmar
+hd6273	7	10 de maio de 1982	1982	Carmen	Carmen estreia em São Carlos.	book	0	D	432			a confirmar
+hd6274	7	11 de maio de 1982	1982	Greve geral	Greve geral da CGTP.	factory	0	D	432	M8 242; 20A 462		auto
+hd6275	7	12 de maio de 1982	1982	João Paulo II	O papa vem a Portugal e a Fátima.	church	0	D	432	M8 266; 20A 405; RR 713; HG 1917		auto
+hd6276	7	17 de maio de 1982	1982	O Palácio de Palmela	Terminam as obras de restauro.	palace	0	D	432	M4 126; M5 696; M7 578; M8 236		auto
+hd6277	7	21 de maio de 1982	1982	Amnistia rejeitada	A Assembleia rejeita a amnistia.	scroll	0	D	432			a confirmar
+hd6279	7	29 de maio de 1982	1982	A Reforma Agrária	Sexta conferência do PCP.	grapes	0	D	432	M8 ~282; 20A 512		auto
+hd6280	7	31 de maio de 1982	1982	Balsemão em França	Visita oficial a França.	crown	0	D	432			a confirmar
+hd6281	7	2 de junho de 1982	1982	PS e PCP cortam	O PS suspende as relações com o PCP.	ballot	0	D	432			a confirmar
+hd6282	7	3 de junho de 1982	1982	Os parceiros sociais	Balsemão informa os parceiros.	factory	0	D	432	M8 333; 20A 233; RR 1070; DE 488		auto
+hd6283	7	9 de junho de 1982	1982	O debate da revisão	Começa o debate da revisão constitucional.	scroll	0	D	432			a confirmar
+hd6284	7	10 de junho de 1982	1982	O 10 de Junho na Figueira	Dia de Portugal na Figueira da Foz.	flag	0	D	432			a confirmar
+hd6285	7	11 de junho de 1982	1982	Remodelação	Balsemão remodela o governo.	ballot	0	D	432	M8 333; 20A 233; RR 1070; DE 488		auto
+hd6286	7	22 de junho de 1982	1982	O Museu do Teatro	É criado o Museu Nacional do Teatro.	book	0	D	432			a confirmar
+hd6287	7	23 de junho de 1982	1982	Salgado Zenha	O PS suspende Salgado Zenha.	ballot	0	D	432	20A ~145		auto
+hd6288	7	30 de junho de 1982	1982	O emprego	Institutos do emprego e da formação.	factory	0	D	432	M1 294; M2 300; M3 600; M4 231		auto
+hd6289	7	1 de julho de 1982	1982	Consultas	Eanes ouve centrais e partidos.	ballot	0	D	432	M8 ~282; 20A 512		auto
+hd6290	7	2 de julho de 1982	1982	A lei eleitoral autárquica	Nova lei eleitoral das autarquias.	ballot	0	D	432			a confirmar
+hd6291	7	5 de julho de 1982	1982	Os patrões	Eanes recebe as confederações patronais.	factory	0	D	432			a confirmar
+hd6292	7	9 de julho de 1982	1982	Licenças militares	Fim de uma formalidade militar.	helmet	0	D	432			a confirmar
+hd6293	7	14 de julho de 1982	1982	Fim do Conselho da Revolução	A Assembleia aprova a extinção do Conselho da Revolução.	helmet	0	D	432	M8 276; 20A ~192		auto
+hd6294	7	22 de julho de 1982	1982	As confederações	Os patrões avaliam o país.	factory	0	D	432			a confirmar
+hd6295	7	23 de julho de 1982	1982	Uma cooperativa	Cooperativa de empresas de comunicação.	paper	0	D	432			a confirmar
+hd6296	7	28 de julho de 1982	1982	Vizela corta a linha	A população de Vizela interrompe os comboios.	train	0	D	433	20A ~92		auto
+hd6297	7	29 de julho de 1982	1982	Fim dos trabalhos	Termina o trabalho da revisão.	scroll	0	D	433	M8 236; 20A ~133		auto
+hd6298	7	3 de agosto de 1982	1982	Os órgãos de soberania	Reunião ao mais alto nível.	ballot	0	D	433	M8 276; 20A ~402		auto
+hd6299	7	11 de agosto de 1982	1982	Morre Abel Manta	Morre o pintor Abel Manta.	book	0	D	433	M3 590; M4 228; DE 297		auto
+hd6301	7	18 de agosto de 1982	1982	Morre Carlos Botelho	Morre o pintor de Lisboa.	book	0	D	433			a confirmar
+hd6302	7	19 de agosto de 1982	1982	A ANOP	O governo extingue a agência ANOP.	paper	0	D	433			a confirmar
+hd6303	7	23 de agosto de 1982	1982	Sentenças	Edita-se um livro de sentenças antigas.	book	0	D	433			a confirmar
+hd6304	7	25 de agosto de 1982	1982	A agência NP	É criada a agência Notícias de Portugal.	paper	0	D	433	M8 ~180; RR 492		auto
+hd6305	7	3 de setembro de 1982	1982	Um veto	Eanes veta a data das autárquicas.	ballot	0	D	433			a confirmar
+hd6306	7	4 de setembro de 1982	1982	Teatro	Grupos de teatro são apoiados.	book	0	D	433	M1 299; M2 353; M3 ~118; M4 ~103		auto
+hd6307	7	6 de setembro de 1982	1982	O SNS	O Serviço Nacional de Saúde ganha autonomia.	scroll	0	D	433	M2 549		auto
+hd6308	7	8 de setembro de 1982	1982	Os Verdes	É legalizado o partido Os Verdes.	grapes	0	D	433	M4 ~72; M8 240		auto
+hd6309	7	14 de setembro de 1982	1982	Balsemão na Irlanda	Última etapa das visitas europeias.	stars	0	D	433	M8 333; 20A ~2; RR 1070; DE 488		auto
+hd6310	7	22 de setembro de 1982	1982	Os Açores	O governo regional faz um pedido.	map	0	D	433			a confirmar
+hd6312	7	25 de setembro de 1982	1982	Segurança rodoviária	Novas sanções para infrações graves.	scroll	0	D	434			a confirmar
+hd6313	7	27 de setembro de 1982	1982	A Hungria	O presidente húngaro visita Portugal.	crown	0	D	434			a confirmar
+hd6314	7	1 de outubro de 1982	1982	Balsemão na ONU	Balsemão discursa sobre Timor.	stars	0	D	434	M8 333; 20A 233; RR 1070; DE 23		auto
+hd6315	7	6 de outubro de 1982	1982	Sessão extraordinária	A Assembleia reúne.	ballot	0	D	434			a confirmar
+hd6316	7	7 de outubro de 1982	1982	Subsídios a artistas	Regime de apoio a artistas e autores.	book	0	D	434	M3 392; DE 21		auto
+hd6317	7	9 de outubro de 1982	1982	O PS pede eleições	O PS pede a demissão do governo.	ballot	0	D	434			a confirmar
+hd6318	7	10 de outubro de 1982	1982	Eanes discorda	Eanes critica o governo numa entrevista.	tv	0	D	434			a confirmar
+hd6319	7	16 de outubro de 1982	1982	Morre Adriano Correia de Oliveira	Morre o cantor de intervenção.	book	0	D	434			a confirmar
+hd6320	7	17 de outubro de 1982	1982	Ana	Um filme português é premiado.	tv	0	D	434	M3 606; M7 ~584; M8 276		auto
+hd6321	7	20 de outubro de 1982	1982	Terras devolvidas	Devolvem-se terras no Alentejo.	grapes	0	D	434			a confirmar
+hd6322	7	25 de outubro de 1982	1982	Uma conferência	Conferência sobre ideais democráticos.	book	0	D	434	20A 292		auto
+hd6323	7	27 de outubro de 1982	1982	Os economistas	Primeira conferência de economistas.	coin	0	D	434	M4 363; 20A 292		auto
+hd6324	7	28 de outubro de 1982	1982	O Tribunal Constitucional	É aprovada a lei do Tribunal Constitucional.	scroll	0	D	434	M8 236; 20A ~133		auto
+hd6325	7	29 de outubro de 1982	1982	A Defesa Nacional	Lei da Defesa Nacional e das Forças Armadas.	helmet	0	D	434	M8 238; 20A 153; RR 1070		auto
+hd6327	7	1982	1982	O Conselho de Estado	Toma posse o novo Conselho de Estado.	ballot	0	D	435			a confirmar
+hd6328	7	2 de novembro de 1982	1982	Veto à ANOP	Eanes veta a extinção da ANOP.	paper	0	D	435			a confirmar
+hd6329	7	3 de novembro de 1982	1982	Ribeiro de Almeida	Volta a presidir à Assembleia.	ballot	0	D	435			a confirmar
+hd6330	7	5 de novembro de 1982	1982	Eanes fala ao país	O Presidente critica a situação.	tv	0	D	435			a confirmar
+hd6331	7	9 de novembro de 1982	1982	Propostas do PCP	Debate de propostas do PCP.	ballot	0	D	435			a confirmar
+hd6332	7	13 de novembro de 1982	1982	Sindicatos de Lisboa	Primeiro congresso.	factory	0	D	435	M8 223		auto
+hd6333	7	16 de novembro de 1982	1982	Militares sem sindicatos	Proíbe-se a atividade sindical aos militares.	helmet	0	D	435			a confirmar
+hd6334	7	20 de novembro de 1982	1982	Outro veto	Eanes veta a Lei de Defesa Nacional.	helmet	0	D	435	M8 238; 20A 153; RR 1070		auto
+hd6335	7	22 de novembro de 1982	1982	Os juízes	A Assembleia elege juízes do Tribunal Constitucional.	scroll	0	D	435	M8 236; 20A ~133		auto
+hd6336	7	26 de novembro de 1982	1982	O Orçamento	Balsemão apresenta o Orçamento.	coin	0	D	435	M8 333; 20A 385; RR 1070; DE 488		auto
+hd6337	7	30 de novembro de 1982	1982	A campanha autárquica	Começa a campanha.	ballot	0	D	435			a confirmar
+hd6338	7	3 de dezembro de 1982	1982	Eanes na Guiné	Visita oficial à Guiné-Bissau.	crown	0	D	435			a confirmar
+hd6339	7	6 de dezembro de 1982	1982	Interpelação do PCP	O PCP interpela o governo.	ballot	0	D	435			a confirmar
+hd6340	7	12 de dezembro de 1982	1982	Autárquicas de 1982	A AD recua nas autárquicas.	ballot	0	D	435	20A ~92		auto
+hd6341	7	13 de dezembro de 1982	1982	Negociações	Negociações em Lisboa com outro Estado.	scroll	0	D	435	M2 ~200; M3 ~118; M4 126; M7 255		auto
+hd6343	7	19 de dezembro de 1982	1982	Balsemão sai	Balsemão anuncia a demissão.	ballot	0	D	435	M8 333; 20A 233; RR 1070; DE 488		auto
+hd6344	7	21 de dezembro de 1982	1982	Manifestação	Milhares pedem a dissolução da Assembleia.	flame	0	D	436	M8 94; 20A ~335		auto
+hd6345	7	23 de dezembro de 1982	1982	Mota Pinto recusa	Mota Pinto não aceita formar governo.	ballot	0	D	436	M8 333; 20A 233; RR 1070; DE 488		auto
+hd6346	7	27 de dezembro de 1982	1982	Victor Crespo	O PSD escolhe Victor Crespo.	ballot	0	D	436	20A ~145		auto
+hd6347	7	29 de dezembro de 1982	1982	O Conselho de Estado	Eanes ouve o Conselho de Estado.	ballot	0	D	436			a confirmar
+hd6348	7	31 de dezembro de 1982	1982	O CDS e Crespo	Apoio condicionado do CDS.	ballot	0	D	436	M3 390; M4 399; M7 76; 20A ~145		auto
 7.20	7	1983	1983	O Bloco Central	PS e PSD governam juntos e Portugal volta ao FMI.	coin	0	D	436	M8 250, ~146; 20A ~242, 237; RR 1070, 1190		
+hd6349	7	18 de janeiro de 1983	1983	Nova consulta	Eanes volta a ouvir o Conselho de Estado.	ballot	0	D	436			a confirmar
+hd6350	7	20 de janeiro de 1983	1983	Uma pousada	Uma fortaleza passa a pousada.	castle	0	D	436	M3 503; M8 270; 20A 239; DE 21		auto
+hd6351	7	23 de janeiro de 1983	1983	A dissolução decidida	Eanes decide dissolver a Assembleia.	ballot	0	D	436			a confirmar
+hd6353	7	25 de janeiro de 1983	1983	Críticas à CEE	João Salgueiro critica os atrasos da CEE.	stars	0	D	436	M4 399		auto
+hd6354	7	27 de janeiro de 1983	1983	Francisca	Francisca, de Manoel de Oliveira, é premiado.	tv	0	D	436	M3 190; M4 240		auto
+hd6356	7	30 de janeiro de 1983	1983	Zeca Afonso	É homenageado Zeca Afonso.	book	0	D	436			a confirmar
+hd6357	7	3 de fevereiro de 1983	1983	O Orçamento	A Assembleia aprova o Orçamento na generalidade.	coin	0	D	436			a confirmar
+hd6358	7	4 de fevereiro de 1983	1983	O Parlamento dissolvido	Eleições marcadas para 25 de Abril.	ballot	0	D	436			a confirmar
+hd6359	7	8 de fevereiro de 1983	1983	Soares no Médio Oriente	Missão da Internacional Socialista.	ballot	0	D	436			a confirmar
+hd6360	7	9 de fevereiro de 1983	1983	Alfabetização	Plano de alfabetização de adultos.	book	0	D	436			a confirmar
+hd6361	7	11 de fevereiro de 1983	1983	Nuclear	O plano energético prevê centrais nucleares.	factory	0	D	436	20A ~335		auto
+hd6362	7	14 de fevereiro de 1983	1983	O acesso	Novas provas de acesso ao superior.	book	0	D	437			a confirmar
+hd6363	7	16 de fevereiro de 1983	1983	Greves	Prosseguem as greves salariais.	factory	0	D	437			a confirmar
+hd6364	7	19 de fevereiro de 1983	1983	Lucas Pires	Lucas Pires lidera o CDS.	ballot	0	D	437	M2 433; M3 317; 20A ~242		auto
+hd6365	7	26 de fevereiro de 1983	1983	O PS dividido	Tensões internas no PS.	ballot	0	D	437			a confirmar
+hd6366	7	27 de fevereiro de 1983	1983	Mota Pinto no PSD	Mota Pinto lidera o PSD.	ballot	0	D	437	20A 240; DE 363		auto
+hd6367	7	5 de março de 1983	1983	Conferência do PCP	Cunhal fala na conferência.	ballot	0	D	437	M3 23; M4 124; M7 382; M8 281		auto
+hd6368	7	8 de março de 1983	1983	Soares e a crise	Soares propõe medidas para a crise.	ballot	0	D	437			a confirmar
+hd6370	7	12 de março de 1983	1983	A Associação 25 de Abril	São ratificados os estatutos.	carnation	0	D	437			a confirmar
+hd6371	7	15 de março de 1983	1983	Um manifesto	Manifesto pela democracia.	paper	0	D	437			a confirmar
+hd6372	7	25 de março de 1983	1983	Solidariedade africana	Conferência em Lisboa.	book	0	D	437	M3 ~110; M4 251; M7 305; M8 239		auto
+hd6373	7	29 de março de 1983	1983	Os maquinistas	Requisição civil dos maquinistas.	train	0	D	437			a confirmar
+hd6374	7	31 de março de 1983	1983	O debate na RTP	Debate entre os líderes partidários.	tv	0	D	437			a confirmar
+hd6375	7	5 de abril de 1983	1983	Os bispos	Os bispos analisam a crise.	church	0	D	437	M8 278		auto
+hd6376	7	7 de abril de 1983	1983	Montechoro	Congresso da Internacional Socialista no Algarve.	ballot	0	D	437	DE ~11		auto
+hd6377	7	9 de abril de 1983	1983	Fim da greve da CP	A greve termina após 11 dias.	train	0	D	437			a confirmar
+hd6378	7	14 de abril de 1983	1983	A FRETILIN	Propõe negociações sobre Timor.	flag	0	D	437			a confirmar
+hd6379	7	25 de abril de 1983	1983	Legislativas de 1983	O PS vence as eleições.	ballot	0	D	438			a confirmar
+hd6380	7	26 de abril de 1983	1983	Balsemão pede	Balsemão pede novo governo depressa.	ballot	0	D	438	M8 250; 20A ~231; RR 1070; DE ~11		auto
+hd6381	7	1 de maio de 1983	1983	O 1.º de Maio de 1983	Decorre sem incidentes.	factory	0	D	438			a confirmar
+hd6382	7	7 de maio de 1983	1983	Estudos Africanos	Instituto de Estudos Africanos.	book	0	D	438	M1 ~357; M2 300; M3 ~86; M4 ~32		auto
+hd6383	7	26 de maio de 1983	1983	O último conselho da AD	Última reunião do governo de Balsemão.	ballot	0	D	438	M8 250; 20A ~231; RR 1070; DE ~11		auto
+hd6384	7	27 de maio de 1983	1983	Soares indigitado	Soares vai formar governo.	ballot	0	D	438			a confirmar
+hd6385	7	31 de maio de 1983	1983	A III Legislatura	Começa a nova legislatura.	ballot	0	D	438	20A 233		auto
+hd6388	7	9 de junho de 1983	1983	O IX Governo	Toma posse o governo PS-PSD de Soares.	ballot	0	D	438			a confirmar
+hd6389	7	10 de junho de 1983	1983	O 10 de Junho em Lisboa	Dia de Portugal em Lisboa.	flag	0	D	438	20A 462; DE 174		auto
+hd6390	7	15 de junho de 1983	1983	Lucas Pires	É eleito para um cargo.	ballot	0	D	438	20A ~242		auto
+hd6391	7	20 de junho de 1983	1983	O programa	Debate do programa do IX Governo.	ballot	0	D	438			a confirmar
+hd6392	7	28 de junho de 1983	1983	A ANOP	É rejeitado um projeto do PCP.	paper	0	D	438			a confirmar
+hd6393	7	1 de julho de 1983	1983	O Conservatório	O Conservatório dá lugar a novas escolas.	book	0	D	438	M2 454; M3 363; M8 7; 20A ~211		auto
+hd6394	7	4 de julho de 1983	1983	Os sindicatos	O governo reúne com UGT e CGTP.	factory	0	D	438			a confirmar
+hd6395	7	5 de julho de 1983	1983	Legislação laboral	O governo pode mudar leis.	factory	0	D	438			a confirmar
+hd6396	7	1983	1983	Fogo na Sé de Angra	Um incêndio destrói parte da Sé de Angra.	flame	0	D	438	M3 ~588		auto
+hd6397	7	6 de julho de 1983	1983	Intelectuais	Intelectuais criticam a política.	paper	0	D	438	20A 385		auto
+hd6398	7	10 de julho de 1983	1983	Pedro Burmester	Ganha o Prémio Viana da Mota.	book	0	D	438	M3 535; 20A 240; RR 1087; DE 363		auto
+hd6399	7	11 de julho de 1983	1983	Uma mostra em Coimbra	Exposição no Museu Machado de Castro.	book	0	D	438	M2 ~399; M3 ~86; M4 ~32; M5 709		auto
+hd6400	7	13 de julho de 1983	1983	Angra Património Mundial	A UNESCO classifica Angra do Heroísmo.	castle	0	D	438	M3 ~588; 20A 391		auto
+hd6401	7	20 de julho de 1983	1983	Uma inauguração	Eanes inaugura um centro.	book	0	D	438	M8 ~170; HG 1914		auto
+hd6402	7	24 de julho de 1983	1983	A Reforma Agrária	Sétima conferência do PCP.	grapes	0	D	438	20A 9		auto
+hd6403	7	27 de julho de 1983	1983	Unanimidade	A Comissão Permanente toma uma decisão.	ballot	0	D	438			a confirmar
+hd6404	7	28 de julho de 1983	1983	Uma comissão	Comissão interministerial.	scroll	0	D	438			a confirmar
+hd6405	7	4 de agosto de 1983	1983	Contra a corrupção	É criada a Alta Autoridade contra a Corrupção.	scroll	0	D	438	M3 98; 20A 239		auto
+hd6406	7	9 de agosto de 1983	1983	O FMI	Novo acordo com o FMI.	coin	0	D	438			a confirmar
+hd6407	7	10 de agosto de 1983	1983	Morre Pinheiro de Azevedo	Morre o chefe do VI Governo Provisório.	church	0	D	438	M8 ~170		auto
+hd6408	7	16 de agosto de 1983	1983	Concertação	O governo ouve os parceiros sociais.	factory	0	D	438			a confirmar
+hd6409	7	20 de agosto de 1983	1983	Vagas	14 mil vagas no superior.	book	0	D	438			a confirmar
+hd6410	7	7 de setembro de 1983	1983	Uma conferência	Soares, Mota Pinto e Almeida Santos falam aos jornalistas.	ballot	0	D	438	20A 385; DE 363		auto
+hd6411	7	11 de setembro de 1983	1983	Sem Sombra de Pecado	Um filme é premiado.	tv	0	D	438	M2 ~399; M3 383; M4 396; M7 305		auto
+hd6412	7	12 de setembro de 1983	1983	O Conselho da Europa	Visita do presidente da Assembleia Parlamentar.	stars	0	D	438			a confirmar
+hd6413	7	13 de setembro de 1983	1983	Jornais em crise	A empresa de jornais está em dificuldade.	paper	0	D	438	M3 74; M4 ~16; M7 582; M8 163		auto
+hd6414	7	17 de setembro de 1983	1983	Os municípios	É criada a Associação Nacional de Municípios.	map	0	D	439	M2 306; M3 276; 20A 337; DE 347		auto
+hd6415	7	18 de setembro de 1983	1983	Eanes em Nova Iorque	Eanes fala com o secretário-geral da ONU.	stars	0	D	439			a confirmar
+hd6416	7	21 de setembro de 1983	1983	O défice	Almeida Santos fala do défice.	coin	0	D	439			a confirmar
+hd6418	7	27 de setembro de 1983	1983	Os incêndios	Lei contra o fogo posto.	flame	0	D	439			a confirmar
+hd6419	7	30 de setembro de 1983	1983	Costa Brás	Aceita a Alta Autoridade.	scroll	0	D	439	20A 239		auto
+hd6420	7	2 de outubro de 1983	1983	Soares reeleito	Congresso do PS.	ballot	0	D	439			a confirmar
+hd6421	7	3 de outubro de 1983	1983	António Sérgio	Centenário de António Sérgio.	book	0	D	439	M3 344		auto
+hd6422	7	7 de outubro de 1983	1983	Samora Machel	O presidente de Moçambique visita Portugal.	crown	0	D	439	M8 96		auto
+hd6423	7	11 de outubro de 1983	1983	A CIP	Opõe-se à política económica.	factory	0	D	439			a confirmar
+hd6424	7	15 de outubro de 1983	1983	Protestos	A CGTP protesta contra o governo.	factory	0	D	439			a confirmar
+hd6425	7	30 de outubro de 1983	1983	Salários em atraso	Mais de 117 mil trabalhadores com salários em atraso.	coin	0	D	439			a confirmar
+hd6426	7	3 de novembro de 1983	1983	Manifestação	Protesto dos salários em atraso.	factory	0	D	439	M7 382; M8 240; RR 1097		auto
+hd6427	7	6 de novembro de 1983	1983	Alberto João Jardim	É reeleito no PSD-Madeira.	ballot	0	D	439			a confirmar
+hd6428	7	9 de novembro de 1983	1983	Marinha Grande	Conflitos nos vidreiros.	factory	0	D	439	20A ~242		auto
+hd6429	7	11 de novembro de 1983	1983	Felipe González	Cimeira luso-espanhola em Lisboa.	scroll	0	D	439	M1 434; M3 98		auto
+hd6430	7	16 de novembro de 1983	1983	Poder local	Decisão parlamentar sobre o poder local.	map	0	D	439	M8 240		auto
+hd6431	7	17 de novembro de 1983	1983	As informações	Lei dos Serviços de Informações.	scroll	0	D	440	M3 492; M4 ~32; M5 356; M7 365		auto
+hd6432	7	20 de novembro de 1983	1983	Um filme	Um filme português é premiado.	tv	0	D	440	M3 40; M4 399; M7 414; M8 ~200		auto
+hd6433	7	22 de novembro de 1983	1983	O Prémio D. Dinis	É atribuído a um escritor.	book	0	D	440	M8 94; RR 716		auto
+hd6434	7	24 de novembro de 1983	1983	Soares em Bruxelas	Reunião da Internacional Socialista.	ballot	0	D	440	M4 399		auto
+hd6435	7	30 de novembro de 1983	1983	Coimbra	Reivindica uma rádio.	tv	0	D	440			a confirmar
+hd6436	7	2 de dezembro de 1983	1983	O Porto	Tarifas de energia.	coin	0	D	440			a confirmar
+hd6437	7	3 de dezembro de 1983	1983	Atenas	Portugal pressiona a CEE em Atenas.	stars	0	D	440			a confirmar
+hd6438	7	6 de dezembro de 1983	1983	Évora recupera	Évora recupera casas dentro da muralha.	castle	0	D	440			a confirmar
+hd6440	7	7 de dezembro de 1983	1983	Madrid	Ciclo de conferências.	book	0	D	440	M1 437; M2 300; M3 428; M4 365		auto
+hd6441	7	12 de dezembro de 1983	1983	O Orçamento	Votação do Orçamento.	coin	0	D	440	M3 600; 20A 240		auto
+hd6442	7	13 de dezembro de 1983	1983	Salários em atraso	Mais 30 mil em Lisboa.	coin	0	D	440			a confirmar
+hd6443	7	15 de dezembro de 1983	1983	Morre Sarah Affonso	Morre a pintora Sarah Affonso.	book	0	D	440	HG 1914		auto
+hd6444	7	17 de dezembro de 1983	1983	O Exército	Novo chefe do Exército.	helmet	0	D	441			a confirmar
 7.21	7	1984	1984	Carlos Lopes	Ganha a maratona olímpica de Los Angeles, primeira medalha de ouro portuguesa.	stars	0	W,D	441	RR 1087, 1190	Confirmado só em Rui Ramos.	
 7.38	7	1984	1984	As FP-25 a julgamento	A polícia prende os principais dirigentes das FP-25, autoras de atentados mortais desde 1980, entre eles Otelo Saraiva de Carvalho.	flame	0	D	444	20A 240, 242		
+hd6445	7	6 de janeiro de 1984	1984	Os bispos e o aborto	Os bispos condenam a lei do aborto.	church	0	D	441			a confirmar
+hd6446	7	8 de janeiro de 1984	1984	Trabalhadores sociais-democratas	Congresso no Porto.	factory	0	D	441	M3 ~2; M7 128; M8 94		auto
+hd6447	7	10 de janeiro de 1984	1984	Uma decisão	A Assembleia vai escolher.	ballot	0	D	441			a confirmar
+hd6448	7	12 de janeiro de 1984	1984	Uma barragem	O governo avança com uma obra hidroelétrica.	factory	0	D	441	M1 295; M2 306; M3 405; M4 ~104		auto
+hd6449	7	17 de janeiro de 1984	1984	As rendas	Anteprojeto das rendas.	coin	0	D	441			a confirmar
+hd6450	7	18 de janeiro de 1984	1984	Morre Ary dos Santos	Morre o poeta Ary dos Santos.	book	0	D	441			a confirmar
+hd6451	7	20 de janeiro de 1984	1984	A Segurança Social	Lei de Bases da Segurança Social.	scroll	0	D	441	M2 408; M3 102; M4 ~47; M7 102		auto
+hd6452	7	21 de janeiro de 1984	1984	Braga contra o aborto	Grande manifestação em Braga.	flame	0	D	442	M3 ~2; M7 128; M8 94; DE 299		auto
+hd6453	7	23 de janeiro de 1984	1984	As famílias	Petição na Assembleia.	paper	0	D	442	M3 503; M8 166; RR 1062		auto
+hd6454	7	25 de janeiro de 1984	1984	O debate do aborto	Começa o debate.	ballot	0	D	442	20A ~242; DE 10		auto
+hd6455	7	28 de janeiro de 1984	1984	A CGTP	Manifestações pelo país.	factory	0	D	442			a confirmar
+hd6456	7	30 de janeiro de 1984	1984	O PCP	Pede a demissão do governo.	ballot	0	D	442			a confirmar
+hd6457	7	5 de fevereiro de 1984	1984	O PSD em Braga	Apoio a Mota Pinto.	ballot	0	D	442	20A ~242; DE 10		auto
+hd6458	7	6 de fevereiro de 1984	1984	Pesca com os EUA	Acordo de pescas.	ship	0	D	442			a confirmar
+hd6459	7	7 de fevereiro de 1984	1984	Um assalto	Assalto a uma carrinha de valores em Lisboa.	flame	0	D	442			a confirmar
+hd6460	7	10 de fevereiro de 1984	1984	A Lisnave	Violência contra trabalhadores.	factory	0	D	442			a confirmar
+hd6461	7	14 de fevereiro de 1984	1984	A lei do aborto	É aprovada a despenalização do aborto em alguns casos.	scroll	0	D	442	M8 335; 20A 506; DE 488		auto
+hd6462	7	21 de fevereiro de 1984	1984	O Código das Sociedades	Novo código comercial.	scroll	0	D	442			a confirmar
+hd6463	7	23 de fevereiro de 1984	1984	Sophia	Prémio da Crítica.	book	0	D	442	M1 432; M3 405; M4 ~32; M7 578		auto
+hd6464	7	24 de fevereiro de 1984	1984	O Tribunal Constitucional	Eanes envia um diploma ao tribunal.	scroll	0	D	442			a confirmar
+hd6465	7	1 de março de 1984	1984	Lemos Ferreira	Novo chefe do Estado-Maior.	helmet	0	D	442	M3 48; 20A 108		auto
+hd6466	7	5 de março de 1984	1984	Soares no Vaticano	O papa recebe Soares.	church	0	D	442	M3 594; M4 391; 20A 385; RR 1087		auto
+hd6467	7	7 de março de 1984	1984	Timor	A ONU condena a Indonésia.	stars	0	D	442	M3 74; M4 284; M7 566; M8 194		auto
+hd6468	7	13 de março de 1984	1984	Soares no Zaire	Visita oficial.	crown	0	D	442			a confirmar
+hd6469	7	14 de março de 1984	1984	Soares e Reagan	Encontro com o presidente dos EUA.	scroll	0	D	442	M8 335; 20A 506; DE 488		auto
+hd6470	7	16 de março de 1984	1984	Um diploma	Debate de um diploma do governo.	ballot	0	D	442	M2 550; M3 106; M5 ~7; M7 566		auto
+hd6473	7	26 de março de 1984	1984	O Museu de Arte Popular	É reestruturado.	book	0	D	442			a confirmar
+hd6474	7	29 de março de 1984	1984	Congresso da UGT	Torres Couto é reeleito.	factory	0	D	442	M3 130; M4 291		auto
+hd6475	7	30 de março de 1984	1984	Os Meninos de Ouro	Agustina é premiada.	book	0	D	442	20A ~466		auto
+hd6476	7	31 de março de 1984	1984	O núncio	Morre o núncio apostólico.	church	0	D	442			a confirmar
+hd6477	7	2 de abril de 1984	1984	A Áustria	Visita do presidente austríaco.	crown	0	D	442			a confirmar
+hd6478	7	4 de abril de 1984	1984	Alice Vieira	Prémio de literatura infantil.	book	0	D	442	M2 ~500; M3 74		auto
+hd6479	7	5 de abril de 1984	1984	Nuno Rodrigues dos Santos	Morre o presidente honorário do PSD.	church	0	D	442			a confirmar
+hd6480	7	9 de abril de 1984	1984	Norte-Sul	Conferência sobre a Europa e o Sul.	book	0	D	442	M1 430		auto
+hd6481	7	12 de abril de 1984	1984	Eanes no Canadá	Visita oficial ao Canadá.	crown	0	D	443	M3 274; 20A ~312		auto
+hd6482	7	17 de abril de 1984	1984	Uma lei	A Assembleia aprova uma proposta.	ballot	0	D	443	M1 295; M4 ~32; M7 566; M8 238		auto
+hd6483	7	18 de abril de 1984	1984	Um romance premiado	O Rei dos Lemes é distinguido.	book	0	D	443	20A ~466; RR 1197		auto
+hd6484	7	24 de abril de 1984	1984	O acesso	Novas regras de acesso.	book	0	D	443			a confirmar
+hd6485	7	29 de abril de 1984	1984	Mota Pinto na China	Visita oficial à China.	scroll	0	D	443	20A ~242; DE 10		auto
+hd6486	7	1984	1984	Jaime Cortesão	Homenagem a Jaime Cortesão.	book	0	D	443	M1 495; M2 300; M3 ~2; M4 ~47		auto
+hd6487	7	30 de abril de 1984	1984	Cargaleiro	Retrospetiva no Estoril.	book	0	D	443	20A 506		auto
+hd6488	7	1 de maio de 1984	1984	O 1.º de Maio de 1984	Celebrações separadas.	factory	0	D	443			a confirmar
+hd6489	7	2 de maio de 1984	1984	Cahora Bassa	Acordo sobre a barragem.	factory	0	D	443	M3 23; M4 242; M7 102; 20A 253		auto
+hd6490	7	3 de maio de 1984	1984	A Nicarágua	Conferência em Lisboa.	book	0	D	443			a confirmar
+hd6491	7	4 de maio de 1984	1984	Mourão-Ferreira	Assume uma direção.	book	0	D	443	M8 172		auto
+hd6492	7	9 de maio de 1984	1984	Eanes em Estrasburgo	Discurso no Conselho da Europa.	stars	0	D	443			a confirmar
+hd6493	7	11 de maio de 1984	1984	Escritores ibéricos	Simpósio em Tróia.	book	0	D	443			a confirmar
+hd6494	7	17 de maio de 1984	1984	Os estudantes	Manifestação estudantil.	book	0	D	443			a confirmar
+hd6495	7	20 de maio de 1984	1984	Uma associação	Congresso na Figueira da Foz.	ballot	0	D	443	M3 57; M4 107		auto
+hd6496	7	28 de maio de 1984	1984	A ONU	O ministro fala com a ONU.	stars	0	D	444			a confirmar
+hd6497	7	30 de maio de 1984	1984	Uma decisão	Após conversas com Soares.	ballot	0	D	444	20A ~242; DE 10		auto
+hd6498	7	1 de junho de 1984	1984	O MDP	Congresso do MDP.	ballot	0	D	444			a confirmar
+hd6499	7	2 de junho de 1984	1984	A Intersindical	Manifestação nacional.	factory	0	D	444	20A ~161		auto
+hd6500	7	6 de junho de 1984	1984	Moção de confiança	Debate na Assembleia.	ballot	0	D	444			a confirmar
+hd6501	7	10 de junho de 1984	1984	O 10 de Junho em Viseu	Dia de Portugal em Viseu.	flag	0	D	444			a confirmar
+hd6502	7	17 de junho de 1984	1984	Cursos profissionais	Novos cursos no secundário.	book	0	D	444	20A ~242		auto
+hd6505	7	26 de junho de 1984	1984	Mitterrand	A França apoia a adesão.	stars	0	D	444			a confirmar
+hd6506	7	29 de junho de 1984	1984	O desafio democrático	Conferência internacional.	book	0	D	444	TG 164		auto
+hd6507	7	30 de junho de 1984	1984	Os eanistas	Reunião em Abrantes.	ballot	0	D	444	M2 62; CH7 ~631		auto
+hd6508	7	2 de julho de 1984	1984	O CDS	Propõe uma comissão.	ballot	0	D	444	M3 74; M7 566; M8 194; 20A ~418		auto
+hd6509	7	3 de julho de 1984	1984	Hernâni Lopes	O ministro das Finanças fala ao país.	coin	0	D	444	M3 74; M7 566; M8 194; 20A ~418		auto
+hd6510	7	6 de julho de 1984	1984	O registo predial	Novo código e lei das informações.	scroll	0	D	444	M1 295; M2 387; M3 ~286; M4 ~32		auto
+hd6511	7	8 de julho de 1984	1984	Mota Pinto	Defende o governo.	ballot	0	D	444	20A ~242; DE 10		auto
+hd6512	7	9 de julho de 1984	1984	Soares e González	Debatem a adesão.	stars	0	D	445	M8 150		auto
+hd6513	7	14 de julho de 1984	1984	Inconstitucional	Decisão do Tribunal Constitucional.	scroll	0	D	445			a confirmar
+hd6514	7	15 de julho de 1984	1984	A Reforma Agrária	Oitava conferência do PCP.	grapes	0	D	445	20A 512		auto
+hd6515	7	16 de julho de 1984	1984	O MDP de Braga	Rompe com o PCP.	ballot	0	D	445			a confirmar
+hd6516	7	18 de julho de 1984	1984	Política educativa	Encontro na Gulbenkian.	book	0	D	445			a confirmar
+hd6517	7	20 de julho de 1984	1984	Um subsídio	A Gulbenkian apoia uma obra.	coin	0	D	445	M3 583		auto
+hd6518	7	23 de julho de 1984	1984	As regionais	Eleições regionais marcadas.	ballot	0	D	445	M8 ~282		auto
+hd6519	7	27 de julho de 1984	1984	Uma lei	A Assembleia aprova uma proposta.	ballot	0	D	445	M7 566; M8 238; 20A 350; RR 1062		auto
+hd6520	7	31 de julho de 1984	1984	Um empréstimo	Empréstimo internacional.	coin	0	D	445			a confirmar
+hd6521	7	8 de agosto de 1984	1984	Pérez de Cuéllar	O secretário-geral da ONU em Lisboa.	stars	0	D	445	M4 ~47; M8 83; DE 148		auto
+hd6522	7	13 de agosto de 1984	1984	Justiça e Paz	Preocupação com a crise.	church	0	D	445			a confirmar
+hd6524	7	26 de agosto de 1984	1984	A Grande Ilusão	Nova revista de cinema.	tv	0	D	445			a confirmar
+hd6525	7	27 de agosto de 1984	1984	O Arquivo Nacional	Prioridade à Torre do Tombo.	book	0	D	445	M3 583		auto
+hd6526	7	31 de agosto de 1984	1984	Soares em Moçambique	Visita oficial.	crown	0	D	445			a confirmar
+hd6527	7	7 de setembro de 1984	1984	Queluz	O palácio recebe espetáculos.	palace	0	D	445			a confirmar
+hd6528	7	20 de setembro de 1984	1984	Uma lei de bases	Proposta do governo.	scroll	0	D	445	20A 512		auto
+hd6529	7	23 de setembro de 1984	1984	O PSD	Revê o acordo com o PS.	ballot	0	D	445			a confirmar
+hd6530	7	27 de setembro de 1984	1984	A Lisnave	Em situação difícil.	ship	0	D	445			a confirmar
+hd6531	7	1 de outubro de 1984	1984	O ano letivo	Milhares de alunos sem aulas.	book	0	D	445			a confirmar
+hd6532	7	8 de outubro de 1984	1984	Cimeira PS-PSD	Analisam a coligação.	ballot	0	D	446			a confirmar
+hd6533	7	14 de outubro de 1984	1984	Regionais de 1984	O PSD mantém a maioria nos Açores e na Madeira.	ballot	0	D	446			a confirmar
+hd6535	7	17 de outubro de 1984	1984	Mário de Carvalho	Prémio da Cidade de Lisboa.	book	0	D	446	M3 23; M4 ~76; M7 102; M8 266		auto
+hd6536	7	25 de outubro de 1984	1984	Fernando Amaral	É eleito presidente da Assembleia.	ballot	0	D	446			a confirmar
+hd6537	7	28 de outubro de 1984	1984	Morre Rui Luís Gomes	Morre o oposicionista.	church	0	D	446			a confirmar
+hd6538	7	31 de outubro de 1984	1984	Votação final	A Assembleia aprova uma lei.	ballot	0	D	446			a confirmar
+hd6539	7	3 de novembro de 1984	1984	Indira Gandhi	Soares vai ao funeral.	church	0	D	446			a confirmar
+hd6540	7	7 de novembro de 1984	1984	As escolas	O governo responsabiliza os conselhos diretivos.	book	0	D	446			a confirmar
+hd6541	7	9 de novembro de 1984	1984	Sem aulas	24 mil alunos sem aulas.	book	0	D	446			a confirmar
+hd6542	7	14 de novembro de 1984	1984	A coligação	Soares pressiona o PSD.	ballot	0	D	446			a confirmar
+hd6543	7	15 de novembro de 1984	1984	Li Xiannian	O presidente chinês visita Lisboa.	crown	0	D	446	20A ~387		auto
+hd6544	7	16 de novembro de 1984	1984	Rodrigues Lapa	Homenagem ao filólogo.	book	0	D	446			a confirmar
+hd6545	7	20 de novembro de 1984	1984	Greve estudantil	Estudantes do superior em greve.	book	0	D	446			a confirmar
+hd6546	7	23 de novembro de 1984	1984	O lixo de Lisboa	Volta a Beirolas.	factory	0	D	446			a confirmar
+hd6547	7	30 de novembro de 1984	1984	As propinas	Os estudantes suspendem um aumento.	book	0	D	446			a confirmar
+hd6548	7	3 de dezembro de 1984	1984	A habitação	Carta pastoral.	church	0	D	446			a confirmar
+hd6549	7	5 de dezembro de 1984	1984	O ensino particular	Congresso.	book	0	D	446	M8 158; 20A 253		auto
+hd6550	7	7 de dezembro de 1984	1984	Recursos humanos	Conferência nacional.	book	0	D	446	M3 ~2; M7 128; M8 94; 20A ~514		auto
+hd6551	7	11 de dezembro de 1984	1984	O protocolo	Soares e Mota Pinto renovam o acordo.	ballot	0	D	446	20A ~242; DE 10		auto
+hd6552	7	15 de dezembro de 1984	1984	Os retornados	Uma associação reorganiza-se.	ship	0	D	446			a confirmar
+hd6553	7	20 de dezembro de 1984	1984	Censura rejeitada	A Assembleia rejeita uma moção de censura.	ballot	0	D	446			a confirmar
+hd6554	7	22 de dezembro de 1984	1984	Vigília	Vigília pelos salários em atraso.	factory	0	D	446			a confirmar
+hd6555	7	31 de dezembro de 1984	1984	Um prémio	Um livro é premiado.	book	0	D	446	M3 594; M4 391; DE 262		auto
 7.22	7	1985	1985	A assinatura	Portugal assina o tratado de adesão às Comunidades Europeias, nos Jerónimos.	stars	0	D	448	M8 188, 166; 20A ~357, 292; RR 1057, 1089; HG 1986		
 7.36	7	1985	1985	Cavaco Silva	O PSD de Cavaco Silva vence as eleições e forma governo minoritário. Começam dez anos de governos do PSD.	ballot	0	D	446	M8 250; 20A 242; RR 1061, 1070; DE 488		
+hd6556	7	3 de janeiro de 1985	1985	Um empréstimo	Autorização para um empréstimo.	coin	0	D	446	M3 144; M4 261; M8 278; 20A 385		auto
+hd6557	7	4 de janeiro de 1985	1985	A cristalaria	Acordo na Marinha Grande.	factory	0	D	446	20A 240		auto
+hd6558	7	12 de janeiro de 1985	1985	Fim da ASDI	A ASDI extingue-se como partido.	ballot	0	D	446			a confirmar
+hd6559	7	17 de janeiro de 1985	1985	Dívidas à EDP	As autarquias devem à EDP.	coin	0	D	446			a confirmar
+hd6560	7	18 de janeiro de 1985	1985	Manuel Antunes	Morre o padre e professor.	church	0	D	446			a confirmar
+hd6561	7	19 de janeiro de 1985	1985	Mulheres socialistas	Congresso em Lisboa.	ballot	0	D	446			a confirmar
+hd6562	7	20 de janeiro de 1985	1985	A imprensa	Dívidas da imprensa privada.	paper	0	D	446			a confirmar
+hd6563	7	21 de janeiro de 1985	1985	Avaliação contínua	No ensino preparatório.	book	0	D	446			a confirmar
+hd6564	7	22 de janeiro de 1985	1985	O Plano	Debate das Grandes Opções.	coin	0	D	446	20A ~242		auto
+hd6565	7	27 de janeiro de 1985	1985	Os ecologistas	Convenção ecológica.	grapes	0	D	446	20A ~1		auto
+hd6566	7	28 de janeiro de 1985	1985	Tancredo Neves	O presidente eleito do Brasil visita Portugal.	crown	0	D	446			a confirmar
+hd6567	7	1 de fevereiro de 1985	1985	As FP-25	Prosseguem os atentados.	flame	0	D	447			a confirmar
+hd6569	7	4 de fevereiro de 1985	1985	O POUS	Congresso.	ballot	0	D	447			a confirmar
+hd6570	7	5 de fevereiro de 1985	1985	Mota Pinto sai	Deixa a liderança do PSD.	ballot	0	D	447	20A ~242; DE ~11		auto
+hd6571	7	7 de fevereiro de 1985	1985	Eanes e Soares	Analisam a situação.	ballot	0	D	447			a confirmar
+hd6572	7	8 de fevereiro de 1985	1985	Morre José Gomes Ferreira	Morre o escritor.	book	0	D	447	M1 ~15; M2 325; M3 180; M4 ~103		auto
+hd6573	7	10 de fevereiro de 1985	1985	Rui Machete	Lidera o PSD.	ballot	0	D	447	20A ~142		auto
+hd6574	7	11 de fevereiro de 1985	1985	Remodelação	Soares e Machete preparam mudanças.	ballot	0	D	447	20A ~142		auto
+hd6575	7	15 de fevereiro de 1985	1985	Mota Pinto exonerado	Deixa o governo.	ballot	0	D	447	20A ~242; DE ~11		auto
+hd6576	7	16 de fevereiro de 1985	1985	O Orçamento	É aprovado o Orçamento de 1985.	coin	0	D	447			a confirmar
+hd6577	7	22 de fevereiro de 1985	1985	Lucas Pires	Continua à frente do CDS.	ballot	0	D	447	20A ~145		auto
+hd6578	7	23 de fevereiro de 1985	1985	Os retornados	Encontro nacional.	ship	0	D	447	M1 297; 20A 337		auto
+hd6579	7	25 de fevereiro de 1985	1985	A PSP	Pede direitos sindicais.	helmet	0	D	447	M7 ~584; 20A ~161; RR 1061; DE ~328		auto
+hd6580	7	8 de março de 1985	1985	Soares	Encerra uma conferência.	ballot	0	D	448	M4 363; M8 270; 20A 291; RR 1063		auto
+hd6581	7	9 de março de 1985	1985	Homenagem	Espetáculo em Setúbal.	book	0	D	448	20A ~468		auto
+hd6582	7	17 de março de 1985	1985	As Selvagens	As Selvagens são reserva natural.	map	0	D	448			a confirmar
+hd6583	7	29 de março de 1985	1985	A Mesquita de Lisboa	É inaugurada a Mesquita de Lisboa.	temple	0	D	448	M7 146; M8 278; 20A ~251		auto
+hd6584	7	30 de março de 1985	1985	Bruxelas	Hernâni Lopes conclui negociações.	stars	0	D	448	M8 166		auto
+hd6585	7	6 de abril de 1985	1985	A Batalha	Seis séculos de Aljubarrota.	castle	0	D	448	M2 305; M3 411; M4 229; M6 77		auto
+hd6586	7	8 de abril de 1985	1985	Così fan tutte	Ópera em São Carlos.	book	0	D	448			a confirmar
+hd6587	7	9 de abril de 1985	1985	Madrid	Encontro dos chefes de governo.	scroll	0	D	448			a confirmar
+hd6588	7	10 de abril de 1985	1985	Zeca Afonso	Grande homenagem.	book	0	D	448	20A ~468		auto
+hd6589	7	26 de abril de 1985	1985	Freitas sai do CDS	Para concorrer às presidenciais.	ballot	0	D	448	M8 238; 20A 147		auto
+hd6590	7	28 de abril de 1985	1985	800 anos	Soares encerra um colóquio.	book	0	D	448	M1 44; M2 ~10; M3 320; M4 256		auto
+hd6591	7	1 de maio de 1985	1985	O 1.º de Maio de 1985	CGTP e UGT continuam a celebrar separadas.	factory	0	D	448			a confirmar
+hd6592	7	7 de maio de 1985	1985	Morre Mota Pinto	Morre em Coimbra Carlos Mota Pinto.	church	0	D	448	20A ~242; DE ~11		auto
+hd6594	7	18 de maio de 1985	1985	Mulheres sindicalistas	Conferência sindical da mulher em Almada.	factory	0	D	449	M1 382; M2 324; 20A 504; RR 839		auto
+hd6596	7	20 de maio de 1985	1985	Eanes e os partidos	O Presidente recebe Soares e o novo líder do PSD.	ballot	0	D	449			a confirmar
+hd6597	7	23 de maio de 1985	1985	Macau	Portugal e a China divulgam um comunicado sobre Macau.	scroll	0	D	449			a confirmar
+hd6598	7	26 de maio de 1985	1985	Eanes em Macau	O Presidente visita Macau.	map	0	D	449	M8 281; RR 219		auto
+hd6599	7	28 de maio de 1985	1985	Eanes na Jugoslávia	Visita oficial à Jugoslávia.	crown	0	D	449	M1 ~15; M4 256; M7 ~580; M8 242		auto
+hd6600	7	29 de maio de 1985	1985	José Mattoso premiado	José Mattoso recebe um prémio de História.	book	0	D	449	M1 45; M3 46; M7 476; RR 992		auto
+hd6601	7	2 de junho de 1985	1985	Uma conferência	Eanes abre uma conferência internacional.	book	0	D	449			a confirmar
+hd6602	7	4 de junho de 1985	1985	O PSD rompe	O PSD anuncia o fim da coligação com o PS.	ballot	0	D	449	M2 305; M3 604; 20A 395; RR 118		auto
+hd6603	7	5 de junho de 1985	1985	A crise	Eanes preocupa-se com a crise política.	ballot	0	D	450			a confirmar
+hd6604	7	7 de junho de 1985	1985	A Torre do Tombo	Primeira pedra do novo edifício da Torre do Tombo.	book	0	D	450			a confirmar
+hd6605	7	8 de junho de 1985	1985	Guimarães	Eanes e Soares em cerimónias em Guimarães.	castle	0	D	450			a confirmar
+hd6607	7	13 de junho de 1985	1985	Os ministros do PSD saem	Os ministros do PSD demitem-se.	ballot	0	D	450			a confirmar
+hd6609	7	15 de junho de 1985	1985	O PRD	Primeira convenção do Partido Renovador Democrático, em Tomar.	ballot	0	D	450	20A ~145		auto
+hd6610	7	25 de junho de 1985	1985	Soares demite-se	Soares formaliza a demissão.	ballot	0	D	450			a confirmar
+hd6611	7	26 de junho de 1985	1985	As Descobertas	Abre o Centro Cultural das Descobertas.	ship	0	D	450	HG 1940; DE ~190		auto
+hd6613	7	29 de junho de 1985	1985	Livros escolares	Fixam-se os preços dos manuais.	book	0	D	450			a confirmar
+hd6614	7	4 de julho de 1985	1985	As rendas	Novo regime de rendas.	coin	0	D	450			a confirmar
+hd6615	7	5 de julho de 1985	1985	Eanes e o PRD	Anuncia-se que Eanes liderará o PRD.	ballot	0	D	450	20A ~145		auto
+hd6617	7	12 de julho de 1985	1985	Nova dissolução	A Assembleia é dissolvida e há eleições a 6 de outubro.	ballot	0	D	450			a confirmar
+hd6618	7	13 de julho de 1985	1985	Poluição na Terceira	Fecha uma praia na Terceira.	flame	0	D	450			a confirmar
+hd6619	7	17 de julho de 1985	1985	PSD e CDS	O CDS rejeita as condições do PSD.	ballot	0	D	450			a confirmar
+hd6620	7	27 de julho de 1985	1985	Soares candidato	O PS apoia Soares para as presidenciais.	ballot	0	D	450			a confirmar
+hd6622	7	6 de agosto de 1985	1985	Leão de Ouro	Manoel de Oliveira recebe um Leão de Ouro em Veneza.	tv	0	D	450	M1 7; 20A 516; RR 1088		auto
+hd6623	7	11 de agosto de 1985	1985	Aljubarrota	Comemorações da batalha.	swords	0	D	450	RR 218		auto
+hd6624	7	19 de agosto de 1985	1985	A Austrália e Timor	Portugal protesta contra o reconhecimento australiano.	scroll	0	D	450			a confirmar
+hd6625	7	5 de setembro de 1985	1985	O PS acusa	O PS culpa o PSD pela crise.	ballot	0	D	450			a confirmar
+hd6626	7	19 de setembro de 1985	1985	Novo protesto	Portugal protesta junto da Austrália.	scroll	0	D	450			a confirmar
+hd6627	7	30 de setembro de 1985	1985	Os incêndios	Medidas contra os incêndios.	flame	0	D	450			a confirmar
+hd6631	7	11 de outubro de 1985	1985	Reprovações	Meio milhão de alunos reprovam.	book	0	D	450	M2 325; M6 46; M7 476; M8 281		auto
+hd6632	7	12 de outubro de 1985	1985	Lucas Pires	Anuncia a saída do CDS.	ballot	0	D	451	20A ~145		auto
+hd6634	7	23 de outubro de 1985	1985	Eanes na ONU	Discurso na Assembleia Geral.	stars	0	D	451			a confirmar
+hd6635	7	28 de outubro de 1985	1985	O último conselho	Última reunião do IX Governo.	ballot	0	D	451	20A ~142		auto
+hd6638	7	10 de novembro de 1985	1985	Adriano Moreira	Adriano Moreira lidera o CDS.	ballot	0	D	451	20A ~242; RR 1051; DE ~11		auto
+hd6639	7	12 de novembro de 1985	1985	Zenha sai	Salgado Zenha deixa o PS.	ballot	0	D	451	20A ~145		auto
+hd6640	7	13 de novembro de 1985	1985	Soares suspende-se	Soares suspende-se da liderança do PS.	ballot	0	D	451			a confirmar
+hd6641	7	19 de novembro de 1985	1985	O programa	Debate do programa do X Governo.	ballot	0	D	451	M1 ~15; M3 358; M8 ~146; 20A ~352		auto
+hd6642	7	21 de novembro de 1985	1985	Uma lei alterada	Alterações aprovadas por unanimidade.	ballot	0	D	451	M8 ~265; 20A ~242		auto
+hd6643	7	24 de novembro de 1985	1985	O PRD e Zenha	O PRD apoia Zenha.	ballot	0	D	451	M8 238; 20A 147		auto
+hd6644	7	28 de novembro de 1985	1985	Os deputados europeus	Regime de eleição para o Parlamento Europeu.	stars	0	D	451			a confirmar
+hd6645	7	1 de dezembro de 1985	1985	Cardoso e Cunha	Comissário europeu português.	stars	0	D	451	M1 7; M4 363; 20A 147; RR 673		auto
+hd6646	7	2 de dezembro de 1985	1985	Uma apresentação	Cerimónia política no Porto.	ballot	0	D	451			a confirmar
+hd6647	7	6 de dezembro de 1985	1985	O primeiro-ministro	Cavaco recebe a oposição e as centrais.	ballot	0	D	451			a confirmar
+hd6650	7	12 de dezembro de 1985	1985	Ângelo Veloso	Candidato do PCP.	ballot	0	D	451	M8 238; 20A 147		auto
+hd6651	7	15 de dezembro de 1985	1985	Autárquicas de 1985	O PSD é o mais votado.	ballot	0	D	451			a confirmar
+hd6652	7	23 de dezembro de 1985	1985	Zenha candidato	Formaliza a candidatura.	ballot	0	D	452	20A ~242		auto
 7.23	7	1986	1986	Entrada na CEE	Portugal torna-se membro das Comunidades Europeias. Mário Soares é eleito Presidente.	stars	1	D	452	M8 ~272, 194; 20A 292, 281; RR 982, 986; HG 1986; DE 131		
+hd6654	7	15 de janeiro de 1986	1986	Paris	A cultura portuguesa numa exposição em Paris.	book	0	D	452			a confirmar
+hd6655	7	16 de janeiro de 1986	1986	O serviço militar	Reduzido para 12 meses.	helmet	0	D	452			a confirmar
+hd6656	7	26 de janeiro de 1986	1986	A primeira volta	Primeira volta das presidenciais.	ballot	0	D	452	M2 ~10; M3 378; M4 283; M8 94		auto
+hd6657	7	7 de março de 1986	1986	Escritores premiados	Prémios a escritores.	book	0	D	452	M1 432; M2 ~357; M3 40; M4 ~30		auto
+hd6658	7	20 de março de 1986	1986	Pessoa por Villaret	Um disco é distinguido.	book	0	D	452			a confirmar
+hd6659	7	1 de abril de 1986	1986	Fim do papel selado	É abolido o papel selado.	paper	0	D	452			a confirmar
+hd6660	7	27 de abril de 1986	1986	Um Adeus Português	Um filme é premiado em Itália.	tv	0	D	452	20A 395; RR 1087		auto
+hd6661	7	28 de abril de 1986	1986	Literatura infantil	Prémio Gulbenkian.	book	0	D	453	M3 ~587; M4 15; M5 700; HG 1914		auto
+hd6662	7	30 de abril de 1986	1986	O acesso	Novo regime de acesso.	book	0	D	453			a confirmar
+hd6663	7	4 de maio de 1986	1986	Tradições do Porto	Um livro é premiado.	book	0	D	453	20A ~142; RR 1161		auto
+hd6664	7	5 de maio de 1986	1986	Póvoa de Santa Iria	Um acidente ferroviário mata 19 pessoas.	train	0	D	453	M1 296; M2 ~341; M3 40; M4 ~62		auto
+hd6665	7	8 de maio de 1986	1986	Nove anos de escola	A escolaridade obrigatória passa a nove anos.	book	0	D	453	M1 ~2; M3 ~564; M7 432; 20A ~275		auto
+hd6666	7	11 de maio de 1986	1986	Saltillo	A seleção vai para o Mundial do México.	flag	0	D	453	M7 514; 20A ~161		auto
+hd6667	7	12 de maio de 1986	1986	Um protocolo	Protocolo na Academia Brasileira de Letras.	book	0	D	453			a confirmar
+hd6668	7	13 de maio de 1986	1986	Fernando Dacosta	Um prémio literário.	book	0	D	453	M1 ~2; M2 ~1; M4 232; 20A ~470		auto
+hd6669	7	22 de maio de 1986	1986	Teatro ibérico	Festival no Porto.	book	0	D	453			a confirmar
+hd6670	7	27 de maio de 1986	1986	Um romance	Lançado em Brasília.	book	0	D	453	M2 306; M4 364; HG 1914; TG 165		auto
+hd6671	7	23 de julho de 1986	1986	Um prémio de ópera	Uma cantora premiada.	book	0	D	453	M1 38; M2 ~550; M3 ~587; M4 ~105		auto
+hd6672	7	29 de julho de 1986	1986	O acordo social	Primeiro acordo de concertação, sem a CGTP.	factory	0	D	453			a confirmar
+hd6673	7	5 de agosto de 1986	1986	Um cartoonista	Premiado em Montreal.	book	0	D	453			a confirmar
+hd6674	7	26 de agosto de 1986	1986	Rosa Mota	Rosa Mota é campeã europeia da maratona.	flag	0	D	453	M4 ~108; RR 1087		auto
+hd6675	7	15 de setembro de 1986	1986	A Presidência Aberta	Soares começa as Presidências Abertas em Guimarães.	ballot	0	D	453			a confirmar
+hd6676	7	19 de setembro de 1986	1986	Eanes no PRD	Eanes preside ao PRD.	ballot	0	D	453			a confirmar
+hd6677	7	27 de setembro de 1986	1986	Pessoa em França	A poesia de Pessoa editada em França.	book	0	D	453			a confirmar
+hd6678	7	3 de outubro de 1986	1986	Torga em Espanha	A Criação do Mundo em espanhol.	book	0	D	453	M1 297; M2 313; M3 70; M4 13		auto
+hd6679	7	12 de outubro de 1986	1986	Morre Ruy Cinatti	Morre o poeta.	book	0	D	454			a confirmar
+hd6680	7	14 de outubro de 1986	1986	A Lei de Bases	É aprovada a Lei de Bases do Sistema Educativo.	book	0	D	454	20A ~1		auto
+hd6681	7	16 de outubro de 1986	1986	O mirandês	O mirandês passa a ser ensinado.	book	0	D	454			a confirmar
+hd6682	7	8 de novembro de 1986	1986	O MDP sai da APU	Rutura entre MDP e PCP.	ballot	0	D	454			a confirmar
+hd6683	7	12 de novembro de 1986	1986	Vieira da Silva	Prémio Florence Gould.	book	0	D	454			a confirmar
 7.24	7	1987	1987	A maioria absoluta	O PSD de Cavaco Silva conquista a primeira maioria absoluta de um só partido.	ballot	0	D	454	20A 259, 337; RR 1071, 1191		
 7.25	7	1987	1987	O acordo de Macau	Portugal e a China acordam a transferência de Macau para 1999.	scroll	0	W,D	454	M8 79; 20A 70		
+hd6684	7	6 de janeiro de 1987	1987	Morre Gaspar Simões	Morre o crítico.	book	0	D	454	M1 297; M2 303; M3 346; M4 ~105		auto
+hd6685	7	7 de janeiro de 1987	1987	Os Descobrimentos	Comissão para os 500 anos dos Descobrimentos.	ship	0	D	454	M3 395; M4 65; 20A ~151		auto
+hd6686	7	22 de janeiro de 1987	1987	Veto à Rádio	Soares veta a Lei da Rádio.	tv	0	D	454	20A ~393		auto
+hd6687	7	28 de janeiro de 1987	1987	Letras paradas	Greve nas faculdades de Letras.	book	0	D	454			a confirmar
+hd6688	7	2 de fevereiro de 1987	1987	Saramago em Itália	O Ano da Morte de Ricardo Reis é premiado.	book	0	D	454			a confirmar
+hd6689	7	12 de fevereiro de 1987	1987	Professores efetivos	Os provisórios passam a efetivos.	book	0	D	454			a confirmar
+hd6690	7	23 de fevereiro de 1987	1987	Morre Zeca Afonso	Morre o cantor José Afonso.	book	0	D	454	20A 482		auto
+hd6691	7	26 de fevereiro de 1987	1987	O mecenato	Primeiros projetos financiados.	coin	0	D	454			a confirmar
+hd6693	7	25 de março de 1987	1987	Arraiolos	Uma artesã é premiada.	book	0	D	454	M1 ~53; M4 ~70; 20A 478; HG 1509		auto
+hd6695	7	15 de abril de 1987	1987	Prémios do PEN	Soares entrega prémios.	book	0	D	455	M1 437; M3 398; 20A 481		auto
+hd6696	7	20 de abril de 1987	1987	A Flor do Mar	Um filme distinguido.	tv	0	D	455	M2 299; M3 310; M4 79; 20A ~514		auto
+hd6697	7	28 de abril de 1987	1987	O Parlamento dissolvido	Soares dissolve a Assembleia.	ballot	0	D	455			a confirmar
+hd6698	7	11 de maio de 1987	1987	Joly Braga Santos	Prémio de composição.	book	0	D	455	M6 8		auto
+hd6699	7	20 de maio de 1987	1987	Otelo condenado	Otelo é condenado no julgamento das FP-25.	scroll	0	D	455			a confirmar
+hd6700	7	27 de maio de 1987	1987	O Porto em Viena	O FC Porto é campeão europeu.	flag	0	D	455	M3 351; M4 63; M8 281; 20A 350		auto
+hd6701	7	2 de junho de 1987	1987	Transplante	Primeiro transplante de medula.	scroll	0	D	455			a confirmar
+hd6702	7	3 de junho de 1987	1987	O ensino técnico	Investimento em equipamentos.	book	0	D	455			a confirmar
+hd6703	7	10 de junho de 1987	1987	O 10 de Junho	Comemorações.	flag	0	D	455	M3 395; M4 65; 20A 478		auto
+hd6704	7	22 de junho de 1987	1987	Garrett em inglês	Viagens na Minha Terra traduzidas.	book	0	D	455	M3 492		auto
+hd6706	7	23 de julho de 1987	1987	TV piratas	Encerram-se televisões piratas.	tv	0	D	455			a confirmar
+hd6707	7	16 de agosto de 1987	1987	O Bobo	Um filme ganha em Locarno.	tv	0	D	455	M7 228; 20A 478; RR 929		auto
+hd6708	7	30 de agosto de 1987	1987	Rosa Mota campeã mundial	Rosa Mota é campeã do mundo da maratona.	flag	0	D	455	20A 478		auto
+hd6710	7	26 de setembro de 1987	1987	O Totoloto	Um prémio recorde.	coin	0	D	455			a confirmar
+hd6712	7	19 de outubro de 1987	1987	Paris	Soares inaugura uma exposição.	book	0	D	456	M4 ~427		auto
+hd6713	7	26 de outubro de 1987	1987	O Tratado de Confissom	Revela-se o primeiro livro impresso em português.	book	0	D	456			a confirmar
+hd6714	7	29 de outubro de 1987	1987	A Guiné-Bissau	Portugal corta relações com a Guiné.	scroll	0	D	456			a confirmar
+hd6715	7	6 de novembro de 1987	1987	A pousada de Guimarães	Prémio de arquitetura.	castle	0	D	456	M3 462; M4 ~139		auto
+hd6716	7	8 de novembro de 1987	1987	Olga Roriz	A coreógrafa é premiada.	book	0	D	456	M5 4		auto
+hd6717	7	14 de novembro de 1987	1987	A indisciplina	Sondagem sobre as escolas.	book	0	D	456			a confirmar
+hd6718	7	17 de novembro de 1987	1987	Alexandra Alpha	Novo livro de Cardoso Pires.	book	0	D	456	M3 380; 20A ~427; RR 1052; HG 1496		auto
+hd6719	7	27 de novembro de 1987	1987	Telefones digitais	Primeira central digital.	factory	0	D	456			a confirmar
+hd6720	7	1 de dezembro de 1987	1987	O insucesso	Investimento contra o insucesso escolar.	book	0	D	456			a confirmar
+hd6721	7	9 de dezembro de 1987	1987	As propinas	Muda um regime antigo.	coin	0	D	456			a confirmar
+hd6722	7	13 de dezembro de 1987	1987	O Porto em Tóquio	O FC Porto vence a Taça Intercontinental.	flag	0	D	456			a confirmar
 7.26	7	1988	1988	O incêndio do Chiado	Um fogo destrói parte da Baixa e do Chiado, em Lisboa.	flame	1	D	456	20A 478, 472	Confirmado só em 20 Anos de Democracia.	
+hd6723	7	12 de janeiro de 1988	1988	O CCB	É aprovado o projeto do Centro Cultural de Belém.	palace	0	D	456			a confirmar
+hd6724	7	21 de janeiro de 1988	1988	A Lei da Rádio	É aprovada.	tv	0	D	456	M3 180; 20A ~393		auto
+hd6725	7	31 de janeiro de 1988	1988	Freitas volta	Freitas do Amaral regressa ao CDS.	ballot	0	D	456			a confirmar
+hd6726	7	5 de fevereiro de 1988	1988	Informática	Programa de informática nas escolas.	book	0	D	456	20A ~514		auto
+hd6727	7	8 de fevereiro de 1988	1988	A Carris	Requisição civil.	train	0	D	456			a confirmar
+hd6728	7	9 de fevereiro de 1988	1988	A reforma do ensino	Debate nas escolas.	book	0	D	456			a confirmar
+hd6729	7	21 de fevereiro de 1988	1988	Constâncio	Reeleito no PS.	ballot	0	D	456			a confirmar
+hd6730	7	4 de março de 1988	1988	O ensino particular	Entra na rede escolar.	book	0	D	456			a confirmar
+hd6731	7	28 de março de 1988	1988	Greve geral	As duas centrais contra o pacote laboral.	factory	0	D	456			a confirmar
+hd6732	7	6 de abril de 1988	1988	Não fumar	Proibido fumar nas escolas.	book	0	D	456			a confirmar
+hd6733	7	14 de abril de 1988	1988	O pacote laboral	É aprovado.	factory	0	D	456			a confirmar
+hd6734	7	18 de abril de 1988	1988	O nudismo	Lei do nudismo.	scroll	0	D	456			a confirmar
+hd6735	7	6 de maio de 1988	1988	Zita Seabra	Afastada da direção do PCP.	ballot	0	D	456			a confirmar
+hd6736	7	14 de maio de 1988	1988	Pessoa inédito	Publica-se um conto inédito.	book	0	D	456	M1 39; M3 322; M4 14; 20A ~4		auto
+hd6737	7	20 de maio de 1988	1988	O Independente	Nasce o semanário O Independente.	paper	0	D	456	M7 396; 20A ~400		auto
+hd6738	7	26 de maio de 1988	1988	Vergílio Ferreira	Grande Prémio.	book	0	D	456	M1 299; M3 378; 20A 474		auto
+hd6739	7	29 de maio de 1988	1988	Hermínio Martinho	Lidera o PRD.	ballot	0	D	456			a confirmar
+hd6740	7	9 de junho de 1988	1988	Herman José	A RTP suspende um programa.	tv	0	D	456	RR 1087		auto
+hd6741	7	18 de junho de 1988	1988	Os Lusíadas na Rússia	Tradução russa.	book	0	D	456	M4 ~178		auto
+hd6742	7	6 de julho de 1988	1988	Chuvas de verão	Destroem cereais.	grapes	0	D	456	M3 570; M7 586		auto
+hd6743	7	21 de julho de 1988	1988	Gémeas proveta	Nascem as primeiras gémeas proveta.	scroll	0	D	456			a confirmar
+hd6745	7	27 de agosto de 1988	1988	Constâncio sai	Demite-se do PS.	ballot	0	D	456			a confirmar
+hd6746	7	12 de setembro de 1988	1988	José Guimarães	Representa Portugal.	book	0	D	457			a confirmar
+hd6747	7	15 de setembro de 1988	1988	A Última Tentação	A Igreja condena o filme.	church	0	D	457			a confirmar
+hd6748	7	22 de setembro de 1988	1988	Rosa Mota em Seul	Ouro olímpico na maratona.	flag	0	D	457	RR 1087		auto
+hd6749	7	30 de setembro de 1988	1988	A avaliação	Novas normas.	book	0	D	457	M3 ~86		auto
+hd6750	7	9 de outubro de 1988	1988	Regionais de 1988	O PSD mantém as maiorias.	ballot	0	D	457			a confirmar
+hd6751	7	14 de outubro de 1988	1988	PS e PSD	Acordo para a revisão.	ballot	0	D	457			a confirmar
+hd6752	7	26 de outubro de 1988	1988	Diplomas europeus	Reconhecimento mútuo.	stars	0	D	457			a confirmar
+hd6753	7	29 de novembro de 1988	1988	Siza Vieira	Prémio europeu de arquitetura.	palace	0	D	457	M3 ~588; 20A 474		auto
+hd6754	7	30 de novembro de 1988	1988	Eduardo Lourenço	Prémio Europeu de Ensaio.	book	0	D	457	M1 435; M2 305; M3 322; M4 ~58		auto
+hd6755	7	4 de dezembro de 1988	1988	Congresso do PCP	Novo programa.	ballot	0	D	457			a confirmar
+hd6756	7	24 de dezembro de 1988	1988	As rádios locais	Ficam caladas.	tv	0	D	457	M3 180; 20A ~393		auto
 7.27	7	1989	1989	A revisão de 1989	A Constituição deixa de impor que as nacionalizações sejam irreversíveis.	scroll	0		458	M8 194; 20A 279, 337; RR 1072, 1191		
+hd6757	7	1 de janeiro de 1989	1989	A reforma fiscal	Entra em vigor o IRS e o IRC.	coin	0	D	457	M1 364; M2 ~324; M3 35; M4 ~11		auto
+hd6758	7	4 de janeiro de 1989	1989	Ciências paradas	Falta de condições.	book	0	D	457			a confirmar
+hd6759	7	5 de janeiro de 1989	1989	A Cimpor	Medidas antipoluição.	factory	0	D	457			a confirmar
+hd6760	7	10 de janeiro de 1989	1989	O FEDER	Fundos europeus.	coin	0	D	457	M4 399		auto
+hd6761	7	15 de janeiro de 1989	1989	Jorge Sampaio	Sampaio lidera o PS.	ballot	0	D	457	20A ~142; RR 1072		auto
+hd6762	7	18 de janeiro de 1989	1989	As joias de Goa	Portugal decide devolvê-las.	gold	0	D	457			a confirmar
+hd6763	7	22 de janeiro de 1989	1989	Vieira da Silva	Uma homenagem.	book	0	D	457	M3 378; M4 ~174; 20A 316		auto
+hd6764	7	25 de janeiro de 1989	1989	Cavaco e os patrões	Falta de acordo social.	factory	0	D	457	20A ~145; RR 1191		auto
+hd6765	7	28 de janeiro de 1989	1989	Os sargentos	Reivindicações.	helmet	0	D	457			a confirmar
+hd6766	7	31 de janeiro de 1989	1989	Morre Fernando Namora	Morre o escritor.	book	0	D	458	M4 ~14; M7 342; 20A ~275		auto
+hd6767	7	8 de fevereiro de 1989	1989	Santa Maria	Um acidente aéreo nos Açores.	plane	0	D	458			a confirmar
+hd6768	7	9 de fevereiro de 1989	1989	Ramos Rosa	Um prémio.	book	0	D	458	M2 408; M3 127; M4 ~170; M5 224		auto
+hd6769	7	13 de fevereiro de 1989	1989	O Mondego	Desastre ecológico.	flame	0	D	458			a confirmar
+hd6770	7	14 de fevereiro de 1989	1989	As orquestras	Um concerto.	book	0	D	458			a confirmar
+hd6771	7	17 de fevereiro de 1989	1989	O Ballet Gulbenkian	Êxito em Londres.	book	0	D	458	M2 10; M8 132		auto
+hd6772	7	25 de fevereiro de 1989	1989	Hugo Casais	Morre o barítono.	book	0	D	458			a confirmar
+hd6773	7	3 de março de 1989	1989	Campeões do mundo	Portugal campeão mundial de juniores em Riade.	flag	0	D	458			a confirmar
+hd6775	7	6 de março de 1989	1989	As rádios locais	Primeiros alvarás.	tv	0	D	458			a confirmar
+hd6776	7	15 de março de 1989	1989	Soares e o governo	Tenta harmonizar.	ballot	0	D	458			a confirmar
+hd6777	7	21 de março de 1989	1989	Leonor Beleza	Pede-se um inquérito.	ballot	0	D	458			a confirmar
+hd6778	7	24 de março de 1989	1989	Alvarás	79 alvarás de rádio.	tv	0	D	458			a confirmar
+hd6779	7	29 de março de 1989	1989	Gente Feliz com Lágrimas	Um romance premiado.	book	0	D	458	M8 281; 20A 476		auto
+hd6780	7	3 de abril de 1989	1989	Frio	Frio fora de época.	quake	0	D	458			a confirmar
+hd6781	7	13 de abril de 1989	1989	A Educação	Investimento em quatro anos.	book	0	D	458			a confirmar
+hd6782	7	14 de abril de 1989	1989	Um prémio	Prémio de poesia em França.	book	0	D	458	M1 ~419; M4 333; RR 715		auto
+hd6783	7	15 de abril de 1989	1989	O PEN Clube	Prémios.	book	0	D	458			a confirmar
+hd6784	7	19 de abril de 1989	1989	Torga e o Camões	Torga recebe o primeiro Prémio Camões.	book	0	D	459	M4 ~92; RR 672		auto
+hd6785	7	21 de abril de 1989	1989	Secos e molhados	A polícia dispersa polícias no Terreiro do Paço.	helmet	0	D	459	M1 364; M3 184; M4 41; M7 ~556		auto
+hd6786	7	28 de abril de 1989	1989	O acordo ortográfico	Consenso com o Brasil.	book	0	D	459			a confirmar
+hd6787	7	5 de maio de 1989	1989	Sem sindicato	Recusa-se o sindicato dos polícias.	helmet	0	D	459			a confirmar
+hd6788	7	11 de maio de 1989	1989	Empresas privadas	Nova lei.	factory	0	D	459			a confirmar
+hd6789	7	13 de maio de 1989	1989	Os pastorinhos	Anuncia-se a beatificação.	church	0	D	459	M2 ~304; M4 63; M5 190; RR 712		auto
+hd6790	7	22 de maio de 1989	1989	Greve de professores	Grande perturbação.	book	0	D	459			a confirmar
+hd6791	7	1 de junho de 1989	1989	O ano letivo	Novo calendário.	book	0	D	459			a confirmar
+hd6792	7	5 de junho de 1989	1989	Um laboratório	Laboratório do ambiente.	factory	0	D	459	M7 24		auto
+hd6793	7	6 de junho de 1989	1989	O ensino artístico	Reforma prevista.	book	0	D	459			a confirmar
+hd6794	7	13 de junho de 1989	1989	A Ria Formosa	Estação na reserva.	ship	0	D	459	20A 2		auto
+hd6795	7	18 de junho de 1989	1989	Europeias de 1989	Eleições para o Parlamento Europeu.	ballot	0	D	459	20A 147		auto
+hd6796	7	10 de julho de 1989	1989	A Arrábida arde	Incêndio durante três dias.	flame	0	D	459			a confirmar
+hd6797	7	22 de julho de 1989	1989	Maré negra	Atinge o Alentejo.	ship	0	D	459			a confirmar
+hd6798	7	30 de julho de 1989	1989	Onde Bate o Sol	Um filme premiado.	tv	0	D	459	M4 399		auto
+hd6799	7	28 de agosto de 1989	1989	O Sado	Peixes mortos.	flame	0	D	459	M1 ~422; M3 127; M4 13; 20A ~133		auto
+hd6800	7	6 de setembro de 1989	1989	Uma cirurgia	Intervenção no Hospital D. Estefânia.	scroll	0	D	459	M3 184		auto
+hd6801	7	15 de setembro de 1989	1989	Recordações da Casa Amarela	Um filme distinguido.	tv	0	D	459	M2 386; M4 79; 20A 481; RR 672		auto
+hd6802	7	10 de setembro de 1989	1989	O Gerês arde	Grande incêndio no Gerês.	flame	0	D	459	M2 325; 20A ~354		auto
+hd6803	7	17 de setembro de 1989	1989	Freitas Branco	Morre o musicólogo.	book	0	D	460			a confirmar
+hd6804	7	18 de setembro de 1989	1989	Reforma curricular	Em 70 escolas.	book	0	D	460			a confirmar
+hd6805	7	21 de novembro de 1989	1989	Soares em Bissau	Homenagem.	crown	0	D	460			a confirmar
+hd6806	7	26 de novembro de 1989	1989	Na Academia	Duas mulheres admitidas.	book	0	D	460			a confirmar
+hd6807	7	15 de dezembro de 1989	1989	A Alta Autoridade	É criada a Alta Autoridade para a Comunicação Social.	paper	0	D	460			a confirmar
+hd6808	7	17 de dezembro de 1989	1989	Autárquicas de 1989	O PS ganha.	ballot	0	D	460			a confirmar
+hd6809	7	10 de janeiro de 1990	1990	Um inquérito	Inquérito da Procuradoria.	scroll	0	D	460	20A ~88		auto
+hd6810	7	17 de janeiro de 1990	1990	Martinho sai	Deixa o PRD.	ballot	0	D	460	20A ~151		auto
+hd6811	7	18 de janeiro de 1990	1990	Porto Santo	Maré negra.	ship	0	D	460			a confirmar
+hd6812	7	22 de janeiro de 1990	1990	Sampaio em Lisboa	Sampaio preside à Câmara de Lisboa.	map	0	D	460			a confirmar
+hd6813	7	23 de janeiro de 1990	1990	Fernando Gomes	Preside à Câmara do Porto.	map	0	D	460			a confirmar
+hd6814	7	8 de fevereiro de 1990	1990	Fim da taxa de televisão	É abolida.	tv	0	D	460			a confirmar
+hd6815	7	5 de março de 1990	1990	O Público	Nasce o jornal Público.	paper	0	D	460	M1 ~14; M2 156; M3 177; M4 13		auto
+hd6816	7	8 de março de 1990	1990	A Alta Autoridade	Lei aprovada.	paper	0	D	460	M8 276; 20A 4		auto
+hd6817	7	22 de março de 1990	1990	Maria João Pires	Um prémio.	book	0	D	460	M5 54; M8 ~282; 20A 478; RR 626		auto
+hd6818	7	22 de abril de 1990	1990	Alcochete	Protesto contra o campo de tiro.	flame	0	D	460	M3 ~515		auto
+hd6819	7	23 de abril de 1990	1990	Veto	Soares veta a lei.	paper	0	D	460	M8 276; 20A 4		auto
+hd6820	7	24 de abril de 1990	1990	Fusão nuclear	Primeiro laboratório.	factory	0	D	460			a confirmar
+hd6821	7	20 de maio de 1990	1990	Carlos Carvalhas	Secretário-geral adjunto do PCP.	ballot	0	D	460			a confirmar
+hd6822	7	21 de maio de 1990	1990	Antigos combatentes	Congresso em Lisboa.	helmet	0	D	460			a confirmar
+hd6823	7	8 de junho de 1990	1990	Os estatutos regionais	Aprovados na generalidade.	map	0	D	460			a confirmar
+hd6824	7	15 de junho de 1990	1990	Eanes sai do PRD	Eanes deixa o PRD.	ballot	0	D	461	20A ~151		auto
+hd6825	7	25 de junho de 1990	1990	A recuperação	Projeto aprovado em Lisboa.	map	0	D	461			a confirmar
+hd6826	7	5 de julho de 1990	1990	As Forças Armadas	Medidas sobre efetivos.	helmet	0	D	461			a confirmar
+hd6827	7	18 de julho de 1990	1990	Os professores	Contestam a avaliação.	book	0	D	461			a confirmar
+hd6828	7	24 de julho de 1990	1990	A ponte	Quinta via na Ponte 25 de Abril.	bridge	0	D	461	M2 358; M7 348; 20A ~354		auto
+hd6829	7	30 de agosto de 1990	1990	Os manuais	Regras novas.	book	0	D	461			a confirmar
+hd6830	7	20 de setembro de 1990	1990	O metro do Porto	Câmaras do Porto, Gaia e Matosinhos decidem avançar.	train	0	D	461			a confirmar
+hd6831	7	27 de setembro de 1990	1990	Melancia sai	O governador de Macau demite-se.	map	0	D	461			a confirmar
+hd6832	7	28 de setembro de 1990	1990	Costa Freire	Antigo governante é preso.	scroll	0	D	461	M3 26; M4 239; M8 ~116; HG 1755		auto
+hd6833	7	5 de outubro de 1990	1990	O Panteão	Trasladação para o Panteão.	church	0	D	461	M2 296; M4 15; M7 ~94; M8 83		auto
+hd6834	7	14 de outubro de 1990	1990	Atletas	Título por equipas.	flag	0	D	461	20A ~357; RR 1085		auto
+hd6835	7	17 de outubro de 1990	1990	O Tejo	Desastre ecológico.	flame	0	D	461			a confirmar
+hd6836	7	12 de novembro de 1990	1990	Agustina no D. Maria	Dirige o Teatro Nacional.	book	0	D	461	20A 474		auto
+hd6837	7	15 de novembro de 1990	1990	O serviço militar	Será reduzido.	helmet	0	D	461			a confirmar
+hd6838	7	26 de novembro de 1990	1990	Vergílio Ferreira	Uma obra premiada.	book	0	D	461			a confirmar
+hd6839	7	29 de novembro de 1990	1990	O Tempo	Fecha o semanário.	paper	0	D	461	M2 156; M3 93; M4 12; M5 9		auto
+hd6840	7	6 de dezembro de 1990	1990	Os Verdes	Acusações internas.	grapes	0	D	461	20A 147		auto
+hd6841	7	13 de dezembro de 1990	1990	Santa Clara-a-Velha	Começa a recuperação do mosteiro.	church	0	D	461	M3 286; M6 36		auto
+hd6842	7	15 de dezembro de 1990	1990	O PSN	Primeiro congresso do Partido da Solidariedade Nacional.	ballot	0	D	461	M2 ~385; M3 188; 20A 147		auto
+hd6844	7	16 de dezembro de 1990	1990	O acordo ortográfico	Os sete países assinam.	book	0	D	462			a confirmar
+hd6845	7	17 de dezembro de 1990	1990	Um jornalista	É distinguido.	paper	0	D	462	M6 680		auto
+hd6846	7	21 de dezembro de 1990	1990	Inaugurações	Novas instalações.	book	0	D	462			a confirmar
+hd6847	7	27 de dezembro de 1990	1990	Televisão privada	Regulamento do concurso.	tv	0	D	462	20A 395		auto
+hd6848	7	13 de janeiro de 1991	1991	Soares reeleito	Soares é reeleito com 70%.	ballot	0	D	462			a confirmar
+hd6849	7	14 de fevereiro de 1991	1991	As joias de Goa	São devolvidas à Índia.	gold	0	D	462			a confirmar
+hd6850	7	11 de março de 1991	1991	José de Almeida	Morre o independentista açoriano.	map	0	D	462	M3 ~120		auto
+hd6851	7	25 de março de 1991	1991	Greve às avaliações	Professores em greve.	book	0	D	462			a confirmar
+hd6852	7	7 de abril de 1991	1991	Os Censos 1991	Começa o recenseamento.	scroll	0	D	462	20A ~330		auto
+hd6853	7	3 de maio de 1991	1991	Pedro Burmester	Prémio Europeu.	book	0	D	462			a confirmar
+hd6854	7	10 de maio de 1991	1991	João Paulo II	O papa volta a Portugal.	church	0	D	462	RR 242		auto
+hd6855	7	14 de maio de 1991	1991	O Diário de Notícias	Muda de mãos.	paper	0	D	462			a confirmar
+hd6856	7	22 de maio de 1991	1991	O Chiado	Começa a reconstrução do Chiado.	palace	0	D	462			a confirmar
+hd6857	7	2 de junho de 1991	1991	O PRD	Recusa extinguir-se.	ballot	0	D	462	20A 147		auto
+hd6858	7	4 de junho de 1991	1991	O Acordo Ortográfico	A Assembleia aprova o acordo.	book	0	D	462			a confirmar
+hd6859	7	9 de junho de 1991	1991	Coimbra	Pede-se a classificação da Alta.	book	0	D	462	M3 488; M7 3; M8 188; 20A 4		auto
+hd6860	7	11 de junho de 1991	1991	O nó de Queluz	Novo acesso a Lisboa.	bridge	0	D	462			a confirmar
+hd6861	7	20 de junho de 1991	1991	Sem amnistia	Recusada a amnistia às FP-25.	scroll	0	D	462			a confirmar
+hd6862	7	24 de junho de 1991	1991	A Ponte de São João	Nova ponte ferroviária no Porto.	bridge	0	D	462			a confirmar
+hd6863	7	30 de junho de 1991	1991	Campeões outra vez	Portugal bicampeão mundial de sub-20.	flag	0	D	462			a confirmar
+hd6864	7	4 de julho de 1991	1991	Greve de fome	Os presos das FP-25 param.	scroll	0	D	462	M3 340; M5 642; 20A 316		auto
+hd6865	7	28 de agosto de 1991	1991	Os críticos do PCP	Condenam a direção.	ballot	0	D	462	20A 147		auto
+hd6866	7	1 de setembro de 1991	1991	A ponte do Guadiana	Nova ponte para Espanha.	bridge	0	D	462	M1 ~2		auto
+hd6867	7	12 de setembro de 1991	1991	Loures-Malveira	Nova estrada.	bridge	0	D	462			a confirmar
+hd6868	7	13 de setembro de 1991	1991	A autoestrada do Norte	Fica completa a autoestrada Lisboa-Porto.	bridge	0	D	462			a confirmar
+hd6869	7	15 de setembro de 1991	1991	O Lima	Nova ponte internacional.	bridge	0	D	462			a confirmar
+hd6870	7	17 de setembro de 1991	1991	A Europália	Portugal em destaque em Bruxelas.	book	0	D	462	M3 ~588; 20A 516; RR 1195		auto
+hd6871	7	27 de setembro de 1991	1991	O Diário Popular	Fecha.	paper	0	D	462	20A 395		auto
+hd6872	7	6 de outubro de 1991	1991	Legislativas de 1991	O PSD renova a maioria absoluta.	ballot	0	D	462			a confirmar
+hd6873	7	9 de outubro de 1991	1991	Vergílio Ferreira	Prémio da Europália.	book	0	D	462	M3 ~588; 20A 516; RR 1195		auto
+hd6874	7	14 de outubro de 1991	1991	O Maranhão	Desastre ecológico.	flame	0	D	462	M3 190; 20A 4		auto
+hd6875	7	22 de outubro de 1991	1991	A visita cancelada	Deputados não vão a Timor.	map	0	D	462			a confirmar
+hd6876	7	31 de outubro de 1991	1991	O XII Governo	Toma posse o segundo governo maioritário de Cavaco.	ballot	0	D	462	20A 259		auto
+hd6877	7	12 de novembro de 1991	1991	Santa Cruz	Tropas indonésias massacram civis no cemitério de Santa Cruz, em Díli.	flame	0	D	462	M3 583		auto
+hd6879	7	15 de novembro de 1991	1991	Lucas Pires	Deixa o CDS.	ballot	0	D	463	20A ~145		auto
+hd6880	7	19 de novembro de 1991	1991	O PCP expulsa	Militantes críticos afastados.	ballot	0	D	463	M5 202; M8 281; 20A 259		auto
+hd6881	7	19 de dezembro de 1991	1991	Indultos	Soares indulta presos das FP-25.	scroll	0	D	463			a confirmar
 7.28	7	1992	1992	A primeira presidência	Portugal preside pela primeira vez ao Conselho das Comunidades Europeias.	stars	1	D	463	20A 337; RR 1059; HG 1986		
 7.37	7	1992	1992	Maastricht	A Assembleia da República aprova o Tratado da União Europeia, com os votos do PSD e do PS.	stars	0	D	463	20A 282, 292; RR 1059, 1191; HG 1986		
+hd6883	7	17 de janeiro de 1992	1992	Os generais	Doze generais para a reserva.	helmet	0	D	463	M4 338; 20A 487; TG 338		auto
+hd6884	7	6 de fevereiro de 1992	1992	Novos canais	Atribuídos o terceiro e o quarto canais.	tv	0	D	463			a confirmar
+hd6885	7	20 de fevereiro de 1992	1992	Os estudantes	Contra as propinas.	book	0	D	463	20A ~328		auto
+hd6886	7	21 de fevereiro de 1992	1992	Menos militares	Redução das Forças Armadas.	helmet	0	D	463			a confirmar
+hd6887	7	23 de fevereiro de 1992	1992	Guterres	António Guterres lidera o PS.	ballot	0	D	463	20A ~142		auto
+hd6888	7	6 de março de 1992	1992	Morre Vieira da Silva	Morre em Paris a pintora.	book	0	D	463			a confirmar
+hd6889	7	11 de março de 1992	1992	O Lusitânia Expresso	O navio é impedido de chegar a Timor.	ship	0	D	463	M7 373; M8 79; RR 1060		auto
+hd6890	7	16 de março de 1992	1992	Diamantino Durão	O ministro da Educação é demitido.	book	0	D	463			a confirmar
+hd6891	7	22 de março de 1992	1992	Manuel Monteiro	Lidera o CDS.	ballot	0	D	463			a confirmar
+hd6892	7	24 de março de 1992	1992	As propinas	Protestos estudantis.	book	0	D	463			a confirmar
+hd6893	7	25 de março de 1992	1992	Couto dos Santos	Revoga um despacho.	book	0	D	463	M4 337; M5 702		auto
+hd6894	7	30 de março de 1992	1992	Mulheres no Exército	Primeiras mulheres incorporadas.	helmet	0	D	463			a confirmar
+hd6895	7	3 de abril de 1992	1992	O escudo no SME	O escudo entra no Sistema Monetário Europeu.	coin	0	D	463	M2 499; M3 590; M7 582; M8 281		auto
+hd6896	7	9 de maio de 1992	1992	A Plataforma de Esquerda	Dissidentes do PCP.	ballot	0	D	463	M7 ~174; 20A 194; RR 870		auto
+hd6897	7	29 de maio de 1992	1992	A Stephens	Fecha a fábrica-escola da Marinha Grande.	factory	0	D	464	20A 4		auto
+hd6898	7	7 de julho de 1992	1992	A Lei dos Coronéis	É aprovada.	helmet	0	D	464	20A 159		auto
+hd6899	7	12 de julho de 1992	1992	Governo contra Soares	O governo acusa o Presidente.	ballot	0	D	464			a confirmar
+hd6900	7	22 de julho de 1992	1992	A Lei dos Disponíveis	Enviada ao Tribunal Constitucional.	scroll	0	D	464	M3 ~438; 20A 127		auto
+hd6901	7	26 de julho de 1992	1992	A Cimeira de Lisboa	Cimeira europeia presidida por Cavaco Silva.	stars	0	D	464	M6 109; 20A 337; RR 1191		auto
+hd6902	7	30 de julho de 1992	1992	A nova ponte	Escolhida a localização da nova ponte no Tejo.	bridge	0	D	464			a confirmar
+hd6903	7	12 de agosto de 1992	1992	A Lei da Greve	Enviada ao Tribunal Constitucional.	factory	0	D	464	20A 127		auto
+hd6904	7	6 de outubro de 1992	1992	A SIC	Começa a primeira televisão privada.	tv	0	D	464			a confirmar
+hd6905	7	11 de outubro de 1992	1992	Regionais de 1992	O PSD mantém as maiorias.	ballot	0	D	464			a confirmar
+hd6906	7	25 de outubro de 1992	1992	Morre Palma Carlos	Morre o chefe do I Governo Provisório.	church	0	D	464	M7 586		auto
+hd6907	7	28 de outubro de 1992	1992	Militares saem	1200 militares passam à reserva.	helmet	0	D	464			a confirmar
+hd6908	7	5 de novembro de 1992	1992	Durão Barroso	Ministro dos Negócios Estrangeiros.	ballot	0	D	464			a confirmar
+hd6909	7	9 de novembro de 1992	1992	Freitas sai do CDS	Freitas do Amaral deixa o partido.	ballot	0	D	464			a confirmar
+hd6910	7	18 de novembro de 1992	1992	O cerco à Assembleia	Estudantes contra as propinas.	book	0	D	464	20A ~328		auto
+hd6911	7	20 de novembro de 1992	1992	Xanana preso	Xanana Gusmão é preso em Díli.	flag	0	D	464			a confirmar
+hd6912	7	22 de novembro de 1992	1992	O escudo desvaloriza	Desvalorização de 6%.	coin	0	D	464			a confirmar
+hd6913	7	27 de novembro de 1992	1992	O Jornal	Último número.	paper	0	D	464	M5 692; M7 384; M8 105; 20A 9		auto
+hd6914	7	4 de dezembro de 1992	1992	A Alta Autoridade	Reunião com a comunicação social.	paper	0	D	464	20A 4		auto
+hd6915	7	5 de dezembro de 1992	1992	Carvalhas lidera o PCP	Carlos Carvalhas sucede a Cunhal.	ballot	0	D	464	20A ~145		auto
+hd6917	7	11 de dezembro de 1992	1992	Câmaras fechadas	Os municípios protestam contra o governo.	map	0	D	464			a confirmar
+hd6919	7	15 de dezembro de 1992	1992	A História de Mattoso	Apresentada a História de Portugal em oito volumes.	book	0	D	465	M3 446; M5 549; M8 281; RR 1193		auto
+hd6920	7	19 de dezembro de 1992	1992	História Natural	Reabre o museu.	book	0	D	465			a confirmar
+hd6921	7	23 de dezembro de 1992	1992	A Via do Infante	Novo troço no Algarve.	bridge	0	D	465			a confirmar
+hd6922	7	30 de janeiro de 1993	1993	A TVI	Começa a TVI.	tv	0	D	465			a confirmar
+hd6923	7	19 de fevereiro de 1993	1993	Função pública	Sem dispensa.	coin	0	D	465	20A ~88		auto
+hd6924	7	26 de fevereiro de 1993	1993	O governo	Cavaco quer prosseguir.	ballot	0	D	465			a confirmar
+hd6925	7	11 de março de 1993	1993	Morre Manuel da Fonseca	Morre o escritor neorrealista.	book	0	D	465			a confirmar
+hd6926	7	16 de março de 1993	1993	Morre Natália Correia	Morre a escritora açoriana.	book	0	D	465			a confirmar
+hd6927	7	17 de março de 1993	1993	Morre António José Saraiva	Morre o historiador da literatura.	book	0	D	465	RR 1192		auto
+hd6928	7	21 de março de 1993	1993	O CCB abre	Abre o Centro Cultural de Belém.	palace	0	D	465	20A 487		auto
+hd6929	7	23 de março de 1993	1993	Boicote	Os jornalistas boicotam a Assembleia.	paper	0	D	465			a confirmar
+hd6930	7	26 de março de 1993	1993	Manifestação	Estudantes, professores e pais.	book	0	D	465			a confirmar
+hd6931	7	28 de abril de 1993	1993	Fim do boicote	Termina o boicote.	paper	0	D	465			a confirmar
+hd6932	7	4 de maio de 1993	1993	Deontologia	O código dos jornalistas.	paper	0	D	465			a confirmar
+hd6933	7	12 de maio de 1993	1993	Fim do RALIS	É extinto o RALIS.	helmet	0	D	465	20A 292; RR 715		auto
+hd6934	7	14 de maio de 1993	1993	Uma anulação	O procurador anula uma decisão.	scroll	0	D	465			a confirmar
+hd6935	7	24 de maio de 1993	1993	Escolas fechadas	Fecham escolas com poucos alunos.	book	0	D	465			a confirmar
+hd6936	7	17 de junho de 1993	1993	Candidatos	Cem mil candidatos ao superior.	book	0	D	466			a confirmar
+hd6937	7	16 de julho de 1993	1993	Imprensa cristã	Reunião em Fátima.	church	0	D	466	20A 400; RR 713		auto
+hd6938	7	29 de julho de 1993	1993	Saramago em Londres	Prémio para uma tradução.	book	0	D	466			a confirmar
+hd6939	7	17 de novembro de 1993	1993	Morre Mário Dionísio	Morre o escritor e pintor.	book	0	D	466			a confirmar
+hd6940	7	12 de dezembro de 1993	1993	Autárquicas de 1993	O PS conquista mais câmaras.	ballot	0	D	466	20A 487		auto
 7.29	7	1994	1994	Capital da Cultura	Lisboa é Capital Europeia da Cultura.	palace	1	D	466		Não encontrada nos livros consultados.	
+hd6941	7	1994	1994	Europeias de 1994	O PS vence as eleições europeias.	ballot	0	D	466			a confirmar
 8.01	8	1995	1995	António Guterres	O PS vence as eleições e termina uma década de governos do PSD.	ballot	0	W		RR 1072, 1191		
 8.02	8	1996	1996	Jorge Sampaio	Jorge Sampaio é eleito Presidente da República.	ballot	0			RR 1072	Confirmado só em Rui Ramos.	
 8.03	8	1998	1998	A Expo 98	Lisboa recebe a exposição mundial dedicada aos oceanos.	ship	1			RR 1191		
