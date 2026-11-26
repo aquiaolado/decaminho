@@ -291,46 +291,63 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 3.40	3	1801	1801	Guerra das Laranjas	Espanha invade o Alentejo e Portugal perde Olivença.	swords	1		191	OM1 ~577; RR 596, 1183; DE ~57; FA4 465	
 3.41	3	1806	1806	O Bloqueio Continental	Napoleão exige que Portugal feche os portos aos ingleses.	ship	0		192	M5 ~15; OM1 ~578; HG 1807; DE 153; FA4 468; CH7 490	
 3.42	3	1807	1807	A corte parte	Com as tropas de Junot a entrar no país, a família real embarca para o Brasil.	ship	1		192	M4 ~413; M5 ~15, ~17; OM1 ~528, ~615; RR 593, 596; HG 1727; DE 34, 94	
-4.01	4	1808	1808	Roliça e Vimeiro	Com tropas inglesas, os franceses são derrotados e saem de Portugal.	swords	1		195		
-4.02	4	1808	1808	A Convenção de Sintra	Os franceses saem de Portugal nos navios ingleses, levando o saque.	scroll	0		195		
-4.03	4	1809	1809	A ponte das barcas	Na segunda invasão francesa, centenas morrem no Porto ao fugir pela ponte das barcas.	flame	1		198		
-4.04	4	1810	1810	As Linhas de Torres	A terceira invasão para diante das fortificações que defendem Lisboa.	castle	1		198		
-4.05	4	1811	1811	Massena retira	O exército francês, esfomeado, deixa Portugal de vez.	swords	0		199		
-4.06	4	1815	1815	Reino Unido	Portugal, Brasil e Algarves formam um só reino, com capital no Rio de Janeiro.	crown	1		199		
-4.07	4	1816	1816	D. João VI	Morre D. Maria I no Rio de Janeiro e D. João é aclamado rei.	crown	0		200		
-4.08	4	1817	1817	Gomes Freire	O general liberal é executado por conspirar contra o domínio inglês.	flame	1		200		
-4.09	4	1820	1820	Revolução no Porto	Uma revolta liberal exige Cortes e uma constituição.	flag	1		201		
-4.10	4	1821	1821	O rei regressa	D. João VI volta do Brasil e jura as bases da Constituição.	ship	1		202		
-4.11	4	1822	1822	A primeira Constituição	Portugal ganha a sua primeira constituição; o Brasil declara a independência.	scroll	1		203		
-4.12	4	1823	1823	A Vilafrancada	Um golpe absolutista, chefiado por D. Miguel, suspende a Constituição.	swords	1		204		
-4.13	4	1824	1824	A Abrilada	Nova tentativa de D. Miguel; o rei manda-o para o exílio.	swords	0		205		
-4.14	4	1825	1825	O Brasil reconhecido	Portugal reconhece a independência do Brasil.	scroll	0		206		
-4.15	4	1826	1826	A Carta	D. Pedro IV outorga a Carta Constitucional, que durará quase até ao fim da monarquia.	scroll	1		206		
-4.16	4	1828	1828	D. Miguel	D. Miguel é aclamado rei absoluto. Começa a perseguição aos liberais.	crown	1		207		
-4.17	4	1829	1829	A Terceira liberal	Os liberais vencem na Praia da Vitória e fazem da Terceira a sua base.	ship	0		208		
-4.18	4	1832	1832	O Mindelo	O exército liberal de D. Pedro desembarca perto do Porto, que vai resistir a um longo cerco.	ship	1		209		
-4.19	4	1833	1833	Lisboa liberal	Depois da vitória naval do cabo de S. Vicente, os liberais entram em Lisboa.	ship	0		210		
-4.20	4	1834	1834	Évora-Monte	Fim da guerra civil. As ordens religiosas são extintas e os seus bens vendidos.	church	1		210		
-4.21	4	1836	1836	Fim do tráfico	O governo setembrista de Sá da Bandeira proíbe o tráfico de escravos nas colónias.	scroll	1		212		
-4.22	4	1836	1836	A Revolução de Setembro	Passos Manuel cria os liceus e as academias de belas-artes.	book	0		212		
-4.23	4	1842	1842	Costa Cabral	A Carta volta a vigorar e Costa Cabral governa com mão de ferro.	scroll	0		216		
-4.24	4	1846	1846	Maria da Fonte	Uma revolta popular no Minho alastra e leva à guerra civil da Patuleia.	flame	1		217		
-4.25	4	1851	1851	A Regeneração	Saldanha toma o poder. Começa um tempo de estradas, pontes e caminhos de ferro.	flag	1				
-4.26	4	1855	1855	D. Pedro V	O jovem rei começa a governar; morrerá de febre tifoide seis anos depois.	crown	0		220		
-4.27	4	1856	1856	O primeiro comboio	Abre a primeira linha de caminho de ferro, entre Lisboa e o Carregado.	train	1		221		
-4.28	4	1857	1857	A febre amarela	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0		221		
-4.29	4	1864	1864	O Diário de Notícias	Nasce um jornal barato, vendido na rua, para toda a gente.	paper	1		223		
-4.30	4	1865	1865	A Questão Coimbrã	Antero de Quental e os jovens de Coimbra atacam os poetas consagrados.	book	0		223		
-4.31	4	1867	1867	Sem pena de morte	Portugal abole a pena de morte para os crimes civis, entre os primeiros países do mundo.	scroll	1		223		
-4.32	4	1868	1868	A Janeirinha	Uma revolta contra um novo imposto derruba o governo.	flame	0		223		
-4.33	4	1869	1869	Fim da escravatura	A escravatura é abolida em todo o império português.	scroll	1		224		
-4.34	4	1871	1871	As Conferências do Casino	Antero de Quental, Eça de Queirós e outros discutem em Lisboa a decadência do país.	book	1		224		
-4.35	4	1876	1876	O Partido Republicano	Os republicanos organizam-se num partido.	flag	1		224		
-4.36	4	1877	1877	A ponte Maria Pia	Eiffel assina a ponte de ferro que leva o comboio ao Porto.	bridge	0		226		
-4.37	4	1886	1886	O Mapa Cor-de-Rosa	Portugal sonha com uma faixa de território de Angola a Moçambique.	map	1		229		
-4.38	4	1886	1886	A ponte D. Luís	Abre a ponte de dois tabuleiros entre o Porto e Gaia.	bridge	0		229		
-4.39	4	1889	1889	D. Carlos	Começa o reinado de D. Carlos, o último rei que morre no trono.	crown	0		231		
-4.40	4	1890	1890	O Ultimato	A Inglaterra obriga Portugal a abandonar o Mapa Cor-de-Rosa. O país sente-se humilhado.	scroll	1		233		
+4.01	4	1808	1808	Roliça e Vimeiro	Com tropas inglesas, os franceses são derrotados e saem de Portugal.	swords	1		195	OM1 ~580; RR 609; DE 181, 336	
+4.02	4	1808	1808	A Convenção de Sintra	Os franceses saem de Portugal nos navios ingleses, levando o saque.	scroll	0		195	M5 38; DE 153; CH9 633	
+4.03	4	1809	1809	A ponte das barcas	Na segunda invasão francesa, centenas morrem no Porto ao fugir pela ponte das barcas.	flame	1		198	M5 38; OM1 ~581; RR 609, 1183; DE 286, 350	
+4.04	4	1810	1810	As Linhas de Torres	A terceira invasão para diante das fortificações que defendem Lisboa.	castle	1		198	OM1 ~581; RR 609, 1183; DE ~275, 350; CH8 28, 69	
+4.41	4	1810	1810	O Buçaco	Na serra do Buçaco, o exército anglo-português trava o avanço de Massena, que contorna a posição e segue para Lisboa.	swords	0			OM1 ~581; RR 609, 1183; DE 350	
+4.05	4	1811	1811	Massena retira	O exército francês, esfomeado, deixa Portugal de vez.	swords	0		199	M5 38; OM1 ~581; RR 610, 1183; DE 350; CH8 77, 63	
+4.06	4	1815	1815	Reino Unido	Portugal, Brasil e Algarves formam um só reino, com capital no Rio de Janeiro.	crown	1		199	RR 612, 1183; HG 1822	
+4.07	4	1816	1816	D. João VI	Morre D. Maria I no Rio de Janeiro e D. João é aclamado rei.	crown	0		200	OM1 ~582, ~617; RR 601, 1183; HG 1727; DE 94; FA5 102; FA6 70	
+4.08	4	1817	1817	Gomes Freire	O general liberal é executado por conspirar contra o domínio inglês.	flame	1		200	M5 ~314, 256; OM1 ~553; RR 618; HG 1727; DE 238, 452; TG 207, 265	
+4.42	4	1818	1818	O Sinédrio	No Porto, Manuel Fernandes Tomás e outros fundam uma sociedade secreta que vai preparar a revolução liberal.	paper	0			M5 54; OM2 61; RR 622; DE 220	
+4.09	4	1820	1820	Revolução no Porto	Uma revolta liberal exige Cortes e uma constituição.	flag	1		201	M5 381, 326; OM1 ~514, ~528; OM2 32, 33; RR 593, 626; HG 1727; DE 13, 34	
+4.10	4	1821	1821	O rei regressa	D. João VI volta do Brasil e jura as bases da Constituição.	ship	1		202	M5 224, 214; OM1 621; OM2 86; RR 638, 1184; HG 1822; DE 13, 94	
+4.11	4	1822	1822	A primeira Constituição	Portugal ganha a sua primeira constituição; o Brasil declara a independência.	scroll	1		203	M5 286, 284; M6 26; OM1 ~622, ~635; OM2 26, 36; RR 629, 638; HG 1822	
+4.12	4	1823	1823	A Vilafrancada	Um golpe absolutista, chefiado por D. Miguel, suspende a Constituição.	swords	1		204	M5 78; RR 1184; HG 1727; DE 79, 126; TG 266	
+4.13	4	1824	1824	A Abrilada	Nova tentativa de D. Miguel; o rei manda-o para o exílio.	swords	0		205	M5 230; OM2 88; RR 1184; HG 1823; DE 220, 282; TG 266	
+4.14	4	1825	1825	O Brasil reconhecido	Portugal reconhece a independência do Brasil.	scroll	0		206	OM1 ~359, ~606; OM2 91; RR 654, 839; HG 1755; DE 13, 95; TG 166	
+4.15	4	1826	1826	A Carta	D. Pedro IV outorga a Carta Constitucional, que durará quase até ao fim da monarquia.	scroll	1		206	M5 352, ~320; M6 112; OM2 36, 41; RR 655, 658; HG 1823; DE 40, 54	
+4.43	4	1826	1826	Morre D. João VI	Com a morte do rei, a coroa cabe a D. Pedro, imperador do Brasil, que a vai entregar à filha, D. Maria da Glória.	crown	0			M5 230; OM2 64, 88; RR 655; HG 1823	
+4.16	4	1828	1828	D. Miguel	D. Miguel é aclamado rei absoluto. Começa a perseguição aos liberais.	crown	1		207	M5 381, 230; OM2 36, 89; RR 660, 661; HG 1727; DE 13, 84; TG 268	
+4.17	4	1829	1829	A Terceira liberal	Os liberais vencem na Praia da Vitória e fazem da Terceira a sua base.	ship	0		208	M5 260; OM2 91; RR 1184; DE 200, ~333; FA5 47; FA6 146, 147	
+4.44	4	1831	1831	D. Pedro deixa o Brasil	D. Pedro abdica do trono brasileiro e parte para a Europa, decidido a recuperar Portugal para a filha.	ship	0			M5 258; OM2 91; RR 665, 1184; FA6 153	
+4.18	4	1832	1832	O Mindelo	O exército liberal de D. Pedro desembarca perto do Porto, que vai resistir a um longo cerco.	ship	1		209	M5 90, ~88; M6 ~76; OM2 92; RR 666, 677; DE 78, 178; FA6 159	
+4.19	4	1833	1833	Lisboa liberal	Depois da vitória naval do cabo de S. Vicente, os liberais entram em Lisboa.	ship	0		210	M5 318, 174; M6 77; OM1 ~514; OM2 33, 94; RR 598, 667; HG 1834	
+4.20	4	1834	1834	Évora-Monte	Fim da guerra civil. As ordens religiosas são extintas e os seus bens vendidos.	church	1		210	M5 341, ~339; OM2 94, ~140; RR 560, 679; HG 1823; DE 58, 85; TG 268	
+4.45	4	1834	1834	A Asseiceira	A última grande batalha da guerra civil, perto de Tomar, dá a vitória aos liberais. Dias depois, D. Miguel rende-se.	swords	0			OM2 94; RR 669, 1184; FA6 176	
+4.46	4	1834	1834	Morre D. Pedro IV	Poucos meses depois da vitória, D. Pedro morre no palácio de Queluz, onde nascera. D. Maria II reina sozinha.	crown	0			RR 682; FA6 185; CH12 418	
+4.21	4	1836	1836	Fim do tráfico	O governo setembrista de Sá da Bandeira proíbe o tráfico de escravos nas colónias.	scroll	1		212	M5 298, 297; M6 30; OM2 ~137; RR 688, 1185; DE 194; FA6 362, 374	
+4.22	4	1836	1836	A Revolução de Setembro	Passos Manuel cria os liceus e as academias de belas-artes.	book	0		212	M5 385, 344; OM2 48, 49; RR 684, 685; DE 14, 80; TG 269; FA6 199, 200	
+4.47	4	1837	1837	A revolta dos marechais	Os marechais Saldanha e Terceira levantam-se para repor a Carta, mas são derrotados pelo governo setembrista.	flame	0			OM2 97; RR 1185; DE 282	
+4.48	4	1838	1838	A Constituição de 1838	Uma nova constituição tenta conciliar a de 1822 com a Carta. Durará só até 1842.	scroll	0			M5 266; OM2 64, 67; RR 692, 1185; DE 54	
+4.23	4	1842	1842	Costa Cabral	A Carta volta a vigorar e Costa Cabral governa com mão de ferro.	scroll	0		216	M5 260, 201; OM2 13, 28; RR 693, 1185; DE 54, 80; FA6 ~301, 303; CH8 601	
+4.24	4	1846	1846	Maria da Fonte	Uma revolta popular no Minho alastra e leva à guerra civil da Patuleia.	flame	1		217	M5 ~320, ~114; M6 109; OM2 76, 99; RR 688, 709; HG 1823; DE 9, 83	
+4.49	4	1847	1847	Gramido	Com tropas espanholas e navios ingleses a apoiar a rainha, a convenção de Gramido põe fim à Patuleia.	scroll	0			M5 116; OM2 101; RR 1185; DE 88; FA6 315	
+4.25	4	1851	1851	A Regeneração	Saldanha toma o poder. Começa um tempo de estradas, pontes e caminhos de ferro.	flag	1			M5 300, 260; M6 270, 266; OM2 ~81, 101; RR 710, 711; DE 41, 42; TG 270	
+4.50	4	1852	1852	O Acto Adicional	Uma revisão da Carta torna as eleições diretas e acalma as lutas entre liberais.	ballot	0			M5 201; OM2 67; RR 711, 1185; DE 79; FA6 320	
+4.51	4	1853	1853	Morre D. Maria II	A rainha morre de parto. O marido, D. Fernando, governa como regente até à maioridade de D. Pedro V.	crown	0			RR 711, 737; FA6 320	
+4.26	4	1855	1855	D. Pedro V	O jovem rei começa a governar; morrerá de febre tifoide seis anos depois.	crown	0		220	M5 96; OM2 ~104, ~420; RR 711, 721; CH8 552, 610; CH9 182; CH12 37, 47	
+4.27	4	1856	1856	O primeiro comboio	Abre a primeira linha de caminho de ferro, entre Lisboa e o Carregado.	train	1		221	M5 122; OM2 14; RR 719, 721; DE 297; CH12 158	
+4.28	4	1857	1857	A febre amarela	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0		221	RR 1185; FA6 378	Rui Ramos situa a epidemia entre agosto e dezembro de 1857.
+4.52	4	1861	1861	D. Luís	D. Pedro V morre de febre tifoide, com 24 anos, e sobe ao trono o irmão, D. Luís.	crown	0			RR 736, 737; DE 95; FA6 380	
+4.29	4	1864	1864	O Diário de Notícias	Nasce um jornal barato, vendido na rua, para toda a gente.	paper	1		223	M5 690; RR 749, 1185	
+4.30	4	1865	1865	A Questão Coimbrã	Antero de Quental e os jovens de Coimbra atacam os poetas consagrados.	book	0		223	RR 1186; DE 134	A polémica começou no fim de 1865; a cronologia de Rui Ramos regista-a em 1866, quando atingiu o auge.
+4.31	4	1867	1867	Sem pena de morte	Portugal abole a pena de morte para os crimes civis, entre os primeiros países do mundo.	scroll	1		223	M6 112, 22; OM2 30; RR 1186; HG 1867; DE 9; CH8 556	
+4.53	4	1867	1867	O Código Civil	Entra em vigor o primeiro Código Civil português, preparado pelo visconde de Seabra.	scroll	0			M5 337; OM2 30; RR 1186; HG 1867	
+4.32	4	1868	1868	A Janeirinha	Uma revolta contra um novo imposto derruba o governo.	flame	0		223	M5 143, 128; M6 178; RR 758, 1186; DE 144, 187; CH8 554	
+4.33	4	1869	1869	Fim da escravatura	A escravatura é abolida em todo o império português.	scroll	1		224	OM2 30, ~138; RR 762, 1186	
+4.54	4	1870	1870	A Saldanhada	Com quase 80 anos, o marechal Saldanha faz o último golpe militar da monarquia e governa alguns meses.	helmet	0			M6 248; OM2 ~106; RR 731, 1186; DE 379	
+4.34	4	1871	1871	As Conferências do Casino	Antero de Quental, Eça de Queirós e outros discutem em Lisboa a decadência do país.	book	1		224	M5 242, 132; M6 60, 56; OM2 57, ~106; RR 748; DE 140; FA6 391	
+4.35	4	1876	1876	O Partido Republicano	Os republicanos organizam-se num partido.	flag	1		224	M5 250, 143; M6 264, 189; OM2 ~227; RR 742; DE 81, 163; TG 271, 278	
+4.55	4	1876	1876	O Partido Progressista	Históricos e reformistas juntam-se no Partido Progressista, que vai alternar no governo com os regeneradores.	ballot	0			M6 338; RR 742, 1186; DE 81; TG 271	
+4.36	4	1877	1877	A ponte Maria Pia	Eiffel assina a ponte de ferro que leva o comboio ao Porto.	bridge	0		226	M5 369; RR 722; CH12 451, 466	
+4.56	4	1880	1880	O tricentenário de Camões	Lisboa celebra os 300 anos da morte de Camões com cortejos e festas. Os republicanos fazem dele uma bandeira.	book	0			RR 750, 1186; DE 163; TG 273	
+4.57	4	1884–1885	1884	A Conferência de Berlim	As potências europeias repartem África entre si. Portugal perde o direito histórico e passa a ter de ocupar o território.	map	0			M5 310; OM2 171; HG 1884; DE 223; TG 274	
+4.37	4	1886	1886	O Mapa Cor-de-Rosa	Portugal sonha com uma faixa de território de Angola a Moçambique.	map	1		229	M5 310; M6 138; OM2 171; DE 304	
+4.38	4	1886	1886	A ponte D. Luís	Abre a ponte de dois tabuleiros entre o Porto e Gaia.	bridge	0		229	OM2 17	Só confirmado em Oliveira Marques, que dá a inauguração em 1886.
+4.39	4	1889	1889	D. Carlos	Começa o reinado de D. Carlos, o último rei que morre no trono.	crown	0		231	M5 660; M6 180, 140; OM2 41, ~420; RR 775; DE 321; FA6 ~414, 328	
+4.40	4	1890	1890	O Ultimato	A Inglaterra obriga Portugal a abandonar o Mapa Cor-de-Rosa. O país sente-se humilhado.	scroll	1		233	M5 310, 238; M6 360, 302; OM2 ~108, 111; RR 764, 765; HG 1884; DE 14, 81	
 5.01	5	1891	1891	O 31 de Janeiro	No Porto, a primeira revolta republicana é derrotada.	flag	1		233		
 5.02	5	1892	1892	A bancarrota	O Estado declara que não consegue pagar toda a dívida externa.	coin	1		239		
 5.03	5	1895	1895	Gungunhana	Mouzinho de Albuquerque captura o imperador de Gaza, em Moçambique.	swords	1		243		
