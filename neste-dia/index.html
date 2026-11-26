@@ -8,7 +8,7 @@
 <title>Neste dia · De Caminho</title>
 <link rel="icon" href="../marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../marca/icone-180.png">
-<meta name="description" content="O que aconteceu neste dia na História de Portugal, e onde: datas ligadas às terras e aos monumentos, as datas de cada concelho e o jogo «Antes ou depois?».">
+<meta name="description" content="O que aconteceu neste dia na História de Portugal e nos monumentos, e onde: o que aconteceu perto de ti, as datas de cada concelho e o jogo «Antes ou depois?».">
 <link rel="canonical" href="https://decaminho.pt/neste-dia/">
 <meta property="og:title" content="Neste dia"><meta property="og:description" content="O que aconteceu hoje na História de Portugal, e onde."><meta property="og:locale" content="pt_PT">
 <meta property="og:type" content="website"><meta property="og:site_name" content="De Caminho"><meta property="og:url" content="https://decaminho.pt/neste-dia/">
@@ -25,6 +25,8 @@
 .nd-jogo .op{display:block;width:100%;text-align:left;border-radius:12px;padding:14px 16px;margin:8px 0;line-height:1.4}
 .nd-jogo .op.ok{border-color:var(--okc);box-shadow:inset 0 0 0 2px var(--okc)}.nd-jogo .op b{color:var(--acc)}
 .nd-jogo .op:disabled{cursor:default;color:var(--ink)}
+.nd-km{font-size:13px;color:var(--mut,#666);padding:2px 4px}
+#clas summary{cursor:pointer;font-weight:600}
 .nd-sel{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px;max-width:100%}
 @media (max-width:520px){.nd-l li{grid-template-columns:56px 1fr;gap:8px}.nd-ano{font-size:18px}.nd-dia{font-size:25px}}
 </style>
@@ -38,21 +40,30 @@
 </header>
 <main>
   <h2>Neste dia</h2>
-  <p class="lead">O que aconteceu neste dia na História de Portugal, e onde foi. Se estiveres a passar perto, já sabes onde parar; se estiveres em casa, é uma viagem no tempo.</p>
-  <nav class="dtabs" aria-label="Partes"><a href="#hoje">Neste dia</a> · <a href="#terra">Na tua terra</a> · <a href="#jogo">Antes ou depois?</a></nav>
+  <p class="lead">O que aconteceu neste dia na História de Portugal e nos monumentos, e onde foi. Se estiveres a passar perto, já sabes onde parar; se estiveres em casa, é uma viagem no tempo.</p>
+  <nav class="dtabs" aria-label="Partes"><a href="#hoje">Neste dia</a> · <a href="#pbt">Perto de mim</a> · <a href="#terra">Na tua terra</a> · <a href="#jogo">Antes ou depois?</a></nav>
 
   <section id="hoje" class="card">
     <div class="nd-nav"><button type="button" id="ant" aria-label="Dia anterior">‹ Dia anterior</button><button type="button" id="hj">Hoje</button><button type="button" id="seg" aria-label="Dia seguinte">Dia seguinte ›</button>
       <label class="note">Outro dia: <input type="date" id="esc"></label></div>
     <p class="nd-dia" id="tit"></p>
     <p class="note" id="sub"></p>
+    <div class="nd-nav"><button type="button" id="pbt">📍 Perto de mim</button><span class="note" id="pmsg" aria-live="polite">Para ver o que aconteceu à tua volta. A posição fica só neste aparelho.</span></div>
+    <div id="pertodia" hidden></div>
     <ul class="nd-l" id="lista"></ul>
     <button type="button" class="nd-ouvir" id="ouvir" hidden>▶ Ouvir este dia</button>
+    <details id="clas" hidden><summary id="clast">Classificados neste dia</summary><p class="note">Monumentos e sítios que passaram a ser protegidos neste dia (datas da Wikidata).</p><ul class="nd-l" id="clasl"></ul></details>
+  </section>
+
+  <section id="perto" class="card" hidden>
+    <h3>Aconteceu aqui perto</h3>
+    <p class="note" id="pertos"></p>
+    <ul class="nd-l" id="pertol"></ul>
   </section>
 
   <section id="terra" class="card">
     <h3>Na tua terra</h3>
-    <p class="note">Escolhe um concelho e vê as datas que passaram por lá, da mais antiga à mais recente.</p>
+    <p class="note">Escolhe um concelho e vê as datas que passaram por lá e pelos seus monumentos, da mais antiga à mais recente.</p>
     <select id="tsel" class="nd-sel" aria-label="Concelho"></select>
     <ul class="nd-l" id="tlista"></ul>
   </section>
@@ -66,11 +77,11 @@
     <button type="button" id="jout" hidden>Outra ›</button>
   </section>
 
-  <p class="note">Os factos foram escritos pelo De Caminho a partir da cronologia <i>História de Portugal em Datas</i> (coord. António Simões Rodrigues). Viste um erro? <a href="../contacto/">Diz-nos</a>.</p>
+  <p class="note">Os factos da História de Portugal foram escritos pelo De Caminho a partir da cronologia <i>História de Portugal em Datas</i> (coord. António Simões Rodrigues). Os dos monumentos vêm das nossas histórias e da <a href="https://www.wikidata.org/">Wikidata</a> (CC0). Viste um erro? <a href="../contacto/">Diz-nos</a>.</p>
 </main>
-<script src="../datas.js?v=4f8ec3c48d"></script>
+<script src="../datas.js?v=4337c49017"></script>
 <script src="../voz.js?v=04d6c89665"></script>
-<script src="neste-dia.js?v=1"></script>
+<script src="neste-dia.js?v=2"></script>
 <footer><a href="../sobre/">Sobre</a> · <a href="../contacto/">Contacto</a> · <a href="../privacidade/">Privacidade</a></footer>
 <script src="../marca/lema.js"></script>
 </body>
