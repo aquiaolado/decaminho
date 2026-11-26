@@ -18,6 +18,8 @@ DATAS.f.forEach(x=>{ const cs=x[3].map(j=>DATAS.c[j]).filter(Boolean), c0=cs.fin
 const CLAS=[];
 (DATAS.e||[]).forEach(x=>{ const m=x[4]>=0?ML[x[4]]:null, o={ano:x[1],dia:x[0],k:x[3],mon:m,concs:[],lugs:[],lat:m?m[3]:x[5],lon:m?m[4]:x[6]};
   if(x[3]==='c'){ o.t=(m?m[1]:'')+': '+CL[x[2]]; o.cl=CL[x[2]]; CLAS.push(o); } else { o.t=x[2]; A.push(o); } });
+// 26 nov 2026: momentos da cronologia com dia certo (datas_cronologia.js, ferramentas/datas_cronologia.py); est 2 = só numa fonte, a confirmar
+if(typeof DATAS_H!=='undefined') DATAS_H.h.forEach(x=>A.push({ano:x[0],dia:x[1],t:x[2],est:x[3]||0,concs:[],lugs:[],lat:null,lon:null,k:'h'}));
 const anoTxt=f=>(f.ano<0?(-f.ano)+' a.C.':String(f.ano))+(f.ano2?'–'+f.ano2:'');
 const porDia={}, clasDia={};
 A.forEach(f=>{ if(f.dia)(porDia[f.dia]=porDia[f.dia]||[]).push(f); });
@@ -34,7 +36,7 @@ const chips=f=>{ const a=[];
   const km=kmTxt(f); if(km!=null) a.push(`<span class="nd-km">a ${km<1?'menos de 1':km} km de ti</span>`);
   return a.length?`<div class="nd-ch">${a.join('')}</div>`:''; };
 
-const linha=(f,comDia)=>`<li><span class="nd-ano">${esc(anoTxt(f))}</span><div>${comDia&&f.dia?`<small class="note">${+f.dia.slice(3)} de ${MES[+f.dia.slice(0,2)-1]}</small><br>`:''}${esc(f.t)}${chips(f)}</div></li>`;
+const linha=(f,comDia)=>`<li><span class="nd-ano">${esc(anoTxt(f))}</span><div>${comDia&&f.dia?`<small class="note">${+f.dia.slice(3)} de ${MES[+f.dia.slice(0,2)-1]}</small><br>`:''}${esc(f.t)}${f.est===2?' <small class="note">(a confirmar)</small>':''}${chips(f)}</div></li>`;
 const mmdd=d=>String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 let atual=new Date(2000,new Date().getMonth(),new Date().getDate()); // ano bissexto, para o 29 de fevereiro
 let falados=[];
@@ -98,7 +100,7 @@ function mostrarTerra(n){ if(!n||!porTerra[n]){ $('tlista').innerHTML=''; return
 $('tsel').onchange=()=>mostrarTerra($('tsel').value);
 const terraDe=v=>{ v=String(v||'').toLowerCase(); return nomes.find(n=>n.toLowerCase()===v||slug(n)===v)||null; };
 // Antes ou depois? (factos do livro e acontecimentos dos monumentos)
-const J=A.filter(f=>f.ano>0&&f.t.length<220&&!f.t.includes(String(f.ano))); // sem os que trazem o ano no texto
+const J=A.filter(f=>f.ano>0&&f.est!==2&&f.t.length<220&&!f.t.includes(String(f.ano))); // sem os que trazem o ano no texto
 let ronda=0, certas=0;
 const sorte=n=>Math.floor(Math.random()*n);
 function jogada(){

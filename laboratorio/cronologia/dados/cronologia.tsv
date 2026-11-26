@@ -2667,7 +2667,7 @@ hd2999	3	1757	1757	Mais fábricas	Manda-se abrir fábricas de cal, tijolo e telh
 hd3000	3	1757	1757	A Arcádia reúne	A Arcádia Lusitana tem a primeira sessão.	book	0	D	166	OM1 ~556	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd3001	3	1757	1757	A Fábrica das Sedas	São confirmados os estatutos da Real Fábrica das Sedas do Rato.	factory	0	D	167	RR 567; TG 157; DE ~125; CH7 598		auto
 hd3002	3	1757	1757	A Torre do Tombo muda	O arquivo sai do castelo de São Jorge para São Bento.	book	0	D	167			a confirmar
-hd3003	3	1757	1757	O vinho do Douro	Toma-se medidas para manter a qualidade do vinho do Douro.	grapes	0	D	167			a confirmar
+hd3003	3	1757	1757	O vinho do Douro	Tomam-se medidas para manter a qualidade do vinho do Douro.	grapes	0	D	167			a confirmar
 hd3005	3	1757	1757	A seda isenta	A seda do reino fica livre de direitos.	factory	0	D	167			a confirmar
 hd3006	3	1757	1757	A enfiteuse	Uma lei muda as regras dos aforamentos.	scroll	0	D	167			a confirmar
 hd3007	3	1757	1757	Contra o contrabando	Medidas severas contra o contrabando.	ship	0	D	167			a confirmar
@@ -3870,7 +3870,7 @@ hd4397	5	14 de maio de 1909	1909	Venceslau de Lima	Venceslau de Lima forma gover
 hd4398	5	julho de 1909	1909	Congresso operário	Congresso Nacional Operário.	factory	0	D	258	M6 240		auto
 hd4399	5	julho de 1909	1909	A Sociedade de Geografia	O republicano Consiglieri Pedroso preside à Sociedade de Geografia.	map	0	D	258			a confirmar
 hd4400	5	28 de outubro de 1909	1909	A construção civil	Regras de segurança na construção civil.	factory	0	D	258			a confirmar
-hd4401	5	26 de novembro de 1909	1909	Os bairros operários	Toma-se medidas para habitação operária.	factory	0	D	258	M6 242; OM1 56; DE 238		auto
+hd4401	5	26 de novembro de 1909	1909	Os bairros operários	Tomam-se medidas para habitação operária.	factory	0	D	258	M6 242; OM1 56; DE 238		auto
 hd4402	5	29 de novembro de 1909	1909	Juntas republicanas	São eleitas 122 juntas de paróquia republicanas.	ballot	0	D	258			a confirmar
 hd4403	5	22 de dezembro de 1909	1909	Veiga Beirão	Veiga Beirão forma o último governo progressista.	ballot	0	D	258	FA6 554		auto
 5.11	5	1910	1910	A República	A 5 de outubro é proclamada a República em Lisboa.	flag	1	D	259	M6 387, 384; M7 210, 206; OM2 41, 63; RR 663, 794; HG 1727; DE 78, 81		
@@ -4040,7 +4040,7 @@ hd4599	5	13 de setembro de 1914	1914	O Teatro da República arde	Arde o Teatro d
 hd4600	5	18 de setembro de 1914	1914	A carestia	Há tumultos por causa da carestia de vida.	flame	0	D	277	HG 1910		auto
 hd4601	5	20 de outubro de 1914	1914	Mafra e Bragança	Falham movimentos monárquicos em Mafra e Bragança.	flame	0	D	277	OM2 ~255; RR 925; DE 253		auto
 hd4602	5	5 de novembro de 1914	1914	Tropas para Moçambique	Partem tropas para Moçambique.	ship	0	D	277			a confirmar
-hd4603	5	17 de novembro de 1914	1914	A guerra aproxima-se	Toma-se medidas antes da entrada na guerra.	helmet	0	D	277	FA2 43		auto
+hd4603	5	17 de novembro de 1914	1914	A guerra aproxima-se	Tomam-se medidas antes da entrada na guerra.	helmet	0	D	277	FA2 43		auto
 hd4604	5	21 de novembro de 1914	1914	As rendas	Medidas contra o aumento das rendas.	scroll	0	D	277			a confirmar
 hd4605	5	23 de novembro de 1914	1914	O Congresso autoriza	O Congresso autoriza o governo a intervir na guerra.	ballot	0	D	277	OM2 ~269	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd4607	5	12 de dezembro de 1914	1914	Azevedo Coutinho	Vítor Hugo de Azevedo Coutinho forma governo.	ballot	0	D	278	OM2 ~214; RR 823		auto
