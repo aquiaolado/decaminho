@@ -73,6 +73,12 @@
       if(gt&&!pend&&!/^(capela|igreja|ermida|casa|edif|solar|pal[aá]cio|quinta|museu|est[aá]tua|praia|jardim|miradouro|serra|lagoa)/i.test(gt.n[2])) add('pergunta','p:'+gt.n[0],()=>{ const t=gt.n[2], pl=/^(As|Os)\s/.test(gt.n[3])||/s$/.test(minus(t).split(/\s+/)[0]);
         pend={chave:'r:'+gt.n[0],at:agora()+Math.max(90,(RIT[modo]||300)*0.6),txt:'Lembras-te da pergunta? Aqui vai a resposta. '+gt.n[3]+(gt.n[4]?' '+frases(gt.n[4],1):'')};
         return 'Uma pergunta para ires pensando: para que '+(pl?'serviam ':'servia ')+artigo(t,gt.n[3])+'? Daqui a pouco conto-te.'; });
+      // 26 nov 2026: «Neste dia»: o que aconteceu num dia como hoje neste monumento ou nesta terra (uma vez por dia)
+      if(typeof nesteDiaDe==='function'){ const nd=nesteDiaDe(m);
+        if(nd) add('neste','nd:'+(nd.terra||m.qid||m.nome)+':'+new Date().toISOString().slice(0,10),()=>{ const anos=new Date().getFullYear()-nd.ano, n=curto(m);
+          const onde=nd.terra?'aqui em '+nd.terra:(n==='um dos sítios daqui'?'num dos sítios aqui perto':'ali, em '+n);
+          return nd.k==='c'?'Faz hoje '+anos+' anos que '+(n==='um dos sítios daqui'?'um dos sítios aqui perto':n)+' recebeu a '+nd.t.replace(/^Classificação: /,'classificação de ').replace(/\.$/,'')+'.'
+            :'Neste dia, há '+anos+' anos, '+onde+': '+nd.t; },{ecra:()=>'📅 Neste dia, em '+nd.ano+': '+nd.t}); }
       if(conc&&!terras.has(conc)){ terras.add(conc);
         const lt=typeof lendasDe==='function'?lendasDe(m).terra[0]:null;
         if(lt) add('lenda','l:'+lt.t,()=>'Por estas terras de '+conc+' há uma lenda. '+contaSe(lt.r));
