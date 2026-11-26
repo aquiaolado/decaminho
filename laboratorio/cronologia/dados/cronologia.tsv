@@ -1645,77 +1645,1621 @@ hd1835	2	1616	1616	Angola	Luís Mendes de Vasconcelos governa Angola.	crown	0	D	
 hd1836	2	1617	1617	Porto Santo atacado	Os mouros atacam Porto Santo e levam cativa grande parte da população.	flame	0	D	110	OM1 510; HG 1425		auto
 hd1837	2	1617	1617	O litoral levantado	Faz-se o levantamento do litoral português.	map	0	D	111	M3 23; M8 ~318		auto
 2.44	2	1619	1619	Filipe III em Lisboa	O rei visita Portugal e reúne Cortes em Lisboa.	crown	0	D	111	M3 65, 79; RR 390, 401; DE ~177, 332; FA4 71, 89		
+hd1848	3	1620	1620	Tabardilho	Uma epidemia de tifo faz muitas vítimas.	bell	0	D	113			a confirmar
+hd1849	3	1620	1620	Lisboa populosa	Lisboa tem cerca de 165 mil habitantes, dos quais uns 10 mil escravos.	scroll	0	D	113	M3 213; OM1 ~371		auto
+hd1850	3	1620	1620	Portugueses em Sevilha	A colónia portuguesa de Sevilha é já um quarto da população da cidade.	scroll	0	D	113	M3 23; OM1 ~371		auto
+hd1851	3	1620	1620	Ingleses e holandeses	Um acordo anglo-holandês vai pesar muito sobre o império português.	scroll	0	D	113	CH5 49		auto
 3.43	3	1621	1621	Filipe IV	Morre Filipe III e sobe ao trono Filipe IV. Com o conde-duque de Olivares, Madrid exige cada vez mais dinheiro a Portugal.	crown	0	D	113	RR 389, 398; FA4 201		
+hd1875	3	1621	1621	Filipe IV aclamado	Filipe IV é aclamado na Sé de Lisboa.	crown	0	D	114			a confirmar
+hd1877	3	1621	1621	Motim em Barcelos	Há um motim em Barcelos por causa das sisas.	flame	0	D	114			a confirmar
+hd1878	3	1621	1621	Acaba a trégua	Termina a trégua de doze anos com a Holanda.	swords	0	D	114			a confirmar
+hd1879	3	1621	1621	A companhia holandesa do Ocidente	Nasce a Companhia Holandesa das Índias Ocidentais, ameaça para o Brasil e África.	ship	0	D	114	RR 396		auto
+hd1881	3	1621	1621	Banda	Os holandeses tomam a ilha de Banda.	flag	0	D	114	DE 62		auto
+hd1882	3	1621	1621	O estado do Maranhão	É criado o estado do Maranhão, separado do Brasil.	map	0	D	114			a confirmar
+hd1883	3	1621	1621	Os bandeirantes	Começam as viagens dos bandeirantes pelo interior do Brasil.	map	0	D	114			a confirmar
+hd1884	3	1621	1621	As rendas da Fazenda	Faz-se uma relação das rendas da Fazenda Real.	coin	0	D	114	M3 98; M4 207; FA5 269		auto
+hd1885	3	1621	1621	António de Vasconcelos	Publica-se em Antuérpia um resumo latino da história dos reis de Portugal.	book	0	D	114			a confirmar
+hd1886	3	1621	1621	Morre Rodrigues Lobo	Morre o escritor Francisco Rodrigues Lobo.	book	0	D	114			a confirmar
 3.63	3	1622	1622	Ormuz perdida	Com ajuda inglesa, os persas tomam Ormuz, a grande praça do golfo Pérsico.	flag	0	D	115	M3 ~50; RR 1178; FA4 107; CH5 51		
+hd1887	3	1622	1622	Fome em Lisboa	Há fome e preços altos, sobretudo em Lisboa.	bell	0	D	114	M3 222		auto
+hd1888	3	1622	1622	Cristãos-novos fora das cátedras	Os cristãos-novos ficam proibidos de ser professores em Coimbra.	scroll	0	D	114			a confirmar
+hd1889	3	1622	1622	Sem fogo de artifício	É proibido o fogo de artifício nas festas.	scroll	0	D	115			a confirmar
+hd1890	3	1622	1622	Grão-mestre de Malta	Luís Mendes de Vasconcelos é eleito grão-mestre da Ordem de Malta.	church	0	D	115			a confirmar
+hd1892	3	1622	1622	Macau resiste	Os holandeses cercam Macau e são repelidos.	castle	0	D	115			a confirmar
+hd1893	3	1622	1622	A Mina resiste	Os holandeses atacam a Mina, sem êxito.	castle	0	D	115			a confirmar
+hd1894	3	1622	1622	Holandeses na costa	Os holandeses atacam a costa portuguesa, do Tejo a Aveiro.	ship	0	D	115	M3 48; RR 1178		auto
+hd1895	3	1622	1622	Piratas no Algarve	Mouros e turcos atacam a costa do Algarve.	flame	0	D	115			a confirmar
+hd1896	3	1622	1622	De Manu Regia	Gabriel Pereira de Castro escreve sobre os poderes do rei e da Igreja.	book	0	D	115	M3 138; M4 41; DE 102; FA5 332		auto
+hd1897	3	1622	1622	Duarte Gomes Solis	Duarte Gomes Solis escreve sobre o comércio das duas Índias.	book	0	D	115	M3 134; M4 232; DE 248; CH5 51		auto
+hd1898	3	1623	1623	Declarar os bens	Os funcionários públicos passam a ter de declarar os bens.	scroll	0	D	115			a confirmar
+hd1899	3	1623	1623	Goa liberta	Acaba o bloqueio anglo-holandês a Goa.	ship	0	D	115	FA5 319; CH6 372		auto
+hd1900	3	1623	1623	Mascate resiste	É repelido um ataque anglo-holandês a Mascate.	castle	0	D	115			a confirmar
+hd1901	3	1623	1623	Motim anticastelhano	Populares atacam em Lisboa o quartel dos castelhanos.	flame	0	D	115			a confirmar
+hd1902	3	1623	1623	O rio Ankobra	Os portugueses sobem o rio Ankobra, na costa do ouro, e fundam um forte.	ship	0	D	115	M8 ~318; RR 1178		auto
+hd1903	3	1623	1623	Portugal, de Rodrigues Lobo	Publica-se uma obra de Rodrigues Lobo.	book	0	D	115			a confirmar
+hd1904	3	1623	1623	A História de S. Domingos	Frei Luís de Sousa publica a primeira parte da História de S. Domingos.	book	0	D	115	M2 308; DE 251		auto
 3.01	3	1624	1624	A Baía	Os holandeses tomam a cidade da Baía, no Brasil, e abrem décadas de guerra no Atlântico.	ship	1	D	116	OM1 ~483, ~497; RR 397, 1178; DE 195, ~273; FA4 100, 103; CH5 61, 463		
+hd1905	3	1624	1624	António Homem queimado	Um professor de Coimbra é queimado num auto de fé.	flame	0	D	116			a confirmar
+hd1907	3	1624	1624	Os inquietos expulsos	Uma carta régia expulsa de Lisboa as pessoas inquietas e escandalosas.	scroll	0	D	116			a confirmar
+hd1908	3	1624	1624	Uma companhia para a Índia	Tenta-se criar uma companhia de comércio para defender a Índia.	ship	0	D	116			a confirmar
+hd1909	3	1624	1624	O Ceará	Os franceses são expulsos do Ceará.	flag	0	D	116	HG 1645		auto
+hd1910	3	1624	1624	Os padrões de juro	Vendem-se títulos de dívida para pagar expedições contra os holandeses.	coin	0	D	116			a confirmar
+hd1911	3	1624	1624	O Tibete	O jesuíta António de Andrade atravessa o Tibete.	map	0	D	116	HG 1614; FA4 111		auto
+hd1912	3	1624	1624	O Maranhão	Simão Estácio da Silveira descreve o Maranhão.	book	0	D	116			a confirmar
+hd1913	3	1624	1624	Severim de Faria	Manuel Severim de Faria publica os Discursos Vários Políticos.	book	0	D	116	M4 ~189; DE 226; CH5 183		auto
+hd1914	3	1624	1624	O Quinto Império	Manuel Bocarro Francês introduz o mito do Quinto Império.	book	0	D	116	HG 1614; DE 217		auto
+hd1915	3	1624	1624	Novo índice	Sai um novo índice de livros proibidos, com 330 títulos.	book	0	D	116	M3 412; M4 375; OM1 ~475; FA4 108		auto
 3.02	3	1625	1625	A Baía reconquistada	Uma armada luso-espanhola expulsa os holandeses da Baía.	ship	0	D	116	RR 1178; DE 195, 213; FA4 105, 106; CH5 66		
+hd1916	3	1625	1625	A companhia de comércio	Tenta-se interessar as câmaras numa companhia de comércio.	ship	0	D	116	FA4 75		auto
+hd1917	3	1625	1625	Santa Isabel	A rainha Santa Isabel é canonizada.	church	0	D	116	M3 72		auto
+hd1918	3	1625	1625	Falta prata	Falta prata e cobre no mercado ibérico.	coin	0	D	116			a confirmar
+hd1919	3	1625	1625	Comércio com a Holanda	Em vários portos comercia-se abertamente com os holandeses.	ship	0	D	116			a confirmar
+hd1920	3	1625	1625	A Mina atacada	Os holandeses voltam a atacar a Mina.	castle	0	D	116			a confirmar
+hd1921	3	1625	1625	O Espírito Santo	É repelido um ataque holandês ao Espírito Santo.	castle	0	D	116	RR 1178		auto
+hd1924	3	1625	1625	Sem coches em Lisboa	Uma lei proíbe os coches em Lisboa, contra a vontade dos poderosos.	scroll	0	D	116			a confirmar
+hd1925	3	1625	1625	A feira do Dondo	Abre uma feira permanente no Dondo, em Angola.	coin	0	D	116			a confirmar
+hd1926	3	1625	1625	O império asiático	Frei Serafim de Freitas defende o direito português ao Oriente contra Hugo Grócio.	book	0	D	116	M4 362; OM1 ~29; HG 1494		auto
+hd1927	3	1626	1626	A Inquisição em África	A Inquisição estende-se às colónias africanas.	church	0	D	116	M8 ~318		auto
+hd1928	3	1626	1626	Contra a Inglaterra	Fazem-se preparativos militares em Lisboa contra a Inglaterra.	helmet	0	D	116			a confirmar
+hd1929	3	1626	1626	Fora do Japão	Os missionários são expulsos do Japão.	church	0	D	116			a confirmar
+hd1930	3	1626	1626	Empréstimo para a Índia	Os homens de negócios de Lisboa emprestam dinheiro para socorrer a Índia.	coin	0	D	116			a confirmar
+hd1931	3	1626	1626	A Arte de Música	António Fernandes publica uma Arte de Música.	book	0	D	116	FA5 460		auto
+hd1932	3	1626	1626	Campos Elísios	O padre João Nunes Freire publica Campos Elísios.	book	0	D	116			a confirmar
+hd1933	3	1626	1626	O Grã Catai	António de Andrade relata a sua viagem ao Tibete.	book	0	D	116	FA4 111		auto
+hd1934	3	1626	1626	Razão de Estado	Barbosa Homem escreve sobre a razão de Estado.	book	0	D	116	M4 123		auto
+hd1935	3	1627	1627	Fomes	Há carestia de cereais e fome.	bell	0	D	116	OM1 ~372		auto
+hd1936	3	1627	1627	Arrotear terras	O rei manda arrotear lezírias, pauis e baldios.	grapes	0	D	116	OM1 ~371; CH5 187		auto
+hd1938	3	1627	1627	A frota do Brasil	A frota do Brasil naufraga na Biscaia, com centenas de mortos.	ship	0	D	116			a confirmar
+hd1939	3	1627	1627	Piet Heyn	O almirante holandês Piet Heyn ataca a Baía, sem êxito.	ship	0	D	116	M3 602; FA4 106		auto
+hd1940	3	1627	1627	Macau outra vez	Novo ataque holandês a Macau.	castle	0	D	116			a confirmar
+hd1941	3	1627	1627	A baleia	A pesca da baleia na Baía é já um negócio rendoso.	ship	0	D	116			a confirmar
+hd1942	3	1627	1627	As ordens militares	São publicados os estatutos das ordens militares.	church	0	D	116	M8 ~318; CH5 70		auto
+hd1943	3	1627	1627	A História do Brasil	Frei Vicente do Salvador escreve a primeira história do Brasil.	book	0	D	116	M3 602; FA4 106		auto
+hd1944	3	1627	1627	A Lei Régia	João Salgado de Araújo defende que o poder dos reis vem do povo.	book	0	D	116	M4 118; FA4 75; FA5 79		auto
+hd1945	3	1627	1627	Laura de Anfriso	Manuel da Veiga Tagarro publica Laura de Anfriso.	book	0	D	116			a confirmar
+hd1946	3	1628	1628	Mais impostos	Aumenta a pressão fiscal para socorrer a Índia.	coin	0	D	117			a confirmar
+hd1947	3	1628	1628	Proibido comerciar com a Holanda	É proibido o comércio com os holandeses em todo o império.	ship	0	D	117			a confirmar
+hd1948	3	1628	1628	A Companhia da Índia	É criada a Companhia de Navegação e Comércio da Índia Oriental.	ship	0	D	117	M4 ~30; OM1 ~377		auto
+hd1949	3	1628	1628	Manifestação em Lisboa	Há uma manifestação anticastelhana em Lisboa.	flame	0	D	117			a confirmar
+hd1950	3	1628	1628	Holandeses em Cabo Verde	Os holandeses ocupam e fortificam uma ilha junto a Cabo Verde.	flag	0	D	117	M8 ~318; RR 1178		auto
+hd1951	3	1628	1628	O açúcar do Brasil	O Brasil tem já 235 engenhos de açúcar.	coin	0	D	117			a confirmar
+hd1952	3	1628	1628	As missões do Paraná	Bandeirantes destroem as missões jesuítas do Paraná e escravizam os índios.	flame	0	D	117			a confirmar
+hd1953	3	1628	1628	A primeira ópera	Cantores do séquito do duque de Saboia apresentam a primeira ópera em Portugal.	book	0	D	117			a confirmar
+hd1955	3	1628	1628	A Academia dos Singulares	É fundada a Academia dos Singulares.	book	0	D	117			a confirmar
+hd1956	3	1628	1628	A Companhia Oriental	Duarte Gomes Solis defende a Companhia da Índia.	book	0	D	117	M4 ~30		auto
+hd1957	3	1628	1628	Faria e Sousa	Manuel de Faria e Sousa publica um epítome das histórias portuguesas.	book	0	D	117	M4 33; RR 375		auto
+hd1958	3	1628	1628	Rimas Várias	António Álvares Soares publica Rimas Várias.	book	0	D	117			a confirmar
+hd1959	3	1629	1629	Motins	Há motins em Santarém e Alcácer do Sal.	flame	0	D	117	M8 ~318; RR 1178		auto
+hd1960	3	1629	1629	As maçarocas	No Porto, as mulheres fiandeiras amotinam-se contra um novo imposto.	flame	0	D	117			a confirmar
+hd1961	3	1629	1629	346 engenhos	O Brasil já conta 346 engenhos de açúcar.	coin	0	D	117	OM1 489		auto
+hd1962	3	1629	1629	Malaca atacada	Malaca repele um ataque do rei de Achém.	castle	0	D	117			a confirmar
+hd1963	3	1629	1629	A Miscelânea	Miguel Leitão de Andrade publica a Miscelânea.	book	0	D	117			a confirmar
 3.03	3	1630	1630	Pernambuco holandês	A Companhia das Índias Ocidentais ocupa Pernambuco.	ship	0	D	117	OM1 ~483; RR 397, 1178; HG 1645; DE 329; TG 146; FA4 4		
+hd1964	3	1630	1630	Santa Engrácia	As hóstias da igreja de Santa Engrácia são profanadas.	church	0	D	117			a confirmar
+hd1965	3	1630	1630	Motins contra os cristãos-novos	A profanação provoca motins antijudaicos por todo o reino.	flame	0	D	117	M8 ~318; RR 1178		auto
+hd1967	3	1630	1630	Motim em Coimbra	Estudantes cristãos-velhos tentam expulsar os colegas de origem judaica.	flame	0	D	117			a confirmar
+hd1968	3	1630	1630	Bens confiscados	Os bens dos cristãos-novos que saiam do reino passam a ser confiscados.	scroll	0	D	118			a confirmar
+hd1969	3	1630	1630	Sem cargos públicos	Reafirma-se a proibição de cristãos-novos em cargos públicos.	scroll	0	D	118			a confirmar
+hd1970	3	1630	1630	Motim em Setúbal	Os moradores de Setúbal revoltam-se contra o alojamento de soldados.	flame	0	D	118			a confirmar
+hd1971	3	1630	1630	Os mosteiros	A construção de mosteiros passa a depender de licença do rei.	church	0	D	118			a confirmar
+hd1972	3	1630	1630	D. João, duque de Bragança	Morre o duque D. Teodósio e o filho, D. João, herda a casa.	crown	0	D	118			a confirmar
+hd1973	3	1630	1630	Ceilão	Os ingleses atacam Ceilão.	ship	0	D	118	OM1 ~29		auto
+hd1974	3	1630	1630	A Monarquia Lusitana	Frei António Brandão publica a terceira parte da Monarquia Lusitana.	book	0	D	118			a confirmar
+hd1975	3	1631	1631	Secretário da Índia	É criado um secretário da Índia e Conquistas.	scroll	0	D	118	DE 242; FA4 130		auto
+hd1976	3	1631	1631	O estanco do sal	A venda do sal volta a ser monopólio da coroa.	coin	0	D	118			a confirmar
+hd1977	3	1631	1631	As meias-anatas	É criado o imposto das meias-anatas sobre ofícios e mercês.	coin	0	D	118			a confirmar
+hd1978	3	1631	1631	Beja resiste	Em Beja, os moradores impedem o recrutamento de soldados para o Brasil.	flame	0	D	118			a confirmar
+hd1979	3	1631	1631	Os comboios do açúcar	Os navios do açúcar do Brasil passam a voltar em comboio.	ship	0	D	118			a confirmar
+hd1980	3	1631	1631	Empréstimo para Pernambuco	Os mercadores emprestam dinheiro para recuperar Pernambuco.	coin	0	D	118	OM1 ~381; FA4 115; FA5 1		auto
+hd1981	3	1631	1631	O cirurgião-mor	É publicado o regimento do cirurgião-mor.	church	0	D	118			a confirmar
+hd1983	3	1631	1631	Socorro ao Brasil	Filipe IV dá dinheiro e perdoa presos para a armada do Brasil.	ship	0	D	118			a confirmar
+hd1984	3	1631	1631	O golfo Pérsico perdido	Decai o poder português no golfo Pérsico.	flag	0	D	118	M6 34; HG 1614; CH5 119		auto
+hd1985	3	1631	1631	Abrolhos	Combate naval de Abrolhos contra os holandeses.	ship	0	D	118			a confirmar
+hd1986	3	1631	1631	Olinda queimada	Os holandeses incendeiam Olinda.	flame	0	D	118	M8 ~318; RR 1178		auto
+hd1987	3	1631	1631	Coulão	Os dinamarqueses atacam Coulão.	ship	0	D	118			a confirmar
+hd1988	3	1631	1631	Massacre em Mombaça	Os portugueses de Mombaça são massacrados.	flame	0	D	118			a confirmar
+hd1989	3	1631	1631	Sousa de Macedo	António de Sousa de Macedo publica Flores de España, Excelencias de Portugal.	book	0	D	118	OM1 ~440; DE 316; FA4 126; FA5 247		auto
+hd1990	3	1632	1632	A finta do Brasil	Mantém-se, com protestos, um imposto extraordinário para socorrer o Brasil.	coin	0	D	119			a confirmar
+hd1992	3	1632	1632	Os ricos pagam	Lança-se uma finta sobre os homens ricos para armar as naus da Índia.	coin	0	D	119	M4 204; DE ~53		auto
+hd1993	3	1632	1632	Setúbal e o sal	Os moradores de Setúbal levantam-se contra o estanco do sal, que é suspenso.	flame	0	D	119	M4 ~193; DE ~53		auto
+hd1994	3	1632	1632	Alagoas	Os holandeses entram em Alagoas.	flag	0	D	119			a confirmar
+hd1995	3	1632	1632	A quarta parte	Frei António Brandão publica a quarta parte da Monarquia Lusitana.	book	0	D	119	RR 117; CH5 1		auto
+hd1996	3	1632	1632	Morre Frei Luís de Sousa	Morre Frei Luís de Sousa, mestre da prosa portuguesa.	book	0	D	119	M4 399; OM1 439; DE 251		auto
+hd1997	3	1633	1633	D. João e D. Luísa	O duque de Bragança casa com D. Luísa de Gusmão.	crown	0	D	119	FA4 201		auto
+hd1998	3	1633	1633	A água de Chelas	Compra-se a água da Quinta de Chelas para Lisboa.	bridge	0	D	119			a confirmar
+hd1999	3	1633	1633	Fim da Companhia da Índia	A Companhia da Índia é extinta por falta de capital.	ship	0	D	119	M8 ~318		auto
+hd2000	3	1633	1633	Nazaré	Os holandeses atacam o porto de Nazaré, no Brasil, e tomam 21 navios.	ship	0	D	119			a confirmar
+hd2002	3	1633	1633	Boa criação	Frei Pedro de Santa Maria escreve sobre a educação cristã.	book	0	D	119	M4 376		auto
 3.44	3	1634	1634	A duquesa de Mântua	Margarida de Saboia, duquesa de Mântua, chega a Lisboa como vice-rainha. Será ela a governar em 1640.	crown	0	D	120	RR 407; DE 242; FA4 128		
+hd2003	3	1634	1634	Trégua com a Inglaterra	Assina-se uma trégua com a Inglaterra.	scroll	0	D	120			a confirmar
+hd2005	3	1634	1634	Miguel de Vasconcelos	Miguel de Vasconcelos ganha um lugar central no governo de Portugal.	scroll	0	D	120	M4 402		auto
+hd2006	3	1634	1634	Tumultos no Porto	Há tumultos populares no Porto.	flame	0	D	120	RR 1179		auto
+hd2007	3	1634	1634	Atentado falhado	Atentam contra a vida de Miguel de Vasconcelos.	flame	0	D	120	M4 402; RR 407; DE 316		auto
+hd2008	3	1634	1634	A Paraíba	Os holandeses tomam a Paraíba.	flag	0	D	120	RR 1179		auto
+hd2009	3	1634	1634	Fora da Etiópia	Os portugueses são expulsos da Etiópia.	flag	0	D	120			a confirmar
+hd2010	3	1634	1634	O Japão fecha-se	O Japão proíbe o comércio com Macau.	flag	0	D	120			a confirmar
+hd2011	3	1634	1634	Malaca Conquistada	Francisco de Sá de Meneses publica o poema Malaca Conquistada.	book	0	D	120	DE 194		auto
+hd2012	3	1634	1634	A França conspira	A diplomacia francesa tenta apoiar uma conspiração portuguesa.	scroll	0	D	120	M8 ~318		auto
+hd2013	3	1635	1635	Secretário de Estado	Miguel de Vasconcelos é nomeado secretário de Estado.	scroll	0	D	120			a confirmar
+hd2014	3	1635	1635	Falta pão	Falta pão no Alentejo e na Beira.	bell	0	D	120	OM1 ~462; FA4 117		auto
+hd2015	3	1635	1635	O real-d'água	O imposto do real-d'água alarga-se a todo o reino.	coin	0	D	120			a confirmar
+hd2016	3	1635	1635	As sisas aumentam	O cabeção das sisas aumenta um quarto.	coin	0	D	120			a confirmar
+hd2017	3	1635	1635	Os cinco por cento	É lançado um imposto de 5% sobre todos os bens.	coin	0	D	120	M4 ~192; M8 ~318		auto
+hd2018	3	1635	1635	Motim em Viana	Há um motim em Viana contra um donativo.	flame	0	D	120			a confirmar
+hd2019	3	1635	1635	Arcozelo	Os moradores de Arcozelo revoltam-se contra os cobradores.	flame	0	D	120			a confirmar
+hd2020	3	1635	1635	A Inquisição no Peru	A comunidade portuguesa do Peru é destruída pela Inquisição.	flame	0	D	120	OM1 439		auto
+hd2021	3	1635	1635	Pernambuco holandês	Os holandeses ocupam a maior parte de Pernambuco.	flag	0	D	120	M4 205; RR 1179		auto
+hd2022	3	1635	1635	Trégua no Oriente	Faz-se uma trégua com os holandeses no Oriente.	scroll	0	D	120			a confirmar
+hd2023	3	1635	1635	O livro das fortalezas	António Bocarro descreve as fortalezas e cidades do Estado da Índia.	book	0	D	120	OM1 ~374; FA5 272; CH5 102		auto
+hd2024	3	1635	1635	Insulana	Manuel Tomás publica Insulana, sobre a Madeira.	book	0	D	120			a confirmar
+hd2025	3	1635	1635	A laranja da China	Os portugueses espalham a laranja doce da China pelo Mediterrâneo.	grapes	0	D	120	OM1 ~374		auto
+hd2027	3	1636	1636	Motim em Chaves	Chaves amotina-se contra novos tributos.	flame	0	D	120			a confirmar
+hd2028	3	1636	1636	Motim em Vila Real	Há um motim em Vila Real.	flame	0	D	120			a confirmar
+hd2029	3	1636	1636	O real-d'água	Novo regimento do real-d'água para defender o ultramar.	coin	0	D	120			a confirmar
+hd2030	3	1636	1636	A Ulisseia	Publica-se a Ulisseia, de Gabriel Pereira de Castro.	book	0	D	120			a confirmar
 3.04	3	1637	1637	Os motins de Évora	Revoltas contra os impostos espalham-se pelo Alentejo e pelo Algarve.	flame	1	D	120	OM1 ~440, ~449; RR 1179; DE ~53, ~125; FA4 136; CH5 47, 78		
+hd2031	3	1637	1637	Nassau	Maurício de Nassau chega ao Recife para governar o Brasil holandês.	crown	0	D	120	OM1 ~483; HG 1645; CH5 104		auto
+hd2032	3	1637	1637	Os estancos	Proíbe-se dar monopólios a pessoas poderosas.	scroll	0	D	120			a confirmar
+hd2033	3	1637	1637	O inventário	Manda-se inventariar todas as fazendas para cobrar impostos.	coin	0	D	120	M4 205; CH5 96		auto
+hd2034	3	1637	1637	O papel selado	A tentativa de criar o papel selado provoca grande reação.	paper	0	D	120			a confirmar
+hd2035	3	1637	1637	Motim dos pescadores	Os pescadores de Lisboa amotinam-se.	flame	0	D	120			a confirmar
+hd2037	3	1637	1637	O Algarve amotina-se	A revolta chega ao Algarve.	flame	0	D	120	CH5 55		auto
+hd2038	3	1637	1637	Sergipe	Os holandeses tomam Sergipe.	flag	0	D	120	OM1 ~483; HG 1645; CH5 55		auto
+hd2039	3	1637	1637	A Mina perdida	Os holandeses tomam a fortaleza de São Jorge da Mina.	flag	0	D	120			a confirmar
+hd2040	3	1637	1637	Goa bloqueada	Começa um bloqueio holandês a Goa que dura até 1644.	ship	0	D	121			a confirmar
+hd2041	3	1637	1637	Pedro Teixeira no Amazonas	Pedro Teixeira sobe o Amazonas até ao Peru.	map	0	D	121	OM1 ~482; DE ~273		auto
+hd2057	3	1638	1638	Chamados a Madrid	Bispos e nobres portugueses são chamados a Madrid.	crown	0	D	122			a confirmar
+hd2058	3	1638	1638	Guimarães	Há alterações graves em Guimarães.	flame	0	D	123	M4 205; RR 1179		auto
+hd2059	3	1638	1638	A França promete	O cônsul francês promete ajuda em caso de revolta.	scroll	0	D	123			a confirmar
+hd2060	3	1638	1638	Arguim e o Ceará	Os holandeses tomam Arguim e o Ceará.	flag	0	D	123	M8 ~318; RR 1179		auto
+hd2061	3	1638	1638	Ceilão	Os holandeses começam as campanhas de Ceilão.	swords	0	D	123	RR 1179		auto
+hd2062	3	1638	1638	A Baía resiste	Salvador resiste a uma grande esquadra de Nassau.	castle	0	D	123	CH5 105; CH6 106		auto
+hd2063	3	1639	1639	Soldados para a Catalunha	O rei manda recrutar 7500 soldados à custa do reino.	helmet	0	D	123			a confirmar
+hd2064	3	1639	1639	O duque general	O duque de Bragança é nomeado general de Portugal.	helmet	0	D	123			a confirmar
+hd2065	3	1639	1639	O duque sabe	Em Almada, o duque de Bragança é informado do plano da conjura.	crown	0	D	123			a confirmar
+hd2066	3	1639	1639	Pangim	Os holandeses queimam navios portugueses no porto de Pangim.	flame	0	D	123			a confirmar
+hd2067	3	1639	1639	As coronelias	Pede-se à nobreza que recrute regimentos.	helmet	0	D	123			a confirmar
+hd2068	3	1639	1639	Armada para Pernambuco	Junta-se uma armada para socorrer Pernambuco.	ship	0	D	123			a confirmar
+hd2069	3	1639	1639	Macau sem Japão	O Japão corta de vez o comércio com Macau.	flag	0	D	123	M4 404; OM1 ~487		auto
+hd2070	3	1639	1639	Os Lusíadas comentados	Manuel de Faria e Sousa publica comentários aos Lusíadas.	book	0	D	123			a confirmar
+hd2071	3	1639	1639	Desacatos	Há desacatos em Coruche, Serpa e Moura.	flame	0	D	123			a confirmar
+hd2072	3	1639	1639	Fortalezas de Ceilão	Os holandeses tomam Batticaloa e Galle.	flag	0	D	123	M4 360; M8 ~318; RR 1179		auto
+hd2073	3	1639	1639	Batalha da Paraíba	Os holandeses afastam uma grande força hispano-portuguesa.	swords	0	D	123			a confirmar
 3.05	3	1640	1640	A Restauração	A 1 de dezembro, conjurados aclamam D. João IV rei de Portugal.	crown	1	D	123	M4 207, 266; OM1 ~372, ~377; RR 29, 340; HG 1541; DE 40, 48; TG 115, 116		
 3.45	3	1640	1640	A Catalunha revolta-se	Em junho, a Catalunha levanta-se contra Madrid. Com o exército espanhol ocupado, os conjurados de Lisboa veem a sua oportunidade.	flame	0	D	123	RR 418, 421; FA4 119, 139		
+hd2075	3	1640	1640	Chamados a Madrid	Nobres portugueses recusam apresentar-se em Madrid.	crown	0	D	123	M4 10; OM1 ~385; RR 6; TG 129		auto
+hd2076	3	1640	1640	Os conjurados	Os conjurados decidem não adiar mais a revolta.	flame	0	D	123			a confirmar
+hd2079	3	1640	1640	O castelo rende-se	O castelo de São Jorge entrega-se e os galeões espanhóis são neutralizados.	castle	0	D	124			a confirmar
+hd2080	3	1640	1640	Os governadores	Os governadores do novo reino mantêm os tribunais e pedem apoio às câmaras.	scroll	0	D	124			a confirmar
+hd2081	3	1640	1640	Santarém aclama	Santarém é a primeira terra a aclamar D. João IV.	crown	0	D	124			a confirmar
+hd2082	3	1640	1640	A notícia em Vila Viçosa	A notícia chega ao duque em Vila Viçosa.	crown	0	D	124	RR 399; DE 113; FA4 198		auto
+hd2083	3	1640	1640	O Conselho de Guerra	É criado o Conselho de Guerra.	helmet	0	D	124			a confirmar
+hd2084	3	1640	1640	Guimarães	Há um motim em Guimarães contra o corregedor.	flame	0	D	124			a confirmar
+hd2085	3	1640	1640	O juramento	D. João IV é jurado rei.	crown	0	D	124			a confirmar
+hd2086	3	1640	1640	A liberdade dos índios	O papa declara a liberdade dos índios.	church	0	D	124			a confirmar
+hd2087	3	1640	1640	Contra os jesuítas	Há motins no Rio, em Santos e São Paulo contra os jesuítas.	flame	0	D	124	M4 ~176; OM1 29; RR 417; CH5 78		auto
+hd2088	3	1640	1640	Ulissipo	António de Sousa de Macedo publica Ulissipo.	book	0	D	124			a confirmar
+hd2089	3	1640	1640	Filosofia moral	Frei Aleixo de Santo António publica uma Filosofia Moral.	book	0	D	124			a confirmar
+hd2090	3	1640	1640	O regimento impresso	É impresso um novo regimento do Santo Ofício.	church	0	D	124			a confirmar
+hd2091	3	1640	1640	Dois milhões	Portugal tem cerca de dois milhões de habitantes.	scroll	0	D	124	M3 125; M4 ~44; RR 549; HG 1580		auto
 3.06	3	1641	1641	A conspiração	Uma conspiração para matar D. João IV é descoberta e os chefes executados.	swords	0	D	126	OM1 ~445; RR 421, 429; DE 74, 335; FA4 156; CH5 291, 44		
 3.64	3	1641	1641	A trégua com a Holanda	D. João IV assina com as Províncias Unidas um tratado de trégua e aliança contra Espanha. No ultramar, a guerra continua.	scroll	0	D	126	OM1 ~444; RR 426; HG 1645; FA4 181		
+hd2095	3	1641	1641	Malaca perdida	Malaca cai nas mãos dos holandeses.	flag	0	D	126			a confirmar
+hd2096	3	1641	1641	Liberdade aos holandeses	Os mercadores holandeses podem comerciar em Portugal.	ship	0	D	126			a confirmar
+hd2097	3	1641	1641	As Cortes de 1641	As Cortes de Lisboa juram o rei e o príncipe D. Teodósio.	ballot	0	D	126			a confirmar
+hd2098	3	1641	1641	O infante preso	O infante D. Duarte, irmão do rei, é preso em Viena a pedido de Espanha.	crown	0	D	126			a confirmar
+hd2099	3	1641	1641	Embaixada a Inglaterra	Parte uma embaixada para Inglaterra.	ship	0	D	126	FA4 184		auto
+hd2100	3	1641	1641	Sem meias-anatas	São abolidas as meias-anatas.	coin	0	D	126			a confirmar
+hd2101	3	1641	1641	Aliança com a França	D. João IV alia-se à França.	scroll	0	D	126			a confirmar
+hd2103	3	1641	1641	Aliança com a Suécia	Portugal assina em Estocolmo uma aliança com a Suécia.	scroll	0	D	126	TG 117; CH5 276		auto
+hd2105	3	1641	1641	Luanda perdida	Os holandeses tomam Luanda e controlam o tráfico de escravos para o Brasil.	flag	0	D	126			a confirmar
+hd2106	3	1641	1641	A décima militar	É criada a décima, imposto para pagar a guerra.	coin	0	D	126	FA4 198		auto
+hd2107	3	1641	1641	Os reais-d'água	São confirmados os reais-d'água.	coin	0	D	126			a confirmar
+hd2108	3	1641	1641	O Desembargo do Paço	Alarga-se a competência do Desembargo do Paço.	scroll	0	D	126	M8 ~318		auto
+hd2109	3	1641	1641	A moeda	A moeda é desvalorizada.	coin	0	D	126	OM1 ~382		auto
+hd2110	3	1641	1641	A procissão de Aljubarrota	Volta a fazer-se a procissão de graças por Aljubarrota.	church	0	D	126	CH5 283		auto
+hd2112	3	1641	1641	Motim em Braga	O povo de Braga revolta-se contra a câmara.	flame	0	D	126	DE 329; FA4 184; FA5 280; CH5 267		auto
+hd2113	3	1641	1641	Ceuta fica espanhola	Ceuta não reconhece D. João IV e mantém-se com Espanha.	flag	0	D	126			a confirmar
+hd2114	3	1641	1641	São Tomé	Os holandeses tomam São Tomé.	flag	0	D	126			a confirmar
+hd2115	3	1641	1641	A primeira Gazeta	Publica-se em Lisboa a primeira gazeta portuguesa.	paper	0	D	126	OM1 ~445; DE 329; FA3 ~643; FA5 280		auto
+hd2116	3	1642	1642	Paz com a Inglaterra	Portugal faz a paz com a Inglaterra, que exige vantagens comerciais.	scroll	0	D	126			a confirmar
+hd2117	3	1642	1642	Missão a Haia	Uma missão vai a Haia pedir a devolução das terras africanas.	ship	0	D	126			a confirmar
+hd2118	3	1642	1642	O tabaco	É extinto o estanco do tabaco.	coin	0	D	126			a confirmar
+hd2119	3	1642	1642	O Conselho da Fazenda	É reformado o Conselho da Fazenda.	coin	0	D	126			a confirmar
+hd2120	3	1642	1642	Fim dos monopólios	Acabam os monopólios reais na Índia e na Guiné, salvo o da canela.	coin	0	D	126			a confirmar
+hd2121	3	1642	1642	O Algarve atacado	Os castelhanos cercam Alcoutim e Castro Marim.	swords	0	D	126			a confirmar
+hd2122	3	1642	1642	Navios apresados	São apresados no Tejo 22 navios hanseáticos a caminho de Espanha.	ship	0	D	127	HG 1834		auto
+hd2123	3	1642	1642	Achém	Os holandeses tomam um forte em Achém.	flag	0	D	127			a confirmar
+hd2124	3	1642	1642	O Maranhão revolta-se	O Maranhão revolta-se contra os holandeses.	flame	0	D	127			a confirmar
+hd2125	3	1642	1642	Embaixada a França	Nova embaixada a França tenta uma aliança formal.	scroll	0	D	127			a confirmar
+hd2126	3	1642	1642	Roma não recebe	O enviado português sai de Roma sem ser recebido pelo papa.	church	0	D	127			a confirmar
+hd2127	3	1642	1642	João Pinto Ribeiro	João Pinto Ribeiro escreve sobre a usurpação e a Restauração.	book	0	D	127	DE 166; FA4 129		auto
+hd2128	3	1643	1643	Os novos direitos	Restabelecem-se as meias-anatas com o nome de novos direitos.	coin	0	D	127			a confirmar
+hd2129	3	1643	1643	As Ordenações revalidadas	D. João IV revalida as Ordenações Filipinas.	scroll	0	D	127			a confirmar
+hd2130	3	1643	1643	A Junta dos Três Estados	É criada a Junta dos Três Estados para administrar os impostos da guerra.	coin	0	D	127	M4 162; FA5 14		auto
+hd2131	3	1643	1643	O Conselho Ultramarino	É criado o Conselho Ultramarino.	map	0	D	127			a confirmar
+hd2132	3	1643	1643	Novo secretário	É criado o cargo de secretário das mercês.	scroll	0	D	127	M4 ~159		auto
+hd2133	3	1643	1643	A Casa das Rainhas	É recriada a Casa das Rainhas.	crown	0	D	127			a confirmar
+hd2134	3	1643	1643	A moeda	Nova desvalorização da moeda.	coin	0	D	127	M8 ~318		auto
+hd2135	3	1643	1643	Francisco de Lucena executado	O secretário de Estado Francisco de Lucena é executado, acusado de conspirar.	flame	0	D	127	RR 451		auto
+hd2136	3	1643	1643	Vieira e os judeus	O padre António Vieira propõe que os mercadores judeus possam voltar a Portugal.	scroll	0	D	127			a confirmar
+hd2137	3	1643	1643	As cidades hanseáticas	Estreitam-se as relações comerciais com as cidades da Hansa.	ship	0	D	127			a confirmar
+hd2138	3	1643	1643	Sousa Coutinho em Haia	Francisco de Sousa Coutinho chega a Haia como representante de Portugal.	scroll	0	D	127			a confirmar
+hd2139	3	1643	1643	Arte de Reinar	António Carvalho de Parada publica a Arte de Reinar.	book	0	D	127	M4 123; RR 912		auto
+hd2140	3	1643	1643	A crónica de D. João I	Publica-se a crónica de D. João I de Duarte Nunes de Leão.	book	0	D	127	M4 ~193; DE 51; CH5 390; CH7 598		auto
 3.07	3	1644	1644	Montijo	Primeira grande batalha da guerra contra Espanha.	swords	1	D	127	OM1 446; RR 1179; DE 166, 204; FA4 158; CH5 320, 338; CH6 34		
+hd2142	3	1644	1644	Nassau regressa	Maurício de Nassau volta à Holanda.	ship	0	D	127	RR 439; HG 1645		auto
+hd2143	3	1644	1644	Revoltas no Brasil holandês	Há insurreições nos territórios ocupados pelos holandeses.	flame	0	D	127	HG 1645		auto
+hd2144	3	1644	1644	Embaixada ao Japão	Parte de Lisboa uma embaixada ao Japão.	ship	0	D	128	CH5 472		auto
+hd2145	3	1644	1644	A Justa Aclamação	Francisco Velasco de Gouveia defende a legitimidade de D. João IV.	book	0	D	128	M4 119		auto
+hd2146	3	1644	1644	As Trovas de Bandarra	São impressas pela primeira vez as Trovas de Bandarra.	book	0	D	128	HG 1645		auto
 3.65	3	1645	1645	O monte das Tabocas	Os moradores de Pernambuco revoltam-se contra os holandeses e vencem a batalha do monte das Tabocas.	swords	0	D	128	OM1 484; RR 440; HG 1645; FA4 169; CH5 388		
+hd2147	3	1645	1645	Os passaportes	É instituído o sistema de passaportes reais.	scroll	0	D	128			a confirmar
+hd2149	3	1645	1645	Reconquistas no Brasil	São recuperadas várias zonas do Brasil aos holandeses.	flag	0	D	128	RR 1179		auto
+hd2150	3	1645	1645	Roma não reconhece	A Santa Sé continua a não reconhecer a nova monarquia.	church	0	D	128			a confirmar
+hd2153	3	1645	1645	Francisco Manuel de Melo	D. Francisco Manuel de Melo publica a história da revolta da Catalunha.	book	0	D	128	M4 333		auto
+hd2155	3	1645	1645	Marinho de Azevedo	Luís Marinho de Azevedo publica as Exclamações Políticas.	book	0	D	128	M4 120		auto
+hd2156	3	1646	1646	As Cortes de 1646	As Cortes tomam decisões importantes para a guerra.	ballot	0	D	128			a confirmar
+hd2157	3	1646	1646	Padroeira de Portugal	Nossa Senhora da Conceição é proclamada padroeira do reino.	church	0	D	128	M8 320		auto
+hd2158	3	1646	1646	Os jesuítas de Santos	Os jesuítas voltam a ser expulsos de Santos.	church	0	D	128			a confirmar
+hd2159	3	1646	1646	Vieira e a Inquisição	Vieira propõe que a Inquisição deixe de confiscar os bens dos condenados.	scroll	0	D	128			a confirmar
+hd2160	3	1646	1646	Sóror Violante do Céu	Sóror Violante do Céu publica as Rimas Várias.	book	0	D	128			a confirmar
+hd2161	3	1646	1646	Vieira em Paris e Haia	Vieira vai a Paris e a Haia tentar recuperar as terras perdidas.	scroll	0	D	128	M8 320; DE 1		auto
+hd2162	3	1646	1646	Lutas no Brasil	Continuam as lutas contra os holandeses no Brasil.	swords	0	D	128	M8 320; RR 1179; DE 337		auto
+hd2163	3	1647	1647	Tentativa de regicídio	Falha uma tentativa de matar D. João IV.	flame	0	D	128			a confirmar
+hd2164	3	1647	1647	Falta pão	Crise de cereais, sobretudo em Lisboa.	bell	0	D	128			a confirmar
+hd2165	3	1647	1647	Duarte da Silva preso	A Inquisição prende o mais influente negociante do reino.	church	0	D	128	M4 408; RR 451		auto
+hd2166	3	1647	1647	Os barbadinhos	Instalam-se em Portugal os capuchinhos franceses.	church	0	D	128			a confirmar
+hd2167	3	1647	1647	A liberdade dos índios	Uma lei proíbe escravizar os índios do Brasil.	scroll	0	D	128	OM1 ~487		auto
+hd2169	3	1647	1647	A Aula de Fortificação	É criada a Aula de Fortificação e Arquitetura Militar.	castle	0	D	128	M3 546		auto
+hd2170	3	1647	1647	A Academia dos Generosos	É fundada a Academia dos Generosos.	book	0	D	128	DE 312		auto
+hd2171	3	1647	1647	O Manifesto de Portugal	D. Francisco Manuel de Melo escreve o Manifesto de Portugal.	book	0	D	128	DE ~437		auto
+hd2172	3	1647	1647	Manifesto em latim	Frei Francisco de Santo Agostinho de Macedo defende Portugal na Europa.	book	0	D	128	FA4 153		auto
+hd2173	3	1647	1647	Acaba a Gazeta	Deixa de se publicar a primeira gazeta.	paper	0	D	128	DE 1		auto
+hd2174	3	1647	1647	249 navios	Num ano, os holandeses apresam 249 navios da carreira do Brasil.	ship	0	D	128			a confirmar
 3.08	3	1648	1648	Luanda	Salvador Correia de Sá recupera Luanda aos holandeses.	ship	0	D	128	OM1 ~507, ~512; HG 1645; DE 195; TG 124; FA4 194		
+hd2175	3	1648	1648	Olivença resiste	O marquês de Leganés cerca Olivença sem êxito.	castle	0	D	128	CH5 374		auto
+hd2176	3	1648	1648	Guararapes	Os luso-brasileiros vencem os holandeses na primeira batalha dos Guararapes.	swords	0	D	128	M8 320; RR 441; HG 1415; CH5 448		auto
+hd2179	3	1648	1648	Ajuste com a Holanda	Portugal e a Holanda tentam um acordo sobre o Brasil.	scroll	0	D	129			a confirmar
+hd2180	3	1648	1648	Vestefália	Portugal não consegue entrar na paz de Vestefália.	scroll	0	D	129	OM1 ~445; RR 6; HG 1415; TG 117		auto
+hd2181	3	1648	1648	Raposo Tavares parte	O bandeirante Raposo Tavares sai de São Paulo para uma enorme viagem pelo interior.	map	0	D	129	OM1 ~482		auto
+hd2182	3	1649	1649	O segundo Guararapes	Os holandeses voltam a ser vencidos nos Guararapes.	swords	0	D	129	RR 443; HG 1645; DE 174; CH5 452		auto
+hd2183	3	1649	1649	A Companhia do Brasil	É criada a Companhia Geral de Comércio do Brasil, que protege as frotas.	ship	0	D	129	M4 ~106		auto
+hd2184	3	1649	1649	Os príncipes ingleses no Tejo	Os príncipes Ruperto e Maurício refugiam-se no Tejo, o que traz conflitos com a república inglesa.	ship	0	D	129			a confirmar
+hd2186	3	1649	1649	Fénix da Lusitânia	Manuel Tomás publica Fénix da Lusitânia.	book	0	D	130			a confirmar
+hd2187	3	1649	1649	Summa Politica	Sebastião César de Meneses publica a Summa Politica.	book	0	D	130	M4 123		auto
+hd2188	3	1650	1650	Crise comercial	Começa uma crise comercial que dura dez anos.	coin	0	D	130			a confirmar
+hd2189	3	1650	1650	Mascate perdida	Mascate cai sob o domínio de Omã.	flag	0	D	130	HG 1645		auto
+hd2190	3	1650	1650	Guerra com Cromwell	A hostilidade de Cromwell leva à guerra com a Inglaterra.	ship	0	D	130	CH5 502		auto
+hd2191	3	1650	1650	Especiarias do Amazonas	Começam a aproveitar-se especiarias da Amazónia.	grapes	0	D	130			a confirmar
+hd2192	3	1650	1650	Negociações na Holanda	Sousa de Macedo negoceia com os holandeses.	scroll	0	D	130			a confirmar
+hd2194	3	1650	1650	A quinta parte	Sai a quinta parte da Monarquia Lusitana.	book	0	D	130			a confirmar
+hd2195	3	1651	1651	A grande bandeira	Raposo Tavares completa uma viagem que contorna quase todo o Brasil.	map	0	D	130			a confirmar
+hd2196	3	1651	1651	A vida de D. João de Castro	Jacinto Freire de Andrade publica a Vida de D. João de Castro.	book	0	D	130			a confirmar
+hd2198	3	1652	1652	Comendadores pagam	Comendadores e donatários passam a pagar impostos.	coin	0	D	130	M4 ~194; OM1 390; TG 106; CH11 635		auto
+hd2199	3	1652	1652	448 conventos	Há em Portugal 448 conventos.	church	0	D	130			a confirmar
+hd2200	3	1652	1652	A Relação da Baía	Volta a funcionar o tribunal da Relação da Baía.	scroll	0	D	130	OM1 ~492		auto
+hd2201	3	1652	1652	A Praia, capital	A Praia torna-se capital de Cabo Verde.	castle	0	D	130	OM1 ~504		auto
+hd2202	3	1652	1652	Kalutara	Os holandeses tomam uma fortaleza de Ceilão.	flag	0	D	130	M8 320; RR 1180		auto
+hd2203	3	1652	1652	Paz com Cromwell	Portugal procura a paz com Cromwell.	scroll	0	D	130			a confirmar
+hd2204	3	1652	1652	A Arte de Furtar	Aparece a Arte de Furtar, sátira atribuída a Vieira.	book	0	D	130			a confirmar
+hd2205	3	1652	1652	O juiz perfeito	Tomé de Velasco publica Iudex Perfectus.	book	0	D	130			a confirmar
+hd2206	3	1653	1653	Morre D. Teodósio	Morre o príncipe herdeiro D. Teodósio. D. Afonso passa a herdeiro.	crown	0	D	130			a confirmar
+hd2207	3	1653	1653	O novo herdeiro	As Cortes juram D. Afonso sucessor.	ballot	0	D	130			a confirmar
+hd2209	3	1653	1653	Estatutos	A universidade recebe novos estatutos.	book	0	D	130			a confirmar
 3.09	3	1654	1654	Pernambuco	Os holandeses são expulsos do Nordeste do Brasil.	ship	1	D	131	OM1 485; RR 443, 1179; HG 1645; DE 156, 174; TG 124; FA4 191		
+hd2211	3	1654	1654	O tratado de 1654	Portugal e a Inglaterra assinam um tratado de paz que dá grandes vantagens aos ingleses.	scroll	0	D	131	RR 1180; DE 152		auto
+hd2212	3	1654	1654	As Cortes continuam	Prosseguem as Cortes de Lisboa.	ballot	0	D	131			a confirmar
+hd2213	3	1654	1654	A Casa do Infantado	É criada a Casa do Infantado, para sustento dos filhos segundos do rei.	crown	0	D	131	M4 293; RR 453; TG 148; DE 133		auto
+hd2214	3	1654	1654	As Notícias Recônditas	Circula uma crítica aos métodos da Inquisição.	book	0	D	131	M4 209; FA5 212; CH5 496		auto
+hd2215	3	1655	1655	Aliança com Luís XIV	D. João IV faz aliança com Luís XIV.	scroll	0	D	131			a confirmar
+hd2216	3	1655	1655	Embaixador não reconhecido	Em Roma, Sousa Coutinho não é reconhecido como embaixador.	church	0	D	131			a confirmar
+hd2217	3	1655	1655	As Notícias de Portugal	Publicam-se as Notícias de Portugal de Severim de Faria.	book	0	D	131	M3 590; M4 ~32		auto
+hd2218	3	1655	1655	As Obras Métricas	D. Francisco Manuel de Melo publica a sua poesia.	book	0	D	131			a confirmar
 3.10	3	1656	1656	D. Luísa de Gusmão	Morre D. João IV e a rainha governa como regente.	crown	0	D	131	M4 404, 408; OM1 446; RR 453, 1180; HG 1645; DE 29, 267; FA4 ~149, 201		
+hd2219	3	1656	1656	A Companhia de Cacheu	É fundada a Companhia de Cacheu e Rios, para o tráfico de escravos.	ship	0	D	131	M4 208; OM1 ~462; RR 420; DE 254		auto
+hd2223	3	1656	1656	Blake no Tejo	A esquadra de Cromwell entra no Tejo a exigir a ratificação do tratado.	ship	0	D	131	RR 427		auto
+hd2224	3	1656	1656	A rainha Ginga	Faz-se a paz com a rainha Ginga, que se converte.	crown	0	D	131			a confirmar
+hd2225	3	1656	1656	A História Seráfica	Frei Manuel da Esperança publica a História Seráfica.	book	0	D	131	M2 302; CH5 525		auto
+hd2226	3	1657	1657	Olivença perdida	Os espanhóis tomam Olivença.	flag	0	D	131	RR 431; FA4 204; CH5 519		auto
+hd2227	3	1657	1657	Guerra com a Holanda	Os holandeses bloqueiam o Tejo durante três meses.	ship	0	D	131			a confirmar
+hd2228	3	1657	1657	O rei faz 14 anos	D. Afonso VI atinge a idade de governar, mas a regência continua.	crown	0	D	132			a confirmar
+hd2229	3	1657	1657	A Junta do Tabaco	É criada a Junta do Tabaco.	coin	0	D	132			a confirmar
+hd2230	3	1657	1657	O Hospital das Letras	D. Francisco Manuel de Melo escreve o Hospital das Letras.	book	0	D	132	M4 123		auto
+hd2232	3	1658	1658	Badajoz resiste	Falha o cerco português a Badajoz.	castle	0	D	132			a confirmar
+hd2233	3	1658	1658	Fim dos estancos	A Companhia do Brasil perde os seus monopólios.	coin	0	D	132			a confirmar
+hd2234	3	1658	1658	Ceilão perdido	Os holandeses tomam as últimas praças portuguesas de Ceilão.	flag	0	D	132	OM1 ~444; RR 444		auto
+hd2235	3	1658	1658	O Paraguai	Os paulistas atacam as missões do Paraguai.	flame	0	D	132			a confirmar
 3.11	3	1659	1659	As Linhas de Elvas	Os portugueses rompem o cerco espanhol a Elvas.	swords	0	D	132	OM1 446; RR 432, 1180; DE 166, 211; CH5 547; CH6 34		
+hd2236	3	1659	1659	O regimento dos linhos	É dado regimento à produção de linho.	scroll	0	D	132			a confirmar
+hd2237	3	1659	1659	O tabaco volta à coroa	É reposto o estanco do tabaco.	coin	0	D	132			a confirmar
+hd2238	3	1659	1659	Vulcões nos Açores	Há violentas erupções nos Açores.	quake	0	D	132			a confirmar
+hd2239	3	1659	1659	Os bens dos condenados	A Fazenda pode usar os bens confiscados pela Inquisição.	coin	0	D	132			a confirmar
+hd2241	3	1659	1659	A paz dos Pirenéus	Espanha e França fazem a paz sem incluir Portugal.	scroll	0	D	132	RR 425; TG 117; DE 1		auto
+hd2242	3	1659	1659	Rutura com a Suécia	Portugal corta relações com a Suécia.	scroll	0	D	132			a confirmar
+hd2244	3	1659	1659	Avisos para o Paço	Luís de Abreu e Melo publica Avisos para o Paço.	book	0	D	132	M4 376		auto
+hd2245	3	1660	1660	Morre Sousa Coutinho	Morre Francisco de Sousa Coutinho, o primeiro diplomata de carreira.	scroll	0	D	132			a confirmar
+hd2246	3	1660	1660	O papel selado	É criado o imposto do papel selado.	coin	0	D	132			a confirmar
+hd2247	3	1660	1660	Schomberg	Chega a Portugal o conde de Schomberg para comandar o exército.	helmet	0	D	132	RR 419; DE ~215; CH5 578		auto
 3.46	3	1661	1661	A paz com a Holanda	Portugal e as Províncias Unidas fazem a paz: os holandeses desistem do Brasil a troco de uma pesada indemnização.	scroll	0	D	132	OM1 ~377; RR 426, 443, 1180; DE 329		
+hd2248	3	1661	1661	Motim no Porto	O Porto amotina-se contra o papel selado.	flame	0	D	132			a confirmar
+hd2250	3	1661	1661	Ano estéril	Há fome em várias partes do reino.	bell	0	D	132			a confirmar
+hd2252	3	1661	1661	Contra os jesuítas	Rebeliões no Pará e Maranhão querem expulsar os jesuítas.	flame	0	D	132	OM1 611		auto
 3.12	3	1662	1662	Catarina de Bragança	A infanta casa com Carlos II de Inglaterra e leva no dote Tânger e Bombaim.	crown	1	D	132	OM1 ~456; RR 433, 454; HG 1541; DE 267; FA4 217, 218; CH6 6		
 3.66	3	1662	1662	O golpe de Castelo Melhor	Um golpe palaciano afasta a rainha regente e entrega o poder a D. Afonso VI, governado pelo conde de Castelo Melhor.	crown	0	D	133	M8 320; OM1 446; RR 433; DE 119; FA4 215		
+hd2254	3	1662	1662	Soldados ingleses	Chegam 2700 soldados ingleses para a guerra.	helmet	0	D	133			a confirmar
+hd2255	3	1662	1662	António Conti preso	É preso o favorito de D. Afonso VI.	crown	0	D	133			a confirmar
+hd2257	3	1662	1662	A Companhia do Brasil do Estado	A Companhia de Comércio do Brasil passa para o Estado.	ship	0	D	133			a confirmar
+hd2260	3	1662	1662	Sousa de Macedo secretário	António de Sousa de Macedo é secretário de Estado.	scroll	0	D	133			a confirmar
 3.47	3	1663	1663	O Ameixial	Depois de D. João de Áustria tomar Évora, o exército português vence-o no Ameixial e recupera a cidade.	swords	0	D	133	RR 435, 1180; DE 166; FA4 220, 221		
+hd2261	3	1663	1663	O Mercúrio Português	Começa a publicar-se o Mercúrio Português.	paper	0	D	133			a confirmar
+hd2264	3	1663	1663	A Junta do Comércio	É dado regimento à Junta do Comércio.	coin	0	D	133			a confirmar
+hd2265	3	1663	1663	D. Luísa retira-se	A rainha D. Luísa de Gusmão retira-se da corte.	crown	0	D	133			a confirmar
+hd2266	3	1663	1663	Cochim e Cananor	Os holandeses tomam Cochim e Cananor.	flag	0	D	133			a confirmar
+hd2267	3	1663	1663	O tratado com a Holanda	Portugal ratifica o tratado com a Holanda.	scroll	0	D	133			a confirmar
+hd2268	3	1663	1663	Os Singulares	A Academia dos Singulares volta a reunir.	book	0	D	133			a confirmar
+hd2269	3	1663	1663	A Europa Portuguesa	Publica-se a Europa Portuguesa de Faria e Sousa.	book	0	D	133			a confirmar
+hd2270	3	1664	1664	Castelo Rodrigo	Os portugueses vencem em Castelo Rodrigo.	swords	0	D	134	M4 ~176; M8 320; RR 1180; FA4 221		auto
+hd2271	3	1664	1664	As Cartas Familiares	D. Francisco Manuel de Melo publica as Cartas Familiares.	book	0	D	134			a confirmar
 3.13	3	1665	1665	Montes Claros	Vitória decisiva na guerra da Restauração.	swords	1	D	134	OM1 ~448; RR 1180; DE 166, 211; CH7 610		
+hd2272	3	1665	1665	Bombaim entregue	Bombaim é entregue aos ingleses.	flag	0	D	134	CH6 30		auto
+hd2274	3	1665	1665	Morre Filipe IV	Morre Filipe IV de Espanha.	crown	0	D	134			a confirmar
+hd2275	3	1665	1665	Ambuíla	Os portugueses vencem o rei do Congo em Ambuíla.	swords	0	D	134			a confirmar
+hd2276	3	1665	1665	Manuel Godinho	O padre Manuel Godinho relata a viagem por terra da Índia.	book	0	D	134	FA2 249		auto
+hd2277	3	1665	1665	O Fidalgo Aprendiz	Publica-se o Fidalgo Aprendiz.	book	0	D	134	M4 376		auto
+hd2278	3	1666	1666	Morre Francisco Manuel de Melo	Morre D. Francisco Manuel de Melo.	book	0	D	134			a confirmar
+hd2279	3	1666	1666	Morre D. Luísa	Morre a rainha D. Luísa de Gusmão.	crown	0	D	134			a confirmar
+hd2280	3	1666	1666	O casamento do rei	D. Afonso VI casa com Maria Francisca de Saboia.	crown	0	D	134	M4 ~409; OM1 ~446; RR 462; DE 94		auto
+hd2281	3	1666	1666	A Ásia Portuguesa	Faria e Sousa publica a Ásia Portuguesa.	book	0	D	134	FA2 27		auto
 3.14	3	1667	1667	Um rei afastado	D. Afonso VI é afastado do poder e o irmão, D. Pedro, torna-se regente.	crown	0	D	134	M4 349; OM1 ~448; RR 463, 464; HG 1645; DE 51; TG 131, 132		
+hd2282	3	1667	1667	Aliança com a França	D. Afonso VI faz aliança com Luís XIV contra Espanha.	scroll	0	D	134			a confirmar
+hd2284	3	1667	1667	Acaba o Mercúrio	Suspende-se o Mercúrio Português.	paper	0	D	134			a confirmar
 3.15	3	1668	1668	A paz com Espanha	Pelo Tratado de Lisboa, Espanha reconhece a independência portuguesa.	scroll	1	D	134	M4 400; OM1 380, ~445; RR 421, 427; HG 1541; DE 35, ~57; TG 99, 100		
 3.67	3	1668	1668	Um casamento anulado	O casamento de D. Afonso VI é anulado e a rainha, Maria Francisca de Saboia, casa com o cunhado, o regente D. Pedro.	crown	0	D	135	M4 410; RR 464; TG 117; FA4 261		
+hd2288	3	1668	1668	Os nobres em Espanha	Os nobres que fiquem em Espanha perdem os bens em Portugal.	scroll	0	D	135			a confirmar
+hd2290	3	1668	1668	D. Pedro herdeiro	As Cortes juram D. Pedro herdeiro.	ballot	0	D	135			a confirmar
+hd2291	3	1668	1668	Fim das décimas	São suspensas as décimas da guerra.	coin	0	D	135			a confirmar
+hd2292	3	1668	1668	Os oratorianos	Chega a Portugal a Congregação do Oratório.	church	0	D	135	HG 1541; TG 127; FA5 64; CH7 606		auto
+hd2293	3	1668	1668	O Homem da Corte	Duarte Ribeiro de Macedo publica Aristipo.	book	0	D	135			a confirmar
+hd2294	3	1668	1668	As cartas de Paris	Duarte Ribeiro de Macedo começa a enviar de Paris informações ao governo.	paper	0	D	135			a confirmar
+hd2296	3	1669	1669	Roma reconhece	O papa compromete-se a reconhecer a independência.	church	0	D	135			a confirmar
+hd2297	3	1669	1669	O embaixador em Roma	A Santa Sé aceita um embaixador português.	church	0	D	135			a confirmar
+hd2298	3	1669	1669	O tratado com a Holanda	Novo tratado com a Holanda.	scroll	0	D	135			a confirmar
+hd2299	3	1669	1669	As fortificações	Continua a cobrança para fortificar as fronteiras.	coin	0	D	136			a confirmar
+hd2300	3	1669	1669	Crise longa	Começa uma crise económica que dura até 1692.	coin	0	D	136			a confirmar
+hd2301	3	1669	1669	Afonso VI desterrado	D. Afonso VI é levado para a ilha Terceira.	crown	0	D	136			a confirmar
+hd2302	3	1669	1669	Os bispos confirmados	O papa confirma os bispos eleitos depois da Restauração.	church	0	D	136			a confirmar
+hd2303	3	1669	1669	Os Nemours	Duarte Ribeiro de Macedo escreve sobre a casa de Nemours.	book	0	D	136			a confirmar
+hd2304	3	1669	1669	Manuel Álvares Pegas	Começam os comentários às Ordenações de Álvares Pegas.	book	0	D	136	M4 121; TG 103		auto
+hd2305	3	1670	1670	As eleições municipais	Um alvará regula as eleições nos concelhos.	ballot	0	D	136			a confirmar
+hd2306	3	1670	1670	A bula do reconhecimento	O papa reconhece a Restauração.	church	0	D	136			a confirmar
+hd2307	3	1670	1670	O açúcar em crise	Chega ao auge a crise dos engenhos do Brasil.	coin	0	D	136	M8 8		auto
+hd2308	3	1670	1670	O conde D. Henrique	Duarte Ribeiro de Macedo escreve sobre a genealogia do conde D. Henrique.	book	0	D	136	FA1 133		auto
+hd2309	3	1670	1670	A Arte de Galanteria	D. Francisco de Portugal publica a Arte de Galanteria.	book	0	D	136			a confirmar
+hd2310	3	1670	1670	O Castrioto Lusitano	Frei Rafael de Jesus publica o Castrioto Lusitano.	book	0	D	136			a confirmar
+hd2311	3	1671	1671	O Regimento das Mercês	É publicado o Regimento das Mercês.	scroll	0	D	136	M4 230; M8 8; OM1 ~522		auto
+hd2312	3	1671	1671	O Mato Grosso	Luís Castilho de Almeida percorre o Norte do Mato Grosso.	map	0	D	136	OM1 ~591		auto
+hd2313	3	1671	1671	Esmeraldas e prata	Fernão Dias Pais Leme é incitado a procurar esmeraldas e prata.	map	0	D	136	M8 8; OM1 ~591		auto
+hd2314	3	1671	1671	Pungo-Andongo	Os portugueses conquistam Pungo-Andongo, em Angola.	castle	0	D	136	OM1 ~633		auto
+hd2315	3	1671	1671	André Nunes da Silva	Publicam-se as Poesias Várias de André Nunes da Silva.	book	0	D	136			a confirmar
+hd2316	3	1671	1671	A Destruição de Espanha	André da Silva Mascarenhas publica a Destruição de Espanha.	book	0	D	136			a confirmar
+hd2317	3	1672	1672	A Junta do Comércio	É alterado o regimento da Junta do Comércio.	coin	0	D	136			a confirmar
+hd2318	3	1672	1672	Contra o luxo	Nova lei contra o luxo.	scroll	0	D	136			a confirmar
+hd2319	3	1672	1672	Perseguição em Lisboa	A Inquisição persegue os cristãos-novos de Lisboa depois de um sacrilégio.	flame	0	D	136	M8 8		auto
+hd2320	3	1672	1672	Uma companhia de cristãos-novos	Os cristãos-novos propõem uma companhia para a Índia.	ship	0	D	136			a confirmar
+hd2321	3	1672	1672	O governador das esmeraldas	Fernão Dias recebe poderes para procurar esmeraldas.	map	0	D	136			a confirmar
+hd2322	3	1672	1672	A sexta parte	Sai a sexta parte da Monarquia Lusitana.	book	0	D	136			a confirmar
+hd2323	3	1673	1673	Conspiração por Afonso VI	Descobre-se uma conspiração para repor D. Afonso VI.	flame	0	D	136	RR 1180		auto
+hd2324	3	1673	1673	Santa Helena inglesa	A ilha de Santa Helena passa para a Inglaterra.	flag	0	D	136			a confirmar
+hd2325	3	1673	1673	Casais açorianos	Chegam ao Pará os primeiros açorianos para colonizar o Brasil.	ship	0	D	136			a confirmar
+hd2326	3	1674	1674	As Cortes dissolvidas	As Cortes são dissolvidas quando querem opinar sobre a despesa pública.	ballot	0	D	136			a confirmar
+hd2327	3	1674	1674	Afonso VI em Sintra	D. Afonso VI é encarcerado no palácio de Sintra.	crown	0	D	136			a confirmar
+hd2328	3	1674	1674	A Inquisição suspensa	Os inquisidores ficam suspensos.	church	0	D	136			a confirmar
+hd2329	3	1674	1674	Os armazéns	É dado regimento aos Armazéns da Guiné e Índia.	ship	0	D	136			a confirmar
+hd2330	3	1674	1674	Sabarabuçu	Fernão Dias Pais Leme e Borba Gato exploram o sertão.	map	0	D	136	OM1 ~591; RR 1180; DE 74		auto
+hd2331	3	1675	1675	O estanho	Novo regimento das minas de estanho.	factory	0	D	136			a confirmar
+hd2332	3	1675	1675	O conde da Ericeira	O conde da Ericeira é nomeado vedor da Fazenda e lança as manufaturas.	factory	0	D	136			a confirmar
+hd2333	3	1675	1675	As manufaturas	Multiplicam-se os investimentos industriais.	factory	0	D	136			a confirmar
+hd2334	3	1675	1675	Corsários em Angola	Organiza-se uma armada contra os corsários do Norte de Angola.	ship	0	D	136			a confirmar
+hd2336	3	1675	1675	A Nova Lusitânia	Francisco de Brito Freire publica a história da guerra brasílica.	book	0	D	137			a confirmar
+hd2337	3	1675	1675	As artes no reino	Duarte Ribeiro de Macedo escreve sobre a introdução das artes, isto é, da indústria.	book	0	D	137	M4 ~83; OM1 ~520; HG 1645		auto
+hd2338	3	1676	1676	A Baía metropolitana	A Baía torna-se arcebispado.	church	0	D	137	M8 321		auto
+hd2339	3	1676	1676	Rio e Olinda	São criados os bispados do Rio de Janeiro e de Olinda.	church	0	D	137	OM1 ~587; FA5 40		auto
+hd2340	3	1676	1676	A Nobiliarquia	Vilas Boas Sampaio publica a Nobiliarquia Portuguesa.	book	0	D	137	M4 333		auto
+hd2341	3	1677	1677	Contra o luxo	Nova lei contra o luxo.	scroll	0	D	137			a confirmar
+hd2342	3	1677	1677	O Maranhão	É criado o bispado do Maranhão.	church	0	D	137			a confirmar
+hd2343	3	1677	1677	A imperatriz Teodora	Duarte Ribeiro de Macedo escreve a vida de Teodora.	book	0	D	137			a confirmar
+hd2344	3	1677	1677	Vida de D. João I	D. Francisco Xavier de Meneses escreve a vida de D. João I.	book	0	D	137			a confirmar
+hd2345	3	1678	1678	A seda	O conde da Ericeira manda vir artífices de Itália para a seda.	factory	0	D	137			a confirmar
+hd2346	3	1678	1678	As amoreiras	Manda-se plantar amoreiras para a seda.	grapes	0	D	137			a confirmar
+hd2347	3	1678	1678	A Inquisição suspensa	O papa suspende o tribunal da Inquisição.	church	0	D	137	FA2 351		auto
+hd2348	3	1679	1679	Rever as Ordenações	Juntas de juristas começam a rever as leis.	scroll	0	D	137			a confirmar
+hd2349	3	1679	1679	O Portugal Restaurado	O conde da Ericeira publica a história da Restauração.	book	0	D	137			a confirmar
+hd2350	3	1679	1679	Os Sermões	Começam a ser publicados os Sermões de Vieira.	book	0	D	137	DE 329		auto
 3.48	3	1680	1680	A Colónia do Sacramento	Os portugueses fundam a Colónia do Sacramento, no rio da Prata, em frente a Buenos Aires. Será disputada com Espanha durante um século.	flag	0	D	137	OM1 ~598; RR 468, 1181; HG 1680; DE 196		
+hd2351	3	1680	1680	Cabo Verde e Cacheu	É criada a Companhia de Cabo Verde e Cacheu.	ship	0	D	137			a confirmar
+hd2352	3	1680	1680	O vinho do Porto	Cresce a exportação de vinho do Porto para a Inglaterra.	grapes	0	D	137	RR 1181		auto
+hd2353	3	1680	1680	Ajudá	Começa a fortaleza de São João Baptista de Ajudá.	castle	0	D	137	M5 292; OM1 ~630; CH6 112		auto
+hd2355	3	1680	1680	Cantão	Obtém-se o monopólio do comércio com Cantão.	ship	0	D	137			a confirmar
+hd2357	3	1680	1680	Morre Duarte Ribeiro de Macedo	Morre o diplomata e escritor.	book	0	D	137			a confirmar
+hd2358	3	1681	1681	Tratado provisório	Espanha devolve provisoriamente a Colónia do Sacramento.	scroll	0	D	138			a confirmar
+hd2359	3	1681	1681	A Inquisição volta	É restabelecido o Santo Ofício.	church	0	D	138			a confirmar
+hd2360	3	1681	1681	Os teatinos	Os teatinos abrem convento em Portugal.	church	0	D	138			a confirmar
+hd2361	3	1681	1681	A África Portuguesa	Publica-se a África Portuguesa de Faria e Sousa.	book	0	D	138			a confirmar
+hd2362	3	1682	1682	A companhia negreira	É fundada a companhia de escravos do Pará e Maranhão.	ship	0	D	138			a confirmar
+hd2363	3	1682	1682	Goiás	Bartolomeu Bueno da Silva percorre Goiás.	map	0	D	138	OM1 ~591		auto
+hd2364	3	1682	1682	Morre Frei António das Chagas	Morre o pregador Frei António das Chagas.	church	0	D	138	M8 321		auto
+hd2365	3	1682	1682	Morre Sousa de Macedo	Morre António de Sousa de Macedo.	book	0	D	138			a confirmar
 3.16	3	1683	1683	D. Pedro II	O regente torna-se rei.	crown	0	D	138	RR 465, 468; FA4 217, 261; CH8 118, 122		
+hd2368	3	1683	1683	Morre a rainha	Morre D. Maria Francisca de Saboia.	crown	0	D	138	M4 410; TG 130; FA4 ~242; CH6 150		auto
+hd2369	3	1683	1683	Goa invadida	O chefe marata Sambhaji invade o território de Goa.	flame	0	D	138			a confirmar
+hd2370	3	1683	1683	Poderes da Inquisição	O papa dá ao Santo Ofício jurisdição plena.	church	0	D	138			a confirmar
+hd2371	3	1683	1683	A sétima parte	Sai a sétima parte da Monarquia Lusitana.	book	0	D	138			a confirmar
+hd2372	3	1683	1683	Faíscas de Amor Divino	Frei António das Chagas publica Faíscas de Amor Divino.	book	0	D	138	M8 321		auto
+hd2373	3	1684	1684	Beckman	Manuel Beckman revolta-se em São Luís do Maranhão contra a companhia.	flame	0	D	138	M8 321		auto
+hd2374	3	1684	1684	Rebeliões no Norte	Rebeliões no Maranhão e Pará contra os jesuítas.	flame	0	D	138	OM1 611		auto
+hd2375	3	1684	1684	Mormugão	Decide-se abandonar Goa e construir nova capital em Mormugão.	castle	0	D	138			a confirmar
+hd2376	3	1684	1684	As Cartas Espirituais	Frei António das Chagas publica as Cartas Espirituais.	book	0	D	138			a confirmar
+hd2377	3	1685	1685	O vinho em crise	Há crise na exportação de vinho.	grapes	0	D	138			a confirmar
+hd2378	3	1685	1685	Castelo Melhor regressa	O conde de Castelo Melhor volta do exílio.	crown	0	D	138	M4 345; RR 463; FA4 238		auto
+hd2379	3	1685	1685	Macau perde o exclusivo	Macau deixa de ser o único porto do comércio externo da China.	flag	0	D	138			a confirmar
+hd2380	3	1685	1685	Quilengues	É criado o presídio de Quilengues, em Angola.	castle	0	D	138			a confirmar
+hd2381	3	1685	1685	Alexandre de Gusmão	Alexandre de Gusmão escreve sobre a educação das crianças.	book	0	D	138			a confirmar
+hd2382	3	1686	1686	Panos estrangeiros	É proibido usar panos estrangeiros.	scroll	0	D	138			a confirmar
+hd2383	3	1686	1686	Capuchinhos italianos	Fixam-se em Portugal os capuchinhos italianos.	church	0	D	138			a confirmar
+hd2384	3	1686	1686	Os morgados	Álvares Pegas publica um tratado sobre os morgados.	book	0	D	138			a confirmar
+hd2385	3	1686	1686	Manuel Bernardes	O padre Manuel Bernardes publica os Exercícios Espirituais.	book	0	D	138			a confirmar
+hd2386	3	1687	1687	D. Pedro casa	D. Pedro II casa com Maria Sofia de Neuburgo.	crown	0	D	138	M4 412; TG 133; DE 94; FA4 261		auto
+hd2387	3	1687	1687	Crise monetária	Há uma crise da moeda.	coin	0	D	138			a confirmar
+hd2388	3	1687	1687	O primeiro papel-moeda	Faz-se a primeira experiência de papel-moeda.	coin	0	D	138			a confirmar
+hd2389	3	1687	1687	Bissau	Começa uma fortaleza em Bissau.	castle	0	D	138			a confirmar
+hd2390	3	1687	1687	A companhia do Oriente	É fundada uma companhia para o comércio do Oriente e de Moçambique.	ship	0	D	138			a confirmar
+hd2391	3	1688	1688	A moeda quebrada	A moeda é desvalorizada.	coin	0	D	139			a confirmar
+hd2392	3	1688	1688	Contra o luxo	Nova lei contra o luxo.	scroll	0	D	139			a confirmar
+hd2393	3	1688	1688	Larache	Os marroquinos reconquistam Larache.	flag	0	D	139	M8 321		auto
+hd2394	3	1689	1689	Nasce D. João V	Nasce o infante D. João, futuro rei.	crown	0	D	139			a confirmar
+hd2395	3	1690	1690	Morre o conde da Ericeira	O conde da Ericeira suicida-se.	book	0	D	139			a confirmar
+hd2396	3	1690	1690	A companhia no Príncipe	A Companhia de Cacheu instala-se na ilha do Príncipe.	ship	0	D	139	M8 ~322		auto
+hd2397	3	1690	1690	Os Sermões Genuínos	Saem os Sermões Genuínos de Frei António das Chagas.	book	0	D	139			a confirmar
+hd2398	3	1691	1691	Fome no Brasil	Uma fome grave atinge o Brasil.	bell	0	D	139			a confirmar
+hd2399	3	1692	1692	As ferrarias	Novo regimento das ferrarias de Tomar e Figueiró.	factory	0	D	139	FA5 352		auto
+hd2400	3	1692	1692	A capitania de Bissau	É fundada a capitania de Bissau.	map	0	D	139			a confirmar
+hd2401	3	1692	1692	Matemática em Évora	A Universidade de Évora passa a ensinar matemática.	book	0	D	139			a confirmar
+hd2402	3	1692	1692	O Abecedário Real	Frei João dos Prazeres escreve sobre a educação dos príncipes.	book	0	D	139	M4 122		auto
 3.17	3	1693	1693	O ouro do Brasil	A descoberta de ouro em Minas Gerais enche os cofres da coroa.	gold	1	D	139	OM1 ~522; RR 488, 1181; HG 1717	Oliveira Marques data as descobertas de 1693–95; a cronologia de Rui Ramos regista ouro no rio da Casca e em Ouro Preto em 1692.	
+hd2403	3	1693	1693	D. Catarina regressa	A rainha viúva de Inglaterra, D. Catarina, volta a Lisboa.	crown	0	D	139			a confirmar
+hd2404	3	1693	1693	Santa Joana	O papa autoriza a veneração da princesa Santa Joana.	church	0	D	139			a confirmar
+hd2405	3	1693	1693	Expansão económica	Começa um período de expansão económica.	coin	0	D	139			a confirmar
+hd2408	3	1693	1693	A Política Predicável	Publica-se a Política Predicável de Frei Manuel dos Anjos.	book	0	D	139	M4 123		auto
+hd2410	3	1694	1694	A Ponta da Mina	É fundada uma fortaleza e alfândega na Guiné.	castle	0	D	140	M8 ~322		auto
+hd2412	3	1694	1694	Mombaça cercada	Os árabes cercam Mombaça.	castle	0	D	140			a confirmar
+hd2413	3	1694	1694	Luz e Calor	O padre Manuel Bernardes publica Luz e Calor.	book	0	D	140			a confirmar
+hd2414	3	1697	1697	D. Luís da Cunha	D. Luís da Cunha parte para Londres como enviado.	ship	0	D	140			a confirmar
+hd2415	3	1697	1697	Morre o padre Vieira	Morre na Baía o padre António Vieira.	church	0	D	140			a confirmar
+hd2416	3	1697	1697	Boileau	O conde da Ericeira traduz a Arte Poética de Boileau.	book	0	D	140			a confirmar
+hd2417	3	1697	1697	As últimas Cortes	Reúnem-se pela última vez as Cortes do Antigo Regime, para jurar o herdeiro.	ballot	0	D	140	M4 277; OM1 ~537; RR 416; TG 135		auto
+hd2419	3	1698	1698	A décima reduzida	É criado um imposto de 4,5%.	coin	0	D	140			a confirmar
+hd2420	3	1698	1698	Mombaça perdida	Os árabes de Omã conquistam Mombaça.	flag	0	D	140			a confirmar
+hd2421	3	1699	1699	Fim da companhia	A companhia do Oriente é extinta.	ship	0	D	140			a confirmar
+hd2422	3	1699	1699	Morre a rainha	Morre D. Maria Sofia de Neuburgo.	crown	0	D	140	FA4 261		auto
+hd2423	3	1699	1699	Nasce Pombal	Nasce Sebastião José de Carvalho e Melo.	crown	0	D	140			a confirmar
+hd2424	3	1699	1699	O Amazonas	França e Portugal resolvem a questão das terras a norte do Amazonas.	map	0	D	140			a confirmar
+hd2425	3	1699	1699	O ouro chega	Chegam a Lisboa 514 kg de ouro do Rio de Janeiro.	gold	0	D	140			a confirmar
+hd2426	3	1699	1699	O Viriato Trágico	Publica-se o Viriato Trágico de Brás Garcia de Mascarenhas.	book	0	D	140	DE 51		auto
+hd2427	3	1700	1700	Os quintos	Chegam às minas do Brasil os cobradores do quinto.	coin	0	D	140			a confirmar
+hd2428	3	1700	1700	Os franceses em Bissau	Os franceses tentam ocupar Bissau.	ship	0	D	140			a confirmar
+hd2429	3	1701	1701	Aliança com a França	D. Pedro II alia-se a Luís XIV e reconhece Filipe V.	scroll	0	D	140			a confirmar
+hd2430	3	1701	1701	A mendicidade	Novo decreto sobre a mendicidade.	scroll	0	D	140			a confirmar
+hd2431	3	1702	1702	O regimento das minas	É dado regimento às minas de ouro do Brasil.	gold	0	D	140	M8 ~322; HG 1703		auto
+hd2432	3	1702	1702	A Casa dos Quintos	É criada no Rio a casa de fundição do ouro.	gold	0	D	141	M8 ~322		auto
 3.18	3	1703	1703	Tratado de Methuen	Vinho português por panos ingleses: um acordo que marcará a economia por muito tempo.	grapes	1	D	141	OM1 ~526; RR 474, 475; HG 1703; DE 94, 131; TG 119, 135; FA5 337		
+hd2433	3	1703	1703	Rutura com a França	Portugal rompe com a França.	scroll	0	D	141			a confirmar
+hd2435	3	1703	1703	A Grande Aliança	Portugal entra na aliança com o Império, a Inglaterra e a Holanda.	scroll	0	D	141	M4 ~178; M8 ~322; RR 1181; HG 1703		auto
+hd2436	3	1703	1703	Timor	Estabelece-se um protetorado português em Timor.	map	0	D	141	DE 153		auto
+hd2451	3	1704	1704	A Guerra da Sucessão	Portugal entra na Guerra da Sucessão de Espanha.	swords	0	D	142	M4 ~193; OM1 ~609; DE 94		auto
+hd2452	3	1704	1704	O arquiduque em Lisboa	O arquiduque Carlos desembarca em Lisboa.	crown	0	D	142			a confirmar
+hd2453	3	1704	1704	A Beira e o Alentejo	Exércitos estrangeiros fazem violências na Beira e no Alentejo.	flame	0	D	143			a confirmar
+hd2454	3	1704	1704	O Serão Político	Frei Lucas de Santa Catarina publica o Serão Político.	book	0	D	143			a confirmar
+hd2455	3	1705	1705	Valência de Alcântara	As tropas portuguesas tomam Valência de Alcântara.	castle	0	D	143	RR 476; FA4 256; CH5 630; CH6 196		auto
 3.19	3	1706	1706	D. João V	Começa o reinado do rei magnânimo, pago com o ouro do Brasil.	crown	0		143	M4 ~413; OM1 ~537, ~540; RR 470, 474; HG 1717; DE 203, 440; TG 125, 135		
 3.68	3	1706	1706	Os portugueses em Madrid	Na guerra da Sucessão de Espanha, o marquês das Minas entra em Madrid com tropas aliadas e aclama o arquiduque Carlos.	swords	0	D	143	OM1 ~570; RR 476; DE 440; FA4 258		
+hd2458	3	1706	1706	Alcântara	Rende-se a fortaleza de Alcântara.	castle	0	D	143	M4 ~51; HG 1645; TG 119; DE 94		auto
+hd2461	3	1706	1706	Impostos sem Cortes	D. João V aumenta impostos sem consultar as Cortes.	coin	0	D	143	M4 ~53; OM1 ~540		auto
+hd2462	3	1706	1706	A Nova Floresta	Começa a publicar-se a Nova Floresta do padre Bernardes.	book	0	D	143	OM1 567; HG 1834		auto
 3.69	3	1707	1707	A guerra dos Emboabas	Em Minas Gerais, paulistas e recém-chegados do reino disputam as minas de ouro à força. O conflito dura até 1710.	flame	0	D	143	M4 ~177; OM1 ~570; RR 476; DE 440; FA5 285		
+hd2464	3	1707	1707	Almansa	As forças do arquiduque, com portugueses, são derrotadas em Almansa.	swords	0	D	143	OM1 ~570; RR 476; DE 440		auto
+hd2465	3	1707	1707	Serpa	Serpa capitula perante o duque de Osuna.	flag	0	D	143			a confirmar
+hd2466	3	1707	1707	O exército reorganizado	O exército é reorganizado.	helmet	0	D	143			a confirmar
+hd2468	3	1707	1707	Os anais dos jesuítas	O padre António Franco escreve os anais da Companhia em Portugal.	book	0	D	143			a confirmar
+hd2469	3	1708	1708	Contra o luxo	Uma lei reitera as antigas proibições de luxo.	scroll	0	D	144			a confirmar
+hd2470	3	1708	1708	D. João V casa	Em Viena, D. João V casa por procuração com D. Maria Ana de Áustria.	crown	0	D	144			a confirmar
+hd2471	3	1708	1708	As ordenanças	É dado regimento às ordenanças militares.	helmet	0	D	144			a confirmar
+hd2472	3	1708	1708	Fome	Há fome em todo o reino.	bell	0	D	144			a confirmar
+hd2473	3	1708	1708	A frota rica	Chega ao Tejo uma frota do Brasil com carga de 54 milhões de cruzados.	gold	0	D	144			a confirmar
+hd2474	3	1708	1708	Bissau arrasada	A fortaleza de Bissau é arrasada e a capitania extinta.	flag	0	D	144			a confirmar
+hd2475	3	1709	1709	O último patriarca	É nomeado pela última vez um patriarca para a Etiópia.	church	0	D	144			a confirmar
+hd2476	3	1709	1709	A passarola	Bartolomeu de Gusmão ensaia em Lisboa o seu aeróstato.	plane	0	D	144	OM1 ~558		auto
+hd2477	3	1709	1709	Conventos no Brasil	Novos conventos no Brasil passam a precisar de licença régia.	church	0	D	144			a confirmar
+hd2478	3	1709	1709	O Caia	As tropas portuguesas são derrotadas no Caia, perto de Badajoz.	swords	0	D	144	M4 ~177; RR 476		auto
+hd2479	3	1709	1709	Proibido emigrar	É proibida a emigração para o Brasil.	ship	0	D	144			a confirmar
+hd2480	3	1709	1709	O café em Cabo Verde	Começa a cultura do café em Cabo Verde.	grapes	0	D	144			a confirmar
+hd2481	3	1709	1709	Navegar pelo ar	Bartolomeu de Gusmão escreve sobre a possibilidade de navegar pelo ar.	plane	0	D	144			a confirmar
+hd2482	3	1710	1710	Castelo de Vide	Tropas espanholas atacam Castelo de Vide.	swords	0	D	144	FA5 336; CH6 223; CH7 599		auto
+hd2483	3	1710	1710	Soldos em atraso	Os soldos dos militares atrasam-se muito.	coin	0	D	144			a confirmar
+hd2484	3	1710	1710	Miranda perdida	Miranda do Douro cai nas mãos dos espanhóis.	flag	0	D	144			a confirmar
+hd2485	3	1710	1710	Corsários franceses no Brasil	Uma esquadra francesa ataca o litoral brasileiro.	ship	0	D	144	RR 1181		auto
+hd2486	3	1710	1710	Morre Manuel Bernardes	Morre o padre Manuel Bernardes.	book	0	D	144			a confirmar
+hd2487	3	1710	1710	Bebidas estrangeiras	É proibida a entrada de vinhos e aguardentes estrangeiros.	grapes	0	D	144			a confirmar
+hd2488	3	1710	1710	Vila Viçosa	Mais uma derrota portuguesa na guerra de Espanha.	swords	0	D	144			a confirmar
+hd2489	3	1710	1710	A guerra dos Mascates	Olinda e Recife enfrentam-se em Pernambuco.	flame	0	D	144	RR 1181		auto
+hd2491	3	1710	1710	Macau	É criada uma companhia de comércio com Macau.	ship	0	D	144			a confirmar
+hd2492	3	1710	1710	Os bairros do Porto	O Porto é dividido em três bairros.	map	0	D	144			a confirmar
+hd2493	3	1710	1710	O Oriente Conquistado	O padre Francisco de Sousa publica o Oriente Conquistado.	book	0	D	144			a confirmar
 3.20	3	1711	1711	O Rio saqueado	O corsário francês Duguay-Trouin toma o Rio de Janeiro e exige resgate.	ship	0	D	145	RR 487, 1181; HG 1645; TG 164; FA5 380; CH6 235		
+hd2494	3	1711	1711	Navios em frota	Os navios estrangeiros só podem ir ao Brasil integrados nas frotas.	ship	0	D	144	FA4 265		auto
+hd2495	3	1711	1711	Miranda recuperada	Miranda do Douro é recuperada.	flag	0	D	144	FA4 265		auto
+hd2496	3	1711	1711	Elvas cercada	Os espanhóis cercam Elvas.	castle	0	D	144			a confirmar
+hd2497	3	1711	1711	São Paulo, cidade	São Paulo torna-se cidade.	castle	0	D	144			a confirmar
+hd2499	3	1711	1711	Campo Maior resiste	Campo Maior resiste a um cerco espanhol.	castle	0	D	145	FA4 267		auto
+hd2500	3	1711	1711	A ilha das Cobras	Corsários franceses tomam a ilha das Cobras, no Rio.	flag	0	D	145			a confirmar
+hd2501	3	1712	1712	Os mesteres queixam-se	Os mesteres apresentam à Câmara de Lisboa um quadro negro da situação.	scroll	0	D	145			a confirmar
+hd2502	3	1712	1712	Sem degredados	Deixam de ser mandados degredados para o Brasil.	ship	0	D	145			a confirmar
+hd2503	3	1712	1712	Outra frota rica	Chega ao Tejo outra frota do Brasil, avaliada em 50 milhões.	gold	0	D	145			a confirmar
+hd2504	3	1712	1712	O armistício	Portugal assina em Utrecht um armistício com a França e a Espanha.	scroll	0	D	145	RR 476; DE 310; FA4 267		auto
+hd2506	3	1712	1712	Filosofia vigiada	O rei proíbe novidades no ensino da filosofia em Coimbra.	book	0	D	145			a confirmar
+hd2508	3	1712	1712	O Vocabulário de Bluteau	O padre Rafael Bluteau começa a publicar o seu grande dicionário.	book	0	D	145	OM1 ~556; RR 525		auto
 3.70	3	1713	1713	Utrecht	No congresso de Utrecht, Portugal faz a paz com a França, que reconhece a fronteira do Brasil a norte do Amazonas.	scroll	0	D	145	RR 1181; TG 135; DE 359; FA5 286		
+hd2509	3	1713	1713	A moeda cerceada	Reitera-se a proibição de moeda cerceada.	coin	0	D	145			a confirmar
+hd2511	3	1713	1713	Os oficiais da justiça	É dado regimento aos oficiais da justiça e da Fazenda.	scroll	0	D	145			a confirmar
+hd2512	3	1713	1713	O Desembargo do Paço	Muda o funcionamento do Desembargo do Paço.	scroll	0	D	145			a confirmar
+hd2513	3	1714	1714	Relações com a França	Reatam-se relações com a França.	scroll	0	D	145			a confirmar
+hd2514	3	1714	1714	Nasce D. José	Nasce o infante D. José, futuro rei.	crown	0	D	145			a confirmar
+hd2515	3	1714	1714	Crise comercial	Há uma crise comercial ligada ao Brasil.	coin	0	D	145			a confirmar
+hd2516	3	1715	1715	Contra os Turcos	O papa pede ajuda a D. João V contra os Turcos.	ship	0	D	145	FA4 268		auto
+hd2517	3	1715	1715	A paz com Espanha	Portugal faz a paz com Espanha em Utrecht.	scroll	0	D	146	RR 1181; HG 1807; DE 310		auto
+hd2518	3	1715	1715	A Gazeta de Lisboa	Começa a publicar-se a Gazeta de Lisboa.	paper	0	D	146	HG 1807		auto
+hd2519	3	1715	1715	A embaixada a Paris	O conde da Ribeira Grande entra em Paris com uma embaixada sumptuosa.	crown	0	D	146			a confirmar
+hd2520	3	1715	1715	O exército reduzido	O exército é reduzido.	helmet	0	D	146			a confirmar
+hd2521	3	1715	1715	A décima reduzida	Volta-se ao imposto de 4,5%.	coin	0	D	146			a confirmar
+hd2522	3	1715	1715	Vinho para Inglaterra	Cresce muito a exportação de vinho para a Inglaterra.	grapes	0	D	146	OM1 ~558; HG 1717; FA4 281		auto
+hd2523	3	1715	1715	As armas na Índia	Monterroio Mascarenhas relata os progressos das armas na Índia.	book	0	D	146			a confirmar
+hd2524	3	1715	1715	Rodrigues Leitão	Publica-se o Tratado Analítico de Manuel Rodrigues Leitão.	book	0	D	146			a confirmar
 3.49	3	1716	1716	O patriarcado de Lisboa	A pedido de D. João V, o papa cria o patriarcado de Lisboa, com uma corte eclesiástica de grande aparato.	church	0			OM1 ~545; RR 478, 1181; TG 136; FA5 38		
+hd2525	3	1716	1716	A armada em Itália	A armada portuguesa ajuda o papa contra os Turcos.	ship	0	D	146	OM1 ~570; DE 109; FA4 268; CH6 267		auto
+hd2528	3	1716	1716	O Sacramento devolvido	A Espanha entrega a Colónia do Sacramento.	flag	0	D	146	RR 1181; CH6 268		auto
+hd2529	3	1716	1716	Os Anónimos	Abre em Lisboa a Academia dos Anónimos.	book	0	D	146	HG 1717		auto
 3.21	3	1717	1717	Mafra	D. João V lança a primeira pedra do palácio-convento de Mafra.	palace	1		147	RR 481, 1181; HG 1717; DE ~443		
+hd2530	3	1717	1717	Duas Lisboas	Lisboa é dividida em Lisboa Ocidental e Oriental.	map	0	D	146			a confirmar
+hd2531	3	1717	1717	Alexandre de Gusmão	Alexandre de Gusmão é enviado a França.	scroll	0	D	146			a confirmar
+hd2532	3	1717	1717	As honras do patriarca	O patriarca de Lisboa recebe honras quase de cardeal.	church	0	D	146			a confirmar
+hd2533	3	1717	1717	Matapão	A armada portuguesa ajuda a vencer os Turcos no cabo Matapão.	ship	0	D	146	M8 ~322; OM1 ~533; DE 174; FA4 268		auto
+hd2534	3	1717	1717	Nasce D. Pedro	Nasce o infante D. Pedro, futuro marido de D. Maria I.	crown	0	D	146			a confirmar
+hd2535	3	1717	1717	O azeite	Volta a ser permitido exportar azeite.	grapes	0	D	146			a confirmar
+hd2536	3	1717	1717	Incêndio em Lisboa	Um grande incêndio destrói casas em Lisboa.	flame	0	D	146	OM1 ~533; DE ~443		auto
+hd2537	3	1717	1717	A futura Academia	Reúne-se pela primeira vez a futura Academia Real da História.	book	0	D	146	DE 174		auto
+hd2538	3	1717	1717	A História Insulana	O padre António Cordeiro publica a História Insulana.	book	0	D	146			a confirmar
+hd2539	3	1717	1717	A Arte de Navegar	Manuel Pimentel publica a Arte de Navegar.	book	0	D	146			a confirmar
+hd2540	3	1717	1717	A Biblioteca Joanina	Lança-se a primeira pedra da biblioteca da Universidade de Coimbra.	book	0	D	146	HG 1717		auto
+hd2541	3	1718	1718	A Gazeta Ocidental	Publica-se a Gazeta de Lisboa Ocidental.	paper	0	D	146			a confirmar
+hd2542	3	1718	1718	Índios escravizados	Uma carta régia permite escravizar índios antropófagos.	scroll	0	D	146			a confirmar
+hd2544	3	1718	1718	Os cruzadinhos	Cunham-se os pequenos cruzados.	coin	0	D	146			a confirmar
+hd2545	3	1718	1718	Nova Arte de Conceitos	Francisco Leitão Ferreira publica a Nova Arte de Conceitos.	book	0	D	146			a confirmar
+hd2546	3	1718	1718	Supico de Morais	Pedro Supico de Morais publica uma coleção de apotegmas.	book	0	D	146			a confirmar
+hd2547	3	1718	1718	A História do Futuro	Publica-se a História do Futuro do padre Vieira.	book	0	D	147			a confirmar
+hd2549	3	1719	1719	O Grão-Pará	O papa cria o bispado do Grão-Pará.	church	0	D	147	M8 ~322		auto
+hd2550	3	1719	1719	Sismo	Um violento tremor de terra atinge o Algarve e Lisboa.	quake	0	D	147			a confirmar
+hd2553	3	1719	1719	A patente de Gusmão	Bartolomeu de Gusmão obtém patente para a sua aeronave.	plane	0	D	147			a confirmar
+hd2554	3	1719	1719	Touros em Odivelas	A corte assiste a uma tourada em Odivelas.	crown	0	D	147			a confirmar
+hd2555	3	1719	1719	O bacalhau	Chega ao Tejo uma frota da Nova Inglaterra com bacalhau.	ship	0	D	147			a confirmar
+hd2556	3	1719	1719	Os ciganos	Uma lei manda expulsar os ciganos.	scroll	0	D	147			a confirmar
+hd2557	3	1719	1719	A caçada	O infante D. Francisco caça milhares de peças em Serpa.	crown	0	D	147			a confirmar
+hd2558	3	1719	1719	O engenheiro-mor	Manuel de Azevedo Fortes é engenheiro-mor do reino.	bridge	0	D	148			a confirmar
 3.22	3	1720	1720	Academia da História	É fundada a Academia Real da História Portuguesa.	book	0	D	148	OM1 ~556; HG 1717; DE 249, 251		
 3.50	3	1720	1720	A revolta de Vila Rica	Em Minas Gerais, os mineiros revoltam-se contra as casas de fundição que cobravam o quinto do ouro. O chefe, Filipe dos Santos, é executado.	flame	0	D	148	OM1 ~612; RR 489		
+hd2559	3	1720	1720	Ouro na Baía e no Mato Grosso	Começa a exploração de ouro na Baía e no Mato Grosso.	gold	0	D	148	OM1 ~585		auto
+hd2560	3	1720	1720	Fim da Companhia do Brasil	É extinta a Companhia Geral do Comércio do Brasil.	ship	0	D	148	M4 ~106		auto
+hd2561	3	1720	1720	Santos aberto	O porto de Santos é declarado aberto.	ship	0	D	148			a confirmar
+hd2563	3	1720	1720	Ouro confiscado	Todo o ouro do Brasil não declarado passa a ser confiscado.	gold	0	D	148			a confirmar
+hd2564	3	1720	1720	Passaporte para o Brasil	Só se pode emigrar para o Brasil com passaporte.	ship	0	D	148			a confirmar
+hd2565	3	1720	1720	O dobrão	Começa a cunhar-se o dobrão de ouro.	coin	0	D	148			a confirmar
+hd2566	3	1720	1720	O quinto	Começa a cobrar-se o quinto sobre o ouro.	coin	0	D	148			a confirmar
+hd2567	3	1720	1720	O chapéu cardinalício	Alexandre de Gusmão vai a Roma pedir o chapéu de cardeal para o patriarca.	church	0	D	148			a confirmar
+hd2568	3	1720	1720	O açúcar sem direitos	A exportação de açúcar fica isenta de direitos.	coin	0	D	148			a confirmar
+hd2569	3	1720	1720	O patriarca	O papa dá novos poderes ao patriarca de Lisboa.	church	0	D	148			a confirmar
+hd2570	3	1720	1720	O quinto por avença	O quinto volta a ser cobrado por avença.	coin	0	D	148			a confirmar
+hd2571	3	1720	1720	A peste de Marselha	Toma-se precauções no Algarve contra a peste de Marselha.	bell	0	D	148	HG 1732		auto
+hd2572	3	1720	1720	Manufaturas	Começa um surto manufatureiro.	factory	0	D	148			a confirmar
+hd2573	3	1720	1720	Frio com a França	Esfriam as relações com a França.	scroll	0	D	148	HG 1732; FA4 280		auto
+hd2574	3	1720	1720	Os Retóricos	É criada a Academia dos Retóricos.	book	0	D	148			a confirmar
+hd2576	3	1720	1720	Para Angola	Judeus e ciganos presos são enviados para Angola.	ship	0	D	148	OM1 ~531; HG 1807		auto
+hd2577	3	1720	1720	Os sobas	Vários sobas angolanos revoltam-se.	flame	0	D	148	RR 489		auto
+hd2578	3	1720	1720	A perda do dinheiro	Alexandre de Gusmão calcula a perda de dinheiro do reino.	coin	0	D	148	M4 236; DE 440		auto
+hd2579	3	1720	1720	Os engenheiros	Azevedo Fortes escreve sobre a formação dos engenheiros.	book	0	D	148			a confirmar
+hd2580	3	1720	1720	A ópera italiana	Apresenta-se provavelmente a primeira ópera italiana em Lisboa.	book	0	D	148			a confirmar
+hd2582	3	1721	1721	O sal de Setúbal	Mais de 40 navios holandeses entram em Setúbal para carregar sal.	ship	0	D	148			a confirmar
+hd2583	3	1721	1721	O comércio dos funcionários	Os altos funcionários do ultramar ficam proibidos de comerciar.	scroll	0	D	149			a confirmar
+hd2584	3	1721	1721	Os Laureados	Reúne-se em Santarém a Academia dos Laureados.	book	0	D	149			a confirmar
+hd2585	3	1721	1721	As freiras das Mónicas	As freiras do convento das Mónicas revoltam-se.	church	0	D	149	CH6 343		auto
+hd2586	3	1721	1721	Cabo Verde aberto	Os navios estrangeiros podem comerciar em Cabo Verde.	ship	0	D	149	FA5 259; CH6 396		auto
+hd2587	3	1721	1721	Aliança na Índia	Portugal e Inglaterra aliam-se na Índia.	scroll	0	D	149	RR 1181		auto
+hd2589	3	1721	1721	A Escada Mística	Frei Manuel Guilherme publica a Escada Mística de Jacob.	book	0	D	149	OM1 ~592; CH6 406		auto
+hd2590	3	1721	1721	Discursos Políticos	Publicam-se os Discursos Políticos de Duarte Ribeiro de Macedo.	book	0	D	149	DE 440		auto
+hd2591	3	1721	1721	Contador de Argote	D. Jerónimo Contador de Argote publica regras da língua portuguesa.	book	0	D	149	DE 85		auto
+hd2592	3	1721	1721	Os Apólogos Dialogais	Publicam-se os Apólogos Dialogais de D. Francisco Manuel de Melo.	book	0	D	149			a confirmar
+hd2593	3	1722	1722	O escudo de ouro	Cunha-se o escudo de 1600 réis.	coin	0	D	149			a confirmar
+hd2594	3	1722	1722	As casas de fundição	Restabelecem-se as casas de fundição de Vila Rica.	gold	0	D	149	M4 ~84		auto
+hd2595	3	1722	1722	Quilengues	Os angolanos são vencidos em Quilengues.	swords	0	D	149			a confirmar
+hd2596	3	1722	1722	O rei na Academia	D. João V assiste a uma sessão da Academia Real da História.	book	0	D	150			a confirmar
+hd2597	3	1722	1722	O enviado da China	Chega a Lisboa o primeiro enviado do imperador da China.	crown	0	D	150			a confirmar
+hd2598	3	1722	1722	Sismo no Algarve	Violento tremor de terra no Algarve.	quake	0	D	150	FA5 166		auto
+hd2599	3	1722	1722	O vidro de Coina	É criada a fábrica de vidro de Coina.	factory	0	D	150	M4 ~84; M8 ~322; DE 257		auto
+hd2600	3	1722	1722	O tabaco	O monopólio do tabaco é dado a um comerciante alemão.	coin	0	D	150	DE 440		auto
+hd2601	3	1722	1722	A Academia Médica	É criada uma academia de medicina.	book	0	D	150			a confirmar
+hd2602	3	1722	1722	As cartas geográficas	Azevedo Fortes escreve sobre como fazer mapas.	map	0	D	150	M4 414; FA5 144		auto
+hd2603	3	1723	1723	A lotaria dos enjeitados	Faz-se uma lotaria a favor das crianças enjeitadas.	coin	0	D	150			a confirmar
+hd2604	3	1723	1723	Caça aos corsários	Uma nau parte à caça de corsários ingleses.	ship	0	D	150			a confirmar
+hd2605	3	1723	1723	Morre Mariana Alcoforado	Morre Sóror Mariana Alcoforado.	church	0	D	150			a confirmar
+hd2606	3	1723	1723	Um cometa	Passa um cometa sobre Lisboa.	stars	0	D	150			a confirmar
+hd2607	3	1723	1723	Febre-amarela	Há um surto de febre-amarela em Lisboa.	bell	0	D	150			a confirmar
+hd2608	3	1723	1723	Ópera no Paço	Canta-se no Paço a ópera Le Ninfe del Tago.	book	0	D	150			a confirmar
+hd2609	3	1724	1724	A Companhia do Corisco	É criada a Companhia da Ilha do Corisco para o comércio com Angola.	ship	0	D	150	DE 27; FA2 77; CH6 342		auto
+hd2610	3	1724	1724	Gusmão foge	Perseguido pela Inquisição, Bartolomeu de Gusmão foge do país.	plane	0	D	150			a confirmar
+hd2611	3	1724	1724	Sismo	Forte abalo de terra em vários pontos do reino.	quake	0	D	150			a confirmar
+hd2612	3	1724	1724	O furacão	Um furacão afunda 62 navios no Tejo.	flame	0	D	150			a confirmar
+hd2613	3	1724	1724	O abade de Livry	Chega a Lisboa um novo embaixador francês.	scroll	0	D	150			a confirmar
+hd2614	3	1724	1724	A História Tripartida	Frei Agostinho de Santa Maria publica a História Tripartida.	book	0	D	150			a confirmar
+hd2617	3	1725	1725	Rutura com a França	Um incidente com o embaixador francês corta as relações por catorze anos.	scroll	0	D	150	M8 ~322; CH6 282		auto
+hd2619	3	1725	1725	Cunha Brochado	José da Cunha Brochado parte em missão especial.	scroll	0	D	150			a confirmar
+hd2620	3	1725	1725	Mazagão atacada	Os mouros atacam Mazagão.	castle	0	D	150			a confirmar
+hd2621	3	1725	1725	Os expostos	Num ano entram 1678 crianças expostas no Hospital de Todos-os-Santos.	church	0	D	150	FA5 145		auto
+hd2622	3	1725	1725	O porto de Lisboa	Entram em Lisboa 391 navios ingleses e muitos outros.	ship	0	D	150			a confirmar
+hd2623	3	1725	1725	Nasoni no Porto	Nicolau Nasoni começa a pintar a capela-mor da Sé do Porto.	church	0	D	150			a confirmar
+hd2624	3	1725	1725	Alcobaça	Acaba a construção da fachada de Alcobaça.	church	0	D	150			a confirmar
+hd2625	3	1725	1725	O ouro de Goiás	Começa a exploração do ouro de Goiás.	gold	0	D	150			a confirmar
+hd2626	3	1726	1726	A fundição de ferro	Abre uma fundição de ferro em Lisboa.	factory	0	D	150			a confirmar
+hd2627	3	1726	1726	As ferrarias	São reorganizadas as ferrarias de Tomar e Figueiró.	factory	0	D	150	M4 ~84		auto
+hd2628	3	1726	1726	O Arraial da Barra	É criado o primeiro arraial de Goiás.	gold	0	D	150			a confirmar
+hd2629	3	1726	1726	O Judeu preso	António José da Silva, o Judeu, é preso pela Inquisição.	church	0	D	150			a confirmar
+hd2630	3	1726	1726	Ribeiro Sanches foge	Perseguido pela Inquisição, Ribeiro Sanches deixa o país.	book	0	D	150	DE 178		auto
+hd2632	3	1727	1727	Bom Jesus	É fundada a vila do Bom Jesus, no Brasil.	castle	0	D	150			a confirmar
+hd2633	3	1727	1727	Embaixada a Pequim	A embaixada de Alexandre Metelo chega a Pequim.	crown	0	D	150	DE 257; CH6 426		auto
+hd2634	3	1727	1727	O Corpo de Deus	D. João V participa na procissão do Corpo de Deus.	church	0	D	150			a confirmar
+hd2635	3	1727	1727	Os casamentos ibéricos	Acertam-se os casamentos dos infantes portugueses e espanhóis.	crown	0	D	150			a confirmar
+hd2636	3	1727	1727	O café no Brasil	O café chega ao Brasil.	grapes	0	D	150			a confirmar
+hd2637	3	1727	1727	A primeira loja maçónica	Instala-se a primeira loja maçónica em Lisboa.	scroll	0	D	150			a confirmar
+hd2638	3	1727	1727	A oitava parte	Sai a oitava parte da Monarquia Lusitana.	book	0	D	150	M4 ~32; DE 368; FA5 410		auto
+hd2639	3	1727	1727	As rainhas de Portugal	D. José Barbosa publica um catálogo das rainhas.	book	0	D	150	M4 256; FA1 132; FA3 ~644		auto
+hd2640	3	1727	1727	Meditações	Frei Agostinho de Santa Maria publica meditações.	book	0	D	150			a confirmar
+hd2641	3	1727	1727	A Era	José Soares da Silva escreve sobre a era de César.	book	0	D	150			a confirmar
+hd2642	3	1728	1728	Rutura com Roma	D. João V corta relações com a Santa Sé por causa de um cardinalato.	church	0	D	150	FA4 278; CH6 291		auto
+hd2643	3	1728	1728	Nobres insubordinados	Há insubordinação de nobres.	crown	0	D	150			a confirmar
+hd2644	3	1728	1728	As Prosas de Bluteau	Bluteau publica as Prosas Portuguesas.	book	0	D	150			a confirmar
+hd2645	3	1728	1728	O Engenheiro	Azevedo Fortes publica O Engenheiro.	book	0	D	150			a confirmar
+hd2646	3	1728	1728	Últimos Fins do Homem	Publica-se a obra do padre Manuel Bernardes.	book	0	D	150			a confirmar
 3.23	3	1729	1729	Os diamantes	Confirma-se a descoberta de diamantes no Brasil.	gold	0	D	150	OM1 ~592; FA5 260; CH6 450		
+hd2648	3	1729	1729	As minas de ouro	Novo regimento das minas de ouro do Brasil.	gold	0	D	150			a confirmar
+hd2649	3	1729	1729	A troca das princesas	D. Maria Bárbara casa com o futuro rei de Espanha e D. José com uma infanta espanhola.	crown	0	D	151	OM1 ~600; RR 482; CH6 304		auto
+hd2651	3	1729	1729	Os impostos de Lisboa	O Senado de Lisboa pode regular os géneros taxados.	coin	0	D	151	CH6 372		auto
+hd2652	3	1729	1729	O contrabando	O Conselho Ultramarino manda travar o contrabando.	ship	0	D	151			a confirmar
+hd2653	3	1729	1729	Incêndio no tabaco	Um incêndio destrói o Estanco Real do Tabaco.	flame	0	D	151			a confirmar
+hd2654	3	1729	1729	A pólvora de Barcarena	É inaugurada a fábrica de pólvora de Barcarena.	factory	0	D	151	M4 ~84		auto
+hd2656	3	1729	1729	Os couros	Abrem novas fábricas de couros em Alenquer.	factory	0	D	151	M4 ~84; CH6 392		auto
+hd2657	3	1729	1729	A Mocidade Enganada	O padre Manuel Consciência publica a Mocidade Enganada.	book	0	D	151			a confirmar
+hd2658	3	1729	1729	A universidade	Francisco Leitão Ferreira publica notícias da história da universidade.	book	0	D	151	FA3 653		auto
+hd2659	3	1730	1730	Os bonecos	Abre a ópera de bonecos no Bairro Alto.	book	0	D	151			a confirmar
+hd2660	3	1730	1730	A Inquisição aperta	Intensifica-se a perseguição aos cristãos-novos.	flame	0	D	151			a confirmar
+hd2661	3	1730	1730	Os diamantes	É nomeado um superintendente para as minas de diamantes.	gold	0	D	151			a confirmar
+hd2662	3	1730	1730	Incêndio no Porto	Um grande incêndio destrói muitas casas no Porto.	flame	0	D	151			a confirmar
+hd2663	3	1730	1730	Memórias de D. João I	Publicam-se memórias do reinado de D. João I.	book	0	D	151			a confirmar
+hd2664	3	1730	1730	Crónica de D. Sebastião	O padre José Pereira Bayão publica a crónica de D. Sebastião.	book	0	D	151	M3 596; FA2 373		auto
+hd2665	3	1730	1730	Estímulo Prático	Publica-se uma obra de Frei Manuel Bernardes.	book	0	D	151	HG 1717		auto
+hd2666	3	1730	1730	A América Portuguesa	Sebastião da Rocha Pita escreve a história da América Portuguesa.	book	0	D	151	M3 546; OM1 567; TG 164; FA2 373		auto
+hd2668	3	1730	1730	A capela de S. João Baptista	É encomendada em Itália a capela de S. João Baptista para São Roque.	church	0	D	152	M4 25; HG 1717; FA5 455; CH6 364		auto
+hd2669	3	1730	1730	A basílica de Mafra	É sagrada a basílica de Mafra.	church	0	D	152	HG 1717; FA4 286; CH6 360		auto
 3.24	3	1731	1731	As Águas Livres	Começa o aqueduto que vai trazer água a Lisboa.	bridge	1	D	153	DE 442; FA5 235	O Em Datas data o início da obra de agosto de 1732.	
+hd2670	3	1731	1731	Cheias no Tejo	Grandes cheias no Tejo.	flame	0	D	152			a confirmar
+hd2671	3	1731	1731	Os Unidos	É fundada a Academia dos Unidos, em Torre de Moncorvo.	book	0	D	152			a confirmar
+hd2672	3	1731	1731	Os diamantes arrematados	As terras de diamantes passam a ser exploradas por contrato.	gold	0	D	152			a confirmar
+hd2673	3	1731	1731	Os operários de Mafra	Trabalham em Mafra mais de 15 mil operários.	factory	0	D	152			a confirmar
+hd2674	3	1731	1731	A Academia Bracarense	É fundada a Academia Bracarense.	book	0	D	152			a confirmar
+hd2675	3	1731	1731	O núncio cardeal	O papa faz cardeal o antigo núncio em Lisboa.	church	0	D	152			a confirmar
+hd2676	3	1731	1731	Os Clérigos	É aprovada a igreja dos Clérigos, no Porto.	church	0	D	152	HG 1717		auto
+hd2677	3	1731	1731	Indisciplina nos conventos	Multiplicam-se os casos de indisciplina conventual.	church	0	D	152			a confirmar
+hd2678	3	1731	1731	A Preciosa	Sóror Maria do Céu publica A Preciosa.	book	0	D	152			a confirmar
+hd2679	3	1731	1731	Os meninos da escola	Paulo Gomes da Silva Barbosa publica desafios para os alunos.	book	0	D	152			a confirmar
+hd2680	3	1732	1732	As mulheres do Brasil	Fica proibido às mulheres do Brasil virem para o reino.	scroll	0	D	153			a confirmar
+hd2681	3	1732	1732	A Torre dos Clérigos	Começa a igreja dos Clérigos, no Porto.	church	0	D	153	HG 1717; CH5 629		auto
+hd2683	3	1732	1732	Campo Maior	Um raio faz explodir o paiol de Campo Maior.	flame	0	D	153			a confirmar
+hd2684	3	1732	1732	Paz com Roma	Reatam-se as relações com a Santa Sé.	church	0	D	153			a confirmar
+hd2685	3	1732	1732	As academias militares	São criadas academias militares em Elvas e Almeida.	helmet	0	D	153			a confirmar
+hd2686	3	1732	1732	Loulé	Um sismo destrói parte de Loulé.	quake	0	D	153			a confirmar
+hd2687	3	1732	1732	A greve de Mafra	Os pedreiros de Mafra fazem greve.	factory	0	D	153			a confirmar
+hd2688	3	1732	1732	Diamantes na Baía	Descobrem-se diamantes na Baía.	gold	0	D	153	M8 ~322; RR 1181; HG 1717; DE 213		auto
+hd2689	3	1732	1732	A emigração preocupa	O Conselho Ultramarino alarma-se com a emigração para o Brasil.	ship	0	D	153			a confirmar
+hd2690	3	1732	1732	A população	Portugal tem cerca de 2 143 000 habitantes.	scroll	0	D	153			a confirmar
+hd2691	3	1732	1732	Tomás Pinto Brandão	Tomás Pinto Brandão publica os seus versos.	book	0	D	153			a confirmar
+hd2692	3	1732	1732	A História de Tânger	D. Francisco Xavier de Meneses escreve a História de Tânger.	book	0	D	153			a confirmar
+hd2693	3	1732	1732	Academia Universal	O padre Manuel Consciência publica uma obra de vária erudição.	book	0	D	153			a confirmar
+hd2694	3	1732	1732	Evidência Apologética	Azevedo Fortes publica a Evidência Apologética.	book	0	D	153			a confirmar
+hd2697	3	1733	1733	A torre da universidade	Fica pronta a torre da Universidade de Coimbra.	book	0	D	153			a confirmar
+hd2698	3	1733	1733	S. Francisco do Porto	Faz-se a talha dourada da igreja de S. Francisco, no Porto.	church	0	D	153			a confirmar
+hd2699	3	1733	1733	A primeira ópera portuguesa	Apresenta-se a primeira ópera portuguesa ao estilo italiano.	book	0	D	153	FA5 227		auto
+hd2700	3	1733	1733	O Parnaso Lusitano	Publica-se a poesia de Sóror Violante do Céu.	book	0	D	153			a confirmar
+hd2701	3	1733	1733	A Mulher Forte	Frei Jerónimo de Belém publica as Excelências da Mulher Forte.	book	0	D	153			a confirmar
+hd2703	3	1733	1733	D. Quixote	António José da Silva apresenta a Vida de D. Quixote.	book	0	D	153			a confirmar
+hd2704	3	1734	1734	Mazagão cercada	Mazagão é cercada durante quase um mês.	castle	0	D	153			a confirmar
+hd2705	3	1734	1734	Sismo	Fortes abalos em Faro e Portimão.	quake	0	D	154			a confirmar
+hd2706	3	1734	1734	Sem Entrudo	É proibido o Entrudo.	scroll	0	D	154			a confirmar
+hd2707	3	1734	1734	Morre Bluteau	Morre o padre Rafael Bluteau.	book	0	D	154	M4 389; FA5 370		auto
+hd2708	3	1734	1734	A capitação	É imposta a capitação nas zonas do ouro.	coin	0	D	154			a confirmar
+hd2709	3	1734	1734	Vidros estrangeiros	São proibidos os vidros estrangeiros.	scroll	0	D	154	FA5 358		auto
+hd2710	3	1734	1734	Incêndio na Rua Nova	Um incêndio destrói casas na Rua Nova de Almada.	flame	0	D	154			a confirmar
+hd2711	3	1734	1734	Uma fábrica francesa	O francês Robert Godin abre uma fábrica.	factory	0	D	154	FA5 371		auto
+hd2712	3	1734	1734	Nasce D. Maria I	Nasce a infanta D. Maria, futura rainha.	crown	0	D	154			a confirmar
+hd2713	3	1734	1734	O Cavaleiro de Oliveira	Perseguido pela Inquisição, o Cavaleiro de Oliveira deixa o país.	book	0	D	154	FA5 371		auto
+hd2714	3	1734	1734	O parecer do cardeal da Mota	O cardeal da Mota defende a criação de manufaturas.	factory	0	D	154			a confirmar
+hd2715	3	1734	1734	Ouro no Mato Grosso	Descobrem-se novas jazidas de ouro no Mato Grosso.	gold	0	D	154	M8 ~322; RR 1181		auto
+hd2716	3	1734	1734	Escravos nos diamantes	Trabalham nos diamantes do Cerro Frio 5000 a 6000 escravos.	gold	0	D	154			a confirmar
+hd2718	3	1734	1734	O menino nobre	Martinho de Mendonça escreve sobre a educação de um menino nobre.	book	0	D	154	M4 31; DE 110		auto
+hd2719	3	1734	1734	A Esopaida	António José da Silva apresenta a Esopaida.	book	0	D	154			a confirmar
+hd2720	3	1734	1734	A geografia histórica	Luís Caetano de Lima publica uma geografia dos Estados da Europa.	book	0	D	154	M4 ~62		auto
+hd2721	3	1735	1735	Os ourives	É dado regimento aos ourives.	gold	0	D	154			a confirmar
+hd2722	3	1735	1735	Morte aos falsários	Os falsificadores de ouro passam a ser punidos com a morte.	scroll	0	D	154			a confirmar
+hd2723	3	1735	1735	Crise com Espanha	Um incidente com o embaixador leva à rutura com Espanha.	scroll	0	D	154	CH6 1		auto
+hd2724	3	1735	1735	Resgatar cativos	Dois religiosos partem para resgatar portugueses cativos.	church	0	D	154			a confirmar
+hd2725	3	1735	1735	As promoções	Só se promove quem saiba ler e escrever.	helmet	0	D	154			a confirmar
+hd2726	3	1735	1735	A armada inglesa	Chega ao Tejo uma armada inglesa para apoiar Portugal.	ship	0	D	154			a confirmar
+hd2727	3	1735	1735	A mediação francesa	Aceita-se a mediação da França no conflito com Espanha.	scroll	0	D	154			a confirmar
+hd2728	3	1735	1735	O Príncipe para a coroa	A ilha do Príncipe passa para a coroa.	map	0	D	154			a confirmar
+hd2729	3	1735	1735	O Sacramento atacado	Os espanhóis atacam a Colónia do Sacramento.	swords	0	D	154			a confirmar
+hd2730	3	1735	1735	O auge do ouro	Começa o apogeu da produção de ouro do Brasil.	gold	0	D	154			a confirmar
+hd2731	3	1735	1735	A História Trágico-Marítima	Bernardo Gomes de Brito reúne os relatos de naufrágios.	book	0	D	154	FA3 576		auto
+hd2732	3	1735	1735	Sóror Maria do Céu	Publicam-se as Obras Várias de Sóror Maria do Céu.	book	0	D	154			a confirmar
+hd2733	3	1735	1735	Crónica de D. Pedro I	Publica-se a crónica de D. Pedro I.	book	0	D	154			a confirmar
+hd2734	3	1735	1735	O infante D. Luís	D. José de Portugal escreve a vida do infante D. Luís.	book	0	D	154			a confirmar
+hd2735	3	1735	1735	A História Genealógica	António Caetano de Sousa começa a História Genealógica da Casa Real.	book	0	D	154	OM1 ~556; HG 1727; DE 250		auto
+hd2736	3	1735	1735	Os Templários	Publicam-se memórias sobre os Templários.	book	0	D	154			a confirmar
+hd2737	3	1735	1735	Os Encantos de Medeia	António José da Silva apresenta os Encantos de Medeia.	book	0	D	154			a confirmar
+hd2738	3	1735	1735	Floresta Novíssima	O padre Manuel Consciência publica a Floresta Novíssima.	book	0	D	154			a confirmar
+hd2739	3	1735	1735	A Sé de Lamego	Nasoni restaura a Sé de Lamego.	church	0	D	154			a confirmar
+hd2740	3	1735	1735	O Teatro da Trindade	Lisboa já tem uma casa de ópera, a Academia de Música.	book	0	D	154	HG 1680; FA5 287		auto
+hd2741	3	1735	1735	Ordem nos conventos	Reprime-se a indisciplina nos conventos.	church	0	D	154	HG 1727		auto
 3.51	3	1736	1736	As secretarias de Estado	O governo é reorganizado em três secretarias de Estado: Reino, Negócios Estrangeiros e Guerra, e Marinha e Ultramar.	scroll	0	D	155	M4 416; RR 484, 1181; TG 138		
+hd2742	3	1736	1736	O transporte do ouro	O ouro e os diamantes têm de viajar nas naus da coroa.	gold	0	D	154			a confirmar
+hd2743	3	1736	1736	Os capitães-de-mar-e-guerra	É dado regimento aos capitães-de-mar-e-guerra.	ship	0	D	155			a confirmar
+hd2745	3	1736	1736	As coudelarias	Novas regras para as coudelarias.	scroll	0	D	155	M4 161		auto
+hd2746	3	1736	1736	Mazagão de novo	Mazagão volta a ser atacada.	castle	0	D	155			a confirmar
+hd2747	3	1736	1736	O tabaco estrangeiro	É proibido vender tabaco estrangeiro.	coin	0	D	155			a confirmar
+hd2748	3	1736	1736	O Rio Grande do Sul	É fundado o forte que marca o início do Rio Grande do Sul.	castle	0	D	155			a confirmar
+hd2749	3	1736	1736	Mandarim em Macau	Os chineses impõem um mandarim em Macau.	flag	0	D	155			a confirmar
+hd2750	3	1736	1736	Minas em Portugal	Há um surto mineiro nas zonas de Coimbra e Aveiro.	factory	0	D	155			a confirmar
+hd2751	3	1736	1736	Contra Methuen	Alexandre de Gusmão denuncia os efeitos do Tratado de Methuen.	scroll	0	D	155			a confirmar
+hd2753	3	1736	1736	A Ortografia	O padre Luís Caetano de Lima publica uma ortografia.	book	0	D	155			a confirmar
+hd2754	3	1737	1737	Mártires na China	Missionários são degolados na China.	church	0	D	155			a confirmar
+hd2755	3	1737	1737	Outro cometa	Observa-se um cometa em Lisboa.	stars	0	D	155			a confirmar
+hd2756	3	1737	1737	Paz com Espanha	Portugal e Espanha resolvem o incidente diplomático.	scroll	0	D	155			a confirmar
+hd2757	3	1737	1737	Relações com a França	Reatam-se as relações com a França.	scroll	0	D	155			a confirmar
+hd2758	3	1737	1737	D. Luís da Cunha em Paris	D. Luís da Cunha é nomeado embaixador em Paris.	scroll	0	D	155			a confirmar
+hd2759	3	1737	1737	Paz no Prata	Acaba o conflito armado no rio da Prata.	scroll	0	D	155	HG 1680; DE ~229		auto
+hd2760	3	1737	1737	Couros em Lisboa	Abre uma manufatura de couros em Lisboa.	factory	0	D	155			a confirmar
+hd2761	3	1737	1737	Guerras do Alecrim e Manjerona	António José da Silva apresenta a sua peça mais célebre.	book	0	D	155	HG 1680; DE ~229		auto
+hd2762	3	1737	1737	As marés	Jacob de Castro Sarmento publica uma teoria das marés.	book	0	D	155	DE 213		auto
+hd2763	3	1737	1737	Tratados vários	Publicam-se tratados do padre Bernardes.	book	0	D	155			a confirmar
+hd2764	3	1738	1738	Carvalho e Melo	Sebastião José de Carvalho e Melo torna-se familiar do Santo Ofício.	scroll	0	D	156			a confirmar
+hd2765	3	1738	1738	Caça aos mouros	Parte uma flotilha contra os navios mouros.	ship	0	D	156			a confirmar
+hd2766	3	1738	1738	A lotaria	A Misericórdia de Lisboa cria a lotaria.	coin	0	D	156			a confirmar
+hd2767	3	1738	1738	As Instruções de D. Luís da Cunha	D. Luís da Cunha analisa os males do reino.	book	0	D	156			a confirmar
+hd2768	3	1738	1738	O valor da moeda	O conde da Ericeira escreve sobre a moeda.	book	0	D	156			a confirmar
+hd2769	3	1738	1738	O Precipício de Faetonte	António José da Silva apresenta a sua última peça.	book	0	D	156			a confirmar
+hd2770	3	1739	1739	A lei dos tratamentos	Uma lei alarga o tratamento de excelência.	scroll	0	D	156	M4 300; RR 481		auto
+hd2772	3	1739	1739	Carvalho e Melo em Londres	Carvalho e Melo é enviado de Portugal em Londres.	scroll	0	D	156			a confirmar
+hd2773	3	1739	1739	As mercadorias do Oriente	A alfândega recusa mercadorias do Oriente vindas por outros países.	ship	0	D	156	FA5 381		auto
+hd2774	3	1739	1739	A sola estrangeira	Proíbe-se a sola estrangeira.	scroll	0	D	156			a confirmar
+hd2775	3	1739	1739	Baçaim perdida	Os maratas conquistam Baçaim e a província do Norte.	flag	0	D	156	M8 ~322; OM1 ~640		auto
+hd2776	3	1739	1739	Os franceses em Bissau	Os franceses tentam ocupar áreas de Bissau.	ship	0	D	156			a confirmar
+hd2777	3	1739	1739	O Judeu queimado	António José da Silva é queimado num auto de fé.	flame	0	D	156			a confirmar
+hd2778	3	1739	1739	Abalos em Portimão	Há abalos de terra em Portimão.	quake	0	D	156			a confirmar
+hd2779	3	1739	1739	O Solar de Mateus	É construído o Solar de Mateus, em Vila Real.	palace	0	D	156			a confirmar
+hd2780	3	1739	1739	Os Grandes de Portugal	António Caetano de Sousa publica memórias dos Grandes.	book	0	D	156	M2 299; M4 300; RR 481; TG 137		auto
+hd2782	3	1740	1740	O Expresso da Corte	Aparece em Lisboa um semanário de curiosidades.	paper	0	D	156	M4 10; OM1 ~637; HG 1717; DE 205		auto
+hd2783	3	1740	1740	Leis em Coimbra	São providas cadeiras da Faculdade de Leis.	book	0	D	156	DE 286; FA5 50		auto
+hd2784	3	1740	1740	O conde de Chavigny	Chega o novo representante da França.	scroll	0	D	156			a confirmar
+hd2785	3	1740	1740	Chaul perdida	Os maratas conquistam Chaul.	flag	0	D	156	OM1 641; RR 487		auto
+hd2786	3	1740	1740	O Senhor da Pedra	Começa a igreja do Senhor Jesus da Pedra, em Óbidos.	church	0	D	156			a confirmar
+hd2787	3	1740	1740	A sesta	Faz-se campanha em Lisboa a favor da sesta.	scroll	0	D	156			a confirmar
+hd2788	3	1741	1741	O vidro de Coina	A fábrica de vidros de Coina recebe privilégios.	factory	0	D	156	FA5 358		auto
+hd2789	3	1741	1741	O Mercúrio Político	Publica-se o Mercúrio Político e Histórico.	paper	0	D	156			a confirmar
+hd2790	3	1741	1741	Fim da Gazeta Ocidental	Termina a Gazeta de Lisboa Ocidental.	paper	0	D	156			a confirmar
+hd2791	3	1741	1741	O Colégio Patriarcal	É fundado o Colégio Patriarcal.	church	0	D	156	M8 ~322; RR 1181		auto
+hd2792	3	1741	1741	As Cartas do Cavaleiro de Oliveira	O Cavaleiro de Oliveira publica cartas.	book	0	D	156	DE ~53		auto
+hd2793	3	1741	1741	A cronologia dos papas	João Evangelista publica um suplemento de cronologia.	book	0	D	156			a confirmar
+hd2794	3	1741	1741	A Biblioteca Lusitana	Diogo Barbosa Machado começa a Biblioteca Lusitana.	book	0	D	156	OM1 ~556; DE 230		auto
+hd2795	3	1741	1741	A ruína do comércio	Carvalho e Melo escreve sobre as causas da ruína do comércio português.	book	0	D	156	CH6 304		auto
+hd2796	3	1741	1741	O Bom Jesus de Braga	Constrói-se o escadório do Bom Jesus de Braga.	church	0	D	156			a confirmar
+hd2797	3	1742	1742	Os bairros de Lisboa	São demarcados os bairros de Lisboa.	map	0	D	156			a confirmar
+hd2798	3	1742	1742	O rei paralisado	D. João V fica parcialmente paralisado.	crown	0	D	156			a confirmar
+hd2799	3	1742	1742	A rainha regente	D. Maria Ana assume a regência.	crown	0	D	156			a confirmar
+hd2800	3	1742	1742	O rei nas Caldas	D. João V vai às Caldas tratar-se.	crown	0	D	157			a confirmar
+hd2801	3	1742	1742	Os Meninos de Palhavã	D. João V reconhece os filhos ilegítimos, os Meninos de Palhavã.	crown	0	D	157			a confirmar
+hd2802	3	1742	1742	Morre Carlos Seixas	Morre o compositor Carlos Seixas.	book	0	D	157			a confirmar
+hd2803	3	1742	1742	O Orbe Celeste	Sóror Madalena da Glória publica o Orbe Celeste.	book	0	D	157			a confirmar
+hd2804	3	1742	1742	A Velhice	O padre Manuel Consciência publica mais uma obra.	book	0	D	157			a confirmar
+hd2805	3	1743	1743	O mação preso	É preso o venerável de uma loja maçónica de Lisboa.	scroll	0	D	157	FA5 66		auto
+hd2806	3	1743	1743	Carvalho e Melo regressa	Carvalho e Melo regressa de Londres.	ship	0	D	157	HG 1727; DE 116		auto
+hd2807	3	1743	1743	Morre o conde da Ericeira	Morre o 4.º conde da Ericeira.	book	0	D	157			a confirmar
+hd2809	3	1743	1743	As tábuas genealógicas	António Caetano de Sousa publica as séries dos reis em tábuas.	book	0	D	157	DE 250		auto
+hd2810	3	1743	1743	O repertório das Ordenações	Publica-se um repertório das Ordenações.	book	0	D	157			a confirmar
+hd2811	3	1743	1743	As obras de Ribeiro de Macedo	Reúnem-se as obras de Duarte Ribeiro de Macedo.	book	0	D	157			a confirmar
+hd2812	3	1743	1743	O palácio do Rio	Fica pronto o Palácio dos Governadores no Rio de Janeiro.	palace	0	D	157	FA5 318		auto
+hd2813	3	1743	1743	A matriz da Póvoa	Acaba a igreja matriz da Póvoa de Varzim.	church	0	D	157			a confirmar
+hd2814	3	1744	1744	A pauta de saída	É publicada uma pauta alfandegária de exportação.	coin	0	D	157			a confirmar
+hd2816	3	1744	1744	Maçons condenados	Num auto de fé são condenados 33 acusados de pertencer à maçonaria.	flame	0	D	157			a confirmar
+hd2817	3	1744	1744	O chafariz das Amoreiras	Começa a funcionar o chafariz das Amoreiras, ligado ao Aqueduto.	bridge	0	D	157	FA5 359; CH6 373		auto
+hd2818	3	1744	1744	A esgrima	Manuel Martins Firme publica um tratado de esgrima.	book	0	D	157			a confirmar
+hd2820	3	1744	1744	Lógica racional	Azevedo Fortes publica uma lógica contra os dogmas escolásticos.	book	0	D	157	M4 374		auto
+hd2821	3	1745	1745	Incêndio na Ribeira	Um incêndio destrói casas na Ribeira das Naus.	flame	0	D	158			a confirmar
+hd2822	3	1745	1745	Carvalho e Melo em Viena	Carvalho e Melo chega a Viena como enviado especial.	scroll	0	D	158	RR 496; DE 116; CH6 463		auto
+hd2823	3	1745	1745	O regimento das fronteiras	É dado regimento às fronteiras.	map	0	D	158			a confirmar
+hd2824	3	1745	1745	Os Aventureiros	É fundada em Santarém a Academia dos Aventureiros.	book	0	D	158			a confirmar
+hd2826	3	1745	1745	O Paço da Ribeira arde	Um incêndio destrói parte do Paço da Ribeira.	flame	0	D	158			a confirmar
+hd2827	3	1745	1745	Os poetas latinos	Publica-se uma recolha dos poetas portugueses que escreveram em latim.	book	0	D	158			a confirmar
+hd2829	3	1745	1745	O Mapa de Portugal	João Baptista de Castro publica o Mapa de Portugal Antigo e Moderno.	book	0	D	158	M4 14		auto
+hd2830	3	1745	1745	Santo Ildefonso	Nasoni faz o retábulo da igreja de Santo Ildefonso, no Porto.	church	0	D	158			a confirmar
+hd2831	3	1745	1745	S. Domingos de Lisboa	Ludovice projeta o altar-mor de S. Domingos, em Lisboa.	church	0	D	158	DE 168		auto
 3.71	3	1746	1746	O Verdadeiro Método de Estudar	Luís António Verney publica uma crítica demolidora do ensino da época e propõe novos métodos.	book	0	D	159	M4 343; OM1 ~553; RR 483; DE 323; FA5 424		
+hd2832	3	1746	1746	A Junta de Missões	É criada em São Paulo uma junta de missões.	church	0	D	158			a confirmar
+hd2833	3	1746	1746	Maria Bárbara rainha	A filha de D. João V torna-se rainha de Espanha.	crown	0	D	159	RR 490; CH6 304		auto
+hd2834	3	1746	1746	Açorianos para o Brasil	Os casais açorianos que queiram ir para o Brasil recebem ajuda.	ship	0	D	159			a confirmar
+hd2835	3	1746	1746	Santa Catarina	Decide-se colonizar Santa Catarina.	map	0	D	159	RR 1181		auto
+hd2836	3	1746	1746	Os Tirões Bracarenses	É fundada uma academia em Braga.	book	0	D	159			a confirmar
+hd2837	3	1746	1746	O sigilismo	Surge a querela do sigilismo, sobre o segredo da confissão.	church	0	D	159	M8 ~322; RR 1181		auto
+hd2841	3	1746	1746	De Paris a Lisboa	Pedro de Azevedo Tojal publica memórias de viagem.	book	0	D	160			a confirmar
+hd2842	3	1746	1746	A gramática latina	Frei Manuel Monteiro publica um novo método de latim.	book	0	D	160			a confirmar
+hd2843	3	1747	1747	As Necessidades	É sagrada a igreja do palácio das Necessidades.	church	0	D	160			a confirmar
+hd2844	3	1747	1747	A Sé de Mariana	Fica pronta a catedral de Mariana, no Brasil.	church	0	D	160	FA5 65		auto
+hd2845	3	1747	1747	O Congresso	Funda-se uma academia no palácio do marquês de Alegrete.	book	0	D	160			a confirmar
+hd2846	3	1747	1747	Morre o cardeal da Mota	Morre o cardeal da Mota, primeiro-ministro de facto.	church	0	D	160	M4 160; RR 484; TG 138; DE 10		auto
+hd2847	3	1747	1747	O correio com Espanha	Portugal e Espanha assinam uma convenção postal.	paper	0	D	160			a confirmar
+hd2848	3	1747	1747	Queluz	Começa a construção do palácio de Queluz.	palace	0	D	160			a confirmar
+hd2849	3	1747	1747	A capela de S. Roque	Monta-se em São Roque a capela de S. João Baptista.	church	0	D	160	DE 281; FA5 462; CH6 330		auto
+hd2850	3	1747	1747	A Academia de Liturgia	Frei Manuel do Cenáculo cria em Coimbra a Academia de Liturgia.	book	0	D	160			a confirmar
+hd2852	3	1747	1747	Elogios das rainhas	D. José Barbosa publica elogios das rainhas.	book	0	D	160	DE 133		auto
+hd2853	3	1748	1748	Esquadra para a Índia	Parte para a Índia uma esquadra de cinco naus.	ship	0	D	160			a confirmar
+hd2854	3	1748	1748	O Mato Grosso	É criada a capitania do Mato Grosso.	map	0	D	160	OM1 ~585		auto
+hd2855	3	1748	1748	O Colégio de S. Paulo	Lança-se a primeira pedra do Colégio de S. Paulo, em Coimbra.	book	0	D	160			a confirmar
+hd2856	3	1748	1748	Os Clérigos abrem	A igreja dos Clérigos abre ao culto.	church	0	D	160	CH5 629		auto
+hd2857	3	1748	1748	Rei Fidelíssimo	O papa dá a D. João V o título de Rei Fidelíssimo.	crown	0	D	160	M8 ~322; RR 479; TG 120; FA5 95		auto
+hd2858	3	1748	1748	O vidro na Marinha Grande	A fábrica de vidros passa de Coina para a Marinha Grande.	factory	0	D	160	M4 ~84; DE 257; FA5 359		auto
+hd2859	3	1748	1748	Os Sermões completos	Acaba a publicação dos Sermões de Vieira.	book	0	D	160			a confirmar
+hd2860	3	1748	1748	A Arte Poética	Cândido Lusitano publica a Arte Poética.	book	0	D	160	TG 136		auto
+hd2861	3	1748	1748	O Testamento Político	D. Luís da Cunha escreve o Testamento Político.	book	0	D	160	FA4 287		auto
+hd2862	3	1749	1749	Morre Azevedo Fortes	Morre o engenheiro-mor Manuel de Azevedo Fortes.	bridge	0	D	160	CH7 599		auto
+hd2863	3	1749	1749	O trapo	Proíbe-se exportar trapo, matéria-prima do papel.	paper	0	D	160	FA5 336		auto
+hd2864	3	1749	1749	Contra o luxo	É proibida a roupa bordada e as sedas estrangeiras.	scroll	0	D	160			a confirmar
+hd2865	3	1749	1749	Quatro mil açorianos	Contrata-se o transporte de quatro mil colonos açorianos para o Brasil.	ship	0	D	160			a confirmar
+hd2866	3	1749	1749	Morre D. Luís da Cunha	Morre em Paris D. Luís da Cunha.	scroll	0	D	160			a confirmar
+hd2867	3	1749	1749	O visconde de Vila Nova da Cerveira	O diplomata recebe plenos poderes para negociar com Espanha.	scroll	0	D	160	RR 1181		auto
+hd2868	3	1749	1749	Goiás	É criada a capitania de Goiás.	map	0	D	160	M8 ~322; RR 1181		auto
+hd2869	3	1749	1749	A história da Inquisição	Frei Pedro Monteiro publica a história da Inquisição.	book	0	D	160			a confirmar
+hd2870	3	1749	1749	O primeiro jornal do Porto	Publica-se o Zodíaco Lusitano.	paper	0	D	160			a confirmar
+hd2871	3	1749	1749	Desenvolver o reino	José Vaz de Carvalho defende uma política de desenvolvimento.	book	0	D	161			a confirmar
+hd2872	3	1749	1749	O discurso jurídico	Nicolau Xavier da Silva publica um discurso político.	book	0	D	161	FA5 360		auto
+hd2873	3	1749	1749	A Aula da Nobreza	Lemos Faria e Castro publica uma política moral e civil.	book	0	D	161	M4 232		auto
+hd2874	3	1749	1749	O índice geral	António Caetano de Sousa publica o índice da sua obra.	book	0	D	161	DE 250		auto
 3.25	3	1750	1750	Tratado de Madrid	Novas fronteiras na América do Sul. D. José sobe ao trono e chama Sebastião José de Carvalho e Melo.	map	1	D	161	M5 696; OM1 519, ~541; RR 460, 466; HG 1680; DE 58; TG 119		
+hd2876	3	1750	1750	A guerra guarani	Os índios dos Sete Povos resistem à demarcação de Madrid.	swords	0	D	162			a confirmar
+hd2877	3	1750	1750	Morre Azevedo Coutinho	Morre o secretário de Estado Marco António de Azevedo Coutinho.	scroll	0	D	162	CH8 592		auto
+hd2880	3	1750	1750	A baleia de Santa Catarina	É contratada a pesca da baleia em Santa Catarina.	ship	0	D	162			a confirmar
+hd2881	3	1750	1750	Ludovice, arquiteto-mor	João Frederico Ludovice é nomeado arquiteto-mor.	palace	0	D	162			a confirmar
+hd2882	3	1750	1750	O rei protetor	D. José torna-se protetor da universidade.	book	0	D	162			a confirmar
+hd2883	3	1750	1750	O quinto volta	Volta o imposto do quinto em vez da capitação.	coin	0	D	162	HG 1717		auto
+hd2884	3	1750	1750	Todos-os-Santos arde	O fogo destrói o Hospital de Todos-os-Santos.	flame	0	D	162	FA5 408; CH5 628; CH6 463		auto
+hd2885	3	1750	1750	O ouro esgota-se	Aparecem os primeiros sinais de crise nas minas do Brasil.	gold	0	D	162			a confirmar
+hd2886	3	1750	1750	A fábrica das sedas	A Fábrica das Sedas fica sob controlo do Estado.	factory	0	D	162	HG 1509; DE 267; FA5 373		auto
+hd2887	3	1750	1750	O parecer de Gusmão	Alexandre de Gusmão dá parecer sobre a lei do luxo.	scroll	0	D	162			a confirmar
+hd2888	3	1751	1751	Açúcar e tabaco	Baixam os direitos sobre o açúcar e o tabaco.	coin	0	D	162			a confirmar
+hd2889	3	1751	1751	O quinto do ouro	São dadas instruções para cobrar o quinto.	gold	0	D	162			a confirmar
+hd2890	3	1751	1751	Moedas do Brasil	O Brasil passa a cunhar moedas provinciais de ouro.	coin	0	D	162	CH6 8		auto
+hd2891	3	1751	1751	Os cornos nas portas	Uma lei castiga quem ponha cornos nas portas dos maridos enganados.	scroll	0	D	162			a confirmar
+hd2892	3	1751	1751	Os regimentos do Brasil	São dados regimentos à extração do tabaco e do açúcar.	scroll	0	D	162			a confirmar
+hd2893	3	1751	1751	Panos estrangeiros	Nova lei contra os panos estrangeiros.	scroll	0	D	162			a confirmar
+hd2894	3	1751	1751	Os depósitos públicos	É criada a Junta dos Depósitos Públicos.	coin	0	D	162	M8 ~322; OM1 ~497		auto
+hd2895	3	1751	1751	O monteiro-mor	É dado regimento ao monteiro-mor.	scroll	0	D	162			a confirmar
+hd2896	3	1751	1751	A refinação de açúcar	Abre em Lisboa a primeira refinaria de açúcar.	factory	0	D	162			a confirmar
+hd2897	3	1751	1751	Fogo no Paço	Há um incêndio no Palácio Real de Lisboa.	flame	0	D	162			a confirmar
+hd2898	3	1751	1751	Escravos do Brasil	Proíbe-se levar escravos do Brasil para colónias estrangeiras.	scroll	0	D	162			a confirmar
+hd2899	3	1751	1751	A Relação do Rio	É criado o tribunal da Relação do Rio de Janeiro.	scroll	0	D	162			a confirmar
+hd2900	3	1751	1751	A capela de S. João Baptista	É inaugurada em São Roque a capela de S. João Baptista.	church	0	D	162	M3 ~154		auto
+hd2901	3	1751	1751	De Re Logica	Verney publica De Re Logica.	book	0	D	162	DE 323; FA2 452		auto
+hd2902	3	1751	1751	O Amusement Périodique	O Cavaleiro de Oliveira publica o Amusement Périodique.	book	0	D	162	CH6 330		auto
+hd2904	3	1752	1752	Moçambique autónomo	Moçambique deixa de depender do Estado da Índia.	map	0	D	162	RR 1182		auto
+hd2905	3	1752	1752	A vistoria dos alimentos	Os alimentos passam a ser vistoriados por oficiais de saúde.	church	0	D	162			a confirmar
+hd2906	3	1752	1752	O português nas missões	Os missionários devem ensinar português aos índios.	book	0	D	162			a confirmar
+hd2907	3	1752	1752	A pauta das alfândegas	É publicada a pauta das alfândegas.	coin	0	D	162	HG 1717		auto
+hd2908	3	1752	1752	As amoreiras	Quem plante amoreiras recebe privilégios.	grapes	0	D	162			a confirmar
+hd2909	3	1752	1752	Matias Aires	Matias Aires publica as Reflexões sobre a Vaidade dos Homens.	book	0	D	162			a confirmar
+hd2910	3	1752	1752	António Pereira de Figueiredo	Publica um novo método de gramática latina.	book	0	D	162			a confirmar
+hd2911	3	1753	1753	O preço do tabaco	É regulado o preço do tabaco.	coin	0	D	162			a confirmar
+hd2912	3	1753	1753	A Companhia do Oriente	É fundada a Companhia do Comércio Oriental.	ship	0	D	163	DE ~53		auto
+hd2913	3	1753	1753	Embaixada a Pequim	A embaixada de Pacheco de Sampaio entra em Pequim.	crown	0	D	163	HG 1717; CH7 602		auto
+hd2914	3	1753	1753	Procurar minas	Fica livre a descoberta de minas na América.	gold	0	D	163			a confirmar
+hd2915	3	1753	1753	Uma fábrica	Manuel Leitão de Oliveira recebe privilégios para uma fábrica.	factory	0	D	163			a confirmar
+hd2916	3	1753	1753	O fabrico do tabaco	Regras para o fabrico do tabaco.	coin	0	D	163			a confirmar
+hd2917	3	1753	1753	A pólvora do Estado	A pólvora passa a ser fabricada pela Fazenda real.	factory	0	D	163			a confirmar
+hd2918	3	1753	1753	Contra os barbarescos	Naus partem contra os corsários do Norte de África.	ship	0	D	163			a confirmar
+hd2919	3	1753	1753	Os diamantes do rei	Os diamantes do Brasil passam a ser monopólio régio.	gold	0	D	163			a confirmar
+hd2920	3	1753	1753	Os Contos do Reino	São extintos os executores dos Contos do Reino.	coin	0	D	163			a confirmar
+hd2921	3	1753	1753	Contra as sátiras	Proíbe-se escrever ou publicar sátiras e libelos.	scroll	0	D	163			a confirmar
+hd2922	3	1753	1753	Vendedores estrangeiros	Os estrangeiros não podem vender pelas ruas.	scroll	0	D	163			a confirmar
+hd2923	3	1753	1753	Morre Alexandre de Gusmão	Morre Alexandre de Gusmão, inspirador do Tratado de Madrid.	scroll	0	D	163			a confirmar
+hd2924	3	1753	1753	O Príncipe	A ilha do Príncipe passa para a coroa.	map	0	D	163			a confirmar
+hd2925	3	1753	1753	Bissau	É restabelecida a capitania de Bissau.	map	0	D	163			a confirmar
+hd2926	3	1753	1753	A Imaculada Conceição	Há polémica sobre o dogma da Imaculada Conceição.	church	0	D	163			a confirmar
+hd2927	3	1753	1753	O Catecismo Histórico	Publica-se um catecismo histórico.	book	0	D	163	HG 1717		auto
+hd2928	3	1753	1753	A grandeza de Lisboa	Publica-se a obra de Marinho de Azevedo sobre Lisboa.	book	0	D	164			a confirmar
+hd2929	3	1753	1753	Cláudio Manuel da Costa	O poeta brasileiro publica Labirinto de Amor.	book	0	D	164			a confirmar
+hd2930	3	1753	1753	A escola de Mafra	Ganha importância a escola de escultura de Mafra.	church	0	D	164	HG 1717		auto
+hd2931	3	1754	1754	Controvérsias	É criada em Coimbra uma cadeira de Controvérsias.	book	0	D	164			a confirmar
+hd2932	3	1754	1754	Resgate em Argel	Os trinitários vão a Argel resgatar cativos.	church	0	D	164			a confirmar
+hd2933	3	1754	1754	Reunir as leis	Manda-se reunir todas as leis e ordens.	scroll	0	D	164			a confirmar
+hd2934	3	1754	1754	As cartas	Permite-se o jogo das cartas.	scroll	0	D	164			a confirmar
+hd2935	3	1754	1754	L'Eroe Cinese	Representa-se no teatro da corte a ópera L'Eroe Cinese.	book	0	D	164			a confirmar
+hd2936	3	1754	1754	A pólvora	Proíbe-se vender pólvora em casas particulares.	scroll	0	D	164			a confirmar
+hd2937	3	1754	1754	Morre D. Maria Ana	Morre a rainha viúva D. Maria Ana de Áustria.	crown	0	D	164			a confirmar
+hd2938	3	1754	1754	Os morgados	Uma lei regula a posse dos morgados.	scroll	0	D	164			a confirmar
+hd2939	3	1754	1754	O Conselho da Fazenda	É dado regimento ao Conselho da Fazenda.	coin	0	D	164			a confirmar
+hd2940	3	1754	1754	O Bom Gosto Refinado	Félix José da Costa publica uma obra sobre o bom gosto.	book	0	D	164			a confirmar
+hd2941	3	1754	1754	A Torre dos Clérigos	Começa a construção da Torre dos Clérigos.	church	0	D	164	HG 1717; DE 442		auto
 3.26	3	1755	1755	O Terramoto	A 1 de novembro, um sismo, um maremoto e incêndios destroem grande parte de Lisboa.	quake	1	D	164	M4 ~227; OM1 ~514, ~564; RR 501, 503; HG 1755; DE 21, ~53; FA4 310		
 3.52	3	1755	1755	A companhia do Grão-Pará	Pombal cria a Companhia do Grão-Pará e Maranhão, com o monopólio do comércio da Amazónia.	ship	0	D	164	OM1 ~529; RR 500, 567; TG 157; FA4 335		
+hd2942	3	1755	1755	Comércio livre em Moçambique	Decreta-se o comércio livre em Moçambique.	coin	0	D	164	OM1 634; HG 1759-1773		auto
+hd2943	3	1755	1755	As frotas	Regula-se a partida e chegada das frotas do Brasil.	ship	0	D	164			a confirmar
+hd2944	3	1755	1755	A Rua do Príncipe arde	Um incêndio destrói a Rua do Príncipe, junto ao Terreiro do Paço.	flame	0	D	164	RR 503; HG 1755; DE ~53; CH5 624		auto
+hd2945	3	1755	1755	Igrejas no Brasil	São criadas muitas igrejas no Brasil.	church	0	D	164			a confirmar
+hd2946	3	1755	1755	O Rio Negro	É criada a capitania do Rio Negro.	map	0	D	164			a confirmar
+hd2947	3	1755	1755	Casar com índias	Quem casar com índias não sofre qualquer desonra.	scroll	0	D	164			a confirmar
+hd2948	3	1755	1755	A Ordem da Trindade	É instituída no Porto a Ordem Terceira da Trindade.	church	0	D	164	M2 ~372; RR 500; FA4 335; CH8 593		auto
+hd2951	3	1755	1755	A Junta do Comércio	É abolida a Mesa do Bem Comum e volta a Junta do Comércio.	coin	0	D	164	RR 567; DE ~53		auto
+hd2954	3	1755	1755	Enterrar os mortos	Carvalho e Melo pergunta ao patriarca o que fazer aos mortos do terramoto.	church	0	D	164	TG 141		auto
+hd2955	3	1755	1755	Um donativo	Os mercadores pagam 4% para a reconstrução.	coin	0	D	164			a confirmar
+hd2956	3	1755	1755	Os furtos	Estabelece-se como julgar os furtos depois do terramoto.	scroll	0	D	164			a confirmar
+hd2957	3	1755	1755	Os vadios	Decreto contra os vadios e ociosos.	scroll	0	D	164			a confirmar
+hd2958	3	1755	1755	Forcas para os ladrões	Erguem-se forcas para os ladrões apanhados nas ruínas.	flame	0	D	164			a confirmar
+hd2959	3	1755	1755	A Casa dos Vinte e Quatro	Os mesteres são chamados a trabalhar nas obras.	factory	0	D	164			a confirmar
+hd2960	3	1755	1755	Novo sismo	A terra volta a tremer.	quake	0	D	164			a confirmar
+hd2961	3	1755	1755	Preces	Ordenam-se preces públicas por causa dos sismos.	church	0	D	164			a confirmar
+hd2962	3	1755	1755	A Ribeira das Naus	Manda-se reconstruir a Ribeira das Naus.	ship	0	D	164	DE 283		auto
+hd2963	3	1755	1755	O tombo da cidade	Mede-se e regista-se o que resta das ruas e edifícios.	map	0	D	164			a confirmar
+hd2964	3	1755	1755	Preços fixos	Proíbe-se subir os preços dos materiais e dos salários.	coin	0	D	164			a confirmar
+hd2965	3	1755	1755	Os navios vistoriados	Os navios do Tejo são vistoriados à procura de bens roubados.	ship	0	D	164			a confirmar
+hd2967	3	1755	1755	A carta de Luís XV	Luís XV escreve a D. José a lamentar o terramoto.	paper	0	D	165			a confirmar
+hd2968	3	1755	1755	O plano de Manuel da Maia	O engenheiro-mor apresenta o primeiro plano para reconstruir Lisboa.	map	0	D	165	DE 30		auto
+hd2969	3	1755	1755	O Amazonas	Incentiva-se a colonização na foz do Amazonas.	map	0	D	165	M8 324; RR 1182		auto
+hd2970	3	1755	1755	A Casa do Risco	A Casa do Risco substitui a Aula do Paço da Ribeira.	palace	0	D	165	HG 1755		auto
+hd2971	3	1755	1755	As Cartas Filológicas	Francisco de Pina e Melo publica as Cartas Filológicas.	book	0	D	165	HG 1867		auto
+hd2972	3	1755	1755	O Palácio Foz	Constrói-se o palácio dos marqueses de Castelo Melhor.	palace	0	D	165			a confirmar
+hd2973	3	1755	1755	A Lapa do Porto	Abre ao culto a capela da Lapa, no Porto.	church	0	D	165	M4 294; DE ~177		auto
 3.27	3	1756	1756	O Douro demarcado	Nasce a Companhia dos Vinhos do Alto Douro e a primeira região demarcada do mundo.	grapes	1	D	165	OM1 ~529; HG 1756; CH6 502		
+hd2974	3	1756	1756	Os índios vencidos	Os índios que se opunham à demarcação são vencidos.	swords	0	D	165			a confirmar
+hd2975	3	1756	1756	Os ciganos nas obras	Os ciganos são obrigados a trabalhar nas obras de Lisboa.	factory	0	D	165			a confirmar
+hd2976	3	1756	1756	Os salários	Nenhum trabalhador rural pode pedir mais do que no ano anterior.	coin	0	D	165	FA5 326		auto
+hd2977	3	1756	1756	Goa e os maratas	Os maratas derrotam os portugueses em Goa e morre o vice-rei.	swords	0	D	165			a confirmar
+hd2979	3	1756	1756	A conjura contra Carvalho e Melo	São condenados os implicados numa conjura contra o ministro.	flame	0	D	166			a confirmar
+hd2980	3	1756	1756	Corte-Real cai	O secretário de Estado Diogo de Mendonça Corte-Real é afastado.	scroll	0	D	166	M4 ~417; RR 505; FA5 1		auto
+hd2981	3	1756	1756	Carvalho e Melo no Reino	Carvalho e Melo passa a secretário de Estado do Reino.	scroll	0	D	166	M4 ~417; RR 505; HG 1756; FA4 304		auto
+hd2982	3	1756	1756	A fábrica de cal	Autoriza-se uma fábrica de cal em Lisboa.	factory	0	D	166			a confirmar
+hd2983	3	1756	1756	A pesca da baleia	É criada a Companhia de Pesca da Baleia.	ship	0	D	166	OM1 ~529		auto
+hd2984	3	1756	1756	O relatório da China	Pacheco de Sampaio relata a sua embaixada à China.	book	0	D	166			a confirmar
+hd2985	3	1756	1756	Santa Joana	É canonizada a princesa Joana.	church	0	D	166			a confirmar
+hd2986	3	1756	1756	A Arcádia Lusitana	É fundada a Arcádia Lusitana.	book	0	D	166	OM1 ~556		auto
+hd2987	3	1756	1756	Cristão-velho e cristão-novo	Ribeiro Sanches escreve sobre a origem dessa distinção.	book	0	D	166	OM1 ~556; RR 499; HG 1756; DE 174		auto
+hd2989	3	1756	1756	A vida do infante	Francisco José Freire escreve a vida do Infante D. Henrique.	book	0	D	166	RR 499		auto
+hd2990	3	1756	1756	O Planetário Lusitano	Eusébio da Veiga publica um almanaque astronómico.	book	0	D	166			a confirmar
 3.28	3	1757	1757	O motim do Porto	Taberneiros revoltam-se contra a companhia do Douro; a repressão é dura.	flame	0	D	166	OM1 ~529; RR 508; HG 1717; DE ~125, 168; FA4 317; CH6 510		
+hd2991	3	1757	1757	Os funcionários	Os funcionários podem deixar o serviço livremente.	scroll	0	D	166	OM1 ~629		auto
+hd2992	3	1757	1757	A pólvora muda	A fábrica de pólvora sai de Alcântara.	factory	0	D	166			a confirmar
+hd2993	3	1757	1757	As tesourarias	São extintas várias tesourarias de Lisboa.	coin	0	D	166	M4 155; HG 1755		auto
+hd2994	3	1757	1757	Uma fábrica do rei	Cria-se uma fábrica de cal régia.	factory	0	D	166			a confirmar
+hd2995	3	1757	1757	O bicho-da-seda	Os criadores de bicho-da-seda recebem privilégios.	grapes	0	D	166			a confirmar
+hd2997	3	1757	1757	A origem da seda	As peças de seda passam a indicar a origem.	factory	0	D	166			a confirmar
+hd2998	3	1757	1757	Os depósitos nulos	São anulados os depósitos feitos a particulares.	coin	0	D	166			a confirmar
+hd2999	3	1757	1757	Mais fábricas	Manda-se abrir fábricas de cal, tijolo e telha para a reconstrução.	factory	0	D	166			a confirmar
+hd3000	3	1757	1757	A Arcádia reúne	A Arcádia Lusitana tem a primeira sessão.	book	0	D	166			a confirmar
+hd3001	3	1757	1757	A Fábrica das Sedas	São confirmados os estatutos da Real Fábrica das Sedas do Rato.	factory	0	D	167	RR 567; TG 157; DE ~125; CH7 598		auto
+hd3002	3	1757	1757	A Torre do Tombo muda	O arquivo sai do castelo de São Jorge para São Bento.	book	0	D	167			a confirmar
+hd3003	3	1757	1757	O vinho do Douro	Toma-se medidas para manter a qualidade do vinho do Douro.	grapes	0	D	167			a confirmar
+hd3005	3	1757	1757	A seda isenta	A seda do reino fica livre de direitos.	factory	0	D	167			a confirmar
+hd3006	3	1757	1757	A enfiteuse	Uma lei muda as regras dos aforamentos.	scroll	0	D	167			a confirmar
+hd3007	3	1757	1757	Contra o contrabando	Medidas severas contra o contrabando.	ship	0	D	167			a confirmar
+hd3008	3	1757	1757	Os mercadores de retalho	É dado estatuto aos mercadores de retalho.	coin	0	D	167			a confirmar
 3.53	3	1758	1758	O atentado contra D. José	Na noite de 3 de setembro, a carruagem do rei é atingida a tiro. Pombal acusa os Távoras e os jesuítas.	flame	0	D	167	RR 509, 1182; HG 1759-1773; DE 269		
+hd3009	3	1758	1758	Comércio livre com Angola	Fica livre o comércio com Angola.	coin	0	D	167			a confirmar
+hd3010	3	1758	1758	Os direitos dos escravos	Fixam-se os direitos a pagar por cada escravo.	scroll	0	D	167			a confirmar
+hd3011	3	1758	1758	Seis faróis	Manda-se construir seis faróis na costa.	ship	0	D	167	HG 1759-1773		auto
+hd3014	3	1758	1758	A sola nacional	Proíbe-se a sola fabricada fora do reino.	scroll	0	D	167			a confirmar
+hd3015	3	1758	1758	As acusações aos jesuítas	São dadas como provadas as acusações de Pombal contra os jesuítas.	church	0	D	168			a confirmar
+hd3016	3	1758	1758	Os índios livres	Todos os índios do Brasil são declarados livres.	scroll	0	D	168			a confirmar
+hd3017	3	1758	1758	Reconstruir Lisboa	Uma lei regula a reedificação de Lisboa.	map	0	D	168			a confirmar
+hd3018	3	1758	1758	A Casa de Seguros	É dado regulamento à Casa de Seguros de Lisboa.	coin	0	D	168	DE 219		auto
+hd3019	3	1758	1758	Assalariados sem comércio	Os assalariados não podem comerciar.	scroll	0	D	168	HG 1759-1773		auto
+hd3020	3	1758	1758	Morre Maria Bárbara	Morre a rainha de Espanha, filha de D. João V.	crown	0	D	168	FA4 290		auto
+hd3022	3	1758	1758	Os quintos	Nova lei sobre os quintos.	coin	0	D	168			a confirmar
+hd3024	3	1758	1758	Buscas aos jesuítas	Começam as buscas às casas dos jesuítas depois do atentado.	church	0	D	168			a confirmar
+hd3025	3	1758	1758	Queluz cresce	Começa a segunda fase das obras de Queluz.	palace	0	D	168			a confirmar
 3.29	3	1759	1759	Távoras e Jesuítas	Depois do atentado contra D. José, os Távoras são executados e os jesuítas expulsos.	swords	1	D	168	OM1 ~543, ~560; RR 511; HG 1759-1773; DE 58; FA4 358, 366; FA5 425, 443		
+hd3026	3	1759	1759	Malagrida preso	São presos vários jesuítas, entre eles o padre Malagrida.	church	0	D	168	FA4 358		auto
+hd3028	3	1759	1759	Os bens sequestrados	Os bens dos jesuítas são sequestrados.	coin	0	D	168			a confirmar
+hd3029	3	1759	1759	Os chapéus de Tomar	É fundada a Real Fábrica de Chapéus de Tomar.	factory	0	D	168			a confirmar
+hd3030	3	1759	1759	Aveiro, cidade	Aveiro torna-se cidade.	castle	0	D	168			a confirmar
+hd3031	3	1759	1759	A Aula do Comércio	Começa a reforma do ensino com a Aula do Comércio.	book	0	D	168			a confirmar
+hd3032	3	1759	1759	O ensino do Estado	É criado o ensino secundário do Estado e extintas as escolas dos jesuítas.	book	0	D	168			a confirmar
+hd3033	3	1759	1759	A gramática proibida	É proibida a gramática latina do padre Manuel Álvares.	book	0	D	168	M3 407; M4 383		auto
+hd3034	3	1759	1759	Jesuítas suspensos	Os jesuítas ficam proibidos de confessar e pregar.	church	0	D	168			a confirmar
+hd3035	3	1759	1759	Conde de Oeiras	Carvalho e Melo recebe o título de conde de Oeiras.	crown	0	D	168	M4 ~415; OM1 ~571; RR 1182; HG 1759-1773		auto
+hd3036	3	1759	1759	Os Renascidos	É fundada na Baía a Academia Brasílica dos Renascidos.	book	0	D	168	M3 407; M4 375; HG 1717; CH8 590		auto
+hd3037	3	1759	1759	Morre António Caetano de Sousa	Morre o genealogista António Caetano de Sousa.	book	0	D	168			a confirmar
+hd3038	3	1759	1759	Mendonça Furtado	O irmão de Pombal assume um cargo central no governo.	scroll	0	D	168	M4 ~415; RR 1182; HG 1759-1773; DE 58		auto
+hd3039	3	1759	1759	Os professores régios	São nomeados os primeiros professores régios.	book	0	D	168			a confirmar
+hd3041	3	1759	1759	A Igreja da Memória	Lança-se a primeira pedra da Igreja da Memória, no local do atentado.	church	0	D	168	M4 375; TG 159; CH6 546; CH7 83		auto
+hd3042	3	1759	1759	A pastoral	O cardeal de Lisboa escreve sobre a expulsão dos jesuítas.	church	0	D	168	FA4 363		auto
+hd3043	3	1759	1759	A Companhia de Pernambuco	É criada a Companhia Geral de Pernambuco e Paraíba.	ship	0	D	168	OM1 ~598; TG 157		auto
+hd3044	3	1759	1759	Fim da Universidade de Évora	É extinta a Universidade de Évora, dos jesuítas.	book	0	D	168	OM1 ~560; RR 511; HG 1759-1773		auto
+hd3045	3	1759	1759	A conquista de Goa	Pina e Melo publica um poema épico sobre Goa.	book	0	D	168	M4 121		auto
+hd3046	3	1759	1759	A doutrina para meninos	Publica-se uma cartilha para ensinar a ler.	book	0	D	168			a confirmar
+hd3047	3	1759	1759	A educação da mocidade	Ribeiro Sanches escreve cartas sobre a educação.	book	0	D	168	M4 378; DE 174		auto
+hd3048	3	1759	1759	O Rossio	É demarcado o Rossio e dadas instruções para reconstruí-lo.	map	0	D	168	HG 1759-1773		auto
 3.54	3	1760	1760	Corte com Roma	O núncio é expulso de Lisboa e Portugal corta relações com a Santa Sé, que só serão retomadas dez anos depois.	church	0	D	168	OM1 ~574; RR 512; DE 103; FA4 375		
 3.72	3	1760	1760	A Intendência da Polícia	Pombal cria a Intendência-Geral da Polícia da Corte e do Reino, que vigia a ordem pública e os suspeitos.	scroll	0	D	168	M4 156; M8 324; TG 157; DE 311		
+hd3049	3	1760	1760	Os escravos de Angola	Regulam-se os direitos sobre os escravos saídos de Angola.	scroll	0	D	168			a confirmar
+hd3050	3	1760	1760	D. Maria casa	A princesa D. Maria casa com o tio, o infante D. Pedro.	crown	0	D	168			a confirmar
+hd3055	3	1760	1760	A Academia em Roma	Fecha a Academia de Portugal em Roma.	book	0	D	169	TG 142		auto
+hd3056	3	1760	1760	Morre Eugénio dos Santos	Morre um dos arquitetos da Lisboa pombalina.	palace	0	D	169			a confirmar
+hd3057	3	1760	1760	Peles e couros	As peles e couros do reino ficam isentos de impostos.	factory	0	D	169			a confirmar
+hd3058	3	1760	1760	Os executores	É dado regimento aos executores da Fazenda.	coin	0	D	169			a confirmar
+hd3059	3	1760	1760	Paz com Sunda	O vice-rei faz a paz com o rei de Sunda.	scroll	0	D	169			a confirmar
+hd3060	3	1760	1760	As ruas dos ofícios	Os mesteres são distribuídos pelas ruas da nova Baixa.	map	0	D	169	M4 ~49; OM1 ~531; RR 571; DE 206		auto
+hd3061	3	1760	1760	As tabernas do Porto	A Companhia dos Vinhos pode abrir tabernas no Porto.	grapes	0	D	169	M4 ~100; OM1 ~529		auto
+hd3062	3	1760	1760	A batata	A batata chega provavelmente a Portugal.	grapes	0	D	169			a confirmar
+hd3063	3	1760	1760	A História Universal	O padre João Baptista de Castro publica uma história universal.	book	0	D	169			a confirmar
+hd3064	3	1760	1760	Dançar à francesa	Publica-se uma arte de dançar à francesa.	book	0	D	169			a confirmar
 3.30	3	1761	1761	Sem escravos no reino	É proibido trazer escravos para Portugal continental. No império, a escravatura continua.	scroll	1	D	170	OM1 ~548; RR 529; FA5 152; CH7 251		
 3.55	3	1761	1761	O Colégio dos Nobres	Pombal funda em Lisboa o Real Colégio dos Nobres, para educar os filhos da nobreza nas ciências e nas línguas.	book	0	D	170	M4 ~370; RR 570, 1182; DE 119		
+hd3065	3	1761	1761	Manufaturas de latão	Incentivam-se as manufaturas de estanho e latão.	factory	0	D	170			a confirmar
+hd3066	3	1761	1761	O Tratado do Pardo	O Tratado do Pardo anula o de Madrid.	scroll	0	D	170			a confirmar
+hd3068	3	1761	1761	Os cristãos da Índia	Os cristãos da Índia ficam iguais aos naturais do reino.	scroll	0	D	170			a confirmar
+hd3069	3	1761	1761	Os índios livres	Confirma-se a total liberdade dos índios do Brasil.	scroll	0	D	170			a confirmar
+hd3070	3	1761	1761	Fim dos monopólios das corporações	As corporações perdem o monopólio do fabrico e da venda.	coin	0	D	170	OM1 ~585; RR 1182; DE 211; FA5 350		auto
+hd3071	3	1761	1761	O café	O café fica isento de direitos.	grapes	0	D	170			a confirmar
+hd3072	3	1761	1761	A cana no Maranhão	É proibido plantar cana no Maranhão.	grapes	0	D	170	OM1 ~548		auto
+hd3073	3	1761	1761	O Piauí	É criada a capitania do Piauí.	map	0	D	170			a confirmar
+hd3076	3	1761	1761	Malagrida queimado	O padre Malagrida é executado num auto de fé no Rossio.	flame	0	D	170	RR 512; DE 54; FA4 392; CH7 83		auto
+hd3077	3	1761	1761	A pureza dos vinhos	Um edital protege a pureza dos vinhos de exportação.	grapes	0	D	170	HG 1756		auto
+hd3078	3	1761	1761	A alfândega de Luanda	É criada uma alfândega em Luanda.	coin	0	D	170	M4 234; HG 1756		auto
+hd3079	3	1761	1761	Escala em Angola	Os navios vindos da Índia têm de fazer escala em Angola.	ship	0	D	170			a confirmar
+hd3080	3	1761	1761	Os ofícios hereditários	Uma lei combate a herança dos ofícios públicos.	scroll	0	D	170			a confirmar
+hd3081	3	1761	1761	Os bens dos jesuítas	Os bens dos jesuítas passam para a coroa.	coin	0	D	170			a confirmar
+hd3082	3	1761	1761	O Erário Régio	Grande reforma das finanças: cria-se o Erário Régio.	coin	0	D	170	RR 570; TG 158; CH7 131		auto
+hd3083	3	1761	1761	A Retórica	É criada uma aula de Retórica em Coimbra.	book	0	D	170	OM1 ~560		auto
+hd3084	3	1761	1761	A Gazeta Literária	Publica-se a Gazeta Literária.	paper	0	D	170			a confirmar
+hd3085	3	1761	1761	O Postilhão de Apolo	Reúnem-se poemas dos séculos XVII e XVIII.	book	0	D	170	OM1 ~557		auto
+hd3086	3	1761	1761	Em defesa das mulheres	Gertrudes Margarida de Jesus publica uma carta em defesa das mulheres.	book	0	D	170	HG 1759-1773; TG 122; CH6 1; CH7 136		auto
 3.31	3	1762	1762	A Guerra Fantástica	Espanha invade Portugal; o conde de Lippe reorganiza o exército.	swords	0	D	170	RR 514, 515; HG 1727; FA4 399, 400; FA5 289; CH7 22, 32		
+hd3087	3	1762	1762	As carruagens	Proíbem-se em Lisboa carruagens de mais de duas bestas.	scroll	0	D	170			a confirmar
+hd3088	3	1762	1762	A pressão	Espanha e França pressionam Portugal a romper com a Inglaterra.	scroll	0	D	170			a confirmar
+hd3089	3	1762	1762	Mais tropas	Aumentam os efetivos dos regimentos.	helmet	0	D	170			a confirmar
+hd3090	3	1762	1762	A guerra começa	Retiram-se os embaixadores e começam as hostilidades.	swords	0	D	170			a confirmar
+hd3092	3	1762	1762	A décima	Relança-se a décima para pagar a guerra.	coin	0	D	170			a confirmar
+hd3094	3	1762	1762	O Sacramento perdido	Os espanhóis tomam a Colónia do Sacramento.	flag	0	D	170	DE 196		auto
+hd3095	3	1762	1762	O armistício	Portugal e Espanha fazem um armistício.	scroll	0	D	170	RR 515; FA5 289; CH7 50		auto
+hd3096	3	1762	1762	Acaba a Gazeta	A Gazeta de Lisboa é suspensa por quinze anos.	paper	0	D	170	M4 ~193; CH7 31		auto
+hd3097	3	1762	1762	A eloquência do púlpito	Frei Sebastião de Santo António escreve sobre a pregação.	book	0	D	170			a confirmar
+hd3098	3	1762	1762	A cirurgia	Lima Bezerra publica memórias sobre a cirurgia.	book	0	D	171			a confirmar
+hd3099	3	1762	1762	Teatro lírico no Porto	Inaugura-se o primeiro teatro lírico do Porto.	book	0	D	171			a confirmar
 3.56	3	1763	1763	A paz de Paris	Acaba a Guerra dos Sete Anos. Espanha devolve as terras ocupadas em Portugal e no Brasil.	scroll	0	D	171	OM1 ~575; RR 515, 1182; FA4 403		
+hd3100	3	1763	1763	O Rio, capital	O Brasil passa a vice-reino com capital no Rio de Janeiro.	map	0	D	171			a confirmar
+hd3102	3	1763	1763	Morre Carlos Mardel	Morre o arquiteto Carlos Mardel.	palace	0	D	171	HG 1727; CH7 602		auto
+hd3103	3	1763	1763	Demolir as barracas	Manda-se demolir as barracas levantadas depois do terramoto.	map	0	D	171			a confirmar
+hd3104	3	1763	1763	O Hebdomadário	Publica-se o Hebdomadário Lisbonense.	paper	0	D	171	M4 138		auto
+hd3105	3	1763	1763	A ponte de Amarante	É destruída a ponte romana de Amarante.	bridge	0	D	171			a confirmar
+hd3106	3	1763	1763	Os Clérigos prontos	Acabam as obras da igreja dos Clérigos.	church	0	D	171	CH5 629		auto
+hd3107	3	1763	1763	Crise	Começa uma grave crise económica.	coin	0	D	171			a confirmar
+hd3108	3	1763	1763	538 casas religiosas	Há 538 casas de ordens religiosas.	church	0	D	171			a confirmar
+hd3109	3	1763	1763	Ribeiro Sanches	Ribeiro Sanches publica obras de medicina e sobre a América.	book	0	D	171	M4 ~370; OM1 ~553; RR 598; HG 1502		auto
+hd3110	3	1764	1764	O Arsenal	É criado o Arsenal Real do Exército.	helmet	0	D	171			a confirmar
+hd3111	3	1764	1764	A Alfândega arde	Um grande incêndio atinge a Alfândega de Lisboa.	flame	0	D	172			a confirmar
+hd3112	3	1764	1764	A cutelaria	Cria-se uma fábrica de cutelaria em Lisboa.	factory	0	D	172			a confirmar
+hd3113	3	1764	1764	Almeida fortificada	Começam as fortificações de Almeida.	castle	0	D	172			a confirmar
+hd3114	3	1764	1764	O contrabando	Novas leis contra o contrabando.	ship	0	D	172			a confirmar
+hd3115	3	1764	1764	Pentes e vernizes	Criam-se fábricas de pentes, caixas, verniz e lacre.	factory	0	D	172			a confirmar
+hd3116	3	1764	1764	A grude	Locatelli abre uma fábrica de cola em Lisboa.	factory	0	D	172			a confirmar
+hd3117	3	1764	1764	O Diário de Medicina	Publica-se o Diário Universal de Medicina.	paper	0	D	172			a confirmar
+hd3118	3	1764	1764	Fim da Arcádia	A Arcádia Lusitana é extinta.	book	0	D	172			a confirmar
+hd3119	3	1765	1765	Tremores	Há tremores de terra em Lisboa.	quake	0	D	172			a confirmar
+hd3120	3	1765	1765	O Terreiro Público	Cria-se o Terreiro Público para o comércio de cereais.	grapes	0	D	172			a confirmar
+hd3121	3	1765	1765	Os relógios	Criam-se fábricas de relógios.	factory	0	D	172			a confirmar
+hd3122	3	1765	1765	O beneplácito	Volta o beneplácito régio.	church	0	D	172			a confirmar
+hd3123	3	1765	1765	As lezírias	É dado regimento às lezírias e pauis.	grapes	0	D	172	FA5 334		auto
+hd3124	3	1765	1765	Fim das frotas	Acabam as frotas obrigatórias para o Brasil.	ship	0	D	172			a confirmar
+hd3125	3	1765	1765	Arrancar vinhas	Manda-se arrancar as vinhas das margens do Tejo, Mondego e Vouga.	grapes	0	D	172	M8 324; FA5 334		auto
+hd3126	3	1765	1765	A serralharia	Criam-se fábricas de serralharia.	factory	0	D	172			a confirmar
+hd3127	3	1765	1765	O sabão	Acaba o monopólio do sabão.	coin	0	D	172			a confirmar
+hd3129	3	1765	1765	A Cadeia da Relação	Lança-se a primeira pedra da Cadeia da Relação, no Porto.	castle	0	D	172	CH8 577		auto
+hd3130	3	1765	1765	O Colégio de S. Paulo	Fica pronto o Colégio de S. Paulo, em Coimbra.	book	0	D	172			a confirmar
+hd3131	3	1765	1765	O Seminário	Acaba a parte central do Seminário Maior de Coimbra.	church	0	D	172			a confirmar
+hd3132	3	1766	1766	Pão em vez de vinha	Arrancam-se vinhas para semear cereais.	grapes	0	D	172			a confirmar
+hd3133	3	1766	1766	O Colégio dos Nobres abre	Abre solenemente o Colégio dos Nobres.	book	0	D	172	M4 379; RR 1182		auto
+hd3134	3	1766	1766	O direito de testar	Uma lei limita o direito de testar.	scroll	0	D	172			a confirmar
+hd3135	3	1766	1766	Os baldios	Regras para o aforamento dos baldios.	scroll	0	D	172	M4 379; CH7 633		auto
+hd3136	3	1766	1766	Ourives proibidos	São proibidos os ourives no Brasil.	gold	0	D	172			a confirmar
+hd3137	3	1766	1766	Os Açores unidos	Acabam as capitanias dos Açores, governados por um só capitão-general.	map	0	D	172			a confirmar
+hd3138	3	1766	1766	Uma fábrica em Lisboa	Um estrangeiro recebe licença para uma fábrica.	factory	0	D	172			a confirmar
+hd3139	3	1766	1766	Os donatários	Regras para os donatários pedirem confirmação.	scroll	0	D	172			a confirmar
+hd3140	3	1766	1766	As saboarias	As saboarias passam para a coroa.	coin	0	D	173	DE 195		auto
+hd3141	3	1766	1766	A Tentativa Teológica	António Pereira de Figueiredo defende o poder dos bispos face a Roma.	book	0	D	173	HG 1759-1773; DE 103; FA4 309		auto
+hd3142	3	1766	1766	O comércio com a Rússia	Ribeiro Sanches escreve sobre o comércio com a Rússia.	book	0	D	173			a confirmar
+hd3143	3	1766	1766	O Aleijadinho	É desenhada a igreja de S. Francisco de Assis em Ouro Preto.	church	0	D	173	M4 261; FA5 394		auto
+hd3144	3	1767	1767	O algodão	Começa a exportação de algodão brasileiro para a Inglaterra.	factory	0	D	173			a confirmar
+hd3145	3	1767	1767	A mandioca	É obrigatório plantar mandioca nas fazendas do Brasil.	grapes	0	D	173			a confirmar
+hd3146	3	1767	1767	Os chapéus	A fábrica de chapéus recebe privilégios.	factory	0	D	173			a confirmar
+hd3147	3	1767	1767	Os aguadeiros	Regula-se o serviço dos aguadeiros de Lisboa.	bridge	0	D	173			a confirmar
+hd3148	3	1767	1767	O papa quer paz	O papa tenta reatar relações com Portugal.	church	0	D	173			a confirmar
+hd3149	3	1767	1767	A ortografia	Frei Luís do Monte Carmelo publica um tratado de ortografia.	book	0	D	173			a confirmar
+hd3150	3	1767	1767	Portugal Sacro e Profano	O padre Luís Cardoso publica um dicionário geográfico.	book	0	D	173	M4 ~62; HG 1536; FA4 378		auto
 3.32	3	1768	1768	A Real Mesa Censória	O Estado passa a controlar a censura dos livros; nasce a Impressão Régia.	book	0	D	173	OM1 561; RR 1182; DE 103, 209; FA4 407, 421		
+hd3153	3	1768	1768	Contrabando queimado	Queimam-se em praça pública fazendas de contrabando.	flame	0	D	173			a confirmar
+hd3155	3	1768	1768	As casas puritanas	As famílias nobres que só casavam entre si são obrigadas a casar fora do grupo.	scroll	0	D	173			a confirmar
+hd3156	3	1768	1768	Díli	A capital de Timor passa para Díli.	castle	0	D	173			a confirmar
+hd3157	3	1768	1768	Bandarra proibido	Proíbe-se divulgar as profecias de Bandarra.	book	0	D	173			a confirmar
+hd3158	3	1768	1768	A Dedução Cronológica	Começa a publicar-se a Dedução Cronológica e Analítica, contra os jesuítas.	book	0	D	173	M4 124; RR 586; CH7 6		auto
+hd3159	3	1768	1768	2 400 000	A população é calculada em 2,4 milhões de habitantes.	scroll	0	D	174			a confirmar
 3.57	3	1769	1769	Adeus a Mazagão	A coroa abandona Mazagão, a última praça portuguesa em Marrocos. Os moradores são levados para a Amazónia.	flag	0	D	174	OM1 625, ~626; RR 581, 1182		
+hd3160	3	1769	1769	Os chapéus de Pombal	Cria-se em Pombal uma fábrica de chapéus.	factory	0	D	174			a confirmar
+hd3163	3	1769	1769	O papel da Lousã	Autoriza-se uma fábrica de papel na Lousã.	paper	0	D	174			a confirmar
+hd3164	3	1769	1769	A Junta das Confirmações	É criada a Junta das Confirmações.	scroll	0	D	174	M4 128; OM1 ~552; RR 520; DE 119		auto
+hd3165	3	1769	1769	A enfiteuse	Nova lei sobre os aforamentos.	scroll	0	D	174			a confirmar
+hd3166	3	1769	1769	A Inquisição do rei	A Inquisição passa a ser tribunal régio.	church	0	D	174	OM1 ~544		auto
+hd3167	3	1769	1769	A louça fina	Cria-se uma fábrica de louça fina em Lisboa.	factory	0	D	174			a confirmar
+hd3168	3	1769	1769	O vidro de Stephens	Guilherme Stephens recebe apoio para a fábrica da Marinha Grande.	factory	0	D	174	DE 258		auto
+hd3169	3	1769	1769	As salinas de Tavira	Protegem-se os sapais e salinas de Tavira.	grapes	0	D	174			a confirmar
+hd3170	3	1769	1769	A Lei da Boa Razão	Uma lei afasta grande parte do direito antigo e manda seguir a razão.	scroll	0	D	174	M4 128; OM1 ~552; RR 520; DE 119		auto
+hd3171	3	1769	1769	As cartas de jogar	Cria-se em Lisboa uma fábrica de cartas de jogar.	factory	0	D	174			a confirmar
+hd3172	3	1769	1769	Tecidos	Francisco de Castro abre uma fábrica de tecidos.	factory	0	D	174			a confirmar
+hd3173	3	1769	1769	Os chapéus de Elvas	Funda-se uma fábrica de chapéus em Elvas.	factory	0	D	174	OM1 ~522; DE 139		auto
+hd3174	3	1769	1769	Trégua com Marrocos	Portugal e Marrocos fazem tréguas.	scroll	0	D	174			a confirmar
+hd3175	3	1769	1769	A renovação	Uma lei regula a renovação dos contratos.	scroll	0	D	174			a confirmar
+hd3176	3	1769	1769	O cônsul da Rússia	Chega a Lisboa o primeiro cônsul da Rússia.	scroll	0	D	174			a confirmar
+hd3177	3	1769	1769	Marquês de Pombal	O conde de Oeiras recebe o título de marquês de Pombal.	crown	0	D	174	RR 1182; DE 117; CH7 601		auto
+hd3178	3	1769	1769	Os atravessadores de vinho	Penas para quem açambarque vinho.	grapes	0	D	174			a confirmar
+hd3179	3	1769	1769	Os concubinatos	Proíbem-se as devassas sobre concubinatos.	scroll	0	D	174			a confirmar
+hd3180	3	1769	1769	O rei agredido	Em Vila Viçosa, um homem perturbado agride D. José com um pau.	flame	0	D	174			a confirmar
+hd3181	3	1769	1769	Os Mártires	Começa a igreja dos Mártires, em Lisboa.	church	0	D	174			a confirmar
+hd3182	3	1769	1769	A Demonstração Teológica	António Pereira de Figueiredo publica a Demonstração Teológica.	book	0	D	174	DE 103		auto
+hd3183	3	1769	1769	As amoreiras	Publica-se uma instrução sobre as amoreiras e o bicho-da-seda.	book	0	D	174	OM1 ~522		auto
+hd3184	3	1770	1770	Melo e Castro	Martinho de Melo e Castro assume a Marinha e o Ultramar.	ship	0	D	174	M4 ~417; OM1 567; FA4 432		auto
+hd3185	3	1770	1770	A Casa da Rainha	A Casa da Rainha passa para o Erário Régio.	crown	0	D	174	OM1 536		auto
+hd3186	3	1770	1770	Açúcar no Porto	Abre uma refinaria de açúcar no Porto.	factory	0	D	174	M4 10; RR 567; HG 1703		auto
+hd3187	3	1770	1770	As camurças	Autoriza-se uma fábrica de camurças e pelicas.	factory	0	D	174			a confirmar
+hd3188	3	1770	1770	Paz com Roma	Reatam-se as relações com a Santa Sé.	church	0	D	174			a confirmar
+hd3189	3	1770	1770	Fim dos cónegos	O papa extingue em Portugal os mosteiros de cónegos regulares.	church	0	D	174			a confirmar
+hd3190	3	1770	1770	Morre Reis Quita	Morre o poeta Domingos dos Reis Quita.	book	0	D	174			a confirmar
+hd3191	3	1770	1770	O morgadio	Leis reformam o morgadio.	scroll	0	D	174	M4 138		auto
+hd3192	3	1770	1770	Novas dioceses	O papa cria várias dioceses.	church	0	D	174			a confirmar
+hd3193	3	1770	1770	Pinhel, cidade	Pinhel torna-se cidade.	castle	0	D	174	M4 10; OM1 ~537; FA5 37		auto
+hd3194	3	1770	1770	Os comerciantes inscritos	Todos os comerciantes de Lisboa têm de se inscrever.	coin	0	D	174			a confirmar
+hd3195	3	1770	1770	Livros proibidos	A Real Mesa Censória proíbe muitas obras.	book	0	D	174	M4 379; RR 1182; DE 209; FA4 434		auto
+hd3196	3	1770	1770	Pentes de marfim	Cria-se uma fábrica de pentes de marfim.	factory	0	D	175	HG 1822		auto
+hd3197	3	1770	1770	Os cargos públicos	Os cargos do Estado deixam de ser propriedade de quem os ocupa.	scroll	0	D	175			a confirmar
+hd3198	3	1770	1770	Louça estrangeira	Proíbe-se a louça estrangeira, salvo a da Índia.	scroll	0	D	175			a confirmar
+hd3199	3	1770	1770	Os ofícios	Proíbe-se transmitir os ofícios públicos.	scroll	0	D	175			a confirmar
+hd3200	3	1770	1770	Mações na Madeira	Descobre-se um grupo de mações na Madeira.	scroll	0	D	175			a confirmar
+hd3201	3	1770	1770	Chapéus estrangeiros	Proíbe-se a entrada de chapéus estrangeiros.	scroll	0	D	175			a confirmar
+hd3202	3	1770	1770	A Junta de Providência Literária	É criada a junta que vai preparar a reforma da universidade.	book	0	D	175	M4 355; DE 132; FA5 430		auto
+hd3203	3	1770	1770	As amoreiras	A Fábrica das Sedas fomenta as amoreiras.	grapes	0	D	175			a confirmar
+hd3204	3	1770	1770	O comércio nobre	O comércio é declarado profissão nobre.	coin	0	D	175	M8 324; RR 1182		auto
+hd3205	3	1770	1770	Os jardins botânicos	Domingos Vandelli escreve sobre a utilidade dos jardins botânicos.	book	0	D	175	M4 69; OM1 ~600; RR 517; TG 155		auto
+hd3206	3	1770	1770	As Rimas de Xavier de Matos	João Xavier de Matos publica as Rimas.	book	0	D	175			a confirmar
+hd3207	3	1770	1770	O púlpito	Frei Manuel do Cenáculo publica memórias sobre a pregação.	book	0	D	175			a confirmar
+hd3209	3	1770	1770	A estátua equestre	Fundem-se as peças da estátua de D. José.	palace	0	D	175	CH7 609		auto
+hd3210	3	1771	1771	Os Açores província	Os Açores tornam-se província de Portugal.	map	0	D	175			a confirmar
+hd3211	3	1771	1771	Auto de fé em Goa	Há um auto de fé em Goa com 91 condenados.	flame	0	D	175			a confirmar
+hd3212	3	1771	1771	A feitoria dos linhos	É extinta a Feitoria dos Linhos.	factory	0	D	175			a confirmar
+hd3213	3	1771	1771	Garção preso	O poeta Correia Garção é preso no Limoeiro.	book	0	D	175			a confirmar
+hd3214	3	1771	1771	A bula da Cruzada	O papa volta a conceder a bula da Cruzada.	church	0	D	175			a confirmar
+hd3215	3	1771	1771	A Cordoaria	É criada a Cordoaria Nacional.	ship	0	D	175			a confirmar
+hd3216	3	1771	1771	O ensino e a censura	O ensino passa a depender da Real Mesa Censória.	book	0	D	175			a confirmar
+hd3217	3	1771	1771	Os diamantes	É criada a Inspeção-Geral dos Diamantes.	gold	0	D	175			a confirmar
+hd3218	3	1771	1771	Os teatros	É dado regulamento aos teatros.	book	0	D	175	CH7 137		auto
+hd3219	3	1771	1771	O parecer da Junta	A Junta de Providência Literária entrega o parecer sobre a universidade.	book	0	D	175	OM1 536; DE 323		auto
+hd3220	3	1771	1771	Pedras a Pombal	A carruagem do marquês de Pombal é apedrejada.	flame	0	D	175			a confirmar
+hd3221	3	1771	1771	Chapéus no Porto	Autoriza-se uma fábrica de chapéus no Porto.	factory	0	D	175			a confirmar
+hd3222	3	1771	1771	Mais livros proibidos	Um edital proíbe 72 obras.	book	0	D	176			a confirmar
+hd3223	3	1771	1771	Contra o contrabando	É criada a Superintendência dos Contrabandos.	ship	0	D	176			a confirmar
+hd3224	3	1771	1771	Novas cidades	A Figueira da Foz passa a vila e Castelo Branco a cidade.	castle	0	D	176	OM1 ~537		auto
+hd3225	3	1771	1771	Os lanifícios de Portalegre	Começa a Real Fábrica de Lanifícios de Portalegre.	factory	0	D	176	M8 324		auto
+hd3226	3	1771	1771	Chapéus isentos	Os chapéus do reino ficam isentos de direitos.	factory	0	D	176			a confirmar
+hd3227	3	1771	1771	Escravos libertos	Nova lei sobre a libertação de escravos.	scroll	0	D	176			a confirmar
+hd3228	3	1771	1771	O Hissope	Cruz e Silva escreve o poema satírico O Hissope.	book	0	D	176			a confirmar
+hd3229	3	1771	1771	A gramática portuguesa	Reis Lobato publica a gramática que se torna oficial nas escolas.	book	0	D	176			a confirmar
+hd3230	3	1771	1771	Os vínculos	Abolem-se cerca de 15 mil vínculos insignificantes.	scroll	0	D	176			a confirmar
 3.33	3	1772	1772	A reforma da universidade	Pombal renova Coimbra: entram as ciências, a matemática e a experiência.	book	1	D	176	M4 391; M5 640, 665; OM1 ~560, ~566; RR 517, 520; DE 42, 118; FA5 410, 434		
+hd3231	3	1772	1772	O Colégio dos Nobres	Um alvará trata da decadência do Colégio dos Nobres.	book	0	D	176	M4 379; OM1 ~566; DE 42; CH7 64		auto
+hd3232	3	1772	1772	Tremores	Tremores de terra sem danos em Lisboa.	quake	0	D	176			a confirmar
+hd3233	3	1772	1772	O Maranhão revolta-se	Escravos e moradores das plantações do Maranhão sublevam-se.	flame	0	D	176			a confirmar
+hd3234	3	1772	1772	A nau dos quintos	Chega a Lisboa a nau com 7,5 milhões de cruzados.	gold	0	D	176			a confirmar
+hd3235	3	1772	1772	A serralharia de Schiappa	Pietro Schiappa abre uma fábrica de serralharia.	factory	0	D	176			a confirmar
+hd3238	3	1772	1772	Morre Barbosa Machado	Morre Diogo Barbosa Machado.	book	0	D	176	CH7 619		auto
+hd3239	3	1772	1772	O Colégio de Mafra	São dados estatutos ao Colégio Real de Mafra.	book	0	D	176	OM1 ~566		auto
+hd3240	3	1772	1772	O Maranhão separado	O Maranhão volta a separar-se do Pará.	map	0	D	176			a confirmar
+hd3241	3	1772	1772	O reformador	Francisco de Lemos torna-se reformador da universidade.	book	0	D	176	M4 384		auto
+hd3242	3	1772	1772	A Inquisição reformada	A Inquisição é reformada.	church	0	D	176			a confirmar
+hd3243	3	1772	1772	O subsídio literário	É criado um imposto para pagar as escolas.	coin	0	D	176	M4 ~104; M5 665; TG 159; FA5 428		auto
+hd3244	3	1772	1772	Mais chapéus	Autorizam-se novas fábricas de chapéus.	factory	0	D	176			a confirmar
+hd3245	3	1772	1772	O Colégio das Artes	O Colégio das Artes é incorporado na universidade.	book	0	D	176	TG 160		auto
+hd3246	3	1772	1772	O colégio dos jesuítas	A igreja dos jesuítas de Coimbra é cedida para nova Sé.	church	0	D	176	M4 375; OM1 ~560; FA4 358; CH7 83		auto
+hd3247	3	1772	1772	As escolas menores	Criam-se novas escolas em todo o reino.	book	0	D	176	M4 375; OM1 ~566; TG 159; CH7 148		auto
+hd3248	3	1772	1772	Morre Garção	Morre Correia Garção, figura maior da Arcádia.	book	0	D	176	DE 270		auto
+hd3250	3	1772	1772	D. Inês de Castro	Nicolau Luís da Silva escreve uma peça sobre Inês de Castro.	book	0	D	176			a confirmar
 3.34	3	1773	1773	Fim dos cristãos-novos	Acaba por lei a distinção entre cristãos-velhos e cristãos-novos.	scroll	1	D	177	OM1 ~544; RR 559, 1182		
+hd3252	3	1773	1773	As tabernas	Só pode abrir taberna quem tenha estalagem.	grapes	0	D	176			a confirmar
+hd3253	3	1773	1773	As pescas do Algarve	É criada a Companhia Geral das Reais Pescas do Algarve.	ship	0	D	177	OM1 ~529		auto
+hd3254	3	1773	1773	O Algarve reorganizado	Faz-se uma reforma territorial do Algarve.	map	0	D	177			a confirmar
+hd3256	3	1773	1773	O Almirantado	É criado o Almirantado.	ship	0	D	177			a confirmar
+hd3257	3	1773	1773	A física experimental	Chegam a Coimbra os instrumentos de física experimental.	book	0	D	177			a confirmar
+hd3258	3	1773	1773	Auto de fé em Goa	Novo auto de fé em Goa, com 124 condenados.	flame	0	D	177			a confirmar
+hd3259	3	1773	1773	Fim da limpeza de sangue	São abolidos os atestados de limpeza de sangue.	scroll	0	D	177			a confirmar
+hd3261	3	1773	1773	Chapéus finos	Autorizam-se mais fábricas de chapéus.	factory	0	D	177	M4 ~1; CH7 130		auto
+hd3262	3	1773	1773	Morre Cândido Lusitano	Morre o padre Francisco José Freire.	book	0	D	177			a confirmar
+hd3263	3	1773	1773	A lã de Cascais	Cria-se uma fábrica de tecidos de lã em Cascais.	factory	0	D	177			a confirmar
+hd3264	3	1773	1773	A propriedade agrícola	Uma lei defende a propriedade agrícola.	grapes	0	D	177			a confirmar
+hd3265	3	1773	1773	A Companhia extinta	O papa extingue a Companhia de Jesus em toda a cristandade.	church	0	D	177			a confirmar
+hd3266	3	1773	1773	Portimão, cidade	Portimão recebe o foro de cidade.	castle	0	D	177	FA5 37		auto
+hd3267	3	1773	1773	O linho de Alcobaça	Cria-se uma fábrica de linho em Alcobaça.	factory	0	D	177			a confirmar
+hd3268	3	1773	1773	Os porcos de Lisboa	Proíbe-se que os porcos andem soltos nas ruas de Lisboa.	scroll	0	D	177			a confirmar
+hd3269	3	1773	1773	Mais professores	Aumenta o número de professores das escolas menores.	book	0	D	177			a confirmar
+hd3270	3	1773	1773	Seabra da Silva afastado	Uma intriga palaciana afasta José Seabra da Silva.	crown	0	D	177			a confirmar
+hd3271	3	1773	1773	A Escola Moral	Diogo Guerreiro Camacho de Aboim publica a Escola Moral.	book	0	D	177	M4 ~125		auto
+hd3272	3	1773	1773	A Química de Coimbra	Abrem os laboratórios de química de Coimbra.	book	0	D	177			a confirmar
+hd3273	3	1773	1773	O castelo de Coimbra	Começa a demolição do castelo de Coimbra.	castle	0	D	177			a confirmar
+hd3274	3	1774	1774	O governo da Índia	Muda a administração do Estado da Índia.	scroll	0	D	177	M4 ~165		auto
+hd3275	3	1774	1774	O algodão	Os tecidos de algodão ficam isentos de direitos por dez anos.	factory	0	D	178			a confirmar
+hd3276	3	1774	1774	Paz com Marrocos	D. José faz a paz com o sultão de Marrocos.	scroll	0	D	178			a confirmar
+hd3277	3	1774	1774	Fim da Inquisição de Goa	Pombal manda extinguir a Inquisição de Goa.	church	0	D	178			a confirmar
+hd3278	3	1774	1774	O bispado de Aveiro	O papa cria o bispado de Aveiro.	church	0	D	178			a confirmar
+hd3279	3	1774	1774	Seabra da Silva preso	José Seabra da Silva é preso.	crown	0	D	178	M4 160		auto
+hd3280	3	1774	1774	Vila Real de Santo António	É fundada Vila Real de Santo António.	castle	0	D	178			a confirmar
+hd3281	3	1774	1774	Maranhão e Piauí	As capitanias do Maranhão e do Piauí separam-se do Pará.	map	0	D	178			a confirmar
+hd3282	3	1774	1774	Os linhos	Cria-se uma fábrica régia de linhos.	factory	0	D	178			a confirmar
+hd3283	3	1774	1774	Os botões	Abre em Lisboa uma fábrica de botões.	factory	0	D	178			a confirmar
+hd3284	3	1774	1774	A justiça	Uma lei reforma a organização judiciária.	scroll	0	D	178			a confirmar
+hd3285	3	1774	1774	O regimento pombalino	A Inquisição torna-se um simples tribunal régio.	church	0	D	178			a confirmar
+hd3286	3	1774	1774	Os naturais da Índia	Os naturais da Índia portuguesa recebem os mesmos direitos.	scroll	0	D	178			a confirmar
+hd3287	3	1774	1774	O Jardim Botânico	Júlio Mattiazzi vai plantar espécies raras no Jardim Botânico de Coimbra.	grapes	0	D	178			a confirmar
 3.35	3	1775	1775	O rei a cavalo	É inaugurada a estátua de D. José no Terreiro do Paço.	palace	0	D	178	RR 516, 584; DE 120; FA4 422		
+hd3289	3	1775	1775	Os privilégios da nobreza	Restringem-se as isenções fiscais da nobreza.	coin	0	D	178			a confirmar
+hd3290	3	1775	1775	O casamento	Leis sobre o casamento e a família.	scroll	0	D	178			a confirmar
+hd3291	3	1775	1775	A Candelária	Lança-se a primeira pedra da igreja da Candelária, no Rio.	church	0	D	178			a confirmar
+hd3293	3	1775	1775	Papel de escrever	Autoriza-se uma fábrica de papel.	paper	0	D	178			a confirmar
+hd3294	3	1775	1775	As chitas de Azeitão	Cria-se uma fábrica de chitas em Azeitão.	factory	0	D	178	M8 324		auto
+hd3295	3	1775	1775	Pelle executado	É executado João Baptista Pelle, acusado de atentar contra Pombal.	flame	0	D	178			a confirmar
+hd3296	3	1775	1775	A lã de Penafiel	Autoriza-se uma fábrica de lã em Penafiel.	factory	0	D	178			a confirmar
+hd3297	3	1775	1775	As linhas do Porto	Abre no Porto uma fábrica de linhas.	factory	0	D	178			a confirmar
+hd3298	3	1775	1775	A Praça da Figueira	Abre o mercado da Praça da Figueira.	coin	0	D	178			a confirmar
+hd3299	3	1775	1775	César	Teotónio Gomes de Carvalho escreve uma tragédia.	book	0	D	178			a confirmar
+hd3300	3	1776	1776	A Trafaria	Pina Manique reprime violentamente um motim na Trafaria.	flame	0	D	179	M4 ~62; M8 324; DE 110		auto
+hd3301	3	1776	1776	Camurças no Porto	Abre no Porto uma fábrica de camurças.	factory	0	D	179			a confirmar
+hd3302	3	1776	1776	Pratear metais	Licença para uma fábrica de pratear metais.	factory	0	D	179			a confirmar
+hd3303	3	1776	1776	O Rio Grande recuperado	O Rio Grande, no Sul do Brasil, é recuperado aos espanhóis.	flag	0	D	179			a confirmar
+hd3304	3	1776	1776	As fivelas	Autoriza-se uma fábrica de fivelas.	factory	0	D	179			a confirmar
+hd3305	3	1776	1776	Quinquilharias	Licença para uma fábrica de quinquilharias.	factory	0	D	179			a confirmar
+hd3306	3	1776	1776	Schiappa em Pernes	Pietro Schiappa abre uma fábrica em Pernes.	factory	0	D	179			a confirmar
+hd3307	3	1776	1776	As tapeçarias de Tavira	Autoriza-se uma fábrica de tapeçarias em Tavira.	factory	0	D	179	DE 267		auto
+hd3308	3	1776	1776	Os espelhos	Autoriza-se uma fábrica de espelhos.	factory	0	D	179			a confirmar
+hd3309	3	1776	1776	A enfiteuse	Nova lei sobre os aforamentos.	scroll	0	D	179			a confirmar
+hd3310	3	1776	1776	Os portos fechados	Os portos portugueses fecham-se aos navios das colónias inglesas revoltadas.	ship	0	D	179			a confirmar
+hd3311	3	1776	1776	A Panasqueira	Autoriza-se uma fábrica na Panasqueira.	factory	0	D	179			a confirmar
+hd3312	3	1776	1776	A rainha regente	A rainha D. Mariana Vitória assume a regência por doença de D. José.	crown	0	D	179			a confirmar
+hd3313	3	1776	1776	Pombal barrado	O rei proíbe a entrada de Pombal na câmara real.	crown	0	D	179			a confirmar
+hd3314	3	1776	1776	O Brasil	A população do Brasil é estimada em 1,9 milhões.	scroll	0	D	179			a confirmar
+hd3315	3	1776	1776	O Circo	Manuel de Figueiredo escreve O Circo.	book	0	D	179			a confirmar
+hd3316	3	1776	1776	Uma cutelaria	Contrata-se uma cutelaria em Lisboa.	factory	0	D	179	M4 236		auto
+hd3317	3	1776	1776	Os relógios	Funda-se uma fábrica de relógios em Lisboa.	factory	0	D	179			a confirmar
 3.36	3	1777	1777	A Viradeira	Morre D. José, sobe ao trono D. Maria I e Pombal cai em desgraça.	crown	1	D	180	OM1 ~575, 610; RR 460; HG 1727; DE 103, 117; TG 151, 154; FA4 324, 390		
 3.58	3	1777	1777	Tratado de Santo Ildefonso	Portugal e Espanha voltam a traçar as fronteiras na América do Sul. A Colónia do Sacramento fica para Espanha.	map	0	D	180	OM1 610; DE 197, 207; FA4 447		
+hd3318	3	1777	1777	Santa Catarina perdida	Os espanhóis tomam Santa Catarina.	flag	0	D	180	CH7 206		auto
+hd3319	3	1777	1777	Presos libertados	É perdoado e libertado Frei Manuel da Anunciação.	scroll	0	D	180	FA4 418		auto
+hd3322	3	1777	1777	Perdão aos Távoras	A rainha perdoa aos marqueses de Távora e de Alorna.	scroll	0	D	180	DE 359; FA4 418; CH6 573; CH7 75		auto
+hd3323	3	1777	1777	O novo ministério	É nomeado o novo ministério.	scroll	0	D	180	M4 161; DE 385; FA4 420; FA5 102		auto
+hd3324	3	1777	1777	Os nobres promovidos	São promovidos os nobres que tinham estado afastados.	crown	0	D	180			a confirmar
+hd3326	3	1777	1777	Alorna ilibado	O marquês de Alorna é declarado inocente.	scroll	0	D	180	M4 161; DE 359; FA4 420; FA5 102		auto
+hd3327	3	1777	1777	O Sacramento entregue	A Colónia do Sacramento rende-se sem luta aos espanhóis.	flag	0	D	180	CH7 206		auto
+hd3328	3	1777	1777	A Junta das Fábricas	É criada a junta que administra as fábricas do reino e as Águas Livres.	factory	0	D	180	M4 ~85; RR 585; HG ?; TG 165		auto
+hd3330	3	1777	1777	Seabra da Silva ilibado	O antigo secretário de Estado é ilibado.	scroll	0	D	180	M4 161; RR 586; DE 117; FA4 428		auto
+hd3331	3	1777	1777	As mercês	Novo regimento das mercês.	scroll	0	D	180	M3 55; M4 ~104; OM1 ~596; RR 515		auto
+hd3332	3	1778	1778	A Academia de Fortificação	É criada a Academia Real de Fortificação, Artilharia e Desenho.	castle	0	D	180			a confirmar
+hd3333	3	1778	1778	Fim da Companhia do Grão-Pará	É extinta a Companhia do Grão-Pará e Maranhão.	ship	0	D	180			a confirmar
+hd3334	3	1778	1778	O tratado do Pardo	Portugal e Espanha assinam um tratado de aliança e comércio.	scroll	0	D	180	M5 17; RR 1182; TG 122; FA4 447		auto
+hd3335	3	1778	1778	A Relação de Goa	Volta o tribunal da Relação de Goa.	scroll	0	D	180	OM1 ~642		auto
+hd3336	3	1778	1778	Anastácio da Cunha preso	O matemático José Anastácio da Cunha é preso pela Inquisição.	book	0	D	180	CH7 ~339		auto
+hd3337	3	1778	1778	A Armada	É dado regimento aos oficiais da Armada.	ship	0	D	180	TG 122; DE 312		auto
+hd3338	3	1778	1778	A concordata	D. Maria I e o papa assinam uma concordata sobre o padroado.	church	0	D	180			a confirmar
+hd3339	3	1778	1778	Filinto Elísio foge	O poeta Filinto Elísio foge da Inquisição para França.	book	0	D	180			a confirmar
+hd3340	3	1778	1778	Resgate em Argel	Trinitários vão resgatar cativos a Argel.	church	0	D	180	M3 344		auto
+hd3341	3	1778	1778	A Gazeta volta	Reaparece a Gazeta de Lisboa.	paper	0	D	180			a confirmar
+hd3342	3	1778	1778	Sismo	Sismo na região de Lisboa.	quake	0	D	180			a confirmar
+hd3343	3	1778	1778	A fiação de Trás-os-Montes	É criada a Escola de Fiação de Trás-os-Montes.	factory	0	D	180			a confirmar
+hd3344	3	1778	1778	A máquina a vapor	João Jacinto de Magalhães vai a Londres comprar uma máquina a vapor.	train	0	D	180			a confirmar
 3.37	3	1779	1779	Academia das Ciências	É fundada em Lisboa a Academia Real das Ciências.	book	1	D	181	RR 587	Só confirmado em Rui Ramos.	
+hd3345	3	1779	1779	A Aula de Pilotos	É criada a Aula de Pilotos.	ship	0	D	180			a confirmar
+hd3346	3	1779	1779	Ano Bom	A ilha de Ano Bom é entregue à Espanha.	flag	0	D	180			a confirmar
+hd3347	3	1779	1779	A Academia da Marinha	É criada a Academia Real da Marinha.	ship	0	D	181			a confirmar
+hd3348	3	1779	1779	As escolas	Reforma das escolas menores.	book	0	D	181			a confirmar
+hd3349	3	1779	1779	O Senhor dos Passos	Grande procissão do Senhor dos Passos em Lisboa.	church	0	D	181	M5 666; OM1 ~562; DE 248		auto
+hd3350	3	1779	1779	Fim da Inquisição de Goa	É extinto o tribunal da Inquisição de Goa.	church	0	D	181			a confirmar
+hd3351	3	1779	1779	Desenho no Porto	Cria-se no Porto uma aula pública de desenho.	book	0	D	181			a confirmar
+hd3353	3	1779	1779	A Estrela	Lança-se a primeira pedra da Basílica da Estrela.	church	0	D	181			a confirmar
+hd3354	3	1779	1779	O Observatório de Coimbra	Fica pronto o Observatório Astronómico de Coimbra.	stars	0	D	181			a confirmar
+hd3355	3	1779	1779	La Galatea	Apresenta-se em Queluz a serenata La Galatea.	book	0	D	181	CH8 588		auto
+hd3356	3	1779	1779	Os estatutos da Academia	A Academia das Ciências recebe os primeiros estatutos.	book	0	D	181			a confirmar
 3.59	3	1780	1780	A Casa Pia	O intendente Pina Manique funda em Lisboa a Casa Pia, para recolher e educar crianças pobres e órfãs.	church	0	D	182	OM1 ~539; DE 110, 116; FA5 221		
+hd3359	3	1780	1780	A Academia do Nu	Abre a Academia do Nu, de pintura.	book	0	D	182	DE ~331		auto
+hd3360	3	1780	1780	Fim da Companhia de Pernambuco	É extinta a Companhia de Pernambuco e Paraíba.	ship	0	D	182	DE 110		auto
+hd3362	3	1780	1780	Os mendigos	Os mendigos de fora são expulsos de Lisboa.	scroll	0	D	182			a confirmar
+hd3366	3	1780	1780	As estatísticas	Os provedores devem fazer mapas estatísticos da população.	scroll	0	D	182	M4 422; DE 116; CH7 250		auto
+hd3367	3	1780	1780	Abalos	Três abalos fracos em Lisboa.	quake	0	D	182	DE 315; FA4 328; CH7 212		auto
+hd3368	3	1780	1780	A Fazenda da Guiné	É criada uma junta para a Fazenda da Guiné.	coin	0	D	182			a confirmar
+hd3369	3	1780	1780	Cabo Verde	Institui-se uma sociedade de comércio para Cabo Verde.	ship	0	D	182			a confirmar
+hd3371	3	1780	1780	A agricultura	Vandelli propõe medidas para fomentar a agricultura.	book	0	D	182	OM1 ~592; CH7 194		auto
+hd3372	3	1781	1781	Morre Mariana Vitória	Morre a rainha viúva de D. José.	crown	0	D	182			a confirmar
+hd3374	3	1781	1781	Os Távoras absolvidos	Uma sentença absolve a memória dos Távoras.	scroll	0	D	182	RR 510; DE 117; FA4 328		auto
+hd3377	3	1781	1781	Pombal condenado	Um decreto condena Pombal a manter-se afastado da corte.	scroll	0	D	182			a confirmar
+hd3378	3	1781	1781	A Aula Régia de Desenho	Cria-se em Lisboa uma aula de desenho e arquitetura.	book	0	D	182	CH7 361		auto
+hd3379	3	1781	1781	O último auto de fé de Coimbra	Realiza-se em Coimbra o último auto de fé.	flame	0	D	182	HG 1614		auto
+hd3380	3	1781	1781	O último auto de fé de Évora	Realiza-se em Évora o último auto de fé.	flame	0	D	182	HG 1614		auto
+hd3381	3	1781	1781	Contra a rainha	Fala-se de uma tentativa de regicídio contra D. Maria I.	flame	0	D	182			a confirmar
+hd3382	3	1781	1781	O arroz	Regula-se a cultura do arroz e proíbe-se a sua importação.	grapes	0	D	182			a confirmar
+hd3383	3	1781	1781	O Museu de História Natural	A Academia começa um museu de história natural.	book	0	D	182			a confirmar
 3.60	3	1782	1782	Morre Pombal	Afastado da corte e julgado, o marquês de Pombal morre na vila que lhe deu o título.	scroll	0	D	182	DE 116; FA4 446; CH7 199		
+hd3384	3	1782	1782	Luísa Todi em Viena	A cantora Luísa Todi canta em Viena.	book	0	D	182			a confirmar
+hd3385	3	1782	1782	As alfândegas	Reforma das pautas alfandegárias.	coin	0	D	182			a confirmar
+hd3386	3	1782	1782	Os guardas-marinhas	É criada a Companhia dos Guardas-Marinhas.	ship	0	D	182	CH7 361		auto
+hd3388	3	1782	1782	As mulheres do Brasil	As mulheres do Brasil não podem vir sem autorização.	scroll	0	D	182			a confirmar
+hd3389	3	1782	1782	A Liga dos Neutros	Portugal adere à Liga dos Neutros.	scroll	0	D	182	M5 17; RR 1182; TG 122; DE 296		auto
+hd3390	3	1782	1782	Lourenço Marques	É fundado o presídio de Lourenço Marques.	castle	0	D	182			a confirmar
+hd3391	3	1782	1782	O Teatro do Salitre	Abre em Lisboa o Teatro do Salitre.	book	0	D	182			a confirmar
+hd3392	3	1782	1782	O despertar da agricultura	Luís Ferrari de Mordau escreve sobre a agricultura.	book	0	D	182	M4 73; M5 222; DE 296		auto
+hd3393	3	1782	1782	A história da agricultura	Veríssimo Álvares da Silva publica uma memória sobre a agricultura.	book	0	D	183			a confirmar
+hd3395	3	1783	1783	Cabo Verde	É criada a Sociedade de Comércio de Cabo Verde.	ship	0	D	183	FA5 375		auto
+hd3396	3	1783	1783	Os Estados Unidos	Portugal reconhece a independência dos Estados Unidos.	flag	0	D	183	RR 1182; TG 122; CH7 235		auto
+hd3397	3	1783	1783	A roda dos expostos	Pina Manique oficializa as rodas dos expostos.	church	0	D	183	DE ~177		auto
+hd3398	3	1783	1783	Morre Ribeiro Sanches	Morre em Paris Ribeiro Sanches.	book	0	D	183	M4 ~28; DE 178		auto
+hd3399	3	1783	1783	Morre o Cavaleiro de Oliveira	Morre em Inglaterra o Cavaleiro de Oliveira.	book	0	D	183	M4 ~28; DE 54		auto
+hd3400	3	1783	1783	Terapêutica cirúrgica	É criada uma cadeira de terapêutica cirúrgica em Coimbra.	book	0	D	183			a confirmar
+hd3401	3	1783	1783	João de Sousa Carvalho	É apresentado um drama musicado por João de Sousa Carvalho.	book	0	D	183	DE 122		auto
+hd3402	3	1784	1784	Furacão em Santarém	Um furacão atinge Santarém.	flame	0	D	183			a confirmar
+hd3403	3	1784	1784	Bocage desertor	Bocage é dado como desertor.	book	0	D	183			a confirmar
+hd3404	3	1784	1784	Os esponsais	Regras sobre os esponsais.	scroll	0	D	183			a confirmar
+hd3405	3	1784	1784	Haydn em Queluz	Apresenta-se em Queluz uma oratória de Haydn.	book	0	D	183			a confirmar
+hd3406	3	1784	1784	O Bom Jesus	Começa a igreja do Bom Jesus do Monte, em Braga.	church	0	D	183			a confirmar
+hd3407	3	1784	1784	Sousa Coutinho	D. Rodrigo de Sousa Coutinho escreve reflexões políticas.	book	0	D	183	M4 ~72; HG 1717; FA5 375		auto
+hd3408	3	1785	1785	Os casamentos ibéricos	D. João casa com D. Carlota Joaquina de Espanha.	crown	0	D	183	RR 587; CH7 617		auto
+hd3409	3	1785	1785	Sem fábricas no Brasil	Proíbem-se as manufaturas no Brasil.	scroll	0	D	183			a confirmar
+hd3410	3	1785	1785	Morre a Madre Paula	Morre a Madre Paula, amante de D. João V.	church	0	D	183			a confirmar
+hd3411	3	1785	1785	O Sul de Angola	Uma missão explora o Sul de Angola.	map	0	D	183			a confirmar
+hd3412	3	1785	1785	Desenho em Lisboa	Cria-se uma aula régia de desenho e arquitetura.	book	0	D	183	M5 628		auto
+hd3413	3	1785	1785	A moeda estrangeira	Proíbe-se a moeda estrangeira.	coin	0	D	183			a confirmar
+hd3414	3	1786	1786	Tratado com a França	A França reconhece direitos de Portugal em África.	scroll	0	D	183			a confirmar
+hd3415	3	1786	1786	Meias de seda	Proíbe-se importar meias de seda de cor.	scroll	0	D	184			a confirmar
+hd3416	3	1786	1786	Bocage parte	Bocage parte para a Índia.	ship	0	D	184			a confirmar
+hd3417	3	1786	1786	Morre D. Pedro III	Morre o rei consorte D. Pedro III.	crown	0	D	184			a confirmar
+hd3418	3	1786	1786	A China	O papa escreve à rainha sobre a perseguição aos cristãos na China.	church	0	D	184			a confirmar
+hd3419	3	1786	1786	O peixe	Destinam-se lugares para a venda de peixe em Lisboa.	coin	0	D	184			a confirmar
+hd3420	3	1786	1786	O Abade de Jazente	Publicam-se as Poesias do Abade de Jazente.	book	0	D	184			a confirmar
+hd3421	3	1787	1787	O Observatório da Academia	É inaugurado o observatório da Academia das Ciências.	stars	0	D	184			a confirmar
+hd3422	3	1787	1787	A louça de Vandelli	A fábrica de louça de Vandelli, em Coimbra, recebe privilégios.	factory	0	D	184			a confirmar
+hd3423	3	1787	1787	Beckford	Chega a Lisboa William Beckford.	book	0	D	184	CH7 203		auto
+hd3424	3	1787	1787	A Censura	A Real Mesa Censória muda de nome.	book	0	D	184	M4 ~227; M5 612; FA5 368		auto
+hd3425	3	1787	1787	Tratado com a Rússia	D. Maria I e Catarina II assinam um tratado de comércio.	scroll	0	D	184	RR 1182		auto
+hd3426	3	1787	1787	Ópera	Grande animação de ópera nos teatros de Lisboa e Queluz.	book	0	D	184			a confirmar
+hd3427	3	1788	1788	Fábricas privadas	As fábricas reais passam a ser exploradas por particulares.	factory	0	D	184	M4 ~427; DE 110; CH7 119		auto
+hd3428	3	1788	1788	A Real Junta do Comércio	É criada a Real Junta do Comércio, Agricultura, Fábricas e Navegação.	coin	0	D	184	M3 113; M4 ~427; DE 110; CH7 119		auto
+hd3429	3	1788	1788	Os lanifícios	Os lanifícios recebem privilégios.	factory	0	D	184			a confirmar
+hd3430	3	1788	1788	As sedas da Índia	Proíbem-se as sedas da Índia.	scroll	0	D	184			a confirmar
+hd3431	3	1788	1788	Morre o príncipe D. José	Morre o herdeiro D. José. D. João passa a herdeiro.	crown	0	D	184			a confirmar
+hd3432	3	1788	1788	A Fazenda	É criada a Secretaria de Estado da Fazenda.	coin	0	D	184			a confirmar
+hd3433	3	1788	1788	Ainda a Inquisição	A Inquisição ainda condena 15 réus de fé.	church	0	D	184			a confirmar
+hd3434	3	1788	1788	Novos secretários	Há grandes mudanças nos secretários de Estado.	scroll	0	D	184	M4 161; CH7 261		auto
+hd3435	3	1788	1788	Idílio	Sobe à cena Idílio, com música de Marcos Portugal.	book	0	D	184	OM1 ~575		auto
+hd3436	3	1788	1788	Os pastos	Publica-se um discurso sobre os pastos comuns.	book	0	D	184	M3 184; OM1 ~525		auto
+hd3437	3	1788	1788	A química	Vicente Coelho Seabra publica os Elementos de Química.	book	0	D	184	M4 161; OM1 ~552; CH7 261		auto
 3.61	3	1789	1789	A Inconfidência Mineira	Em Minas Gerais é descoberta uma conspiração para tornar o Brasil independente. Tiradentes será enforcado em 1792.	flame	0	D	184	OM1 ~612; DE 287		
+hd3438	3	1789	1789	Um novo código	É criada uma junta para rever as leis.	scroll	0	D	184	M4 10; FA1 133		auto
+hd3439	3	1789	1789	A pesca livre	Fica livre a pesca e há incentivos para ela.	ship	0	D	184			a confirmar
+hd3440	3	1789	1789	As ordens militares	O papa dá à coroa o grão-mestrado das ordens militares.	church	0	D	184	FA5 74		auto
+hd3441	3	1789	1789	A anatomia	Cria-se uma aula de anatomia no hospital de Chaves.	church	0	D	184	M3 602; CH7 362		auto
+hd3442	3	1789	1789	Mortes violentas	A Intendência faz a estatística das mortes violentas.	scroll	0	D	184	M4 158		auto
+hd3444	3	1789	1789	Todi em Paris	Luísa Todi triunfa em Paris.	book	0	D	184			a confirmar
+hd3445	3	1789	1789	As Memórias Económicas	A Academia começa a publicar as Memórias Económicas.	book	0	D	184	M4 ~62; DE 315		auto
+hd3446	3	1789	1789	O Dicionário de Morais	Morais da Silva publica o Dicionário da Língua Portuguesa.	book	0	D	184	DE 84		auto
+hd3447	3	1789	1789	A população	Soares de Barros escreve sobre a população.	book	0	D	184	M4 ~62; DE 315		auto
+hd3448	3	1789	1789	Melo Freire	Pascoal de Melo Freire publica as instituições do direito português.	book	0	D	184	M4 10		auto
+hd3449	3	1790	1790	Os panos de Portalegre	É dado regimento à fábrica de Portalegre.	factory	0	D	185	M4 ~427		auto
+hd3450	3	1790	1790	Sem noviços	Proíbe-se admitir noviços nos conventos.	church	0	D	185	FA5 330; CH7 371		auto
+hd3451	3	1790	1790	Escolas agrícolas	A Academia propõe escolas de agricultura.	grapes	0	D	185			a confirmar
+hd3452	3	1790	1790	As primeiras escolas de meninas	Criam-se em Lisboa as primeiras escolas femininas públicas.	book	0	D	185	M4 380; RR 1183; DE 448; FA6 70		auto
+hd3453	3	1790	1790	O território reordenado	Grandes projetos de reorganização administrativa.	map	0	D	185	M4 ~427; OM1 ~541; HG 1755		auto
+hd3454	3	1790	1790	Fim das donatarias	Acabam as donatarias no Brasil.	map	0	D	185			a confirmar
+hd3455	3	1790	1790	As comarcas	Demarcam-se as comarcas do reino.	map	0	D	185			a confirmar
+hd3457	3	1790	1790	A justiça simplificada	Reforma da organização judicial.	scroll	0	D	185			a confirmar
+hd3458	3	1790	1790	As escolas	A direção das escolas passa para a Comissão Geral de Censura.	book	0	D	185	M4 380; HG 1755; DE 114		auto
+hd3459	3	1790	1790	A Estrela pronta	Acaba a construção da Basílica da Estrela.	church	0	D	185	DE 448		auto
+hd3460	3	1790	1790	Os Princípios Matemáticos	José Anastácio da Cunha publica os Princípios Matemáticos.	book	0	D	185	M3 590		auto
+hd3462	3	1790	1790	O Correio Mercantil	Começa a publicar-se o Correio Mercantil.	paper	0	D	185			a confirmar
+hd3463	3	1790	1790	O Príncipe Perfeito	Morais de Campos escreve O Príncipe Perfeito.	book	0	D	185			a confirmar
+hd3464	3	1790	1790	O Alentejo	Publica-se uma obra sobre a decadência da agricultura alentejana.	book	0	D	185	M2 296; M3 136; M4 63; M5 224		auto
+hd3465	3	1791	1791	Paz com Sunda	Tratado de paz com o rei de Sunda.	scroll	0	D	186			a confirmar
+hd3466	3	1791	1791	Os diamantes	Contrata-se a venda dos diamantes brutos.	gold	0	D	186			a confirmar
+hd3467	3	1791	1791	O Mondego	Manda-se encanar o Mondego.	bridge	0	D	186			a confirmar
+hd3468	3	1791	1791	As estradas	Manda-se abrir estradas, incluindo a de Lisboa ao Porto.	bridge	0	D	186			a confirmar
+hd3469	3	1791	1791	Os tabacos	É criado o superintendente dos tabacos.	coin	0	D	186	CH8 ~573		auto
+hd3470	3	1791	1791	Os negros do sertão	Regras para proteger os negros do sertão.	scroll	0	D	186			a confirmar
+hd3471	3	1791	1791	Sismo	Forte sismo em Lisboa e Beja.	quake	0	D	186			a confirmar
+hd3472	3	1791	1791	Luís XVI agradece	Luís XVI agradece o apoio da rainha.	paper	0	D	186			a confirmar
+hd3473	3	1791	1791	As corporações	São abolidas as organizações corporativas.	factory	0	D	186			a confirmar
+hd3474	3	1791	1791	Cemitérios	Planeiam-se novos cemitérios.	church	0	D	186			a confirmar
+hd3475	3	1791	1791	A Botânica	Cria-se a cadeira de Botânica e Agricultura em Coimbra.	book	0	D	186	OM1 ~562; DE 315		auto
+hd3477	3	1791	1791	As Rimas de Bocage	Bocage publica o primeiro volume das Rimas.	book	0	D	186			a confirmar
 3.38	3	1792	1792	A regência	D. Maria I é declarada incapaz de governar e o filho, D. João, assume o governo.	crown	0		186	OM1 ~541, 567; RR 448, 588; DE 384; TG 141; FA4 449; FA5 18		
+hd3478	3	1792	1792	O Desembargo do Paço	Alargam-se as competências do Desembargo do Paço.	scroll	0	D	186	M4 145		auto
+hd3479	3	1792	1792	O território	Critérios de racionalização do território.	map	0	D	186	M4 279; RR 572; HG 1910; CH7 349		auto
+hd3482	3	1792	1792	A lotaria do Porto	Começa no Porto a lotaria da Misericórdia.	coin	0	D	186			a confirmar
+hd3483	3	1792	1792	Morre Verney	Morre em Roma Luís António Verney.	book	0	D	186	M4 389; DE 323; CH6 564		auto
+hd3484	3	1792	1792	Tomás António Gonzaga	O poeta é condenado ao degredo em Moçambique.	book	0	D	186	OM1 ~612; DE 287		auto
+hd3485	3	1792	1792	Morre Vicente de Sousa Coutinho	Morre o diplomata português em Paris.	scroll	0	D	186			a confirmar
+hd3486	3	1792	1792	Bolama	Um grupo de ingleses desembarca em Bolama.	ship	0	D	186	CH7 ~611		auto
+hd3487	3	1792	1792	D. Mafalda	O papa beatifica a infanta D. Mafalda.	church	0	D	186			a confirmar
+hd3488	3	1792	1792	A Casa Pia do Porto	Começa a construção da Casa Pia do Porto.	church	0	D	186	DE 110		auto
+hd3489	3	1792	1792	A agricultura	Publica-se um discurso político sobre a agricultura.	book	0	D	186	M4 224; OM1 ~541		auto
+hd3490	3	1792	1792	A jurisprudência	Tomás António de Vilanova Portugal escreve sobre a história do direito.	book	0	D	186	M4 309; M5 ~88; OM1 ~541; RR 564		auto
+hd3491	3	1792	1792	A História Sagrada	Caldas Barbosa publica a História Sagrada em verso.	book	0	D	186	FA3 23		auto
+hd3492	3	1792	1792	A língua portuguesa	A Academia começa a publicar memórias da língua.	book	0	D	186			a confirmar
 3.39	3	1793	1793	O Rossilhão	Tropas portuguesas combatem a França revolucionária ao lado de Espanha.	swords	0	D	186	RR 595; DE ~57, 186		
+hd3493	3	1793	1793	A Convenção francesa	A França revolucionária tenta, sem êxito, a neutralidade portuguesa.	scroll	0	D	186			a confirmar
+hd3494	3	1793	1793	A liga contra a França	Portugal decide entrar na coligação contra a França.	scroll	0	D	186			a confirmar
+hd3495	3	1793	1793	Cristãos-novos	Acabam as últimas denominações de cristãos-novos.	scroll	0	D	186			a confirmar
+hd3496	3	1793	1793	Os armazéns	É criada a Contadoria dos Armazéns da Guiné e Índia.	ship	0	D	186			a confirmar
+hd3497	3	1793	1793	Convenção com Espanha	Portugal e Espanha assinam uma convenção militar.	scroll	0	D	186			a confirmar
+hd3499	3	1793	1793	Tratado com a Inglaterra	Portugal e Inglaterra prometem auxílio mútuo contra a França.	scroll	0	D	186			a confirmar
+hd3500	3	1793	1793	Os ingleses deixam Bolama	Os ingleses abandonam Bolama.	ship	0	D	186			a confirmar
+hd3502	3	1793	1793	Corso francês	Corsários franceses atacam navios portugueses.	ship	0	D	187			a confirmar
+hd3503	3	1793	1793	O cadastro	Uma lei prepara um cadastro do país.	map	0	D	187			a confirmar
+hd3504	3	1793	1793	O Teatro de S. Carlos	É inaugurado o Teatro de São Carlos.	book	0	D	187			a confirmar
+hd3505	3	1793	1793	O dicionário da Academia	A Academia publica o primeiro volume do seu dicionário.	book	0	D	187	DE 282		auto
+hd3507	3	1794	1794	A Farmacopeia	É estabelecida uma Farmacopeia Geral.	church	0	D	187			a confirmar
+hd3508	3	1794	1794	Derrota no Rossilhão	Os exércitos luso-espanhóis são desbaratados.	swords	0	D	187			a confirmar
+hd3509	3	1794	1794	Auto de fé	Ainda há um auto de fé em Lisboa.	flame	0	D	187			a confirmar
+hd3510	3	1794	1794	Palau	Combate perto de Palau, na Catalunha.	swords	0	D	187			a confirmar
+hd3511	3	1794	1794	Fora de Paris	O último funcionário português é expulso de Paris.	scroll	0	D	187			a confirmar
+hd3512	3	1794	1794	Washington	O primeiro ministro português entrega credenciais em Washington.	scroll	0	D	187	HG 1867		auto
+hd3513	3	1794	1794	A retirada	Os aliados retiram para Girona.	swords	0	D	187			a confirmar
+hd3514	3	1794	1794	A Directoria dos Estudos	É criada a Junta da Directoria-Geral dos Estudos.	book	0	D	187	M3 ~152; M4 146; M5 612; CH8 574		auto
+hd3516	3	1794	1794	A fiação de Tomar	Funda-se a primeira fábrica de fiação de Tomar.	factory	0	D	187			a confirmar
+hd3517	3	1794	1794	O Mercúrio Histórico	Publica-se o Mercúrio Histórico de Lisboa.	paper	0	D	187	HG 1867; CH11 637		auto
+hd3520	3	1794	1794	A Beira	Jerónimo Coucello escreve uma corografia da Beira.	book	0	D	187			a confirmar
+hd3521	3	1794	1794	A arte de escrever	Publica-se uma Nova Arte de Escrever.	book	0	D	187			a confirmar
+hd3522	3	1794	1794	Queluz pronto	Acaba a construção do palácio de Queluz.	palace	0	D	187			a confirmar
+hd3523	3	1794	1794	A Conceição Nova	Fica pronta a igreja da Conceição Nova, em Lisboa.	church	0	D	187			a confirmar
+hd3524	3	1795	1795	Um concerto	Concerto vocal no Teatro de São Carlos.	book	0	D	187			a confirmar
+hd3525	3	1795	1795	Espanha negoceia	Espanha negoceia sozinha a paz com a França.	scroll	0	D	188	M8 327; RR 595; DE 153; FA4 460		auto
+hd3526	3	1795	1795	O algodão fiado	Autoriza-se a importação de algodão fiado.	factory	0	D	188			a confirmar
+hd3527	3	1795	1795	A Academia nomeia	A Academia pode nomear pessoas para trabalhos científicos.	book	0	D	188			a confirmar
+hd3528	3	1795	1795	Os bispos e a censura	Os bispos voltam a censurar livros.	church	0	D	188			a confirmar
+hd3529	3	1795	1795	A Estremadura	Publica-se uma memória sobre a Estremadura.	book	0	D	188	M4 ~192; M5 224		auto
+hd3531	3	1796	1796	A Diplomática	Começa a aula de Diplomática em Coimbra.	book	0	D	188	DE 76		auto
+hd3532	3	1796	1796	Abalo	Forte abalo de terra em Lisboa.	quake	0	D	188			a confirmar
+hd3533	3	1796	1796	Neve em Lisboa	Cai neve em Lisboa.	bell	0	D	188			a confirmar
+hd3534	3	1796	1796	A Biblioteca Pública	É fundada a Real Biblioteca Pública da Corte, origem da Biblioteca Nacional.	book	0	D	188	M4 ~427; M8 327; DE 178		auto
+hd3535	3	1796	1796	Cemitérios públicos	Manda-se adquirir terrenos para cemitérios.	church	0	D	188			a confirmar
+hd3536	3	1796	1796	O porto franco	É criado um porto franco em Lisboa.	ship	0	D	188			a confirmar
+hd3537	3	1796	1796	Rutura com a Holanda	Suspendem-se as relações com a Holanda.	scroll	0	D	188			a confirmar
+hd3538	3	1796	1796	Navios armados	Os proprietários podem armar os navios.	ship	0	D	188			a confirmar
+hd3539	3	1796	1796	A neutralidade	Portugal declara-se neutral.	scroll	0	D	188			a confirmar
+hd3540	3	1796	1796	O clero paga	O clero perde a isenção da décima.	coin	0	D	188			a confirmar
+hd3541	3	1796	1796	A Fazenda da Marinha	É criada a Junta da Fazenda da Marinha.	ship	0	D	188			a confirmar
+hd3542	3	1796	1796	O empréstimo	O Estado pede emprestados 10 milhões de cruzados.	coin	0	D	188	RR 589		auto
+hd3543	3	1796	1796	A universidade sem censura	As publicações da universidade ficam isentas de censura.	book	0	D	188			a confirmar
+hd3544	3	1796	1796	O crédito público	D. Rodrigo de Sousa Coutinho propõe restabelecer o crédito público.	coin	0	D	188			a confirmar
+hd3546	3	1796	1796	O resgate de escravos	Publica-se uma análise sobre o comércio de escravos.	book	0	D	188			a confirmar
+hd3548	3	1797	1797	Os Correios	A coroa toma o ofício de correio-mor e cria os Correios.	paper	0	D	188	M4 ~166; OM1 532; DE 297		auto
+hd3549	3	1797	1797	A Tranquilidade	É criada a companhia de seguros Tranquilidade.	coin	0	D	188			a confirmar
+hd3550	3	1797	1797	Bocage na Inquisição	Bocage passa para os cárceres da Inquisição.	book	0	D	188	HG 1867		auto
+hd3551	3	1797	1797	O papel selado	Volta o papel selado.	coin	0	D	188			a confirmar
+hd3552	3	1797	1797	Mais empréstimos	Novo empréstimo de 12 milhões.	coin	0	D	188			a confirmar
+hd3553	3	1797	1797	O Teatro de S. João	É inaugurado o Teatro de São João, no Porto.	book	0	D	188			a confirmar
+hd3554	3	1797	1797	Fim do Mercúrio	Termina o Mercúrio Histórico.	paper	0	D	188			a confirmar
+hd3555	3	1797	1797	Soldados ingleses	Chega a Lisboa um exército inglês de 6000 homens.	helmet	0	D	188			a confirmar
+hd3556	3	1797	1797	Revolução no Rio Grande	Descobre-se um plano revolucionário no Sul do Brasil.	flame	0	D	188			a confirmar
+hd3557	3	1797	1797	As apólices	Regras para as apólices do Estado.	coin	0	D	188			a confirmar
+hd3558	3	1797	1797	Paz com a França	Assina-se em Paris uma paz com a França, com pesada indemnização.	scroll	0	D	188			a confirmar
+hd3559	3	1797	1797	Ratificação parcial	Portugal ratifica em parte o tratado.	scroll	0	D	188			a confirmar
+hd3560	3	1797	1797	Godoy	O ministro espanhol Godoy recebe um título português.	crown	0	D	188			a confirmar
+hd3561	3	1797	1797	O plenipotenciário preso	O Diretório manda prender o enviado português em Paris.	flame	0	D	188			a confirmar
+hd3562	3	1797	1797	O papel-moeda	Um alvará cria papel-moeda.	coin	0	D	188			a confirmar
+hd3563	3	1797	1797	A ameaça de invasão	França e Espanha combinam invadir Portugal se não romper com a Inglaterra.	scroll	0	D	188			a confirmar
+hd3564	3	1797	1797	A História da Academia	A Academia publica a sua história e memórias.	book	0	D	188			a confirmar
+hd3565	3	1797	1797	O Secretário Português	Publica-se um tratado de escrever cartas.	book	0	D	188	M4 422; CH7 628		auto
+hd3566	3	1798	1798	A Academia sem censura	As publicações da Academia ficam isentas de censura.	book	0	D	189			a confirmar
+hd3567	3	1798	1798	O emissário inglês	A Inglaterra anuncia o envio de um emissário.	scroll	0	D	189			a confirmar
+hd3568	3	1798	1798	Araújo libertado	O enviado português é libertado em Paris.	scroll	0	D	189			a confirmar
+hd3569	3	1798	1798	O Diretório dos Índios	É abolido o Diretório dos Índios do Brasil.	scroll	0	D	189			a confirmar
+hd3570	3	1798	1798	A baleia	Fica livre a pesca da baleia.	ship	0	D	189			a confirmar
+hd3571	3	1798	1798	Paz com Marrocos	O sultão ratifica o tratado de paz.	scroll	0	D	189			a confirmar
+hd3572	3	1798	1798	A Sociedade Marítima	É criada a Sociedade Real Marítima, Militar e Geográfica.	map	0	D	189	M4 ~42; OM1 ~629; DE 59; CH11 629		auto
+hd3573	3	1798	1798	As estalagens	É dado regulamento às estalagens e diligências.	scroll	0	D	189			a confirmar
+hd3574	3	1798	1798	Diligências	Começa um serviço de diligências entre Lisboa e Coimbra.	train	0	D	189			a confirmar
+hd3575	3	1798	1798	A escravatura no Brasil	Medidas para promover a vinda de escravos para o Brasil.	scroll	0	D	189			a confirmar
+hd3576	3	1798	1798	A batata nos Açores	Incentiva-se a cultura da batata nos Açores.	grapes	0	D	189			a confirmar
+hd3577	3	1798	1798	Comércio com a Rússia	É ratificado o tratado de comércio com a Rússia.	scroll	0	D	189	M4 ~102; HG 1807; TG 194		auto
+hd3578	3	1798	1798	Renegociar	Portugal tenta renegociar o tratado com a França.	scroll	0	D	189	RR 598		auto
+hd3579	3	1798	1798	A mala-posta	Começa a mala-posta entre Lisboa e o Porto.	train	0	D	189	M5 530; FA5 405		auto
+hd3580	3	1798	1798	O porto de Lisboa	Entram no porto de Lisboa 1696 navios num ano.	ship	0	D	189			a confirmar
+hd3581	3	1798	1798	Lacerda e Almeida	O Dr. Lacerda e Almeida tenta atravessar África.	map	0	D	189			a confirmar
+hd3582	3	1798	1798	O censo de Pina Manique	Faz-se um recenseamento da população.	scroll	0	D	189	M4 ~42; M5 20; DE 110		auto
+hd3583	3	1798	1798	O Observatório da Marinha	É criado o Observatório Real da Marinha.	stars	0	D	189			a confirmar
+hd3584	3	1798	1798	João Pedro Ribeiro	João Pedro Ribeiro publica observações de diplomática.	book	0	D	189			a confirmar
+hd3585	3	1798	1798	O curso de comércio	Publica-se um curso para o comércio.	book	0	D	189	M4 65; M5 378; DE ~215; CH7 431		auto
+hd3587	3	1798	1798	James Murphy	O inglês James Murphy descreve Portugal.	book	0	D	189	CH7 467; CH11 621		auto
+hd3588	3	1798	1798	O Elucidário	Frei Joaquim de Santa Rosa de Viterbo publica o Elucidário.	book	0	D	190	DE 346		auto
 3.62	3	1799	1799	O regente	D. João passa a governar oficialmente como príncipe regente, em nome da mãe, D. Maria I.	crown	0	D	190	RR 589, 1183; FA4 449		
+hd3589	3	1799	1799	As fábricas unidas	Unem-se as fábricas de Portalegre, Covilhã e Fundão.	factory	0	D	190			a confirmar
+hd3590	3	1799	1799	Correios em todas as terras	Criam-se correios em todas as cidades e vilas.	paper	0	D	190	M4 41		auto
+hd3591	3	1799	1799	Os diamantes voltam	Falhadas as negociações com a França, voltam os diamantes.	gold	0	D	190			a confirmar
+hd3592	3	1799	1799	Os pinhais	Medidas para proteger os pinhais.	grapes	0	D	190	OM1 ~628		auto
+hd3594	3	1799	1799	Goa e os ingleses	Os ingleses ocupam Goa simbolicamente.	flag	0	D	190			a confirmar
+hd3595	3	1799	1799	Mudanças no governo	Há alterações no ministério.	scroll	0	D	190	M4 135		auto
+hd3596	3	1799	1799	A instrução pública	Garção Stockler apresenta o primeiro grande plano de instrução pública.	book	0	D	190	M8 327		auto
+hd3597	3	1799	1799	A Directoria	Começa a funcionar a Junta da Directoria dos Estudos.	book	0	D	190	M5 612; M8 327; FA5 427		auto
+hd3598	3	1800	1800	Napoleão	A França de Napoleão volta a pensar invadir Portugal.	swords	0	D	190	CH8 593		auto
 3.40	3	1801	1801	Guerra das Laranjas	Espanha invade o Alentejo e Portugal perde Olivença.	swords	1	D	191	OM1 ~577; RR 596, 1183; DE ~57; FA4 465		
+hd3599	3	1801	1801	Novo empréstimo	Novo empréstimo de 12 milhões.	coin	0	D	191			a confirmar
+hd3600	3	1801	1801	Acordos de 1801	Portugal assina acordos com Espanha e França.	scroll	0	D	191			a confirmar
+hd3602	3	1801	1801	O Conselho de Estado	O Conselho de Estado deixa de reunir.	scroll	0	D	191	M8 327		auto
+hd3603	3	1801	1801	A Inconfidência Pernambucana	Descobre-se uma conspiração em Pernambuco.	flame	0	D	191			a confirmar
+hd3604	3	1801	1801	Medicina em Goa	É fundada a Escola de Medicina e Cirurgia de Goa.	book	0	D	191	OM2 ~163		auto
+hd3605	3	1801	1801	Escolas	Pedem-se 200 escolas e abrem só 21.	book	0	D	191	CH8 ~573		auto
+hd3606	3	1801	1801	A Guarda Real da Polícia	É criada a Guarda Real da Polícia.	helmet	0	D	191	OM1 ~539; DE 116; FA5 225		auto
+hd3607	3	1801	1801	Lojas maçónicas	Há em Lisboa cinco lojas maçónicas.	scroll	0	D	191	DE 270		auto
+hd3608	3	1801	1801	Três milhões	Portugal tem quase três milhões de habitantes.	scroll	0	D	191			a confirmar
+hd3609	3	1801	1801	O recenseamento	Faz-se um recenseamento geral.	scroll	0	D	191	M8 327; RR 524; HG 1297; FA5 161		auto
+hd3610	3	1802	1802	Lannes	O embaixador francês, general Lannes, chega com grande aparato.	crown	0	D	191	M5 23; M8 327		auto
+hd3611	3	1802	1802	Pina Manique afastado	O intendente Pina Manique é afastado.	scroll	0	D	191	M8 327; HG 1834; FA5 221		auto
+hd3612	3	1802	1802	A Marselhesa	Em Lisboa ouve-se a Marselhesa na noite de Santo António.	flag	0	D	191			a confirmar
+hd3613	3	1802	1802	O Grande Oriente Lusitano	É fundada a grande loja maçónica portuguesa.	scroll	0	D	191	M8 327; HG 1727		auto
+hd3614	3	1802	1802	As amoreiras	Mais privilégios para as amoreiras.	grapes	0	D	191			a confirmar
+hd3615	3	1802	1802	O papel de Vizela	Abre a fábrica de papel de Vizela.	paper	0	D	191			a confirmar
+hd3616	3	1802	1802	A Ajuda	Começa o palácio da Ajuda.	palace	0	D	191	RR 588; HG 1727		auto
+hd3617	3	1803	1803	Campo de Ourique	Há motins em Campo de Ourique.	flame	0	D	191	M8 327; CH7 480		auto
+hd3618	3	1803	1803	A neutralidade comprada	Uma convenção garante a neutralidade portuguesa.	scroll	0	D	191	M8 327		auto
+hd3619	3	1803	1803	O Colégio da Luz	É fundado o colégio que dará o Colégio Militar.	book	0	D	191	OM1 ~562		auto
+hd3620	3	1803	1803	Desenho na Academia	A aula de desenho junta-se à Academia da Marinha e Comércio.	book	0	D	191	CH9 ~631		auto
+hd3621	3	1803	1803	O estado das fábricas	Publica-se uma memória sobre as fábricas.	book	0	D	191	M4 ~423; RR 590		auto
+hd3622	3	1803	1803	A Escola Mercantil	Manuel Luís da Veiga escreve sobre o comércio.	book	0	D	191			a confirmar
+hd3623	3	1803	1803	Rodrigues de Brito	Publica as Memórias Políticas sobre a riqueza.	book	0	D	192	M4 237; RR 595		auto
+hd3624	3	1804	1804	Sem papel selado	É abolido de novo o papel selado.	coin	0	D	192	M4 ~194		auto
+hd3625	3	1804	1804	Os maninhos	Regras para aforar terras incultas.	scroll	0	D	192			a confirmar
+hd3626	3	1804	1804	Napoleão e a neutralidade	Napoleão reconhece a neutralidade de Portugal.	scroll	0	D	192	RR 1183		auto
+hd3627	3	1804	1804	O partido francês	Reforça-se o partido francês no governo.	scroll	0	D	192			a confirmar
+hd3628	3	1804	1804	O rio Tete	Uma expedição em Moçambique chega a Tete.	map	0	D	192			a confirmar
+hd3629	3	1804	1804	As obediências	Os grandes orientes de França e Portugal fazem um tratado.	scroll	0	D	192			a confirmar
+hd3631	3	1804	1804	O Diário da Agricultura	Francisco Soares Franco publica o Diário da Agricultura.	book	0	D	192	DE 234; CH8 ~573		auto
+hd3632	3	1805	1805	O correio	É dado regimento geral ao correio.	paper	0	D	192	M4 41; FA5 386		auto
+hd3633	3	1805	1805	Junot embaixador	Junot chega a Lisboa como embaixador de França.	crown	0	D	192	M5 23; RR 1183; DE 199; CH7 ~5		auto
+hd3634	3	1805	1805	Os seminários	Propõe-se um seminário em cada diocese.	church	0	D	192			a confirmar
+hd3635	3	1805	1805	Cemitérios	Manda-se criar cemitérios públicos.	church	0	D	192			a confirmar
 3.41	3	1806	1806	O Bloqueio Continental	Napoleão exige que Portugal feche os portos aos ingleses.	ship	0	D	192	M5 ~15; OM1 ~578; HG 1807; DE 153; FA4 468; CH7 490		
+hd3637	3	1806	1806	A esquadra inglesa	Uma esquadra inglesa vem negociar apoio contra a França.	ship	0	D	192			a confirmar
+hd3638	3	1806	1806	A conspiração de Mafra	Descobre-se uma conspiração de aristocratas contra o príncipe D. João.	flame	0	D	192	M5 ~50		auto
+hd3639	3	1806	1806	Os pombeiros	Dois pombeiros chegam ao Cazembe, no interior de África.	map	0	D	192	OM1 ~635		auto
+hd3640	3	1806	1806	Os autores da História	A Academia publica uma coleção de autores da história portuguesa.	book	0	D	192			a confirmar
 3.42	3	1807	1807	A corte parte	Com as tropas de Junot a entrar no país, a família real embarca para o Brasil.	ship	1	D	192	M4 ~413; M5 ~15, ~17; OM1 ~528, ~615; RR 593, 596; HG 1727; DE 34, 94		
 3.73	3	1807	1807	Tratado de Fontainebleau	Napoleão e Espanha combinam, em segredo, invadir Portugal e dividi-lo em três partes.	scroll	0	D	192	OM1 ~578; RR 605; HG 1807; FA4 470; CH7 496		
 4.01	4	1808	1808	Roliça e Vimeiro	Com tropas inglesas, os franceses são derrotados e saem de Portugal.	swords	1	D	196	OM1 ~580; RR 609; DE 181, 336		
