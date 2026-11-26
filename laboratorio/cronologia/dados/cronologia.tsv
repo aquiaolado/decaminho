@@ -348,40 +348,47 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 4.38	4	1886	1886	A ponte D. Luís	Abre a ponte de dois tabuleiros entre o Porto e Gaia.	bridge	0		229	OM2 17	Só confirmado em Oliveira Marques, que dá a inauguração em 1886.
 4.39	4	1889	1889	D. Carlos	Começa o reinado de D. Carlos, o último rei que morre no trono.	crown	0		231	M5 660; M6 180, 140; OM2 41, ~420; RR 775; DE 321; FA6 ~414, 328	
 4.40	4	1890	1890	O Ultimato	A Inglaterra obriga Portugal a abandonar o Mapa Cor-de-Rosa. O país sente-se humilhado.	scroll	1		233	M5 310, 238; M6 360, 302; OM2 ~108, 111; RR 764, 765; HG 1884; DE 14, 81	
-5.01	5	1891	1891	O 31 de Janeiro	No Porto, a primeira revolta republicana é derrotada.	flag	1		233		
-5.02	5	1892	1892	A bancarrota	O Estado declara que não consegue pagar toda a dívida externa.	coin	1		239		
-5.03	5	1895	1895	Gungunhana	Mouzinho de Albuquerque captura o imperador de Gaza, em Moçambique.	swords	1		243		
-5.04	5	1898	1898	O centenário da Índia	O país celebra os 400 anos da viagem de Vasco da Gama.	ship	0		246		
-5.05	5	1899	1899	A aliança renovada	Uma declaração secreta em Windsor confirma a aliança inglesa e as fronteiras das colónias.	scroll	0	W	244		
-5.06	5	1906	1906	João Franco	João Franco chega ao governo com a promessa de «engrandecer» a monarquia.	scroll	0		254		
-5.07	5	1907	1907	João Franco	O primeiro-ministro governa em ditadura, com o apoio do rei.	scroll	1		255		
-5.08	5	1908	1908	O Regicídio	D. Carlos e o príncipe herdeiro são mortos no Terreiro do Paço.	crown	1		257		
-5.09	5	1908	1908	Lisboa republicana	Nas eleições municipais de novembro, os republicanos ganham todos os lugares em Lisboa.	ballot	0	W,D	257		
-5.10	5	1909	1909	Cem mil na rua	Uma enorme manifestação em Lisboa mostra a força do movimento republicano.	flag	0	W	258		
-5.11	5	1910	1910	A República	A 5 de outubro é proclamada a República em Lisboa.	flag	1		233		
-5.12	5	1910	1910	As primeiras leis da República	Divórcio, registo civil e expulsão das ordens religiosas.	scroll	0		233		
-5.13	5	1911	1911	O escudo	Primeira Constituição republicana, separação entre a Igreja e o Estado e uma nova moeda, o escudo.	coin	1		263		
-5.14	5	1911	1911	As novas universidades	Nascem as universidades de Lisboa e do Porto. Manuel de Arriaga é o primeiro Presidente eleito.	book	0		263		
-5.15	5	1912	1912	As incursões monárquicas	Paiva Couceiro entra pelo Norte para restaurar a monarquia e falha.	swords	0		271		
-5.16	5	1912	1912	Manufahi	Uma grande revolta em Timor contra o domínio português é esmagada.	helmet	0	W	271		
-5.17	5	1913	1913	Afonso Costa	O líder do Partido Democrático chega ao governo e equilibra as contas do Estado.	coin	0	W,D	274		
-5.18	5	1915	1915	Orpheu	Fernando Pessoa, Mário de Sá-Carneiro e Almada lançam a revista «Orpheu».	book	0		279		
-5.19	5	1915	1915	O 14 de Maio	Uma revolta sangrenta derruba a ditadura de Pimenta de Castro.	flame	0		279		
-5.20	5	1916	1916	Na Grande Guerra	A Alemanha declara guerra a Portugal.	helmet	1		282		
-5.21	5	1917	1917	Fátima	Três crianças dizem ver Nossa Senhora na Cova da Iria.	church	1		284		
-5.22	5	1917	1917	Sidónio Pais	Um golpe militar leva Sidónio Pais ao poder, em dezembro.	flag	1		284		
-5.23	5	1918	1918	La Lys	A 9 de abril, as tropas portuguesas sofrem pesadas perdas na Flandres. No outono, a gripe pneumónica mata dezenas de milhares.	bell	1		287		
-5.24	5	1918	1918	Sidónio assassinado	Sidónio Pais é morto a tiro na estação do Rossio, em dezembro.	flame	0	W,D	287		
-5.25	5	1919	1919	A Monarquia do Norte	Durante um mês, monárquicos restauram a monarquia no Porto.	crown	1		290		
-5.26	5	1919	1919	Monsanto	Monárquicos revoltam-se em Lisboa, na serra de Monsanto, e rendem-se em poucos dias.	crown	0	W,D	290		
-5.27	5	1921	1921	A Noite Sangrenta	O chefe do governo, António Granjo, e outros políticos são assassinados em Lisboa.	flame	1		294		
-5.28	5	1921	1921	O Partido Comunista	É fundado o Partido Comunista Português.	flag	0	W,D	294		
-5.29	5	1922	1922	Pelo ar até ao Brasil	Gago Coutinho e Sacadura Cabral fazem a primeira travessia aérea do Atlântico Sul.	plane	1		296		
-5.30	5	1923	1923	Teixeira Gomes	Um escritor é eleito Presidente da República; resignará dois anos depois.	scroll	0		298		
-5.31	5	1925	1925	Alves dos Reis	Descobre-se a maior burla da história: notas verdadeiras impressas sem autorização.	coin	1		292		
+5.35	5	1890	1890	A Portuguesa	Na onda de indignação contra o Ultimato, Alfredo Keil e Henrique Lopes de Mendonça compõem «A Portuguesa». Em 1910 a República faz dela o hino nacional.	flag	0			RR 765, 1186; OM2 ~244, ~265	
+5.01	5	1891	1891	O 31 de Janeiro	No Porto, a primeira revolta republicana é derrotada.	flag	1		233	M6 364, 262; OM2 ~108; RR 761, 766; HG 1910; DE 22; TG 276, 288	
+5.02	5	1892	1892	A bancarrota	O Estado declara que não consegue pagar toda a dívida externa.	coin	1		239	RR 1186	Só confirmado na cronologia de Rui Ramos (bancarrota parcial, 13 de junho de 1892).
+5.03	5	1895	1895	Gungunhana	Mouzinho de Albuquerque captura o imperador de Gaza, em Moçambique.	swords	1		243	OM2 180; RR 780, 1186; DE 62	
+5.04	5	1898	1898	O centenário da Índia	O país celebra os 400 anos da viagem de Vasco da Gama.	ship	0		246	M6 305, 104	Só confirmado no vol. VI do Mattoso.
+5.05	5	1899	1899	A aliança renovada	Uma declaração secreta em Windsor confirma a aliança inglesa e as fronteiras das colónias.	scroll	0	W	244	OM2 111, 177; RR 778, 1186; DE 154, 386	
+5.06	5	1906	1906	João Franco	João Franco chega ao governo com a promessa de «engrandecer» a monarquia.	scroll	0		254	M6 284, 281; RR 799, 1186; DE 62, 228; TG 278, 279; FA6 510	
+5.07	5	1907	1907	João Franco	O primeiro-ministro governa em ditadura, com o apoio do rei.	scroll	1		255	M6 292, 288; OM2 112; RR 790, 824; HG 1908; TG 279, 285; FA6 502, 512	
+5.08	5	1908	1908	O Regicídio	D. Carlos e o príncipe herdeiro são mortos no Terreiro do Paço.	crown	1		257	M6 364, 292; RR 792; HG 1908; DE 81; TG 301; FA6 550, ~551	
+5.09	5	1908	1908	Lisboa republicana	Nas eleições municipais de novembro, os republicanos ganham todos os lugares em Lisboa.	ballot	0	W,D	257	M6 348, 342; OM2 116, ~430; RR 790, 791; DE 81; FA6 553, 554	
+5.36	5	1908	1908	D. Manuel II	Com 18 anos e sem preparação para reinar, o filho mais novo de D. Carlos sobe ao trono depois do regicídio.	crown	0			M6 294; RR 800; DE 359; FA6 551	
+5.10	5	1909	1909	Cem mil na rua	Uma enorme manifestação em Lisboa mostra a força do movimento republicano.	flag	0	W	258		Não encontrada nos livros consultados.
+5.11	5	1910	1910	A República	A 5 de outubro é proclamada a República em Lisboa.	flag	1		233	M6 387, 384; M7 210, 206; OM2 41, 63; RR 663, 794; HG 1727; DE 78, 81	
+5.12	5	1910	1910	As primeiras leis da República	Divórcio, registo civil e expulsão das ordens religiosas.	scroll	0		233	M6 342, 410; OM2 ~219, ~220; RR 794, 829; HG 1910	
+5.13	5	1911	1911	O escudo	Primeira Constituição republicana, separação entre a Igreja e o Estado e uma nova moeda, o escudo.	coin	1		263	M6 620, ~16; M7 ~284, 166; OM2 ~145, ~206; RR 805, 812; HG 1910; DE 79, 82	
+5.14	5	1911	1911	As novas universidades	Nascem as universidades de Lisboa e do Porto. Manuel de Arriaga é o primeiro Presidente eleito.	book	0		263	M6 ~538, 476; OM2 ~185, ~230; RR 836, 1187; HG 1910; DE 160, 198	
+5.15	5	1912	1912	As incursões monárquicas	Paiva Couceiro entra pelo Norte para restaurar a monarquia e falha.	swords	0		271	M6 674, 460; OM2 ~254, ~268; RR 837, 1187; HG 1916; DE 74, 102; TG 306	
+5.16	5	1912	1912	Manufahi	Uma grande revolta em Timor contra o domínio português é esmagada.	helmet	0	W	271	OM2 ~372; DE ~285	Confirmado em Oliveira Marques e no Dicionário Enciclopédico.
+5.17	5	1913	1913	Afonso Costa	O líder do Partido Democrático chega ao governo e equilibra as contas do Estado.	coin	0	W,D	274	M6 397, 656; OM2 ~189, ~201; RR 816, 828; DE 230	
+5.37	5	1914	1914	Naulila	Ainda antes de Portugal entrar na guerra, tropas alemãs vindas do Sudoeste Africano atacam o Sul de Angola.	swords	0			OM2 ~372; RR 843; DE 1	
+5.18	5	1915	1915	Orpheu	Fernando Pessoa, Mário de Sá-Carneiro e Almada lançam a revista «Orpheu».	book	0		279	M6 649, ~642; OM2 ~236; RR 834, 1187; DE 107, 126	
+5.19	5	1915	1915	O 14 de Maio	Uma revolta sangrenta derruba a ditadura de Pimenta de Castro.	flame	0		279	M6 77, 624; M7 206; OM2 270, ~271; RR 824, 1187; DE 180, 192	
+5.38	5	1915	1915	Arriaga resigna	Depois do 14 de Maio, o primeiro Presidente da República, Manuel de Arriaga, é forçado a deixar o cargo.	ballot	0			M6 ~510; OM2 270, ~271; RR 1187	
+5.20	5	1916	1916	Na Grande Guerra	A Alemanha declara guerra a Portugal.	helmet	1		282	M6 610; M7 122; OM2 ~189, ~198; RR 802, 842; HG 1916; DE 159, 181	
+5.21	5	1917	1917	Fátima	Três crianças dizem ver Nossa Senhora na Cova da Iria.	church	1		284	M6 558; OM2 ~226; RR 831, 839; HG 1807; TG 310	
+5.22	5	1917	1917	Sidónio Pais	Um golpe militar leva Sidónio Pais ao poder, em dezembro.	flag	1		284	M6 620, 619; OM2 ~255, ~422; RR 846; HG 1807; DE 79, 226	
+5.39	5	1917	1917	O CEP na Flandres	Os primeiros soldados do Corpo Expedicionário Português desembarcam em França e seguem para as trincheiras da Flandres.	helmet	0			M6 646; OM2 ~273; RR 830, 839; HG 1917; DE 330	
+5.23	5	1918	1918	La Lys	A 9 de abril, as tropas portuguesas sofrem pesadas perdas na Flandres. No outono, a gripe pneumónica mata dezenas de milhares.	bell	1		287	M6 16; OM2 ~277; RR 30, 868; DE 363	
+5.24	5	1918	1918	Sidónio assassinado	Sidónio Pais é morto a tiro na estação do Rossio, em dezembro.	flame	0	W,D	287	M6 656, 630; OM2 248, ~260; RR 847; HG 1807; DE 14, 73	
+5.25	5	1919	1919	A Monarquia do Norte	Durante um mês, monárquicos restauram a monarquia no Porto.	crown	1		290	OM2 ~422; RR 1187; DE 74	
+5.26	5	1919	1919	Monsanto	Monárquicos revoltam-se em Lisboa, na serra de Monsanto, e rendem-se em poucos dias.	crown	0	W,D	290	M7 206; DE 62, 99; TG 308	
+5.40	5	1919	1919	A Conferência de Paz	Em Versalhes, Afonso Costa representa Portugal entre os vencedores. O tratado confirma Quionga como território de Moçambique.	scroll	0			OM2 248; RR 855; DE 136	
+5.41	5	1920	1920	Norton de Matos em Angola	O general Norton de Matos parte para Angola como alto-comissário, com amplos poderes para desenvolver a colónia.	map	0			OM2 395, ~398; RR 854, 1187	
+5.27	5	1921	1921	A Noite Sangrenta	O chefe do governo, António Granjo, e outros políticos são assassinados em Lisboa.	flame	1		294	M6 624, 620; M7 154; RR 856, 1187; DE 42, 43; TG 308	
+5.28	5	1921	1921	O Partido Comunista	É fundado o Partido Comunista Português.	flag	0	W,D	294	M7 566; OM2 250; TG 296	
+5.29	5	1922	1922	Pelo ar até ao Brasil	Gago Coutinho e Sacadura Cabral fazem a primeira travessia aérea do Atlântico Sul.	plane	1		296	M6 430; OM2 ~234; RR 859, 1187; DE 196	
+5.30	5	1923	1923	Teixeira Gomes	Um escritor é eleito Presidente da República; resignará dois anos depois.	scroll	0		298	M6 620; OM2 ~236, ~284; RR 860; DE ~273	
+5.31	5	1925	1925	Alves dos Reis	Descobre-se a maior burla da história: notas verdadeiras impressas sem autorização.	coin	1		292	M6 656; OM2 ~209, ~289; RR 863, 864	A burla foi descoberta no fim de 1925 (Oliveira Marques).
 5.32	5	1910–1926	1925	Quarenta e cinco governos	Em dezasseis anos a República conhece 45 governos, oito presidentes e várias revoltas.	ballot	0		292		
-5.33	5	1925	1925	Golpes falhados	Várias tentativas de golpe militar anunciam o fim da República.	helmet	0	W,D	292		
-5.34	5	1926	1926	O 28 de Maio	Um golpe militar põe fim à Primeira República.	flag	1		296		
+5.33	5	1925	1925	Golpes falhados	Várias tentativas de golpe militar anunciam o fim da República.	helmet	0	W,D	292	M6 680, 631; M7 206, 408; OM2 ~287, ~289; RR 863, 870; DE 240, 274	
+5.34	5	1926	1926	O 28 de Maio	Um golpe militar põe fim à Primeira República.	flag	1		296	M6 631, 628; M7 290, ~230; OM2 ~233, ~254; RR 864, 945; HG 1727; DE 38, 42	
 6.01	6	1926	1926	Censura e partidos proibidos	A ditadura militar institui a censura prévia e proíbe os partidos políticos.	scroll	0	W,D	305		
 6.02	6	1926	1926	Gomes da Costa afastado	O general do 28 de Maio é afastado e exilado; Carmona fica com o poder.	helmet	0	W,D	305		
 6.03	6	1927	1927	A revolta de fevereiro	Republicanos revoltam-se no Porto e em Lisboa contra a ditadura militar.	flame	0		309		
