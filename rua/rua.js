@@ -125,6 +125,7 @@ function desenho(x,d){
     '<g fill="currentColor" font-size="11"><path d="M'+(W-14)+',8l5,12h-10z"/><text x="'+(W-14)+'" y="33" text-anchor="middle">N</text>'+
     '<rect x="10" y="'+(H-12)+'" width="'+(esc_/111000*s).toFixed(1)+'" height="3"/><text x="10" y="'+(H-16)+'">'+(esc_>=1000?esc_/1000+' km':esc_+' m')+'</text></g></svg>'; }
 
+const dec=v=>(Math.round(v*10)/10).toLocaleString('pt-PT');
 // ---------- cartão ----------
 function cartao(x,d){
   const P=d.p||{}, cn=d.c, cod=x._c, id=cod+'-'+x[0];
@@ -169,6 +170,38 @@ function cartao(x,d){
   if(x[16]!=null) ag.push(x[16]<1?'Fica a menos de um quilómetro do mar.':'Fica a '+n(Math.round(x[16]))+' km do mar.');
   if(x[18]) ag.push('Fica em '+esc(x[18])+(x[17]?' ('+esc(String(x[17]).toLowerCase())+')':'')+', concelho de '+esc(cn)+'.');
   blocos.push(['Onde fica',ag]);
+  // 2.ª volta (26 nov 2026): relevo, esquinas, vida na rua, nomes antigos, fama, distâncias
+  const v=x[25]||{};
+  if(x[12]&&P[x[12]]&&P[x[12]].length>5){ const p=P[x[12]]; let f=[];
+    if(p[5]>1) f.push('tem '+n(p[5])+' ruas no país');
+    if(p[7]!=null) f.push('foi lido '+n(p[7])+' vezes num ano na Wikipédia em português');
+    if(p[6]) f.push('tem artigo em '+p[6]+' línguas');
+    if(f.length) nm.push(esc(p[0])+' '+f.join(', ')+'.'+(p[7]!=null&&p[5]>=15&&p[7]/p[5]<300?' Muitas ruas para tão pouca fama hoje.':p[7]>=200000&&p[5]<=3?' Muito lido, mas com poucas ruas.':'')); }
+  if(v.na&&v.na.length) blocos.push(['Outros nomes',['Já se chamou '+v.na.slice(0,3).map(a=>'<b>'+esc(a)+'</b>').join(' e ')+(v.an?'; o nome de hoje é de '+v.an:'')+'.'+(v.nf==='cml'?' Fonte: Câmara Municipal de Lisboa.':'')]]);
+  let sd=[];
+  if(v.a){ const dn=v.a[1]-v.a[0];
+    sd.push(dn<3?'Fica aos '+n(v.a[0])+' metros de altitude.':'Vai dos <b>'+n(v.a[0])+'</b> aos <b>'+n(v.a[1])+' metros</b> de altitude: '+n(dn)+' m de diferença.');
+    if(v.d!=null&&x[3]>=50) sd.push(v.d<2?'É plana.':v.d<5?'Sobe devagar: '+dec(v.d)+' m em cada 100.':v.d<10?'Sobe a sério: '+dec(v.d)+' m em cada 100.':v.d<15?'É íngreme: '+dec(v.d)+' m em cada 100. A pé, sente-se nas pernas.':'É muito íngreme: '+dec(v.d)+' m em cada 100.');
+    if(v.d!=null&&x[17]==='Cidade'&&v.d>=3) sd.push('<small>Na cidade é uma estimativa: o mapa de altitudes tem um ponto a cada 30 m e os prédios podem enganar.</small>');
+    if(v.ig) sd.push('Lá em cima, na ponta mais alta, há uma igreja ou capela.'); }
+  if(sd.length) blocos.push(['Subir e descer',sd]);
+  let es=[];
+  if(v.c&&v.c[0]){ const [c,t,xx,e]=v.c; const pr=[]; if(xx) pr.push(xx+' em cruz'); if(t) pr.push(t+' em T'); if(e) pr.push(e+' em estrela');
+    es.push('Tem '+c+' esquina'+(c>1?'s':'')+' com outras ruas'+(pr.length?' ('+pr.join(', ')+')':'')+'.'); }
+  if(v.q) es.push('Entre duas esquinas há, em média, '+n(v.q)+' m.');
+  if(v.ml) es.push('É a rua com mais esquinas de '+esc(x[18]||cn)+': o centro da terra passa por aqui.'); else if(v.cr) es.push('É das 3 ruas com mais esquinas de '+esc(x[18]||cn)+'.');
+  if(v.kv!=null&&v.kv>=1) es.push('A rua com nome mais perto fica a '+dec(v.kv)+' km: é uma rua sozinha.');
+  if(v.kp!=null&&v.po) es.push(v.kp<0.3?'Fica no centro de '+esc(v.po)+'.':'Fica a '+dec(v.kp)+' km do centro de '+esc(v.po)+'.');
+  if(es.length) blocos.push(['Esquinas e distâncias',es]);
+  let vi=[]; const V=v.vi||{}; const s_=(...k)=>k.reduce((a,b)=>a+(V[b]||0),0);
+  const lj=s_('loja','mercearia','padaria'), cf=s_('cafe','bar','restaurante'), ar=s_('arvore'), bj=s_('banco_jardim');
+  if(lj||cf) vi.push('Tem '+[lj?lj+' loja'+(lj>1?'s':''):'',cf?cf+' café'+(cf>1?'s':'')+', bar'+(cf>1?'es':'')+' ou restaurante'+(cf>1?'s':''):''].filter(Boolean).join(' e ')+'.');
+  if(ar) vi.push(ar+' árvore'+(ar>1?'s':'')+' marcada'+(ar>1?'s':'')+' no mapa'+(x[3]>=100&&ar>=5?' (uma a cada '+Math.round(x[3]/ar)+' m)':'')+'.');
+  if(bj) vi.push(bj+' banco'+(bj>1?'s':'')+' para sentar.');
+  const ou=[['farmacia','farmácia','farmácias'],['escola','escola','escolas'],['igreja','igreja','igrejas'],['fonte','fonte','fontes'],['parque_infantil','parque infantil','parques infantis'],['autocarro','paragem de autocarro','paragens de autocarro'],['multibanco','multibanco','multibancos'],['museu','museu','museus']].filter(([k])=>V[k]).map(([k,t,tp])=>V[k]>1?V[k]+' '+tp:t);
+  if(ou.length) vi.push('Também tem '+ou.join(', ')+'.');
+  if(v.mo) vi.push(v.mo===1?'Há um monumento do De Caminho à porta.':'Há '+v.mo+' monumentos do De Caminho à porta.');
+  if(vi.length) blocos.push(['A vida na rua',vi.concat(['<small>Contado no OpenStreetMap, a menos de 25 m: onde o mapa está incompleto, a conta fica curta.</small>'])]);
   const s=fechada?null:sol(x); if(s) blocos.push(['O sol',[s.t]]);
   const hist=d.h&&d.h[x[0]];
   const gu=guardada(id);

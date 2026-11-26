@@ -10,7 +10,9 @@ Leva ao site o estudo de todas as vias de Portugal (asfeiras docs/decaminho/ruas
 Nada de uma página por rua para as 226 mil: o cartão faz-se no aparelho a partir do ficheiro do concelho.
 
 Correr (os dados estão no projeto e no ramo dados/ruas-pais do asfeiras):
-    python3 ferramentas/ruas_pais_site.py PASTA_ESTUDO PASTA_DADOS
+    python3 ferramentas/ruas_pais_site.py PASTA_ESTUDO PASTA_DADOS [PASTA_VOLTA2]
+  PASTA_VOLTA2 (2.ª volta, 26 nov 2026): ruas_volta2.csv.gz e volta2.json de volta2.py (relevo, vida na rua, forma,
+  nomes antigos, fama, distâncias); com ela o cartão ganha «Subir e descer», «A vida na rua», «Outros nomes» e nasce rua/estudo/.
   PASTA_ESTUDO: ruas_classificadas.csv.gz, wd_cache.json, estatisticas.json, resumo_concelhos.csv, concelhos.json
   PASTA_DADOS:  ruas_pt.csv.gz (preparar.py), vias_pt.csv.gz, cruzamentos_pt.csv.gz
 e depois python3 ferramentas/paginas_temas.py (liga as ruas com história às páginas próprias) e
@@ -25,6 +27,7 @@ from paginas_site import pagina, e, norm, slug, raiz  # noqa: E402
 
 csv.field_size_limit(10 ** 8)
 EST, DAD = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+V2D = pathlib.Path(sys.argv[3]) if len(sys.argv) > 3 else None
 SAI = raiz / 'dados' / 'ruas'
 SAI.mkdir(parents=True, exist_ok=True)
 
@@ -150,6 +153,36 @@ with gzip.open(DAD / 'cruzamentos_pt.csv.gz', 'rt', encoding='utf-8') as fh:
             for n2, _ in rs:
                 if nk(n2) != nk(n): CRUZ[r['rua_id']].add(n2)
 
+# ---------- 2.ª volta: relevo, vida, forma, nomes antigos, fama, distâncias ----------
+V2, V2S = {}, {}
+NRP = Counter(r['pessoa'] for r in R if r['pessoa'])
+if V2D:
+    print('2.ª volta…')
+    def _f(x, t=float):
+        try: return t(float(x))
+        except (TypeError, ValueError): return None
+    with gzip.open(V2D / 'ruas_volta2.csv.gz', 'rt', encoding='utf-8') as fh:
+        for r in csv.DictReader(fh):
+            v = {}
+            if r['alt_min'] != '': v['a'] = [int(r['alt_min']), int(r['alt_max'])]
+            if r['declive'] != '': v['d'] = _f(r['declive'])
+            if r['declive_max'] != '': v['dm'] = _f(r['declive_max'])
+            if r['sobe_igreja']: v['ig'] = 1
+            if r['cruz'] not in ('', '0'): v['c'] = [int(r['cruz']), _f(r['cruz_t'], int) or 0, _f(r['cruz_x'], int) or 0, _f(r['cruz_e'], int) or 0]
+            if r['quarteirao']: v['q'] = int(r['quarteirao'])
+            if r['centro_rank']: v['cr'] = int(r['centro_rank'])
+            if r['mais_ligada']: v['ml'] = 1
+            if r['km_povoacao'] != '': v['kp'] = _f(r['km_povoacao']); v['po'] = r['povoacao']
+            if r['km_vizinha'] != '': v['kv'] = _f(r['km_vizinha'])
+            if r['nomes_antigos']: v['na'] = r['nomes_antigos'].split(' | '); v['nf'] = r['fonte_nome']
+            if r['ano_nome']: v['an'] = int(r['ano_nome'])
+            if r['monumentos']: v['mo'] = int(r['monumentos'])
+            if r['vida']: v['vi'] = {k: int(n) for k, n in (kv.split(':') for kv in r['vida'].split(';'))}
+            if r['visitas'] != '': v['fv'] = int(r['visitas'])
+            if r['linguas'] != '': v['fl'] = int(r['linguas'])
+            V2[r['rua_id']] = v
+    V2S = json.load(open(V2D / 'volta2.json', encoding='utf-8'))
+
 # ---------- «aponta para a terra» ----------
 def aponta(r, rumo):
     k = r['core']
@@ -167,7 +200,7 @@ def aponta(r, rumo):
 
 # ---------- um ficheiro por concelho ----------
 CAMPOS = ['n', 'nome', 'tipo', 'metros', 'ret', 'rumo', 'lat', 'lon', 'via', 'piso', 'flags', 'becos', 'q', 'gen', 'cats', 'per',
-          'kmar', 'meio', 'lugar', 'igp', 'igc', 'cruz', 'aponta', 'geo', 'tit']
+          'kmar', 'meio', 'lugar', 'igp', 'igc', 'cruz', 'aponta', 'geo', 'tit', 'v2']
 RESUMO = {}  # para as páginas de concelho e para a montra
 ID = {}      # (cod, nk nome) -> [ids]
 for cod, rs in POR.items():
@@ -181,6 +214,9 @@ for cod, rs in POR.items():
         if q and q not in P:
             w = W.get(q, {})
             P[q] = [w.get('l') or q, w.get('d') or '', r['ocupacao'] or '', num(r['nasc'], int), num(r['morte'], int)]
+            if V2:  # 2.ª volta: ruas no país, línguas na Wikipédia, visitas num ano na Wikipédia pt
+                v2 = V2.get(r['rua_id'], {})
+                P[q] += [NRP[q], v2.get('fl'), v2.get('fv')]
         fl = (1 if r['sentido_unico'] == 'yes' else 0) | (2 if r['ponta_mar'] == 'True' else 0) | (4 if r['ponta_rio'] == 'True' else 0) | \
              (8 if r['ponta_ribeira'] == 'True' else 0) | (16 if r['estrangeiro'] == 'True' else 0)
         cats = [i for i, c in enumerate(CATS) if r.get(c) == 'True']
@@ -191,7 +227,7 @@ for cod, rs in POR.items():
         linhas.append([n, r['nome'], r['tipo_via'], int(num(r['metros']) or 0), round(ret * 100) if ret is not None else None,
                        round(rumo) if rumo is not None else None, float(r['lat']), float(r['lon']), r['highway'], r['piso'], fl,
                        int(num(r['becos']) or 0), q, (r['genero'] or '')[:1], cats, per, num(r['km_costa']), r['meio'], r['lugar'],
-                       IG_P[r['k']], IG_C[(cod, r['k'])], cruz, aponta(r, rumo), geo, r['titulo'] or ''])
+                       IG_P[r['k']], IG_C[(cod, r['k'])], cruz, aponta(r, rumo), geo, r['titulo'] or '', V2.get(r['rua_id']) or 0])
     linhas.sort(key=lambda x: norm(x[1]))
     nome = CONC.get(cod, {}).get('nome') or rs[0]['concelho']
     (SAI / f'{cod}.json').write_text(json.dumps({'c': nome, 'cod': cod, 't': terra_de(nome, cod), 'k': CAMPOS, 'p': P, 'r': linhas},
@@ -287,6 +323,57 @@ def sol(lat, rumo, ret, m):
     return None
 
 
+# 2.ª volta: o que entra nas listas («ruas a sério», sem trilhos nem estradas espanholas da fronteira)
+URB = {'Rua', 'Travessa', 'Calçada', 'Largo', 'Avenida', 'Beco', 'Praça', 'Ladeira', 'Rampa', 'Praceta', 'Alameda', 'Quelha', 'Viela', 'Subida', 'Calçadinha', 'Escadinhas'}
+TRILHO = {'path', 'footway', 'track', 'cycleway', 'steps', 'bridleway'}
+def urb(x): return x[2] in URB and x[8] not in TRILHO
+def vv(x, k, d=None): return x[25].get(k, d) if x[25] else d
+def vida(x, *ks): vi = vv(x, 'vi') or {}; return sum(vi.get(k, 0) for k in ks)
+LOJAS, CAFES = ('loja', 'mercearia', 'padaria'), ('cafe', 'bar', 'restaurante')
+def dec(v): return f'{v:.1f}'.replace('.', ',').replace(',0', '')
+
+
+def bloco_v2(cod, L, pre):
+    if not V2: return ''
+    o = []
+    D = sorted(vv(x, 'd') for x in L if vv(x, 'd') is not None)
+    if len(D) >= 20:
+        med = D[len(D) // 2]; pm = V2S['relevo']['declive_med']
+        ing = sorted([x for x in L if urb(x) and aberta(x) and x[3] >= 100 and vv(x, 'd') is not None and vv(x, 'd') < 40], key=lambda x: -vv(x, 'd'))[:3]
+        al = [vv(x, 'a') for x in L if vv(x, 'a')]
+        lo_, hi_ = min(a[0] for a in al), max(a[1] for a in al)
+        ig = sorted([x for x in L if vv(x, 'ig') and urb(x) and x[3] >= 100], key=lambda x: -(vv(x, 'a')[1] - vv(x, 'a')[0]))[:3]
+        o.append('<div class="it"><h3>Subir e descer</h3><p>' +
+                 f'Uma rua típica de {e(RESUMO[cod][0])} sobe ou desce {dec(med)} metros em cada 100 (no país, {dec(pm)}): '
+                 + ('terra de ladeiras.' if med >= pm * 1.6 else 'terra plana.' if med <= pm * 0.5 else 'perto do normal.')
+                 + f' As ruas vão dos {mil(lo_)} aos {mil(hi_)} metros de altitude.</p>'
+                 + ('<ul>' + ''.join(f'<li><span>Íngreme:</span> <a href="{lig(cod, x[0], pre)}">{e(x[1])}</a>, {dec(vv(x, "d"))} % em {x[3]} m</li>' for x in ing)
+                    + ''.join(f'<li><span>Sobe para a igreja:</span> <a href="{lig(cod, x[0], pre)}">{e(x[1])}</a>, {vv(x, "a")[1] - vv(x, "a")[0]} m de subida</li>' for x in ig[:2]) + '</ul>' if ing else '')
+                 + '</div>')
+    t = sum((vv(x, 'c') or [0, 0])[1] for x in L); xx = sum((vv(x, 'c') or [0, 0, 0])[2] for x in L)
+    Q = sorted(vv(x, 'q') for x in L if vv(x, 'q'))
+    if t + xx >= 30:
+        pc_ = round(100 * xx / (t + xx)); pp = V2S['forma']['pct_cruz_pais']
+        lig_ = sorted([x for x in L if urb(x) and vv(x, 'c')], key=lambda x: -vv(x, 'c')[0])[:3]
+        o.append('<div class="it"><h3>A forma da terra</h3><p>' + f'Em cada 100 esquinas, {pc_} são em cruz e as outras em T (no país, {pp} em cruz). '
+                 + ('Muitas cruzes querem dizer ruas traçadas a régua, em quadrícula.' if pc_ >= pp * 1.6 else 'Poucas cruzes: as ruas foram nascendo umas das outras, ao sabor do terreno.' if pc_ <= pp * 0.6 else '')
+                 + (f' Entre duas esquinas há tipicamente {Q[len(Q) // 2]} m (no país, {V2S["forma"]["quarteirao_med"]} m).' if len(Q) >= 20 else '') + '</p>'
+                 + ('<p>Mais esquinas: ' + ', '.join(f'<a href="{lig(cod, x[0], pre)}">{e(x[1])}</a> ({vv(x, "c")[0]})' for x in lig_) + '.</p>' if lig_ else '') + '</div>')
+    vi = []
+    for tit, ks in (('Mais lojas', LOJAS), ('Mais cafés e restaurantes', CAFES), ('Mais árvores', ('arvore',)), ('Mais bancos para sentar', ('banco_jardim',))):
+        L2 = sorted([x for x in L if vida(x, *ks)], key=lambda x: -vida(x, *ks))[:3]
+        if L2 and vida(L2[0], *ks) >= 3: vi.append(f'<li>{tit}: ' + ', '.join(f'<a href="{lig(cod, x[0], pre)}">{e(x[1])}</a> ({vida(x, *ks)})' for x in L2) + '</li>')
+    mo = sorted([x for x in L if vv(x, 'mo')], key=lambda x: -vv(x, 'mo'))[:3]
+    if mo and vv(mo[0], 'mo') >= 2: vi.append('<li>Mais monumentos à porta: ' + ', '.join(f'<a href="{lig(cod, x[0], pre)}">{e(x[1])}</a> ({vv(x, "mo")})' for x in mo) + '</li>')
+    if vi: o.append('<div class="it"><h3>A vida na rua</h3><ul>' + ''.join(vi) + '</ul><p class="note">Contado a menos de 25 m da rua, no OpenStreetMap: onde o mapa está incompleto, a conta fica curta.</p></div>')
+    na = [x for x in L if vv(x, 'na')]
+    if na:
+        o.append('<div class="it"><h3>Já se chamaram de outra maneira</h3><ul>' + ''.join(
+            f'<li><b>{" e ".join("«" + e(a) + "»" for a in vv(x, "na")[:2])}</b>: hoje <a href="{lig(cod, x[0], pre)}">{e(x[1])}</a>{f" (desde {vv(x, 'an')})" if vv(x, "an") else ""}</li>'
+            for x in sorted(na, key=lambda x: -x[3])[:8]) + '</ul>' + (f'<p class="note">E mais {len(na) - 8}.</p>' if len(na) > 8 else '') + '</div>')
+    return ''.join(o)
+
+
 MENSAGEM_CONC = {}
 pags_conc = []
 for cod, (nome, L, P) in sorted(RESUMO.items(), key=lambda x: norm(x[1][0])):
@@ -344,6 +431,7 @@ for cod, (nome, L, P) in sorted(RESUMO.items(), key=lambda x: norm(x[1][0])):
     if apont:
         o.append('<div class="it"><h3>Ruas que apontam mesmo para a terra do nome</h3><ul>' + ''.join(
             f'<li><a href="{lig(cod, x[0], pre)}">{e(x[1])}</a> aponta para {e(x[22][0])}, a {x[22][1]} km, com {x[22][2]}° de desvio</li>' for x in apont) + '</ul></div>')
+    o.append(bloco_v2(cod, L, pre))
     if rc:
         o.append(f'<div class="it"><h3>{e(nome)} e o país</h3><ul>'
                  f'<li>{pc(rc["pct_santos"])} % das ruas têm nome de santo (no país, 5 %).</li>'
@@ -351,7 +439,7 @@ for cod, (nome, L, P) in sorted(RESUMO.items(), key=lambda x: norm(x[1][0])):
                  f'<li>{pc(rc["pct_travessa"])} % são travessas, {pc(rc["pct_largo"])} % largos, {pc(rc["pct_avenida"])} % avenidas.</li>'
                  f'<li>Entre as ruas com nome de pessoa, {pc(rc["pct_mulheres_entre_pessoas"])} % têm nome de mulher (no país, 8 %).</li>'
                  f'<li>{pc(rc["ruas_por_1000_hab"])} ruas por cada mil habitantes.</li></ul></div>')
-    o.append(f'<p><a class="btn" href="{pre}rua/?c={cod}">Procurar uma rua de {e(nome)}</a> · <a href="{pre}terras/{t}/">O que ver em {e(nome)}</a> · <a href="{pre}rua/mais/">A rua mais… do país</a></p>')
+    o.append(f'<p><a class="btn" href="{pre}rua/?c={cod}">Procurar uma rua de {e(nome)}</a> · <a href="{pre}terras/{t}/">O que ver em {e(nome)}</a> · <a href="{pre}rua/mais/">A rua mais… do país</a> · <a href="{pre}rua/estudo/">O estudo das ruas</a></p>')
     o.append('<p class="note">Ruas, forma e chão: © colaboradores do OpenStreetMap (ODbL). Pessoas: Wikidata (CC0). O que o mapa ainda não tem, não conta: se faltar uma rua, ela pode ser acrescentada no OpenStreetMap.</p>')
     escrever(f'terras/{t}/ruas', f'As ruas de {nome}', f'As {mil(len(L))} ruas de {nome}: os nomes que se repetem, quem lhes dá nome, para onde apontam, a mais comprida e o sol ao fundo da rua.',
              ''.join(o), pre, migalhas=[('Terras', 'terras/'), (nome, f'terras/{t}/'), ('As ruas', f'terras/{t}/ruas/')])
@@ -401,10 +489,37 @@ blocos.append(('Ao contrário', 'Chama-se «de X», mas vira as costas a X.',
 cc = ST.get('cruzamentos_curiosos', {})
 blocos.append(('Encontros improváveis', 'Esquinas onde os nomes não se dariam bem.',
                ''.join(f'<li><b>{e(k)}</b> · {v["vezes"]} esquinas, como {e(v["exemplos"][0])}</li>' for k, v in cc.items() if v.get('exemplos'))))
+if V2S:
+    def liv(d, extra=''):
+        c_, n_ = d['id'].split('-')
+        return f'<li><a href="{lig(c_, int(n_), pre)}">{e(d["nome"])}</a>, {e(d["concelho"])}{extra}</li>'
+    RL, FO, DI, NO, FA, VI = (V2S[k] for k in ('relevo', 'forma', 'distancia', 'nomes', 'fama', 'vida'))
+    blocos.append(('A mais íngreme', 'Ruas com pelo menos 150 m, medidas no mapa de altitudes Copernicus (estimativa: em ruas estreitas os prédios podem enganar).',
+                   ''.join(liv(d, f' · {dec(d["v"])} % ({d["desnivel"]} m de subida em {d["metros"]} m)') for d in RL['mais_ingremes'][:10])
+                   + '</ol><p class="note">Nas ilhas:</p><ol class="top">' + ''.join(liv(d, f' · {dec(d["v"])} %') for d in RL['mais_ingremes_ilhas'][:5])))
+    blocos.append(('A que mais sobe', 'Da ponta mais baixa à mais alta.', ''.join(liv(d, f' · {mil(d["v"])} m, dos {mil(d["alt_min"])} aos {mil(d["alt_max"])} m') for d in RL['maior_desnivel'][:8])))
+    blocos.append(('A mais alta', 'As ruas com nome mais perto do céu.', ''.join(liv(d, f' · {mil(d["v"])} m de altitude') for d in RL['mais_altas'][:8])))
+    blocos.append(('Sobe para a igreja', f'{mil(RL["sobe_igreja"])} ruas têm uma igreja ou capela lá em cima, na ponta mais alta. As maiores subidas:',
+                   ''.join(liv(d, f' · {mil(d["v"])} m') for d in RL['sobe_igreja_ex'][:8])))
+    blocos.append(('A que tem mais esquinas', 'Ruas que se cruzam com mais ruas.', ''.join(liv(d, f' · {d["v"]} cruzamentos') for d in FO['mais_cruzamentos'][:8])))
+    blocos.append(('A mais sozinha', 'A rua com nome mais longe de outra rua com nome.', ''.join(liv(d, f' · {dec(d["v"])} km até à vizinha') for d in DI['mais_isoladas'][:8])))
+    if VI.get('mais_lojas'):
+        blocos.append(('A que tem mais lojas', '', ''.join(liv(d, f' · {d["v"]}') for d in VI['mais_lojas'][:8])))
+        blocos.append(('A que tem mais cafés e restaurantes', '', ''.join(liv(d, f' · {d["v"]}') for d in VI['mais_cafes'][:8])))
+        blocos.append(('A que tem mais árvores', 'Árvores marcadas uma a uma no mapa.', ''.join(liv(d, f' · {mil(d["v"])} árvores') for d in VI['mais_arvores'][:8])))
+    blocos.append(('A que tem mais monumentos à porta', 'Locais do De Caminho a menos de 40 m.', ''.join(liv(d, f' · {d["v"]}') for d in VI['mais_monumentos'][:8])))
+    if FA.get('esquecidos'):
+        blocos.append(('Famosos com poucas ruas', 'Muito lidos na Wikipédia num ano, mas com uma, duas ou três ruas no país.',
+                       ''.join(f'<li><b>{e(p["nome"])}</b> · {mil(p["visitas"])} visitas, {p["ruas"]} rua{"s" if p["ruas"] > 1 else ""}</li>' for p in FA['esquecidos'][:8])))
+        blocos.append(('Muitas ruas, pouca fama', 'Com 15 ruas ou mais, mas pouco lidos hoje.',
+                       ''.join(f'<li><b>{e(p["nome"])}</b> · {p["ruas"]} ruas, {mil(p["visitas"])} visitas num ano</li>' for p in FA['ruas_a_mais'][:8])))
+    blocos.append(('Já se chamou…', 'Ruas que mudaram de nome (Lisboa e o que o mapa sabe).',
+                   ''.join(liv(d, f' · antes {e(d["antes"].split(" | ")[0])}' + (f' (até {d["ano"]})' if d.get('ano') else '')) for d in NO['exemplos'][:10])))
 o = ['<h2>A rua mais… do país</h2><p class="lead">226 mil ruas de Portugal medidas uma a uma: a mais comprida, a mais reta, a mais torta, '
      'o nome que mais se repete, quem tem mais ruas e onde o sol nasce mesmo ao fundo da rua.</p>', procura_html(pre)]
 for t_, s_, h_ in blocos:
     if h_: o.append(f'<div class="it"><h3>{e(t_)}</h3>' + (f'<p>{e(s_)}</p>' if s_ else '') + f'<ol class="top">{h_}</ol></div>')
+if V2S: o.append(f'<p><a class="btn" href="{pre}rua/estudo/">O estudo todo: as ruas de Portugal em números</a></p>')
 o.append('<p class="note">Medidas feitas sobre o OpenStreetMap (ODbL), que ainda não tem todas as ruas e às vezes junta ou corta troços: são as do mapa, não as do cadastro. '
          'Pessoas: Wikidata (CC0). Sol: sem contar com montes e prédios, num dia limpo.</p>')
 escrever('rua/mais', 'A rua mais… do país', 'A rua mais comprida, a mais reta, a mais torta, o nome mais repetido e as ruas onde o sol nasce ao fundo: as 226 mil ruas de Portugal medidas.', ''.join(o), pre)
@@ -512,9 +627,34 @@ corpo = (UI + '<h2>A tua rua</h2><p class="lead">Todas as ruas do país, lidas d
          '<label for="rq">A rua</label><input id="rq" type="search" placeholder="Por exemplo: Rua da Fonte" autocomplete="off">'
          '<div id="rsug" hidden></div><p id="rest" aria-live="polite"></p></div><div id="rcartao"></div>'
          f'<p class="note">{mil(ST["total"]["ruas"])} ruas em {len(RESUMO)} concelhos. A tua localização fica neste aparelho: serve só para encontrar a rua. '
-         '<a href="mais/">A rua mais… do país</a> · <a href="../ruas/">Ruas com história</a></p>'
+         '<a href="mais/">A rua mais… do país</a> · <a href="estudo/">O estudo todo</a> · <a href="../ruas/">Ruas com história</a></p>'
          '<noscript><p>Esta página precisa de JavaScript para procurar as ruas.</p></noscript>'
          '<script src="../concelhos.js"></script><script src="indice.js"></script><script src="rua.js"></script>')
 (raiz / 'rua' / 'index.html').write_text(pagina('../', 'A tua rua', 'Procura a tua rua e lê-a de outra maneira: quem lhe deu o nome, para onde aponta, '
                                                 'se o sol nasce ao fundo dela e quantas há iguais no país.', corpo, 'rua/'), encoding='utf-8')
 print('rua/ feito')
+
+# ---------- o estudo todo: rua/estudo/ (2.ª volta, 26 nov 2026) ----------
+if V2S:
+    D_ = raiz / 'rua' / 'estudo'
+    D_.mkdir(parents=True, exist_ok=True)
+    (D_ / 'estudo1.json').write_text(json.dumps(ST, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (D_ / 'estudo2.json').write_text(json.dumps(V2S, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    corpo = ('<link rel="stylesheet" href="estudo.css"><div class="estudo">'
+             '<header class="hero"><h1>As ruas de Portugal</h1><p>Todas as vias com nome do país, do mapa aberto OpenStreetMap: o que dizem os nomes, quem homenageiam, '
+             'para onde apontam, onde acabam, de que é feito o chão, quanto sobem, como se cruzam, o que têm à porta e como se chamavam antes.</p>'
+             f'<div class="kpis" id="kpis"></div></header>{procura_html("../../")}<div id="main"><p class="nota">A carregar os dados…</p></div>'
+             '<footer><p class="note"><b>Como foi feito.</b> Extrato de Portugal do OpenStreetMap (Geofabrik, 26 nov. 2026, © contribuidores do OSM, ODbL). '
+             'Troços com o mesmo nome, no mesmo concelho e ligados entre si (ou a menos de 150 m) contam como uma rua. Pessoas: etiqueta name:etymology:wikidata do OSM '
+             'e nome igual a uma pessoa da Wikidata (CC0). Épocas fora de Lisboa são aproximações (data da morte do homenageado); as de Lisboa são as dos editais (toponímia da CML, CC0). '
+             'Relevo: Copernicus GLO-30 (© DLR/Airbus, distribuído pela ESA, uso livre), um ponto a cada 30 m, medido no princípio, meio e fim de cada troço. '
+             'Esquinas: em cada nó onde se tocam ruas com nomes diferentes, conta-se se cada rua passa (dois braços) ou acaba ali (um braço). '
+             'Vida na rua: pontos do OSM a menos de 25 m da rua; monumentos: locais do De Caminho a menos de 40 m. Fama: visitas da Wikipédia em português (API Wikimedia) e línguas com artigo (Wikidata). '
+             'O mapa aberto não está completo: o que lá não está, não conta.</p>'
+             '<p class="note"><a href="../">A tua rua</a> · <a href="../mais/">A rua mais… do país</a> · <a href="../../ruas/">Ruas com história</a></p></footer></div>'
+             '<div id="tip" role="tooltip"></div><script src="estudo.js"></script>')
+    escrever('rua/estudo', 'As ruas de Portugal: o estudo', 'As 226 mil ruas de Portugal em números: nomes, pessoas, mulheres, regimes, orientação, água, chão, '
+             'relevo, esquinas, lojas e árvores, nomes antigos e fama dos homenageados.', corpo, '../../',
+             migalhas=[('A tua rua', 'rua/'), ('O estudo', 'rua/estudo/')])
+    with open(SAI / 'paginas.txt', 'a', encoding='utf-8') as fh: fh.write('rua/estudo/\n')
+    print('rua/estudo/ feito')
