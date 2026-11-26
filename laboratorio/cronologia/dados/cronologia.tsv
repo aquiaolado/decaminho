@@ -254,6 +254,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 2.43	2	1603	1603	Ordenações Filipinas	Entram em vigor as leis que vão durar, em parte, até ao século XIX.	book	0	D	109	M3 ~80, ~120; RR 1178; DE 178, 432	
 2.44	2	1619	1619	Filipe III em Lisboa	O rei visita Portugal e reúne Cortes em Lisboa.	crown	0	D	111	M3 65, 79; RR 390, 401; DE ~177, 332; FA4 71, 89	
 3.43	3	1621	1621	Filipe IV	Morre Filipe III e sobe ao trono Filipe IV. Com o conde-duque de Olivares, Madrid exige cada vez mais dinheiro a Portugal.	crown	0	D	113	RR 389, 398; FA4 201	
+3.63	3	1622	1622	Ormuz perdida	Com ajuda inglesa, os persas tomam Ormuz, a grande praça do golfo Pérsico.	flag	0	D	115	M3 ~50; RR 1178; FA4 107; CH5 51	
 3.01	3	1624	1624	A Baía	Os holandeses tomam a cidade da Baía, no Brasil, e abrem décadas de guerra no Atlântico.	ship	1	D	116	OM1 ~483, ~497; RR 397, 1178; DE 195, ~273; FA4 100, 103; CH5 61, 463	
 3.02	3	1625	1625	A Baía reconquistada	Uma armada luso-espanhola expulsa os holandeses da Baía.	ship	0	D	116	RR 1178; DE 195, 213; FA4 105, 106; CH5 66	
 3.03	3	1630	1630	Pernambuco holandês	A Companhia das Índias Ocidentais ocupa Pernambuco.	ship	0	D	117	OM1 ~483; RR 397, 1178; HG 1645; DE 329; TG 146; FA4 4	
@@ -262,23 +263,30 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 3.05	3	1640	1640	A Restauração	A 1 de dezembro, conjurados aclamam D. João IV rei de Portugal.	crown	1	D	123	M4 207, 266; OM1 ~372, ~377; RR 29, 340; HG 1541; DE 40, 48; TG 115, 116	
 3.45	3	1640	1640	A Catalunha revolta-se	Em junho, a Catalunha levanta-se contra Madrid. Com o exército espanhol ocupado, os conjurados de Lisboa veem a sua oportunidade.	flame	0	D	123	RR 418, 421; FA4 119, 139	
 3.06	3	1641	1641	A conspiração	Uma conspiração para matar D. João IV é descoberta e os chefes executados.	swords	0	D	126	OM1 ~445; RR 421, 429; DE 74, 335; FA4 156; CH5 291, 44	
+3.64	3	1641	1641	A trégua com a Holanda	D. João IV assina com as Províncias Unidas um tratado de trégua e aliança contra Espanha. No ultramar, a guerra continua.	scroll	0	D	126	OM1 ~444; RR 426; HG 1645; FA4 181	
 3.07	3	1644	1644	Montijo	Primeira grande batalha da guerra contra Espanha.	swords	1	D	127	OM1 446; RR 1179; DE 166, 204; FA4 158; CH5 320, 338; CH6 34	
+3.65	3	1645	1645	O monte das Tabocas	Os moradores de Pernambuco revoltam-se contra os holandeses e vencem a batalha do monte das Tabocas.	swords	0	D	128	OM1 484; RR 440; HG 1645; FA4 169; CH5 388	
 3.08	3	1648	1648	Luanda	Salvador Correia de Sá recupera Luanda aos holandeses.	ship	0	D	128	OM1 ~507, ~512; HG 1645; DE 195; TG 124; FA4 194	
 3.09	3	1654	1654	Pernambuco	Os holandeses são expulsos do Nordeste do Brasil.	ship	1	D	131	OM1 485; RR 443, 1179; HG 1645; DE 156, 174; TG 124; FA4 191	
 3.10	3	1656	1656	D. Luísa de Gusmão	Morre D. João IV e a rainha governa como regente.	crown	0	D	131	M4 404, 408; OM1 446; RR 453, 1180; HG 1645; DE 29, 267; FA4 ~149, 201	
 3.11	3	1659	1659	As Linhas de Elvas	Os portugueses rompem o cerco espanhol a Elvas.	swords	0	D	132	OM1 446; RR 432, 1180; DE 166, 211; CH5 547; CH6 34	
 3.46	3	1661	1661	A paz com a Holanda	Portugal e as Províncias Unidas fazem a paz: os holandeses desistem do Brasil a troco de uma pesada indemnização.	scroll	0	D	132	OM1 ~377; RR 426, 443, 1180; DE 329	
 3.12	3	1662	1662	Catarina de Bragança	A infanta casa com Carlos II de Inglaterra e leva no dote Tânger e Bombaim.	crown	1	D	132	OM1 ~456; RR 433, 454; HG 1541; DE 267; FA4 217, 218; CH6 6	
+3.66	3	1662	1662	O golpe de Castelo Melhor	Um golpe palaciano afasta a rainha regente e entrega o poder a D. Afonso VI, governado pelo conde de Castelo Melhor.	crown	0	D	133	M8 320; OM1 446; RR 433; DE 119; FA4 215	
 3.47	3	1663	1663	O Ameixial	Depois de D. João de Áustria tomar Évora, o exército português vence-o no Ameixial e recupera a cidade.	swords	0	D	133	RR 435, 1180; DE 166; FA4 220, 221	
 3.13	3	1665	1665	Montes Claros	Vitória decisiva na guerra da Restauração.	swords	1	D	134	OM1 ~448; RR 1180; DE 166, 211; CH7 610	
 3.14	3	1667	1667	Um rei afastado	D. Afonso VI é afastado do poder e o irmão, D. Pedro, torna-se regente.	crown	0	D	134	M4 349; OM1 ~448; RR 463, 464; HG 1645; DE 51; TG 131, 132	
 3.15	3	1668	1668	A paz com Espanha	Pelo Tratado de Lisboa, Espanha reconhece a independência portuguesa.	scroll	1	D	134	M4 400; OM1 380, ~445; RR 421, 427; HG 1541; DE 35, ~57; TG 99, 100	
+3.67	3	1668	1668	Um casamento anulado	O casamento de D. Afonso VI é anulado e a rainha, Maria Francisca de Saboia, casa com o cunhado, o regente D. Pedro.	crown	0	D	135	M4 410; RR 464; TG 117; FA4 261	
 3.48	3	1680	1680	A Colónia do Sacramento	Os portugueses fundam a Colónia do Sacramento, no rio da Prata, em frente a Buenos Aires. Será disputada com Espanha durante um século.	flag	0	D	137	OM1 ~598; RR 468, 1181; HG 1680; DE 196	
 3.16	3	1683	1683	D. Pedro II	O regente torna-se rei.	crown	0	D	138	RR 465, 468; FA4 217, 261; CH8 118, 122	
 3.17	3	1693	1693	O ouro do Brasil	A descoberta de ouro em Minas Gerais enche os cofres da coroa.	gold	1	D	139	OM1 ~522; RR 488, 1181; HG 1717	Oliveira Marques data as descobertas de 1693–95; a cronologia de Rui Ramos regista ouro no rio da Casca e em Ouro Preto em 1692.
 3.18	3	1703	1703	Tratado de Methuen	Vinho português por panos ingleses: um acordo que marcará a economia por muito tempo.	grapes	1	D	141	OM1 ~526; RR 474, 475; HG 1703; DE 94, 131; TG 119, 135; FA5 337	
 3.19	3	1706	1706	D. João V	Começa o reinado do rei magnânimo, pago com o ouro do Brasil.	crown	0		143	M4 ~413; OM1 ~537, ~540; RR 470, 474; HG 1717; DE 203, 440; TG 125, 135	
+3.68	3	1706	1706	Os portugueses em Madrid	Na guerra da Sucessão de Espanha, o marquês das Minas entra em Madrid com tropas aliadas e aclama o arquiduque Carlos.	swords	0	D	143	OM1 ~570; RR 476; DE 440; FA4 258	
+3.69	3	1707	1707	A guerra dos Emboabas	Em Minas Gerais, paulistas e recém-chegados do reino disputam as minas de ouro à força. O conflito dura até 1710.	flame	0	D	143	M4 ~177; OM1 ~570; RR 476; DE 440; FA5 285	
 3.20	3	1711	1711	O Rio saqueado	O corsário francês Duguay-Trouin toma o Rio de Janeiro e exige resgate.	ship	0	D	145	RR 487, 1181; HG 1645; TG 164; FA5 380; CH6 235	
+3.70	3	1713	1713	Utrecht	No congresso de Utrecht, Portugal faz a paz com a França, que reconhece a fronteira do Brasil a norte do Amazonas.	scroll	0	D	145	RR 1181; TG 135; DE 359; FA5 286	
 3.49	3	1716	1716	O patriarcado de Lisboa	A pedido de D. João V, o papa cria o patriarcado de Lisboa, com uma corte eclesiástica de grande aparato.	church	0			OM1 ~545; RR 478, 1181; TG 136; FA5 38	
 3.21	3	1717	1717	Mafra	D. João V lança a primeira pedra do palácio-convento de Mafra.	palace	1		147	RR 481, 1181; HG 1717; DE ~443	
 3.22	3	1720	1720	Academia da História	É fundada a Academia Real da História Portuguesa.	book	0	D	148	OM1 ~556; HG 1717; DE 249, 251	
@@ -286,6 +294,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 3.23	3	1729	1729	Os diamantes	Confirma-se a descoberta de diamantes no Brasil.	gold	0	D	150	OM1 ~592; FA5 260; CH6 450	
 3.24	3	1731	1731	As Águas Livres	Começa o aqueduto que vai trazer água a Lisboa.	bridge	1	D	153	DE 442; FA5 235	O Em Datas data o início da obra de agosto de 1732.
 3.51	3	1736	1736	As secretarias de Estado	O governo é reorganizado em três secretarias de Estado: Reino, Negócios Estrangeiros e Guerra, e Marinha e Ultramar.	scroll	0	D	155	M4 416; RR 484, 1181; TG 138	
+3.71	3	1746	1746	O Verdadeiro Método de Estudar	Luís António Verney publica uma crítica demolidora do ensino da época e propõe novos métodos.	book	0	D	159	M4 343; OM1 ~553; RR 483; DE 323; FA5 424	
 3.25	3	1750	1750	Tratado de Madrid	Novas fronteiras na América do Sul. D. José sobe ao trono e chama Sebastião José de Carvalho e Melo.	map	1	D	161	M5 696; OM1 519, ~541; RR 460, 466; HG 1680; DE 58; TG 119	
 3.26	3	1755	1755	O Terramoto	A 1 de novembro, um sismo, um maremoto e incêndios destroem grande parte de Lisboa.	quake	1	D	164	M4 ~227; OM1 ~514, ~564; RR 501, 503; HG 1755; DE 21, ~53; FA4 310	
 3.52	3	1755	1755	A companhia do Grão-Pará	Pombal cria a Companhia do Grão-Pará e Maranhão, com o monopólio do comércio da Amazónia.	ship	0	D	164	OM1 ~529; RR 500, 567; TG 157; FA4 335	
@@ -294,6 +303,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 3.53	3	1758	1758	O atentado contra D. José	Na noite de 3 de setembro, a carruagem do rei é atingida a tiro. Pombal acusa os Távoras e os jesuítas.	flame	0	D	167	RR 509, 1182; HG 1759-1773; DE 269	
 3.29	3	1759	1759	Távoras e Jesuítas	Depois do atentado contra D. José, os Távoras são executados e os jesuítas expulsos.	swords	1	D	168	OM1 ~543, ~560; RR 511; HG 1759-1773; DE 58; FA4 358, 366; FA5 425, 443	
 3.54	3	1760	1760	Corte com Roma	O núncio é expulso de Lisboa e Portugal corta relações com a Santa Sé, que só serão retomadas dez anos depois.	church	0	D	168	OM1 ~574; RR 512; DE 103; FA4 375	
+3.72	3	1760	1760	A Intendência da Polícia	Pombal cria a Intendência-Geral da Polícia da Corte e do Reino, que vigia a ordem pública e os suspeitos.	scroll	0	D	168	M4 156; M8 324; TG 157; DE 311	
 3.30	3	1761	1761	Sem escravos no reino	É proibido trazer escravos para Portugal continental. No império, a escravatura continua.	scroll	1	D	170	OM1 ~548; RR 529; FA5 152; CH7 251	
 3.55	3	1761	1761	O Colégio dos Nobres	Pombal funda em Lisboa o Real Colégio dos Nobres, para educar os filhos da nobreza nas ciências e nas línguas.	book	0	D	170	M4 ~370; RR 570, 1182; DE 119	
 3.31	3	1762	1762	A Guerra Fantástica	Espanha invade Portugal; o conde de Lippe reorganiza o exército.	swords	0	D	170	RR 514, 515; HG 1727; FA4 399, 400; FA5 289; CH7 22, 32	
@@ -315,6 +325,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 3.40	3	1801	1801	Guerra das Laranjas	Espanha invade o Alentejo e Portugal perde Olivença.	swords	1	D	191	OM1 ~577; RR 596, 1183; DE ~57; FA4 465	
 3.41	3	1806	1806	O Bloqueio Continental	Napoleão exige que Portugal feche os portos aos ingleses.	ship	0	D	192	M5 ~15; OM1 ~578; HG 1807; DE 153; FA4 468; CH7 490	
 3.42	3	1807	1807	A corte parte	Com as tropas de Junot a entrar no país, a família real embarca para o Brasil.	ship	1	D	192	M4 ~413; M5 ~15, ~17; OM1 ~528, ~615; RR 593, 596; HG 1727; DE 34, 94	
+3.73	3	1807	1807	Tratado de Fontainebleau	Napoleão e Espanha combinam, em segredo, invadir Portugal e dividi-lo em três partes.	scroll	0	D	192	OM1 ~578; RR 605; HG 1807; FA4 470; CH7 496	
 4.01	4	1808	1808	Roliça e Vimeiro	Com tropas inglesas, os franceses são derrotados e saem de Portugal.	swords	1	D	196	OM1 ~580; RR 609; DE 181, 336	
 4.02	4	1808	1808	A Convenção de Sintra	Os franceses saem de Portugal nos navios ingleses, levando o saque.	scroll	0	D	196	M5 38; DE 153; CH9 633	
 4.03	4	1809	1809	A ponte das barcas	Na segunda invasão francesa, centenas morrem no Porto ao fugir pela ponte das barcas.	flame	1	D	198	M5 38; OM1 ~581; RR 609, 1183; DE 286, 350	
