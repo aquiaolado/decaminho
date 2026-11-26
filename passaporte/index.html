@@ -119,6 +119,10 @@ function entrada(){
   // 17 nov 2026: selos dos «Desafios no local» (perguntas que só se respondem estando lá; guardados na ficha do mapa em dc_desafios)
   const DES=(()=>{try{return JSON.parse(localStorage.getItem('dc_desafios')||'{}');}catch(e){return {};}})(), dl=Object.values(DES).sort((a,b)=>b.t.localeCompare(a.t));
   h+=`<h3 class="fam" id="desafios">Desafios no local</h3><div class="card"><p>${dl.length?`<b>${dl.length}</b> ${dl.length===1?'selo ganho':'selos ganhos'} a responder, no próprio sítio, a perguntas que só se respondem de olhos abertos.`:'Ainda sem selos. Abre a ficha de um monumento quando lá estiveres e responde ao «🎯 Desafio no local».'}</p>${dl.length?'<ul>'+dl.slice(0,60).map(d=>`<li>🏅 ${esc(d.nome)}${d.conc?' · '+esc(d.conc):''} <small>(${esc(d.t)})</small></li>`).join('')+'</ul>':''}</div>`;
+  // 26 nov 2026: carimbos de distrito do jogo «Consegues?» (os seis rumos de um distrito; guardados em dc_consegues)
+  { let CG={};try{CG=JSON.parse(localStorage.getItem('dc_consegues')||'{}')||{};}catch(e){}
+    const car=CG.car||[], DN=['Aveiro','Açores','Beja','Braga','Bragança','Castelo Branco','Coimbra','Faro','Guarda','Leiria','Lisboa','Madeira','Portalegre','Porto','Santarém','Setúbal','Viana do Castelo','Vila Real','Viseu','Évora']/* mesma ordem que consegues/banco.js (d) */;
+    h+=`<h3 class="fam" id="consegues">Consegues?</h3><div class="card"><p>${car.length?`<b>${car.length}</b> de 20 carimbos de distrito: ${car.map(d=>esc(DN[d]||'')).join(', ')}.`:'Ainda sem carimbos. Cada distrito dá carimbo quando acertas nos seis rumos: Pedras, Gente, Tempo, Lendas e tradições, Terra e Palavras.'} ${CG.sem?`<br>${CG.sem} sementes.`:''}</p><p><a href="../consegues/">Jogar «Consegues?»</a></p></div>`; }
   // estilos que aprendeste a ver (estilos/), listas de paragens completas (paragens/) e o teu ano (ano/), 17 nov 2026
   { let E={},P={}; try{ E=JSON.parse(localStorage.getItem('dc_estilos')||'{}')||{}; P=JSON.parse(localStorage.getItem('dc_paragens')||'{}')||{}; }catch(e){}
     const ne=Object.keys(E).length, np=Object.keys(P).length;

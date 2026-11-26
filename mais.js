@@ -66,12 +66,13 @@
   }
   function desafio(m){
     if(typeof PALAVRAS==='undefined') return '';
-    const q=perguntas(m); if(!q.length) return '';
+    const cq=m.qid?`<p class="meta"><a href="consegues/#sitio=${m.qid}">❓ Consegues? Cinco perguntas sobre este sítio</a>, para jogar sozinho ou em grupo.</p>`:'';
+    const q=perguntas(m); if(!q.length) return cq?`<details class="mais desafio"><summary>🎯 Desafio no local</summary>${cq}</details>`:'';
     const feito=LS.ler('dc_desafios',{})[k(m)];
     return `<details class="mais desafio" data-des="${idx(m)}"><summary>🎯 Desafio no local${feito?' · ✓ selo ganho':''}</summary>
       <p class="meta">${q.length} ${q.length===1?'pergunta que só se responde':'perguntas que só se respondem'} estando aqui, de olhos abertos. ${perto(m)?'Estás aqui: acerta e ganhas o selo para o passaporte.':'Com o GPS ligado, a menos de 300 m, ganhas o selo; daqui podes só treinar.'}</p>
       ${q.map((x,i)=>`<fieldset class="desq" data-q="${i}"><legend>${h(x.p)}</legend>${x.o.map(o=>`<button type="button" data-r="${h(o)}">${h(o)}</button>`).join('')}<p class="dese" hidden></p></fieldset>`).join('')}
-      <p class="desfim meta" aria-live="polite"></p></details>`;
+      <p class="desfim meta" aria-live="polite"></p>${cq}</details>`;
   }
   document.addEventListener('click',e=>{ const b=e.target.closest('.desq [data-r]'); if(!b) return; const d=b.closest('[data-des]'), m=M[+d.dataset.des], q=perguntas(m), f=b.closest('.desq'), x=q[+f.dataset.q];
     if(f.dataset.ok) return; const certo=x.c==null?b===f.querySelector('[data-r]'):b.dataset.r===x.c, nao=x.c==null&&!certo;

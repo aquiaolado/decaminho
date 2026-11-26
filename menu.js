@@ -41,6 +41,7 @@
       ['Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos laicos com passaporte: Liberdade, Geira, Linhas de Torres, Raia, Resistência…'],
       ['Surpreende-me', '#ir=surp', 'Castelos, igrejas, antas, ou ao acaso.', 1] ] },
     { id: 'jogar', t: 'Jogar', d: 'Em casa, à secretária, sem GPS.', itens: [
+      ['Consegues?', 'consegues/', 'O jogo de perguntas: no carro, em casa, numa paragem, a dois telemóveis ou com um grupo.'],
       ['Jogos do dia', 'dia/', 'Onde é isto?, de concelho em concelho e o monumento do dia, a pé.'],
       ['Missões de vila', 'missoes/', 'Cinco a oito paragens a pé, uma história e um enigma em cada uma.'],
       ['Viagem de ensaio', '#jogar=ensaio', 'Ensaia a ida, compara maneiras de ir, ouve cada sítio.', 1],
