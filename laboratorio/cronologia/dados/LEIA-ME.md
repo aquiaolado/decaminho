@@ -11,11 +11,11 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 
 - `cronologia.tsv` tem todos os momentos (os de `eventos.tsv` e `add*.tsv`, que ficam só como histórico). Colunas: `id`, `epoca`, `data`, `ano`, `titulo`, `texto`, `desenho`, `essencial`, `cronologias` (D, W, P, G), `pag_em_datas`, `livros`, `nota`.
 - Para publicar: editar `cronologia.tsv` e correr `python build3.py` nesta pasta. Reescreve só a linha `const ev=…;` de `../index.html`.
-- `livros`: páginas das histórias de Portugal onde o momento e a data foram confirmados, separadas por `;`. Chaves: `M1`…`M8` = Mattoso (dir.), *História de Portugal*, vol. I–VIII; `20A` = *Portugal – 20 Anos de Democracia*; `RR` = Rui Ramos (coord.); `OM1`/`OM2` = Oliveira Marques, vol. I/II; `HG` = *História Global de Portugal* (edição digital sem páginas: cita-se a entrada, pela data que a encabeça); `TG` = Tengarrinha (org.); `DE` = *Dicionário Enciclopédico da História de Portugal*; `FA1`…`FA6` = Fortunato de Almeida, t. I–VI; `CH1`…`CH12` = Pinheiro Chagas, vol. 1–12.
+- `livros`: páginas das histórias de Portugal onde o momento e a data foram confirmados, separadas por `;`. Chaves: `M1`…`M8` = Mattoso (dir.), *História de Portugal*, vol. I–VIII; `20A` = *Portugal – 20 Anos de Democracia*; `RR` = Rui Ramos (coord.); `OM1`/`OM2` = Oliveira Marques, vol. I/II; `HG` = *História Global de Portugal* (edição digital sem páginas: cita-se a entrada, pela data que a encabeça); `TG` = Tengarrinha (org.); `DE` = *Dicionário Enciclopédico da História de Portugal*, vol. II (o único que temos; tem uma cronologia nas pp. ~390–420); `FA1`…`FA6` = Fortunato de Almeida, t. I–VI; `CH1`…`CH12` = Pinheiro Chagas, vol. 1–12.
 - Páginas: são as impressas, tiradas do OCR. Um `~` quer dizer que a página foi deduzida da numeração das páginas vizinhas (pode falhar por uma); a página pública mostra-a sem o `~`. No Rui Ramos a página é a da edição digital (inclui a «Cronologia seleccionada», pp. 1166 e ss.).
 - `nota`: datas revistas, divergências entre livros, momentos não encontrados.
 - Regra para momentos novos: só entram se aparecerem, com a mesma data, em pelo menos dois livros. Textos sempre escritos de raiz.
-- A procura nos livros faz-se no PC do Paulo (`Desktop\livros-textoerramentas\cronologia_procura.py` e `cronologia_cruzar.py`); os livros não vão para o Git.
+- A procura nos livros faz-se no PC do Paulo (`Desktop/livros-texto/ferramentas/cronologia_procura.py` e `cronologia_cruzar.py`); os livros não vão para o Git.
 - *Em Datas*: no PC só há uma amostra de 6 páginas, por isso a coluna `pag_em_datas` mantém as páginas da primeira recolha.
 
 ### Épocas revistas com os livros
@@ -23,3 +23,4 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 | Época | Estado |
 |---|---|
 | 0 · Antes de Portugal | revista a 26/11/2026: 64 momentos (5 novos), datas revistas em 3 |
+| 1 · A Monarquia Feudal | revista a 26/11/2026: 100 momentos (10 novos), datas revistas em 2 (Alcobaça 1252, Arguim 1445), textos corrigidos em 2 |

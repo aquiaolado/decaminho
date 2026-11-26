@@ -2,7 +2,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.01	0	c. 20 000 a.C.	-20000	As gravuras do Côa	Caçadores do Paleolítico gravam cavalos, auroques e cabras nas rochas ao ar livre do vale do Côa.	rock	1			HG 240 000-10 000 a.C.	As gravuras só foram reveladas em 1994, depois do vol. I do Mattoso; nos livros consultados aparecem na História Global.
 0.02	0	c. 5000 a.C.	-5000	Os Almendres	Perto de Évora, comunidades neolíticas erguem um dos maiores conjuntos de menires da Europa.	menhir	1			DE ~190	
 0.03	0	Idade do Ferro	-800	Os castros	No Noroeste, as populações vivem em povoados fortificados no alto dos montes, como a Citânia de Briteiros.	castle	1			M1 ~197, 252, 278; DE 101; FA1 20	
-0.04	0	c. 800 a.C.	-800	Os Fenícios	Mercadores vindos do Mediterrâneo oriental instalam entrepostos na costa sul e trazem o ferro e a escrita.	ship	1			M1 30, ~79; OM1 ~29; HG Séculos IX-V a.C.; DE 266; FA1 29	
+0.04	0	c. 800 a.C.	-800	Os Fenícios	Mercadores vindos do Mediterrâneo oriental instalam entrepostos na costa sul e trazem o ferro e a escrita.	ship	1			M1 30, ~79; HG Séculos IX-V a.C.; DE 266; FA1 29	
 0.05	0	237 a.C.	-237	Os Cartagineses	Derrotados por Roma na Sicília, os cartagineses de Amílcar Barca expandem-se pelo Sul da Península.	ship	0			M1 ~207, ~208	
 0.06	0	218 a.C.	-218	Chegam os Romanos	Em guerra com Cartago, Roma desembarca na Península Ibérica. A conquista vai durar dois séculos.	helmet	1			M1 209; DE 183; FA1 ~47	
 0.07	0	197 a.C.	-197	Duas Hispânias	Roma divide os territórios conquistados em Hispânia Citerior e Hispânia Ulterior.	map	0			M1 212; HG 218-19 a.C.	
@@ -15,7 +15,7 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.14	0	80 a.C.	-80	Sertório	O general romano rebelde Sertório lidera os Lusitanos contra Roma durante quase dez anos.	helmet	0			M1 219; HG 80 a.C.; DE 183, 224; FA1 51	
 0.60	0	72 a.C.	-72	Morte de Sertório	Sertório é assassinado por um dos seus oficiais. Sem ele, a revolta que unira Lusitanos e romanos dissidentes desfaz-se depressa.	helmet	0			M1 ~220; DE 183, 224; FA1 52	
 0.15	0	61 a.C.	-61	Júlio César	César governa a Hispânia Ulterior e faz campanhas até ao Noroeste.	helmet	0			M1 ~223; HG 218-19 a.C.; FA1 52	
-0.16	0	c. 27 a.C.	-27	Nasce a Lusitânia	Augusto organiza a província da Lusitânia, com capital em Mérida. Évora ganha o seu templo.	temple	1			M1 ~228, 236; OM1 ~34; HG Século I a.C.; DE 121; RR 76	
+0.16	0	c. 27 a.C.	-27	Nasce a Lusitânia	Augusto organiza a província da Lusitânia, com capital em Mérida. Évora ganha o seu templo.	temple	1			M1 ~228, 236; HG Século I a.C.; DE 121; RR 76	
 0.17	0	25 a.C.	-25	Mérida	Augusto funda Emerita Augusta, futura capital da Lusitânia.	temple	0			M1 237	
 0.18	0	19 a.C.	-19	Toda a Hispânia	Depois das guerras no Norte, Roma domina finalmente toda a Península.	map	0			M1 ~228; HG 218-19 a.C.; DE 183	
 0.19	0	Século I	50	Conímbriga	Conímbriga é uma cidade próspera, com fórum, termas e casas cobertas de mosaicos.	temple	0		376	M1 96; OM1 43; DE 334	
@@ -36,9 +36,9 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.33	0	585	585	Os Visigodos	Leovigildo junta o reino suevo ao reino visigodo de Toledo.	crown	1		12	M1 314; RR 1166; HG 409-411; DE 345; FA1 79	
 0.34	0	589	589	Recaredo	O reino visigodo converte-se oficialmente ao catolicismo no III Concílio de Toledo.	church	0		13	M1 316, 318; RR 1166; HG 409-411; DE 345	
 0.35	0	656	656	S. Frutuoso	O bispo de Dume é eleito bispo de Braga e espalha mosteiros pelo Noroeste.	church	0		13	M1 316, 319, 342	Os livros falam do apostolado de S. Frutuoso no século VII sem fixar o ano; 656 é a data tradicional da sua chegada a Braga.
-0.36	0	710	710	Rodrigo	É eleito Rodrigo, o último rei dos Visigodos.	crown	0		13	M1 22, ~320; FA1 82, 83	
-0.37	0	711	711	Chegada dos muçulmanos	Exércitos vindos do Norte de África atravessam o estreito; o Sul torna-se o Gharb al-Andalus.	arch	1		13	M1 22, ~419; HG 711; DE 30; FA1 84	
-0.38	0	714	714	A conquista muçulmana	Em poucos anos, os exércitos de Muça e do filho ocupam quase toda a Península.	arch	0		13	M1 22, ~419	
+0.36	0	710	710	Rodrigo	É eleito Rodrigo, o último rei dos Visigodos.	crown	0		13	M1 ~320, ~321; FA1 82, 83	
+0.37	0	711	711	Chegada dos muçulmanos	Exércitos vindos do Norte de África atravessam o estreito; o Sul torna-se o Gharb al-Andalus.	arch	1		13	M1 ~321, ~419; HG 711; DE 149; FA1 84	
+0.38	0	714	714	A conquista muçulmana	Em poucos anos, os exércitos de Muça e do filho ocupam quase toda a Península.	arch	0		13	M1 ~321, ~419	
 0.39	0	722	722	Covadonga	Nas montanhas das Astúrias, um pequeno grupo cristão resiste e nasce o reino asturiano.	swords	1		13	RR 36; DE 150	O Dicionário Enciclopédico põe o início do reino asturiano em 718; a batalha costuma datar-se de 722.
 0.40	0	739–741	740	A revolta berbere	As guarnições berberes revoltam-se contra os chefes árabes. Muitas abandonam o Noroeste, que fica quase despovoado.	flame	0		13	M1 420, ~445	Data revista: o vol. I do Mattoso situa a revolta a partir de 739 e o seu esmagamento em 741.
 0.62	0	756	756	O emirado de Córdova	Único sobrevivente da família omíada, Abd al-Rahman I chega ao al-Andalus e faz de Córdova a capital de um emirado independente.	crown	0			M1 420; RR 65; HG 711	
@@ -58,101 +58,111 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 0.53	0	1064	1064	Coimbra de vez	Fernando Magno, rei de Leão e Castela, reconquista Coimbra definitivamente.	castle	1		15	M1 409, ~426, 545; OM1 44, 51; RR 38, 1166; DE 224, 265; FA1 119, 126	
 0.64	0	1065	1065	A partilha de Fernando Magno	Morre Fernando Magno e os reinos são divididos pelos filhos. Garcia recebe a Galiza, com as terras de Portucale e de Coimbra.	crown	0			M2 26; OM1 47; RR 37, 38; TG 10; FA1 119	
 0.54	0	1070	1070	A Sé de Braga	É restaurada a diocese de Braga.	church	0		16	M1 545; M2 ~50; OM1 44	
-0.55	0	1071	1071	Pedroso	O conde de Portucale, Nuno Mendes, morre na batalha de Pedroso contra o rei da Galiza.	swords	0		16	RR 38, 1166	
+0.55	0	1071	1071	Pedroso	O conde de Portucale, Nuno Mendes, morre na batalha de Pedroso contra o rei da Galiza.	swords	0		16	M1 ~560; RR 38, 1166	
 0.56	0	1085	1085	Toledo	Afonso VI conquista Toledo, a antiga capital visigoda.	castle	0		16	M1 ~426, 545; RR 38, 67; DE 15, 224; FA1 120	
-0.57	0	1086	1086	Zalaca	Os almorávidas, vindos de Marrocos, derrotam Afonso VI.	swords	0		16	M1 ~426; RR 40, 68; DE 138; FA1 120, 127	
-0.58	0	1093	1093	Santarém e Lisboa	O rei de Badajoz entrega Santarém e Lisboa a Afonso VI.	castle	0		17	M2 30, 34; OM1 61; RR 38, 45; FA1 121, 127; CH1 4	
+0.57	0	1086	1086	Zalaca	Os almorávidas, vindos de Marrocos, derrotam Afonso VI.	swords	0		16	M1 ~426, ~560; RR 40, 68; DE 138; FA1 120, 127	
+0.58	0	1093	1093	Santarém e Lisboa	O rei de Badajoz entrega Santarém e Lisboa a Afonso VI.	castle	0		17	M1 ~562; M2 30, 34; OM1 61; RR 38, 45; FA1 121, 127; CH1 4	
 0.59	0	1094	1094	Os almorávidas em Lisboa	Depois de vencerem a taifa de Badajoz, os almorávidas tiram Lisboa ao conde Raimundo, que a recebera pouco antes.	arch	0		17	RR 45; OM1 55; DE 138; FA1 128; CH1 4	Data revista (antes 1095): Rui Ramos, Oliveira Marques e o Dicionário Enciclopédico dão 1094; Fortunato de Almeida e Pinheiro Chagas dão 1095.
-1.01	1	1096	1096	O Condado Portucalense	D. Henrique de Borgonha casa com D. Teresa e recebe o governo do condado.	shield	1		17		
-1.02	1	1112	1112	D. Teresa	Morre o conde D. Henrique e D. Teresa governa o condado.	crown	0		24		
-1.03	1	1128	1128	São Mamede	D. Afonso Henriques vence os partidários da mãe e toma o governo do condado.	swords	1		25		
-1.04	1	1131	1131	Coimbra, a capital	D. Afonso Henriques instala-se em Coimbra, onde nasce o mosteiro de Santa Cruz.	church	0		26		
-1.05	1	1135	1135	Leiria	É construído o castelo de Leiria, na fronteira com os muçulmanos.	castle	0		26		
-1.06	1	1139	1139	Ourique	Depois da vitória sobre os muçulmanos em Ourique, D. Afonso Henriques começa a usar o título de rei.	swords	1		27		
-1.07	1	1141	1141	Arcos de Valdevez	O recontro com as tropas leonesas termina sem vencido e abre caminho à paz.	swords	0		27		
-1.08	1	1143	1143	Tratado de Zamora	Afonso VII de Leão aceita que o primo use o título de rei.	scroll	1		27		
-1.09	1	1147	1147	Santarém e Lisboa	Santarém cai em março; Lisboa, com a ajuda de cruzados, em outubro, após um longo cerco.	castle	1		27		
-1.10	1	1153	1153	Alcobaça	Os monges de Cister recebem terras para fundar o mosteiro de Alcobaça.	church	1		28		
-1.11	1	1158	1158	Alcácer do Sal	Primeira conquista de Alcácer do Sal, que voltará a perder-se.	castle	0		28		
-1.12	1	1165	1165	Geraldo Sem Pavor	O guerreiro conhecido por Geraldo Sem Pavor toma Évora de surpresa.	castle	0		29		
-1.13	1	1169	1169	O desastre de Badajoz	D. Afonso Henriques fica ferido e é preso em Badajoz. Já não voltará a combater.	swords	0				
-1.14	1	1173	1173	S. Vicente	As relíquias de S. Vicente chegam a Lisboa, que o adota como padroeiro.	ship	0		30		
-1.15	1	1179	1179	A bula do papa	Alexandre III reconhece D. Afonso Henriques como rei. O reino existe aos olhos da Cristandade.	scroll	1		30		
-1.16	1	1184	1184	O cerco de Santarém	Um grande exército almóada cerca Santarém e é repelido.	castle	0		30		
-1.17	1	1185	1185	O Povoador	Morre D. Afonso Henriques. D. Sancho I dedica o reinado a povoar e dar forais às terras.	crown	1		31		
-1.18	1	1189	1189	Silves	Com cruzados, D. Sancho I toma Silves, que os almóadas recuperam dois anos depois.	castle	1		31		
-1.19	1	1190	1190	A contra-ofensiva almóada	Os almóadas recuperam as terras a sul do Tejo, menos Évora.	flame	0		32		
-1.20	1	1211	1211	As primeiras leis gerais	Nas Cortes de Coimbra, D. Afonso II faz aprovar leis válidas para todo o reino.	scroll	1		33		
-1.21	1	1212	1212	Navas de Tolosa	Reis cristãos da Península derrotam os almóadas numa batalha decisiva.	swords	0		34		
-1.22	1	1217	1217	Alcácer do Sal	Uma nova vaga de cruzados ajuda a conquistar Alcácer do Sal.	castle	1		34		
-1.23	1	1217	1217	Os Dominicanos	É fundado em Montejunto o primeiro convento dominicano em Portugal.	church	0	P	34		
-1.24	1	1218	1218	A bula renovada	O papa Honório III volta a confirmar o reino com a bula «Manifestis probatum».	scroll	0	P	34		
-1.25	1	1220	1220	As Inquirições	D. Afonso II manda inquirir os direitos da coroa em todo o reino.	scroll	0	P			
-1.26	1	1220	1220	Santo António parte	O cónego de Lisboa, já franciscano, parte para Marrocos.	church	0	P			
-1.27	1	1222	1222	Alcobaça consagrada	É consagrada a igreja do mosteiro de Alcobaça.	church	0	P	35		
-1.28	1	1223	1223	D. Sancho II	Começa o reinado de D. Sancho II, que conquista muitas terras no Alentejo e Algarve.	crown	0		35		
-1.29	1	1229	1229	A primeira feira	O foral de Castelo Mendo traz a primeira referência a uma feira portuguesa.	coin	0	P	36		
-1.30	1	1230	1230	Juromenha	D. Sancho II conquista Juromenha, no Guadiana.	castle	0	P			
-1.31	1	1232	1232	Santo António, santo	Um ano depois de morrer em Pádua, Santo António é canonizado.	church	0	P	36		
-1.32	1	1232	1232	Serpa e Moura	D. Sancho II retoma Serpa e Moura.	castle	0	P	36		
-1.33	1	1238	1238	Mértola	D. Sancho II conquista Mértola e Aiamonte.	castle	0	P,D	36		
-1.34	1	1242	1242	Tavira	A Ordem de Santiago conquista Tavira. Algumas cronologias põem esta conquista em 1239.	castle	0		36		
-1.35	1	1245	1245	Um rei deposto	O papa declara D. Sancho II incapaz e entrega o governo ao irmão, D. Afonso III.	scroll	0		36		
-1.36	1	1247	1247	O rei exilado	D. Sancho II deixa o reino e retira-se para Toledo, onde morrerá no ano seguinte.	crown	0	P	36		
-1.37	1	1248	1248	D. Afonso III rei	Com a morte do irmão, o conde de Bolonha passa a rei.	crown	0	P,D	37		
-1.38	1	1249	1249	O Algarve	D. Afonso III conquista Faro e completa a Reconquista portuguesa.	castle	1		37		
-1.39	1	1253	1253	Beatriz de Castela	D. Afonso III casa com a filha de Afonso X, ainda casado com Matilde de Bolonha.	crown	0	P,D	37		
-1.40	1	1254	1254	O povo nas Cortes	Nas Cortes de Leiria aparecem pela primeira vez representantes dos concelhos.	scroll	1		37		
-1.41	1	1255	1255	Lisboa, cidade da corte	O rei passa cada vez mais tempo em Lisboa e para lá muda, aos poucos, os arquivos.	palace	0	P	37		
-1.42	1	1261	1261	Nasce D. Dinis	Nasce o futuro rei D. Dinis.	crown	0	P	38		
-1.43	1	1262	1262	Os moinhos de vento	Primeira referência escrita a moinhos de vento em Portugal.	grapes	0	P,D	38		
-1.44	1	1267	1267	Tratado de Badajoz	Castela reconhece que o Algarve pertence a Portugal.	scroll	0		39		
-1.45	1	1269	1269	Artes em Alcobaça	Os monges de Alcobaça abrem um curso de Artes.	book	0	P			
-1.46	1	1276	1276	Um papa português	Pedro Hispano, médico e filósofo de Lisboa, é eleito papa com o nome de João XXI.	church	0	P,D	39		
-1.47	1	1279	1279	D. Dinis	Começa o reinado do rei poeta, que manda plantar o pinhal de Leiria e torna o português língua oficial dos documentos.	crown	1		40		
-1.48	1	1282	1282	A Rainha Santa	D. Dinis casa com Isabel de Aragão.	crown	0		40		
-1.49	1	1286	1286	Travar a Igreja	A Igreja e as ordens religiosas ficam proibidas de comprar bens de raiz.	scroll	0	P	42		
-1.50	1	1288	1288	O papel	Primeira utilização de papel em Portugal.	paper	0	P	42		
-1.51	1	1290	1290	A universidade	D. Dinis cria em Lisboa o Estudo Geral, origem da Universidade de Coimbra.	book	1		42		
-1.52	1	1293	1293	Comércio com Inglaterra	Portugal e Inglaterra acordam a liberdade de comércio. Nasce uma bolsa de mercadores.	ship	0	P	43		
-1.53	1	1296	1296	Riba Côa	As terras de Riba Côa passam para Portugal.	map	0	P	43		
-1.54	1	1297	1297	Tratado de Alcanizes	As fronteiras com Castela ficam traçadas quase como hoje as conhecemos.	map	1		43		
-1.55	1	1317	1317	A marinha	O genovês Manuel Pessanha torna-se almirante do reino.	ship	0		45		
-1.56	1	1319	1319	A Ordem de Cristo	Com os bens dos Templários extintos nasce a Ordem de Cristo, que financiará a expansão.	shield	1		46		
-1.57	1	1319	1319	Pai contra filho	Começa a guerra civil entre D. Dinis e o infante D. Afonso.	swords	0		46		
-1.58	1	1340	1340	O Salado	Portugueses e castelhanos derrotam juntos um grande exército muçulmano.	swords	1		48		
-1.59	1	1341	1341	As Canárias	Uma expedição com apoio português chega às Canárias.	ship	0				
-1.60	1	1348	1348	A Peste Negra	A epidemia chega ao reino e mata uma parte enorme da população.	bell	1		48		
-1.61	1	1355	1355	Inês de Castro	Inês de Castro é morta por ordem de D. Afonso IV. D. Pedro nunca o perdoará.	crown	1		49		
-1.62	1	1357	1357	D. Pedro I	O rei justiceiro sobe ao trono e vinga a morte de Inês de Castro.	crown	0		50		
-1.63	1	1369	1369	As guerras fernandinas	D. Fernando entra na primeira de três guerras contra Castela.	swords	0		50		
-1.64	1	1373	1373	A muralha de Lisboa	Depois de os castelhanos queimarem Lisboa, começa a muralha fernandina.	castle	0		51		
-1.65	1	1375	1375	Lei das Sesmarias	D. Fernando obriga a cultivar as terras abandonadas depois da peste.	scroll	1		52		
-1.66	1	1383	1383	A crise	Morre D. Fernando sem filho varão. Lisboa revolta-se e o Mestre de Avis é chamado a defender o reino.	swords	1		53		
-1.67	1	1384	1384	Atoleiros e o cerco	Nuno Álvares vence em Atoleiros; Lisboa resiste a meses de cerco castelhano.	castle	0		54		
-1.68	1	1385	1385	Aljubarrota	D. João I, aclamado nas Cortes de Coimbra, e Nuno Álvares Pereira vencem Castela.	swords	1		54		
-1.69	1	1386	1386	Tratado de Windsor	Portugal e Inglaterra firmam a aliança mais antiga ainda em vigor.	scroll	1		55		
-1.70	1	1387	1387	Filipa de Lencastre	D. João I casa com a princesa inglesa, mãe da «ínclita geração».	crown	0		55		
-1.71	1	1388	1388	O mosteiro da Batalha	Começa a construção do mosteiro que celebra Aljubarrota.	church	0		55		
-1.72	1	1411	1411	A paz com Castela	Portugal e Castela fazem as pazes de Ayllón.	scroll	0		58		
-1.73	1	1415	1415	Conquista de Ceuta	A tomada da cidade no Norte de África abre a expansão portuguesa.	ship	1		58		
-1.74	1	1418	1418	Porto Santo	João Gonçalves Zarco e Tristão Vaz chegam a Porto Santo.	ship	0		59		
-1.75	1	1419	1419	A Madeira	Navegadores ao serviço do infante D. Henrique chegam à Madeira e começa o povoamento.	ship	1		60		
-1.76	1	1427	1427	Os Açores	As primeiras ilhas dos Açores são avistadas; o povoamento começa poucos anos depois.	ship	1		61		
-1.77	1	1433	1433	D. Duarte	Começa o reinado do rei filósofo, autor do «Leal Conselheiro».	book	0		62		
-1.78	1	1434	1434	O Cabo Bojador	Gil Eanes passa o cabo que se julgava intransponível.	ship	1		62		
-1.79	1	1437	1437	O desastre de Tânger	O ataque a Tânger falha e o infante D. Fernando fica refém, até morrer em Fez.	swords	1		63		
-1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0		63		
-1.81	1	1443	1443	Arguim	As caravelas chegam a Arguim, onde se ergue a primeira feitoria na costa africana.	ship	0		65		
-1.82	1	1444	1444	Lagos, 1444	São vendidos em Lagos africanos escravizados trazidos pelas caravelas. Começa o tráfico atlântico.	scroll	1		65		
-1.83	1	1446	1446	Ordenações Afonsinas	Fica pronta a primeira grande compilação das leis do reino.	book	0		67		
-1.84	1	1449	1449	Alfarrobeira	O infante D. Pedro, antigo regente, morre na batalha contra as tropas de D. Afonso V.	swords	1		67		
-1.85	1	1458	1458	Alcácer Ceguer	D. Afonso V conquista a praça de Alcácer Ceguer, em Marrocos.	castle	0		71		
-1.86	1	1460	1460	Morre o infante	Morre o infante D. Henrique. Nesse tempo chega-se a Cabo Verde.	ship	1		60		
-1.87	1	1469	1469	Fernão Gomes	A coroa arrenda a exploração da costa africana a um mercador de Lisboa.	scroll	0		72		
-1.88	1	1471	1471	Arzila e Tânger	D. Afonso V, «o Africano», conquista Arzila e ocupa Tânger.	castle	1		73		
-1.89	1	1476	1476	Toro	D. Afonso V perde a batalha de Toro na guerra pela coroa de Castela.	swords	0		74		
-1.90	1	1479	1479	Tratado de Alcáçovas	Portugal e Castela dividem o Atlântico: as Canárias para Castela, o resto da costa africana para Portugal.	scroll	1		75		
+1.01	1	1096	1096	O Condado Portucalense	D. Henrique de Borgonha casa com D. Teresa e recebe o governo do condado.	shield	1		17	M2 35, 38; RR 45, 1167	
+1.02	1	1112	1112	D. Teresa	Morre o conde D. Henrique e D. Teresa governa o condado.	crown	0		24	M2 ~45, 308; OM1 64; RR 48, 1167; HG 1128; DE 179, 283; TG 10	
+1.91	1	1127	1127	Guimarães cercada	Afonso VII de Leão cerca Guimarães para obrigar o jovem Afonso Henriques a reconhecê-lo. Segundo a tradição, Egas Moniz garante a promessa.	castle	0			M2 ~56; RR 51, 1167; FA1 136	
+1.03	1	1128	1128	São Mamede	D. Afonso Henriques vence os partidários da mãe e toma o governo do condado.	swords	1		25	M2 ~56, ~57; OM1 64; RR 51, 1167; HG 1128; DE 209, 283; TG 11	
+1.04	1	1131	1131	Coimbra, a capital	D. Afonso Henriques instala-se em Coimbra, onde nasce o mosteiro de Santa Cruz.	church	0		26	M2 ~185, ~262; RR 53, 1167; HG 1153; DE 90, 282	
+1.05	1	1135	1135	Leiria	É construído o castelo de Leiria, na fronteira com os muçulmanos.	castle	0		26	M2 69; OM1 89, 111; HG 1140	
+1.92	1	1137	1137	A paz de Tui	Depois de entradas na Galiza, Afonso Henriques faz a paz com Afonso VII em Tui e promete-lhe fidelidade. A trégua durará pouco.	scroll	0			M2 ~60; OM1 67; RR 53, 1167; DE 300; FA1 142	
+1.06	1	1139	1139	Ourique	Depois da vitória sobre os muçulmanos em Ourique, D. Afonso Henriques começa a usar o título de rei.	swords	1		27	M2 ~61, 62; OM1 89, 111; RR 53, 1167; HG 1140; DE 66; CH1 24, 27	
+1.07	1	1141	1141	Arcos de Valdevez	O recontro com as tropas leonesas termina sem vencido e abre caminho à paz.	swords	0		27	M2 ~61, ~71; CH1 27	O vol. II do Mattoso vê-o mais como um «bafordo», um combate quase de torneio, do que como uma batalha.
+1.08	1	1143	1143	Tratado de Zamora	Afonso VII de Leão aceita que o primo use o título de rei.	scroll	1		27	M2 62, ~71; RR 55, 1167; HG 1140; DE 353	
+1.09	1	1147	1147	Santarém e Lisboa	Santarém cai em março; Lisboa, com a ajuda de cruzados, em outubro, após um longo cerco.	castle	1		27	M2 ~75, ~80; OM1 108, 109; RR 56, 87; HG 1089; DE ~63, 90; FA1 154, 362	
+1.10	1	1153	1153	Alcobaça	Os monges de Cister recebem terras para fundar o mosteiro de Alcobaça.	church	1		28	M2 76, 85; RR 58, 130; HG 1153; FA1 161	
+1.11	1	1158	1158	Alcácer do Sal	Primeira conquista de Alcácer do Sal, que voltará a perder-se.	castle	0		28	M2 76; OM1 ~90; RR 86, 1168; FA1 158; CH1 24	
+1.12	1	1165	1165	Geraldo Sem Pavor	O guerreiro conhecido por Geraldo Sem Pavor toma Évora de surpresa.	castle	0		29	M2 ~77; OM1 92; RR 62, 1168; HG 1140	
+1.13	1	1169	1169	O desastre de Badajoz	D. Afonso Henriques fica ferido e é preso em Badajoz. Já não voltará a combater.	swords	0			M2 ~77, ~80; RR 62, 1168; HG 1140; DE 203; TG 12; FA1 164	
+1.14	1	1173	1173	S. Vicente	As relíquias de S. Vicente chegam a Lisboa, que o adota como padroeiro.	ship	0		30	RR 246	Os livros consultados falam do culto e da lenda das relíquias, mas não confirmam o ano.
+1.15	1	1179	1179	A bula do papa	Alexandre III reconhece D. Afonso Henriques como rei. O reino existe aos olhos da Cristandade.	scroll	1		30	M2 ~90; OM1 67; RR 63, 73; HG 1140; DE 396; FA1 148, 181	
+1.16	1	1184	1184	O cerco de Santarém	Um grande exército almóada cerca Santarém e é repelido.	castle	0		30	M2 ~77, ~80; OM1 92; RR 69, 1168; DE 188, 203; FA1 169	
+1.17	1	1185	1185	O Povoador	Morre D. Afonso Henriques. D. Sancho I dedica o reinado a povoar e dar forais às terras.	crown	1		31	M2 266, 273; OM1 75; RR 65, 73; HG 1128; DE 383, 396; FA1 ~140, 168	
+1.18	1	1189	1189	Silves	Com cruzados, D. Sancho I toma Silves, que os almóadas recuperam dois anos depois.	castle	1		31	M2 93, 94; OM1 93, 108; RR 62, 74; HG 1128; DE 327, 396; FA1 174, 175	
+1.19	1	1190	1190	A contra-ofensiva almóada	Os almóadas recuperam as terras a sul do Tejo, menos Évora.	flame	0		32	M2 79, 95; OM1 93; RR 69, 74; DE 73, 203; FA1 176	
+1.20	1	1211	1211	As primeiras leis gerais	Nas Cortes de Coimbra, D. Afonso II faz aprovar leis válidas para todo o reino.	scroll	1		33	M2 ~112, 274; OM1 70, 94; RR 75, 78; HG 1174; DE 170, 179; TG 14	
+1.21	1	1212	1212	Navas de Tolosa	Reis cristãos da Península derrotam os almóadas numa batalha decisiva.	swords	0		34	M2 ~97, ~117; OM1 93, 108; RR 70; HG 1297; DE 29, 60; FA1 194, 198	
+1.22	1	1217	1217	Alcácer do Sal	Uma nova vaga de cruzados ajuda a conquistar Alcácer do Sal.	castle	1		34	M2 ~117, ~118; OM1 94, 108; RR 85, 87; HG 1128; FA1 194, 196	
+1.23	1	1217	1217	Os Dominicanos	É fundado em Montejunto o primeiro convento dominicano em Portugal.	church	0	P	34	M2 ~116; DE 398	
+1.24	1	1218	1218	A bula renovada	O papa Honório III volta a confirmar o reino com a bula «Manifestis probatum».	scroll	0	P	34	M2 ~118, ~119; RR 88; DE 206	
+1.25	1	1220	1220	As Inquirições	D. Afonso II manda inquirir os direitos da coroa em todo o reino.	scroll	0	P		M2 ~111, ~159; OM1 78; RR 81, 82; HG 1128; FA1 195, 385	
+1.26	1	1220	1220	Santo António parte	O cónego de Lisboa, já franciscano, parte para Marrocos.	church	0	P		M2 ~119, ~141; HG 1231	
+1.28	1	1223	1223	D. Sancho II	Começa o reinado de D. Sancho II, que conquista muitas terras no Alentejo e Algarve.	crown	0		35	M2 125, 128; OM1 70, 79; RR 89, 94; DE 203, 243; TG 14; FA1 ~202, 202	
+1.29	1	1229	1229	A primeira feira	O foral de Castelo Mendo traz a primeira referência a uma feira portuguesa.	coin	0	P	36	FA1 208; DE 398	
+1.30	1	1230	1230	Juromenha	D. Sancho II conquista Juromenha, no Guadiana.	castle	0	P		M2 ~123; CH1 67	
+1.31	1	1232	1232	Santo António, santo	Um ano depois de morrer em Pádua, Santo António é canonizado.	church	0	P	36	HG 1231	
+1.32	1	1232	1232	Serpa e Moura	D. Sancho II retoma Serpa e Moura.	castle	0	P	36	M2 ~124; RR 96, 1169; DE 204, 398	
+1.33	1	1238	1238	Mértola	As forças de D. Sancho II e da Ordem de Santiago tomam Mértola, no Guadiana. Aiamonte e Cacela caem um ou dois anos depois.	castle	0	P,D	36	M2 ~124; RR 96, 1169; DE 104; FA1 208; CH1 77	Texto revisto: Aiamonte foi tomada em 1239 ou 1240 (Mattoso, Rui Ramos, Dicionário).
+1.34	1	1242	1242	Tavira	A Ordem de Santiago conquista Tavira. Algumas cronologias põem esta conquista em 1239.	castle	0		36	M2 ~124; RR 96, 1169; DE 104	Mattoso, Rui Ramos e o Dicionário dão 1242 («talvez», «provavelmente»); Pinheiro Chagas dá 1239 e Fortunato de Almeida 1244.
+1.35	1	1245	1245	Um rei deposto	O papa declara D. Sancho II incapaz e entrega o governo ao irmão, D. Afonso III.	scroll	0		36	M2 129, 130; OM1 70; RR 92, 93; DE 65, 104; TG 15; FA1 211, 368	
+1.36	1	1247	1247	O rei exilado	D. Sancho II deixa o reino e retira-se para Toledo, onde morrerá no ano seguinte.	crown	0	P	36	M2 ~132, ~136; RR 92, 94; DE 200, 204	
+1.37	1	1248	1248	D. Afonso III rei	Com a morte do irmão, o conde de Bolonha passa a rei.	crown	0	P,D	37	M2 133, ~136; OM1 70, 94; RR 94, 97; HG 1196; DE 204; TG 14, 15	
+1.38	1	1249	1249	O Algarve	D. Afonso III conquista Faro e completa a Reconquista portuguesa.	castle	1		37	M2 ~134; OM1 94; RR 1169; FA1 ~215	
+1.27	1	1252	1252	Alcobaça consagrada	É consagrada a igreja do mosteiro de Alcobaça, que será panteão real.	church	0	P	35	RR 192	Data revista (antes 1222): Rui Ramos dá a consagração em 1252.
+1.39	1	1253	1253	Beatriz de Castela	D. Afonso III casa com a filha de Afonso X, ainda casado com Matilde de Bolonha.	crown	0	P,D	37	M2 137; OM1 111, ~174; RR 162, 1169; FA1 217; CH1 90	
+1.40	1	1254	1254	O povo nas Cortes	Nas Cortes de Leiria aparecem pela primeira vez representantes dos concelhos.	scroll	1		37	M2 135, 276; OM1 144; RR 115, 133; DE 279; FA1 220, 221; CH1 92	
+1.41	1	1255	1255	Lisboa, cidade da corte	O rei passa cada vez mais tempo em Lisboa e para lá muda, aos poucos, os arquivos.	palace	0	P	37	M2 139, 253; RR 1170	
+1.93	1	1258	1258	As inquirições gerais	D. Afonso III manda inquirir em todo o Norte quem tem as terras e que direitos se devem à coroa. Muitos abusos dos senhores ficam registados.	scroll	0			M2 139, ~140; RR 160, 1170; FA1 224, 226; CH1 104	
+1.42	1	1261	1261	Nasce D. Dinis	Nasce o futuro rei D. Dinis.	crown	0	P	38	M2 137, 279; HG 1174; CH1 95, ~101	
+1.43	1	1262	1262	Os moinhos de vento	Primeira referência escrita a moinhos de vento em Portugal.	grapes	0	P,D	38	DE 400	Só confirmado na cronologia do Dicionário Enciclopédico, que também refere moinhos de vento num foral de 1191.
+1.44	1	1267	1267	Tratado de Badajoz	Castela reconhece que o Algarve pertence a Portugal.	scroll	0		39	M2 139; RR 1170; HG 1297; FA1 219	
+1.45	1	1269	1269	Artes em Alcobaça	Os monges de Alcobaça abrem um curso de Artes.	book	0	P		HG 1290	
+1.46	1	1276	1276	Um papa português	Pedro Hispano, médico e filósofo de Lisboa, é eleito papa com o nome de João XXI.	church	0	P,D	39	OM1 71; RR 1170; HG 1276	
+1.47	1	1279	1279	D. Dinis	Começa o reinado do rei poeta, que manda plantar o pinhal de Leiria e torna o português língua oficial dos documentos.	crown	1		40	M2 147, 307; OM1 70, 129; RR 165, 193; HG 1174; DE 109; TG 15	
+1.48	1	1282	1282	A Rainha Santa	D. Dinis casa com Isabel de Aragão.	crown	0		40	M2 ~153; RR 1170; FA1 255; CH1 166	
+1.49	1	1286	1286	Travar a Igreja	A Igreja e as ordens religiosas ficam proibidas de comprar bens de raiz.	scroll	0	P	42	M2 286; RR 166, 1170; FA1 249, 373	
+1.50	1	1288	1288	O papel	Primeira utilização de papel em Portugal.	paper	0	P	42	HG 882	A História Global data de 1268 o documento em papel mais antigo da Torre do Tombo.
+1.51	1	1290	1290	A universidade	D. Dinis cria em Lisboa o Estudo Geral, origem da Universidade de Coimbra.	book	1		42	M2 ~534; RR 1170; HG 1290; DE 281, 306; FA1 240, 472; CH1 170, 204	
+1.52	1	1293	1293	Comércio com Inglaterra	Portugal e Inglaterra acordam a liberdade de comércio. Nasce uma bolsa de mercadores.	ship	0	P	43	M2 ~158, ~254; OM1 ~134; RR 167, 1171; HG 1293	
+1.53	1	1296	1296	Riba Côa	Numa campanha contra Castela, D. Dinis ocupa as terras de Riba Côa, entre o Côa e a fronteira atual.	map	0	P	43	FA1 237, 243; HG 1297	
+1.54	1	1297	1297	Tratado de Alcanizes	As fronteiras com Castela ficam traçadas quase como hoje as conhecemos.	map	1		43	M2 ~151; RR 1171; HG 1297; DE 286	
+1.94	1	1308	1308	A universidade vai para Coimbra	Com licença do papa, D. Dinis muda o Estudo Geral de Lisboa para Coimbra. Andará entre as duas cidades até se fixar em Coimbra em 1537.	book	0			M2 ~534; OM1 ~170; HG 1290; FA1 240, 244	Rui Ramos põe a transferência em 1309.
+1.95	1	1308	1308	Comércio com Inglaterra	D. Dinis e Eduardo II de Inglaterra assinam um tratado de comércio, que protege os mercadores dos dois reinos.	ship	0			M2 ~153; RR 167, 1171	
+1.55	1	1317	1317	A marinha	O genovês Manuel Pessanha torna-se almirante do reino.	ship	0		45	M2 154, ~254; RR 168; DE 106; FA1 429	
+1.56	1	1319	1319	A Ordem de Cristo	Com os bens dos Templários extintos nasce a Ordem de Cristo, que financiará a expansão.	shield	1		46	M2 ~153, ~155; RR 61, 166; HG 1128; DE 60	
+1.57	1	1319	1319	Pai contra filho	Começa a guerra civil entre D. Dinis e o infante D. Afonso.	swords	0		46	M2 149, ~153; RR 170, 193; DE 101, 172	
+1.96	1	1325	1325	D. Afonso IV	Morre D. Dinis e sobe ao trono o filho, D. Afonso IV, o mesmo infante que se revoltara contra ele.	crown	0			M2 298; OM1 129; RR 178, 1171; TG 56; FA1 257	
+1.97	1	1336–1339	1336	Guerra com Castela	Questões de família entre as duas cortes levam a uma guerra de fronteira com Castela, que só acaba com a paz de 1339.	swords	0			M2 486; RR 179, 1171; FA1 256, 270	
+1.58	1	1340	1340	O Salado	Portugueses e castelhanos derrotam juntos um grande exército muçulmano.	swords	1		48	M2 486; OM1 108, ~179; RR 1172; HG 1146; DE 70, 91; CH1 226	
+1.59	1	1341	1341	As Canárias	Uma expedição com apoio português chega às Canárias.	ship	0			M2 486; RR 1171; FA1 271	Rui Ramos regista uma armada de reconhecimento às Canárias por volta de 1336.
+1.60	1	1348	1348	A Peste Negra	A epidemia chega ao reino e mata uma parte enorme da população.	bell	1		48	M2 249, 340; M3 215; OM1 ~158, ~179; RR 123, 124; HG 1348; DE 224	
+1.61	1	1355	1355	Inês de Castro	Inês de Castro é morta por ordem de D. Afonso IV. D. Pedro nunca o perdoará.	crown	1		49	M2 ~487, 488; OM1 ~179; RR 182, 184; HG 1385; DE 93, 99; FA1 273, 281	
+1.62	1	1357	1357	D. Pedro I	O rei justiceiro sobe ao trono e vinga a morte de Inês de Castro.	crown	0		50	OM1 ~140, ~180; RR 185, 194; FA1 ~278, 279	
+1.98	1	1367	1367	D. Fernando	Morre D. Pedro I e sobe ao trono o filho, D. Fernando. O seu reinado vai ser marcado pelas guerras com Castela.	crown	0			M2 ~490; RR 185, 1172; FA1 282; CH1 280	
+1.63	1	1369	1369	As guerras fernandinas	D. Fernando entra na primeira de três guerras contra Castela.	swords	0		50	M2 343, 491; OM1 ~163, ~180; RR 187, 1172; HG 1385; DE 150, 311; FA1 285, 286	
+1.64	1	1373	1373	A muralha de Lisboa	Depois de os castelhanos queimarem Lisboa, começa a muralha fernandina.	castle	0		51	M2 492, ~494; RR 1049, 1172; DE 155; FA1 291; CH1 342, 344	
+1.99	1	1373	1373	Tratado de Londres	No meio das guerras fernandinas, Portugal e Inglaterra assinam em Londres o primeiro tratado de aliança entre os dois reinos.	scroll	0			M2 492; RR 188, 1172; DE 350; FA1 ~290	Rui Ramos chama-lhe Tratado de Westminster. No ano anterior, o Tratado de Tagilde ligara D. Fernando ao duque de Lencastre.
+1.65	1	1375	1375	Lei das Sesmarias	D. Fernando obriga a cultivar as terras abandonadas depois da peste.	scroll	1		52	M2 470, 492; OM1 ~158; RR 1172; DE 224, 311; FA1 293	
+1.66	1	1383	1383	A crise	Morre D. Fernando sem filho varão. Lisboa revolta-se e o Mestre de Avis é chamado a defender o reino.	swords	1		53	M2 443, ~472; M3 312; OM1 ~140, ~186; RR 157, 187; HG 1385; DE 65, ~72	
+1.67	1	1384	1384	Atoleiros e o cerco	Nuno Álvares vence em Atoleiros; Lisboa resiste a meses de cerco castelhano.	castle	0		54	M2 ~527; OM1 ~186; RR 200, 1173; HG 1385; DE 101, 168; CH1 578	
+1.68	1	1385	1385	Aljubarrota	D. João I, aclamado nas Cortes de Coimbra, e Nuno Álvares Pereira vencem Castela.	swords	1		54	M2 367, 476; OM1 ~188; RR 202, 218; HG 1385; DE 169, 247; FA2 10, 21	
+1.69	1	1386	1386	Tratado de Windsor	Portugal e Inglaterra firmam a aliança mais antiga ainda em vigor.	scroll	1		55	M2 499, 524; RR 203, 1173; HG 1385; DE 151, 350; TG 109; FA2 19	
+1.70	1	1387	1387	Filipa de Lencastre	D. João I casa com a princesa inglesa, mãe da «ínclita geração».	crown	0		55	RR 1173; HG 1385; DE 102; FA2 20	
+1.71	1	1388	1388	O mosteiro da Batalha	Começa a construção do mosteiro que celebra Aljubarrota.	church	0		55	M2 ~498; OM1 ~154	
+1.72	1	1411	1411	A paz com Castela	Portugal e Castela fazem as pazes de Ayllón.	scroll	0		58	M2 497; RR 206, 243; HG 1385; DE 315	
+1.73	1	1415	1415	Conquista de Ceuta	A tomada da cidade no Norte de África abre a expansão portuguesa.	ship	1		58	M2 370, ~393; M3 ~42, 237; OM1 ~191; RR 208, 221; DE 44, 92; TG 66, 110	
+1.74	1	1418	1418	Porto Santo	João Gonçalves Zarco e Tristão Vaz chegam a Porto Santo.	ship	0		59	FA2 30	Fortunato de Almeida diz que Zarco e Tristão Vaz voltaram a Porto Santo em 1419, o que pressupõe a viagem anterior.
+1.75	1	1419	1419	A Madeira	Navegadores ao serviço do infante D. Henrique chegam à Madeira e começa o povoamento.	ship	1		60	M2 499; OM1 ~214; RR 1173; HG 1425; TG 110	
+1.76	1	1427	1427	Os Açores	As primeiras ilhas dos Açores são avistadas; o povoamento começa poucos anos depois.	ship	1		61	M2 499; OM1 ~214; RR 273, 1173; DE 414	
+1.77	1	1433	1433	D. Duarte	Começa o reinado do rei filósofo, autor do «Leal Conselheiro».	book	0		62	M2 387, 415; OM1 ~191; RR 214, 263; DE 414; FA2 ~48, 62	
+1.78	1	1434	1434	O Cabo Bojador	Gil Eanes passa o cabo que se julgava intransponível.	ship	1		62	OM1 ~215; RR 267, 269; HG 1415	
+1.79	1	1437	1437	O desastre de Tânger	O ataque a Tânger falha e o infante D. Fernando fica refém, até morrer em Fez.	swords	1		63	M2 ~330, ~526; OM1 ~191, ~292; RR 215, 256; DE 319, 414	
+1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0		63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62	
+1.82	1	1444	1444	Lagos, 1444	São vendidos em Lagos africanos escravizados trazidos pelas caravelas. Começa o tráfico atlântico.	scroll	1		65	M3 468; DE 414; FA2 77	
+1.81	1	1445	1445	Arguim	Na ilha de Arguim, na costa da atual Mauritânia, nasce a primeira feitoria portuguesa em África. A fortaleza começa a ser erguida em 1449.	ship	0		65	HG 1425; FA2 77	Data revista (antes 1443, ano em que as caravelas lá chegaram): a História Global dá 1445 para a feitoria e Fortunato de Almeida 1449 para a fortaleza.
+1.83	1	1446	1446	Ordenações Afonsinas	Fica pronta a primeira grande compilação das leis do reino.	book	0		67	M3 ~80; RR 1173; DE 414	
+1.84	1	1449	1449	Alfarrobeira	O infante D. Pedro, antigo regente, morre na batalha contra as tropas de D. Afonso V.	swords	1		67	M2 418, 480; OM1 ~193; RR 223, 225; DE 39, 92; FA2 45	
+1.100	1	1455	1455	A bula Romanus Pontifex	O papa Nicolau V reconhece aos reis de Portugal o exclusivo da navegação e do comércio na costa africana já descoberta e na que se viesse a descobrir.	scroll	0			RR 1174; HG 1514; TG 67	
+1.85	1	1458	1458	Alcácer Ceguer	D. Afonso V conquista a praça de Alcácer Ceguer, em Marrocos.	castle	0		71	M2 ~506; OM1 ~208, ~292; RR 257, 1174; DE 70, 345	
+1.86	1	1460	1460	Morre o infante	Morre o infante D. Henrique. Nesse tempo chega-se a Cabo Verde.	ship	1		60	OM1 ~217, ~222; RR 267, 271; HG 1290; DE 281; FA2 29, 31	
+1.87	1	1469	1469	Fernão Gomes	A coroa arrenda a exploração da costa africana a um mercador de Lisboa.	scroll	0		72	RR 271, 295; HG 1468	
+1.88	1	1471	1471	Arzila e Tânger	D. Afonso V, «o Africano», conquista Arzila e ocupa Tânger.	castle	1		73	M2 ~506; OM1 ~292; RR 231, 258; HG 1415; DE ~177, 267; FA2 115	
+1.89	1	1476	1476	Toro	D. Afonso V perde a batalha de Toro na guerra pela coroa de Castela.	swords	0		74	OM1 ~294; RR 235, 1174; DE 156, 291	
+1.90	1	1479	1479	Tratado de Alcáçovas	Portugal e Castela dividem o Atlântico: as Canárias para Castela, o resto da costa africana para Portugal.	scroll	1		75	M3 ~42, ~515; OM1 ~296, 308; RR 236, 281; HG 1297; DE 289; FA2 92, 133	
 2.01	2	1481	1481	D. João II	Começa o reinado do «Príncipe Perfeito», que trava o poder da alta nobreza.	crown	0		77		
 2.02	2	1482	1482	São Jorge da Mina	Começa a construção da fortaleza da Mina, na costa do ouro africana.	castle	1		78		
 2.03	2	1483	1483	Diogo Cão no Congo	Diogo Cão chega à foz do rio Congo e ergue padrões de pedra na costa.	ship	1		78		
