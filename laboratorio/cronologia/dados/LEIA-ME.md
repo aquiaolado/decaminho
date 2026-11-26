@@ -28,3 +28,4 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 | 3 · O Antigo Regime | revista a 26/11/2026: 62 momentos (20 novos); nenhuma data mudou, 2 notas. O vol. IV do Mattoso é temático e quase não data acontecimentos |
 | 4 · O Liberalismo | revista a 26/11/2026: 57 momentos (17 novos); nenhuma data mudou, 3 notas |
 | 5 · A Segunda Fundação | revista a 26/11/2026: 41 momentos (7 novos); nenhuma data mudou, 5 notas |
+| 6 · O Estado Novo | revista a 26/11/2026: 63 momentos (7 novos); nenhuma data mudou, 5 notas |

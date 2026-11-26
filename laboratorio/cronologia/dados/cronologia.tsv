@@ -389,62 +389,69 @@ id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros
 5.32	5	1910–1926	1925	Quarenta e cinco governos	Em dezasseis anos a República conhece 45 governos, oito presidentes e várias revoltas.	ballot	0		292		
 5.33	5	1925	1925	Golpes falhados	Várias tentativas de golpe militar anunciam o fim da República.	helmet	0	W,D	292	M6 680, 631; M7 206, 408; OM2 ~287, ~289; RR 863, 870; DE 240, 274	
 5.34	5	1926	1926	O 28 de Maio	Um golpe militar põe fim à Primeira República.	flag	1		296	M6 631, 628; M7 290, ~230; OM2 ~233, ~254; RR 864, 945; HG 1727; DE 38, 42	
-6.01	6	1926	1926	Censura e partidos proibidos	A ditadura militar institui a censura prévia e proíbe os partidos políticos.	scroll	0	W,D	305		
-6.02	6	1926	1926	Gomes da Costa afastado	O general do 28 de Maio é afastado e exilado; Carmona fica com o poder.	helmet	0	W,D	305		
-6.03	6	1927	1927	A revolta de fevereiro	Republicanos revoltam-se no Porto e em Lisboa contra a ditadura militar.	flame	0		309		
-6.04	6	1928	1928	Salazar nas Finanças	Um professor de Coimbra torna-se ministro das Finanças, com poderes sobre todos os gastos.	coin	1		311		
-6.05	6	1928	1928	Carmona Presidente	O general Óscar Carmona é eleito Presidente, sem adversário.	scroll	0		311		
-6.06	6	1930	1930	A União Nacional	O regime cria o seu partido único e o Acto Colonial.	scroll	0		315		
-6.07	6	1931	1931	A revolta da Madeira	Uma revolta na Madeira, nos Açores e na Guiné é vencida pelo regime.	flame	0		318		
-6.08	6	1932	1932	Salazar no poder	Salazar torna-se presidente do Conselho de Ministros.	scroll	1		320		
-6.09	6	1933	1933	O Estado Novo	Uma nova constituição consagra o regime. Nasce também a polícia política.	scroll	1		322		
-6.10	6	1933	1933	Sem sindicatos livres	O Estatuto do Trabalho Nacional proíbe os sindicatos livres e cria a PVDE.	factory	0	W,D	322		
-6.11	6	1934	1934	O 18 de Janeiro	Greve geral revolucionária contra a proibição dos sindicatos livres, sobretudo na Marinha Grande.	factory	1		324		
-6.12	6	1936	1936	O Tarrafal	Abre em Cabo Verde o campo de concentração para presos políticos.	flame	1		327		
-6.13	6	1936	1936	A Mocidade e a Legião	O regime cria a Mocidade Portuguesa e a Legião Portuguesa. Os marinheiros revoltam-se no Tejo.	flag	0		327		
-6.14	6	1937	1937	O atentado	Uma bomba explode perto de Salazar quando chega à missa, em Lisboa. Sai ileso.	flame	0	D	330		
-6.15	6	1939	1939	Neutralidade	Começa a Segunda Guerra Mundial e Portugal declara-se neutral.	map	0				
-6.16	6	1940	1940	O Mundo Português	Uma grande exposição em Belém celebra a história do país. Lisboa é porto de refugiados da guerra.	palace	1		334		
-6.17	6	1940	1940	A Concordata	O Estado assina um acordo com a Santa Sé.	church	0		334		
-6.18	6	1942	1942	Timor ocupado	Tropas japonesas invadem Timor, apesar da neutralidade portuguesa.	helmet	0	W,D	336		
-6.19	6	1942	1942	Bento Gonçalves	O secretário-geral do PCP morre no campo do Tarrafal.	flame	0	W	336		
-6.20	6	1943	1943	As Lajes	Portugal, neutral na guerra, cede aos Aliados a base das Lajes, nos Açores.	plane	1		338		
-6.21	6	1944	1944	O volfrâmio	Pressionado pelos Aliados, Portugal deixa de vender volfrâmio à Alemanha.	gold	0		339		
-6.22	6	1945	1945	O MUD e a PIDE	A oposição organiza-se no Movimento de Unidade Democrática; nasce a PIDE.	scroll	0		341		
-6.23	6	1948	1948	O MUD proibido	O regime ilegaliza o Movimento de Unidade Democrática.	scroll	0	W,D	346		
-6.24	6	1949	1949	A NATO	Portugal é um dos países fundadores da Aliança Atlântica.	map	1		348		
-6.25	6	1949	1949	Norton de Matos	O general candidata-se pela oposição e desiste por falta de liberdade.	ballot	0		348		
-6.26	6	1949	1949	Egas Moniz	O neurologista recebe o primeiro Prémio Nobel atribuído a um português.	book	0	W,D	348		
-6.27	6	1951	1951	Craveiro Lopes	Morre Carmona; o Acto Colonial dá lugar às «províncias ultramarinas».	scroll	0		349		
-6.28	6	1953	1953	O Plano de Fomento	Começa o primeiro plano de investimento em barragens, estradas e indústria.	factory	0		351		
-6.29	6	1954	1954	Dadrá e Nagar-Aveli	A Índia ocupa os dois enclaves portugueses.	castle	0	W	352		
-6.30	6	1955	1955	Nas Nações Unidas	Portugal é admitido na ONU.	map	1		353		
-6.31	6	1956	1956	PAIGC e MPLA	Nascem os movimentos de libertação da Guiné e Cabo Verde e de Angola.	flag	0	W	353		
-6.32	6	1957	1957	A televisão	A RTP começa as emissões regulares.	tv	1		355		
-6.33	6	1958	1958	Humberto Delgado	O «general sem medo» desafia o regime nas eleições presidenciais.	ballot	1		355		
-6.34	6	1958	1958	Américo Tomás	O candidato do regime é declarado vencedor contra Humberto Delgado.	ballot	0	W,D	355		
-6.35	6	1959	1959	O Metro e o Cristo Rei	Abrem o Metropolitano de Lisboa e o santuário de Cristo Rei.	train	0		358		
-6.36	6	1959	1959	Pidjiguiti	A repressão de uma greve no porto de Bissau mata dezenas de estivadores.	flame	0	W	358		
-6.37	6	1960	1960	A EFTA	Portugal é fundador da Associação Europeia de Comércio Livre.	map	0		359		
-6.38	6	1960	1960	A fuga de Peniche	Álvaro Cunhal e outros dirigentes comunistas fogem da prisão de Peniche.	castle	0	W	359		
-6.39	6	1961	1961	O ano terrível	Assalto ao paquete Santa Maria, início da guerra em Angola e perda de Goa, Damão e Diu.	helmet	1		361		
-6.40	6	1962	1962	A crise académica	Os estudantes de Lisboa e de Coimbra enfrentam o regime.	book	1		363		
-6.41	6	1962	1962	A FRELIMO	É fundada em Dar es Salaam a Frente de Libertação de Moçambique.	flag	0	W	363		
-6.42	6	1963	1963	A emigração	Centenas de milhares partem «a salto» para França e para a Alemanha.	train	0		365		
-6.43	6	1964	1964	Três frentes	A guerra colonial alarga-se à Guiné e a Moçambique.	helmet	1		366		
-6.44	6	1965	1965	Delgado assassinado	Humberto Delgado é morto pela PIDE perto da fronteira espanhola.	flame	1		367		
-6.45	6	1966	1966	A ponte sobre o Tejo	É inaugurada a ponte que liga Lisboa à margem sul, hoje Ponte 25 de Abril.	bridge	1		369		
-6.46	6	1966	1966	A UNITA	Jonas Savimbi funda a UNITA, em Angola.	flag	0	W	369		
-6.47	6	1967	1967	As cheias	Cheias na região de Lisboa matam centenas de pessoas.	bell	0		370		
-6.48	6	1968	1968	Marcelo Caetano	Salazar cai de uma cadeira e é substituído por Marcelo Caetano.	scroll	1		370		
-6.49	6	1968	1968	Spínola na Guiné	O general Spínola é nomeado governador da Guiné.	helmet	0	W,D	370		
-6.50	6	1969	1969	A primavera marcelista	Eleições com oposição e nova crise académica em Coimbra. A esperança de abertura dura pouco.	ballot	1		371		
-6.51	6	1969	1969	A PIDE muda de nome	A polícia política passa a chamar-se DGS e o partido único Acção Nacional Popular.	scroll	0	W,D	371		
-6.52	6	1970	1970	Morre Salazar	Salazar morre, convencido de que ainda governava.	scroll	0		374		
-6.53	6	1970	1970	Operação Mar Verde	Um ataque português a Conacri liberta prisioneiros de guerra.	ship	0	W	374		
-6.54	6	1973	1973	A Guiné-Bissau	O PAIGC proclama a independência da Guiné-Bissau.	flag	0		378		
-6.55	6	1973	1973	Amílcar Cabral	O líder do PAIGC é assassinado em Conacri.	flame	0	W,D	378		
-6.56	6	1974	1974	As Caldas	A 16 de março falha um levantamento militar nas Caldas da Rainha.	helmet	0		369		
+6.01	6	1926	1926	Censura e partidos proibidos	A ditadura militar institui a censura prévia e proíbe os partidos políticos.	scroll	0	W,D	305	M7 386, 274; OM2 ~254, ~300; RR 837, 870; HG 1727; DE 216, 369; TG 286, 296	
+6.02	6	1926	1926	Gomes da Costa afastado	O general do 28 de Maio é afastado e exilado; Carmona fica com o poder.	helmet	0	W,D	305	M7 ~230, 188; OM2 ~289, ~336; RR 864, 1001; DE 52, 198; TG 311	
+6.03	6	1927	1927	A revolta de fevereiro	Republicanos revoltam-se no Porto e em Lisboa contra a ditadura militar.	flame	0		309	M7 ~233, ~230; M8 ~338; OM2 ~338, 339; RR 866, 1188; DE 35, 207	
+6.04	6	1928	1928	Salazar nas Finanças	Um professor de Coimbra torna-se ministro das Finanças, com poderes sobre todos os gastos.	coin	1		311	M7 186, 168; OM2 312; RR 872	
+6.05	6	1928	1928	Carmona Presidente	O general Óscar Carmona é eleito Presidente, sem adversário.	scroll	0		311	M7 186, 168; M8 ~338; OM2 ~336, ~340; RR 873	
+6.06	6	1930	1930	A União Nacional	O regime cria o seu partido único e o Acto Colonial.	scroll	0		315	M7 ~284, 274; M8 344; OM2 ~245, ~343; RR 913, 1188; DE 35, 304	
+6.07	6	1931	1931	A revolta da Madeira	Uma revolta na Madeira, nos Açores e na Guiné é vencida pelo regime.	flame	0		318	M7 224, 222; M8 ~180; OM2 339, 423; RR 866, 878	
+6.08	6	1932	1932	Salazar no poder	Salazar torna-se presidente do Conselho de Ministros.	scroll	1		320	M7 270, 268; OM2 ~295, ~307; RR 871, 872; HG 1933; DE 35, 83; TG 297, 316	
+6.09	6	1933	1933	O Estado Novo	Uma nova constituição consagra o regime. Nasce também a polícia política.	scroll	1		322	M7 ~284, 281; M8 ~342, 210; 20A 164, ~161; OM2 ~145, 293; RR 882, 924; HG 1933	
+6.10	6	1933	1933	Sem sindicatos livres	O Estatuto do Trabalho Nacional proíbe os sindicatos livres e cria a PVDE.	factory	0	W,D	322	M7 146; OM2 ~295; RR 894, 903; HG 1933; DE 199, 237	
+6.11	6	1934	1934	O 18 de Janeiro	Greve geral revolucionária contra a proibição dos sindicatos livres, sobretudo na Marinha Grande.	factory	1		324	M7 238, 408; DE 199	
+6.12	6	1936	1936	O Tarrafal	Abre em Cabo Verde o campo de concentração para presos políticos.	flame	1		327	M7 410; RR 904	
+6.13	6	1936	1936	A Mocidade e a Legião	O regime cria a Mocidade Portuguesa e a Legião Portuguesa. Os marinheiros revoltam-se no Tejo.	flag	0		327	M7 282, 244; OM2 ~299, ~344; RR 886, 901; DE 199	
+6.57	6	1936	1936	A guerra de Espanha	Rebenta a guerra civil em Espanha. O regime de Salazar apoia Franco, com voluntários, facilidades na fronteira e propaganda.	swords	0			M7 ~291; OM2 ~309, ~344; RR 917; DE 158; TG 334	
+6.14	6	1937	1937	O atentado	Uma bomba explode perto de Salazar quando chega à missa, em Lisboa. Sai ileso.	flame	0	D	330	M7 235; RR 1188; DE 199, 371; TG 337	
+6.15	6	1939	1939	Neutralidade	Começa a Segunda Guerra Mundial e Portugal declara-se neutral.	map	0			M7 320, 306; OM2 ~348; RR 30, 908; HG 1911; DE 137, 155; TG 334	
+6.16	6	1940	1940	O Mundo Português	Uma grande exposição em Belém celebra a história do país. Lisboa é porto de refugiados da guerra.	palace	1		334	M7 ~291, 244; RR 918, 1093; HG 1933	
+6.17	6	1940	1940	A Concordata	O Estado assina um acordo com a Santa Sé.	church	0		334	M7 270; M8 ~342, 264; 20A 504; OM2 ~304, ~308; RR 911, 929; HG 1933	
+6.18	6	1942	1942	Timor ocupado	Tropas japonesas invadem Timor, apesar da neutralidade portuguesa.	helmet	0	W,D	336	M7 320; OM2 ~348; RR 920, 1188	
+6.19	6	1942	1942	Bento Gonçalves	O secretário-geral do PCP morre no campo do Tarrafal.	flame	0	W	336	M7 ~380	Só confirmado no vol. VII do Mattoso.
+6.20	6	1943	1943	As Lajes	Portugal, neutral na guerra, cede aos Aliados a base das Lajes, nos Açores.	plane	1		338	M7 ~376, 379; OM2 ~348; RR 920, 1188; HG 1949; DE 10, 208	
+6.21	6	1944	1944	O volfrâmio	Pressionado pelos Aliados, Portugal deixa de vender volfrâmio à Alemanha.	gold	0		339	M7 ~376, 369; RR 920; DE 171	
+6.22	6	1945	1945	O MUD e a PIDE	A oposição organiza-se no Movimento de Unidade Democrática; nasce a PIDE.	scroll	0		341	M7 390, ~284; 20A 140, 9; OM2 ~348; RR 916, 938; HG 1807; DE 199, 478	
+6.23	6	1948	1948	O MUD proibido	O regime ilegaliza o Movimento de Unidade Democrática.	scroll	0	W,D	346	M7 457, 399; M8 140; RR 957; HG 1949; DE 478	
+6.24	6	1949	1949	A NATO	Portugal é um dos países fundadores da Aliança Atlântica.	map	1		348	M7 328, 455; OM2 ~353; RR 31, 935; HG 1949; DE 64, 65; TG 328	
+6.25	6	1949	1949	Norton de Matos	O general candidata-se pela oposição e desiste por falta de liberdade.	ballot	0		348	M7 390, 386; 20A ~136; RR 939, 940; DE 481	
+6.26	6	1949	1949	Egas Moniz	O neurologista recebe o primeiro Prémio Nobel atribuído a um português.	book	0	W,D	348	OM2 ~308, ~333; RR 833, 1188; HG 1949	
+6.27	6	1951	1951	Craveiro Lopes	Morre Carmona; o Acto Colonial dá lugar às «províncias ultramarinas».	scroll	0		349	M7 ~284, 270; 20A ~136; OM2 ~306; RR 945, 985; DE 208, 480	
+6.28	6	1953	1953	O Plano de Fomento	Começa o primeiro plano de investimento em barragens, estradas e indústria.	factory	0		351	M7 566, 365; M8 344; OM2 319, 395; RR 957, 1189; TG 257	
+6.29	6	1954	1954	Dadrá e Nagar-Aveli	A Índia ocupa os dois enclaves portugueses.	castle	0	W	352	M7 514; OM2 ~380	
+6.30	6	1955	1955	Nas Nações Unidas	Portugal é admitido na ONU.	map	1		353	M7 365; 20A 54, 41; OM2 ~380; RR 935, 988; HG 1949; DE 61, 159	
+6.31	6	1956	1956	PAIGC e MPLA	Nascem os movimentos de libertação da Guiné e Cabo Verde e de Angola.	flag	0	W	353	DE 480	Só confirmado no Dicionário Enciclopédico; a data de fundação do MPLA é discutida pelos historiadores.
+6.32	6	1957	1957	A televisão	A RTP começa as emissões regulares.	tv	1		355	RR 967, 990; DE 278	
+6.33	6	1958	1958	Humberto Delgado	O «general sem medo» desafia o regime nas eleições presidenciais.	ballot	1		355	M7 327, ~327; 20A ~142, ~136; RR 946, 947; HG 1949; DE 199, 482	
+6.34	6	1958	1958	Américo Tomás	O candidato do regime é declarado vencedor contra Humberto Delgado.	ballot	0	W,D	355	M7 523; 20A ~136; OM2 ~326; RR 277; DE 305	
+6.35	6	1959	1959	O Metro e o Cristo Rei	Abrem o Metropolitano de Lisboa e o santuário de Cristo Rei.	train	0		358	OM2 ~314; RR 958	
+6.36	6	1959	1959	Pidjiguiti	A repressão de uma greve no porto de Bissau mata dezenas de estivadores.	flame	0	W	358	M7 514; 20A ~47	
+6.37	6	1960	1960	A EFTA	Portugal é fundador da Associação Europeia de Comércio Livre.	map	0		359	M7 478; RR 958, 1058; HG 1807; TG 328, 329	
+6.38	6	1960	1960	A fuga de Peniche	Álvaro Cunhal e outros dirigentes comunistas fogem da prisão de Peniche.	castle	0	W	359	M7 382, 539; RR 1189; DE 482	
+6.39	6	1961	1961	O ano terrível	Assalto ao paquete Santa Maria, início da guerra em Angola e perda de Goa, Damão e Diu.	helmet	1		361	M7 ~580, ~560; M8 346, ~282; 20A 69, 67; OM2 ~356, 357; RR 947, 949; HG 1961	
+6.58	6	1961	1961	A Abrilada	O ministro da Defesa, Botelho Moniz, e parte da chefia militar tentam afastar Salazar. O golpe falha sem um tiro.	helmet	0			OM2 ~356; M8 18, 346; 20A 49	
+6.40	6	1962	1962	A crise académica	Os estudantes de Lisboa e de Coimbra enfrentam o regime.	book	1		363	M7 541, 539; RR 980; DE 482	
+6.41	6	1962	1962	A FRELIMO	É fundada em Dar es Salaam a Frente de Libertação de Moçambique.	flag	0	W	363	M7 562; 20A ~47, 45	
+6.59	6	1962	1962	A revolta de Beja	Na noite de Ano Novo, civis e militares da oposição assaltam o quartel de Beja. O ataque falha e morre o subsecretário de Estado do Exército.	flame	0			M7 ~530; M8 346; OM2 ~356; DE 482	
+6.42	6	1963	1963	A emigração	Centenas de milhares partem «a salto» para França e para a Alemanha.	train	0		365	M7 420; OM2 ~323; RR 961	
+6.43	6	1964	1964	Três frentes	A guerra colonial alarga-se à Guiné e a Moçambique.	helmet	1		366	M7 582, 541; M8 346; 20A 49, ~47; OM2 357, ~378; RR 954; HG 1966	
+6.44	6	1965	1965	Delgado assassinado	Humberto Delgado é morto pela PIDE perto da fronteira espanhola.	flame	1		367	M7 541; 20A 49; OM2 ~358; RR 970, 1189; DE 199, 482	
+6.45	6	1966	1966	A ponte sobre o Tejo	É inaugurada a ponte que liga Lisboa à margem sul, hoje Ponte 25 de Abril.	bridge	1		369	OM2 ~316; RR 1189	
+6.46	6	1966	1966	A UNITA	Jonas Savimbi funda a UNITA, em Angola.	flag	0	W	369	20A 49	Só confirmado em 20 Anos de Democracia.
+6.47	6	1967	1967	As cheias	Cheias na região de Lisboa matam centenas de pessoas.	bell	0		370	M7 542; RR 964	
+6.48	6	1968	1968	Marcelo Caetano	Salazar cai de uma cadeira e é substituído por Marcelo Caetano.	scroll	1		370	M7 566, ~552; M8 18, 17; 20A 368, 164; OM2 ~264, ~311; RR 924, 927; DE 42	
+6.49	6	1968	1968	Spínola na Guiné	O general Spínola é nomeado governador da Guiné.	helmet	0	W,D	370	M7 ~548; RR 978	
+6.50	6	1969	1969	A primavera marcelista	Eleições com oposição e nova crise académica em Coimbra. A esperança de abertura dura pouco.	ballot	1		371	M7 ~552, ~550; 20A 147, ~145; OM2 ~408; RR 972, 985	
+6.51	6	1969	1969	A PIDE muda de nome	A polícia política passa a chamar-se DGS e o partido único Acção Nacional Popular.	scroll	0	W,D	371	M7 546	Só confirmado no vol. VII do Mattoso.
+6.52	6	1970	1970	Morre Salazar	Salazar morre, convencido de que ainda governava.	scroll	0		374	M7 566, 546; 20A 140; OM2 ~408; RR 979, 991; DE 198, 305	
+6.53	6	1970	1970	Operação Mar Verde	Um ataque português a Conacri liberta prisioneiros de guerra.	ship	0	W	374		Não encontrada nos livros consultados.
+6.60	6	1972	1972	O acordo com a CEE	Portugal assina um acordo comercial com a Comunidade Económica Europeia, para onde já vai grande parte das suas exportações.	stars	0			M8 150; RR 978, 1058; DE 131	
+6.54	6	1973	1973	A Guiné-Bissau	O PAIGC proclama a independência da Guiné-Bissau.	flag	0		378	M7 554; M8 60, 61; 20A 49, ~47; RR 978; HG 1961; TG 185, 343	
+6.55	6	1973	1973	Amílcar Cabral	O líder do PAIGC é assassinado em Conacri.	flame	0	W,D	378	M8 348; DE 486	
+6.61	6	1973	1973	O Congresso de Aveiro	O III Congresso da Oposição Democrática junta em Aveiro milhares de pessoas a pedir o fim da guerra e a democracia.	ballot	0			M8 244; 20A 50, 140	
+6.62	6	1973	1973	O Movimento dos Capitães	Oficiais do quadro, descontentes com uma lei sobre promoções e com a guerra sem fim, começam a reunir-se. Daqui sairá o MFA.	helmet	0			M7 ~556; M8 224; 20A 50; RR 997; HG 1974	
+6.56	6	1974	1974	As Caldas	A 16 de março falha um levantamento militar nas Caldas da Rainha.	helmet	0		369	M7 558; M8 252, 30; 20A 13; OM2 ~412; HG 1974	
+6.63	6	1974	1974	Portugal e o Futuro	Em fevereiro, o general Spínola publica um livro a defender que a guerra não tem solução militar. Caetano percebe que o regime está ferido.	book	0			M7 ~556; M8 46; 20A 13; HG 1974; DE 257	
 7.01	7	1974	1974	O 25 de Abril	O Movimento das Forças Armadas derruba a ditadura; a revolução fica conhecida pelos cravos.	carnation	1		385		
 7.02	7	1974	1974	O 1.º de Maio	Uma multidão enche as ruas de Lisboa na primeira festa do trabalhador em liberdade.	flag	1		385		
 7.03	7	1974	1974	Spínola Presidente	A Junta de Salvação Nacional nomeia o general Spínola Presidente da República.	scroll	0		385		
