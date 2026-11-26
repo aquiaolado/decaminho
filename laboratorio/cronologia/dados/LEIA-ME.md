@@ -45,3 +45,4 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - Os textos escritos estão em `livros-texto/historia-em-datas/escritos/eN.txt` (PC do Paulo) e entram com `ferramentas/em_datas_importar.py`.
 - Concluída a 26/11/2026 para todas as épocas: +5570 momentos (por época: 65, 541, 786, 1544, 328, 559, 466, 1281). Total: 6127 momentos, dos quais 557 revistos, 2510 `auto` e 3060 `a confirmar`. Ficaram de fora ensaios, citações, bibliografia e repetidos.
 - Próximo trabalho, aos poucos: rever os `auto` (confirmar página e livro) e procurar uma segunda fonte para os `a confirmar` com `ferramentas/cronologia_cruzar.py`.
+- Segunda passagem automática (26/11/2026): para os `a confirmar`, procura com ano ±2 e pelo menos duas palavras raras da entrada na mesma janela de um livro. 201 passaram a `auto`; quando o ano dos livros é outro, fica uma nota a pedir que se confirme a data.
