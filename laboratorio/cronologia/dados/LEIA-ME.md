@@ -24,3 +24,4 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 |---|---|
 | 0 · Antes de Portugal | revista a 26/11/2026: 64 momentos (5 novos), datas revistas em 3 |
 | 1 · A Monarquia Feudal | revista a 26/11/2026: 100 momentos (10 novos), datas revistas em 2 (Alcobaça 1252, Arguim 1445), textos corrigidos em 2 |
+| 2 · O Alvorecer da Modernidade | revista a 26/11/2026: 66 momentos (22 novos); nenhuma data mudou, 3 notas |
