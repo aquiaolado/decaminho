@@ -846,7 +846,11 @@ def main():
     urls += paginas_seo.gerar(raiz, M, pagina, e, slug, norm, curto, SITE)
     import paginas_zonas  # temas por zona e estações de comboio (24 nov 2026, blocos 10 e 11)
     urls += paginas_zonas.gerar(raiz, M, pagina, e, slug, norm, curto, SITE, PORQUE, CIDADES)
-    urls = ['', 'sobre/', 'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/', 'neste-dia/'] + [x for x in ('estradas/', 'paragens/', 'zonas/', 'estacoes/') if x in urls] + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/', 'zonas/', 'estacoes/'})
+    try:  # «A tua rua», «As ruas de <concelho>», «A rua mais…» e as ruas com história (ferramentas/ruas_pais_site.py, 26 nov 2026)
+        urls += (raiz / 'dados' / 'ruas' / 'paginas.txt').read_text(encoding='utf-8').split()
+    except OSError:
+        pass
+    urls = ['', 'sobre/',  'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/', 'neste-dia/'] + [x for x in ('estradas/', 'paragens/', 'zonas/', 'estacoes/') if x in urls] + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/', 'zonas/', 'estacoes/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(len(v) for v in MONT.por_conc.values()) if MONT.ok else 0} freguesias, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))

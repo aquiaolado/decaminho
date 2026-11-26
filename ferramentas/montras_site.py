@@ -26,6 +26,22 @@ SAIDA = raiz / 'dados' / 'montras' / 'montras.json'
 CAMARAS = raiz / 'dados' / 'montras' / 'camaras_ligacoes.json'  # cópia de asfeiras comum/camaras_ligacoes.json (23 nov 2026)
 
 
+_RUAS = None
+
+
+def _ruas_bloco(sl, conc, pre, e):
+    """«As ruas de <concelho>» (26 nov 2026): dados/ruas/concelhos.json, de ferramentas/ruas_pais_site.py."""
+    global _RUAS
+    if _RUAS is None:
+        try: _RUAS = {v['slug']: v for v in json.load(open(raiz / 'dados' / 'ruas' / 'concelhos.json', encoding='utf-8')).values()}
+        except (OSError, ValueError): _RUAS = {}
+    v = _RUAS.get(sl)
+    if not v: return ''
+    return (f'<h3>As ruas de {e(conc)}</h3><p>{v["ruas"]:,} ruas com nome, {v["km"]:,} km. Quem lhes dá o nome, para onde apontam, '.replace(',', ' ') +
+            f'a mais comprida e as ruas onde o sol nasce mesmo ao fundo.</p><p><a class="btn sec" href="{pre}terras/{sl}/ruas/">As ruas de {e(conc)}</a> '
+            f'<a class="btn sec" href="{pre}rua/?c={v["cod"]}">Procurar a tua rua</a></p>')
+
+
 def copiar_camaras(asf):
     """Ligações oficiais das câmaras (turismo, agenda, webcams), recolhidas no portátil por
     asfeiras ferramentas/decaminho_ligacoes_camaras.py. Só endereços: nenhum texto copiado."""
@@ -434,6 +450,7 @@ class Montras:
                 f'<li>🥾 <a href="{pre}{"percurso/#" + x[4] if len(x) > 4 else "#ver=" + str(x[1]) + "," + str(x[2])}">{e(x[0])}</a>{" <small>· " + str(x[3]).replace(".", ",") + " km</small>" if x[3] else ""}</li>' for x in per[:20]) + '</ul>')
         o.append(f'<p><a class="btn sec" href="{pre}#pe={e(conc)};60">Passear a pé em {e(conc)}</a></p>')
         o.append(self._sabores(conc, [x for g in fs for x in g['x']], pre))
+        o.append(_ruas_bloco(self.slug(conc), conc, pre, e))
         viz = [v for v in self.D['c'].get(conc, {}).get('viz', []) if v in self.cc]
         if viz:
             o.append(f'<h3>Concelhos vizinhos</h3><p class="note" style="margin:0">Quantos sítios cada um já mostra no mapa.</p><div class="chips">' + ''.join(

@@ -128,11 +128,13 @@ function guardados(){
   if(F.length){ algo=true; h+=`<h3 class="cad-h">Favoritos, um por terra</h3>`+F.map(x=>`<a class="cad-c" href="${ver(x.r)}"><small>${esc(x.c)}</small><b>★ ${esc(nome(x.r))}</b></a>`).join(''); }
   const N=Object.values(NOTAS).filter(v=>v&&v.n).sort((a,b)=>String(b.t).localeCompare(String(a.t)));
   if(N.length){ algo=true; h+=`<h3 class="cad-h">Notas da visita</h3>`+N.slice(0,12).map(v=>`<div class="cad-c"><small>${esc(dPt(v.t))}</small><b>${esc(v.nome||'')}</b><span>${esc(String(v.n).slice(0,160))}</span></div>`).join(''); }
+  const RU=ler('dc_ruas',[]); // «A tua rua» (26 nov 2026)
+  if(RU.length){ algo=true; h+=`<h3 class="cad-h">Ruas guardadas</h3>`+RU.slice(0,20).map(r=>`<a class="cad-c" href="../rua/#${esc(r.i)}"><small>${esc(dPt(r.t))} · ${esc(r.z||'')}</small><b>${esc(r.n)}</b></a>`).join(''); }
   const nP=Object.keys(PAL).length;
   h+=`<h3 class="cad-h"${algo?'':' style="margin-top:0"'}>A minha visita</h3>
     <a class="cad-c" href="../palavras/#minhas"><b>Palavras que já conheces</b><span>${nP?pl(nP,'palavra','palavras'):'Ainda nenhuma: aprendes ao ver um monumento'}</span></a>
     <a class="cad-c" href="../palavras/#album"><b>Álbum de fotos</b><span>As tuas fotos, guardadas neste aparelho</span></a>`;
-  if(!algo) h+=`<p class="note">Guarda um percurso para levar sem rede, escolhe um favorito no diário ou escreve uma nota na visita, e aparece aqui.</p>`;
+  if(!algo) h+=`<p class="note">Guarda um percurso para levar sem rede, escolhe um favorito no diário ou escreve uma nota na visita, ou guarda a tua rua em «A tua rua», e aparece aqui.</p>`;
   return h; }
 
 // ---------- quero ver (bloco 9, R3) ----------
