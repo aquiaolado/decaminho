@@ -3656,48 +3656,607 @@ hd4126	4	1889	1889	O Barotze	Paiva Couceiro ocupa o Barotze.	flag	0	D	230	TG 275
 4.40	4	1890	1890	O Ultimato	A Inglaterra obriga Portugal a abandonar o Mapa Cor-de-Rosa. O país sente-se humilhado.	scroll	1	D	234	M5 310, 238; M6 360, 302; OM2 ~108, 111; RR 764, 765; HG 1884; DE 14, 81		
 5.35	5	1890	1890	A Portuguesa	Na onda de indignação contra o Ultimato, Alfredo Keil e Henrique Lopes de Mendonça compõem «A Portuguesa». Em 1910 a República faz dela o hino nacional.	flag	0	D	234	RR 765, 1186; OM2 ~244, ~265		
 5.42	5	1890	1890	O tratado de agosto	Depois do Ultimato, um tratado com a Inglaterra fixa as fronteiras em África. A oposição é tanta que o governo cai e o tratado não é aprovado.	scroll	0	D	235	OM2 ~172; TG 16; CH11 585		
+hd4145	5	14 de janeiro de 1890	1890	Serpa Pimentel	O regenerador Serpa Pimentel forma governo depois do Ultimato.	ballot	0	D	235	M6 107; FA6 486		auto
+hd4146	5	março de 1890	1890	A lei de imprensa	Uma nova lei de imprensa tenta travar os ataques republicanos.	paper	0	D	235			a confirmar
+hd4147	5	maio de 1890	1890	O primeiro 1.º de Maio	Lisboa comemora pela primeira vez o 1.º de Maio.	factory	0	D	235			a confirmar
+hd4148	5	19 de maio de 1890	1890	Nasce Sá-Carneiro	Nasce em Lisboa o poeta Mário de Sá-Carneiro.	book	0	D	235			a confirmar
+hd4149	5	junho de 1890	1890	Morre Camilo	Morre Camilo Castelo Branco.	book	0	D	235	M6 4; OM2 26; RR 799; DE 270		auto
+hd4151	5	outubro de 1890	1890	João Crisóstomo	Forma-se um governo chefiado por João Crisóstomo.	ballot	0	D	235	M6 186; M8 ~52; OM2 ~110; RR 764		auto
+hd4152	5	1890	1890	O Coliseu	É inaugurado o Coliseu dos Recreios, em Lisboa.	book	0	D	235	M1 ~70; M5 482; RR 732		auto
+hd4155	5	1890	1890	Do Bailundo ao Mussulo	Paiva Couceiro explora o interior de Angola.	map	0	D	236	M5 306; M8 18; OM2 121		auto
+hd4156	5	1890	1890	A Liga Patriótica do Norte	Antero de Quental preside à Liga Patriótica do Norte, contra o Ultimato.	flag	0	D	236	M6 182		auto
+hd4157	5	1890	1890	Antero filósofo	Antero publica as Tendências Gerais da Filosofia.	book	0	D	236	M6 326; TG 233; DE 135		auto
+hd4158	5	1890	1890	Laranjo	José Frederico Laranjo publica Liberdade e Associação.	book	0	D	236			a confirmar
+hd4159	5	1890	1890	Raul Brandão	Raul Brandão publica Impressões e Paisagens.	book	0	D	236	M6 330		auto
+hd4160	5	1890	1890	O Livro Branco	D. João de Castro publica O Livro Branco.	book	0	D	236			a confirmar
+hd4161	5	1890	1890	A alimentação do operário	Publica-se um estudo sobre a alimentação dos operários.	book	0	D	236			a confirmar
 5.01	5	1891	1891	O 31 de Janeiro	No Porto, a primeira revolta republicana é derrotada.	flag	1	D	236	M6 364, 262; OM2 ~108; RR 761, 766; HG 1910; DE 22; TG 276, 288		
+hd4162	5	1891	1891	O programa republicano	O congresso do Partido Republicano aprova o programa oficial.	ballot	0	D	236	M6 330; M7 128; OM2 20; HG 1910		auto
+hd4168	5	20 de fevereiro de 1891	1891	A vigilância policial	Reforça-se a vigilância policial para evitar agitação.	scroll	0	D	237			a confirmar
+hd4169	5	fevereiro de 1891	1891	O empréstimo	O Estado obtém um grande empréstimo de banqueiros estrangeiros e portugueses.	coin	0	D	237	M6 164; DE 264; FA2 108		auto
+hd4170	5	1891	1891	As associações de classe	Um congresso operário pede proteção alfandegária.	factory	0	D	237	M3 598; M5 ~694; M6 256; DE 238		auto
+hd4171	5	23 de março de 1891	1891	As oito horas	Uma lei garante a jornada de oito horas num setor.	factory	0	D	237			a confirmar
+hd4172	5	14 de abril de 1891	1891	Mulheres e menores	É regulado o trabalho de mulheres e crianças nas fábricas.	factory	0	D	237			a confirmar
+hd4173	5	21 de abril de 1891	1891	Morre Elias Garcia	Morre Elias Garcia, chefe do Partido Republicano.	ballot	0	D	237			a confirmar
+hd4174	5	9 de maio de 1891	1891	As associações operárias	Um decreto autoriza as associações operárias.	factory	0	D	237			a confirmar
+hd4175	5	15 de maio de 1891	1891	A Rerum Novarum	A encíclica Rerum Novarum lança a doutrina social da Igreja.	church	0	D	238	M5 498; M6 256; OM2 ~252; DE 238		auto
+hd4176	5	25 de maio de 1891	1891	A crise financeira	O agravamento da crise leva à queda do governo.	coin	0	D	238	M6 202; M7 128; RR 764; HG 1910		auto
+hd4177	5	28 de maio de 1891	1891	O tratado de 1891	Um novo tratado com a Inglaterra fixa as fronteiras em África.	scroll	0	D	238	TG 301; DE 276; FA6 ~414		auto
+hd4178	5	junho de 1891	1891	Congresso socialista	O Partido Socialista reúne em Coimbra.	ballot	0	D	238			a confirmar
+hd4179	5	29 de agosto de 1891	1891	Morre Latino Coelho	Morre o republicano Latino Coelho.	ballot	0	D	238	M5 ~578; TG 276; DE 81		auto
+hd4180	5	1891	1891	Um jornalista preso	Um jornalista republicano é preso por delito de imprensa.	paper	0	D	238			a confirmar
+hd4181	5	11 de setembro de 1891	1891	Morre Antero	Antero de Quental suicida-se em Ponta Delgada.	book	0	D	238	M6 330; RR 724; TG 313; DE 135		auto
+hd4183	5	8 de outubro de 1891	1891	O hospital veterinário	É criado em Lisboa o primeiro hospital veterinário.	church	0	D	238			a confirmar
+hd4184	5	1891	1891	A crise bancária	Uma crise financeira e bancária abala o país.	coin	0	D	238			a confirmar
+hd4185	5	1891	1891	A linha do Oeste	Fica pronta a linha do Oeste.	train	0	D	238			a confirmar
+hd4186	5	1891	1891	A primeira estudante	Matricula-se a primeira mulher na Universidade de Coimbra.	book	0	D	238	M5 ~578		auto
+hd4187	5	1891	1891	Oliveira Martins	Publica Os Filhos de D. João I e Portugal em África.	book	0	D	238	M6 330; DE 135; FA2 46; CH12 109		auto
+hd4188	5	1891	1891	Trindade Coelho	Trindade Coelho publica Os Meus Amores.	book	0	D	238			a confirmar
+hd4189	5	1891	1891	Economia política	Publicam-se obras de economia política.	book	0	D	238	M5 642; M6 168; OM2 ~257; RR 798		auto
+hd4190	5	1891	1891	O manifesto dos emigrados	Os revoltosos do 31 de Janeiro exilados publicam um manifesto.	paper	0	D	238	M6 92; RR 1186; HG 1910; TG 288		auto
+hd4191	5	1891	1891	O Barão de Lavos	Abel Botelho publica O Barão de Lavos.	book	0	D	238	M5 578; CH11 581		auto
+hd4192	5	1891	1891	Alcácer Quibir	D. João da Câmara escreve a peça Alcácer Quibir.	book	0	D	238	M6 1		auto
 5.02	5	1892	1892	A bancarrota	O Estado declara que não consegue pagar toda a dívida externa.	coin	1	D	239	RR 1186	Só confirmado na cronologia de Rui Ramos (bancarrota parcial, 13 de junho de 1892).	
+hd4193	5	30 de janeiro de 1892	1892	O saneamento financeiro	Oliveira Martins, ministro da Fazenda, lança medidas de saneamento.	coin	0	D	238			a confirmar
+hd4195	5	janeiro de 1892	1892	Dias Ferreira	José Dias Ferreira forma governo com Oliveira Martins.	ballot	0	D	239	M6 346; M7 ~62; M8 336; OM2 ~110		auto
+hd4196	5	26 de fevereiro de 1892	1892	Os deputados	Uma lei muda as regras dos deputados.	ballot	0	D	239			a confirmar
+hd4198	5	24 de março de 1892	1892	Congresso operário	Congresso das associações de classe no Porto.	factory	0	D	239	M6 198; FA2 175; CH12 599		auto
+hd4199	5	junho de 1892	1892	Heliodoro Salgado	É julgado o jornalista republicano Heliodoro Salgado.	paper	0	D	239			a confirmar
+hd4200	5	julho de 1892	1892	A autonomia operária	Novo congresso afirma a autonomia das associações operárias.	factory	0	D	240	M6 198; FA2 175; CH12 599		auto
+hd4202	5	outubro de 1892	1892	O IV Centenário da América	Portugal participa nas comemorações da descoberta da América.	ship	0	D	240	M6 ~3; FA2 178; FA3 421		auto
+hd4203	5	1892	1892	As pautas	Novas pautas alfandegárias protecionistas.	coin	0	D	240			a confirmar
+hd4204	5	1892	1892	Livros de história	Publicam-se obras sobre a Revolução de Setembro e José Fontana.	book	0	D	240	M3 402; M6 296; M7 ~62; M8 336		auto
+hd4205	5	19 de fevereiro de 1893	1893	O rotativismo volta	Cai Dias Ferreira; Hintze Ribeiro inaugura uma nova fase de rotativismo.	ballot	0	D	240	M6 350; OM2 ~110		auto
+hd4209	5	março de 1893	1893	As bolsas de trabalho	São criadas as bolsas de trabalho.	factory	0	D	240			a confirmar
+hd4210	5	16 de março de 1893	1893	O trabalho das mulheres	Nova lei regula o trabalho das mulheres e menores.	factory	0	D	240			a confirmar
+hd4213	5	julho de 1893	1893	A liberdade de reunião	Uma lei limita a liberdade de reunião.	scroll	0	D	241			a confirmar
+hd4214	5	30 de setembro de 1893	1893	O despovoamento	Bernardino Machado tenta combater o despovoamento rural.	grapes	0	D	241			a confirmar
+hd4215	5	23 de outubro de 1893	1893	Eleições de 1893	Os regeneradores vencem; os republicanos elegem três deputados.	ballot	0	D	241			a confirmar
+hd4217	5	1893	1893	Sampaio Bruno	Sampaio Bruno publica Notas do Exílio.	book	0	D	241	RR 770; DE 344; CH12 318		auto
+hd4218	5	1893	1893	A liberdade de imprensa	Bento Carqueja escreve sobre a liberdade de imprensa.	book	0	D	241			a confirmar
+hd4219	5	1893	1893	Os Velhos	D. João da Câmara escreve Os Velhos.	book	0	D	241	M5 698; RR 775		auto
+hd4220	5	1893	1893	A Ribeira de Lisboa	Júlio de Castilho publica A Ribeira de Lisboa.	book	0	D	241			a confirmar
+hd4221	5	1893	1893	Os Malditos	D. João de Castro publica Os Malditos.	book	0	D	241			a confirmar
+hd4222	5	1893	1893	Campo de Flores	João de Deus publica Campo de Flores.	book	0	D	241	M5 ~576		auto
+hd4223	5	1893	1893	Proletários e burgueses	Ernesto da Silva publica obras socialistas.	book	0	D	241	DE 187		auto
+hd4224	5	janeiro de 1894	1894	O cooperativismo	Realiza-se um congresso cooperativista.	factory	0	D	242	M3 372; M6 214; OM2 25; RR 713		auto
+hd4225	5	1894	1894	Associações dissolvidas	São dissolvidas associações comerciais e industriais.	scroll	0	D	242	M6 212		auto
+hd4226	5	14 de março de 1894	1894	A mendicidade	Novo decreto sobre a mendicidade.	scroll	0	D	242			a confirmar
+hd4227	5	março de 1894	1894	O V Centenário do Infante	O Porto celebra os 500 anos do nascimento do Infante D. Henrique.	ship	0	D	242	M6 104; FA2 107		auto
+hd4228	5	15 de abril de 1894	1894	Eleições de 1894	Eleições com Hintze Ribeiro no governo.	ballot	0	D	242			a confirmar
+hd4229	5	maio de 1894	1894	A Confederação	É fundada a Confederação Nacional das Associações de Classe.	factory	0	D	242	M6 214; DE 87		auto
+hd4230	5	julho de 1894	1894	Os sindicatos agrícolas	São criados os sindicatos patronais agrícolas.	grapes	0	D	242	M6 234; DE 87		auto
+hd4231	5	agosto de 1894	1894	Morre Oliveira Martins	Morre o historiador Oliveira Martins.	book	0	D	242	M5 573; M6 305; RR 751; DE 56		auto
+hd4232	5	1894	1894	O cimento	Abre a primeira fábrica de cimento, em Alhandra.	factory	0	D	242			a confirmar
+hd4233	5	1894	1894	O Infante	Henrique Lopes de Mendonça escreve sobre a obra do Infante.	book	0	D	242	M3 372; M5 642; M6 146; OM2 18		auto
+hd4234	5	1894	1894	O socialismo	Publicam-se obras sobre o socialismo.	book	0	D	242	M5 573; M6 305; RR 751; DE 56		auto
+hd4235	5	1894	1894	Lutas Caseiras	Marques Gomes escreve sobre as lutas liberais.	book	0	D	242	DE 283		auto
+hd4236	5	1894	1894	O 1.º de Maio	Magalhães Lima e outros publicam sobre a questão social.	book	0	D	242	M6 214; OM2 169; CH12 584		auto
+hd4237	5	1894	1894	A Luta Social	O visconde de Ouguela publica A Luta Social.	book	0	D	242	M6 222; RR 713; DE 65; FA2 26		auto
+hd4238	5	1894	1894	A Crise	Teixeira Bastos escreve sobre a crise nacional.	book	0	D	242	M5 573; M6 216; RR 713; DE 274		auto
 5.03	5	1895	1895	Gungunhana	Mouzinho de Albuquerque captura o imperador de Gaza, em Moçambique.	swords	1	D	243	OM2 180; RR 780, 1186; DE 62		
 5.43	5	1895	1895	Os painéis de S. Vicente	Joaquim de Vasconcelos identifica em S. Vicente de Fora os painéis do século XV atribuídos a Nuno Gonçalves.	church	0	D	244	M3 127; M6 233; OM2 33; FA6 433		
+hd4239	5	28 de março de 1895	1895	A lei eleitoral	Revoga-se a representação das minorias.	ballot	0	D	242			a confirmar
+hd4240	5	14 de agosto de 1895	1895	A reforma de Jaime Moniz	O ensino secundário é reformado por Jaime Moniz.	book	0	D	242	M5 702; M6 308; HG 1614; DE 73		auto
+hd4241	5	outubro de 1895	1895	Loubet em Lisboa	Visita Lisboa o presidente francês Émile Loubet.	crown	0	D	242			a confirmar
+hd4243	5	1895	1895	Congresso socialista em Tomar	O Partido Socialista reúne em Tomar.	ballot	0	D	243			a confirmar
+hd4244	5	17 de novembro de 1895	1895	Eleições sem oposição	Novas eleições sem as forças da oposição.	ballot	0	D	243	M6 222		auto
+hd4249	5	1895	1895	Nasce Florbela	Nasce em Vila Viçosa Florbela Espanca.	book	0	D	244			a confirmar
+hd4251	5	1895	1895	Congresso anticlerical	Os socialistas fazem um congresso anticlerical.	church	0	D	244			a confirmar
+hd4252	5	1895	1895	Os menores na construção	A idade mínima na construção civil passa a 12 anos.	factory	0	D	244			a confirmar
+hd4253	5	1895	1895	A Questão Social	Fortunato de Almeida publica A Questão Social.	book	0	D	244			a confirmar
+hd4254	5	1895	1895	Abel Botelho	Abel Botelho publica O Livro de Alda.	book	0	D	244	OM2 180		auto
+hd4255	5	1895	1895	Exiladas	Alberto Osório de Castro publica Exiladas.	book	0	D	244			a confirmar
+hd4256	5	1895	1895	A Igreja e a questão social	Afonso Costa escreve sobre a Igreja e a questão social.	book	0	D	244	M5 702; M8 336; FA6 433; CH12 399		auto
+hd4257	5	11 de janeiro de 1896	1896	Morre João de Deus	Morre o poeta e pedagogo João de Deus.	book	0	D	244	M5 618		auto
+hd4258	5	13 de fevereiro de 1896	1896	A lei de João Franco	Uma lei reprime as ações violentas dos anarquistas.	scroll	0	D	244			a confirmar
+hd4259	5	maio de 1896	1896	A previdência	Uma lei regula a previdência operária.	factory	0	D	244			a confirmar
+hd4260	5	5 de maio de 1896	1896	O Código de Processo Comercial	Entra em vigor o Código de Processo Comercial.	scroll	0	D	244			a confirmar
+hd4262	5	julho de 1896	1896	Congresso de Londres	Azedo Gneco representa os socialistas em Londres.	ballot	0	D	244			a confirmar
+hd4263	5	1896	1896	O cinema	Primeiro espetáculo público de cinema, no Porto.	tv	0	D	244			a confirmar
+hd4264	5	1896	1896	O Código de 1896	Novo código administrativo.	scroll	0	D	244	OM2 437; DE 142		auto
+hd4265	5	1896	1896	Contra os anarquistas	Lei contra os anarquistas.	scroll	0	D	244			a confirmar
+hd4266	5	1896	1896	Fialho de Almeida	Fialho publica Madona do Campo Santo.	book	0	D	244			a confirmar
+hd4267	5	1896	1896	História de um Palhaço	Raul Brandão publica História de um Palhaço.	book	0	D	244			a confirmar
+hd4269	5	1896	1896	A crise moral	Silva Cordeiro escreve sobre a crise moral.	book	0	D	244	M5 572; M6 316		auto
+hd4270	5	1896	1896	Vermelhos e azuis	Augusto Fuschini publica Liquidações Políticas.	book	0	D	244	M6 220		auto
+hd4271	5	1896	1896	Questões sociais	Publicam-se obras sobre o capital e o trabalho.	book	0	D	244	M6 310; M7 131; RR 773; DE 86		auto
+hd4272	5	fevereiro de 1897	1897	José Luciano de Castro	Os progressistas voltam ao governo.	ballot	0	D	244	M6 259; OM2 ~110; RR 774; TG 277		auto
+hd4273	5	18 de março de 1897	1897	As escolas normais	São criadas escolas normais para professores primários.	book	0	D	244			a confirmar
+hd4274	5	março de 1897	1897	Congresso operário	Congresso operário em Lisboa.	factory	0	D	244			a confirmar
+hd4275	5	2 de maio de 1897	1897	Eleições de 1897	Os progressistas vencem.	ballot	0	D	244	M6 220		auto
+hd4276	5	agosto de 1897	1897	Acidentes de trabalho	Os inspetores passam a contar os acidentes de trabalho.	factory	0	D	245			a confirmar
+hd4278	5	5 de setembro de 1897	1897	Congresso republicano	O Partido Republicano reúne em Coimbra.	ballot	0	D	245	M3 ~150; M4 242; M5 7; OM2 ~236		auto
 5.04	5	1898	1898	O centenário da Índia	O país celebra os 400 anos da viagem de Vasco da Gama.	ship	0	D	245	M6 305, 104	Só confirmado no vol. VI do Mattoso.	
+hd4280	5	30 agosto de 1898	1898	O tratado anglo-alemão	Inglaterra e Alemanha combinam em segredo repartir as colónias portuguesas.	map	0	D	245	M6 148; OM2 111; RR 778; HG 1916		auto
+hd4281	5	outubro de 1898	1898	Higiene no trabalho	Decreto sobre segurança no trabalho. Nasce Ferreira de Castro.	factory	0	D	245			a confirmar
+hd4282	5	1898	1898	A CUF	Nasce a Companhia União Fabril.	factory	0	D	246			a confirmar
+hd4284	5	1898	1898	O imposto	Bento Carqueja escreve sobre o imposto.	book	0	D	246	M5 705; M6 112; HG 1910; TG 313		auto
+hd4285	5	1898	1898	O cooperativismo	José de Macedo escreve sobre o cooperativismo.	book	0	D	246	M6 216; RR 768; HG 1910; DE 223		auto
 5.05	5	1899	1899	A aliança renovada	Uma declaração secreta em Windsor confirma a aliança inglesa e as fronteiras das colónias.	scroll	0	W,D	246	OM2 111, 177; RR 778, 1186; DE 154, 386		
+hd4286	5	23 de março de 1899	1899	A mendicidade	Novo decreto sobre a mendicidade.	scroll	0	D	246			a confirmar
+hd4287	5	19 de abril de 1899	1899	Nasce Duarte Pacheco	Nasce em Loulé Duarte Pacheco, futuro ministro das Obras Públicas.	bridge	0	D	246	M6 ~174; DE 69		auto
+hd4288	5	26 de julho de 1899	1899	A lei da fome	A lei dos cereais protege o trigo nacional e encarece o pão.	grapes	0	D	246	M6 176; OM2 ~159; RR 1186; FA6 542		auto
+hd4289	5	26 de julho de 1899	1899	Os círculos uninominais	Reforma eleitoral com círculos uninominais.	ballot	0	D	246			a confirmar
+hd4290	5	julho de 1899	1899	O Código das Falências	Entra em vigor o Código das Falências.	scroll	0	D	246	M5 180; OM2 18		auto
+hd4291	5	agosto de 1899	1899	A beneficência	Uma lei financia a beneficência pública.	church	0	D	246			a confirmar
+hd4292	5	setembro de 1899	1899	Nasce José Régio	Nasce o poeta José Régio.	book	0	D	246			a confirmar
+hd4294	5	18 de novembro de 1899	1899	Congresso republicano	Congresso do Partido Republicano em Lisboa.	ballot	0	D	246			a confirmar
+hd4295	5	26 de novembro de 1899	1899	Republicanos no Porto	Os republicanos ganham no Porto.	ballot	0	D	246	M5 660; M6 233; HG 1949; CH12 3		auto
+hd4296	5	1899	1899	A crise monetária	Eurico de Seabra escreve sobre a crise monetária.	book	0	D	247			a confirmar
+hd4298	5	janeiro de 1900	1900	O manifesto da agricultura	A Real Associação de Agricultura exige medidas.	grapes	0	D	247	M6 234		auto
+hd4299	5	12 de fevereiro de 1900	1900	Ferreira de Almeida	O antigo ministro discursa na Câmara.	ballot	0	D	247			a confirmar
+hd4300	5	18 de fevereiro de 1900	1900	Eleições de 1900	Os republicanos mantêm a votação.	ballot	0	D	247	OM2 55; RR 840; DE 308		auto
+hd4301	5	2 de março de 1900	1900	Morre Serpa Pimentel	Morre o chefe do Partido Regenerador.	ballot	0	D	247	DE 223		auto
+hd4302	5	12 de março de 1900	1900	Republicanos nas Cortes	Os deputados republicanos entram nas Cortes.	ballot	0	D	247			a confirmar
+hd4303	5	março de 1900	1900	Morre António Nobre	Morre o poeta António Nobre.	book	0	D	247	M6 302; HG 1949; DE 37		auto
+hd4304	5	25 de junho de 1900	1900	Hintze Ribeiro	Hintze Ribeiro forma governo.	ballot	0	D	247			a confirmar
+hd4306	5	julho de 1900	1900	Congresso anticlerical	Os socialistas organizam um congresso anticlerical.	church	0	D	248			a confirmar
+hd4307	5	16 de agosto de 1900	1900	Morre Eça	Eça de Queirós morre em Paris.	book	0	D	248	OM2 55; DE 211		auto
+hd4308	5	setembro de 1900	1900	Jaurès	Jean Jaurès representa os socialistas portugueses em Paris.	ballot	0	D	248	20A 140		auto
+hd4309	5	16 de setembro de 1900	1900	O Mundo	Começa a publicar-se o jornal republicano O Mundo.	paper	0	D	248	M5 702; M8 224; HG 1908		auto
+hd4311	5	25 de novembro de 1900	1900	Eleições de novembro	Os republicanos perdem a maioria no Porto.	ballot	0	D	248	M5 702; M6 250; M8 336; OM2 19		auto
+hd4312	5	1900	1900	Nasce José Gomes Ferreira	Nasce o poeta José Gomes Ferreira.	book	0	D	248	M4 294; M6 234; M7 576; M8 336		auto
+hd4313	5	17 de fevereiro de 1901	1901	A questão Calmon	O caso Calmon, no Porto, levanta uma onda anticlerical.	church	0	D	248	FA6 482		auto
+hd4315	5	11 de abril de 1901	1901	O CADC	Nasce em Coimbra o Centro Académico de Democracia Cristã.	church	0	D	249	M6 378; OM2 ~84; RR 759; HG 1910		auto
+hd4316	5	maio de 1901	1901	João Franco sai	João Franco sai do Partido Regenerador com 25 deputados.	ballot	0	D	249	M6 268; OM2 78; RR 799; TG 278		auto
+hd4317	5	junho de 1901	1901	Conferência socialista	O Partido Socialista reúne em Coimbra.	ballot	0	D	250			a confirmar
+hd4318	5	8 de agosto de 1901	1901	A última lei eleitoral	Hintze Ribeiro publica a última lei eleitoral da monarquia.	ballot	0	D	250			a confirmar
+hd4319	5	6 de outubro de 1901	1901	A ignóbil porcaria	As eleições de 1901 são marcadas pela fraude.	ballot	0	D	250			a confirmar
+hd4320	5	2 de dezembro de 1901	1901	O Congresso Colonial	D. Carlos inaugura o Congresso Colonial Nacional.	map	0	D	250			a confirmar
+hd4321	5	24 de dezembro de 1901	1901	O ensino primário	Hintze Ribeiro reforma o ensino primário.	book	0	D	250			a confirmar
+hd4323	5	dezembro de 1901	1901	A reforma militar	O país fica dividido em três circunscrições militares.	helmet	0	D	250	HG 1910		auto
+hd4324	5	1901	1901	O BNU	O BNU recebe o monopólio bancário nas colónias.	coin	0	D	250	M3 298; M6 54; OM2 73; HG 1949		auto
+hd4325	5	1902	1902	Congresso republicano	Congresso do Partido Republicano em Coimbra.	ballot	0	D	250			a confirmar
+hd4327	5	8 de janeiro de 1902	1902	Mouzinho suicida-se	Mouzinho de Albuquerque suicida-se em Lisboa.	helmet	0	D	250	M6 4; OM2 180; DE 14		auto
+hd4328	5	janeiro de 1902	1902	O Partido Nacionalista	Jacinto Cândido funda o Partido Nacionalista.	church	0	D	251	DE 137; FA6 539		auto
+hd4329	5	abril de 1902	1902	O congresso galaico-português	Realiza-se em Viana o II Congresso Galaico-Português.	book	0	D	251			a confirmar
+hd4330	5	setembro de 1902	1902	A segurança interna	Um decreto reforça a segurança interna.	scroll	0	D	251			a confirmar
+hd4332	5	27 de fevereiro de 1903	1903	Cai Hintze Ribeiro	O governo de Hintze Ribeiro demite-se.	ballot	0	D	251			a confirmar
+hd4335	5	abril de 1903	1903	Congresso em Braga	III Congresso Galaico-Português em Braga.	book	0	D	252			a confirmar
+hd4336	5	16 de maio de 1903	1903	O Partido Regenerador-Liberal	João Franco forma o seu partido.	ballot	0	D	252	M5 709; M6 254; OM2 111; RR 787		auto
+hd4338	5	maio de 1903	1903	Os viticultores	Uma manifestação de 2600 viticultores desfila em Lisboa.	grapes	0	D	252			a confirmar
+hd4339	5	3 de julho de 1903	1903	Congresso nacionalista	O Partido Nacionalista reúne em Viana.	church	0	D	252			a confirmar
+hd4340	5	julho de 1903	1903	Greves no Porto	Greves operárias no Porto.	factory	0	D	252	OM2 45; HG 1910		auto
+hd4341	5	7 de dezembro de 1903	1903	Greve dos metalúrgicos	Os metalúrgicos fazem greve em Lisboa.	factory	0	D	252			a confirmar
+hd4342	5	1903	1903	O Automóvel Club	É fundado o Real Automóvel Club de Portugal.	train	0	D	253	M2 308; M3 585; M6 320; OM2 59		auto
+hd4343	5	4 e 5 de fevereiro de 1904	1904	Greve no porto	Os portuários e metalúrgicos de Lisboa fazem greve.	factory	0	D	253			a confirmar
+hd4344	5	25 de junho de 1904	1904	Eleições de 1904	Novas eleições depois da dissolução do Parlamento.	ballot	0	D	253			a confirmar
+hd4345	5	18 de outubro de 1904	1904	Cai Hintze Ribeiro	O governo cai na discussão dos tabacos.	ballot	0	D	253			a confirmar
+hd4346	5	20 de outubro de 1904	1904	Luciano de Castro	José Luciano de Castro forma governo.	ballot	0	D	253	OM2 ~110; RR 782		auto
+hd4347	5	outubro de 1904	1904	Empréstimos operários	Os círculos operários podem obter empréstimos.	factory	0	D	253			a confirmar
+hd4348	5	16 de novembro de 1904	1904	D. Carlos em Inglaterra	Na visita do rei a Inglaterra é assinado um tratado.	scroll	0	D	253	M4 337; DE 154; FA1 31		auto
+hd4349	5	dezembro de 1904	1904	Seminário de Bragança	Os seminaristas de Bragança revoltam-se.	church	0	D	253	M6 270; M8 336; OM2 ~220		auto
+hd4351	5	1904	1904	Nasce Miguel Torga	Nasce Miguel Torga.	book	0	D	254	M2 296; M5 572; M6 378; OM2 ~234		auto
+hd4352	5	1 de maio de 1905	1905	A dissidência de Alpoim	José Maria de Alpoim sai do Partido Progressista.	ballot	0	D	254	M6 260; M8 336; OM2 78; RR 787		auto
+hd4353	5	12 de agosto de 1905	1905	Os mendigos de Lisboa	É regulamentada a polícia dos mendigos.	scroll	0	D	254	M2 549; OM2 32; HG 1914		auto
+hd4354	5	29 de agosto de 1905	1905	O ensino secundário	Nova reforma do ensino secundário.	book	0	D	254	M8 336; OM2 ~222; RR 812; HG 1910		auto
+hd4355	5	10 de setembro de 1905	1905	O Parlamento bloqueado	A obstrução leva ao adiamento das Cortes.	ballot	0	D	254	M5 496; M6 378; OM2 18; RR 787		auto
 5.06	5	1906	1906	João Franco	João Franco chega ao governo com a promessa de «engrandecer» a monarquia.	scroll	0	D	254	M6 284, 281; RR 799, 1186; DE 62, 228; TG 278, 279; FA6 510		
+hd4356	5	fevereiro de 1906	1906	O Círculo Teófilo Braga	É fundado um círculo de estudos sociais.	book	0	D	254	HG 1914		auto
+hd4357	5	21 de março de 1906	1906	O último governo de Hintze	Hintze Ribeiro forma o seu último governo.	ballot	0	D	254	M6 134; OM2 ~110; RR 782; TG 278		auto
+hd4359	5	1906	1906	Congresso republicano	Congresso republicano no Porto.	ballot	0	D	254			a confirmar
+hd4360	5	19 de agosto de 1906	1906	Eleições de 1906	Os republicanos elegem deputados por Lisboa.	ballot	0	D	254			a confirmar
+hd4361	5	29 de setembro de 1906	1906	Afonso Costa expulso	A luta parlamentar é tão violenta que Afonso Costa é expulso da Câmara.	ballot	0	D	254			a confirmar
+hd4362	5	4 de novembro de 1906	1906	Eleições no Porto	Republicanos e dissidentes ganham no Porto.	ballot	0	D	254			a confirmar
+hd4363	5	novembro de 1906	1906	Os adiantamentos	João Franco revela os adiantamentos à Casa Real.	coin	0	D	254	HG 1910; DE ~19		auto
+hd4364	5	1906	1906	Os Pobres	Raul Brandão publica Os Pobres.	book	0	D	255	M3 108; M6 316; HG 1910; DE 179		auto
 5.07	5	1907	1907	João Franco	O primeiro-ministro governa em ditadura, com o apoio do rei.	scroll	1	D	255	M6 292, 288; OM2 112; RR 790, 824; HG 1908; TG 279, 285; FA6 502, 512		
+hd4365	5	14 de fevereiro de 1907	1907	Liberdade de associação	É reconhecida a liberdade de associação.	scroll	0	D	255			a confirmar
+hd4366	5	março de 1907	1907	A greve académica	Estudantes de Coimbra fazem greve.	flame	0	D	255	M6 281; TG 279; FA6 502		auto
+hd4367	5	11 de abril de 1907	1907	João Franco contra a imprensa	João Franco ataca a imprensa da oposição.	paper	0	D	255			a confirmar
+hd4370	5	1 de maio de 1907	1907	A Luta	Brito Camacho funda o jornal A Luta.	paper	0	D	255	M6 1; TG 281; FA6 547		auto
+hd4371	5	23 de maio de 1907	1907	Coimbra fechada	O governo fecha as matrículas da universidade.	book	0	D	255	M3 360; M6 284; RR 791; HG 1914		auto
+hd4373	5	6 de junho de 1907	1907	A Câmara de Lisboa dissolvida	João Franco dissolve a Câmara Municipal de Lisboa.	ballot	0	D	256			a confirmar
+hd4376	5	1 de agosto de 1907	1907	Morre Hintze Ribeiro	Morre o chefe do Partido Regenerador.	ballot	0	D	256			a confirmar
+hd4377	5	7 de agosto de 1907	1907	O descanso semanal	Um decreto institui o descanso semanal.	factory	0	D	256			a confirmar
+hd4380	5	30 de agosto de 1907	1907	Os inquilinos	Simplifica-se o despejo dos inquilinos.	scroll	0	D	256	M6 366; OM2 ~255; HG 240 000-10 000 a.C.; DE ~175		auto
 5.08	5	1908	1908	O Regicídio	D. Carlos e o príncipe herdeiro são mortos no Terreiro do Paço.	crown	1	D	256	M6 364, 292; RR 792; HG 1908; DE 81; TG 301; FA6 550, ~551		
 5.09	5	1908	1908	Lisboa republicana	Nas eleições municipais de novembro, os republicanos ganham todos os lugares em Lisboa.	ballot	0	W,D	256	M6 348, 342; OM2 116, ~430; RR 790, 791; DE 81; FA6 553, 554		
 5.36	5	1908	1908	D. Manuel II	Com 18 anos e sem preparação para reinar, o filho mais novo de D. Carlos sobe ao trono depois do regicídio.	crown	0	D	256	M6 294; RR 800; DE 359; FA6 551		
+hd4381	5	28 de janeiro de 1908	1908	O golpe falhado	Falha uma tentativa revolucionária para derrubar a monarquia.	flame	0	D	256	M6 364; OM2 ~254; RR 800; HG 1908		auto
+hd4382	5	31 de janeiro de 1908	1908	O decreto de 31 de janeiro	Os revoltosos podem ser deportados para o ultramar.	scroll	0	D	256			a confirmar
+hd4386	5	5 de abril de 1908	1908	Eleições de 1908	Novas eleições depois do regicídio.	ballot	0	D	257			a confirmar
+hd4387	5	abril de 1908	1908	O Livre Pensamento	I Congresso Nacional do Livre Pensamento.	book	0	D	257	RR 794; DE 146		auto
+hd4388	5	1908	1908	Congresso pedagógico	Realiza-se o I Congresso Pedagógico de Instrução Primária.	book	0	D	258	M6 ~578; OM2 116; HG 1966; DE 325		auto
+hd4389	5	maio de 1908	1908	Acidentes de trabalho	Um projeto de lei sobre acidentes de trabalho.	factory	0	D	258			a confirmar
+hd4391	5	dezembro de 1908	1908	Cai Ferreira do Amaral	Cai o governo de Ferreira do Amaral.	ballot	0	D	258	M6 348; M7 408; OM2 112; RR 7		auto
 5.10	5	1909	1909	Cem mil na rua	Uma enorme manifestação em Lisboa mostra a força do movimento republicano.	flag	0	W,D	258		Não encontrada nos livros consultados.	
+hd4392	5	março de 1909	1909	Motins no Douro	Há motins vinícolas no vale do Douro.	flame	0	D	258			a confirmar
+hd4393	5	11 de abril de 1909	1909	Sebastião Teles	Sebastião Teles forma governo.	ballot	0	D	258	M6 378; FA6 554		auto
+hd4394	5	23 de abril de 1909	1909	O sismo de Benavente	Um terramoto destrói Benavente e Samora Correia.	quake	0	D	258	DE 241		auto
+hd4395	5	24 e 25 de abril de 1909	1909	O congresso de Setúbal	O Partido Republicano decide preparar a revolução.	ballot	0	D	258	M6 362; OM2 ~218; DE 368		auto
+hd4397	5	14 de maio de 1909	1909	Venceslau de Lima	Venceslau de Lima forma governo.	ballot	0	D	258	M6 350; FA6 562		auto
+hd4398	5	julho de 1909	1909	Congresso operário	Congresso Nacional Operário.	factory	0	D	258	M6 240		auto
+hd4399	5	julho de 1909	1909	A Sociedade de Geografia	O republicano Consiglieri Pedroso preside à Sociedade de Geografia.	map	0	D	258			a confirmar
+hd4400	5	28 de outubro de 1909	1909	A construção civil	Regras de segurança na construção civil.	factory	0	D	258			a confirmar
+hd4401	5	26 de novembro de 1909	1909	Os bairros operários	Toma-se medidas para habitação operária.	factory	0	D	258	M6 242; OM1 56; DE 238		auto
+hd4402	5	29 de novembro de 1909	1909	Juntas republicanas	São eleitas 122 juntas de paróquia republicanas.	ballot	0	D	258			a confirmar
+hd4403	5	22 de dezembro de 1909	1909	Veiga Beirão	Veiga Beirão forma o último governo progressista.	ballot	0	D	258	FA6 554		auto
 5.11	5	1910	1910	A República	A 5 de outubro é proclamada a República em Lisboa.	flag	1	D	259	M6 387, 384; M7 210, 206; OM2 41, 63; RR 663, 794; HG 1727; DE 78, 81		
 5.12	5	1910	1910	As primeiras leis da República	Divórcio, registo civil e expulsão das ordens religiosas.	scroll	0	D	259	M6 342, 410; OM2 ~219, ~220; RR 794, 829; HG 1910		
+hd4405	5	1 de janeiro de 1910	1910	167 centros	O Partido Republicano tem 167 centros.	ballot	0	D	259			a confirmar
+hd4406	5	fevereiro de 1910	1910	O Clarão	Publica-se em Coimbra o jornal anarquista O Clarão.	paper	0	D	259	M6 358; OM2 ~244; DE 155		auto
+hd4407	5	29 e 30 de abril de 1910	1910	O congresso do Porto	Congresso republicano no Porto.	ballot	0	D	259			a confirmar
+hd4408	5	14 de junho de 1910	1910	A comissão de resistência	A Maçonaria nomeia uma comissão para preparar a revolução.	scroll	0	D	259	M6 389; OM2 116; RR 800; HG 1910		auto
+hd4409	5	26 de junho de 1910	1910	Teixeira de Sousa	Teixeira de Sousa forma o último governo da monarquia.	ballot	0	D	259	M5 700; M6 372; OM2 116; RR 7		auto
+hd4410	5	28 de agosto de 1910	1910	Eleições de 1910	Os republicanos elegem 14 deputados.	ballot	0	D	259			a confirmar
+hd4411	5	5 de setembro de 1910	1910	Greves	Há greves por todo o país.	factory	0	D	259	HG 1910; TG 307		auto
+hd4412	5	3 de outubro de 1910	1910	Miguel Bombarda assassinado	É assassinado o republicano Miguel Bombarda.	flame	0	D	259	M6 370; TG 302; DE 151		auto
+hd4413	5	4 de outubro de 1910	1910	Os cruzadores	Os cruzadores bombardeiam o palácio das Necessidades.	ship	0	D	259	M6 396; OM2 ~151; HG 1934		auto
+hd4415	5	1910	1910	A Rotunda	Os revoltosos concentram-se na Rotunda.	swords	0	D	260	M6 396; OM2 116; RR 800; HG 1910		auto
+hd4417	5	6 de outubro de 1910	1910	O Porto republicano	A República é proclamada no Porto e noutras terras.	flag	0	D	261	M6 11; OM2 41; FA1 ~3		auto
+hd4419	5	10 de outubro de 1910	1910	Jornais destruídos	Populares destroem jornais monárquicos em Lisboa.	flame	0	D	262	M1 ~12; M6 368; OM2 63; RR 7		auto
+hd4420	5	12 de outubro de 1910	1910	A Guarda Republicana	É criada a Guarda Republicana e mudam os feriados.	helmet	0	D	262	M6 6; TG 309		auto
+hd4421	5	13 de outubro de 1910	1910	Os bens da Igreja	Uma comissão arrola os bens da Igreja.	church	0	D	262	FA6 554		auto
+hd4422	5	14 de outubro de 1910	1910	A família real em Inglaterra	A família real exilada chega a Inglaterra.	crown	0	D	262	M6 334; HG 1910; DE 158; FA6 551		auto
+hd4423	5	17 de outubro de 1910	1910	O exército	Estuda-se a reorganização do exército.	helmet	0	D	262	M6 364; RR 800; HG 1910		auto
+hd4424	5	24 de outubro de 1910	1910	O Teatro Nacional	O Teatro D. Maria II passa a chamar-se Teatro Nacional.	book	0	D	262			a confirmar
+hd4425	5	26 de outubro de 1910	1910	A Academia de Ciências de Portugal	São aprovados os estatutos de uma nova academia.	book	0	D	262			a confirmar
+hd4427	5	outubro de 1910	1910	O Livre-Pensamento	Congresso do Livre-Pensamento.	book	0	D	262			a confirmar
+hd4430	5	10 de novembro de 1910	1910	A Inglaterra reconhece	A Inglaterra reconhece de facto a República.	flag	0	D	262			a confirmar
+hd4431	5	11 de novembro de 1910	1910	Pombal nos Jerónimos	Afonso Costa propõe levar os restos de Pombal para os Jerónimos.	church	0	D	262	M5 7		auto
+hd4432	5	12 de novembro de 1910	1910	O inquilinato	Primeira lei do inquilinato da República.	scroll	0	D	262			a confirmar
+hd4433	5	15 de novembro de 1910	1910	Greve da Carris	A greve da Carris abre uma vaga de greves.	factory	0	D	262	M6 ~3; HG 1910		auto
+hd4435	5	6 de dezembro de 1910	1910	O direito à greve	Brito Camacho reconhece o direito à greve com limites.	factory	0	D	262	M6 352		auto
+hd4438	5	29 de dezembro de 1910	1910	O Museu da Revolução	Abre o Museu da Revolução.	book	0	D	263	M6 1; OM2 35; RR 828; HG 1910		auto
+hd4439	5	1910	1910	Livros de 1910	Publicam-se obras de Maria Amália Vaz de Carvalho e Augusto Casimiro.	book	0	D	263	M5 7; M6 ~580; OM2 427; RR 793		auto
 5.13	5	1911	1911	O escudo	Primeira Constituição republicana, separação entre a Igreja e o Estado e uma nova moeda, o escudo.	coin	1	D	264	M6 620, ~16; M7 ~284, 166; OM2 ~145, ~206; RR 805, 812; HG 1910; DE 79, 82		
 5.14	5	1911	1911	As novas universidades	Nascem as universidades de Lisboa e do Porto. Manuel de Arriaga é o primeiro Presidente eleito.	book	0	D	264	M6 ~538, 476; OM2 ~185, ~230; RR 836, 1187; HG 1910; DE 160, 198		
+hd4440	5	4 de janeiro de 1911	1911	Cinco de Outubro	Estreia a peça Cinco de Outubro.	book	0	D	263	OM2 ~194; RR 819; HG 1834		auto
+hd4441	5	6 de janeiro de 1911	1911	Jornais monárquicos atacados	São assaltados jornais monárquicos.	flame	0	D	263	M1 427; M6 ~580; M7 119; HG 1807		auto
+hd4442	5	7 de janeiro de 1911	1911	Greve ferroviária	Primeira greve geral dos ferroviários.	train	0	D	263			a confirmar
+hd4444	5	10 de janeiro de 1911	1911	O descanso ao domingo	O descanso semanal ao domingo torna-se obrigatório.	factory	0	D	264			a confirmar
+hd4445	5	15 de janeiro de 1911	1911	A República	António José de Almeida funda o jornal República.	paper	0	D	264	M6 624		auto
+hd4446	5	17 de janeiro de 1911	1911	D. Manuel fala	O Daily Mail entrevista D. Manuel.	paper	0	D	264			a confirmar
+hd4447	5	19 de janeiro de 1911	1911	Uma peça	Estreia no Teatro Nacional uma peça nova.	book	0	D	264			a confirmar
+hd4448	5	21 de janeiro de 1911	1911	A capela de Coimbra	Acaba o culto na capela da universidade.	church	0	D	264			a confirmar
+hd4449	5	25 de janeiro de 1911	1911	Pátria Livre	Estreia a peça Pátria Livre.	book	0	D	264	RR 837		auto
+hd4450	5	28 de janeiro de 1911	1911	Os feriados	Esclarece-se o regime dos feriados.	scroll	0	D	264			a confirmar
+hd4451	5	1 de fevereiro de 1911	1911	O CADC atacado	Populares destroem o Centro Académico de Democracia Cristã.	flame	0	D	264	M6 452; HG 1914; DE 198		auto
+hd4452	5	4 de fevereiro de 1911	1911	Uma revista	Estreia uma revista no Teatro da Avenida.	book	0	D	264			a confirmar
+hd4453	5	13 de fevereiro de 1911	1911	O teatro	Uma comissão estuda a decadência do teatro.	book	0	D	264			a confirmar
+hd4454	5	15 de fevereiro de 1911	1911	A ortografia	Uma comissão estuda a reforma da ortografia.	book	0	D	264	OM2 ~118; HG 1834; DE 261		auto
+hd4455	5	18 de fevereiro de 1911	1911	O registo civil	O registo civil torna-se obrigatório.	scroll	0	D	264			a confirmar
+hd4457	5	23 de fevereiro de 1911	1911	A pastoral dos bispos	Os bispos protestam contra as leis da República.	church	0	D	264	OM2 ~223; RR 812; HG 1514		auto
+hd4458	5	1 de março de 1911	1911	O crédito agrícola	Brito Camacho regula o crédito agrícola.	grapes	0	D	264	M6 314; OM2 229; RR 818; TG 308		auto
+hd4459	5	14 de março de 1911	1911	A lei eleitoral	Nova lei eleitoral.	ballot	0	D	264			a confirmar
+hd4463	5	25 de março de 1911	1911	O Orfeão de Coimbra	O Orfeão Académico atua em São Carlos.	book	0	D	265	HG 1910		auto
+hd4464	5	29 de março de 1911	1911	O ensino primário	O ensino primário passa a ser laico.	book	0	D	265			a confirmar
+hd4466	5	10 de abril de 1911	1911	O Primeiro Beijo	Representa-se O Primeiro Beijo, de Júlio Dantas.	book	0	D	265	RR 833		auto
+hd4467	5	19 de abril de 1911	1911	Autonomia das universidades	As universidades recebem autonomia.	book	0	D	265			a confirmar
+hd4469	5	21 e 22 de abril de 1911	1911	Revistas	Estreiam revistas no Teatro da Avenida.	book	0	D	265	M6 454; OM2 ~206; RR 817; DE 82		auto
+hd4472	5	14 de maio de 1911	1911	Columbano	Abre uma exposição de Columbano Bordalo Pinheiro.	book	0	D	266			a confirmar
+hd4473	5	21 de maio de 1911	1911	As escolas normais superiores	São regulamentadas as escolas normais superiores.	book	0	D	266	M6 476; OM2 46		auto
+hd4477	5	25 de maio de 1911	1911	A Lei de Assistência	Publica-se a nova Lei de Assistência.	church	0	D	266	OM2 213; RR 911		auto
+hd4478	5	28 de maio de 1911	1911	Eleições de 1911	Eleições para a Assembleia Constituinte.	ballot	0	D	266	M1 ~53; HG 1911		auto
+hd4479	5	10 de junho de 1911	1911	Camões	Cortejo cívico em homenagem a Camões.	flag	0	D	266	TG 308		auto
+hd4480	5	17 de junho de 1911	1911	O recenseamento	Manda-se fazer o recenseamento geral.	scroll	0	D	266			a confirmar
+hd4481	5	18 de junho de 1911	1911	A mutualidade	I Congresso Nacional de Mutualidade.	factory	0	D	266			a confirmar
+hd4482	5	19 de junho de 1911	1911	A Constituinte	Reúne a Assembleia Nacional Constituinte.	ballot	0	D	266	M3 ~152; M6 ~588; M7 414; M8 450		auto
+hd4483	5	1911	1911	A bandeira	É fixada a nova bandeira verde e vermelha.	flag	0	D	267			a confirmar
+hd4484	5	20 e 21 de junho de 1911	1911	A comissão constitucional	A Constituinte elege a comissão que redige a Constituição.	ballot	0	D	267			a confirmar
+hd4486	5	29 de junho de 1911	1911	Morre Azedo Gneco	Morre o dirigente socialista Azedo Gneco.	ballot	0	D	267	OM2 213; RR 827; DE 237		auto
+hd4487	5	9 de julho de 1911	1911	As republicanas	A Liga Republicana das Mulheres homenageia Afonso Costa.	flag	0	D	267	M6 456		auto
+hd4488	5	19 de julho de 1911	1911	Arte Contemporânea	É criado o Museu Nacional de Arte Contemporânea.	book	0	D	267	M6 ~548; 20A 140; OM2 ~257; HG 1910		auto
+hd4489	5	27 de julho de 1911	1911	Ezequiel de Campos	Apresenta um projeto de reforma agrária.	grapes	0	D	267	M6 240; OM2 ~273		auto
+hd4492	5	23 de agosto de 1911	1911	O Ministério das Colónias	É criado o Ministério das Colónias.	map	0	D	268			a confirmar
+hd4496	5	1 de setembro de 1911	1911	A reforma ortográfica	É regulamentada a nova ortografia.	book	0	D	268	OM2 ~368		auto
+hd4497	5	4 de setembro de 1911	1911	João Chagas	João Chagas forma o primeiro governo constitucional.	ballot	0	D	268	M6 474; RR 818		auto
+hd4499	5	8 de setembro de 1911	1911	O Vale do Vouga	Abre a linha do Vale do Vouga.	train	0	D	268			a confirmar
+hd4500	5	21 de setembro de 1911	1911	Nasce Ribeirinho	Nasce o ator Ribeirinho. O Partido Republicano divide-se.	book	0	D	268			a confirmar
+hd4501	5	3 de outubro de 1911	1911	Carolina Beatriz Ângelo	Morre a médica Carolina Beatriz Ângelo, a primeira mulher a votar em Portugal.	ballot	0	D	268	20A 504; OM2 ~219; DE 368		auto
+hd4503	5	11 de outubro de 1911	1911	O Chico das Pegas	Estreia uma opereta no Teatro Apolo.	book	0	D	269			a confirmar
+hd4504	5	20 de outubro de 1911	1911	Ministro vaiado	O ministro António José de Almeida é vaiado por trabalhadores.	flame	0	D	269			a confirmar
+hd4505	5	4 de novembro de 1911	1911	Revoltas em Angola	Há revoltas no Moxico e no planalto de Benguela.	flame	0	D	269			a confirmar
+hd4506	5	6 de novembro de 1911	1911	Beneficência	Arriaga substitui as esmolas por obras sociais.	church	0	D	269			a confirmar
+hd4507	5	11 de novembro de 1911	1911	Os documentos da revolução	Uma comissão reúne os documentos da revolução.	book	0	D	269			a confirmar
+hd4508	5	13 de novembro de 1911	1911	Augusto de Vasconcelos	Toma posse o governo de Augusto de Vasconcelos.	ballot	0	D	269			a confirmar
+hd4509	5	20 de novembro de 1911	1911	Armando Tavares Belo	Nasce em Faro o maestro Armando Tavares Belo.	book	0	D	269	HG 1914		auto
+hd4510	5	22 de novembro de 1911	1911	O Calafate	Morre o poeta popular António Maria Eugénio.	book	0	D	269			a confirmar
+hd4511	5	26 de novembro de 1911	1911	A Orquestra Sinfónica	A Orquestra Sinfónica Portuguesa começa uma série de concertos.	book	0	D	269			a confirmar
+hd4512	5	novembro de 1911	1911	Congresso anarquista	Realiza-se o Congresso Anarquista Português.	scroll	0	D	269			a confirmar
+hd4515	5	1911	1911	A Separação	Publicam-se obras sobre a separação do Estado e das Igrejas.	book	0	D	270	M1 ~62; M5 266; M6 320; OM2 35		auto
 5.15	5	1912	1912	As incursões monárquicas	Paiva Couceiro entra pelo Norte para restaurar a monarquia e falha.	swords	0	D	272	M6 674, 460; OM2 ~254, ~268; RR 837, 1187; HG 1916; DE 74, 102; TG 306		
 5.16	5	1912	1912	Manufahi	Uma grande revolta em Timor contra o domínio português é esmagada.	helmet	0	W,D	272	OM2 ~372; DE ~285	Confirmado em Oliveira Marques e no Dicionário Enciclopédico.	
+hd4516	5	3 de janeiro de 1912	1912	As Nossas Amantes	Estreia uma comédia de Augusto de Castro.	book	0	D	271			a confirmar
+hd4517	5	5 de janeiro de 1912	1912	O Palco	Publica-se a revista teatral O Palco.	paper	0	D	271	HG 1914		auto
+hd4518	5	14 de janeiro de 1912	1912	Bispos desterrados	Bispos são proibidos de residir nas suas dioceses.	church	0	D	271			a confirmar
+hd4519	5	15 de janeiro de 1912	1912	Gil Vicente	Sarau em homenagem a Gil Vicente.	book	0	D	271			a confirmar
+hd4520	5	23 de janeiro de 1912	1912	O ópio	Portugal subscreve em Haia a convenção do ópio.	scroll	0	D	271	RR 832; TG 308		auto
+hd4521	5	31 de janeiro de 1912	1912	Os sindicatos assaltados	Forças militares e carbonários assaltam a União dos Sindicatos.	flame	0	D	271	M6 482		auto
+hd4522	5	7 de fevereiro de 1912	1912	Os boatos de Londres	Londres desmente que vá repartir as colónias portuguesas com a Alemanha.	map	0	D	271			a confirmar
+hd4523	5	22 de fevereiro de 1912	1912	A telegrafia sem fios	Contrata-se com a Marconi a telegrafia sem fios.	paper	0	D	271	M6 ~642; HG 1914; DE 205		auto
+hd4525	5	24 de fevereiro de 1912	1912	O Partido Evolucionista	António José de Almeida funda o Partido Evolucionista.	ballot	0	D	271			a confirmar
+hd4528	5	28 de fevereiro de 1912	1912	O parcelamento	Um deputado propõe dividir as grandes propriedades.	grapes	0	D	272			a confirmar
+hd4529	5	2 de março de 1912	1912	O gás	Protestos contra uma fábrica de gás.	factory	0	D	272			a confirmar
+hd4530	5	5 de março de 1912	1912	A amnistia	António José de Almeida propõe uma amnistia.	scroll	0	D	272			a confirmar
+hd4531	5	27 de abril de 1912	1912	O congresso de Braga	Os democráticos dominam o congresso republicano.	ballot	0	D	272			a confirmar
+hd4532	5	maio de 1912	1912	O CADC reabre	Reabre o Centro Académico de Democracia Cristã.	church	0	D	272	M6 ~642; OM2 ~224; RR 833; HG 1910		auto
+hd4533	5	maio-junho de 1912	1912	Greve da Carris	A greve da Carris dura 26 dias.	factory	0	D	272			a confirmar
+hd4534	5	2 de junho de 1912	1912	A maratona	Corre-se em Lisboa uma maratona.	flag	0	D	272	M6 240; HG 1916		auto
+hd4535	5	16 de junho de 1912	1912	Duarte Leite	Toma posse o governo de Duarte Leite.	ballot	0	D	272			a confirmar
+hd4537	5	19 de junho de 1912	1912	O Sonho do Mosquito	Estreia uma revista de André Brun.	book	0	D	272			a confirmar
+hd4538	5	20 de junho de 1912	1912	A mendicidade	Lei sobre a mendicidade.	scroll	0	D	272			a confirmar
+hd4539	5	5 de julho de 1912	1912	A radiotelegrafia	Portugal assina a convenção radiotelegráfica.	paper	0	D	272			a confirmar
+hd4541	5	10 de julho de 1912	1912	Um novo género	Primeira récita de um novo género teatral.	book	0	D	272	M6 464; OM2 14; FA1 18		auto
+hd4542	5	12 de julho de 1912	1912	O voto das mulheres	A feminista Adelaide Cabete defende o voto das mulheres.	ballot	0	D	272			a confirmar
+hd4543	5	julho de 1912	1912	Os Jogos Olímpicos	Portugal participa pela primeira vez nos Jogos Olímpicos.	flag	0	D	272			a confirmar
+hd4544	5	8 de agosto de 1912	1912	Huambo	Norton de Matos funda a cidade do Huambo.	castle	0	D	272			a confirmar
+hd4545	5	agosto de 1912	1912	Os trabalhadores rurais	I Congresso dos Trabalhadores Rurais, em Évora.	grapes	0	D	272	M6 464		auto
+hd4546	5	1912	1912	O Pacto de Dover	Miguelistas e manuelistas assinam o Pacto de Dover.	crown	0	D	273	M5 498; M6 11; OM1 ~584; OM2 ~232		auto
+hd4547	5	1912	1912	Sá-Carneiro estreia-se	Mário de Sá-Carneiro publica Princípio.	book	0	D	273	M6 432; OM2 ~245; TG 288; DE 195		auto
 5.17	5	1913	1913	Afonso Costa	O líder do Partido Democrático chega ao governo e equilibra as contas do Estado.	coin	0	W,D	273	M6 397, 656; OM2 ~189, ~201; RR 816, 828; DE 230		
+hd4548	5	9 de janeiro de 1913	1913	Afonso Costa governa	Afonso Costa forma o primeiro governo homogéneo da República.	ballot	0	D	273	M6 4; OM2 177; RR 756; HG 2700-1800 a.C.		auto
+hd4549	5	24 de janeiro de 1913	1913	A Cruz Vermelha	É aprovada a organização da Cruz Vermelha Portuguesa.	church	0	D	273			a confirmar
+hd4550	5	26 de janeiro de 1913	1913	Catolicismo e socialismo	Conferência de Afonso Costa.	book	0	D	273	M6 ~468; DE 212		auto
+hd4551	5	29 de janeiro de 1913	1913	A reforma penal	Uma comissão prepara a reforma penal.	scroll	0	D	273			a confirmar
+hd4552	5	27 de abril de 1913	1913	Machado Santos	Falha uma tentativa de derrubar Afonso Costa.	flame	0	D	274			a confirmar
+hd4553	5	28 de abril de 1913	1913	Jornais suspensos	São suspensos vários jornais de Lisboa.	paper	0	D	274	M6 540; RR 832; TG 308		auto
+hd4554	5	abril de 1913	1913	Operários agrícolas	II Congresso dos Operários Agrícolas.	grapes	0	D	274			a confirmar
+hd4555	5	10 de maio de 1913	1913	Nasce Villaret	Nasce o ator João Villaret.	book	0	D	274			a confirmar
+hd4556	5	maio de 1913	1913	As rendas	Comício contra o aumento das rendas.	flame	0	D	274			a confirmar
+hd4557	5	12 de junho de 1913	1913	O porto franco	Uma lei cria um porto franco em Lisboa.	ship	0	D	274			a confirmar
+hd4558	5	21 de junho de 1913	1913	As contas de Afonso Costa	Afonso Costa equilibra o orçamento.	coin	0	D	274			a confirmar
+hd4559	5	junho de 1913	1913	A administração	Proposta sobre a administração pública.	scroll	0	D	274	OM2 ~214; HG 2700-1800 a.C.; TG 308; DE 161		auto
+hd4560	5	3 de julho de 1913	1913	O Código Eleitoral	Novo Código Eleitoral restringe o voto.	ballot	0	D	274	OM2 ~204; HG 1910		auto
+hd4561	5	7 de julho de 1913	1913	A Instrução Pública	É criado o Ministério da Instrução Pública.	book	0	D	274	OM2 ~230		auto
+hd4562	5	10 de julho de 1913	1913	Rutura com o Vaticano	Portugal corta relações com a Santa Sé.	church	0	D	274			a confirmar
+hd4563	5	20 de julho de 1913	1913	Revolta monárquica	Falha uma tentativa monárquica.	flame	0	D	274			a confirmar
+hd4564	5	24 de julho de 1913	1913	Os acidentes de trabalho	Os patrões passam a responder pelos acidentes de trabalho.	factory	0	D	274			a confirmar
+hd4565	5	8 de agosto de 1913	1913	Congresso evolucionista	I Congresso do Partido Evolucionista.	ballot	0	D	274			a confirmar
+hd4567	5	23 de agosto de 1913	1913	As execuções fiscais	É aprovado o Código das Execuções Fiscais.	coin	0	D	274			a confirmar
+hd4568	5	1913	1913	O Código Administrativo	Publica-se um código administrativo.	scroll	0	D	275			a confirmar
+hd4569	5	4 de setembro de 1913	1913	D. Manuel casa	D. Manuel II casa no exílio.	crown	0	D	275			a confirmar
+hd4570	5	3 de outubro de 1913	1913	As escolas móveis	São criadas escolas móveis para as aldeias sem escola.	book	0	D	275			a confirmar
+hd4572	5	20 de outubro de 1913	1913	Azevedo Coutinho	Falha uma intentona monárquica.	flame	0	D	275			a confirmar
+hd4573	5	23 de outubro de 1913	1913	Nasce Hermínia Silva	Nasce a fadista Hermínia Silva.	book	0	D	275			a confirmar
+hd4574	5	10 de novembro de 1913	1913	Nasce Cunhal	Nasce em Coimbra Álvaro Cunhal.	ballot	0	D	275			a confirmar
+hd4575	5	16 de novembro de 1913	1913	Eleições suplementares	Os democráticos vencem as eleições suplementares.	ballot	0	D	275			a confirmar
+hd4576	5	14 de dezembro de 1913	1913	A II Internacional	O Partido Socialista adere à Internacional Socialista.	ballot	0	D	275			a confirmar
+hd4577	5	27 de dezembro de 1913	1913	Robles Monteiro	Robles Monteiro estreia-se como ator.	book	0	D	275			a confirmar
+hd4578	5	1913	1913	A União Católica	É fundada a União Católica.	church	0	D	276	M6 64; OM1 43; OM2 ~214; RR 712		auto
 5.37	5	1914	1914	Naulila	Ainda antes de Portugal entrar na guerra, tropas alemãs vindas do Sudoeste Africano atacam o Sul de Angola.	swords	0	D	277	OM2 ~372; RR 843; DE 1		
 5.44	5	1914	1914	Ao lado da Inglaterra	Em agosto, o Congresso declara que Portugal cumprirá a aliança inglesa, embora sem entrar logo na guerra.	flag	0	D	277	M6 498; M7 304; RR 925; TG 238		
+hd4579	5	26 de janeiro de 1914	1914	Manifestações	Apoiantes e opositores de Afonso Costa enfrentam-se.	flame	0	D	276			a confirmar
+hd4581	5	janeiro de 1914	1914	Greve dos ferroviários	Greve geral dos caminhos de ferro.	train	0	D	276			a confirmar
+hd4582	5	9 de fevereiro de 1914	1914	Bernardino Machado	Bernardino Machado forma governo.	ballot	0	D	276			a confirmar
+hd4583	5	16 de fevereiro de 1914	1914	A bolsa de trabalho	Cria-se uma bolsa de trabalho em Lisboa.	factory	0	D	276			a confirmar
+hd4584	5	22 de fevereiro de 1914	1914	A amnistia de 1914	Amnistia para monárquicos e presos sociais.	scroll	0	D	276	M6 656; OM2 ~224; RR 823; HG 1727		auto
+hd4585	5	8 de março de 1914	1914	Alberto Caeiro	Fernando Pessoa cria Alberto Caeiro e escreve O Guardador de Rebanhos.	book	0	D	276			a confirmar
+hd4586	5	9 de março de 1914	1914	Morre José Luciano	Morre José Luciano de Castro.	ballot	0	D	276			a confirmar
+hd4587	5	11 de março de 1914	1914	Inês Pereira	Sobe à cena a Farsa de Inês Pereira.	book	0	D	276	OM2 ~178; HG 1727		auto
+hd4588	5	14 de março de 1914	1914	A União Operária Nacional	É criada a União Operária Nacional.	factory	0	D	276	OM2 ~214; RR 836; DE 237		auto
+hd4589	5	6 de abril de 1914	1914	Um concerto histórico	Concerto com obras de D. João IV aos contemporâneos.	book	0	D	276	M6 14; HG 1910		auto
+hd4590	5	abril de 1914	1914	O Integralismo Lusitano	Forma-se a Junta Central do Integralismo Lusitano.	crown	0	D	276	M5 234; M6 11; 20A ~427; OM2 ~252		auto
+hd4591	5	15 de junho de 1914	1914	O Teatro Sousa Bastos	Abre em Coimbra o Teatro Sousa Bastos.	book	0	D	276			a confirmar
+hd4592	5	23 de junho de 1914	1914	O segundo governo de Bernardino	Bernardino Machado forma um governo extrapartidário.	ballot	0	D	276			a confirmar
+hd4593	5	30 de junho de 1914	1914	Nasce Joaquim Namorado	Nasce o poeta Joaquim Namorado.	book	0	D	276	RR 799; HG 1914; TG 237; DE 161		auto
+hd4594	5	junho de 1914	1914	Conferências anarquistas	Realizam-se conferências anarquistas.	scroll	0	D	276			a confirmar
+hd4595	5	julho de 1914	1914	Os anarquistas atacam	Os anarquistas atacam a política de Afonso Costa.	flame	0	D	276			a confirmar
+hd4597	5	12 de agosto de 1914	1914	A expedição a África	É organizada uma expedição militar para Angola e Moçambique.	helmet	0	D	277	M6 498; M7 304; HG ?		auto
+hd4598	5	11 de setembro de 1914	1914	Partem as tropas	Partem as primeiras tropas para Angola.	ship	0	D	277	OM2 ~178; HG 1910; DE 1		auto
+hd4599	5	13 de setembro de 1914	1914	O Teatro da República arde	Arde o Teatro da República.	flame	0	D	277	OM2 ~194; HG 1911; TG 238; DE 137		auto
+hd4600	5	18 de setembro de 1914	1914	A carestia	Há tumultos por causa da carestia de vida.	flame	0	D	277	HG 1910		auto
+hd4601	5	20 de outubro de 1914	1914	Mafra e Bragança	Falham movimentos monárquicos em Mafra e Bragança.	flame	0	D	277	OM2 ~255; RR 925; DE 253		auto
+hd4602	5	5 de novembro de 1914	1914	Tropas para Moçambique	Partem tropas para Moçambique.	ship	0	D	277			a confirmar
+hd4603	5	17 de novembro de 1914	1914	A guerra aproxima-se	Toma-se medidas antes da entrada na guerra.	helmet	0	D	277	FA2 43		auto
+hd4604	5	21 de novembro de 1914	1914	As rendas	Medidas contra o aumento das rendas.	scroll	0	D	277			a confirmar
+hd4605	5	23 de novembro de 1914	1914	O Congresso autoriza	O Congresso autoriza o governo a intervir na guerra.	ballot	0	D	277			a confirmar
+hd4607	5	12 de dezembro de 1914	1914	Azevedo Coutinho	Vítor Hugo de Azevedo Coutinho forma governo.	ballot	0	D	278	OM2 ~214; RR 823		auto
+hd4608	5	18 de dezembro de 1914	1914	Columbano diretor	Columbano dirige o Museu de Arte Contemporânea.	book	0	D	278	OM2 ~214; DE 237		auto
+hd4609	5	1914	1914	O Despertar	As juventudes sindicalistas publicam O Despertar.	paper	0	D	278	M5 ~52; M6 674; RR 822; FA6 13		auto
 5.18	5	1915	1915	Orpheu	Fernando Pessoa, Mário de Sá-Carneiro e Almada lançam a revista «Orpheu».	book	0	D	279	M6 649, ~642; OM2 ~236; RR 834, 1187; DE 107, 126		
 5.19	5	1915	1915	O 14 de Maio	Uma revolta sangrenta derruba a ditadura de Pimenta de Castro.	flame	0	D	278	M6 77, 624; M7 206; OM2 270, ~271; RR 824, 1187; DE 180, 192		
 5.38	5	1915	1915	Arriaga resigna	Depois do 14 de Maio, o primeiro Presidente da República, Manuel de Arriaga, é forçado a deixar o cargo.	ballot	0	D	278	M6 ~510; OM2 270, ~271; RR 1187		
+hd4611	5	22 de janeiro de 1915	1915	O horário	Fixa-se o horário de trabalho.	factory	0	D	278			a confirmar
+hd4612	5	23 de janeiro de 1915	1915	Um tratado de comércio	É aprovado um tratado de comércio.	scroll	0	D	278	FA2 332		auto
+hd4615	5	1 de fevereiro de 1915	1915	Os desempregados	Desempregados invadem o Ministério do Fomento.	flame	0	D	279	OM2 ~372; HG 1911; FA4 489		auto
+hd4616	5	3 de fevereiro de 1915	1915	Mais tropas para Angola	Partem novos contingentes para Angola.	ship	0	D	279			a confirmar
+hd4617	5	7 de fevereiro de 1915	1915	O bispo do Funchal	É sagrado o bispo do Funchal.	church	0	D	279			a confirmar
+hd4618	5	12 de fevereiro de 1915	1915	Uma comédia	Estreia em São Carlos uma comédia de Schwalbach.	book	0	D	279	M3 374; M6 640; OM2 ~204; RR 844		auto
+hd4619	5	24 de fevereiro de 1915	1915	Os navios alemães	Portugal requisita os navios alemães nos seus portos.	ship	0	D	279			a confirmar
+hd4620	5	3 de março de 1915	1915	O pão	A subida do pão provoca assaltos às padarias.	flame	0	D	279			a confirmar
+hd4621	5	4 de março de 1915	1915	Os democráticos barrados	Os deputados democráticos são impedidos de entrar no Parlamento.	ballot	0	D	279	RR 824		auto
+hd4622	5	5 de março de 1915	1915	Ciúmes de Mulher	Estreia uma peça em São Carlos.	book	0	D	279	M3 482; M7 410; RR 1187		auto
+hd4623	5	10 de março de 1915	1915	Congresso evolucionista	II Congresso do Partido Evolucionista.	ballot	0	D	279	M6 524		auto
+hd4626	5	20 de abril de 1915	1915	Amnistia	São amnistiados todos os presos políticos.	scroll	0	D	280			a confirmar
+hd4627	5	22 de abril de 1915	1915	A Câmara de Lisboa	A vereação de Lisboa é substituída por uma comissão.	ballot	0	D	280			a confirmar
+hd4628	5	23 de abril de 1915	1915	Câmaras dissolvidas	São dissolvidas várias câmaras municipais.	ballot	0	D	280	OM2 ~208; RR 816; HG 1914; FA1 67		auto
+hd4629	5	1915	1915	Tumultos na Madeira	A carestia provoca tumultos na Madeira.	flame	0	D	280			a confirmar
+hd4630	5	3 de maio de 1915	1915	Mártires do Ideal	Estreia uma peça de Augusto de Lacerda.	book	0	D	280			a confirmar
+hd4631	5	6 de maio de 1915	1915	O Centro Monárquico	É inaugurado em Lisboa um centro monárquico.	crown	0	D	280	DE 62; FA2 340		auto
+hd4632	5	10 de maio de 1915	1915	Manifestações republicanas	Grandes manifestações republicanas em Lisboa.	flag	0	D	280	M7 210; RR 854; DE 90		auto
+hd4633	5	11 de maio de 1915	1915	O estanho	É proibido exportar estanho.	scroll	0	D	280	RR 824		auto
+hd4635	5	15 de maio de 1915	1915	O atentado a João Chagas	João Chagas é indigitado e fica ferido num atentado.	flame	0	D	280	M6 ~582; TG 299		auto
+hd4637	5	17 de maio de 1915	1915	O governo remodelado	O governo é remodelado depois do atentado.	ballot	0	D	281	M6 ~582; TG 299		auto
+hd4638	5	29 de maio de 1915	1915	Teófilo Braga presidente	Teófilo Braga torna-se Presidente da República.	ballot	0	D	281	DE 256		auto
+hd4639	5	13 de junho de 1915	1915	Eleições de 1915	Os democráticos obtêm maioria absoluta.	ballot	0	D	281	M6 474; OM2 ~208; RR 816		auto
+hd4640	5	14 de junho de 1915	1915	Lock-out em Setúbal	As fábricas de Setúbal fecham as portas aos operários.	factory	0	D	281			a confirmar
+hd4641	5	18 de junho de 1915	1915	José de Castro	Toma posse um governo de José de Castro.	ballot	0	D	281			a confirmar
+hd4642	5	junho de 1915	1915	Descontentamento nas ilhas	A carestia gera protestos nas ilhas.	flame	0	D	281	M6 16; OM2 ~201; RR 816; HG 1911		auto
+hd4643	5	1 de julho de 1915	1915	A lei eleitoral	Nova lei eleitoral.	ballot	0	D	281			a confirmar
+hd4644	5	3 de julho de 1915	1915	Afonso Costa ferido	Afonso Costa sofre um acidente grave.	flame	0	D	281			a confirmar
+hd4645	5	9 de julho de 1915	1915	Prisões	São presas pessoas suspeitas de conspirar.	flame	0	D	281			a confirmar
+hd4646	5	4 de agosto de 1915	1915	O peso da guerra	A preparação para a guerra pesa na economia.	coin	0	D	281			a confirmar
+hd4647	5	6 de agosto de 1915	1915	Bernardino Presidente	Bernardino Machado é eleito Presidente da República.	ballot	0	D	281			a confirmar
+hd4648	5	8 de agosto de 1915	1915	O Centro Católico	É criado o Centro Católico Português.	church	0	D	281			a confirmar
+hd4650	5	11 de novembro de 1915	1915	Morre Sampaio Bruno	Morre o escritor Sampaio Bruno.	book	0	D	282	OM2 ~240; DE 201		auto
+hd4651	5	12 de novembro de 1915	1915	O horário agrícola	Estabelece-se o horário nas fábricas agrícolas.	factory	0	D	282			a confirmar
+hd4652	5	29 de novembro de 1915	1915	Afonso Costa volta	Afonso Costa regressa à chefia do governo.	ballot	0	D	282	M6 ~586; OM2 ~422; RR 834; HG 1914		auto
 5.20	5	1916	1916	Na Grande Guerra	A Alemanha declara guerra a Portugal.	helmet	1	D	282	M6 610; M7 122; OM2 ~189, ~198; RR 802, 842; HG 1916; DE 159, 181		
+hd4653	5	16 de janeiro de 1916	1916	O Casino Estoril	Lança-se a primeira pedra do Casino Estoril.	palace	0	D	282			a confirmar
+hd4654	5	janeiro de 1916	1916	Greves no ensino	Greves e confrontos no ensino superior.	flame	0	D	282			a confirmar
+hd4655	5	26 de fevereiro de 1916	1916	A Maluquinha de Arroios	Estreia a peça A Maluquinha de Arroios.	book	0	D	282			a confirmar
+hd4657	5	15 de março de 1916	1916	A União Sagrada	Forma-se o governo de União Sagrada.	ballot	0	D	282	M6 522; OM2 ~271; RR 842; HG 1916		auto
+hd4658	5	16 de março de 1916	1916	O Ministério do Trabalho	É criado o Ministério do Trabalho.	factory	0	D	282	M6 36; OM2 ~214; DE ~229		auto
+hd4660	5	28 de março de 1916	1916	A censura de guerra	É imposta a censura prévia durante a guerra.	paper	0	D	282			a confirmar
+hd4662	5	março de 1916	1916	Sindicatos dissolvidos	São dissolvidos sindicatos contra a guerra.	factory	0	D	282			a confirmar
+hd4663	5	16 de abril de 1916	1916	Congresso socialista	Congresso extraordinário do Partido Socialista.	ballot	0	D	282			a confirmar
+hd4664	5	20 de abril de 1916	1916	A censura postal	É censurada a correspondência para o estrangeiro.	paper	0	D	282			a confirmar
+hd4666	5	4 de maio de 1916	1916	Saudade	Estreia um episódio de Henrique Lopes de Mendonça.	book	0	D	282	M6 636; RR 868; HG 1916		auto
+hd4667	5	9 de junho de 1916	1916	Missão a Londres	Afonso Costa e Augusto Soares vão negociar com os aliados.	scroll	0	D	282	M6 514		auto
+hd4669	5	19 e 20 de agosto de 1916	1916	União Republicana	II Congresso da União Republicana.	ballot	0	D	282			a confirmar
+hd4670	5	31 de agosto de 1916	1916	Pena de morte em guerra	O Parlamento vota a pena de morte em tempo de guerra.	scroll	0	D	282			a confirmar
+hd4671	5	26 de outubro de 1916	1916	Os cereais	Regula-se o sistema cerealífero.	grapes	0	D	282			a confirmar
+hd4674	5	15 de dezembro de 1916	1916	O Infante de Sagres	Estreia a peça O Infante de Sagres, de Jaime Cortesão.	book	0	D	283	FA3 773		auto
+hd4675	5	1916	1916	Os automóveis	Há em Portugal cerca de 3211 automóveis. Sai o único número de Exílio.	train	0	D	283	M6 646; OM2 ~236; DE 106		auto
+hd4676	5	1916	1916	Livros de 1916	Publicam-se obras de Bento Carqueja e outros.	book	0	D	284	M6 8; OM2 ~194; RR 834; HG 1914		auto
 5.21	5	1917	1917	Fátima	Três crianças dizem ver Nossa Senhora na Cova da Iria.	church	1	D	284	M6 558; OM2 ~226; RR 831, 839; HG 1807; TG 310		
 5.22	5	1917	1917	Sidónio Pais	Um golpe militar leva Sidónio Pais ao poder, em dezembro.	flag	1	D	284	M6 620, 619; OM2 ~255, ~422; RR 846; HG 1807; DE 79, 226		
 5.39	5	1917	1917	O CEP na Flandres	Os primeiros soldados do Corpo Expedicionário Português desembarcam em França e seguem para as trincheiras da Flandres.	helmet	0	D	284	M6 646; OM2 ~273; RR 830, 839; HG 1917; DE 330		
+hd4679	5	26 de fevereiro de 1917	1917	A falta de luz	O racionamento de iluminação provoca problemas.	bell	0	D	284	M6 9; HG 1807; DE 171		auto
+hd4680	5	5 de março de 1917	1917	Morre Arriaga	Morre Manuel de Arriaga.	ballot	0	D	284			a confirmar
+hd4681	5	4 de abril de 1917	1917	O primeiro soldado morto	Morre em França o primeiro soldado português.	helmet	0	D	284			a confirmar
+hd4682	5	25 de abril de 1917	1917	Terceiro governo de Afonso Costa	Afonso Costa forma o terceiro governo.	ballot	0	D	284	M6 524; OM2 ~273; RR 868; DE 305		auto
+hd4685	5	1 de julho de 1917	1917	Congresso republicano	Congresso do Partido Republicano.	ballot	0	D	284			a confirmar
+hd4686	5	12 de julho de 1917	1917	Greves	Greves e tumultos contra a carestia.	flame	0	D	284			a confirmar
+hd4687	5	10 de setembro de 1917	1917	O cinema e a guerra	Censuram-se filmes com alusões à guerra.	tv	0	D	284			a confirmar
+hd4688	5	11 de outubro de 1917	1917	Bernardino na frente	O Presidente visita a frente de combate.	helmet	0	D	285			a confirmar
+hd4689	5	20 de outubro de 1917	1917	O Partido Centrista	Nasce o Partido Centrista Republicano, de Egas Moniz.	ballot	0	D	285	M6 524; OM2 ~273		auto
+hd4691	5	21 de outubro de 1917	1917	Vasco Santana	Começa a carreira de Vasco Santana.	book	0	D	286			a confirmar
+hd4693	5	1917	1917	O Movimento Operário	A União Operária Nacional publica um boletim.	paper	0	D	286	TG 308		auto
+hd4694	5	1917	1917	Livros de 1917	Raul Brandão publica Húmus; António Botto, Trovas.	book	0	D	286	OM2 ~236; RR 834; HG 1914; DE 214		auto
 5.23	5	1918	1918	La Lys	A 9 de abril, as tropas portuguesas sofrem pesadas perdas na Flandres. No outono, a gripe pneumónica mata dezenas de milhares.	bell	1		287	M6 16; OM2 ~277; RR 30, 868; DE 363		
 5.24	5	1918	1918	Sidónio assassinado	Sidónio Pais é morto a tiro na estação do Rossio, em dezembro.	flame	0	W,D	286	M6 656, 630; OM2 248, ~260; RR 847; HG 1807; DE 14, 73		
+hd4695	5	6 de janeiro de 1918	1918	Marinheiros revoltam-se	Falha uma revolta de marinheiros.	flame	0	D	286			a confirmar
+hd4697	5	10 de janeiro de 1918	1918	Os corpos administrativos	São dissolvidos os corpos administrativos.	ballot	0	D	286	M6 619; OM2 ~208		auto
+hd4698	5	23 de fevereiro de 1918	1918	A Lei da Separação revista	Sidónio altera a Lei da Separação.	church	0	D	286	M6 14; OM2 ~226; RR 831		auto
+hd4699	5	2 de março de 1918	1918	Sidónio na missa	Sidónio assiste à missa na Sé.	church	0	D	286			a confirmar
+hd4700	5	9 de março de 1918	1918	O Ministério da Agricultura	É criado o Ministério da Agricultura.	grapes	0	D	286			a confirmar
+hd4702	5	11 de março de 1918	1918	O sufrágio universal	É decretado o sufrágio universal masculino.	ballot	0	D	287			a confirmar
+hd4707	5	abril de 1918	1918	União Republicana	III Congresso da União Republicana.	ballot	0	D	287	DE 227		auto
+hd4708	5	8 de maio de 1918	1918	O depósito legal	A Biblioteca Nacional passa a receber todos os livros publicados.	book	0	D	287	FA2 496; FA3 275		auto
+hd4710	5	29 de junho de 1918	1918	Nasce Magalhães Godinho	Nasce o historiador Vitorino Magalhães Godinho.	book	0	D	288			a confirmar
+hd4712	5	12 de julho de 1918	1918	O ensino primário	O ensino primário é descentralizado.	book	0	D	288			a confirmar
+hd4713	5	14 de julho de 1918	1918	Um empréstimo	O governo é autorizado a contrair um empréstimo.	coin	0	D	288			a confirmar
+hd4714	5	18 de julho de 1918	1918	A Cruzada Nun'Álvares	Surge a organização de direita Cruzada Nun'Álvares.	crown	0	D	288	M6 610; M8 ~338; RR 870; FA2 43		auto
+hd4715	5	3 de agosto de 1918	1918	A questão religiosa	O debate religioso agita o Parlamento.	church	0	D	288	HG 1916		auto
+hd4716	5	8 de setembro de 1918	1918	O racionamento	Começam as senhas de racionamento.	bell	0	D	288			a confirmar
+hd4718	5	14 de setembro de 1918	1918	Comícios proibidos	Proíbem-se os comícios contra a carestia.	flame	0	D	288	M6 619; TG 308		auto
+hd4719	5	12 e 13 de outubro de 1918	1918	Revolta de outubro	Falha uma revolta com reflexos em várias cidades.	flame	0	D	288			a confirmar
+hd4720	5	16 de outubro de 1918	1918	Presos mortos	Durante o transporte de presos em Lisboa há mortes.	flame	0	D	288			a confirmar
+hd4721	5	12 de novembro de 1918	1918	Greve geral	A União Operária Nacional convoca uma greve geral.	factory	0	D	288	M6 619; OM2 ~398; RR 30; TG 308		auto
 5.25	5	1919	1919	A Monarquia do Norte	Durante um mês, monárquicos restauram a monarquia no Porto.	crown	1	D	290	OM2 ~422; RR 1187; DE 74		
 5.26	5	1919	1919	Monsanto	Monárquicos revoltam-se em Lisboa, na serra de Monsanto, e rendem-se em poucos dias.	crown	0	W,D	290	M7 206; DE 62, 99; TG 308		
 5.40	5	1919	1919	A Conferência de Paz	Em Versalhes, Afonso Costa representa Portugal entre os vencedores. O tratado confirma Quionga como território de Moçambique.	scroll	0	D	289	OM2 248; RR 855; DE 136		
 5.45	5	1919	1919	A CGT	O congresso operário funda a Confederação Geral do Trabalho, de orientação sindicalista revolucionária.	factory	0	D	291	M6 674; M8 54; OM2 ~216; RR 829; TG 296; DE 82		
+hd4726	5	3 de janeiro de 1919	1919	A Junta Militar do Norte	Uma junta militar do Porto declara-se representante do país.	helmet	0	D	289			a confirmar
+hd4727	5	9 de janeiro de 1919	1919	Egas Moniz	Estreia a peça Egas Moniz, de Jaime Cortesão.	book	0	D	289	M6 9; OM2 ~233; DE 22		auto
+hd4728	5	12 de janeiro de 1919	1919	Santarém	Revolta republicana em Santarém.	flame	0	D	289			a confirmar
+hd4732	5	20 de janeiro de 1919	1919	Manifestações republicanas	Lisboa manifesta-se pela República.	flag	0	D	290			a confirmar
+hd4733	5	13 de fevereiro de 1919	1919	Fim da guerra civil	A guerra civil acaba com a entrada das tropas republicanas no Porto.	flag	0	D	290			a confirmar
+hd4734	5	6 de março de 1919	1919	Um crédito	Crédito para construções.	coin	0	D	290	M6 622; M7 206; OM2 279; HG 1916		auto
+hd4735	5	30 de março de 1919	1919	Domingos Pereira	Forma-se um governo de Domingos Pereira.	ballot	0	D	290			a confirmar
+hd4737	5	17 de abril de 1919	1919	O inquilinato	Nova lei do inquilinato proíbe aumentar rendas.	scroll	0	D	290			a confirmar
+hd4738	5	abril de 1919	1919	Instabilidade laboral	Começa um período de grande agitação laboral.	factory	0	D	290	M3 270		auto
+hd4739	5	7 de maio de 1919	1919	As oito horas	As oito horas de trabalho estendem-se a todo o país.	factory	0	D	290			a confirmar
+hd4740	5	10 de maio de 1919	1919	A instrução primária	Reorganiza-se a instrução primária.	book	0	D	290	M2 297; M3 592; OM2 ~208; RR 829		auto
+hd4741	5	11 de maio de 1919	1919	Eleições de 1919	O Partido Democrático vence.	ballot	0	D	290	OM2 ~216; RR 840; DE 192		auto
+hd4743	5	2 de julho de 1919	1919	Greve ferroviária	Greve ferroviária até setembro.	train	0	D	290			a confirmar
+hd4744	5	6 de agosto de 1919	1919	António José de Almeida	É eleito Presidente da República.	ballot	0	D	290			a confirmar
+hd4746	5	1 de outubro de 1919	1919	O Partido Liberal	Nasce o Partido Republicano Liberal.	ballot	0	D	291	M6 622; OM2 248; RR 855; HG 1727		auto
+hd4747	5	30 de outubro de 1919	1919	Pugilismo	Primeiro combate de boxe profissional.	flag	0	D	291	DE 115		auto
+hd4748	5	23 de novembro de 1919	1919	O patronato	Os patrões opõem-se à jornada de oito horas.	factory	0	D	291			a confirmar
+hd4750	5	1919	1919	Portugal Industrial	José de Campos Pereira publica Portugal Industrial.	book	0	D	292			a confirmar
 5.41	5	1920	1920	Norton de Matos em Angola	O general Norton de Matos parte para Angola como alto-comissário, com amplos poderes para desenvolver a colónia.	map	0	D	294	OM2 395, ~398; RR 854, 1187	O Em Datas dá a chegada de Norton de Matos a Luanda em abril de 1921.	
+hd4751	5	10 de janeiro de 1920	1920	A Sociedade das Nações	Afonso Costa representa Portugal na Sociedade das Nações.	scroll	0	D	292	OM2 279; RR 856; DE 158		auto
+hd4752	5	21 de janeiro de 1920	1920	Domingos Pereira	Novo governo de Domingos Pereira.	ballot	0	D	292	OM2 250		auto
+hd4754	5	fevereiro de 1920	1920	Petardos	Assaltos e petardos em Lisboa.	flame	0	D	292			a confirmar
+hd4756	5	15 de março de 1920	1920	Trabalhadores rurais	IV Congresso dos Trabalhadores Rurais.	grapes	0	D	292			a confirmar
+hd4757	5	18 de março de 1920	1920	Os tratados de paz	Portugal recebe compensações dos tratados de paz.	scroll	0	D	292	OM2 ~175		auto
+hd4759	5	2 de abril de 1920	1920	A Reconstituição Nacional	É assinado o manifesto de um novo partido.	ballot	0	D	293	M6 610; M7 28; OM2 ~249; DE 192		auto
+hd4761	5	17 de maio de 1920	1920	Sacadura Cabral	Sacadura Cabral voa de Inglaterra a Lisboa.	plane	0	D	293			a confirmar
+hd4762	5	6 de junho de 1920	1920	Ramos Preto	Forma-se o governo de Ramos Preto.	ballot	0	D	293	M1 21; M6 242; OM2 ~249; RR 869		auto
+hd4764	5	23 de julho de 1920	1920	Nasce Amália	Nasce Amália Rodrigues.	book	0	D	293			a confirmar
+hd4765	5	31 de julho de 1920	1920	D. Duarte Nuno	D. Miguel abdica no filho D. Duarte Nuno.	crown	0	D	293	M7 124; OM2 253		auto
+hd4766	5	7 de setembro de 1920	1920	O pão mais caro	O aumento do pão provoca protestos.	flame	0	D	293			a confirmar
+hd4767	5	28 de novembro de 1920	1920	Liberato Pinto	O comandante da GNR forma governo.	ballot	0	D	293			a confirmar
+hd4769	5	1920	1920	Livros de 1920	Publicam-se obras de Augusto de Castro e outros.	book	0	D	294	M4 399; M6 4; OM2 395; RR 835		auto
 5.27	5	1921	1921	A Noite Sangrenta	O chefe do governo, António Granjo, e outros políticos são assassinados em Lisboa.	flame	1	D	294	M6 624, 620; M7 154; RR 856, 1187; DE 42, 43; TG 308		
 5.28	5	1921	1921	O Partido Comunista	É fundado o Partido Comunista Português.	flag	0	W,D	294	M7 566; OM2 250; TG 296		
+hd4770	5	9 e 10 de janeiro de 1921	1921	O patronato organiza-se	Primeiro congresso da Confederação Patronal.	factory	0	D	294	DE 87		auto
+hd4771	5	18 de janeiro de 1921	1921	Greve da imprensa	Os operários da imprensa fazem greve quatro meses.	paper	0	D	294			a confirmar
+hd4772	5	11 de fevereiro de 1921	1921	As conservas	Fecham as fábricas de conservas do Algarve por falta de azeite.	factory	0	D	294			a confirmar
+hd4773	5	2 de março de 1921	1921	Bernardino Machado	Bernardino Machado forma governo.	ballot	0	D	294	M6 9; OM2 250; RR 856; DE 171		auto
+hd4775	5	24 de março de 1921	1921	Morre Maria Amália	Morre Maria Amália Vaz de Carvalho.	book	0	D	294			a confirmar
+hd4776	5	6 de abril de 1921	1921	O Soldado Desconhecido	São sepultados na Batalha dois soldados desconhecidos.	church	0	D	294	M6 612		auto
+hd4779	5	20 de maio de 1921	1921	Adão e Eva	Estreia uma peça de Jaime Cortesão.	book	0	D	294	M6 ~1; OM2 ~236; RR 835		auto
+hd4780	5	maio de 1921	1921	Feira agrícola	Feira agrícola em Lisboa.	grapes	0	D	294	DE 20		auto
+hd4781	5	18 de junho de 1921	1921	Os liceus	Reforma do ensino liceal.	book	0	D	294	DE 128		auto
+hd4783	5	23 de junho de 1921	1921	A Rainha das Costureiras	O Diário de Notícias lança um concurso popular.	paper	0	D	295			a confirmar
+hd4784	5	10 de julho de 1921	1921	Eleições de 1921	Eleições depois da dissolução do Parlamento.	ballot	0	D	295			a confirmar
+hd4786	5	21 de agosto de 1921	1921	Contra os touros	Protesto contra as touradas.	flame	0	D	295			a confirmar
+hd4787	5	15 de outubro de 1921	1921	A Seara Nova	Sai o primeiro número da revista Seara Nova.	paper	0	D	295	M6 11; OM2 ~236; RR 835; DE 128		auto
+hd4790	5	22 de novembro de 1921	1921	A marinha	Legislação para fomentar a marinha.	ship	0	D	297	M6 1; M7 210; M8 ~338; OM2 ~198		auto
 5.29	5	1922	1922	Pelo ar até ao Brasil	Gago Coutinho e Sacadura Cabral fazem a primeira travessia aérea do Atlântico Sul.	plane	1	D	297	M6 430; OM2 ~234; RR 859, 1187; DE 196		
+hd4791	5	29 de janeiro de 1922	1922	Eleições de 1922	Os democráticos vencem.	ballot	0	D	297			a confirmar
+hd4792	5	16 de fevereiro de 1922	1922	Tropas em Lisboa	Concentram-se tropas à volta de Lisboa.	helmet	0	D	297			a confirmar
+hd4793	5	9 de março de 1922	1922	Os professores casados	Preferência aos professores cônjuges.	book	0	D	297	OM2 ~217; DE ~328		auto
+hd4796	5	29 de abril de 1922	1922	Salazar no Centro Católico	Salazar apresenta uma tese no congresso do Centro Católico.	church	0	D	298	M6 624		auto
+hd4797	5	7 de agosto de 1922	1922	Greve geral	Greve geral contra a carestia.	factory	0	D	298			a confirmar
+hd4798	5	17 de setembro de 1922	1922	Visita ao Brasil	O Presidente António José de Almeida visita o Brasil.	ship	0	D	298	M3 486		auto
+hd4799	5	7 de dezembro de 1922	1922	António Maria da Silva	Toma posse um governo de António Maria da Silva.	ballot	0	D	298			a confirmar
+hd4800	5	16 de dezembro de 1922	1922	Trabalhadores rurais	V Congresso dos Trabalhadores Rurais.	grapes	0	D	298	M3 486; M6 1; OM1 ~624; OM2 ~236		auto
+hd4801	5	1922	1922	O problema económico	Publica-se uma obra sobre o problema financeiro.	book	0	D	298	M3 70; M6 296; OM2 ~233; RR 850		auto
 5.30	5	1923	1923	Teixeira Gomes	Um escritor é eleito Presidente da República; resignará dois anos depois.	scroll	0	D	298	M6 620; OM2 ~236, ~284; RR 860; DE ~273		
+hd4802	5	30 de janeiro de 1923	1923	O boicote	Os marítimos boicotam os navios de tropas.	ship	0	D	298			a confirmar
+hd4803	5	janeiro de 1923	1923	Os impostos	Agravam-se os principais impostos.	coin	0	D	298			a confirmar
+hd4805	5	5 de fevereiro de 1923	1923	O Partido Nacionalista	Nasce o Partido Nacionalista.	ballot	0	D	298	M4 340; M5 578; M6 296; OM2 248		auto
+hd4806	5	8 de fevereiro de 1923	1923	Temporal	Um temporal mata sete pescadores na barra de Lisboa.	flame	0	D	298			a confirmar
+hd4807	5	fevereiro de 1923	1923	Agitação	A agitação social continua.	flame	0	D	298	M3 224; M6 ~580; OM1 ~88; OM2 ~216		auto
+hd4808	5	4 de março de 1923	1923	O Comité Central	O PCP cria um Comité Central.	ballot	0	D	298			a confirmar
+hd4809	5	17 de março de 1923	1923	Congresso nacionalista	Congresso do Partido Nacionalista.	ballot	0	D	298			a confirmar
+hd4810	5	março de 1923	1923	Bombas	Rebentam bombas em Lisboa durante uma greve.	flame	0	D	298			a confirmar
+hd4811	5	15 de maio de 1923	1923	Uma subscrição	Autoriza-se uma subscrição pública.	coin	0	D	298			a confirmar
+hd4813	5	20 de junho de 1923	1923	Lucros para os operários	Projeto de participação dos operários nos lucros.	factory	0	D	299			a confirmar
+hd4814	5	17 de julho de 1923	1923	Mar Alto	A censura de uma peça de António Ferro provoca protesto.	book	0	D	299	M6 59; M8 ~338; OM2 ~216; RR 852		auto
+hd4815	5	26 de julho de 1923	1923	O cardeal-patriarca	D. António Mendes Belo é feito cardeal.	church	0	D	299			a confirmar
+hd4817	5	10 de novembro de 1923	1923	Congresso comunista	I Congresso do PCP.	ballot	0	D	299			a confirmar
+hd4818	5	15 de novembro de 1923	1923	Afonso Costa recusa	Afonso Costa desiste de formar governo.	ballot	0	D	299	DE 115		auto
+hd4820	5	16 de dezembro de 1923	1923	Futebol	Portugal perde de novo com a Espanha.	flag	0	D	299			a confirmar
+hd4821	5	18 de dezembro de 1923	1923	Álvaro de Castro	Forma-se um governo de Álvaro de Castro.	ballot	0	D	299	M6 1; M8 ~338; OM2 250; DE 20		auto
+hd4822	5	1923	1923	Raul Brandão	Raul Brandão publica O Gebo e a Sombra e Os Pescadores.	book	0	D	299	M4 340; M5 ~7; M6 656; M7 131		auto
+hd4823	5	28 de janeiro de 1924	1924	Morre Teófilo Braga	Morre Teófilo Braga.	book	0	D	300	M3 392; OM2 369; DE 38		auto
+hd4824	5	10 de fevereiro de 1924	1924	Sacadura sai	Sacadura Cabral deixa a Marinha.	plane	0	D	300	OM2 ~235; DE 196		auto
+hd4825	5	22 de fevereiro de 1924	1924	Manifestação	Grande manifestação em Lisboa.	flag	0	D	300			a confirmar
+hd4826	5	27 de fevereiro de 1924	1924	A psiquiatria	Reorganiza-se a cadeira de psiquiatria.	book	0	D	300	OM2 ~234		auto
+hd4827	5	fevereiro-março de 1924	1924	Banqueiros	Nomes da banca e do comércio envolvem-se em escândalos.	coin	0	D	300	M3 486; M5 654; M6 656; OM2 ~209		auto
+hd4828	5	7 de abril de 1924	1924	Lisboa–Macau	Brito Pais e Sarmento Beires voam de Lisboa para Macau.	plane	0	D	300	OM2 ~235; DE 213		auto
+hd4829	5	2 de maio de 1924	1924	Congresso feminista	Congresso Feminista e da Educação.	book	0	D	300			a confirmar
+hd4830	5	24 de maio de 1924	1924	Um Século de Arte	Exposição no Museu de Arte Antiga.	book	0	D	300			a confirmar
+hd4831	5	30 de maio de 1924	1924	Revolta na Amadora	Os oficiais da aviação revoltam-se.	flame	0	D	300	RR 861; DE 304		auto
+hd4832	5	3 de junho de 1924	1924	A Festa da Raça	Primeira Festa da Raça.	flag	0	D	300	M3 70; M4 340; M6 606; M7 210		auto
+hd4833	5	6 de julho de 1924	1924	Rodrigues Gaspar	Forma-se um governo de Rodrigues Gaspar.	ballot	0	D	300	M3 592; DE 178		auto
+hd4835	5	25 de julho de 1924	1924	O Capital	Sobe à cena O Capital, de Ernesto da Silva.	book	0	D	300	M3 577; M7 131; OM2 ~200		auto
+hd4836	5	29 de julho de 1924	1924	As cartas de D. Carlos	Publicam-se as cartas de D. Carlos a João Franco.	book	0	D	300	DE 212		auto
+hd4837	5	11 de agosto de 1924	1924	Revolução comunista falhada	Falha uma tentativa revolucionária radical.	flame	0	D	300			a confirmar
+hd4838	5	setembro de 1924	1924	O patronato	A Associação Comercial lidera o patronato.	coin	0	D	300	M6 606; M8 ~338; RR 852; DE 304		auto
+hd4839	5	4 de novembro de 1924	1924	Estudos brasileiros	Abre em Lisboa uma cadeira de estudos brasileiros.	book	0	D	300			a confirmar
+hd4840	5	7 de novembro de 1924	1924	Comemoração dissolvida	A polícia dissolve comemorações da revolução russa.	flame	0	D	300			a confirmar
+hd4841	5	22 de novembro de 1924	1924	José Domingues dos Santos	Forma-se um governo da esquerda democrática.	ballot	0	D	300	OM2 ~230; RR 860; DE 207		auto
+hd4843	5	1 de dezembro de 1924	1924	Comícios	Comícios contra a crise do trabalho.	flame	0	D	301	M3 65; M6 678; OM2 ~197; HG 1911		auto
 5.31	5	1925	1925	Alves dos Reis	Descobre-se a maior burla da história: notas verdadeiras impressas sem autorização.	coin	1		292	M6 656; OM2 ~209, ~289; RR 863, 864	A burla foi descoberta no fim de 1925 (Oliveira Marques).	
 5.32	5	1910–1926	1925	Quarenta e cinco governos	Em dezasseis anos a República conhece 45 governos, oito presidentes e várias revoltas.	ballot	0	D	301			
 5.33	5	1925	1925	Golpes falhados	Várias tentativas de golpe militar anunciam o fim da República.	helmet	0	W,D	301	M6 680, 631; M7 206, 408; OM2 ~287, ~289; RR 863, 870; DE 240, 274		
+hd4844	5	10 de janeiro de 1925	1925	Morre António Sardinha	Morre o ideólogo do Integralismo.	book	0	D	301	DE 212		auto
+hd4845	5	9 de fevereiro de 1925	1925	A Associação Comercial	O governo dissolve a Associação Comercial de Lisboa.	coin	0	D	301	M6 606; OM2 ~254; RR 861		auto
+hd4846	5	15 de fevereiro de 1925	1925	Vitorino Guimarães	Forma-se um governo de Vitorino Guimarães.	ballot	0	D	301	OM2 ~206		auto
+hd4847	5	1 de março de 1925	1925	A rádio	Começam as primeiras emissões regulares de rádio.	tv	0	D	301	M6 638; M7 131; DE 137		auto
+hd4848	5	2 de abril de 1925	1925	Lisboa–Guiné	Aviadores concluem o raide Lisboa–Guiné.	plane	0	D	301	M6 ~588; OM2 ~236; DE 315		auto
+hd4850	5	1 de maio de 1925	1925	O 1.º de Maio	Comícios do 1.º de Maio.	factory	0	D	301	M7 408		auto
+hd4851	5	3 de junho de 1925	1925	Greve falhada	Falha uma greve geral contra as deportações.	factory	0	D	301	M3 ~515; M7 408; OM2 ~209		auto
+hd4852	5	22 de junho de 1925	1925	Os autores	É reconhecida a Sociedade dos Escritores e Compositores Teatrais.	book	0	D	302	OM2 ~236; HG 1949		auto
+hd4853	5	25 de junho de 1925	1925	A marinha mercante	Medidas para a marinha mercante.	ship	0	D	302			a confirmar
+hd4854	5	1 de julho de 1925	1925	António Maria da Silva	Novo governo de António Maria da Silva.	ballot	0	D	302			a confirmar
+hd4855	5	1 de agosto de 1925	1925	Domingos Pereira	Novo governo de Domingos Pereira.	ballot	0	D	302			a confirmar
+hd4856	5	29 de agosto de 1925	1925	Morre Gama Barros	Morre o historiador Henrique da Gama Barros.	book	0	D	302			a confirmar
+hd4857	5	setembro de 1925	1925	Trabalhadores rurais	VI Congresso dos Trabalhadores Rurais.	grapes	0	D	302			a confirmar
+hd4858	5	8 de novembro de 1925	1925	Eleições de 1925	Os democráticos vencem.	ballot	0	D	302	OM2 ~287; RR 862; DE 178		auto
+hd4859	5	25 de novembro de 1925	1925	Fim do Ministério do Trabalho	É extinto o Ministério do Trabalho.	factory	0	D	302			a confirmar
+hd4860	5	11 de dezembro de 1925	1925	Bernardino de novo	Bernardino Machado volta à Presidência.	ballot	0	D	302			a confirmar
+hd4861	5	18 de dezembro de 1925	1925	O último governo	Forma-se o último governo da I República.	ballot	0	D	302	RR 870		auto
+hd4862	5	1925	1925	9535 automóveis	Há no país 9535 automóveis e 13 mil km de estradas.	train	0	D	302	M7 136; RR 853; HG 1949; DE 145		auto
 5.34	5	1926	1926	O 28 de Maio	Um golpe militar põe fim à Primeira República.	flag	1	D	303	M6 631, 628; M7 290, ~230; OM2 ~233, ~254; RR 864, 945; HG 1727; DE 38, 42		
 6.01	6	1926	1926	Censura e partidos proibidos	A ditadura militar institui a censura prévia e proíbe os partidos políticos.	scroll	0	W,D	306	M7 386, 274; OM2 ~254, ~300; RR 837, 870; HG 1727; DE 216, 369; TG 286, 296		
 6.02	6	1926	1926	Gomes da Costa afastado	O general do 28 de Maio é afastado e exilado; Carmona fica com o poder.	helmet	0	W,D	306	M7 ~230, 188; OM2 ~289, ~336; RR 864, 1001; DE 52, 198; TG 311		
