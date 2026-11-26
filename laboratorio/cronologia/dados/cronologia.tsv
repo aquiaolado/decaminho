@@ -4260,66 +4260,532 @@ hd4862	5	1925	1925	9535 automóveis	Há no país 9535 automóveis e 13 mil km de
 5.34	5	1926	1926	O 28 de Maio	Um golpe militar põe fim à Primeira República.	flag	1	D	303	M6 631, 628; M7 290, ~230; OM2 ~233, ~254; RR 864, 945; HG 1727; DE 38, 42		
 6.01	6	1926	1926	Censura e partidos proibidos	A ditadura militar institui a censura prévia e proíbe os partidos políticos.	scroll	0	W,D	306	M7 386, 274; OM2 ~254, ~300; RR 837, 870; HG 1727; DE 216, 369; TG 286, 296		
 6.02	6	1926	1926	Gomes da Costa afastado	O general do 28 de Maio é afastado e exilado; Carmona fica com o poder.	helmet	0	W,D	306	M7 ~230, 188; OM2 ~289, ~336; RR 864, 1001; DE 52, 198; TG 311		
+hd4863	6	2 de fevereiro de 1926	1926	Revolta falhada	Militares tentam uma revolta a partir da Escola Prática de Infantaria.	flame	0	D	303	M6 628; M7 212; HG 1934; TG 312		auto
+hd4864	6	12 de fevereiro de 1926	1926	Gomes da Costa recusa	Gomes da Costa recusa chefiar o movimento proposto por Mendes Cabeçadas.	helmet	0	D	303	M7 188; RR 864; DE 52		auto
+hd4865	6	8 de março de 1926	1926	Afonso Costa na SDN	Afonso Costa preside a uma assembleia da Sociedade das Nações.	scroll	0	D	303	M3 55; OM2 ~281; RR 874; HG 1910		auto
+hd4866	6	27 de março de 1926	1926	Contra o fascismo	A Seara Nova organiza uma semana contra o fascismo.	book	0	D	303	M6 630; DE 216		auto
+hd4867	6	maio de 1926	1926	Congresso comunista	O II Congresso do PCP é interrompido pelo golpe.	ballot	0	D	303			a confirmar
+hd4891	6	29 de maio de 1926	1926	Bernardino demite-se	O Presidente Bernardino Machado aceita a demissão do governo.	ballot	0	D	306	20A ~145		auto
+hd4892	6	30 de maio de 1926	1926	Mendes Cabeçadas	O comandante Mendes Cabeçadas recebe todos os poderes.	helmet	0	D	306	M7 188; 20A 140; OM2 ~281; RR 855		auto
+hd4894	6	1 de junho de 1926	1926	A conferência de Coimbra	Os chefes militares reconciliam-se em Coimbra.	helmet	0	D	307	M7 254; OM2 ~197; RR 864; DE 52		auto
+hd4895	6	2 de junho de 1926	1926	Salazar sai	Salazar entra para o governo e sai dias depois.	coin	0	D	307	M7 188; RR 864; HG 1974; TG 294		auto
+hd4897	6	6 de junho de 1926	1926	O desfile da vitória	As tropas desfilam em Lisboa.	helmet	0	D	307	M7 362; DE 342		auto
+hd4898	6	14 de junho de 1926	1926	O programa da Ditadura	A Ditadura apresenta o seu programa.	scroll	0	D	307	M7 188; RR 864; DE 52		auto
+hd4900	6	22 de junho de 1926	1926	A censura começa	Os jornais recebem ordem de submeter as provas à censura.	paper	0	D	308			a confirmar
+hd4901	6	29 de junho de 1926	1926	Gomes da Costa no poder	Gomes da Costa acumula chefia do governo e do Estado.	helmet	0	D	308	M6 558; M7 272; OM2 ~254; HG 1933		auto
+hd4902	6	24 de julho de 1926	1926	Salazar e a reforma fiscal	Salazar preside a uma comissão de reforma tributária.	coin	0	D	308			a confirmar
+hd4903	6	agosto de 1926	1926	A Polícia Especial	É criada a Polícia Especial de Lisboa.	helmet	0	D	308	M3 106		auto
+hd4905	6	30 de setembro de 1926	1926	Os adversários	A Ditadura adota uma postura de tolerância tática.	scroll	0	D	308			a confirmar
+hd4906	6	13 de outubro de 1926	1926	João Belo	O ministro das Colónias reorganiza a administração colonial.	map	0	D	308	M3 583; M7 336; OM2 ~194; RR 867		auto
+hd4908	6	23 de outubro de 1926	1926	O Estatuto do Indígena	A Ditadura promulga o Estatuto Político, Civil e Criminal dos Indígenas.	scroll	0	D	308	M3 592; M7 ~303; OM2 ~326; RR 1190		auto
+hd4910	6	29 e 30 de novembro de 1926	1926	Carmona presidente interino	Carmona assume as funções de Presidente.	helmet	0	D	309			a confirmar
+hd4911	6	dezembro de 1926	1926	Ordem Nova	É fundada a revista Ordem Nova, antiliberal e antidemocrática.	paper	0	D	309			a confirmar
 6.03	6	1927	1927	A revolta de fevereiro	Republicanos revoltam-se no Porto e em Lisboa contra a ditadura militar.	flame	0	D	309	M7 ~233, ~230; M8 ~338; OM2 ~338, 339; RR 866, 1188; DE 35, 207		
+hd4912	6	5 de janeiro de 1927	1927	A polícia de informações	É criada uma polícia de informações em Lisboa.	helmet	0	D	309	M7 218		auto
+hd4918	6	15 de fevereiro de 1927	1927	Funcionários demitidos	São demitidos os funcionários públicos envolvidos na revolta de fevereiro.	scroll	0	D	309			a confirmar
+hd4921	6	16 de fevereiro de 1927	1927	Os deportados	Os opositores implicados na revolta são deportados.	ship	0	D	310	M2 369; M6 550; M7 218; OM2 ~233		auto
+hd4922	6	10 de março de 1927	1927	A Presença	Sai em Coimbra o primeiro número da revista Presença.	paper	0	D	310	HG 1917; DE 126		auto
+hd4923	6	26 de março de 1927	1927	Polícia no Porto	É criada uma polícia de informações no Porto.	helmet	0	D	310			a confirmar
+hd4926	6	17 de junho de 1927	1927	Decretos de junho	A Ditadura promulga várias medidas.	scroll	0	D	310	M8 ~338; OM2 228		auto
+hd4927	6	30 de junho de 1927	1927	O relatório de Salazar	Salazar entrega o relatório da reforma tributária.	coin	0	D	310	M7 188; OM2 339		auto
+hd4928	6	12 de agosto de 1927	1927	O golpe dos Fifis	Integralistas tentam um golpe dentro da Ditadura.	flame	0	D	310			a confirmar
+hd4930	6	2 de novembro de 1927	1927	A Seara Nova fechada	A polícia fecha a Seara Nova.	paper	0	D	310	M7 ~230		auto
+hd4931	6	1 de dezembro de 1927	1927	Manifestação de estudantes	Estudantes manifestam-se no Largo de São Domingos.	flame	0	D	310	M7 210; HG 1949; DE 296		auto
+hd4933	6	21 de dezembro de 1927	1927	Os artigos de Salazar	Salazar escreve no Novidades sobre as finanças.	paper	0	D	311	M7 188		auto
 6.04	6	1928	1928	Salazar nas Finanças	Um professor de Coimbra torna-se ministro das Finanças, com poderes sobre todos os gastos.	coin	1	D	311	M7 186, 168; OM2 312; RR 872		
 6.05	6	1928	1928	Carmona Presidente	O general Óscar Carmona é eleito Presidente, sem adversário.	scroll	0	D	311	M7 186, 168; M8 ~338; OM2 ~336, ~340; RR 873		
+hd4935	6	3 de janeiro de 1928	1928	Salazar contra Sinel de Cordes	Salazar critica a política do ministro das Finanças.	paper	0	D	311			a confirmar
+hd4937	6	15 de fevereiro de 1928	1928	O ensino religioso	Satisfazem-se exigências dos católicos no ensino.	church	0	D	311			a confirmar
+hd4938	6	março de 1928	1928	Salazar professor	Salazar continua a ensinar em Coimbra e a escrever.	book	0	D	311			a confirmar
+hd4940	6	17 de março de 1928	1928	Extinções	A Ditadura extingue vários organismos.	scroll	0	D	311	M7 120		auto
+hd4941	6	25 de março de 1928	1928	Eleição de Carmona	Carmona é eleito Presidente sem adversários.	ballot	0	D	312	RR 1160		auto
+hd4942	6	abril-junho de 1928	1928	Cortes no ensino	Fecham-se escolas e faculdades para poupar.	book	0	D	312	M4 235; M5 482; M7 120; OM2 ~329		auto
+hd4944	6	27 de abril de 1928	1928	Vicente de Freitas	Toma posse o governo do general Vicente de Freitas.	ballot	0	D	312	M7 204; M8 ~340; DE 199		auto
+hd4945	6	28 de maio de 1928	1928	O 28 de Maio celebrado	Celebra-se o segundo aniversário da Revolução Nacional.	flag	0	D	312			a confirmar
+hd4946	6	5 de junho de 1928	1928	Uma conspiração	A polícia desmantela uma conspiração.	flame	0	D	312	M7 120		auto
+hd4947	6	6 de junho de 1928	1928	A nota de Salazar	Uma nota oficiosa de Salazar anuncia o equilíbrio das contas.	coin	0	D	312	M7 220; OM2 312; DE 245		auto
+hd4948	6	9 de junho de 1928	1928	Salazar e os militares	Salazar fala aos oficiais no Quartel-General.	helmet	0	D	312			a confirmar
+hd4950	6	15 de junho de 1928	1928	O condicionamento industrial	Começa o condicionamento industrial.	factory	0	D	312			a confirmar
+hd4951	6	20 e 21 de julho de 1928	1928	Revolta de julho	Nova revolta militar republicana falha.	flame	0	D	312	M7 220		auto
+hd4953	6	9 de outubro de 1928	1928	Penalizações	São definidas as penas para os revoltosos.	scroll	0	D	312	M2 303; M4 ~103; M6 632; M7 ~284		auto
+hd4954	6	22 de outubro de 1928	1928	O empréstimo externo	Falha outro empréstimo externo.	coin	0	D	312	RR 1188		auto
+hd4956	6	6 de dezembro de 1928	1928	O trabalho forçado	A Ditadura mantém o trabalho forçado nas colónias.	scroll	0	D	312	M7 188		auto
+hd4957	6	9 de dezembro de 1928	1928	Descontentamento	Uma manifestação de descontentamento é reprimida.	flame	0	D	312	OM2 ~255		auto
+hd4958	6	11 de abril de 1929	1929	O condicionamento	Proíbem-se novas fábricas sem autorização.	factory	0	D	312			a confirmar
+hd4960	6	21 de abril de 1929	1929	A reorganização do PCP	O PCP reorganiza-se na clandestinidade.	ballot	0	D	313	M7 382; DE 82		auto
+hd4962	6	junho-julho de 1929	1929	A Portaria dos Sinos	Uma portaria sobre os sinos causa crise no governo.	church	0	D	313	M7 220; OM2 ~340; RR 874		auto
+hd4964	6	1929	1929	Ivens Ferraz	O general Ivens Ferraz forma governo.	ballot	0	D	313	M8 ~340		auto
+hd4966	6	5 de agosto de 1929	1929	O cardeal Cerejeira	Gonçalves Cerejeira torna-se patriarca de Lisboa.	church	0	D	314			a confirmar
+hd4968	6	21 de agosto de 1929	1929	As bases	A Ditadura aprova bases para reformas.	scroll	0	D	314	M7 ~142; OM2 ~320; RR 891; DE 228		auto
+hd4969	6	12 de setembro de 1929	1929	Os filhos de Mussolini	Os filhos de Mussolini visitam Portugal.	crown	0	D	314	OM2 ~320; RR 888; HG 1933		auto
+hd4971	6	5 de outubro de 1929	1929	O 5 de Outubro	A oposição aproveita as comemorações da República.	flag	0	D	314			a confirmar
+hd4972	6	16 outubro de 1929	1929	Carmona em viagem	Carmona viaja ao estrangeiro.	crown	0	D	314	M4 300; M7 96; OM2 ~344		auto
+hd4973	6	21 de outubro de 1929	1929	Apoio a Salazar	Faz-se uma manifestação de apoio a Salazar.	flag	0	D	314	M7 408		auto
+hd4975	6	30 de outubro de 1929	1929	Morre António José de Almeida	Morre o antigo Presidente da República.	ballot	0	D	314	M7 ~284; RR 877; HG 1727		auto
 6.06	6	1930	1930	A União Nacional	O regime cria o seu partido único e o Acto Colonial.	scroll	0	D	314	M7 ~284, 274; M8 344; OM2 ~245, ~343; RR 913, 1188; DE 35, 304		
+hd4976	6	1930	1930	O crédito de Angola	O conflito sobre o crédito em Angola reforça Salazar.	coin	0	D	314	M7 222; M8 ~340; OM2 ~340; RR 871		auto
+hd4979	6	fevereiro-março de 1930	1930	Protestos coloniais	Colonos protestam pelas dificuldades económicas.	flame	0	D	315	M7 ~284; OM2 385; RR 854		auto
+hd4980	6	março-abril de 1930	1930	Reuniões pelo país	Fazem-se reuniões que preparam a União Nacional.	ballot	0	D	315	HG 1933		auto
+hd4981	6	maio de 1930	1930	O trabalho forçado	Portugal não ratifica a convenção contra o trabalho forçado.	scroll	0	D	315			a confirmar
+hd4984	6	28 de maio de 1930	1930	O 4.º aniversário	Desfile militar e discurso de Salazar.	flag	0	D	316	M7 ~284; OM2 ~295; RR 854; HG 1807		auto
+hd4986	6	3 de junho de 1930	1930	A campanha do trigo	A Ditadura lança a Campanha do Trigo.	grapes	0	D	316			a confirmar
+hd4987	6	17 de junho de 1930	1930	Conspiração desmantelada	É desmantelada uma conspiração.	flame	0	D	316			a confirmar
+hd4989	6	30 de julho de 1930	1930	A União Nacional	Anuncia-se a criação da União Nacional.	ballot	0	D	316	M7 ~284; M8 ~340; OM2 ~295; RR 854		auto
+hd4991	6	1930	1930	O PRP ilegal	É ilegalizado o Partido Republicano Português.	ballot	0	D	317			a confirmar
+hd4992	6	13 de dezembro de 1930	1930	A Liga 28 de Maio	O regime tenta enquadrar os seus apoiantes mais radicais.	flag	0	D	317			a confirmar
+hd4993	6	19 de dezembro de 1930	1930	Simpatias fascistas	Carmona condecora Mussolini.	crown	0	D	317			a confirmar
 6.07	6	1931	1931	A revolta da Madeira	Uma revolta na Madeira, nos Açores e na Guiné é vencida pelo regime.	flame	0	D	318	M7 224, 222; M8 ~180; OM2 339, 423; RR 866, 878		
+hd4995	6	14 de fevereiro de 1931	1931	O condicionamento alargado	O condicionamento estende-se a toda a indústria.	factory	0	D	318			a confirmar
+hd4996	6	25 de fevereiro de 1931	1931	Greves comunistas	Começam greves coordenadas pelo PCP.	factory	0	D	318			a confirmar
+hd4997	6	4 de abril de 1931	1931	O Diário da Manhã	Começa a publicar-se o Diário da Manhã, órgão do regime.	paper	0	D	318	M7 224; HG 1933; DE 158		auto
+hd4998	6	abril-maio de 1931	1931	Revoltas nas ilhas	Revoltas na Madeira, Açores e Guiné.	flame	0	D	318	M7 168		auto
+hd4999	6	17 de maio de 1931	1931	Contra os revoltosos	O regime tenta desacreditar os revoltosos.	paper	0	D	318			a confirmar
+hd5001	6	19 de maio de 1931	1931	Fechos	As autoridades fecham associações.	scroll	0	D	318	M7 170		auto
+hd5002	6	28 de maio de 1931	1931	O 5.º aniversário	Desfile militar no aniversário do 28 de Maio.	flag	0	D	318			a confirmar
+hd5003	6	8 de junho de 1931	1931	Recuo tático	O regime cede aos protestos.	scroll	0	D	318	M7 104		auto
+hd5004	6	30 de julho de 1931	1931	A Polícia Internacional	A polícia de informações passa para o Ministério do Interior.	helmet	0	D	318			a confirmar
+hd5005	6	26 de agosto de 1931	1931	Revolta de agosto	Mais uma revolta falha em Lisboa.	flame	0	D	318	HG 1949		auto
+hd5006	6	2 de setembro de 1931	1931	A Comissão Inter-Sindical	Os comunistas criam a Comissão Inter-Sindical.	factory	0	D	318	M6 680; M7 ~233; HG 1933		auto
+hd5007	6	24 de setembro de 1931	1931	As corporações	Prepara-se a organização corporativa.	factory	0	D	318	M7 204; 20A ~249; RR 889		auto
+hd5009	6	9 de outubro de 1931	1931	O Conselho Político Nacional	É criado o Conselho Político Nacional.	ballot	0	D	319			a confirmar
 6.08	6	1932	1932	Salazar no poder	Salazar torna-se presidente do Conselho de Ministros.	scroll	1	D	319	M7 270, 268; OM2 ~295, ~307; RR 871, 872; HG 1933; DE 35, 83; TG 297, 316		
+hd5012	6	1 de janeiro de 1932	1932	Boas relações com a Igreja	A Ditadura mantém boas relações com a Igreja.	church	0	D	319			a confirmar
+hd5013	6	fevereiro de 1932	1932	A Revolução	Começa o diário Revolução, dos nacional-sindicalistas.	paper	0	D	319	M7 ~233; M8 ~340; OM2 ~299; RR 883		auto
+hd5014	6	1932	1932	Greves operárias	Continuam as greves operárias.	factory	0	D	319	M7 226		auto
+hd5015	6	27 de abril de 1932	1932	Salazar condecorado	Salazar recebe a Grã-Cruz do Império Colonial.	crown	0	D	319			a confirmar
+hd5017	6	28 de maio de 1932	1932	O 6.º aniversário	Comemora-se o 28 de Maio.	flag	0	D	320	M7 ~195		auto
+hd5018	6	24 de junho de 1932	1932	Domingos de Oliveira sai	O chefe do governo deixa o lugar a Salazar.	ballot	0	D	320	M7 192; OM2 ~343; DE 35		auto
+hd5020	6	julho de 1932	1932	Duarte Pacheco	Duarte Pacheco é nomeado ministro das Obras Públicas.	bridge	0	D	320	M7 254; OM2 ~313; RR 882; DE 70		auto
+hd5022	6	agosto de 1932	1932	D. Manuel II sepultado	Os restos de D. Manuel II chegam a Portugal.	crown	0	D	320			a confirmar
+hd5023	6	20 de agosto de 1932	1932	Decreto de agosto	O governo de Salazar promulga um decreto sobre a ordem pública.	scroll	0	D	320			a confirmar
+hd5024	6	30 de setembro de 1932	1932	As Obras Públicas	Criam-se serviços de obras públicas.	bridge	0	D	320	M7 254; OM2 ~295; RR 882; DE 70		auto
+hd5025	6	12 de novembro de 1932	1932	Os dirigentes da UN	São divulgados os dirigentes da União Nacional.	ballot	0	D	320	OM2 ~335		auto
+hd5026	6	23 de novembro de 1932	1932	O discurso de Salazar	Salazar discursa na posse da UN.	ballot	0	D	320			a confirmar
+hd5028	6	24 de dezembro de 1932	1932	O culto de Salazar	A imprensa constrói a imagem de Salazar.	paper	0	D	321	RR 881; HG 1933; TG 336; DE 120		auto
 6.09	6	1933	1933	O Estado Novo	Uma nova constituição consagra o regime. Nasce também a polícia política.	scroll	1	D	321	M7 ~284, 281; M8 ~342, 210; 20A 164, ~161; OM2 ~145, 293; RR 882, 924; HG 1933		
 6.10	6	1933	1933	Sem sindicatos livres	O Estatuto do Trabalho Nacional proíbe os sindicatos livres e cria a PVDE.	factory	0	W,D	321	M7 146; OM2 ~295; RR 894, 903; HG 1933; DE 199, 237		
+hd5030	6	23 de janeiro de 1933	1933	O fim da PVDE política	É extinta a polícia antiga e prepara-se a PVDE.	helmet	0	D	321	M4 294; M7 281; M8 32; 20A 140		auto
+hd5031	6	18 de fevereiro de 1933	1933	Os nacional-sindicalistas	O Movimento Nacional-Sindicalista organiza-se.	flag	0	D	321	M7 282; OM2 ~344; RR 883; HG 1933		auto
+hd5032	6	24 de fevereiro de 1933	1933	As entrevistas de António Ferro	Lança-se em grande tiragem o livro de entrevistas a Salazar.	book	0	D	321	M3 396; M7 292; M8 26; OM1 ~289		auto
+hd5034	6	19 de março de 1933	1933	O plebiscito	Plebiscito aprova a Constituição.	ballot	0	D	322	M7 ~233; M8 ~178		auto
+hd5038	6	7 de julho de 1933	1933	Medidas de julho	O governo decide medidas de ordem pública.	scroll	0	D	322			a confirmar
+hd5039	6	agosto de 1933	1933	As milícias	Milícias fascistas agridem opositores.	flame	0	D	322	M7 184; RR 883; HG 1933		auto
+hd5040	6	29 de agosto de 1933	1933	A PVDE	É criada a Polícia de Vigilância e Defesa do Estado.	helmet	0	D	322	M4 294; M7 281; M8 32; 20A 140		auto
+hd5043	6	23 de setembro de 1933	1933	Rolão Preto	Divergências com os nacional-sindicalistas.	flag	0	D	323	M7 ~233; OM2 ~344; RR 883; HG 1933		auto
+hd5044	6	25 de setembro de 1933	1933	O SPN	É criado o Secretariado de Propaganda Nacional, dirigido por António Ferro.	paper	0	D	323	M7 292; OM2 ~311; RR 884; HG 1933		auto
+hd5046	6	26 de outubro de 1933	1933	Propaganda Nacional	Salazar discursa na posse do SPN.	paper	0	D	323	M7 292; OM2 ~333; RR 884; HG 1933		auto
+hd5047	6	27 de outubro de 1933	1933	Revolta de outubro	Falha uma revolta militar republicana.	flame	0	D	323	M7 274; RR 894; DE 199		auto
+hd5048	6	6 de novembro de 1933	1933	O Tribunal Militar Especial	É criado o Tribunal Militar Especial.	scroll	0	D	323	M3 578; M7 ~288; OM2 ~325; HG 155-139 a.C.		auto
+hd5049	6	10 de novembro de 1933	1933	A Acção Católica	É criada a Acção Católica Portuguesa.	church	0	D	324			a confirmar
+hd5050	6	3 de dezembro de 1933	1933	O congresso desportivo	Encerramento espetacular de um congresso desportivo.	flag	0	D	324			a confirmar
 6.11	6	1934	1934	O 18 de Janeiro	Greve geral revolucionária contra a proibição dos sindicatos livres, sobretudo na Marinha Grande.	factory	1	D	324	M7 238, 408; DE 199		
+hd5052	6	28 de janeiro de 1934	1934	Os nacional-sindicalistas	Sessão pública dos nacional-sindicalistas em São Carlos.	flag	0	D	324	M7 238; DE 357		auto
+hd5054	6	fevereiro de 1934	1934	Submissão	Os nacional-sindicalistas são pressionados a submeter-se.	flag	0	D	324	M7 238; OM2 ~344; RR 1188		auto
+hd5056	6	abril de 1934	1934	Bastidores	Conflito de bastidores entre o Presidente e Salazar.	crown	0	D	324	HG 1949		auto
+hd5057	6	26 de maio de 1934	1934	Congresso da UN	I Congresso da União Nacional.	ballot	0	D	324	M8 136; TG 335		auto
+hd5058	6	junho de 1934	1934	Exposição Colonial	Abre no Porto a I Exposição Colonial Portuguesa.	map	0	D	324	M7 238; OM2 ~344; RR 913; DE 25		auto
+hd5059	6	15 de agosto de 1934	1934	O Conselho Corporativo	É criado o Conselho Corporativo.	factory	0	D	324			a confirmar
+hd5062	6	16 de dezembro de 1934	1934	As eleições de dezembro	Primeiras eleições para a Assembleia Nacional.	ballot	0	D	325	M7 238; DE 22		auto
+hd5063	6	14 de fevereiro de 1935	1935	Carmona reeleito	Carmona é reeleito.	ballot	0	D	325	M7 259		auto
+hd5064	6	27 de abril de 1935	1935	O aniversário de Salazar	Homenagens a Salazar.	flag	0	D	325			a confirmar
+hd5066	6	1 de maio de 1935	1935	O 1.º de Maio corporativo	O regime tenta apropriar-se do 1.º de Maio.	factory	0	D	326	M3 590; M7 ~303; DE 374		auto
+hd5067	6	13 de maio de 1935	1935	Funcionários afastados	São aposentados funcionários contrários ao regime.	scroll	0	D	326	HG 1727		auto
+hd5068	6	21 de maio de 1935	1935	Sociedades secretas proibidas	A maçonaria e as sociedades secretas são ilegalizadas.	scroll	0	D	326			a confirmar
+hd5069	6	13 de junho de 1935	1935	A FNAT	É criada a Federação Nacional para a Alegria no Trabalho.	factory	0	D	326	M7 286; RR 895; HG 1911		auto
+hd5070	6	10 de setembro de 1935	1935	Golpe falhado	Mais uma tentativa de golpe falha.	flame	0	D	327	M7 226		auto
+hd5071	6	11 de novembro de 1935	1935	Prisões	A PVDE prende dirigentes do PCP.	flame	0	D	327	M3 ~140; M7 238; HG 1727; DE 330		auto
 6.12	6	1936	1936	O Tarrafal	Abre em Cabo Verde o campo de concentração para presos políticos.	flame	1	D	327	M7 410; RR 904		
 6.13	6	1936	1936	A Mocidade e a Legião	O regime cria a Mocidade Portuguesa e a Legião Portuguesa. Os marinheiros revoltam-se no Tejo.	flag	0	D	327	M7 282, 244; OM2 ~299, ~344; RR 886, 901; DE 199		
 6.57	6	1936	1936	A guerra de Espanha	Rebenta a guerra civil em Espanha. O regime de Salazar apoia Franco, com voluntários, facilidades na fronteira e propaganda.	swords	0	D	327	M7 ~291; OM2 ~309, ~344; RR 917; DE 158; TG 334		
+hd5074	6	11 de maio de 1936	1936	Salazar na Guerra	Salazar assume interinamente a pasta da Guerra.	helmet	0	D	327			a confirmar
+hd5076	6	1936	1936	O 10.º aniversário	Grandes comemorações do 28 de Maio.	flag	0	D	328			a confirmar
+hd5077	6	8 de julho de 1936	1936	O regime jurídico	Define-se o regime jurídico de vários organismos.	scroll	0	D	328	M7 252; RR 912		auto
+hd5079	6	20 de julho de 1936	1936	Morre Sanjurjo	Morre em Cascais o general Sanjurjo.	plane	0	D	328	DE 120		auto
+hd5083	6	28 de agosto de 1936	1936	O comício anticomunista	Realiza-se um grande comício anticomunista.	flag	0	D	328	M7 238; OM2 ~299; RR 885; DE 372		auto
+hd5084	6	8 de setembro de 1936	1936	A revolta dos marinheiros	Marinheiros revoltam-se no Tejo contra o apoio a Franco.	ship	0	D	328			a confirmar
+hd5085	6	14 de setembro de 1936	1936	O juramento	Os funcionários têm de jurar repúdio ao comunismo.	scroll	0	D	328			a confirmar
+hd5088	6	23 de outubro de 1936	1936	Relações cortadas	Portugal suspende relações com a República espanhola.	scroll	0	D	329	M7 184; RR 885		auto
+hd5089	6	29 de outubro de 1936	1936	O Tarrafal recebe presos	Chegam os primeiros presos ao Tarrafal.	flame	0	D	329			a confirmar
+hd5090	6	6 de novembro de 1936	1936	A situação internacional	O regime prepara-se para a crise internacional.	helmet	0	D	329	M7 298; OM2 345; RR 931		auto
+hd5092	6	15 de novembro de 1936	1936	Sessão da MP	A Mocidade Portuguesa faz uma sessão de cinema.	flag	0	D	330	HG 1933; DE 199		auto
 6.14	6	1937	1937	O atentado	Uma bomba explode perto de Salazar quando chega à missa, em Lisboa. Sai ileso.	flame	0	D	331	M7 235; RR 1188; DE 199, 371; TG 337		
+hd5094	6	fevereiro de 1937	1937	Duplicidade diplomática	O regime mantém boas relações com todos os lados.	scroll	0	D	330	M7 238; HG 1949; DE 371		auto
+hd5095	6	1937	1937	As Casas dos Pescadores	São criadas as Casas dos Pescadores.	ship	0	D	330	M7 238; RR 896; HG 1934		auto
+hd5096	6	17 de maio de 1937	1937	A Lei de Bases	Lei sobre o ensino.	book	0	D	330	M7 262		auto
+hd5097	6	18 de maio de 1937	1937	Mobilização	Fase de grande mobilização do regime.	flag	0	D	330			a confirmar
+hd5099	6	19 de junho de 1937	1937	Salazar visto de fora	Autores estrangeiros escrevem sobre Salazar.	book	0	D	331	M2 300; M3 63; M7 ~303; OM1 121		auto
+hd5102	6	agosto-setembro de 1937	1937	Mortes no Tarrafal	Morrem presos no Tarrafal.	flame	0	D	332			a confirmar
+hd5103	6	novembro de 1937	1937	A PVDE modernizada	A polícia política moderniza-se.	helmet	0	D	332	M7 290		auto
+hd5104	6	janeiro de 1938	1938	Contestação militar	Há contestação nas Forças Armadas.	helmet	0	D	332			a confirmar
+hd5105	6	27 de março de 1938	1938	Nota oficiosa	Mais uma nota oficiosa do governo.	paper	0	D	332	M4 426; M7 244; OM2 ~335; RR 913		auto
+hd5106	6	27 de abril de 1938	1938	A Assembleia Nacional	A Assembleia Nacional toma decisões.	ballot	0	D	332	OM1 ~582; OM2 395; TG 149		auto
+hd5107	6	28 de abril de 1938	1938	Reconhecimento de Franco	Portugal reconhece oficialmente o governo de Franco.	scroll	0	D	332	M7 578; DE 151		auto
+hd5108	6	28 e 29 de maio de 1938	1938	Homenagem militar	Centenas de oficiais homenageiam Salazar.	helmet	0	D	332	RR 901		auto
+hd5110	6	30 de outubro de 1938	1938	Eleições de 1938	Nova eleição de deputados.	ballot	0	D	332	M7 262; TG 321		auto
+hd5111	6	dezembro de 1938	1938	A Juventude Hitleriana	Dirigentes da Juventude Hitleriana visitam Lisboa.	flag	0	D	332	M3 ~152; M7 244; RR 886; HG 1940		auto
+hd5112	6	26 de fevereiro de 1938	1938	Apoio popular	O regime organiza manifestações de apoio.	flag	0	D	332			a confirmar
+hd5113	6	17 de março de 1938	1938	O Pacto Ibérico	Salazar assina com Espanha o tratado de amizade e não-agressão.	scroll	0	D	332	M1 ~12; M7 ~332; OM2 345; HG 1940		auto
+hd5114	6	1 de abril de 1938	1938	Madrid cai	As forças de Franco tomam Madrid.	flag	0	D	332	RR 887; DE 476		auto
+hd5115	6	14 de abril de 1938	1938	O convite recusado	Portugal recusa aderir a um pacto.	scroll	0	D	332			a confirmar
+hd5116	6	19 de maio de 1938	1938	O desfile em Madrid	Participam portugueses no Desfile da Vitória.	flag	0	D	332	RR 887		auto
+hd5117	6	28 de maio de 1938	1938	Comemorações	Comemora-se o 28 de Maio.	flag	0	D	333	M7 ~376; RR 904; DE 308		auto
+hd5118	6	17 de agosto de 1938	1938	Relações com a Alemanha	Mantém-se o bom relacionamento com a Alemanha.	scroll	0	D	333	M2 86; M7 432		auto
+hd5121	6	14 de dezembro de 1938	1938	A organização corporativa	Decreto sobre a organização da economia.	factory	0	D	334	M4 ~16; RR 891; HG 1933		auto
 6.15	6	1939	1939	Neutralidade	Começa a Segunda Guerra Mundial e Portugal declara-se neutral.	map	0			M7 320, 306; OM2 ~348; RR 30, 908; HG 1911; DE 137, 155; TG 334		
 6.16	6	1940	1940	O Mundo Português	Uma grande exposição em Belém celebra a história do país. Lisboa é porto de refugiados da guerra.	palace	1	D	335	M7 ~291, 244; RR 918, 1093; HG 1933		
 6.17	6	1940	1940	A Concordata	O Estado assina um acordo com a Santa Sé.	church	0	D	334	M7 270; M8 ~342, 264; 20A 504; OM2 ~304, ~308; RR 911, 929; HG 1933		
+hd5123	6	25 de maio de 1940	1940	A Concordata aprovada	A Assembleia aprova a Concordata.	church	0	D	334	M2 307; M7 270; M8 ~342; OM2 ~402		auto
+hd5124	6	2 de junho de 1940	1940	Guimarães	Começam em Guimarães as comemorações dos centenários.	castle	0	D	334	M7 ~291; OM2 ~346; RR 871; HG 1940		auto
+hd5126	6	12 de junho de 1940	1940	A neutralidade ibérica	Portugal e Espanha declaram-se neutrais.	scroll	0	D	335	M7 306; M8 ~342; OM2 ~348; RR 1188		auto
+hd5127	6	27 de agosto de 1940	1940	Racionamento	Medidas económicas de guerra.	bell	0	D	335	M1 64; M3 351; M7 360; OM1 ~606		auto
+hd5128	6	2 de dezembro de 1940	1940	Fim das comemorações	Encerram as Comemorações do Duplo Centenário.	flag	0	D	335	M7 ~291; OM2 ~346; RR 931; HG 1940		auto
+hd5129	6	19 de abril de 1941	1941	Doutor por Oxford	Oxford dá a Salazar um doutoramento honoris causa.	book	0	D	335	M7 365		auto
+hd5131	6	28 de abril de 1941	1941	O aniversário de Salazar	Homenagens no aniversário de Salazar.	flag	0	D	337			a confirmar
+hd5132	6	11 de junho de 1941	1941	A invasão da URSS	O regime reage à invasão da URSS.	swords	0	D	337	M7 328; RR 932		auto
+hd5133	6	novembro de 1941	1941	Protesto estudantil	Estudantes protestam contra as propinas.	flame	0	D	337			a confirmar
+hd5134	6	27 de novembro de 1941	1941	Greve na Covilhã	Os operários têxteis da Covilhã fazem greve.	factory	0	D	337	M7 365; OM2 ~236; RR 909		auto
 6.18	6	1942	1942	Timor ocupado	Tropas japonesas invadem Timor, apesar da neutralidade portuguesa.	helmet	0	W,D	336	M7 320; OM2 ~348; RR 920, 1188		
 6.19	6	1942	1942	Bento Gonçalves	O secretário-geral do PCP morre no campo do Tarrafal.	flame	0	W	336	M7 ~380	Só confirmado no vol. VII do Mattoso.	
+hd5135	6	8 de fevereiro de 1942	1942	Carmona reeleito	Carmona é reeleito sem adversário.	ballot	0	D	337			a confirmar
+hd5137	6	9 de março de 1942	1942	As estruturas corporativas	Novo decreto sobre as estruturas corporativas.	factory	0	D	336			a confirmar
+hd5138	6	31 de março de 1942	1942	O bloqueio	Portugal protesta contra o bloqueio aliado.	ship	0	D	336			a confirmar
+hd5140	6	abril de 1942	1942	Mobilização	O regime mobiliza a sociedade civil.	flag	0	D	336	M7 330; DE 61		auto
+hd5141	6	25 de junho de 1942	1942	Defesa económica	Salazar discursa sobre a defesa económica e moral.	coin	0	D	336	TG 321		auto
+hd5142	6	4 de julho de 1942	1942	Ferreira Soares morto	O militante comunista Ferreira Soares é morto pela PVDE.	flame	0	D	336			a confirmar
+hd5143	6	23 e 29 de julho de 1942	1942	Os sindicatos nacionais	Salazar fala aos sindicatos nacionais.	factory	0	D	336	M7 354		auto
+hd5144	6	agosto de 1942	1942	A MP na Alemanha	Dirigentes da Mocidade Portuguesa visitam a Alemanha.	flag	0	D	336			a confirmar
+hd5145	6	outubro-novembro de 1942	1942	As greves de 1942	Greves da Carris alastram a outras empresas de Lisboa.	factory	0	D	336	M7 ~326		auto
+hd5147	6	1 de novembro de 1942	1942	Os candidatos	A lista única da União Nacional é apresentada.	ballot	0	D	337			a confirmar
+hd5148	6	5 de novembro de 1942	1942	Manifestações proibidas	Uma nota oficiosa condena as manifestações.	paper	0	D	337			a confirmar
+hd5149	6	dezembro de 1942	1942	Centros de cultura	Criam-se centros para divulgar os ideais do regime.	book	0	D	337	M3 344; M4 ~104; M7 384; 20A 140		auto
 6.20	6	1943	1943	As Lajes	Portugal, neutral na guerra, cede aos Aliados a base das Lajes, nos Açores.	plane	1	D	337	M7 ~376, 379; OM2 ~348; RR 920, 1188; HG 1949; DE 10, 208		
+hd5150	6	13 de janeiro de 1943	1943	Morre Paulo José Dias	Morre no Tarrafal um preso político.	flame	0	D	337	M4 242; M7 377; OM2 ~406; TG 77		auto
+hd5151	6	fevereiro de 1943	1943	A unidade antifascista	A oposição organiza-se contra o regime.	ballot	0	D	337	M7 ~356		auto
+hd5153	6	27 de abril de 1943	1943	Descontentamento	Grande descontentamento com o regime.	flame	0	D	338			a confirmar
+hd5154	6	29 de maio de 1943	1943	Propaganda	O regime multiplica a propaganda.	paper	0	D	338			a confirmar
+hd5155	6	junho-agosto de 1943	1943	Greves rurais	Greves no Alentejo e Ribatejo alastram ao país.	factory	0	D	338			a confirmar
+hd5156	6	17 de agosto de 1943	1943	O acordo das Lajes	Portugal e o Reino Unido acordam o uso das Lajes.	plane	0	D	338	M5 ~453; M7 386; OM2 ~348; RR 1188		auto
+hd5157	6	30 de agosto de 1943	1943	Decreto de agosto	Salazar sistematiza várias disposições.	scroll	0	D	338			a confirmar
+hd5158	6	30 de outubro de 1943	1943	Os acordos militares	Comenta-se o acordo militar com os aliados.	scroll	0	D	338	M7 386; DE 86		auto
+hd5160	6	15 de novembro de 1943	1943	Morre Duarte Pacheco	O ministro Duarte Pacheco morre num acidente de viação.	bridge	0	D	339	M7 574; RR 923; DE 69		auto
+hd5161	6	23 de novembro de 1943	1943	Os Estados Unidos e os Açores	Os EUA mostram interesse nos Açores.	plane	0	D	339	M7 386; DE 86		auto
+hd5162	6	dezembro de 1943	1943	O MUNAF	Cria-se o Movimento de Unidade Nacional Antifascista.	ballot	0	D	339	M7 382; DE 286		auto
 6.21	6	1944	1944	O volfrâmio	Pressionado pelos Aliados, Portugal deixa de vender volfrâmio à Alemanha.	gold	0	D	339	M7 ~376, 369; RR 920; DE 171		
+hd5163	6	fevereiro de 1944	1944	Protestos	Protestos contra a escassez e os preços.	flame	0	D	339			a confirmar
+hd5164	6	23 de fevereiro de 1944	1944	Adaptação cosmética	O regime faz ajustes de fachada.	scroll	0	D	339	M7 390		auto
+hd5165	6	março de 1944	1944	O volfrâmio	Salazar recusa ainda as exigências aliadas.	factory	0	D	340			a confirmar
+hd5166	6	maio de 1944	1944	Greves de maio	Greves em várias localidades.	factory	0	D	340			a confirmar
+hd5167	6	25 de maio de 1944	1944	Congresso da UN	II Congresso da União Nacional.	ballot	0	D	340	M7 374; TG 338		auto
+hd5168	6	28 de maio de 1944	1944	O 28 de Maio	Mais um aniversário do 28 de Maio.	flag	0	D	340	M6 439; M7 377; OM2 ~353; RR 923		auto
+hd5169	6	1 de junho de 1944	1944	O volfrâmio suspenso	Portugal suspende a venda de volfrâmio.	factory	0	D	340			a confirmar
+hd5171	6	10 de junho de 1944	1944	O Dia da Raça	Comemorações do 10 de Junho.	flag	0	D	340	M3 144; M4 289; M7 390; 20A ~145		auto
+hd5172	6	junho de 1944	1944	Otimismo	A oposição acredita no fim do regime.	ballot	0	D	340			a confirmar
+hd5173	6	28 de novembro de 1944	1944	Os Estados Unidos	O regime reconhece a liderança americana.	scroll	0	D	340	M7 ~332; 20A ~145; DE 199		auto
+hd5174	6	dezembro de 1944	1944	Acção direta	Preparam-se meios de ação contra o regime.	flame	0	D	340	M7 390; DE 195		auto
+hd5175	6	26 de dezembro de 1944	1944	A industrialização	A corrente industrialista ganha força.	factory	0	D	340	M7 377; RR 957		auto
 6.22	6	1945	1945	O MUD e a PIDE	A oposição organiza-se no Movimento de Unidade Democrática; nasce a PIDE.	scroll	0	D	341	M7 390, ~284; 20A 140, 9; OM2 ~348; RR 916, 938; HG 1807; DE 199, 478		
+hd5176	6	janeiro de 1945	1945	Golpe desmantelado	É desmantelado um golpe planeado por militares.	flame	0	D	340			a confirmar
+hd5178	6	março de 1945	1945	A Lei do Fomento Industrial	É aprovada a Lei do Fomento e Reorganização Industrial.	factory	0	D	341	M7 379; OM2 395; RR 957; DE ~285		auto
+hd5179	6	abril de 1945	1945	Greves rurais	Greves de trabalhadores rurais no Ribatejo e Alentejo.	factory	0	D	341			a confirmar
+hd5180	6	3 de maio de 1945	1945	O luto por Hitler	O regime decreta luto pela morte de Hitler.	flag	0	D	341	M7 396		auto
+hd5182	6	8 e 9 de maio de 1945	1945	A vitória aliada	Celebra-se a vitória aliada.	flag	0	D	341	M2 297; M7 414; RR 934; HG 1961		auto
+hd5183	6	19 de maio de 1945	1945	Manifestações	Manifestações organizadas pelo regime.	flag	0	D	341	M7 362; OM2 ~302; RR 895		auto
+hd5184	6	junho de 1945	1945	O regime resiste	Salazar mantém-se, contra a esperança da oposição.	scroll	0	D	341	M7 ~314		auto
+hd5185	6	agosto de 1945	1945	Norton de Matos	Falha um golpe contra o regime.	flame	0	D	342	DE 478		auto
+hd5186	6	5 de outubro de 1945	1945	O 5 de Outubro	Manifestações pela República em Lisboa e Porto.	flag	0	D	342			a confirmar
+hd5188	6	10 de outubro de 1945	1945	As exigências do MUD	O MUD exige liberdades ao governo.	ballot	0	D	342			a confirmar
+hd5189	6	18 de outubro de 1945	1945	Abertura	O regime anuncia eleições antecipadas.	ballot	0	D	342			a confirmar
+hd5192	6	11 de novembro de 1945	1945	Eleições de 1945	A oposição desiste das eleições por falta de liberdade.	ballot	0	D	342			a confirmar
+hd5193	6	novembro de 1945	1945	Greves de novembro	Greves por aumentos salariais.	factory	0	D	342			a confirmar
+hd5194	6	janeiro de 1946	1946	Protestos de 1946	Protestos por melhores condições de vida e pela democracia.	flame	0	D	342	M8 ~342		auto
+hd5195	6	31 de janeiro de 1946	1946	O 31 de Janeiro	Manifestações pela democracia em Lisboa e no Porto.	flag	0	D	342			a confirmar
+hd5197	6	1 de fevereiro de 1946	1946	Presos do Tarrafal libertados	Chegam a Lisboa e são libertados 110 presos do Tarrafal.	ship	0	D	343			a confirmar
+hd5199	6	27 de abril de 1946	1946	Os 18 anos de Salazar	O regime celebra Salazar.	flag	0	D	343	M7 384; HG 1955; DE 171		auto
+hd5200	6	8 de maio de 1946	1946	A derrota do Eixo	Milhares manifestam-se no aniversário da vitória aliada.	flag	0	D	343	HG 1955; DE 271		auto
+hd5201	6	13 de maio de 1946	1946	Fátima e o regime	A coroação de Nossa Senhora de Fátima mostra a ligação entre o regime e a Igreja.	church	0	D	343	M3 574; RR 672		auto
+hd5202	6	junho de 1946	1946	A Junta Militar	Militares e civis criam uma junta contra o regime.	helmet	0	D	343	M7 384		auto
+hd5203	6	22 de julho de 1946	1946	A Time	A revista Time publica um artigo crítico sobre Salazar.	paper	0	D	343	M3 260; M5 4; M7 442		auto
+hd5204	6	julho de 1946	1946	Congresso do PCP	IV Congresso do PCP, na Lousã.	ballot	0	D	343	RR 672		auto
+hd5206	6	3 de agosto de 1946	1946	Pedido à ONU	Portugal pede para entrar na ONU.	scroll	0	D	344	HG 1955; DE 478		auto
+hd5207	6	27 de agosto de 1946	1946	As oposições e a ONU	A oposição toma posição sobre a candidatura à ONU.	ballot	0	D	344	HG 1955		auto
+hd5208	6	4 de setembro de 1946	1946	A resposta à URSS	O regime responde às críticas soviéticas.	scroll	0	D	344			a confirmar
+hd5210	6	dezembro de 1946	1946	Greves de dezembro	Greves em centros industriais, piscatórios e mineiros.	factory	0	D	344			a confirmar
+hd5211	6	29 de dezembro de 1946	1946	O funeral de Abel Salazar	O funeral do cientista oposicionista é uma manifestação.	flag	0	D	344			a confirmar
+hd5212	6	janeiro de 1947	1947	Greves de janeiro	Greves por salários coordenadas pelo PCP.	factory	0	D	344			a confirmar
+hd5214	6	março de 1947	1947	Associações de estudantes	Associações de estudantes desafiam a proibição.	book	0	D	345	M5 700; DE 478		auto
+hd5215	6	4 de abril de 1947	1947	Greve nos estaleiros	Os operários dos estaleiros fazem greve.	factory	0	D	345			a confirmar
+hd5216	6	10 de abril de 1947	1947	A Abrilada de 1947	Oficiais de alta patente são presos por conspiração.	helmet	0	D	345			a confirmar
+hd5217	6	abril de 1947	1947	Greves de abril	Greves por salários e horário.	factory	0	D	345			a confirmar
+hd5218	6	2 de maio de 1947	1947	Carmona marechal	Carmona é promovido a marechal.	helmet	0	D	345			a confirmar
+hd5219	6	maio-junho de 1947	1947	Repressão em Lisboa	A polícia carrega sobre os estudantes de Lisboa.	flame	0	D	345	M7 ~510; M8 344; OM2 ~335; HG 1917		auto
+hd5222	6	junho de 1947	1947	Funcionários demitidos	São demitidos funcionários públicos, entre eles 26 professores universitários.	scroll	0	D	346			a confirmar
+hd5223	6	julho de 1947	1947	Greves no Alentejo	Greves de operários agrícolas alentejanos.	factory	0	D	346			a confirmar
+hd5224	6	outubro de 1947	1947	Bento de Jesus Caraça	O matemático é afastado da universidade.	book	0	D	346	M7 382		auto
+hd5225	6	24 de dezembro de 1947	1947	Marques Godinho	Morre na prisão o general Marques Godinho.	flame	0	D	346	20A 140; OM2 59; RR 983; DE 478		auto
 6.23	6	1948	1948	O MUD proibido	O regime ilegaliza o Movimento de Unidade Democrática.	scroll	0	W,D	346	M7 457, 399; M8 140; RR 957; HG 1949; DE 478		
+hd5226	6	11 de janeiro de 1948	1948	As mulheres do regime	Mulheres apoiantes do regime manifestam-se.	flag	0	D	346			a confirmar
+hd5227	6	27 de janeiro de 1948	1948	O Plano Marshall	Portugal recusa inicialmente a ajuda do Plano Marshall.	coin	0	D	346	M7 ~472; RR 935; HG 1949; TG 328		auto
+hd5229	6	janeiro de 1948	1948	A família de Godinho	A família do general acusa o regime.	flame	0	D	346	M7 384		auto
+hd5230	6	fevereiro de 1948	1948	Os EUA e as Lajes	Novo acordo sobre as Lajes com os EUA.	plane	0	D	346	M7 453		auto
+hd5231	6	março de 1948	1948	O regime refeito	O regime ultrapassa as dificuldades do pós-guerra.	scroll	0	D	346	M7 399		auto
+hd5232	6	abril de 1948	1948	Os vinte anos de Salazar	A UN celebra os vinte anos de Salazar no governo.	flag	0	D	346			a confirmar
+hd5234	6	27 de junho de 1948	1948	Morre Bento Caraça	Morre o matemático Bento de Jesus Caraça.	book	0	D	347			a confirmar
+hd5235	6	10 de julho de 1948	1948	O MUD acusado	O governo acusa o MUD de ligações comunistas.	ballot	0	D	347	M7 373; DE 315		auto
+hd5236	6	julho-outubro de 1948	1948	A candidatura de Norton	Norton de Matos candidata-se à presidência.	ballot	0	D	347	M3 557; M7 90		auto
+hd5238	6	25 de setembro de 1948	1948	O Plano Marshall aceite	Portugal integra o Plano Marshall.	coin	0	D	347	RR 957; HG 1949; TG 328		auto
+hd5239	6	dezembro de 1948	1948	Carmona recandidata-se	Carmona volta a candidatar-se.	ballot	0	D	348			a confirmar
 6.24	6	1949	1949	A NATO	Portugal é um dos países fundadores da Aliança Atlântica.	map	1	D	348	M7 328, 455; OM2 ~353; RR 31, 935; HG 1949; DE 64, 65; TG 328		
 6.25	6	1949	1949	Norton de Matos	O general candidata-se pela oposição e desiste por falta de liberdade.	ballot	0	D	348	M7 390, 386; 20A ~136; RR 939, 940; DE 481		
 6.26	6	1949	1949	Egas Moniz	O neurologista recebe o primeiro Prémio Nobel atribuído a um português.	book	0	W,D	348	OM2 ~308, ~333; RR 833, 1188; HG 1949		
+hd5241	6	fevereiro de 1949	1949	Norton desiste	Norton de Matos desiste por falta de liberdade.	ballot	0	D	348			a confirmar
+hd5243	6	abril de 1949	1949	O MND	A oposição procura manter o seu espaço.	ballot	0	D	348	M7 390; 20A ~136; OM2 ~352; HG 1949		auto
+hd5244	6	7 de novembro de 1949	1949	António Ferro sai	António Ferro deixa o SPN.	paper	0	D	348	M7 ~291; OM2 ~350		auto
+hd5245	6	13 novembro de 1949	1949	Eleições de 1949	A UN elege todos os deputados.	ballot	0	D	348			a confirmar
+hd5246	6	dezembro de 1949	1949	Greves rurais	Greves rurais no Alentejo e Ribatejo.	factory	0	D	348			a confirmar
+hd5247	6	27 de fevereiro de 1950	1950	Goa reclamada	A Índia reclama Goa.	map	0	D	348	M7 514; M8 344; OM2 385		auto
+hd5248	6	3 de maio de 1950	1950	Cunhal julgado	Começa o julgamento de Álvaro Cunhal.	flame	0	D	348			a confirmar
+hd5249	6	julho de 1950	1950	O MDN protesta	O Movimento Nacional Democrático protesta contra prisões.	ballot	0	D	348			a confirmar
+hd5250	6	dezembro de 1950	1950	Estudantes proibidos	O governo proíbe iniciativas estudantis.	book	0	D	348			a confirmar
 6.27	6	1951	1951	Craveiro Lopes	Morre Carmona; o Acto Colonial dá lugar às «províncias ultramarinas».	scroll	0	D	349	M7 ~284, 270; 20A ~136; OM2 ~306; RR 945, 985; DE 208, 480		
+hd5252	6	16 de janeiro de 1951	1951	Eisenhower em Lisboa	O general Eisenhower visita Portugal.	helmet	0	D	349			a confirmar
+hd5254	6	28 de maio de 1951	1951	O 25.º aniversário	Comemora-se o 28 de Maio.	flag	0	D	349			a confirmar
+hd5255	6	3 de junho de 1951	1951	As oposições divididas	A oposição divide-se nas eleições presidenciais.	ballot	0	D	349	HG 1955		auto
+hd5257	6	3 de julho de 1951	1951	Rui Luís Gomes	O candidato da oposição é agredido.	flame	0	D	350	20A ~136		auto
+hd5259	6	novembro de 1951	1951	O funeral de Carmona	Funeral nacional de Carmona.	crown	0	D	350	M6 8; M7 562; HG 1961; TG 337		auto
+hd5260	6	21 de dezembro de 1951	1951	Castelo do Bode	Inaugura-se a barragem de Castelo do Bode.	bridge	0	D	350			a confirmar
+hd5262	6	6 de janeiro de 1952	1952	Presos pela PIDE	A PIDE prende opositores.	flame	0	D	350	M7 ~523		auto
+hd5263	6	fevereiro de 1952	1952	A reunião da NATO	Reúne-se em Lisboa o Conselho da NATO.	stars	0	D	350	M7 4		auto
+hd5264	6	maio de 1952	1952	Greves alentejanas	Greves de assalariados agrícolas.	factory	0	D	350			a confirmar
 6.28	6	1953	1953	O Plano de Fomento	Começa o primeiro plano de investimento em barragens, estradas e indústria.	factory	0	D	350	M7 566, 365; M8 344; OM2 319, 395; RR 957, 1189; TG 257	O Em Datas regista em 1952 a lei que lançou as bases do plano.	
+hd5267	6	janeiro de 1953	1953	A Índia insiste	A Índia fecha a sua missão em Lisboa.	map	0	D	350			a confirmar
+hd5268	6	fevereiro de 1953	1953	Batepá	Protestos contra o trabalho forçado em São Tomé são reprimidos violentamente.	flame	0	D	350			a confirmar
+hd5269	6	27 de abril de 1953	1953	O 25.º ano de Salazar	Te Deum pelos 25 anos de Salazar no governo.	church	0	D	350	DE 181		auto
+hd5271	6	27 de junho de 1953	1953	Fim do Império Colonial	As colónias passam a chamar-se províncias ultramarinas.	map	0	D	351	M7 ~560; OM2 319		auto
+hd5272	6	8 de novembro de 1953	1953	Eleições de 1953	A UN elege todos os deputados.	ballot	0	D	351			a confirmar
+hd5273	6	dezembro de 1953	1953	A Índia pressiona	A Índia pressiona Portugal.	map	0	D	351			a confirmar
 6.29	6	1954	1954	Dadrá e Nagar-Aveli	A Índia ocupa os dois enclaves portugueses.	castle	0	W,D	352	M7 514; OM2 ~380		
+hd5274	6	26 de janeiro de 1954	1954	Reformas no ultramar	O regime responde às denúncias internacionais.	scroll	0	D	351			a confirmar
+hd5275	6	1 de maio de 1954	1954	O 1.º de Maio	Manifestações do 1.º de Maio.	factory	0	D	351			a confirmar
+hd5276	6	maio-julho de 1954	1954	Catarina Eufémia	Durante uma greve, a ceifeira Catarina Eufémia é morta pela GNR.	flame	0	D	351	M7 8		auto
+hd5278	6	julho de 1954	1954	A UPA	Surge a UPA, primeiro movimento de libertação de Angola.	flag	0	D	352	M7 ~506; M8 87; TG 337; DE 17		auto
+hd5280	6	agosto de 1954	1954	A Grã-Bretanha	A Grã-Bretanha mantém a aliança.	scroll	0	D	352	M7 ~506; TG 337		auto
+hd5281	6	9 de agosto de 1954	1954	A PIDE reorganizada	A PIDE é reorganizada.	helmet	0	D	352			a confirmar
+hd5282	6	10 de agosto de 1954	1954	Dirigentes presos	Dirigentes do MND são presos.	flame	0	D	352	M1 388; M7 ~506; HG 1955; TG 337		auto
+hd5283	6	outubro de 1954	1954	Dadrá	Portugal leva a questão de Dadrá ao Tribunal de Haia.	scroll	0	D	352	M7 ~506; TG 337		auto
 6.30	6	1955	1955	Nas Nações Unidas	Portugal é admitido na ONU.	map	1	D	353	M7 365; 20A 54, 41; OM2 ~380; RR 935, 988; HG 1949; DE 61, 159		
+hd5284	6	2 de janeiro de 1955	1955	Morre Norton de Matos	Morre o general Norton de Matos.	helmet	0	D	352	M7 404; DE 45		auto
+hd5285	6	5 de janeiro de 1955	1955	Contestação	O regime tenta travar a contestação.	scroll	0	D	353			a confirmar
+hd5286	6	11 de fevereiro de 1955	1955	O cardeal Cerejeira	25 anos de Cerejeira como patriarca.	church	0	D	353			a confirmar
+hd5287	6	maio de 1955	1955	Greve dos pescadores	Os pescadores fazem greve.	ship	0	D	353	M7 539		auto
+hd5288	6	julho-agosto de 1955	1955	Contestação militar	Movimentos de contestação nos quartéis.	helmet	0	D	353			a confirmar
+hd5289	6	14 de dezembro de 1955	1955	Na ONU	Portugal entra na ONU.	stars	0	D	353	M7 ~512; RR 1189; HG 1955; DE 159		auto
 6.31	6	1956	1956	PAIGC e MPLA	Nascem os movimentos de libertação da Guiné e Cabo Verde e de Angola.	flag	0	W,D	353	DE 480	Só confirmado no Dicionário Enciclopédico; a data de fundação do MPLA é discutida pelos historiadores.	
+hd5290	6	12 de março de 1956	1956	A repressão reforçada	Reforça-se a capacidade repressiva do regime.	helmet	0	D	353			a confirmar
+hd5292	6	março de 1956	1956	Greves	Greves por salários.	factory	0	D	353			a confirmar
+hd5293	6	abril de 1956	1956	Congresso da MP	II Congresso da Mocidade Portuguesa.	flag	0	D	353			a confirmar
+hd5294	6	1956	1956	Solução pacífica	Divulga-se um documento sobre a solução pacífica do problema político.	paper	0	D	354	M7 523; HG 1955; DE 481		auto
+hd5295	6	1 de maio de 1956	1956	O 1.º de Maio	Comemorações do 1.º de Maio.	factory	0	D	354			a confirmar
+hd5296	6	junho de 1956	1956	Greves de junho	Onda de greves na região de Lisboa.	factory	0	D	354	M7 262		auto
+hd5297	6	18 de julho de 1956	1956	A RTP	São aprovados os estatutos da RTP.	tv	0	D	354	M3 596; RR 969; DE 23		auto
+hd5298	6	julho de 1956	1956	Contra a censura	Jornalistas e advogados protestam contra a censura.	paper	0	D	354	M7 523		auto
+hd5299	6	22 de agosto de 1956	1956	As corporações	São instituídas as corporações.	factory	0	D	354	HG 1961; DE 373		auto
+hd5300	6	19 de setembro de 1956	1956	O PAIGC	Amílcar Cabral funda o PAIGC.	flag	0	D	354	20A ~47; OM1 ~624; HG 1961; DE ~11		auto
+hd5302	6	dezembro-maio de 1956	1956	Protestos universitários	Protestos estudantis nas três universidades.	flame	0	D	354			a confirmar
 6.32	6	1957	1957	A televisão	A RTP começa as emissões regulares.	tv	1	D	354	RR 967, 990; DE 278		
+hd5303	6	janeiro-fevereiro de 1957	1957	Portugal na ONU	A ONU discute as colónias portuguesas.	stars	0	D	354			a confirmar
+hd5305	6	março de 1957	1957	Os advogados	72 advogados protestam contra as prisões.	scroll	0	D	354			a confirmar
+hd5306	6	1 de maio de 1957	1957	O 1.º de Maio	Greves no Dia do Trabalhador.	factory	0	D	354			a confirmar
+hd5307	6	agosto de 1957	1957	Vitórias operárias	Trabalhadores conseguem conquistas.	factory	0	D	354			a confirmar
+hd5308	6	5 e 6 outubro de 1957	1957	Congresso Republicano	Começa em Aveiro o I Congresso Republicano.	ballot	0	D	354			a confirmar
+hd5310	6	25 de outubro de 1957	1957	Henrique Galvão	Henrique Galvão e António Sérgio apoiam a oposição.	ballot	0	D	355			a confirmar
+hd5311	6	3 de novembro de 1957	1957	Eleições de 1957	A UN elege todos os deputados.	ballot	0	D	355			a confirmar
 6.33	6	1958	1958	Humberto Delgado	O «general sem medo» desafia o regime nas eleições presidenciais.	ballot	1	D	355	M7 327, ~327; 20A ~142, ~136; RR 946, 947; HG 1949; DE 199, 482		
 6.34	6	1958	1958	Américo Tomás	O candidato do regime é declarado vencedor contra Humberto Delgado.	ballot	0	W,D	355	M7 523; 20A ~136; OM2 ~326; RR 277; DE 305		
+hd5312	6	27 de abril de 1958	1958	30 anos de Salazar	A UN celebra os trinta anos de Salazar no governo.	flag	0	D	355			a confirmar
+hd5313	6	1 de maio de 1958	1958	O 1.º de Maio de 1958	Comemorações do 1.º de Maio.	factory	0	D	355			a confirmar
+hd5315	6	2 de maio de 1958	1958	Craveiro Lopes afastado	Salazar não reconduz Craveiro Lopes.	crown	0	D	355	M7 578; 20A ~136; OM2 ~354; RR 945		auto
+hd5318	6	junho de 1958	1958	Greves políticas	Greves de natureza política.	factory	0	D	356			a confirmar
+hd5319	6	13 de julho de 1958	1958	O bispo do Porto	D. António Ferreira Gomes escreve a Salazar a criticar o regime.	church	0	D	356	M7 528; RR 947		auto
+hd5320	6	agosto de 1958	1958	Compromisso	O regime procura equilíbrio interno.	scroll	0	D	356	M7 570; M8 344; RR 957		auto
+hd5321	6	18 de dezembro de 1958	1958	A conspiração de Delgado	É desmantelada uma conspiração de Humberto Delgado.	flame	0	D	356			a confirmar
+hd5323	6	dezembro de 1958	1958	Greve em Leixões	Greve vitoriosa dos portuários de Leixões e Póvoa.	factory	0	D	357			a confirmar
 6.35	6	1959	1959	O Metro e o Cristo Rei	Abrem o Metropolitano de Lisboa e o santuário de Cristo Rei.	train	0	D	358	OM2 ~314; RR 958		
 6.36	6	1959	1959	Pidjiguiti	A repressão de uma greve no porto de Bissau mata dezenas de estivadores.	flame	0	W,D	357	M7 514; 20A ~47		
+hd5325	6	janeiro de 1959	1959	A petição	Milhares assinam uma petição a Salazar.	paper	0	D	357	HG 1961		auto
+hd5326	6	1 de março de 1959	1959	Os católicos	45 personalidades católicas criticam o regime.	church	0	D	357			a confirmar
+hd5328	6	11 de março de 1959	1959	A Sé	São presos os envolvidos na Revolta da Sé.	flame	0	D	358	M7 539; DE 482		auto
+hd5330	6	27 de abril de 1959	1959	Homenagens	A UN organiza homenagens.	flag	0	D	358	M7 586; OM1 ~88		auto
+hd5331	6	17 de maio de 1959	1959	Cristo Rei	Inaugura-se o santuário de Cristo Rei.	church	0	D	358	RR 958		auto
+hd5332	6	3 de agosto de 1959	1959	Pidjiguiti	A greve dos estivadores de Bissau é reprimida a tiro.	flame	0	D	358			a confirmar
+hd5334	6	29 de agosto de 1959	1959	A lei eleitoral	O regime muda a eleição do Presidente.	ballot	0	D	358			a confirmar
+hd5335	6	outubro de 1959	1959	Aquilino Ribeiro	Aquilino Ribeiro é processado por um livro.	book	0	D	358	M7 ~530; OM2 ~306; HG 1949		auto
+hd5336	6	22 de novembro de 1959	1959	Delgado em Londres	Humberto Delgado chega a Londres.	ballot	0	D	358			a confirmar
 6.37	6	1960	1960	A EFTA	Portugal é fundador da Associação Europeia de Comércio Livre.	map	0	D	358	M7 478; RR 958, 1058; HG 1807; TG 328, 329	O Em Datas trata a adesão à EFTA em 1959, quando o tratado foi negociado.	
 6.38	6	1960	1960	A fuga de Peniche	Álvaro Cunhal e outros dirigentes comunistas fogem da prisão de Peniche.	castle	0	W,D	358	M7 382, 539; RR 1189; DE 482		
+hd5339	6	abril de 1960	1960	Despedimentos	Trabalhadores protestam contra despedimentos.	factory	0	D	358			a confirmar
+hd5341	6	1 de maio de 1960	1960	O 1.º de Maio de 1960	Manifestações em várias localidades.	factory	0	D	359	M7 539		auto
+hd5342	6	junho de 1960	1960	Agostinho Neto preso	Agostinho Neto é preso em Angola.	flame	0	D	359			a confirmar
+hd5344	6	14 de agosto de 1960	1960	Morre Jaime Cortesão	Morre o historiador Jaime Cortesão.	book	0	D	359	M3 351; OM1 ~211; OM2 ~236; HG 1502		auto
+hd5345	6	setembro de 1960	1960	O PAIGC reclama	O PAIGC exige a autodeterminação.	flag	0	D	359			a confirmar
+hd5346	6	5 de outubro de 1960	1960	O 5 de Outubro	O regime retira espaço à oposição.	flag	0	D	359			a confirmar
+hd5347	6	novembro de 1960	1960	Mobilização	O regime mobiliza a população.	flag	0	D	359	M7 514; OM2 ~370; HG 1509		auto
+hd5349	6	21 de novembro de 1960	1960	O Banco Mundial	Portugal adere ao Banco Mundial.	coin	0	D	360	M6 678; M7 582; 20A 328; OM2 ~332		auto
+hd5350	6	6 de dezembro de 1960	1960	Os movimentos em Londres	Os movimentos de libertação reúnem-se em Londres.	flag	0	D	360			a confirmar
+hd5351	6	15 de dezembro de 1960	1960	A ONU condena	A ONU aprova uma resolução contra Portugal.	stars	0	D	360			a confirmar
+hd5352	6	dezembro de 1960	1960	A Baixa do Cassange	Revolta contra a cultura obrigatória do algodão em Angola.	flame	0	D	360			a confirmar
 6.39	6	1961	1961	O ano terrível	Assalto ao paquete Santa Maria, início da guerra em Angola e perda de Goa, Damão e Diu.	helmet	1	D	360	M7 ~580, ~560; M8 346, ~282; 20A 69, 67; OM2 ~356, 357; RR 947, 949; HG 1961		
 6.58	6	1961	1961	A Abrilada	O ministro da Defesa, Botelho Moniz, e parte da chefia militar tentam afastar Salazar. O golpe falha sem um tiro.	helmet	0	D	360	OM2 ~356; M8 18, 346; 20A 49		
+hd5353	6	15 de janeiro de 1961	1961	A Igreja	A hierarquia católica toma posição.	church	0	D	360	M7 ~8; RR 947		auto
+hd5355	6	janeiro de 1961	1961	Estudantes de Lisboa	Protestos na Academia de Lisboa.	flame	0	D	360			a confirmar
+hd5358	6	27 de fevereiro de 1961	1961	Delgado no Brasil	Delgado defende a luta armada.	flame	0	D	361	M7 536; M8 78		auto
+hd5359	6	março de 1961	1961	Cunhal	Álvaro Cunhal torna-se secretário-geral do PCP.	ballot	0	D	361			a confirmar
+hd5362	6	30 de abril de 1961	1961	A imprensa e Angola	A imprensa fala dos levantamentos em Angola.	paper	0	D	362			a confirmar
+hd5364	6	6 de setembro de 1961	1961	O Estatuto do Indígena	É abolido o Estatuto do Indígena.	scroll	0	D	362	M7 ~8; 20A 69; OM2 ~366; RR 952		auto
+hd5366	6	13 de outubro de 1961	1961	Amílcar Cabral escreve	Amílcar Cabral escreve ao governo português.	paper	0	D	362			a confirmar
+hd5367	6	10 de novembro de 1961	1961	O desvio do avião	Opositores desviam um avião da TAP e lançam panfletos.	plane	0	D	362	OM2 ~356; RR 1189; HG 1961; DE 482		auto
+hd5368	6	novembro de 1961	1961	A oposição desiste	A oposição desiste das eleições.	ballot	0	D	362			a confirmar
+hd5370	6	19 de dezembro de 1961	1961	José Dias Coelho	O militante comunista José Dias Coelho é morto pela PIDE.	flame	0	D	363	DE 237		auto
+hd5371	6	31 de dezembro de 1961	1961	Delgado entra	Humberto Delgado entra clandestinamente em Portugal.	flame	0	D	363	M7 ~548; M8 83; 20A 41; OM2 ~356		auto
 6.40	6	1962	1962	A crise académica	Os estudantes de Lisboa e de Coimbra enfrentam o regime.	book	1	D	363	M7 541, 539; RR 980; DE 482		
 6.41	6	1962	1962	A FRELIMO	É fundada em Dar es Salaam a Frente de Libertação de Moçambique.	flag	0	W,D	364	M7 562; 20A ~47, 45		
 6.59	6	1962	1962	A revolta de Beja	Na noite de Ano Novo, civis e militares da oposição assaltam o quartel de Beja. O ataque falha e morre o subsecretário de Estado do Exército.	flame	0	D	363	M7 ~530; M8 346; OM2 ~356; DE 482		
+hd5372	6	janeiro de 1962	1962	Manifestações no Porto	Pequenas manifestações no Porto são reprimidas.	flame	0	D	363			a confirmar
+hd5374	6	9 de março de 1962	1962	O Encontro dos Estudantes	Começa em Coimbra o I Encontro Nacional de Estudantes.	book	0	D	363			a confirmar
+hd5375	6	12 de março de 1962	1962	A Rádio Portugal Livre	A oposição começa a emitir de Argel.	tv	0	D	363	M7 ~560; RR 958		auto
+hd5379	6	6 de abril de 1962	1962	O GATT	Portugal adere ao GATT.	coin	0	D	364	M7 478; OM2 ~400		auto
+hd5380	6	13 de abril de 1962	1962	Reformas	O regime responde às pressões.	scroll	0	D	364			a confirmar
+hd5381	6	27 de abril de 1962	1962	O ultramar	Medidas para diminuir a contestação colonial.	map	0	D	364			a confirmar
+hd5382	6	28 de abril de 1962	1962	Greve dos mineiros	Os mineiros fazem greve.	factory	0	D	364			a confirmar
+hd5383	6	maio de 1962	1962	O 1.º de Maio de 1962	Grande manifestação em Lisboa.	factory	0	D	364			a confirmar
+hd5385	6	8 de maio de 1962	1962	O 8 de Maio	Milhares manifestam-se contra o regime.	flag	0	D	364			a confirmar
+hd5388	6	novembro de 1962	1962	A OIT	A legislação corporativa é criticada.	factory	0	D	364			a confirmar
 6.42	6	1963	1963	A emigração	Centenas de milhares partem «a salto» para França e para a Alemanha.	train	0		365	M7 420; OM2 ~323; RR 961		
+hd5390	6	23 de janeiro de 1963	1963	A guerra na Guiné	Começa a luta armada na Guiné-Bissau.	swords	0	D	365			a confirmar
+hd5391	6	7 de março de 1963	1963	Isabel Aboim Inglês	Morre a professora oposicionista.	book	0	D	365			a confirmar
+hd5393	6	1 de maio de 1963	1963	O 1.º de Maio de 1963	Manifestações em várias localidades.	factory	0	D	365			a confirmar
+hd5394	6	27 de agosto de 1963	1963	Manifestação do regime	Manifestação de apoio no Terreiro do Paço.	flag	0	D	365			a confirmar
 6.43	6	1964	1964	Três frentes	A guerra colonial alarga-se à Guiné e a Moçambique.	helmet	1	D	365	M7 582, 541; M8 346; 20A 49, ~47; OM2 357, ~378; RR 954; HG 1966		
+hd5396	6	fevereiro de 1964	1964	A OIT condena	A OIT condena o sistema corporativo.	factory	0	D	365			a confirmar
+hd5397	6	abril de 1964	1964	A ASP	Tito de Morais e Mário Soares criam a Acção Socialista Portuguesa.	ballot	0	D	366	M3 ~150; M7 386; M8 346; 20A 140		auto
+hd5398	6	1 de maio de 1964	1964	Greves	Greves em várias zonas.	factory	0	D	366			a confirmar
+hd5399	6	9 de julho de 1964	1964	O ensino	O regime alarga o ensino.	book	0	D	366			a confirmar
+hd5400	6	setembro de 1964	1964	A guerra em Moçambique	Começa a luta armada em Moçambique.	swords	0	D	366			a confirmar
+hd5402	6	25 de novembro de 1964	1964	A OUA	A OUA reconhece o MPLA.	flag	0	D	366	M7 420		auto
+hd5403	6	11 de dezembro de 1964	1964	Manifesto angolano	Angolanos exilados divulgam um manifesto.	paper	0	D	366	M7 566; DE 482		auto
 6.44	6	1965	1965	Delgado assassinado	Humberto Delgado é morto pela PIDE perto da fronteira espanhola.	flame	1	D	366	M7 541; 20A 49; OM2 ~358; RR 970, 1189; DE 199, 482		
+hd5404	6	janeiro de 1965	1965	As associações de estudantes	O governo retira poderes às associações.	book	0	D	366			a confirmar
+hd5405	6	fevereiro-abril de 1965	1965	Delgado regressa	Humberto Delgado regressa clandestinamente.	flame	0	D	366			a confirmar
+hd5406	6	18 de fevereiro de 1965	1965	Erros e fracassos	Salazar discursa sobre os erros da política.	book	0	D	366	OM1 105; TG 337		auto
+hd5407	6	19 de maio de 1965	1965	Os advogados	A Ordem dos Advogados denuncia os abusos da PIDE.	scroll	0	D	366	M7 ~496		auto
+hd5409	6	maio de 1965	1965	O prémio a Luandino	A Sociedade de Escritores premeia Luandino Vieira e é extinta.	book	0	D	367			a confirmar
+hd5411	6	junho de 1965	1965	As consequências	O governo procura evitar as consequências.	scroll	0	D	367			a confirmar
+hd5412	6	25 de julho de 1965	1965	Américo Tomás reeleito	O Colégio Eleitoral reelege Américo Tomás.	ballot	0	D	367	M7 268; 20A ~138; OM2 357; DE 289		auto
+hd5414	6	setembro de 1965	1965	A Casa dos Estudantes do Império	A PIDE fecha a Casa dos Estudantes do Império.	book	0	D	367			a confirmar
+hd5416	6	4 de outubro de 1965	1965	Católicos contra a guerra	Ativistas católicos tomam posição contra a guerra.	church	0	D	368	M7 542		auto
+hd5417	6	7 de novembro de 1965	1965	Eleições de 1965	A UN elege todos os deputados.	ballot	0	D	368			a confirmar
+hd5419	6	dezembro de 1965	1965	Greves	Greves em várias localidades.	factory	0	D	368			a confirmar
 6.45	6	1966	1966	A ponte sobre o Tejo	É inaugurada a ponte que liga Lisboa à margem sul, hoje Ponte 25 de Abril.	bridge	1	D	369	OM2 ~316; RR 1189		
 6.46	6	1966	1966	A UNITA	Jonas Savimbi funda a UNITA, em Angola.	flag	0	W,D	368	20A 49	Só confirmado em 20 Anos de Democracia.	
+hd5420	6	janeiro de 1966	1966	Estudantes na Suíça	Estudantes portugueses no estrangeiro protestam.	book	0	D	368			a confirmar
+hd5423	6	28 de maio de 1966	1966	O 40.º aniversário	Comemora-se o 28 de Maio.	flag	0	D	369			a confirmar
+hd5424	6	6 de agosto de 1966	1966	A ponte Salazar	É inaugurada a ponte sobre o Tejo.	bridge	0	D	369	HG 1966		auto
+hd5425	6	24 de setembro de 1966	1966	A PIDE reforçada	A PIDE reforça os seus poderes.	helmet	0	D	369			a confirmar
+hd5426	6	outubro de 1966	1966	Conferência em Toronto	Conferência internacional sobre Portugal.	scroll	0	D	369			a confirmar
+hd5427	6	4 de novembro de 1966	1966	O Código Civil	Novo Código Civil.	scroll	0	D	369			a confirmar
 6.47	6	1967	1967	As cheias	Cheias na região de Lisboa matam centenas de pessoas.	bell	0		370	M7 542; RR 964		
+hd5429	6	22 de fevereiro de 1967	1967	O regime e o mundo	O regime mantém apoios internacionais.	scroll	0	D	370	M3 ~33		auto
+hd5431	6	julho de 1967	1967	Greves nos transportes	Greves nos transportes de Lisboa e Porto.	factory	0	D	370			a confirmar
 6.48	6	1968	1968	Marcelo Caetano	Salazar cai de uma cadeira e é substituído por Marcelo Caetano.	scroll	1	D	370	M7 566, ~552; M8 18, 17; 20A 368, 164; OM2 ~264, ~311; RR 924, 927; DE 42		
 6.49	6	1968	1968	Spínola na Guiné	O general Spínola é nomeado governador da Guiné.	helmet	0	W,D	370	M7 ~548; RR 978		
+hd5432	6	janeiro-fevereiro de 1968	1968	Estudantes	Os estudantes organizam iniciativas contra o regime.	book	0	D	370	M7 542; M8 348; RR 1000		auto
+hd5433	6	19 de março de 1968	1968	Mário Soares deportado	Mário Soares é deportado para São Tomé.	ship	0	D	370	M1 41; M3 ~150		auto
+hd5434	6	abril de 1968	1968	Os pescadores	Os pescadores de Matosinhos lutam por melhores condições.	ship	0	D	370	M1 ~53; M2 ~304; 20A ~211; OM2 ~325		auto
+hd5435	6	maio de 1968	1968	Protestos	Protestos estudantis.	flame	0	D	370	M7 ~556		auto
+hd5436	6	junho-julho de 1968	1968	Greve	Greve por melhores salários.	factory	0	D	370	M7 542		auto
+hd5437	6	julho de 1968	1968	Cabora Bassa	Salazar decide construir a barragem de Cabora Bassa.	bridge	0	D	370	OM2 ~314; RR 978; HG 1807		auto
+hd5439	6	17 de julho de 1968	1968	O MPLA	A OUA reconhece o MPLA.	flag	0	D	370			a confirmar
+hd5440	6	agosto-setembro de 1968	1968	A queda de Salazar	Salazar cai de uma cadeira no Estoril e sofre um hematoma cerebral.	crown	0	D	370			a confirmar
+hd5442	6	15 de novembro de 1968	1968	O Estado Social	O governo cria novas leis sociais.	scroll	0	D	370	M1 ~53; M7 365; RR 989		auto
+hd5443	6	novembro de 1968	1968	Mário Soares regressa	Mário Soares regressa a Portugal.	ballot	0	D	370			a confirmar
+hd5445	6	dezembro de 1968	1968	Contestação	O regime não consegue travar a contestação.	flame	0	D	371			a confirmar
 6.50	6	1969	1969	A primavera marcelista	Eleições com oposição e nova crise académica em Coimbra. A esperança de abertura dura pouco.	ballot	1	D	371	M7 ~552, ~550; 20A 147, ~145; OM2 ~408; RR 972, 985		
 6.51	6	1969	1969	A PIDE muda de nome	A polícia política passa a chamar-se DGS e o partido único Acção Nacional Popular.	scroll	0	W,D	371	M7 546	Só confirmado no vol. VII do Mattoso.	
+hd5446	6	1969	1969	O PCP	O PCP intensifica a luta.	ballot	0	D	371			a confirmar
+hd5448	6	24 de janeiro de 1969	1969	Morre António Sérgio	O funeral de António Sérgio é uma manifestação.	book	0	D	371	OM1 ~497; OM2 ~84; DE 91		auto
+hd5450	6	fevereiro de 1969	1969	Padres contra a guerra	Padres católicos protestam contra a guerra.	church	0	D	372	M2 389; M7 ~548; M8 244; 20A ~145		auto
+hd5451	6	3 de fevereiro de 1969	1969	Eduardo Mondlane	O líder da FRELIMO é assassinado.	flame	0	D	372			a confirmar
+hd5452	6	5 de fevereiro de 1969	1969	Salazar julga governar	Salazar continua a julgar-se chefe do governo.	crown	0	D	372	M3 405		auto
+hd5453	6	fevereiro-março de 1969	1969	Greves	Inúmeras greves.	factory	0	D	372	M7 ~552		auto
+hd5455	6	abril-maio de 1969	1969	Coimbra	A crise académica de Coimbra.	flame	0	D	372	M4 293; OM1 ~291; RR 28		auto
+hd5456	6	15 de maio de 1969	1969	O Congresso de Aveiro	Começa em Aveiro o Congresso Republicano.	ballot	0	D	372	M7 ~550		auto
+hd5457	6	junho-julho de 1969	1969	Greve aos exames	Os estudantes de Coimbra fazem greve aos exames.	book	0	D	372			a confirmar
+hd5460	6	6 de setembro de 1969	1969	A entrevista de Salazar	Um jornal francês entrevista Salazar.	paper	0	D	372			a confirmar
+hd5461	6	setembro de 1969	1969	Greve na CUF	Os trabalhadores da CUF fazem greve.	factory	0	D	372	M3 ~537; M7 ~584; M8 18; 20A ~514		auto
+hd5462	6	26 de outubro de 1969	1969	Eleições de 1969	As eleições têm oposição mas sem liberdade.	ballot	0	D	372	M7 ~548; OM2 ~335		auto
+hd5463	6	outubro-novembro de 1969	1969	Greves	Greves na região de Lisboa.	factory	0	D	372			a confirmar
+hd5464	6	17 de novembro de 1969	1969	A DGS	A PIDE passa a chamar-se DGS.	helmet	0	D	373	M2 ~383; M3 144; M4 265; M7 554		auto
+hd5465	6	dezembro de 1969	1969	Os desertores	Organiza-se apoio aos desertores.	scroll	0	D	373			a confirmar
 6.52	6	1970	1970	Morre Salazar	Salazar morre, convencido de que ainda governava.	scroll	0	D	373	M7 566, 546; 20A 140; OM2 ~408; RR 979, 991; DE 198, 305		
 6.53	6	1970	1970	Operação Mar Verde	Um ataque português a Conacri liberta prisioneiros de guerra.	ship	0	W	374		Não encontrada nos livros consultados.	
+hd5466	6	janeiro de 1970	1970	Os presos políticos	A Comissão de Socorro denuncia a situação dos presos.	flame	0	D	373	TG 126		auto
+hd5468	6	25 de fevereiro de 1970	1970	A ala liberal	147 personalidades pedem reformas.	ballot	0	D	373	M1 64; M2 405; M3 31; M4 ~106		auto
+hd5469	6	fevereiro de 1970	1970	Contra a guerra	Manifestação contra a guerra em Lisboa.	flame	0	D	373	RR 956		auto
+hd5470	6	fevereiro-março de 1970	1970	Greves	Greves em algumas zonas.	factory	0	D	373			a confirmar
+hd5471	6	março de 1970	1970	Peniche	Presos de Peniche são espancados.	flame	0	D	373	M7 554		auto
+hd5472	6	abril de 1970	1970	A normalização	O regime procura uma normalização.	scroll	0	D	373	20A 1; OM2 ~410		auto
+hd5474	6	22 de abril de 1970	1970	Os reformistas	Deputados da ala liberal propõem reformas.	ballot	0	D	374			a confirmar
+hd5475	6	maio de 1970	1970	O 1.º de Maio de 1970	Manifestações do 1.º de Maio.	factory	0	D	374	M7 ~552		auto
+hd5476	6	junho-julho de 1970	1970	A conferência de Roma	Conferência de solidariedade com os povos das colónias.	flag	0	D	374	M3 102		auto
+hd5477	6	1 de julho de 1970	1970	O papa recebe	Paulo VI recebe os líderes dos movimentos de libertação.	church	0	D	374			a confirmar
+hd5478	6	julho de 1970	1970	Os presos protestam	Presos políticos protestam contra o regime.	flame	0	D	374			a confirmar
+hd5481	6	21 de agosto de 1970	1970	Maria Teresa Lobo	É nomeada a primeira mulher subsecretária de Estado.	ballot	0	D	374	RR 976		auto
+hd5482	6	setembro de 1970	1970	Os maoístas	Surgem organizações maoístas.	ballot	0	D	374			a confirmar
+hd5483	6	outubro-novembro de 1970	1970	A Intersindical	É criada clandestinamente a Intersindical.	factory	0	D	374	M2 303; M3 178; M6 36; RR 1097		auto
+hd5484	6	novembro de 1970	1970	A ARA	A Ação Revolucionária Armada faz atentados.	flame	0	D	374	M3 324; M7 554		auto
+hd5485	6	dezembro de 1970	1970	Greves	Greves sindicais e políticas.	factory	0	D	374			a confirmar
+hd5486	6	6 de janeiro de 1971	1971	Diplomacia	Iniciativas diplomáticas.	scroll	0	D	374			a confirmar
+hd5487	6	21 de janeiro de 1971	1971	As universidades	O governo controla as universidades.	book	0	D	375			a confirmar
+hd5489	6	fevereiro-abril de 1971	1971	Manifestações	Manifestações em Lisboa e no Porto.	flame	0	D	375			a confirmar
+hd5490	6	6 de março de 1971	1971	Os militantes	Militantes resistem à repressão.	flame	0	D	375			a confirmar
+hd5491	6	março de 1971	1971	Greves	Greves por salários.	factory	0	D	375			a confirmar
+hd5492	6	abril-agosto de 1971	1971	Os empregados	Empregados do comércio e bancários fazem greves.	factory	0	D	375			a confirmar
+hd5493	6	21 de abril de 1971	1971	A censura	Publicações resistem à censura.	paper	0	D	375	M3 ~588; M5 700; M7 373		auto
+hd5494	6	1 de maio de 1971	1971	O 1.º de Maio de 1971	Manifestações apesar das proibições.	factory	0	D	376			a confirmar
+hd5495	6	maio de 1971	1971	D. António Ribeiro	D. António Ribeiro torna-se patriarca de Lisboa.	church	0	D	376			a confirmar
+hd5496	6	28 de maio de 1971	1971	Rui Patrício	O ministro dos Estrangeiros dá uma conferência de imprensa.	scroll	0	D	376			a confirmar
+hd5497	6	16 de agosto de 1971	1971	A revisão constitucional	É aprovada a revisão da Constituição.	scroll	0	D	376	M3 ~100; M7 ~560; M8 ~178; 20A ~332		auto
 6.60	6	1972	1972	O acordo com a CEE	Portugal assina um acordo comercial com a Comunidade Económica Europeia, para onde já vai grande parte das suas exportações.	stars	0	D	376	M8 150; RR 978, 1058; DE 131		
 6.64	6	1972	1972	A Capela do Rato	Na passagem do ano, católicos fazem uma vigília contra a guerra colonial na Capela do Rato, em Lisboa. A polícia intervém.	church	0	D	377	M8 348; 20A 15; DE 484		
+hd5498	6	1 de janeiro de 1972	1972	O padre Sampaio	Na Beira, um padre denuncia a guerra.	church	0	D	376	M8 57		auto
+hd5499	6	abril de 1972	1972	A missão da ONU	Uma missão da ONU visita zonas libertadas da Guiné.	stars	0	D	376	20A ~332; RR 978		auto
+hd5501	6	5 de maio de 1972	1972	Decreto de maio	Mais uma medida do governo de Caetano.	scroll	0	D	376	M7 554		auto
+hd5502	6	15 de maio de 1972	1972	Economia e Finanças	Um jornal conservador ataca o governo.	paper	0	D	376	M2 380; M7 ~584; 20A ~1; OM2 59		auto
+hd5503	6	maio-junho de 1972	1972	Repressão nas universidades	A repressão nas universidades aumenta.	flame	0	D	376			a confirmar
+hd5504	6	26 de junho de 1972	1972	A Internacional Socialista	A ASP é admitida na Internacional Socialista.	ballot	0	D	376			a confirmar
+hd5505	6	27 de junho de 1972	1972	A OIT condena	A OIT condena o governo português.	factory	0	D	376			a confirmar
+hd5507	6	25 de julho de 1972	1972	Medidas defensivas	O regime reforça a sua defesa.	helmet	0	D	376	M8 35; RR 979		auto
+hd5508	6	12 de outubro de 1972	1972	Ribeiro Santos	Um estudante é morto pela DGS.	flame	0	D	376	M7 ~552; M8 ~70		auto
+hd5509	6	21 de outubro de 1972	1972	Veiga Simão	O ministro fala ao país sobre o ensino.	book	0	D	377			a confirmar
+hd5510	6	novembro de 1972	1972	A ONU	A ONU aprova nova resolução.	stars	0	D	377	20A ~332; RR 978		auto
+hd5511	6	novembro-dezembro de 1972	1972	A ONU condena	O Conselho de Segurança condena Portugal.	stars	0	D	377	M2 299; M3 ~587; M7 ~560; M8 ~70		auto
+hd5512	6	dezembro de 1972	1972	Wiriyamu	Militares portugueses massacram populações em Wiriyamu, Moçambique.	flame	0	D	377	M8 57		auto
 6.54	6	1973	1973	A Guiné-Bissau	O PAIGC proclama a independência da Guiné-Bissau.	flag	0	D	379	M7 554; M8 60, 61; 20A 49, ~47; RR 978; HG 1961; TG 185, 343		
 6.55	6	1973	1973	Amílcar Cabral	O líder do PAIGC é assassinado em Conacri.	flame	0	W,D	379	M8 348; DE 486		
 6.61	6	1973	1973	O Congresso de Aveiro	O III Congresso da Oposição Democrática junta em Aveiro milhares de pessoas a pedir o fim da guerra e a democracia.	ballot	0	D	379	M8 244; 20A 50, 140		
 6.62	6	1973	1973	O Movimento dos Capitães	Oficiais do quadro, descontentes com uma lei sobre promoções e com a guerra sem fim, começam a reunir-se. Daqui sairá o MFA.	helmet	0	D	379	M7 ~556; M8 224; 20A 50; RR 997; HG 1974		
+hd5514	6	6 de janeiro de 1973	1973	O Expresso	Começa a publicar-se o semanário Expresso.	paper	0	D	378	M7 ~550; 20A ~387		auto
+hd5516	6	10 de janeiro de 1973	1973	A Igreja	A hierarquia da Igreja reage.	church	0	D	378			a confirmar
+hd5519	6	1973	1973	A Graham fecha	Fecha a fábrica de papel da Abelheira.	factory	0	D	379	M5 ~590; M7 406; M8 ~184; 20A ~387		auto
+hd5520	6	17 de janeiro de 1973	1973	A reforma Veiga Simão	É aprovada a reforma do ensino de Veiga Simão.	book	0	D	379	20A ~407		auto
+hd5522	6	janeiro-fevereiro de 1973	1973	A oposição	A oposição conclui que o regime não muda.	ballot	0	D	379			a confirmar
+hd5524	6	19 de abril de 1973	1973	O Partido Socialista	Em Bad Münstereifel, a ASP dá lugar ao Partido Socialista.	ballot	0	D	379			a confirmar
+hd5526	6	1 de junho de 1973	1973	O congresso dos combatentes	Realiza-se o Congresso dos Combatentes do Ultramar.	helmet	0	D	379	M7 554; M8 21; 20A ~145; OM2 ~360		auto
+hd5527	6	julho de 1973	1973	Caetano em Londres	A imprensa britânica denuncia os massacres na visita de Caetano.	paper	0	D	380	M1 64; M3 31; M4 ~22; M6 484		auto
+hd5528	6	13 de julho de 1973	1973	O decreto dos milicianos	Um decreto favorece os oficiais milicianos.	helmet	0	D	380	M8 21; RR 997; HG 1974; DE 257		auto
+hd5529	6	30 de julho de 1973	1973	Descontentamento militar	Surgem reações nos quartéis.	helmet	0	D	380	M8 21; RR 997		auto
+hd5530	6	21 de agosto de 1973	1973	Reunião em Bissau	51 oficiais reúnem-se em Bissau.	helmet	0	D	380			a confirmar
+hd5533	6	outubro de 1973	1973	Oposição à guerra	Cresce a oposição à guerra.	flame	0	D	380	M3 184; M7 ~422		auto
+hd5536	6	28 de outubro de 1973	1973	Eleições de 1973	A ANP elege todos os deputados.	ballot	0	D	380			a confirmar
 6.56	6	1974	1974	As Caldas	A 16 de março falha um levantamento militar nas Caldas da Rainha.	helmet	0	D	381	M7 558; M8 252, 30; 20A 13; OM2 ~412; HG 1974		
 6.63	6	1974	1974	Portugal e o Futuro	Em fevereiro, o general Spínola publica um livro a defender que a guerra não tem solução militar. Caetano percebe que o regime está ferido.	book	0	D	381	M7 ~556; M8 46; 20A 13; HG 1974; DE 257		
 7.01	7	1974	1974	O 25 de Abril	O Movimento das Forças Armadas derruba a ditadura; a revolução fica conhecida pelos cravos.	carnation	1	D	386	M8 ~282, 281; 20A 365, ~363; OM2 312, ~412; RR 992; HG 1807		
