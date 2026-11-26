@@ -16,7 +16,7 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - `nota`: datas revistas, divergências entre livros, momentos não encontrados.
 - Regra para momentos novos: só entram se aparecerem, com a mesma data, em pelo menos dois livros. Textos sempre escritos de raiz.
 - A procura nos livros faz-se no PC do Paulo (`Desktop/livros-texto/ferramentas/cronologia_procura.py` e `cronologia_cruzar.py`); os livros não vão para o Git.
-- *Em Datas*: no PC só há uma amostra de 6 páginas, por isso a coluna `pag_em_datas` mantém as páginas da primeira recolha.
+- *Em Datas*: o livro completo está no PC do Paulo (Downloads, PDF com texto; passado a 26/11/2026 para `livros-texto/historia-em-datas/`, com as páginas impressas). A coluna `pag_em_datas` foi refeita com ele: 468 momentos têm página e marca D. Ferramentas: `em_datas.py` (separa o livro por anos), `em_datas_cruzar.py` (procura cada momento no seu ano e em ±3 anos) e `em_datas_candidatos.py` (entradas que ainda não estão na cronologia e aparecem noutros livros).
 
 ### Épocas revistas com os livros
 
