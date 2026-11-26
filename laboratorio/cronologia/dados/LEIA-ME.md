@@ -37,3 +37,9 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - 468 momentos ganharam a página do *Em Datas* (marca D); 13 notas novas onde o *Em Datas* dá outro ano.
 - 48 momentos novos (épocas 0–7: 5, 8, 11, 11, 7, 4, 1, 1), escolhidos entre as entradas do *Em Datas* que ainda não estavam na cronologia e que aparecem, com o mesmo ano, em pelo menos dois outros livros. Total: 557 momentos.
 - Depois de 1890 o *Em Datas* passa a ter um parágrafo longo por ano, e depois de 1926 uma lista dia a dia: a escolha automática de candidatos funciona mal nesses anos. Ficam por explorar com mais calma.
+
+### Terceira passagem: todos os momentos do *Em Datas* (pedido do Paulo, 26/11/2026)
+
+- Entram como base todas as entradas do *Em Datas* que ainda não estavam na cronologia, com texto escrito de raiz (id `hdN` = n.º da entrada na extração local `livros-texto/historia-em-datas/entradas.tsv`). Postas de lado só as repetidas.
+- Nova coluna `estado`: vazio = revisto à mão; `auto` = outros livros encontrados automaticamente (nome e ano na mesma passagem), a rever; `a confirmar` = por agora só no *Em Datas*. A página mostra o estado e tem o botão «Só confirmados».
+- Os textos escritos estão em `livros-texto/historia-em-datas/escritos/eN.txt` (PC do Paulo) e entram com `ferramentas/em_datas_importar.py`.

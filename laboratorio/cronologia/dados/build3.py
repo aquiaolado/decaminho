@@ -15,7 +15,7 @@ for r in rows:
     pg = int(r['pag_em_datas']) if r['pag_em_datas'] else None
     ev.append([int(r['epoca']), r['data'], r['titulo'], r['texto'], r['desenho'], pg,
                int(r['ano']), int(r['essencial'] or 0), r['cronologias'],
-               r['livros'].replace('~', ''), r['nota']])
+               r['livros'].replace('~', ''), r['nota'], {'auto': 1, 'a confirmar': 2}.get(r.get('estado') or '', 0)])
 ev.sort(key=lambda x: (x[6], x[0]))
 js = 'const ev=' + json.dumps(ev, ensure_ascii=False) + ';'
 p = '../index.html'
