@@ -289,6 +289,10 @@ class Montras:
         except (OSError, ValueError):
             self.ctx = {'concelhos': {}, 'freguesias': {}}
         self.ctx_c = {self.slug(k): v for k, v in self.ctx.get('concelhos', {}).items()}
+        try:  # 26 nov 2026: «Aconteceu em …», datas da História de Portugal (ferramentas/datas_site.py)
+            self.datas = json.loads((raiz / 'dados' / 'montras' / 'datas_historia.json').read_text(encoding='utf-8'))['factos']
+        except (OSError, ValueError, KeyError):
+            self.datas = []
         self.pas = defaultdict(list)
         try:
             for x in json.loads((raiz / 'passeios' / 'indice.json').read_text(encoding='utf-8'))['d']: self.pas[x[8]].append(x)
@@ -410,6 +414,9 @@ class Montras:
         o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
         o.append(self.camara(conc))
         o.append(self.terra(self.ctx_c.get(self.slug(conc)), conc))
+        if self.datas:
+            from datas_site import bloco_terra
+            o.append(bloco_terra(conc, self.datas, pre=pre))
         o.append(self.sem_lugar(conc, pre=pre))
         o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)

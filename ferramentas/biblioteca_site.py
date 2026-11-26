@@ -60,6 +60,7 @@ ESTANTES = [
     ]),
     ('jogar', 'Jogar', 'Apetece-me descobrir.', [
         ('Jogos do dia', 'dia/', 'Onde é isto?, de concelho em concelho e o monumento do dia.'),
+        ('Neste dia', 'neste-dia/', 'O que aconteceu hoje na História de Portugal, a tua terra no tempo e o jogo «Antes ou depois?».'),
         ('Missões de vila', 'missoes/', 'Cinco a oito paragens a pé e um enigma em cada uma.'),
         ('Viagem de ensaio', '#jogar=ensaio', 'Ensaia a ida em casa, sem GPS.'),
         ('Jogos curtos', '#jogar=brincar', 'Partes de um castelo, palavras, para que servia, santos.'),
