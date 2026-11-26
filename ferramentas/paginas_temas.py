@@ -143,8 +143,8 @@ def ruas():
     corpo = [f'<h2>Ruas com história</h2><p class="lead">{len(R["r"])} ruas e largos em {len(R["c"])} cidades: quem viveu aqui, o que aconteceu, o que já não existe e de onde vem o nome.</p>',
              '<p class="note">A pé, com o GPS ligado, avisamos-te quando entras numa destas ruas.</p>',
              filtro('Procurar uma rua, uma pessoa, um acontecimento…'),
-             '<div class="idx">' + ''.join(f'<a href="#{slug(c)}">{e(c)} ({len(por[i])})</a>' for i, c in enumerate(R['c'])) + '</div>']
-    for i, c in enumerate(R['c']):
+             '<div class="idx">' + ''.join(f'<a href="#{slug(c)}">{e(c)} ({len(por[i])})</a>' for i, c in sorted(enumerate(R['c']), key=lambda x: norm(x[1]))) + '</div>']
+    for i, c in sorted(enumerate(R['c']), key=lambda x: norm(x[1])):
         its = []
         for r in sorted(por[i], key=lambda r: norm(r[0])):
             tg = ''.join(f'<span class="tg">{e(TIPOS_RUA[t])}</span>' for t in (r[4] or '').split() if t in TIPOS_RUA)
@@ -155,9 +155,12 @@ def ruas():
                 pass
             mp = f' · <a href="{e(mapa(pt[0], pt[1], r[0]))}">Ver no mapa</a>' if pt else ''
             its.append(f'<div class="it" data-f><h4>{e(r[0])}</h4>{tg}<p>{e(r[3])}</p><div class="m">{e(c)}{mp}</div></div>')
-        corpo.append(f'<section class="g" id="{slug(c)}"><h3>{e(c)}</h3>' + ''.join(its) + '</section>')
-    corpo.append('<p class="note">Textos próprios (CC BY 4.0); traçados das ruas © colaboradores do OpenStreetMap (ODbL).</p>')
-    escrever('ruas', 'Ruas com história', f'{len(R["r"])} ruas com história em Lisboa, Porto, Coimbra, Braga, Évora, Faro e Guimarães.', ''.join(corpo))
+        # 26 nov 2026: 22 cidades e milhares de ruas, cada cidade fecha-se (abre ao tocar ou ao procurar)
+        corpo.append(f'<details class="g" id="{slug(c)}"><summary>{e(c)} <small>{len(its)}</small></summary>' + ''.join(its) + '</details>')
+    corpo.append('<script>(function(){function ab(){var d=document.getElementById(decodeURIComponent(location.hash.slice(1)));'
+                 'if(d&&d.tagName==="DETAILS")d.open=true;}addEventListener("hashchange",ab);ab();})();</script>')
+    corpo.append('<p class="note">Textos próprios (CC BY 4.0), alguns escritos a partir da Wikidata (CC0); traçados das ruas © colaboradores do OpenStreetMap (ODbL).</p>')
+    escrever('ruas', 'Ruas com história', f'{len(R["r"])} ruas com história nas capitais de distrito e nas ilhas: quem lhes deu o nome, o que aconteceu, o que já não existe.', ''.join(corpo))
 
 
 # ---------- da terra ----------
