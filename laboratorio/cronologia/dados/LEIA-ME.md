@@ -31,3 +31,9 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 | 6 · O Estado Novo | revista a 26/11/2026: 63 momentos (7 novos); nenhuma data mudou, 5 notas |
 | 7 · Portugal em Transe (até 1994) | revista a 26/11/2026: 37 momentos (8 novos); nenhuma data mudou, 4 notas |
 | 8 · Portugal na Europa (1995–) | revista a 26/11/2026: 19 momentos; 10 confirmados em Rui Ramos ou na História Global, 9 são posteriores aos livros (assinalados em nota) |
+
+### Segunda passagem, com o *Em Datas* completo (26/11/2026)
+
+- 468 momentos ganharam a página do *Em Datas* (marca D); 13 notas novas onde o *Em Datas* dá outro ano.
+- 48 momentos novos (épocas 0–7: 5, 8, 11, 11, 7, 4, 1, 1), escolhidos entre as entradas do *Em Datas* que ainda não estavam na cronologia e que aparecem, com o mesmo ano, em pelo menos dois outros livros. Total: 557 momentos.
+- Depois de 1890 o *Em Datas* passa a ter um parágrafo longo por ano, e depois de 1926 uma lista dia a dia: a escolha automática de candidatos funciona mal nesses anos. Ficam por explorar com mais calma.
