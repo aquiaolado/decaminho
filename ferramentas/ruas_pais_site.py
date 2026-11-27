@@ -515,7 +515,7 @@ if V2S:
                        ''.join(f'<li><b>{e(p["nome"])}</b> · {p["ruas"]} ruas, {mil(p["visitas"])} visitas num ano</li>' for p in FA['ruas_a_mais'][:8])))
     blocos.append(('Já se chamou…', 'Ruas que mudaram de nome (Lisboa e o que o mapa sabe).',
                    ''.join(liv(d, f' · antes {e(d["antes"].split(" | ")[0])}' + (f' (até {d["ano"]})' if d.get('ano') else '')) for d in NO['exemplos'][:10])))
-o = ['<h2>A rua mais… do país</h2><p class="lead">226 mil ruas de Portugal medidas uma a uma: a mais comprida, a mais reta, a mais torta, '
+o = ['<nav class="rtabs" aria-label="Ruas"><a href="../../rua/">A tua rua</a><a href="../../ruas/">Com história</a><a href="../../rua/mais/" aria-current="page">A rua mais…</a><a href="../../rua/estudo/">O estudo</a></nav><h2>A rua mais… do país</h2><p class="lead">226 mil ruas de Portugal medidas uma a uma: a mais comprida, a mais reta, a mais torta, '
      'o nome que mais se repete, quem tem mais ruas e onde o sol nasce mesmo ao fundo da rua.</p>', procura_html(pre)]
 for t_, s_, h_ in blocos:
     if h_: o.append(f'<div class="it"><h3>{e(t_)}</h3>' + (f'<p>{e(s_)}</p>' if s_ else '') + f'<ol class="top">{h_}</ol></div>')
@@ -620,7 +620,7 @@ main{max-width:760px}
 .rua-acoes .b1,.rua-acoes .b2{font:inherit;font-size:15px;padding:9px 14px;border-radius:999px;text-decoration:none;cursor:pointer}
 .rua-acoes .b1{background:var(--acc);color:#fff;border:0}.rua-acoes .b2{background:none;color:var(--ink);border:1px solid var(--line)}
 </style>'''
-corpo = (UI + '<h2>A tua rua</h2><p class="lead">Todas as ruas do país, lidas de outra maneira: quem lhes deu o nome, para onde apontam, '
+corpo = (UI + '<nav class="rtabs" aria-label="Ruas"><a href="../rua/" aria-current="page">A tua rua</a><a href="../ruas/">Com história</a><a href="../rua/mais/">A rua mais…</a><a href="../rua/estudo/">O estudo</a></nav><h2>A tua rua</h2><p class="lead">Todas as ruas do país, lidas de outra maneira: quem lhes deu o nome, para onde apontam, '
          'se o sol nasce ao fundo delas, com quem se cruzam e quantas há iguais.</p>'
          '<div class="rua-busca"><button type="button" id="ronde">📍 Onde estou</button>'
          '<label for="rc">A terra (concelho)</label><input id="rc" type="search" placeholder="Por exemplo: Viseu" autocomplete="off">'
@@ -640,7 +640,7 @@ if V2S:
     D_.mkdir(parents=True, exist_ok=True)
     (D_ / 'estudo1.json').write_text(json.dumps(ST, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (D_ / 'estudo2.json').write_text(json.dumps(V2S, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    corpo = ('<link rel="stylesheet" href="estudo.css"><div class="estudo">'
+    corpo = ('<link rel="stylesheet" href="estudo.css"><nav class="rtabs" aria-label="Ruas"><a href="../../rua/">A tua rua</a><a href="../../ruas/">Com história</a><a href="../../rua/mais/">A rua mais…</a><a href="../../rua/estudo/" aria-current="page">O estudo</a></nav><div class="estudo">'
              '<header class="hero"><h1>As ruas de Portugal</h1><p>Todas as vias com nome do país, do mapa aberto OpenStreetMap: o que dizem os nomes, quem homenageiam, '
              'para onde apontam, onde acabam, de que é feito o chão, quanto sobem, como se cruzam, o que têm à porta e como se chamavam antes.</p>'
              f'<div class="kpis" id="kpis"></div></header>{procura_html("../../")}<div id="main"><p class="nota">A carregar os dados…</p></div>'

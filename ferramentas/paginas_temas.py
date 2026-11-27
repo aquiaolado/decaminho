@@ -29,7 +29,7 @@ def dados(js):
 # concelhos com página em terras/: chave sem acentos e com espaços ("lagoa algarve") -> (nome, endereço)
 TERRAS = {}
 for f in (raiz / 'terras').glob('*/index.html'):
-    m = re.search(r'<title>O que ver em (.+?) · De Caminho', f.read_text(encoding='utf-8'))
+    m = re.search(r'<title>O que (?:ver|visitar) em (.+?) · De Caminho', f.read_text(encoding='utf-8'))
     if m:
         TERRAS[f.parent.name.replace('-', ' ')] = (m.group(1).replace('&#x27;', "'"), f.parent.name)
 
@@ -121,12 +121,20 @@ def lendas():
         x = L['l'][i]
         f = f'<a href="{e(x["u"])}" rel="noopener">{e(x["f"])}</a>' if x.get('u') else e(x.get('f'))
         txt = ''.join(f'<p>{e(p)}</p>' for p in x['x'].split('\n\n')) if x.get('x') else f'<p>{e(x["r"])}</p>'  # texto completo (21 nov 2026)
-        return f'<div class="it" data-f><h4>{e(x["t"])}</h4>{txt}<div class="m">Fonte: {f}</div></div>'
+        return f'<div class="it lg" data-f><h4>{e(x["t"])}</h4>{txt}<div class="m">Fonte: {f}</div></div>'
     for _, nome, t, ids in grupos:
         lig = f' <a class="note" href="{P}terras/{t[1]}/">o que ver em {e(nome)}</a>' if t else ''
         corpo.append(f'<section class="g" id="{slug(nome)}"><h3>{e(nome)}{lig}</h3>' + ''.join(item(i) for i in ids) + '</section>')
     if sem:
         corpo.append('<section class="g" id="outras"><h3>Outras lendas</h3>' + ''.join(item(i) for i in sem) + '</section>')
+    # 27 nov 2026 (arrumação antes do teste): a página tinha 231 ecrãs no telemóvel. Cada lenda mostra só o começo
+    # e abre com «Ler a lenda toda»; quem procura uma palavra vê as lendas abertas.
+    corpo.append('<style>.it.lg>p{display:none}.it.lg>p:first-of-type{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}'
+                 '.it.lg.ab>p{display:block}.it.lg .m{display:none}.it.lg.ab .m{display:block}'
+                 '.lgb{font:600 14px Inter,sans-serif;color:var(--acc);background:none;border:0;padding:6px 0;cursor:pointer;min-height:40px}</style>'
+                 '<script>(function(){document.querySelectorAll(".it.lg").forEach(function(it){var b=document.createElement("button");b.type="button";b.className="lgb";'
+                 'b.textContent="Ler a lenda toda";b.setAttribute("aria-expanded","false");b.onclick=function(){var a=it.classList.toggle("ab");b.textContent=a?"Fechar":"Ler a lenda toda";b.setAttribute("aria-expanded",a)};it.appendChild(b);});'
+                 'var q=document.getElementById("fq");if(q)q.addEventListener("input",function(){var v=q.value.trim().length>2;document.querySelectorAll(".it.lg").forEach(function(it){it.classList.toggle("ab",v);var b=it.querySelector(".lgb");if(b){b.textContent=v?"Fechar":"Ler a lenda toda";b.setAttribute("aria-expanded",v)}})});})();</script>')
     escrever('lendas', 'Lendas de Portugal, terra a terra', f'{len(L["l"])} lendas portuguesas por concelho, com a fonte: mouras encantadas, tesouros, milagres.', ''.join(corpo))
 
 
@@ -142,7 +150,7 @@ def ruas():
     por = defaultdict(list)
     for r in R['r']:
         por[r[1]].append(r)
-    corpo = [f'<h2>Ruas com história</h2><p class="lead">{len(R["r"])} ruas e largos em {len(R["c"])} cidades: quem viveu aqui, o que aconteceu, o que já não existe e de onde vem o nome.</p>',
+    corpo = [f'<nav class="rtabs" aria-label="Ruas"><a href="../rua/">A tua rua</a><a href="../ruas/" aria-current="page">Com história</a><a href="../rua/mais/">A rua mais…</a><a href="../rua/estudo/">O estudo</a></nav><h2>Ruas com história</h2><p class="lead">{len(R["r"])} ruas e largos em {len(R["c"])} cidades: quem viveu aqui, o que aconteceu, o que já não existe e de onde vem o nome.</p>',
              '<p class="note">A pé, com o GPS ligado, avisamos-te quando entras numa destas ruas. E qualquer rua do país, mesmo sem história escrita, tem cartão em <a href="../rua/">A tua rua</a>.</p>',
              filtro('Procurar uma rua, uma pessoa, um acontecimento…'),
              '<div class="idx">' + ''.join(f'<a href="#{slug(c)}">{e(c)} ({len(por[i])})</a>' for i, c in sorted(enumerate(R['c']), key=lambda x: norm(x[1]))) + '</div>']

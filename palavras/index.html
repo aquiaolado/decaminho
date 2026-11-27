@@ -27,6 +27,8 @@ h3{font:600 22px/1.25 Fraunces,serif;margin:0 0 8px;color:var(--acc)}
 .resumo b{display:block;font:600 26px/1.1 Fraunces,serif;color:var(--acc)}
 .grupo{margin-top:16px}.grupo h4{font:600 15px Inter,sans-serif;margin:14px 0 4px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;font-size:12px}
 details.w{border-bottom:1px solid var(--line);padding:7px 0;scroll-margin-top:60px}
+.mais6:not(.ab)>*:nth-child(n+7){display:none}.m6b{font:600 15px Inter,sans-serif;margin:12px 0 4px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:44px}
+details.grupo{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:8px 0;padding:0 14px}details.grupo>summary.gs{cursor:pointer;font:600 16px Fraunces,serif;padding:12px 0;min-height:44px}details.grupo[open]{padding-bottom:8px}
 details.w summary{cursor:pointer;display:flex;gap:8px;align-items:baseline}
 details.w summary b{font-weight:600}
 details.w.ok summary b{color:var(--acc)}
@@ -97,7 +99,7 @@ label.bt{position:relative}label.bt input{position:absolute;width:1px;height:1px
 <header>
   <a class="brand" href="../">
     <img src="../marca/simbolo.svg" width="34" height="34" alt="">
-    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+    <div><strong class="nm">De Caminho</strong><small>Aproveita cada ida.</small></div>
   </a>
   <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../passaporte/">Passaporte</a><a href="./" aria-current="page">Palavras</a><a href="../ler/">Ler</a><a href="../sobre/">Sobre</a></nav>
 </header>
@@ -145,7 +147,7 @@ function envCarta(s){ const up=s[11]?` ou <a href="https://commons.wikimedia.org
 async function render(){
   FOTOS=await DCV.fotos(); const cf={}; FOTOS.forEach(f=>{ if(f.p) (cf[f.p]=cf[f.p]||[]).push(f); });
   const PAL=DCV.palavras(), SAN=DCV.santos(), ESQ=DCV.esquemas(), conh=P.p.filter(p=>(PAL[p[0]]||[]).length);
-  let h=`<h2>Palavras do caminho</h2>
+  let h=`<h1 class="pt">Palavras do caminho</h1>
   <p>Quem aprende o que é um retábulo numa igreja passa a ver retábulos em todas. Nas fichas do mapa, as palavras destas listas aparecem sublinhadas: um toque explica-as e guarda-as aqui. Quando voltam noutro sítio, dizemos-te onde já as viste.</p>
   <div class="resumo"><div><b>${conh.length}</b>de ${P.p.length} palavras</div><div><b>${Object.keys(SAN).length}</b>de ${P.s.length} cartas de santos</div><div><b>${Object.keys(ESQ).length}</b>de ${P.e.length} carimbos «Já sei ler»</div><div><b>${FOTOS.length}</b>fotografias tuas</div></div>
   <nav class="idx"><a href="#minhas">As minhas</a><a href="#todas">Todas as palavras</a><a href="#ler">Ler um monumento</a><a href="#santos">Santos</a><a href="#jogo">Quem é este santo?</a><a href="#quantos">Quantos santos há?</a><a href="#album">O meu álbum</a></nav>`;
@@ -154,14 +156,14 @@ async function render(){
   // todas
   const grupos={}; P.p.forEach(p=>(grupos[p[3]]=grupos[p[3]]||[]).push(p));
   h+=`<section id="todas"><h3>Todas as palavras (${P.p.length})</h3><input type="search" id="pq" placeholder="Procurar uma palavra (ex.: ameia, talha, lapiás)" aria-label="Procurar uma palavra">
-    ${Object.keys(P.g).filter(g=>grupos[g]).map(g=>`<div class="grupo" data-g><h4>${esc(P.g[g])} · ${grupos[g].length}</h4>${grupos[g].sort((a,b)=>a[1].localeCompare(b[1],'pt')).map(p=>`<details class="w${(PAL[p[0]]||[]).length?' ok':''}" id="p=${p[0]}" data-t="${esc((p[1]+' '+p[2]).toLowerCase())}"><summary><span class="ico" data-ico="${p[0]}"></span><b>${esc(p[1])}</b><span class="nv">${NIV[p[4]]||''}</span></summary><p>${esc(p[2])}</p>${p[5].length?`<p class="note">Está no esquema ${p[5].map(e=>`<a href="#${e}">${esc((P.e.find(x=>x[0]===e)||[,e])[1])}</a>`).join(', ')}.</p>`:''}${fotosHtml(cf[p[0]]||[])}</details>`).join('')}</div>`).join('')}</section>`;
+    ${Object.keys(P.g).filter(g=>grupos[g]).map(g=>`<details class="grupo" data-g><summary class="gs">${esc(P.g[g])} · ${grupos[g].length}</summary>${grupos[g].sort((a,b)=>a[1].localeCompare(b[1],'pt')).map(p=>`<details class="w${(PAL[p[0]]||[]).length?' ok':''}" id="p=${p[0]}" data-t="${esc((p[1]+' '+p[2]).toLowerCase())}"><summary><span class="ico" data-ico="${p[0]}"></span><b>${esc(p[1])}</b><span class="nv">${NIV[p[4]]||''}</span></summary><p>${esc(p[2])}</p>${p[5].length?`<p class="note">Está no esquema ${p[5].map(e=>`<a href="#${e}">${esc((P.e.find(x=>x[0]===e)||[,e])[1])}</a>`).join(', ')}.</p>`:''}${fotosHtml(cf[p[0]]||[])}</details>`).join('')}</details>`).join('')}</section>`;
   // esquemas: a página própria é ler/ (17 nov 2026); aqui fica o resumo dos carimbos e estrelas
   const LQ=(DCV.acertos?DCV.acertos():{});
   h+=`<section id="ler"><h3>Ler um monumento</h3><p>Há ${P.e.length} esquemas, de igrejas e castelos a pontes romanas, faróis e estações, com jogos: <a href="../ler/">abre a página «Ler um monumento»</a>. Fotografa cada parte que encontrares (na ficha do monumento, em «A minha visita» ou no 📷 ao lado de cada palavra): com todas, ganhas o carimbo 🏅. Acerta em todas à primeira no «Onde está?» e ganhas a estrela ⭐.</p>
-    <div class="esqg">${P.e.map(e=>{ const n=e[5].filter(x=>cf[x]).length; return `<a class="esqc" id="${e[0]}" href="../ler/#${e[0]}" style="text-decoration:none;color:inherit">${LER.svg(e).replace('class="esqs"','class="esqs" style="max-height:120px"')}<b>${esc(e[1])}</b> ${LQ[e[0]]?'⭐':''}<br>${ESQ[e[0]]?`<span class="carimbo">✓ ${esc(e[2])} · ${esc(ESQ[e[0]])}</span>`:`<span class="note">Fotografaste ${n} de ${e[5].length}.</span>`}</a>`; }).join('')}</div></section>`;
+    <div class="esqg mais6">${P.e.map(e=>{ const n=e[5].filter(x=>cf[x]).length; return `<a class="esqc" id="${e[0]}" href="../ler/#${e[0]}" style="text-decoration:none;color:inherit">${LER.svg(e).replace('class="esqs"','class="esqs" style="max-height:120px"')}<b>${esc(e[1])}</b> ${LQ[e[0]]?'⭐':''}<br>${ESQ[e[0]]?`<span class="carimbo">✓ ${esc(e[2])} · ${esc(ESQ[e[0]])}</span>`:`<span class="note">Fotografaste ${n} de ${e[5].length}.</span>`}</a>`; }).join('')}</div></section>`;
   // santos
   h+=`<section id="santos"><h3>Quem é quem nos altares: as cartas dos santos</h3><p class="note">Os ${P.s.length} santos e invocações mais frequentes nas igrejas e capelas dos nossos locais. Cada santo reconhece-se pelos seus atributos. Ganhas a carta quando marcas «visto» numa igreja ou capela desse santo, ou quando fotografas a imagem dele em «A minha visita».</p><p class="note">As fotografias são de imagens verdadeiras, em igrejas, capelas e museus portugueses, tiradas por pessoas que as publicaram no Wikimedia Commons com licença livre (autor e licença em cada uma), ou enviadas por visitantes. Toca numa para a ver maior.</p>
-    <div class="cartas">${P.s.map(s=>{ const g=SAN[s[0]]; return `<div class="carta${g?'':' nao'}" id="${s[0]}">${g?`<span class="ganha">✓ ${esc(g.t)}</span>`:''}${fotoCarta(s)}<b>${esc(s[1])}</b><small>${esc(s[2])}.</small><p>${esc(s[7])}</p>${s[8]?`<p class="note"><b>Sabias que…</b> ${esc(s[8])}</p>`:''}<small>Padroeiro: ${esc(s[4])} · Festa: ${esc(s[5])}${s[6]?' · Viveu: '+esc(s[6]):''}</small><small>${s[9].length} igrejas e capelas nos nossos locais${g&&g.nome?' · ganha em '+esc(g.nome):''}</small>${s[9].length?`<a href="../#santo=${s[0]}">Onde há perto de mim</a>`:''}${(cf[s[0]]||[]).length?'<p class="cenv"><b>As tuas fotografias</b></p>':''}${fotosHtml(cf[s[0]]||[],1)}${envCarta(s)}</div>`; }).join('')}</div></section>`;
+    <div class="cartas mais6">${P.s.map(s=>{ const g=SAN[s[0]]; return `<div class="carta${g?'':' nao'}" id="${s[0]}">${g?`<span class="ganha">✓ ${esc(g.t)}</span>`:''}${fotoCarta(s)}<b>${esc(s[1])}</b><small>${esc(s[2])}.</small><p>${esc(s[7])}</p>${s[8]?`<p class="note"><b>Sabias que…</b> ${esc(s[8])}</p>`:''}<small>Padroeiro: ${esc(s[4])} · Festa: ${esc(s[5])}${s[6]?' · Viveu: '+esc(s[6]):''}</small><small>${s[9].length} igrejas e capelas nos nossos locais${g&&g.nome?' · ganha em '+esc(g.nome):''}</small>${s[9].length?`<a href="../#santo=${s[0]}">Onde há perto de mim</a>`:''}${(cf[s[0]]||[]).length?'<p class="cenv"><b>As tuas fotografias</b></p>':''}${fotosHtml(cf[s[0]]||[],1)}${envCarta(s)}</div>`; }).join('')}</div></section>`;
   // jogo
   h+=`<section id="jogo"><h3>Quem é este santo?</h3><div class="jogo" id="jg"></div></section>`;
   // quantos
@@ -176,7 +178,9 @@ async function render(){
     <div class="btns"><button type="button" class="bt p" id="albx">Guardar álbum em ficheiro</button><label class="bt">Repor álbum<input type="file" accept=".html,.json,text/html,application/json" id="albi"></label></div>
     ${Object.keys(porL).length?Object.entries(porL).map(([k,l])=>`<h4>${esc((l[0]&&l[0].nome)||(NT[k]&&NT[k].nome)||k)}</h4>${NT[k]?`<p>${esc(NT[k].n)} <small class="note">(${esc(NT[k].t)})</small></p>`:''}${l.length?`<div class="fotos">${l.map(f=>`<figure><img src="${DCV.url(f)}" alt="" loading="lazy"><figcaption>${esc(f.p?nomeDe(f.p):'')} ${esc(f.t)}</figcaption></figure>`).join('')}</div>`:''}`).join(''):'<p class="note">Ainda sem fotografias. Na ficha de um monumento, abre «A minha visita».</p>'}</section>`;
   $('main').innerHTML=h;
-  $('pq').oninput=()=>{ const q=$('pq').value.trim().toLowerCase(); document.querySelectorAll('#todas details.w').forEach(d=>d.hidden=q&&!d.dataset.t.includes(q)); document.querySelectorAll('#todas .grupo').forEach(g=>g.hidden=![...g.querySelectorAll('details.w')].some(d=>!d.hidden)); };
+  // 27 nov 2026 (arrumação antes do teste): esquemas e cartas mostram 6 e abrem com «Ver todos» (eram 115 ecrãs no telemóvel)
+  document.querySelectorAll('.mais6').forEach(g=>{ const n=g.children.length; if(n<=6) return; const b=document.createElement('button'); b.type='button'; b.className='m6b'; b.textContent='Ver todos ('+n+')'; b.onclick=()=>{ const a=g.classList.toggle('ab'); b.textContent=a?'Mostrar menos':'Ver todos ('+n+')'; }; g.after(b); });
+  $('pq').oninput=()=>{ const q=$('pq').value.trim().toLowerCase(); document.querySelectorAll('#todas details.w').forEach(d=>d.hidden=q&&!d.dataset.t.includes(q)); document.querySelectorAll('#todas .grupo').forEach(g=>{g.hidden=![...g.querySelectorAll('details.w')].some(d=>!d.hidden); g.open=!!q;}); };
   $('albx').onclick=async()=>{ const n=await DCV.exportar(nomeDe); if(!n) alertaS('Guardámos o álbum (ainda sem fotografias).'); };
   $('albi').onchange=async()=>{ const f=$('albi').files[0]; if(!f) return; try{ const n=await DCV.importar(f); await render(); alertaS('Álbum reposto: '+n+' fotografias novas.'); }catch(e){ alertaS('Este ficheiro não é um álbum do De Caminho.'); } };
   jogo(); irAncora();
@@ -197,7 +201,7 @@ document.addEventListener('click',async e=>{
 document.addEventListener('keydown',e=>{ const d=$('lb'); if(e.key==='Escape'&&d&&!d.hidden) d.hidden=true; });
 function alertaC(el,t){ const p=document.createElement('p'); p.className='note'; p.setAttribute('role','status'); p.textContent=t; el.closest('figure').after(p); }
 function alertaS(t){ let d=$('aviso'); if(!d){ d=document.createElement('p'); d.id='aviso'; d.className='note'; d.setAttribute('role','status'); $('album').prepend(d); } d.textContent=t; }
-function irAncora(){ const h=decodeURIComponent(location.hash.slice(1)); if(!h) return; const el=document.getElementById(h); if(el){ if(el.tagName==='DETAILS') el.open=true; el.scrollIntoView({block:'start'}); } }
+function irAncora(){ const h=decodeURIComponent(location.hash.slice(1)); if(!h) return; const el=document.getElementById(h); if(el){ if(el.tagName==='DETAILS') el.open=true; const gr=el.closest&&el.closest('details.grupo'); if(gr) gr.open=true; const m6=el.closest&&el.closest('.mais6'); if(m6) m6.classList.add('ab'); el.scrollIntoView({block:'start'}); } }
 addEventListener('hashchange',irAncora);
 // «Quem é este santo?»: 10 perguntas; uma fotografia verdadeira da imagem (se houver) e os atributos desenhados; 4 nomes; depois conta-se quem era e onde está a imagem
 let JG=null;

@@ -37,8 +37,8 @@ ESTANTES = [
         ('Terras', 'terras/', 'Os 308 concelhos e as 3 259 freguesias, cada um com a sua montra.'),
         ('Portugal em 100 paragens', 'paragens/', 'A história do país, do distrito ou da tua terra, por ordem do tempo.'),
         ('Viagem às raízes', 'raizes/', 'A terra da família: a igreja, os registos e o que ver perto.'),
-        ('Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já não existe.'),
-        ('A tua rua', 'rua/', 'Todas as ruas do país: de onde vem o nome, a rua mais… e o estudo.'),
+        ('Ruas: com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já não existe.'),
+        ('Ruas: a tua rua', 'rua/', 'Todas as ruas do país: de onde vem o nome, a rua mais… e o estudo.'),
     ]),
     ('perceber', 'Perceber o que vês', 'O que é aquilo?', [
         ('Ler um monumento', 'ler/', 'Esquemas a cores para ler uma igreja, um castelo, uma ponte…'),
@@ -80,9 +80,9 @@ ESTANTES = [
     ]),
     ('caderno', 'O teu caderno', 'O que já fiz. Fica só neste aparelho.', [
         ('O teu caderno', 'caderno/', 'Diário, mapa das tuas terras, selos e guardados, num só ecrã.'),
-        ('O meu caminho', 'meu/', 'O teu diário, as tuas terras, favoritos, raros e selos escondidos.'),
-        ('Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'),
-        ('Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina.'),
+        ('Diário completo', 'meu/', 'Dentro do caderno: o diário, as tuas terras, favoritos, raros e selos escondidos.'),
+        ('Mapa dos teus concelhos', 'descobrir/', 'Dentro do caderno: os concelhos e freguesias que já conheces ganham cor.'),
+        ('Coleções e selos', 'passaporte/', 'Dentro do caderno: selos de bronze, prata, ouro e platina.'),
         ('A minha visita', 'palavras/#minhas', 'Palavras, santos e esquemas guardados para levar.'),
         ('Álbum de fotos', 'palavras/#album', 'As tuas fotos, guardadas no aparelho.'),
         ('O teu ano', 'ano/', 'O resumo do teu ano, para guardar ou partilhar.'),
@@ -120,7 +120,7 @@ def main():
            '.bib-est li a{display:block;color:var(--ink);text-decoration:none}.bib-est li a::after{content:"";position:absolute;inset:0}'
            '.bib-est li:hover{border-color:var(--acc)}.bib-est li small{display:block;color:var(--mut);margin-top:3px;font:400 13.5px/1.4 Inter,sans-serif}'
            '.bib-nada{color:var(--mut)}</style>')
-    o = [cab.replace('</head>', css + '\n</head>'), '<main>', '<h2>Biblioteca</h2>',
+    o = [cab.replace('</head>', css + '\n</head>'), '<main>', '<h1 class="pt">Biblioteca</h1>',
          '<p class="lead">Tudo o que há no De Caminho, arrumado pelo que queres fazer. A entrada mostra pouco; aqui está tudo.</p>',
          '<form class="bib-busca" role="search" onsubmit="return false"><label for="bibq" class="sr" style="position:absolute;left:-9999px">Procurar na biblioteca</label>'
          '<input id="bibq" type="search" placeholder="Procurar: lendas, castelos, jogos, a tua terra…" autocomplete="off"></form>',

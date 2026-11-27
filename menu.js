@@ -19,8 +19,7 @@
       ['O século XX no caminho', 'seculo-xx/', 'Da República ao 25 de Abril e à Expo 98: linha do tempo, séries, caminhos e passeios.'],
       ['Neste dia', 'neste-dia/', 'O que aconteceu hoje na História de Portugal, e onde foi.'],
       ['Lendas', 'lendas/', 'As lendas que se contam em cada terra, com a fonte.'],
-      ['Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já não existe.'],
-      ['A tua rua', 'rua/', 'Procura a tua rua: de onde vem o nome e o que tem de especial.'],
+      ['Ruas', 'rua/', 'A tua rua, as ruas com história e a rua mais… do país.'],
       ['A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'],
       ['Da terra', 'da-terra/', 'Doces, queijos, enchidos e vinhos de cada terra.'],
       ['Natureza e percursos', 'natureza/', 'Áreas protegidas, percursos, cascatas, árvores notáveis.'],
@@ -60,9 +59,6 @@
       ['O teu caderno', 'caderno/', 'Diário, mapa das tuas terras, selos e guardados, num só ecrã.'],
       ['Quero ver', 'caderno/#querover', 'Os sítios que guardaste para ir um dia; avisamos quando passares perto.'],
       ['Levar para outro aparelho', 'caderno/#clevar', 'Do telemóvel para o PC e ao contrário, por ligação ou QR, sem contas.'],
-      ['O meu caminho', 'meu/', 'O teu diário, as tuas terras, favoritos, raros e selos escondidos.'],
-      ['Mapa por descobrir', 'descobrir/', 'Os concelhos e freguesias que já conheces ganham cor.'],
-      ['Passaporte e coleções', 'passaporte/', 'Selos de bronze, prata, ouro e platina; o que já viste.'],
       ['A minha visita', 'palavras/#minhas', 'Palavras, santos e esquemas guardados para levar.'],
       ['Álbum de fotos', 'palavras/#album', 'As tuas fotos, guardadas no aparelho.'],
       ['O teu ano', 'ano/', 'O resumo do teu ano no De Caminho, para guardar ou partilhar.'] ] },
@@ -113,8 +109,9 @@
     '.dcm .sou{display:flex;align-items:center;gap:6px;margin-left:8px;color:var(--mut);font-size:13px}.dcm select{font:500 14px Inter,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 10px}' +
     '.dcm .dmap{margin-left:6px;border:1.5px solid var(--acc);color:var(--acc);font-weight:600}' +
     '.dcm .tudo{display:none}' +
+    '.dcm .tl{display:inline-flex;align-items:center;gap:5px}.dcm .tl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}' +
     '.dcm .dtudo{max-height:75vh;overflow:auto}.dcm .dtudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}' +
-    '@media (max-width:760px){.dcm>details:not(.tudo),.dcm>a:not(.dmap),.dcm .sou{display:none}.dcm .tudo{display:block}.dcm .tudo .dd{max-height:75vh;overflow:auto}.dcm .tudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}}' +
+    '@media (max-width:760px){.dcm>details:not(.tudo),.dcm>a:not(.dmap):not(.tl),.dcm .sou{display:none}.dcm .tudo{display:block}.dcm .tudo .dd{max-height:75vh;overflow:auto}.dcm .tudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}}' +
     // entrada no PC: perfis, «Para ti» e «Tudo o que há»
     '.eperf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 0 0}.eperf>span{font-size:13px;color:var(--mut);margin-right:4px}' +
     '.eperf button{font:500 14px Inter,sans-serif;min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}' +
@@ -144,9 +141,10 @@
       var cur = x[2] && aqui.indexOf(raiz + x[2]) === 0;
       h += '<a class="dlk' + (cur ? ' cur' : '') + '" href="' + esc(x[1]) + '"' + (cur ? ' aria-current="page"' : '') + '>' + x[0] + '</a>';
     });
-    h += '<details class="mg"><summary>Tudo</summary><div class="dd dtudo">' + GRUPOS.map(function (g) { return '<div class="gt">' + esc(g.t) + '</div>' + g.itens.map(item).join(''); }).join('') + '</div></details>';
-    // telemóvel: um só «Menu» com tudo
-    h += '<details class="tudo"><summary>Menu</summary><div class="dd">' + GRUPOS.map(function (g) { return '<div class="gt">' + esc(g.t) + '</div>' + g.itens.map(item).join(''); }).join('') + '</div></details>';
+    // 27 nov 2026 (arrumação antes do teste): em vez de uma lista de 63 linhas, «Tudo» leva à Biblioteca,
+    // que tem tudo arrumado e uma pesquisa. No telemóvel é a única ligação de cima (a barra de baixo faz o resto).
+    var curB = aqui.indexOf(raiz + 'biblioteca/') === 0;
+    h += '<a class="dlk tl' + (curB ? ' cur' : '') + '" href="' + B + 'biblioteca/"' + (curB ? ' aria-current="page"' : '') + '><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>Tudo</a>';
     return h;
   }
   function montar(nav) {

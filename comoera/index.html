@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="../paginas.css">
 <style>
 main{max-width:1040px}
-h2.t{font:600 30px/1.15 Fraunces,serif;margin:18px 0 6px;color:var(--ink)}
+h2.t,h1.pt.t{font:600 30px/1.15 Fraunces,serif;margin:18px 0 6px;color:var(--ink)}
 .idx{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:16px 0}
 .idx a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
 .idx a:hover{border-color:var(--acc)}.idx a span{font-size:26px;display:block}.idx a b{display:block;font-size:15px;line-height:1.25}.idx a small{color:var(--mut);font-size:13px}
@@ -34,7 +34,7 @@ details.jg summary{cursor:pointer;font-weight:600}
 <header>
   <a class="brand" href="../">
     <img src="../marca/simbolo.svg" width="34" height="34" alt="">
-    <div><h1>De Caminho</h1><small>Aproveita cada ida.</small></div>
+    <div><strong class="nm">De Caminho</strong><small>Aproveita cada ida.</small></div>
   </a>
   <nav><a class="casa" href="../">Mapa</a><a href="../terras/">Terras</a><a href="../passaporte/">Passaporte</a><a href="../ler/">Ler</a><a href="./" aria-current="page">Como era</a><a href="../sobre/">Sobre</a></nav>
 </header>
@@ -49,7 +49,7 @@ details.jg summary{cursor:pointer;font-weight:600}
   const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const M=COMOERA.m; let est={}; try{ est=JSON.parse(localStorage.getItem('dc_ce_est')||'{}'); }catch(e){}
   CE.estilo();
-  document.getElementById('main').innerHTML=`<h2 class="t">Como era</h2>
+  document.getElementById('main').innerHTML=`<h1 class="pt t">Como era</h1>
   <p>Os monumentos contam como se vivia, mas só se soubermos perguntar. Aqui há ${M.length} esquemas para perceber o que não se vê: quanto tempo levava o teu caminho a pé, o que fazia um monge à meia-noite, como era a casa por dentro, o que se punha na mesa, quem mandava e quem pagava. Toca, ouve, compara épocas e joga. Na viagem, a Companhia lembra-te o esquema certo quando paras num sítio que o pede.</p>
   <nav class="idx" aria-label="Os esquemas">${M.map(m=>`<a href="#${m.id}"><span aria-hidden="true">${ICO[m.id]||'•'}</span>${est[m.id]?'<span class="est" title="Acertaste em tudo">⭐</span>':''}<b>${esc(m.titulo)}</b><small>${esc(m.subtitulo||'')}</small></a>`).join('')}</nav>
   ${M.map(m=>`<section class="mod" id="${m.id}"><h3>${ICO[m.id]||''} ${esc(m.titulo)}</h3><p class="sub">${esc(m.subtitulo||'')}</p><p class="intro">${esc(m.intro||'')}</p>

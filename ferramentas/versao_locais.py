@@ -24,3 +24,7 @@ for js in ('locais', 'lendas', 'notas', 'extras', 'porque', 'genericas', 'ruas',
         if s2 != s:
             f.write_text(s2, encoding='utf-8')
     print(js + '.js versão', v)
+
+# 27 nov 2026: um só h1 por página (o nome da página, não o logótipo). Ver ferramentas/titulos_site.py.
+import runpy
+runpy.run_path(str(raiz / 'ferramentas' / 'titulos_site.py'), run_name='__main__')
