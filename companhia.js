@@ -170,7 +170,7 @@
 
   // ---------- no ecrã ----------
   const css=document.createElement('style');
-  css.textContent='.comp{margin:8px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-wrap:wrap;gap:8px;align-items:center}'+
+  css.textContent='.comp.off .ct,.comp.off #compj{display:none}.comp{margin:8px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);display:flex;flex-wrap:wrap;gap:8px;align-items:center}'+
     '.comp b{font-weight:600}.comp select,.comp button{font:inherit;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}'+
     '.comp button.on{background:var(--acc);color:var(--on);border-color:var(--acc)}.comp .ct{flex-basis:100%;font-size:13px;color:var(--mut);margin:0}';
   document.head.appendChild(css);
@@ -179,7 +179,11 @@
     Object.entries(NOMES).map(([k,v])=>'<option value="'+k+'"'+(k===modo?' selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
     '<button type="button" id="compp" hidden>⏸ Pausar</button><button type="button" id="compj">Diz-me alguma coisa</button><button type="button" id="compr" title="As histórias gravadas, como música: no carro, o botão «seguinte» do volante passa à próxima">📻 Rádio do caminho</button>'+
     '<p class="ct" id="compt">Vai contando as histórias dos monumentos por onde passas (e a do sítio onde paras), coisas da terra, das lendas e do chão que pisas, com silêncios pelo meio. Em casa, fala do sítio que tens no mapa.</p>';
-  const ancora=document.getElementById('hero'); if(ancora&&ancora.parentNode) ancora.parentNode.insertBefore(box,ancora);
+  // 27 nov 2026 (arrumação antes do teste): a pé («Estou aqui»), o que há perto vem primeiro e a Companhia vai para depois da lista;
+  // de carro, fica antes, como sempre
+  const ancora=document.getElementById('hero'), lista=document.getElementById('list'), perfS=document.getElementById('perf');
+  const arrumar=()=>{ if(!ancora||!ancora.parentNode) return; if(perfS&&perfS.value==='pe'&&lista) lista.after(box); else ancora.parentNode.insertBefore(box,ancora); };
+  arrumar(); if(perfS) perfS.addEventListener('change',arrumar);
   const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
   document.getElementById('compr').onclick=()=>{ if(window.RADIO) RADIO.tocar(); else if(typeof toast==='function') toast('Um momento, a rádio ainda está a carregar.'); };
   function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; const b=document.getElementById('compe'); if(b) b.remove(); }
@@ -189,7 +193,8 @@
     ct.parentNode.insertBefore(b,ct); },0); }
   function botaoCE(md){ setTimeout(()=>{ if(!ct||document.getElementById('compe')) return; const a=document.createElement('a'); a.id='compe'; a.className='bt'; a.href='comoera/#'+md.id; a.textContent='🕰️ Abrir «'+md.titulo+'»';
     ct.parentNode.insertBefore(a,ct); },0); }
-  function estado(){ bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa); }
+  // 27 nov 2026: desligada, a caixa fica numa linha, para não empurrar os resultados para baixo
+  function estado(){ box.classList.toggle('off',modo==='off'); bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa); }
   sel.onchange=()=>{ modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-(RIT[modo]||300)+20; estado(); if(typeof conta==='function') conta('companhia'); };
   bp.onclick=()=>{
     if(!pausa){ pausa=true; passou.length=0; if(window.Voz) Voz.calar(); estado(); return; }

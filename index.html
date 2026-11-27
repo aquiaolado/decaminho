@@ -138,7 +138,7 @@ h2{font:600 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;
 .chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px}
 .empty{color:var(--mut);padding:20px 0;text-align:center}
 #oqe{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:900;border:0;border-radius:999px;padding:12px 18px;font:inherit;font-weight:700;background:var(--acc);color:var(--on);box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
-#toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));background:var(--acc);color:var(--on);padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
+#toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(82px + env(safe-area-inset-bottom));background:var(--acc);color:var(--on);padding:12px 16px;border-radius:14px;font-weight:600;display:none;z-index:2000;box-shadow:var(--sh);max-width:520px;margin:0 auto}
 #hero .hor{font-size:13px;margin:4px 0 2px;color:var(--mut)}
 #hero .hor a{color:var(--mut)}
 #hero .hor b.ab{color:#2f6b2f}
@@ -645,7 +645,28 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
       <div class="egrid" id="eagl"></div>
     </section>
 
-    <section class="es" aria-label="Idas prontas">
+    <!-- 27 nov 2026 (Paulo): o bloco do fundo muda com a porta. A caminho: idas prontas; Estou aqui: a pé por aqui; Em casa: para hoje, em casa -->
+    <section class="es" data-portas="aqui" aria-label="A pé, por aqui">
+      <h2 class="egt">A pé, por aqui <a href="explorar/">Mais <svg class="ic"><use href="#i-seta"/></svg></a></h2>
+      <div class="eidas">
+        <a class="eida" href="#ir=pe"><span class="ef" data-mid="c:Évora"></span><span class="et"><small>1 a 3 horas</small><b>Um passeio pelo centro</b></span></a>
+        <a class="eida" href="rua/"><span class="ef" data-mid="t:ruas/"></span><span class="et"><small>Onde estás</small><b>A história desta rua</b></span></a>
+        <a class="eida" href="percurso/"><span class="ef" data-mid="t:percurso/"></span><span class="et"><small>Trilhos com GPS</small><b>Percursos perto</b></span></a>
+        <a class="eida" href="fim-de-semana/"><span class="ef" data-mid="t:calendario/"></span><span class="et"><small>Feiras e festas</small><b>Este fim de semana</b></span></a>
+      </div>
+    </section>
+
+    <section class="es" data-portas="casa" aria-label="Para hoje, em casa">
+      <h2 class="egt">Para hoje, em casa <a href="explorar/">Mais <svg class="ic"><use href="#i-seta"/></svg></a></h2>
+      <div class="eidas">
+        <a class="eida" href="neste-dia/"><span class="ef" data-mid="t:paragens/"></span><span class="et"><small id="endia">Neste dia</small><b>O que aconteceu hoje</b></span></a>
+        <a class="eida" href="consegues/"><span class="ef" data-mid="c:Coimbra"></span><span class="et"><small>Jogo de perguntas</small><b>Consegues?</b></span></a>
+        <a class="eida" href="lendas/"><span class="ef" data-mid="t:raizes/"></span><span class="et"><small>247 lendas</small><b>A lenda da tua terra</b></span></a>
+        <a class="eida" href="ler/"><span class="ef" data-mid="c:Tomar"></span><span class="et"><small>Esquemas para tocar</small><b>Ler um monumento</b></span></a>
+      </div>
+    </section>
+
+    <section class="es" data-portas="ir" aria-label="Idas prontas">
       <h2 class="egt">Idas prontas <a href="caminhos/">Todas <svg class="ic"><use href="#i-seta"/></svg></a></h2>
       <div class="eidas">
         <a class="eida" href="caminhos/lisboa-porto/"><span class="ef" data-mid="c:Porto"></span><span class="et"><small>Pela A1</small><b>Lisboa → Porto</b></span></a>
@@ -685,7 +706,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
   </div>
 </section>
 <script src="entrada-dados.js?v=1"></script>
-<script src="entrada.js?v=9"></script>
+<script src="entrada.js?v=10"></script>
 <script>/* decidir já, antes de o locais.js (pesado) acabar de carregar */
 (()=>{let v=0;try{v=+localStorage.getItem('dc-entrou')||0}catch(e){}if(location.hash!=='#mapa'&&!/^#(ida|pe|ver|santo|jogo|ponto|q)=|^#jogar$|^#ir=(gps|pe|surp)/.test(location.hash)){document.getElementById('entrada').hidden=false;document.documentElement.style.overflow='hidden';}})();
 </script>
@@ -785,7 +806,7 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=13f02a8edf',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=78df1c6c44',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=1faf77b7da',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=e5a250456e',sabado:'sabado.js?v=07d096ac04',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',datas:'datas.js?v=4337c49017',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=13f02a8edf',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=78df1c6c44',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=958f9b0ea2',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=e5a250456e',sabado:'sabado.js?v=07d096ac04',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',datas:'datas.js?v=4337c49017',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -837,7 +858,8 @@ const $ = id=>document.getElementById(id);
 const R = 6371, rad = d=>d*Math.PI/180, deg = r=>r*180/Math.PI;
 function dist(a,b,c,d){const x=rad(c-a),y=rad(d-b);const h=Math.sin(x/2)**2+Math.cos(rad(a))*Math.cos(rad(c))*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 function bearing(a,b,c,d){const y=Math.sin(rad(d-b))*Math.cos(rad(c));const x=Math.cos(rad(a))*Math.sin(rad(c))-Math.sin(rad(a))*Math.cos(rad(c))*Math.cos(rad(d-b));return (deg(Math.atan2(y,x))+360)%360;}
-const km = d=>d<1?Math.round(d*1000)+' m':d.toLocaleString('pt-PT',{minimumFractionDigits:2,maximumFractionDigits:2})+' km';
+// 27 nov 2026: «274,21 km» lia-se mal; casas decimais só onde contam (1,4 km; 12 km)
+const km = d=>d<1?Math.round(d*1000)+' m':d<10?d.toLocaleString('pt-PT',{maximumFractionDigits:1})+' km':Math.round(d).toLocaleString('pt-PT')+' km';
 const thumb = (f,w=400)=>f?'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width='+w:'';
 const esc = s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const classifTxt=m=>semProt(m)?'Inventariado, sem proteção legal':(m.classif||'Património classificado');
@@ -2998,6 +3020,10 @@ function idaDoEndereco(){
     const ap=(id,v)=>{const e=$(id);if(!e)return;if(e.type==='checkbox'){if(e.checked!==v){e.checked=v;e.dispatchEvent(new Event('change',{bubbles:true}));}}else if(e.value!==v){e.value=v;e.dispatchEvent(new Event('change',{bubbles:true}));}};
     ap('perf','pe');ap('rad','5');ap('frente',false);
     if(watch==null)$('go').click();};
+  // 27 nov 2026 (arrumação antes do teste): a pé, o 1.º separador dizia «Na estrada» com o filtro «a pé»; o 2.º é o passeio
+  { const tR=document.querySelector('.tabs [data-tab=road]'), tP=document.querySelector('.tabs [data-tab=plan]'), pf=$('perf');
+    const nt=()=>{ if(tR&&pf) tR.textContent=pf.value==='pe'?'Perto de mim':'Na estrada'; };
+    if(pf){ pf.addEventListener('change',nt); nt(); } if(tP) tP.textContent='Passeio a pé'; }
   // «Jogar em casa» (jogo.js, 17 nov 2026): viagem de ensaio, professor, aluno, visitante, só brincar
   const jogar=()=>{ if(typeof JOGO!=='undefined') JOGO.abrir(); else { try{ history.replaceState(null,'','#jogar'); }catch(e){} toast('Um momento, o Jogar está a carregar.'); } };
   E.addEventListener('click',e=>{ if(e.target.closest('[data-jogar]')){ fechar(); jogar(); } });
