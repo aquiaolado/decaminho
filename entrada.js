@@ -37,6 +37,7 @@
   }
   put('envoz', n(P.n.voz));
 
+  var endia = $('endia'); if (endia) try { endia.textContent = 'Hoje, ' + new Date().toLocaleDateString('pt-PT', { day: 'numeric', month: 'long' }); } catch (e) {}
   // três portas (21 nov 2026): pergunta-se o momento, não quem és. Telemóvel abre em «Estou aqui», PC em «Vou a caminho»; lembra a última.
   var portas = d.querySelectorAll('[data-porta]'), tabs = d.querySelectorAll('.eportas [data-porta]'), secs = d.querySelectorAll('#entrada [data-portas]');
   function porta(id, guardar) {

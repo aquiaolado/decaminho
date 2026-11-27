@@ -77,9 +77,10 @@ details .it{border:0;border-top:1px solid var(--line);border-radius:0;padding:10
 FILTRO = '''<script>
 (function(){var i=document.getElementById('fq');if(!i)return;
 var n=function(s){return s.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase();};
-var its=[].slice.call(document.querySelectorAll('[data-f]'));its.forEach(function(x){x._t=n(x.textContent);});
+var its=[].slice.call(document.querySelectorAll('[data-f]'));its.forEach(function(x){var g=x.closest('.g'),h=g&&g.querySelector('h3');x._t=n((h?h.textContent+' ':'')+x.textContent);});  // 27 nov 2026: a terra do grupo também conta («barcelos» não dava nada)
 var gs=[].slice.call(document.querySelectorAll('.g'));
 i.addEventListener('input',function(){var q=n(i.value.trim()),tot=0;
+[].forEach.call(document.querySelectorAll('.idx'),function(x){x.style.display=q?'none':'';});
 its.forEach(function(x){var ok=!q||x._t.indexOf(q)>=0;x.hidden=!ok;if(ok)tot++;});
 gs.forEach(function(g){var v=g.querySelector('[data-f]:not([hidden])');g.hidden=!v;if(g.tagName==='DETAILS'){if(q&&v){g._o=g._o==null?g.open:g._o;g.open=true;}else if(!q&&g._o!=null){g.open=g._o;g._o=null;}}});
 document.getElementById('fv').style.display=tot?'none':'block';});var u=new URLSearchParams(location.search).get('q');if(u){i.value=u;i.dispatchEvent(new Event('input'));}})();
