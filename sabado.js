@@ -105,7 +105,8 @@
     if(window.DCROT){ DCROT.partilhar({t:'O nosso '+(st.tempo==='fds'?'fim de semana':'sábado')+' em '+P.dias.map(D=>D.terra).join(' e '),ms:P.dias.flatMap(D=>D.pecas.map(x=>x.m).filter(Boolean)),a:url.split('#')[1],p:'r',txt}); return; } // página leve r/ (24 nov 2026)
     try{ if(navigator.share){ await navigator.share({title:'De Caminho',text:txt,url}); return; } }catch(e){ if(e&&e.name==='AbortError') return; }
     try{ await navigator.clipboard.writeText(url); toast('Ligação copiada: cola-a numa mensagem.'); }catch(e){ toast(url); } }
-  function doEndereco(){ const h=location.hash.match(/^#sabado(?:=([-\d.]+),([-\d.]+),(\w+),(\w+),(\d+),([^,]*),?([\w.~]*))?$/); if(!h) return false;
+  function doEndereco(){ const q=location.hash.match(/^#sabado=(so|dois|criancas|avos|cao)$/); if(q){ st.quem=q[1]; st.troca={}; abrir(); return true; } // #sabado=criancas: já com «com quem» escolhido (27 nov 2026, personas)
+    const h=location.hash.match(/^#sabado(?:=([-\d.]+),([-\d.]+),(\w+),(\w+),(\d+),([^,]*),?([\w.~]*))?$/); if(!h) return false;
     if(h[1]){ let n=''; try{ n=decodeURIComponent(h[6]||''); }catch(e){} st={tempo:TEMPOS[h[3]]?h[3]:'dia',quem:QUEM[h[4]]?h[4]:'dois',p:{lat:+h[1],lon:+h[2],n},semente:+h[5]||1,troca:{}};
       (h[7]||'').split('.').forEach(x=>{ const r=x.split('~'); if(r.length===2&&/^\d\w{2}$/.test(r[0])) st.troca[r[0]]=+r[1]||0; }); }
     abrir(); return true; }

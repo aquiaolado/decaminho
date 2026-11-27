@@ -1,7 +1,7 @@
 // De Caminho: menu comum a todas as páginas e perfis (17 nov 2026). Bloco 9 (24 nov 2026): século XX, fotografar, Quero ver e levar o caderno.
-// Carregado por marca/lema.js, que todas as páginas já incluem. No PC, a entrada (index.html) ganha os perfis
-// («Sou viajante, residente, professor…»), os cartões «Para ti» e «Tudo o que há»; o mapa só abre quando é preciso.
-// O perfil fica neste aparelho (localStorage dc_perfil); não vai para nenhum servidor.
+// Carregado por marca/lema.js, que todas as páginas já incluem.
+// 27 nov 2026: saíram os perfis («Sou viajante, residente…»), parados desde a entrada por momento; as personas vivem
+// em docs/decaminho/personas.md (asfeiras) e cada uma tem a sua porta na entrada.
 (function () {
   var me = document.currentScript && document.currentScript.src || '';
   var B = me.replace(/menu\.js(\?.*)?$/, '');           // raiz do site, com / no fim
@@ -75,24 +75,8 @@
       ['Privacidade', 'privacidade/', 'Sem registo, sem anúncios; a posição fica no aparelho.'] ] }
   ];
 
-  // perfis: título, texto, ação principal e quatro cartões «Para ti» (índices [grupo, item] ou ligações próprias)
-  var PERFIS = [
-    { id: 'viajante', n: 'Viajante', h: null, para: [['A ida toda, de A a B', '#ir=ab', 'Diz de onde partes e para onde vais.'], ['O que ver entre A e B', 'caminhos/', 'Idas prontas entre cidades.'], ['Da terra', 'da-terra/', 'Doces e produtos da terra por onde passas.'], ['Na estrada, com GPS', '#ir=gps', 'Avisamos do que vem à frente, em voz alta.']] },
-    { id: 'residente', n: 'Residente', h: ['Nem vais reconhecer a tua cidade.', 'O que tens à porta e nunca reparaste: ruas com história, lendas, o que já não existe e o chão que pisas.', 'Escolher a minha terra', 'terras/'],
-      para: [['Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já lá não está.'], ['Lendas da tua terra', 'lendas/', 'As histórias que se contam por aí.'], ['Passeio a pé de 2 horas', '#ir=pe', 'Em círculo, pelo centro, sem repetir o que já viste.'], ['A terra por baixo', 'terra/', 'Pedras, grutas e fósseis perto de ti.']] },
-    { id: 'visitar', n: 'Vou visitar', h: ['Prepara a visita antes de lá chegar.', 'Escolhe o monumento ou a terra. Aprende a ler o que vais ver, ensaia a visita e leva a lista no telemóvel.', 'Preparar a visita', '#jogar=visitar'],
-      para: [['Ler um monumento', 'ler/', '92 esquemas: igreja, castelo, quinta, praia…'], ['A minha visita', 'palavras/#minhas', 'Guarda palavras, santos e esquemas para levar.'], ['Passeio a pé pronto', '#ir=pe', 'Évora, Guimarães, Tomar e muitas mais.'], ['Séries de monumentos', 'series/', 'O kit da vila medieval, os castelos da raia…']] },
-    { id: 'professor', n: 'Professor', h: ['Prepara uma visita de estudo em minutos.', 'Monumento, ano e conceitos: fazemos o jogo, uma ligação e um QR para a turma, e a ficha para imprimir.', 'Preparar a minha visita', '#jogar=professor'],
-      para: [['Viagem de ensaio', '#jogar=ensaio', 'Percorre a ida na aula, etapa a etapa.'], ['Ler um monumento', 'ler/', 'Esquemas para projetar e explicar.'], ['Como era', 'comoera/', 'Como se vivia: casa, mesa, sociedade, mapa no tempo.'], ['Palavras do caminho', 'palavras/', '412 palavras com explicação simples.'], ['Jogos dos esquemas', 'ler/#jogos', 'Para a turma jogar em conjunto.']] },
-    { id: 'aluno', n: 'Aluno', h: ['Joga com os monumentos.', 'Descobre onde está cada parte, adivinha o santo e junta selos no passaporte.', 'Começar a jogar', '#jogar=aluno'],
-      para: [['Onde está?', 'ler/#jogos', 'Encontra a parte certa no esquema.'], ['Quem é este santo?', 'palavras/#jogo', '60 cartas com fotos reais.'], ['Passaporte e selos', 'passaporte/', 'Bronze, prata, ouro e platina.'], ['Viagem de ensaio', '#jogar=ensaio', 'A ida sem sair de casa.']] },
-    { id: 'miudos', n: 'Com miúdos', h: ['Idas que não custam aos mais novos.', 'Paragens curtas, perguntas rápidas e histórias para ouvir no carro.', 'Jogar com eles', '#jogar=brincar'],
-      para: [['Lendas para ouvir', 'lendas/', 'Mouras encantadas, tesouros e milagres.'], ['Quem é este santo?', 'palavras/#jogo', 'O jogo das cartas.'], ['A terra por baixo', 'terra/', 'Pegadas de dinossauros, grutas e vulcões.'], ['Coleções', 'passaporte/', 'Castelos, pontes, moinhos: junta-os todos.']] }
-  ];
-
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
   var set = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
-  var perfil = function () { var p = get('dc_perfil'); return PERFIS.filter(function (x) { return x.id === p; })[0] || PERFIS[0]; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var url = function (h) { return h.charAt(0) === '#' ? H(h) : B + h; };
   var aqui = location.pathname.replace(/index\.html$/, '');
@@ -113,12 +97,6 @@
     '.dcm .dtudo{max-height:75vh;overflow:auto}.dcm .dtudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}' +
     '@media (max-width:760px){.dcm>details:not(.tudo),.dcm>a:not(.dmap):not(.tl),.dcm .sou{display:none}.dcm .tudo{display:block}.dcm .tudo .dd{max-height:75vh;overflow:auto}.dcm .tudo .gt{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--acc2,var(--acc));padding:10px 10px 2px}}' +
     // entrada no PC: perfis, «Para ti» e «Tudo o que há»
-    '.eperf{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 0 0}.eperf>span{font-size:13px;color:var(--mut);margin-right:4px}' +
-    '.eperf button{font:500 14px Inter,sans-serif;min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}' +
-    '.eperf button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on,#fff);font-weight:600}' +
-    '.ephero{padding:40px 0 18px}.ephero h2{font:600 clamp(30px,4.2vw,48px)/1.1 Fraunces,serif;text-transform:none;letter-spacing:-.01em;margin:6px 0 14px;color:var(--ink)}.ephero p{font-size:17px;color:var(--mut);max-width:40em;margin-bottom:22px}' +
-    '.ephero .k{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2)}' +
-    '.ephero .go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:var(--on,#fff);text-decoration:none;font-weight:600;font-size:16px}' +
     '.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}' +
     '.ecd{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;color:var(--ink);min-height:88px}' +
     '.ecd:hover{border-color:var(--acc)}.ecd b{font-size:15.5px}.ecd span{font-size:13.5px;color:var(--mut);line-height:1.4}.ecd i{font-style:normal;font-size:12px;color:var(--acc2)}' +
@@ -156,24 +134,10 @@
   document.addEventListener('click', function (e) { if (!e.target.closest('.dcm')) document.querySelectorAll('.dcm details[open]').forEach(function (d) { d.open = false; }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') document.querySelectorAll('.dcm details[open]').forEach(function (d) { d.open = false; d.querySelector('summary').focus(); }); });
 
-  function escolher(id) {
-    set('dc_perfil', id);
-    document.querySelectorAll('.dcm select').forEach(function (s) { s.value = id; });
-    if (naEntrada) { entrada(); var E = document.getElementById('entrada'); if (E) { E.hidden = false; E.scrollTop = 0; document.documentElement.style.overflow = 'hidden'; } }
-    else location.href = B;
-  }
-
   // ---------- entrada no PC ----------
   function cartao(x) { return '<a class="ecd" href="' + esc(url(x[1])) + '"><b>' + esc(x[0]) + '</b><span>' + esc(x[2]) + '</span>' + (x[3] ? '<i>Abre o mapa</i>' : '') + '</a>'; }
   function entrada() {
-    var p = perfil(), el;
-    if ((el = document.getElementById('eperf'))) el.innerHTML = '<span>Sou</span>' + PERFIS.map(function (x) { return '<button type="button" data-perfil="' + x.id + '" aria-pressed="' + (x.id === p.id) + '">' + esc(x.n) + '</button>'; }).join('');
-    var heroV = document.querySelector('#entrada .ehero'), hp = document.getElementById('ephero');
-    if (hp && heroV) {
-      if (p.h) { hp.innerHTML = '<div class="k">' + esc(p.n) + '</div><h2>' + esc(p.h[0]) + '</h2><p>' + esc(p.h[1]) + '</p><a class="go" href="' + esc(url(p.h[3])) + '">' + esc(p.h[2]) + '</a>'; hp.hidden = false; heroV.classList.add('so-tel-hero'); }
-      else { hp.hidden = true; heroV.classList.remove('so-tel-hero'); }
-    }
-    if ((el = document.getElementById('epara'))) el.innerHTML = '<h3>Para ti, ' + esc(p.n.toLowerCase()) + '</h3><div class="egrid">' + p.para.map(cartao).join('') + '</div>';
+    var el;
     if ((el = document.getElementById('etudo'))) el.innerHTML = GRUPOS.filter(function (g) { return g.id !== 'mais'; }).map(function (g) { return '<section id="e-' + g.id + '"><h3>' + esc(g.t) + '</h3><p class="sd">' + esc(g.d) + '</p><div class="egrid">' + g.itens.map(cartao).join('') + '</div></section>'; }).join('');
   }
 
@@ -181,7 +145,6 @@
     // 25 nov 2026: a entrada tem a sua barra simples (Início, Mapa, Explorar, Caderno); o menu comum só onde ainda não há .enav
     var en = document.querySelector('#entrada .etop nav'); if (en && !en.classList.contains('enav')) montar(en);
     entrada();
-    document.getElementById('entrada').addEventListener('click', function (e) { var b = e.target.closest('[data-perfil]'); if (b) escolher(b.dataset.perfil); });
     // no mapa: «Início» volta à entrada
     var ini = document.getElementById('inib'); if (ini) ini.onclick = function () { location.hash = '#inicio'; };
   } else {
@@ -229,5 +192,5 @@
       u.classList.add('lgrade');
     });
   }
-  window.DCMENU = { grupos: GRUPOS, perfis: PERFIS, perfil: perfil, escolher: escolher };
+  window.DCMENU = { grupos: GRUPOS };
 })();
