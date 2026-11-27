@@ -17,8 +17,10 @@
       ['Palavras e santos', 'palavras/', '412 palavras e 60 cartas dos santos com fotos reais.'],
       ['Séries de monumentos', 'series/', 'Vilas medievais, castelos da raia, pontes, moinhos…'],
       ['O século XX no caminho', 'seculo-xx/', 'Da República ao 25 de Abril e à Expo 98: linha do tempo, séries, caminhos e passeios.'],
+      ['Neste dia', 'neste-dia/', 'O que aconteceu hoje na História de Portugal, e onde foi.'],
       ['Lendas', 'lendas/', 'As lendas que se contam em cada terra, com a fonte.'],
       ['Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já não existe.'],
+      ['A tua rua', 'rua/', 'Procura a tua rua: de onde vem o nome e o que tem de especial.'],
       ['A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'],
       ['Da terra', 'da-terra/', 'Doces, queijos, enchidos e vinhos de cada terra.'],
       ['Natureza e percursos', 'natureza/', 'Áreas protegidas, percursos, cascatas, árvores notáveis.'],
@@ -30,6 +32,7 @@
     { id: 'ir', t: 'Ir', d: 'Aqui o mapa aparece, porque é preciso.', itens: [
       ['O meu sábado', '#sabado', 'Quanto tempo tens e com quem vais: o dia fica pronto, da manhã ao pôr do sol.'],
       ['Agora perto de ti', '#agora', 'Só hoje, só agora: o pôr do sol, o que ainda está aberto, as feiras.'],
+      ['Este fim de semana', 'fim-de-semana/', 'Feiras, mercados e festas perto de ti.'],
       ['A ida toda, de A a B', '#ir=ab', 'Paragens ao longo do caminho, com o desvio real.', 1],
       ['Na estrada, com GPS', '#ir=gps', 'Avisamos do que vem à frente, em voz alta se quiseres.', 1],
       ['Passear e ouvir', '#passear', 'Um toque e anda à vontade: ao passar perto de um sítio, a história aparece e é lida.', 1],

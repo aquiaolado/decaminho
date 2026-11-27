@@ -19,9 +19,9 @@ ESTANTES = [
         ('Rádio do caminho', '#radio', 'As histórias gravadas, umas atrás das outras.'),
         ('O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'),
         ('De comboio', 'estacoes/', 'O que ver a pé desde cada estação de comboio.'),
-        ('Saída a saída', 'estradas/', 'A1, A2, A25 e as outras: o que há perto de cada saída.'),
         ('Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída das autoestradas.'),
         ('Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos com passaporte, carimbos e certificado.'),
+        ('Passeios a pé, terra a terra', 'a-pe/', 'Passeios prontos de 1, 2 e 3 horas em cada cidade e vila.'),
         ('Passeios a pé na cidade', 'percurso/#cidade', 'De 1 a 3 horas pelos centros históricos, com GPS e voz.'),
         ('Percursos pedestres', 'percurso/', 'Trilhos com o traçado, o que há pelo caminho e voz, mesmo sem rede.'),
         ('Surpreende-me', '#ir=surp', 'Castelos, igrejas, antas, ou ao acaso.'),
@@ -30,6 +30,7 @@ ESTANTES = [
         ('O que há perto de mim', '#ir=pe', 'O que vale estes minutos, a partir de onde estás.'),
         ('Agora perto de ti', '#agora', 'O pôr do sol, o que ainda está aberto, as feiras de hoje.'),
         ('O meu sábado', '#sabado', 'Quanto tempo tens e com quem vais: o dia fica pronto.'),
+        ('Este fim de semana', 'fim-de-semana/', 'Feiras, mercados e festas por concelho.'),
         ('Calendário do caminho', 'calendario/', 'Os dias do património e as épocas, mês a mês.'),
     ]),
     ('terras', 'Terras', 'Quero ver uma terra.', [
@@ -37,6 +38,7 @@ ESTANTES = [
         ('Portugal em 100 paragens', 'paragens/', 'A história do país, do distrito ou da tua terra, por ordem do tempo.'),
         ('Viagem às raízes', 'raizes/', 'A terra da família: a igreja, os registos e o que ver perto.'),
         ('Ruas com história', 'ruas/', 'Quem viveu aqui, o que aconteceu, o que já não existe.'),
+        ('A tua rua', 'rua/', 'Todas as ruas do país: de onde vem o nome, a rua mais… e o estudo.'),
     ]),
     ('perceber', 'Perceber o que vês', 'O que é aquilo?', [
         ('Ler um monumento', 'ler/', 'Esquemas a cores para ler uma igreja, um castelo, uma ponte…'),
@@ -59,6 +61,7 @@ ESTANTES = [
         ('Da terra', 'da-terra/', 'Doces, queijos, enchidos e vinhos de cada terra, com os selos.'),
     ]),
     ('jogar', 'Jogar', 'Apetece-me descobrir.', [
+        ('Consegues?', 'consegues/', 'O jogo de perguntas: em casa, no carro, numa paragem, a dois ou em grupo.'),
         ('Jogos do dia', 'dia/', 'Onde é isto?, de concelho em concelho e o monumento do dia.'),
         ('Neste dia', 'neste-dia/', 'O que aconteceu hoje na História de Portugal, a tua terra no tempo e o jogo «Antes ou depois?».'),
         ('Missões de vila', 'missoes/', 'Cinco a oito paragens a pé e um enigma em cada uma.'),
