@@ -395,7 +395,7 @@ function inicio(){
   const nc = P.car.length, feitoDia = P.dia[hoje()];
   app(`
   <section class="chero">
-    <h2>Consegues?</h2>
+    <h1 class="pt">Consegues?</h1>
     <p class="clema">Segue connosco e chegas lá.</p>
     <p class="lead">Rondas de cinco perguntas sobre sítios de verdade. Ninguém perde pontos, cada um joga ao seu nível, e no fim fica-se sempre a saber mais.</p>
     <details class="cnome"><summary>Porquê este nome?</summary><p>«Conseguir» vem do latim <i>consequi</i>: seguir com, seguir juntos até alcançar. É isso que o jogo quer: ir juntos e chegar lá.</p></details>
