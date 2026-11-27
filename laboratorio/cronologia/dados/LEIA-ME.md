@@ -46,3 +46,8 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - Concluída a 26/11/2026 para todas as épocas: +5570 momentos (por época: 65, 541, 786, 1544, 328, 559, 466, 1281). Total: 6127 momentos, dos quais 557 revistos, 2510 `auto` e 3060 `a confirmar`. Ficaram de fora ensaios, citações, bibliografia e repetidos.
 - Próximo trabalho, aos poucos: rever os `auto` (confirmar página e livro) e procurar uma segunda fonte para os `a confirmar` com `ferramentas/cronologia_cruzar.py`.
 - Segunda passagem automática (26/11/2026): para os `a confirmar`, procura com ano ±2 e pelo menos duas palavras raras da entrada na mesma janela de um livro. 201 passaram a `auto`; quando o ano dos livros é outro, fica uma nota a pedir que se confirme a data.
+
+### Imagens (27/11/2026)
+- `artigos.tsv`: id do momento → artigo da Wikipédia em português (por agora os 176 essenciais). Terceira coluna opcional: `-` quando a imagem do artigo não serve (brasões, logótipos, fotografias de outra época), ou o nome de um ficheiro da Commons escolhido à mão.
+- `imagens.py` vai buscar a imagem principal de cada artigo, só aceita domínio público e licenças livres (CC0, CC BY, CC BY-SA, uso livre), grava uma miniatura em `../img/<id>.jpg` (560 px) e o crédito em `imagens.tsv` (autor, licença, página da Commons). Depois `build3.py`.
+- A página mostra a imagem no lugar do desenho, com autor, licença e ligação para a Commons. 125 imagens na primeira passagem.
