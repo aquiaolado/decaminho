@@ -29,3 +29,8 @@ Livros de arte: `historia-arte-portuguesa-1/2/3` (HAP), `serrao-historia-arte-po
 - Nomes genéricos (só tipo + santo, p. ex. «Capela de São Sebastião») ou com números («Anta 3») só contam se o concelho ou a freguesia aparecer na mesma página.
 - Nomes de uma só palavra curta ou corrente («Serra», «Paço 4») e nomes iguais ao do concelho/freguesia são ignorados.
 - Locais com o mesmo nome (p. ex. várias «Igreja de Santa Maria») podem receber a mesma página.
+
+## estilos-janela-por-local.csv (passo 6)
+Igual a estilos-por-local, mas só conta numa janela de ±300 caracteres à volta de cada ocorrência do nome (janelas sobrepostas juntam-se).
+Colunas `sec_I`…`sec_XXI`: «século/séc. + numeral romano» (também «séculos XV e XVI») e anos 1000–1999 agrupados por século.
+«romano» não conta dentro de «românico» nem com maiúscula a meio da frase (nome de pessoa). Script: `estilos_janela.py`.
