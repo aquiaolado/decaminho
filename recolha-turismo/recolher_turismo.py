@@ -18,9 +18,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, 'saida')
 UA = 'Mozilla/5.0 (compatible; DeCaminhoInventario/1.0; leitura lenta para inventario de rotas)'
 PAUSA = 2.5
-MAX_URLS_SITEMAP = 40000
-MAX_PAGINAS = 2500          # páginas guardadas por site
-MAX_RASTREIO = 1500         # páginas visitadas por site quando não há sitemap
+VERSAO = 2                  # v2 (28/11): sem amostras, todas as páginas em português de cada site
+MAX_URLS_SITEMAP = 200000
+MAX_RASTREIO = 30000        # páginas visitadas por site quando não há sitemap
 PARALELO = 6
 
 PALAVRAS = re.compile(r'(rota|roteiro|percurso|trilho|itinerar|circuito|passeio|caminho|caminhada|pedestre|'
@@ -163,9 +163,8 @@ class Site:
             except Exception: continue
             for h in ex.ligacoes:
                 v = urllib.parse.urljoin(u, h).split('#')[0]
-                if urllib.parse.urlsplit(v).netloc == dominio and not EXT_SALTAR.search(v) and v not in vistos:
-                    if PALAVRAS.search(v) or v.count('/') <= 4:
-                        fila.append(v)
+                if urllib.parse.urlsplit(v).netloc == dominio and not EXT_SALTAR.search(v) and not EXT_PDF.search(v) and v not in vistos and not LINGUAS_OUTRAS.search(v):
+                    fila.append(v)
         return urls
 
     def descobrir(self):
@@ -185,14 +184,15 @@ class Site:
         return todas
 
     def escolher(self, todas):
-        cand = [u for u in todas if PALAVRAS.search(urllib.parse.unquote(u)) and not EXT_SALTAR.search(u)]
+        # sem amostras: todas as páginas (só se tiram imagens/ficheiros e as outras línguas quando há português)
+        cand = [u for u in todas if not EXT_SALTAR.search(u) and not EXT_PDF.search(u)]
         tem_pt = any(re.search(r'/pt(-pt)?(/|$)', u) for u in cand)
         if tem_pt or any(not LINGUAS_OUTRAS.search(u) for u in cand):
             sem_outras = [u for u in cand if not LINGUAS_OUTRAS.search(u)]
             if sem_outras: cand = sem_outras
         # rotas e percursos primeiro
-        cand.sort(key=lambda u: (0 if re.search(r'rota|roteiro|percurso|trilho|itinerar|route|trail|caminho|pr\d|gr\d', u, re.I) else 1, len(u)))
-        return cand[:MAX_PAGINAS]
+        cand.sort(key=lambda u: (0 if re.search(r'rota|roteiro|percurso|trilho|itinerar|route|trail|caminho|pr\d|gr\d', u, re.I) else 1 if PALAVRAS.search(u) else 2, len(u)))
+        return cand
 
     # ---------- páginas ----------
     def pagina(self, url, out):
@@ -218,17 +218,25 @@ class Site:
                'texto': texto[:8000]}
         out.write(json.dumps(reg, ensure_ascii=False) + '\n'); out.flush()
         for f in reg['ficheiros']:
-            if EXT_GEO.search(f) and f not in self.feitas:
+            if f in self.feitas: continue
+            if EXT_GEO.search(f):
                 g = self.obter(f, binario=True)
                 if g: self.guardar_geo(f, g)
                 self.feitas.add(f)
+            elif EXT_PDF.search(f) and PALAVRAS.search(urllib.parse.unquote(f)):
+                g = self.obter(f, binario=True)   # folhetos de rotas e percursos
+                if g and g[:4] == b'%PDF': self.guardar_geo(f, g, 'pdf')
+                self.feitas.add(f)
 
-    def guardar_geo(self, url, d):
+    def guardar_geo(self, url, d, pasta='geo'):
+        os.makedirs(os.path.join(self.dir, pasta), exist_ok=True)
         nome = re.sub(r'[^A-Za-z0-9._-]+', '_', urllib.parse.unquote(url.split('?')[0].rsplit('/', 1)[-1]))[-120:]
-        open(os.path.join(self.dir, 'geo', nome), 'wb').write(d)
+        open(os.path.join(self.dir, pasta, nome), 'wb').write(d)
 
     def correr(self):
         try:
+            if self.estado.get('versao', 1) < VERSAO:
+                self.estado['fase'] = 'inicio'; self.estado['versao'] = VERSAO; self.nota('versão %d: volta a descobrir todas as URLs (as páginas já lidas não se repetem)' % VERSAO)
             if self.estado['fase'] == 'feito': return
             if self.estado['fase'] == 'inicio' or not os.path.exists(os.path.join(self.dir, 'urls.txt')):
                 todas = self.descobrir(); self.estado['fase'] = 'paginas'; self.guardar_estado()
