@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "Embarca%C3%A7%C3%B5es_com_Bandeira_Azul",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": 4, "Denominação": "Vitor Oliveira", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -6.897103, "Latitude": 41.575464, "Região": "Continente", "DICO": 405 }, "geometry": { "type": "Point", "coordinates": [ -6.897102999921321, 41.575464000116028 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 5, "Denominação": "Sun Boat I", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -8.528557, "Latitude": 37.116493, "Região": "Continente", "DICO": 811 }, "geometry": { "type": "Point", "coordinates": [ -8.528557000526321, 37.116492999789848 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 6, "Denominação": "Sun Cat I", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -8.528487, "Latitude": 37.116489, "Região": "Continente", "DICO": 811 }, "geometry": { "type": "Point", "coordinates": [ -8.528487000206132, 37.116488999826366 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 7, "Denominação": "Azibeiro", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -6.897133, "Latitude": 41.575473, "Região": "Continente", "DICO": 405 }, "geometry": { "type": "Point", "coordinates": [ -6.897133000058554, 41.575472999724163 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 14, "Denominação": "MINKE", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -9.17605346, "Latitude": 38.69981241, "Região": "Continente", "DICO": 1106 }, "geometry": { "type": "Point", "coordinates": [ -9.176053455876238, 38.699812413592895 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 15, "Denominação": "ACALA", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -8.88751649, "Latitude": 38.52114351, "Região": "Continente", "DICO": 1512 }, "geometry": { "type": "Point", "coordinates": [ -8.887516491943755, 38.521143515929332 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 16, "Denominação": "I DISCOVERY", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -9.17613168, "Latitude": 38.69959118, "Região": "Continente", "DICO": 1106 }, "geometry": { "type": "Point", "coordinates": [ -9.17613168206948, 38.699591178005988 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 17, "Denominação": "II Odisseia", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -9.17612334, "Latitude": 38.69960725, "Região": "Continente", "DICO": 1106 }, "geometry": { "type": "Point", "coordinates": [ -9.17612333851714, 38.699607250885634 ] } },
+{ "type": "Feature", "properties": { "OBJECTID": 18, "Denominação": "Maggiore", "Tipologia": "Embarcacao de ecoturismo", "Longitude": -9.0934167, "Latitude": 38.75746634, "Região": "Continente", "DICO": 1106 }, "geometry": { "type": "Point", "coordinates": [ -9.093416696271529, 38.757466345742642 ] } }
+]
+}

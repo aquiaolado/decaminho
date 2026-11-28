@@ -1,0 +1,885 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Aldeias_de_Montanha" id="Aldeias_de_Montanha">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeGestora" type="string"></SimpleField>
+	<SimpleField name="E_mail" type="string"></SimpleField>
+	<SimpleField name="Link" type="string"></SimpleField>
+	<SimpleField name="Endereco_ent_gest" type="string"></SimpleField>
+	<SimpleField name="Codigo_postal" type="string"></SimpleField>
+	<SimpleField name="Localidade_CP" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="RedeAldeias" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Aldeias_de_Montanha</name>
+  <Placemark id="Aldeias_de_Montanha.1">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Denominacao">Algodres</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Algodres</SimpleData>
+		<SimpleData name="Concelho">Fornos de Algodres</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.5180514125256,40.6465544948113</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.2">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Denominacao">Figueiró da Granja </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Figueiró da Granja</SimpleData>
+		<SimpleData name="Concelho">Fornos de Algodres</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.49815602327957,40.6304871688359</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.3">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Denominacao">Valhelas</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Valhelhas</SimpleData>
+		<SimpleData name="Concelho">Guarda</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.402226217781,40.4070392559499</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.4">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="Denominacao">Famalicão da Serra</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Famalicão</SimpleData>
+		<SimpleData name="Concelho">Guarda</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.3772226026893,40.4437893181122</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.5">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">50</SimpleData>
+		<SimpleData name="Denominacao">Fernão Joanes </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Fernão Joanes;Meios</SimpleData>
+		<SimpleData name="Concelho">Guarda</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.35560819731559,40.4854771792421</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.6">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">51</SimpleData>
+		<SimpleData name="Denominacao">Trinta</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Meios;União de freguesias de Corujeira e Trinta</SimpleData>
+		<SimpleData name="Concelho">Guarda</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.35616867867922,40.5036779038425</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.7">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">52</SimpleData>
+		<SimpleData name="Denominacao">Videmonte</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Videmonte</SimpleData>
+		<SimpleData name="Concelho">Guarda</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.39359455325258,40.5149251692552</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.8">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">53</SimpleData>
+		<SimpleData name="Denominacao">Penhas Douradas</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Manteigas (Santa Maria);Manteigas (São Pedro);União das freguesias de Aldeias e Mangualde da Serra</SimpleData>
+		<SimpleData name="Concelho">Gouveia;Manteigas</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.56636580348871,40.4066401431183</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.9">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">54</SimpleData>
+		<SimpleData name="Denominacao">Vila de Manteigas</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Manteigas (Santa Maria);Manteigas (São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Manteigas</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.54035245866144,40.4035668496905</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.10">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">55</SimpleData>
+		<SimpleData name="Denominacao">Sameiro</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Sameiro</SimpleData>
+		<SimpleData name="Concelho">Manteigas</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.48748296242084,40.4089917172921</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.11">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">56</SimpleData>
+		<SimpleData name="Denominacao">Vale da Amoreira</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Sameiro;Vale de Amoreira</SimpleData>
+		<SimpleData name="Concelho">Manteigas</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.44029033997383,40.4152537219246</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.12">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">57</SimpleData>
+		<SimpleData name="Denominacao">Vide entre Vinhas</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cortiçô da Serra, Vide entre Vinhas e Salgueirais</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.40232628201882,40.5979909343904</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.13">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">58</SimpleData>
+		<SimpleData name="Denominacao">Rapa</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Rapa e Cadafaz</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.34428234960451,40.5825791638196</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.14">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">59</SimpleData>
+		<SimpleData name="Denominacao">Cadafaz</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Rapa e Cadafaz;Vale de Azares</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.3599369864303,40.5846225055495</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.15">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">60</SimpleData>
+		<SimpleData name="Denominacao">Prados</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Prados;União das freguesias de Rapa e Cadafaz</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.37681531911588,40.5622395291935</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.16">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">61</SimpleData>
+		<SimpleData name="Denominacao">Salgueirais </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cortiçô da Serra, Vide entre Vinhas e Salgueirais</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.42403087914535,40.5697512691266</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.17">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">62</SimpleData>
+		<SimpleData name="Denominacao">Cortes do Meio</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Cortes do Meio</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.57840342592527,40.2562939229984</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.18">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">63</SimpleData>
+		<SimpleData name="Denominacao">Erada</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Erada;Paul</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.64683445310403,40.2264730928256</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.19">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">64</SimpleData>
+		<SimpleData name="Denominacao">Penhas da Saúde</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Cortes do Meio</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.54767680495688,40.3080323811501</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.20">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">65</SimpleData>
+		<SimpleData name="Denominacao">São Jorge da Beira</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">São Jorge da Beira</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.78319945254685,40.1671807750017</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.21">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">66</SimpleData>
+		<SimpleData name="Denominacao">Verdelhos</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Verdelhos</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.46653097383933,40.3746264518332</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.22">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">67</SimpleData>
+		<SimpleData name="Denominacao">Alcaide</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Alcaide</SimpleData>
+		<SimpleData name="Concelho">Fundão</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.43856912387202,40.1318974052068</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.23">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">68</SimpleData>
+		<SimpleData name="Denominacao">Alcongosta </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Alcongosta;União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo</SimpleData>
+		<SimpleData name="Concelho">Fundão</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.48366004159209,40.116551540643</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.24">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">69</SimpleData>
+		<SimpleData name="Denominacao">Alpedrinha </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Alpedrinha</SimpleData>
+		<SimpleData name="Concelho">Fundão</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.46671534945812,40.0993132691795</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.25">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">70</SimpleData>
+		<SimpleData name="Denominacao">Figueiró da Serra</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Linhares;União das freguesias de Figueiró da Serra e Freixo da Serra</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira;Gouveia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.48438796083987,40.5422268476412</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.26">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">71</SimpleData>
+		<SimpleData name="Denominacao">Folgosinho</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Folgosinho</SimpleData>
+		<SimpleData name="Concelho">Gouveia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.51454476425387,40.5093585741662</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.27">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">72</SimpleData>
+		<SimpleData name="Denominacao">Mangualde</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Gouveia;União das freguesias de Aldeias e Mangualde da Serra;União das freguesias de Moimenta da Serra e Vinhó</SimpleData>
+		<SimpleData name="Concelho">Gouveia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.6204637674399,40.4664812488644</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.28">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">73</SimpleData>
+		<SimpleData name="Denominacao">Melo</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Folgosinho;São Paio;União das freguesias de Melo e Nabais</SimpleData>
+		<SimpleData name="Concelho">Gouveia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.53529649410404,40.5195039565328</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.29">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">74</SimpleData>
+		<SimpleData name="Denominacao">Aldeias</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Gouveia;União das freguesias de Aldeias e Mangualde da Serra</SimpleData>
+		<SimpleData name="Concelho">Gouveia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.60051601898922,40.4749290839468</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.30">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">75</SimpleData>
+		<SimpleData name="Denominacao">Sabugueiro</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sabugueiro</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.6404387788611,40.4024139675422</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.31">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">76</SimpleData>
+		<SimpleData name="Denominacao">Lapa dos Dinheiros</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Seia, São Romão e Lapa dos Dinheiros</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.70778158331141,40.3782131811629</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.32">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">77</SimpleData>
+		<SimpleData name="Denominacao">Valezim</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Valezim</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.71661448842978,40.3579062426929</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.33">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">78</SimpleData>
+		<SimpleData name="Denominacao">Sazes da Beira</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Sazes da Beira</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.73439775967807,40.3493439916319</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.34">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">79</SimpleData>
+		<SimpleData name="Denominacao">Cabeça</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Vide e Cabeça</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.733325710218,40.320480753733</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.35">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">80</SimpleData>
+		<SimpleData name="Denominacao">Alvoco da Serra</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Alvoco da Serra</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.66623192415435,40.2955502532634</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.36">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">81</SimpleData>
+		<SimpleData name="Denominacao">Teixeira</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Teixeira</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.74144494786059,40.2538615507366</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.37">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">82</SimpleData>
+		<SimpleData name="Denominacao">Vide</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Vide e Cabeça</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.78322028447827,40.2962740713766</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.38">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">83</SimpleData>
+		<SimpleData name="Denominacao">Loriga</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Loriga</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.68854110812836,40.326757621007</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.39">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">84</SimpleData>
+		<SimpleData name="Denominacao">Póvoa Velha </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Seia, São Romão e Lapa dos Dinheiros</SimpleData>
+		<SimpleData name="Concelho">Seia</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.66572428439065,40.4184243232205</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.40">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">85</SimpleData>
+		<SimpleData name="Denominacao">Alvoco das Várzeas</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">Alvoco das Várzeas</SimpleData>
+		<SimpleData name="Concelho">Oliveira do Hospital</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.83431279001768,40.3039023944038</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Montanha.41">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Montanha">
+		<SimpleData name="OBJECTID">86</SimpleData>
+		<SimpleData name="Denominacao">São Guião</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias da Montanha</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiasdemontanha.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Montanha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Largo Dr. Borges Pires</SimpleData>
+		<SimpleData name="Codigo_postal">6270-494</SimpleData>
+		<SimpleData name="Localidade_CP">Seia</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiável</SimpleData>
+		<SimpleData name="Freguesia">São Gião</SimpleData>
+		<SimpleData name="Concelho">Oliveira do Hospital</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Montanha</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.79902337149804,40.3371141690124</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

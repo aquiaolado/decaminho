@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Aldeias_Vinhateiras" id="Aldeias_Vinhateiras">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeGestora" type="string"></SimpleField>
+	<SimpleField name="E_mail" type="string"></SimpleField>
+	<SimpleField name="Link" type="string"></SimpleField>
+	<SimpleField name="Endereco_ent_gest" type="string"></SimpleField>
+	<SimpleField name="Codigo_postal" type="string"></SimpleField>
+	<SimpleField name="Localidade_CP" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="RedeAldeias" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Aldeias_Vinhateiras</name>
+  <Placemark id="Aldeias_Vinhateiras.1">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Vinhateiras">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Barcos</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://douroworldheritage.com/rota-das-aldeias-vinhateiras/&quot; target=&quot;_blank&quot;&gt;Aldeias Vinhateiras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua António José de Almeida, nº 36</SimpleData>
+		<SimpleData name="Codigo_postal">5120-413</SimpleData>
+		<SimpleData name="Localidade_CP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Barcos e Santa Leocádia</SimpleData>
+		<SimpleData name="Concelho">Tabuaço</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Vinhateiras</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.60007303456981,41.1224576273022</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Vinhateiras.2">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Vinhateiras">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Trevões</SimpleData>
+		<SimpleData name="EntidadeGestora">Wine Villages - Associação de Desenvolvimento da Rede Aldeias Vinhateiras do Douro</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://douroworldheritage.com/rota-das-aldeias-vinhateiras/&quot; target=&quot;_blank&quot;&gt;Aldeias Vinhateiras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua António José de Almeida, nº 36</SimpleData>
+		<SimpleData name="Codigo_postal">5120-413</SimpleData>
+		<SimpleData name="Localidade_CP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Trevões e Espinhosa</SimpleData>
+		<SimpleData name="Concelho">São João da Pesqueira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Vinhateiras</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.43213320330776,41.0804740275419</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Vinhateiras.3">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Vinhateiras">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Denominacao">Provesende</SimpleData>
+		<SimpleData name="EntidadeGestora">Wine Villages - Associação de Desenvolvimento da Rede Aldeias Vinhateiras do Douro</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://douroworldheritage.com/rota-das-aldeias-vinhateiras/&quot; target=&quot;_blank&quot;&gt;Aldeias Vinhateiras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua António José de Almeida, nº 36</SimpleData>
+		<SimpleData name="Codigo_postal">5120-413</SimpleData>
+		<SimpleData name="Localidade_CP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Provesende, Gouvães do Douro e São Cristóvão do Douro</SimpleData>
+		<SimpleData name="Concelho">Sabrosa</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Vinhateiras</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.56627315753849,41.2183669600151</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Vinhateiras.4">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Vinhateiras">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Denominacao">Favaios</SimpleData>
+		<SimpleData name="EntidadeGestora">Wine Villages - Associação de Desenvolvimento da Rede Aldeias Vinhateiras do Douro</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://douroworldheritage.com/rota-das-aldeias-vinhateiras/&quot; target=&quot;_blank&quot;&gt;Aldeias Vinhateiras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua António José de Almeida, nº 36</SimpleData>
+		<SimpleData name="Codigo_postal">5120-413</SimpleData>
+		<SimpleData name="Localidade_CP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Alijó;Favaios</SimpleData>
+		<SimpleData name="Concelho">Alijó</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Vinhateiras</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.4970129377418,41.2687077995303</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Vinhateiras.5">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Vinhateiras">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Denominacao">Salzedas</SimpleData>
+		<SimpleData name="EntidadeGestora">Wine Villages - Associação de Desenvolvimento da Rede Aldeias Vinhateiras do Douro</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://douroworldheritage.com/rota-das-aldeias-vinhateiras/&quot; target=&quot;_blank&quot;&gt;Aldeias Vinhateiras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua António José de Almeida, nº 36</SimpleData>
+		<SimpleData name="Codigo_postal">5120-413</SimpleData>
+		<SimpleData name="Localidade_CP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Salzedas;União das freguesias de Gouviães e Ucanha</SimpleData>
+		<SimpleData name="Concelho">Tarouca</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Vinhateiras</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.72491021358465,41.0552999520009</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Vinhateiras.6">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Vinhateiras">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Denominacao">Ucanha</SimpleData>
+		<SimpleData name="EntidadeGestora">Wine Villages - Associação de Desenvolvimento da Rede Aldeias Vinhateiras do Douro</SimpleData>
+		<SimpleData name="E_mail">-</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://douroworldheritage.com/rota-das-aldeias-vinhateiras/&quot; target=&quot;_blank&quot;&gt;Aldeias Vinhateiras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua António José de Almeida, nº 36</SimpleData>
+		<SimpleData name="Codigo_postal">5120-413</SimpleData>
+		<SimpleData name="Localidade_CP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Gouviães e Ucanha</SimpleData>
+		<SimpleData name="Concelho">Tarouca</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Vinhateiras</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.74409290823033,41.0467636866873</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

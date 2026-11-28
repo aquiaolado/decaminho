@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Casinos" id="Casinos">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeExploradora" type="string"></SimpleField>
+	<SimpleField name="Lotacao" type="int"></SimpleField>
+	<SimpleField name="Maquinas" type="string"></SimpleField>
+	<SimpleField name="JogosBancados" type="string"></SimpleField>
+	<SimpleField name="SalaEspetaculos" type="string"></SimpleField>
+	<SimpleField name="SalaReunioesCongressos" type="string"></SimpleField>
+	<SimpleField name="Restaurantes" type="string"></SimpleField>
+	<SimpleField name="Bares" type="string"></SimpleField>
+	<SimpleField name="ObservacoesTdP" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Casinos</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Casino da Póvoa de Varzim</SimpleData>
+		<SimpleData name="EntidadeExploradora">Varzim Sol - Turismo, Jogo e Animação, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Blackjack/21, Banca Francesa, Poker, Bacará ponto e banca</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Sim</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.casino-povoa.com</SimpleData>
+		<SimpleData name="Endereco">Edifício do Casino da Póvoa de Varzim</SimpleData>
+		<SimpleData name="CodigoPostal">4490-403</SimpleData>
+		<SimpleData name="LocalidadeCP">Póvoa de Varzim</SimpleData>
+		<SimpleData name="LatLong">41,3785946172424 ; -8,76608546735438</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.76608546756812,41.3785946169795</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Casino de Chaves</SimpleData>
+		<SimpleData name="EntidadeExploradora">Solverde - Sociedade de Investimentos Turísticos da Costa Verde, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa, Bacará ponto e banca</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Sim</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.solverde.pt</SimpleData>
+		<SimpleData name="Endereco">Lugar do Extremo, Valdanta</SimpleData>
+		<SimpleData name="CodigoPostal">5400-001</SimpleData>
+		<SimpleData name="LocalidadeCP">Chaves</SimpleData>
+		<SimpleData name="LatLong">41,7614462821121 ; -7,4882259314967</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vale de Anta</SimpleData>
+		<SimpleData name="Concelho">Chaves</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.48822593114457,41.761446282445</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominacao">Casino de Espinho</SimpleData>
+		<SimpleData name="EntidadeExploradora">Solverde - Sociedade de Investimentos Turísticos da Costa Verde, S.A.</SimpleData>
+		<SimpleData name="Lotacao">272</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa, Bacará ponto e banca, Jogo do bingo</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Sim</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">O Bingo pertence ao Casino</SimpleData>
+		<SimpleData name="Website">www.solverde.pt</SimpleData>
+		<SimpleData name="Endereco">Rua 19, N.º 85</SimpleData>
+		<SimpleData name="CodigoPostal">4501-858</SimpleData>
+		<SimpleData name="LocalidadeCP">Espinho</SimpleData>
+		<SimpleData name="LatLong">41,0088263603511 ; -8,64496311054389</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.64496311061232,41.0088263605754</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Casino da Figueira da Foz</SimpleData>
+		<SimpleData name="EntidadeExploradora">Sociedade Figueira Praia, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Sim</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.casinofigueira.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Dr. Calado, 1 - Apartado 2034 Jardim</SimpleData>
+		<SimpleData name="CodigoPostal">3081-901</SimpleData>
+		<SimpleData name="LocalidadeCP">Figueira da Foz</SimpleData>
+		<SimpleData name="LatLong">40,1502192429837 ; -8,86373246785085</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Buarcos e São Julião</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.863732467411,40.1502192429083</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">Casino de Lisboa</SimpleData>
+		<SimpleData name="EntidadeExploradora">Estoril Sol (III) - Turismo, Animação e Jogo, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa, Cussec, Bacará ponto e banca</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Sim</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.casinolisboa.pt</SimpleData>
+		<SimpleData name="Endereco">Alameda dos Oceanos, Lote 1.03.01 - Parque das Nações</SimpleData>
+		<SimpleData name="CodigoPostal">1990-204</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7647685183679 ; -9,09653956978582</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Parque das Nações</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.09653956988084,38.7647685186574</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Casino Estoril</SimpleData>
+		<SimpleData name="EntidadeExploradora">Estoril Sol (III) - Turismo, Animação e Jogo, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa, Bacará ponto e banca</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Sim</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.casino-estoril.pt</SimpleData>
+		<SimpleData name="Endereco">Av. Dr. Stanley Ho, Edifício Casino Estoril</SimpleData>
+		<SimpleData name="CodigoPostal">2765-190</SimpleData>
+		<SimpleData name="LocalidadeCP">Estoril</SimpleData>
+		<SimpleData name="LatLong">38,7068059687909 ; -9,39739981927806</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.39739981961191,38.7068059688114</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Casino de Tróia</SimpleData>
+		<SimpleData name="EntidadeExploradora">Grano Salis - Investimentos Turísticos, Jogo e Lazer, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa, Bacará ponto e banca</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.troiadesignhotel.com/pt/casino/</SimpleData>
+		<SimpleData name="Endereco">Alameda do Zambujeiro, Península de Tróia</SimpleData>
+		<SimpleData name="CodigoPostal">7570-789</SimpleData>
+		<SimpleData name="LocalidadeCP">Tróia</SimpleData>
+		<SimpleData name="LatLong">38,4928696342524 ; -8,90302119676833</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Carvalhal</SimpleData>
+		<SimpleData name="Concelho">Grândola</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.90302119635536,38.4928696342181</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Casino de Portimão</SimpleData>
+		<SimpleData name="EntidadeExploradora">Solverde - Sociedade de Investimentos Turísticos da Costa Verde, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.gruposolverde.pt/hotel-algarve-casino/</SimpleData>
+		<SimpleData name="Endereco">Praia da Rocha</SimpleData>
+		<SimpleData name="CodigoPostal">8500-802 </SimpleData>
+		<SimpleData name="LocalidadeCP">Praia da Rocha</SimpleData>
+		<SimpleData name="LatLong">37,11829816201 ; -8,53462435442829</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Portimão</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.53462435400762,37.1182981623221</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Casino de Vilamoura</SimpleData>
+		<SimpleData name="EntidadeExploradora">Solverde - Sociedade de Investimentos Turísticos da Costa Verde, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.gruposolverde.pt/casino-vilamoura/</SimpleData>
+		<SimpleData name="Endereco">Vilamoura</SimpleData>
+		<SimpleData name="CodigoPostal">8125-909</SimpleData>
+		<SimpleData name="LocalidadeCP">Vilamoura</SimpleData>
+		<SimpleData name="LatLong">37,0732810823622 ; -8,11586188753624</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quarteira</SimpleData>
+		<SimpleData name="Concelho">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.11586188781409,37.0732810820522</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Casinos">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Casino de Monte Gordo</SimpleData>
+		<SimpleData name="EntidadeExploradora">Solverde - Sociedade de Investimentos Turísticos da Costa Verde, S.A.</SimpleData>
+		<SimpleData name="Lotacao">0</SimpleData>
+		<SimpleData name="Maquinas">Sim</SimpleData>
+		<SimpleData name="JogosBancados">Roleta americana, Póquer, Blackjack/21, Banca Francesa</SimpleData>
+		<SimpleData name="SalaEspetaculos">Sim</SimpleData>
+		<SimpleData name="SalaReunioesCongressos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.gruposolverde.pt/casino-monte-gordo/</SimpleData>
+		<SimpleData name="Endereco">Monte Gordo</SimpleData>
+		<SimpleData name="CodigoPostal">8901-908</SimpleData>
+		<SimpleData name="LocalidadeCP">Monte Gordo</SimpleData>
+		<SimpleData name="LatLong">37,1784615238418 ; -7,45148292428316</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Monte Gordo</SimpleData>
+		<SimpleData name="Concelho">Vila Real de Santo António</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.45148292440916,37.1784615240978</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

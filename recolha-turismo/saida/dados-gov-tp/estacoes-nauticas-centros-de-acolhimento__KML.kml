@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento" id="Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeCoordenadora" type="string"></SimpleField>
+	<SimpleField name="SedeSocial" type="string"></SimpleField>
+	<SimpleField name="ConcelhosAbrangidos" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">ENA - Estação Náutica de Aveiro</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Aveiro</SimpleData>
+		<SimpleData name="SedeSocial">Praça da República, 3810-156 Aveiro</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Aveiro</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6438037179572,40.638091002694</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">ENC - Estação Náutica de Cascais</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Cascais</SimpleData>
+		<SimpleData name="SedeSocial">Praça 5 de Outubro, 2754-501 Cascais</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42076409824334,38.6970696030016</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Castelo do Bode</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Comunidade Intermunicipal do Médio Tejo</SimpleData>
+		<SimpleData name="SedeSocial">Convento de S. Francisco, Avenida General Bernardo Faria, 2300-535 Tomar</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Abrantes; Ferreira do Zêzere; Sertã; Tomar; Vila de Rei  </SimpleData>
+		<SimpleData name="Distrito">Castelo Branco; Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.41424030980743,39.6001524607467</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Faro: um Destino Náutico</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Faro</SimpleData>
+		<SimpleData name="SedeSocial">Largo da Sé, 8004-001 Faro</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93446292653513,37.0138347057771</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica do Município de Ílhavo</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Câmara Municipal de Ílhavo</SimpleData>
+		<SimpleData name="SedeSocial">Avenida 25 de Abril, 3830-044 Ílhavo</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74970546989651,40.6122434503597</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Matosinhos</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Matosinhos</SimpleData>
+		<SimpleData name="SedeSocial">Avenida D. Afonso Henriques, 4454-510 Matosinhos</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.69402765951639,41.179928261372</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica Lago de Alqueva - Moura</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Câmara Municipal de Moura</SimpleData>
+		<SimpleData name="SedeSocial">Praça Sacadura Cabral, 7860-207 Moura</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Moura</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.45079940888586,38.1433882353759</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica do Oeste</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Comunidade Intermunicipal do Oeste</SimpleData>
+		<SimpleData name="SedeSocial">Avenida General Pedro Cardoso 9, 2500-922 Caldas da Rainha</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Alcobaça; Alenquer; Arruda dos Vinhos; Bombarral; Cadaval; Caldas da Rainha; Lourinhã; Nazaré; Óbidos; Peniche; Sobral de Monte Agraço; Torres Vedras</SimpleData>
+		<SimpleData name="Distrito">Leiria; Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Lezíria do Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.13511514608407,39.4100262622404</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica da Murtosa</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município da Murtosa</SimpleData>
+		<SimpleData name="SedeSocial">Travessa Paços do Concelho 1, 3870-206 Murtosa</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Murtosa</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.65068946810335,40.7499203186874</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Avis Open Sky Training Centre</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Avis </SimpleData>
+		<SimpleData name="SedeSocial">Largo Cândido dos Reis, 7480-116 Avis</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Avis </SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.88940598220079,39.0560837994158</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica do Alto Minho</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">CIM Alto Minho</SimpleData>
+		<SimpleData name="SedeSocial">Rua Bernardo Abrunhosa 105, 4900-309 Viana do Castelo</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Arcos de Valdevez; Caminha; Melgaço; Monção; Paredes de Coura; Ponte da Barca; Ponte de Lima; Valença; Viana do Castelo; Vila Nova da Cerveira</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.83608753139784,41.6953139137369</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Sines</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Câmara Municipal de Sines</SimpleData>
+		<SimpleData name="SedeSocial">Zona Industrial Ligeira II, Lote 122 - A, 7520-309 Sines</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Sines</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86447300888684,37.9546789001248</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Vagos</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Vagos</SimpleData>
+		<SimpleData name="SedeSocial">Rua da Saudade 40, 3840-420 Vagos</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Vagos</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.76793166447881,40.5633325508553</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Vilamoura</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Câmara Municipal de Loulé</SimpleData>
+		<SimpleData name="SedeSocial">Praça da República, 8104-001 Loulé</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.1226875146166,37.074856054526</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Portimão</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Portimão</SimpleData>
+		<SimpleData name="SedeSocial">Praça 1.º de Maio, 8500-543 Portimão</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.53795445727489,37.1369485949248</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Monsaraz</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Reguengos de Monsaraz</SimpleData>
+		<SimpleData name="SedeSocial">Posto de Turismo de Monsaraz</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Reguengos de Monsaraz</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.37982967444222,38.4440158736037</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Vila do Conde</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Vila do Conde</SimpleData>
+		<SimpleData name="SedeSocial">Casa do Barco - Loja Interativa de Turismo de Vila do Conde</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Vila do Conde</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74275495930321,41.3506582582356</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Vila Verde</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Vila Verde</SimpleData>
+		<SimpleData name="SedeSocial">Loja Interativa de Turismo de Vila Verde</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Vila Verde</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.43582514264199,41.6500569671487</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Estarreja</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Estarreja</SimpleData>
+		<SimpleData name="SedeSocial">Centro de Interpretação de Construção Naval - Pardilhó</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Estarreja</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.63584179328719,40.8014116106216</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Lagos</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Lagos</SimpleData>
+		<SimpleData name="SedeSocial">Paços do Concelho Séc. XXI - Praça do Município</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Lagos</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.67762655952043,37.1083888351293</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Macedo de Cavaleiros</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Macedo de Cavaleiros</SimpleData>
+		<SimpleData name="SedeSocial">Casa Falcão - Posto de Turismo</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Macedo de Cavaleiros</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.89786502999706,41.5811001953152</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Ovar</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Ovar</SimpleData>
+		<SimpleData name="SedeSocial">Escola de Artes e Ofícios</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Ovar</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.62328261528485,40.8556920222627</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica da Póvoa de Varzim</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município da Póvoa de Varzim</SimpleData>
+		<SimpleData name="SedeSocial">Loja Interativa de Turismo da Póvoa de Varzim</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Póvoa de Varzim</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.73589066272265,41.4201008510119</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Alijó</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Alijó</SimpleData>
+		<SimpleData name="SedeSocial">Loja Interativa de Turismo do Pinhão</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Alijó</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.54738790586317,41.1909311533975</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Cabeceiras de Basto</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Cabeceiras de Basto</SimpleData>
+		<SimpleData name="SedeSocial">Posto de Turismo de Cabeceiras de Basto</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Cabeceiras de Basto</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.9528365418421,41.5337796913157</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Esposende</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Esposende</SimpleData>
+		<SimpleData name="SedeSocial">Centro de Informação Turística de Esposende</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Esposende</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78233626145074,41.5310027268814</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Foz Côa</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Vila Nova de Foz Côa</SimpleData>
+		<SimpleData name="SedeSocial">Centro de Alto Rendimento do Pocinho</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Vila Nova de Foz Côa</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.11822430513562,41.1311335824616</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Sesimbra</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Sesimbra</SimpleData>
+		<SimpleData name="SedeSocial">Posto de Turismo de Sesimbra</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Sesimbra</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.10133061048121,38.4430407156594</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Odemira</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Odemira</SimpleData>
+		<SimpleData name="SedeSocial">Posto de Turismo de Vila Nova de Milfontes</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Odemira</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral; Algarve; Baixo Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo; Algarve</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78044570483305,37.7262796142295</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica do Alandroal</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município do Alandroal</SimpleData>
+		<SimpleData name="SedeSocial">Praça da República</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Alandroal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.30432850532884,38.5465700462877</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Mértola</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Mértola</SimpleData>
+		<SimpleData name="SedeSocial">Rua Dom Sancho II </SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Mértola</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.52467301935066,37.5557923786071</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Espinho</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Espinho</SimpleData>
+		<SimpleData name="SedeSocial">Loja Interativa de Turismo de Espinho</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Espinho</SimpleData>
+		<SimpleData name="Distrito">Aveiro; Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.63939964463181,41.0088074525676</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Pedrogão Grande</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Pedrogão Grande</SimpleData>
+		<SimpleData name="SedeSocial">Largo Devesa</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Pedrogão Grande</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco; Coimbra; Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa; Região de Coimbra; Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.1454546687056,39.918047944188</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Amarante</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Amarante</SimpleData>
+		<SimpleData name="SedeSocial">Alameda Teixeira de Pascoaes</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Amarante</SimpleData>
+		<SimpleData name="Distrito">Braga; Porto; Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Ave; Douro; Tâmega e Sousa</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.07832249762984,41.2696402253888</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Lagos do Sabor</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Associação de Municípios do Baixo Sabor</SimpleData>
+		<SimpleData name="SedeSocial">Associação de Municípios do Baixo Sabor</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Alfândega da Fé; Macedo de Cavaleiros; Mogadouro; Torre de Moncorvo</SimpleData>
+		<SimpleData name="Distrito">Bragança; Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Douro; Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.97504050069654,41.4132165565391</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Penamacor</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Associação de Municípios do Baixo Sabor</SimpleData>
+		<SimpleData name="SedeSocial">Associação de Municípios do Baixo Sabor</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Alfândega da Fé; Macedo de Cavaleiros; Mogadouro; Torre de Moncorvo</SimpleData>
+		<SimpleData name="Distrito">Bragança; Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Douro; Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.17013096100355,40.1665211034219</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica da Ericeira</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Mafra</SimpleData>
+		<SimpleData name="SedeSocial">Praça do Município 2644-001 Mafra</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa; Oeste</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa; Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.33193733637499,38.9410500405073</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica do Alto Côa</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Municipio do Sabugal</SimpleData>
+		<SimpleData name="SedeSocial">Largo São Tiago</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Sabugal</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.09267274736501,40.3523770652291</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">438</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Ponte de Sor – Montargil</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Ponte de Sor</SimpleData>
+		<SimpleData name="SedeSocial">Município de Ponte de Sor</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Ponte de Sor</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.00844673782742,39.2520526423117</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">439</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Oleiros</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Oleiros</SimpleData>
+		<SimpleData name="SedeSocial">Posto de Turismo de Oleiros</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Oleiros</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.91360577399649,39.9195876308663</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">440</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Proença-a-Nova</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Municipio de Proença-a-Nova</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Proença-a-Nova</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.92347881053455,39.7527886877954</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">441</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de São Pedro do Sul</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Câmara Municipal de São Pedro do Sul</SimpleData>
+		<SimpleData name="SedeSocial">Posto de Turismo de São Pedro do Sul – Parque urbano das Nogueiras</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">São Pedro do Sul</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.06019330403026,40.7596070856088</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">838</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Oeiras</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Oeiras</SimpleData>
+		<SimpleData name="SedeSocial">Estrada Marginal – Praia da Torre</SimpleData>
+		<SimpleData name="ConcelhosAbrangidos">Oeiras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.31909478391797,38.6770489698343</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">839</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica de Carregal do Sal</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Município de Carregal do Sal</SimpleData>
+		<SimpleData name="SedeSocial">Museu Municipal Manuel Soares de Albergaria</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.99660979004216,40.433930580635</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Esta_C3_A7_C3_B5es_N_C3_A1uticas___Centros_de_Acolhimento">
+		<SimpleData name="OBJECTID">840</SimpleData>
+		<SimpleData name="Denominacao">Estação Náutica da Região de Coimbra</SimpleData>
+		<SimpleData name="EntidadeCoordenadora">Comunidade Intermunicipal da Região de Coimbra</SimpleData>
+		<SimpleData name="SedeSocial">Rua do Brasil, 131, 3030-175 Coimbra</SimpleData>
+		<SimpleData name="Distrito">Aveiro; Coimbra; Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.41794263989413,40.2020403002561</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

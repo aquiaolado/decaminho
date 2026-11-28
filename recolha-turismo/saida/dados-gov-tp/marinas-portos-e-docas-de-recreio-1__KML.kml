@@ -1,0 +1,1699 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Marinas_2C_Portos_e_Docas_de_Recreio_" id="Marinas_2C_Portos_e_Docas_de_Recreio_">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntProprietaria" type="string"></SimpleField>
+	<SimpleField name="EntGestora" type="string"></SimpleField>
+	<SimpleField name="Tipologia" type="string"></SimpleField>
+	<SimpleField name="Tipo" type="string"></SimpleField>
+	<SimpleField name="NrAmarracoes" type="int"></SimpleField>
+	<SimpleField name="CaladoMaxAmarr" type="float"></SimpleField>
+	<SimpleField name="CompMaxAmarr" type="float"></SimpleField>
+	<SimpleField name="Restaurante" type="string"></SimpleField>
+	<SimpleField name="CertifAmbiental" type="string"></SimpleField>
+	<SimpleField name="IdentifCertifAmbiental" type="string"></SimpleField>
+	<SimpleField name="OutrasCertif" type="string"></SimpleField>
+	<SimpleField name="BandeiraAzul" type="string"></SimpleField>
+	<SimpleField name="ObservacoesTdP" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Marinas_2C_Portos_e_Docas_de_Recreio_</name>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.1">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Amieira Marina</SimpleData>
+		<SimpleData name="EntProprietaria">Nautialqueva - Serviços Náuticos, L.da</SimpleData>
+		<SimpleData name="EntGestora">Nautialqueva - Serviços Náuticos, L.da</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">49</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">5</SimpleData>
+		<SimpleData name="CompMaxAmarr">12</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.amieiramarina.com</SimpleData>
+		<SimpleData name="Endereco">Amieira Marina</SimpleData>
+		<SimpleData name="CodigoPostal">7570-789</SimpleData>
+		<SimpleData name="LocalidadeCP">Amieira</SimpleData>
+		<SimpleData name="LatLong">38,276998197892 ; -7,53326424069351</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Amieira e Alqueva</SimpleData>
+		<SimpleData name="Concelho">Portel</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.53326424082666,38.2769981980478</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.2">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Marina Clube da Gafanha</SimpleData>
+		<SimpleData name="EntProprietaria">n.d.</SimpleData>
+		<SimpleData name="EntGestora">n.d.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">150</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">1</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Não foi possível obter o comprimento máximo das embarcações.</SimpleData>
+		<SimpleData name="Website">http://www.cm-ilhavo.pt/pages/1790</SimpleData>
+		<SimpleData name="Endereco">Caminho do Praião “junto à ponte”, Apartado 19</SimpleData>
+		<SimpleData name="CodigoPostal">3834-907</SimpleData>
+		<SimpleData name="LocalidadeCP">Gafanha da Encarnação</SimpleData>
+		<SimpleData name="LatLong">40,6279186555647 ; -8,73411329202781</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Encarnação</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.73411329203411,40.6279186554161</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.3">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Doca de Recreio das Fontainhas</SimpleData>
+		<SimpleData name="EntProprietaria">APSS, SA - Administração dos Portos de Setúbal e Sesimbra</SimpleData>
+		<SimpleData name="EntGestora">APSS, SA - Administração dos Portos de Setúbal e Sesimbra</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">150</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.portodesetubal.pt</SimpleData>
+		<SimpleData name="CodigoPostal">2904-409</SimpleData>
+		<SimpleData name="LocalidadeCP">Setúbal</SimpleData>
+		<SimpleData name="LatLong">38,5217606186121 ; -8,88521514042482</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Setúbal (São Sebastião)</SimpleData>
+		<SimpleData name="Concelho">Setúbal</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.88521514023819,38.5217606188115</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.4">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Doca de Recreio de Alcântara</SimpleData>
+		<SimpleData name="EntProprietaria">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="EntGestora">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">370</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">10</SimpleData>
+		<SimpleData name="CompMaxAmarr">20</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://www.portodelisboa.pt/portal/page/portal/PORTAL_PORTO_LISBOA/PORTO_LISBOA/INSTALACOES_PORTUARIAS/DOCAS_RECREIO/DOCA_ALCANTARA</SimpleData>
+		<SimpleData name="Endereco">Doca de Alcântara</SimpleData>
+		<SimpleData name="CodigoPostal">1399-012</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7024653423574 ; -9,16834385514498</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Estrela</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.1683438553931,38.7024653420947</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.5">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Doca de Recreio de Belém</SimpleData>
+		<SimpleData name="EntProprietaria">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="EntGestora">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">189</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://www.portodelisboa.pt/portal/page/portal/PORTAL_PORTO_LISBOA/PORTO_LISBOA/INSTALACOES_PORTUARIAS/DOCAS_RECREIO/DOCA_BELEM</SimpleData>
+		<SimpleData name="Endereco">Doca de Belém</SimpleData>
+		<SimpleData name="CodigoPostal">1400-012</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,6948394590683 ; -9,20409699547263</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Belém</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.20409699504224,38.6948394589832</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.6">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Doca de Recreio de Santo Amaro</SimpleData>
+		<SimpleData name="EntProprietaria">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="EntGestora">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">321</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.portodelisboa.pt</SimpleData>
+		<SimpleData name="Endereco">Doca de Santo Amaro</SimpleData>
+		<SimpleData name="CodigoPostal">1399-012</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,700031583046 ; -9,17600412129794</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Alcântara</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.17600412129914,38.7000315831366</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.7">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Doca de Recreio do Bom Sucesso</SimpleData>
+		<SimpleData name="EntProprietaria">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="EntGestora">APL, SA - Admnistração do Porto de Lisboa</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">163</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.portodelisboa.pt</SimpleData>
+		<SimpleData name="Endereco">Doca do Bom Sucesso</SimpleData>
+		<SimpleData name="CodigoPostal">1400-038</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,6930649705318 ; -9,21305185328704</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Belém</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.21305185364692,38.6930649707069</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.8">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Doca de Recreio de Faro</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Ginásio Clube Naval de Faro</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">501</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">https://www.portaldomar.pt/NauticadeRecreio/MarinasePortosdeRecreio/ZonaSul/DocadeRecreiodeFaro/index.htm</SimpleData>
+		<SimpleData name="Endereco">Doca de Faro, Apartado 58</SimpleData>
+		<SimpleData name="CodigoPostal">8001-901</SimpleData>
+		<SimpleData name="LocalidadeCP">Faro</SimpleData>
+		<SimpleData name="LatLong">37,0164917421652 ; -7,93715194250211</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Faro (Sé e São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93715194260832,37.0164917422097</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.9">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominacao">Doca de São Francisco</SimpleData>
+		<SimpleData name="EntProprietaria">n.d.</SimpleData>
+		<SimpleData name="EntGestora">n.d.</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">322</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">6</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Endereco">Frente Ribeirinha</SimpleData>
+		<SimpleData name="CodigoPostal">n.d.</SimpleData>
+		<SimpleData name="LocalidadeCP">Portimão</SimpleData>
+		<SimpleData name="LatLong">37,1300366950838 ; -8,5337336745846</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Portimão</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.53373367440343,37.1300366950034</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.10">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Marina Angra do Douro</SimpleData>
+		<SimpleData name="EntProprietaria">Sogontour - Soc. Gondomarense de Gestão e Turismo, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Sogontour - Soc. Gondomarense de Gestão e Turismo, SA</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">275</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">22</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinaangradodouro.pt</SimpleData>
+		<SimpleData name="Endereco">Apartado 130 - Covelo - Angra do Douro</SimpleData>
+		<SimpleData name="CodigoPostal">4424-909</SimpleData>
+		<SimpleData name="LocalidadeCP">Gondomar</SimpleData>
+		<SimpleData name="LatLong">41,0791557503777 ; -8,46998087274193</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Foz do Sousa e Covelo</SimpleData>
+		<SimpleData name="Concelho">Gondomar</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.46998087290005,41.0791557505007</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.11">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Marina da Póvoa de Varzim</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Clube Naval Povoense</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">241</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">18</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinadapovoa.com</SimpleData>
+		<SimpleData name="Endereco">Rua da Ponte, 2 Apartado 24</SimpleData>
+		<SimpleData name="CodigoPostal">4490-523</SimpleData>
+		<SimpleData name="LocalidadeCP">Póvoa de Varzim</SimpleData>
+		<SimpleData name="LatLong">41,3753750280586 ; -8,76799373762695</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da Póvoa de Varzim, Beiriz e Argivai</SimpleData>
+		<SimpleData name="Concelho">Póvoa de Varzim</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.76799373806494,41.375375028048</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.12">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Marina da Quinta da Barca</SimpleData>
+		<SimpleData name="EntProprietaria">Marina da Quinta da Barca</SimpleData>
+		<SimpleData name="EntGestora">n.d.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">80</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.quinta-da-barca.empreendimentos.com.pt</SimpleData>
+		<SimpleData name="Endereco">Campo de Golfe, loja 2</SimpleData>
+		<SimpleData name="CodigoPostal">4476</SimpleData>
+		<SimpleData name="LocalidadeCP">Esposende</SimpleData>
+		<SimpleData name="LatLong">41,5158638124621 ; -8,74893447219059</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Esposende, Marinhas e Gandra</SimpleData>
+		<SimpleData name="Concelho">Esposende</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74893447193928,41.5158638121606</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.13">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Marina da Ribeira</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">140</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://www.docapesca.pt/pt/marinas-e-portos-de-recreio/item/marina-da-ribeira.html</SimpleData>
+		<SimpleData name="Endereco">Largo da Ribeira Velha</SimpleData>
+		<SimpleData name="CodigoPostal">2520</SimpleData>
+		<SimpleData name="LocalidadeCP">Peniche</SimpleData>
+		<SimpleData name="LatLong">39,3517951023471 ; -9,37771597200494</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Peniche</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.37771597193721,39.3517951024868</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.14">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Marina de Albufeira</SimpleData>
+		<SimpleData name="EntProprietaria">Albumarina- Soc. Gestora de Marinas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Albumarina- Soc. Gestora de Marinas, SA</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">475</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">32</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Sim</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">ISO 14001</SimpleData>
+		<SimpleData name="OutrasCertif">n.d.</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinaalbufeira.com</SimpleData>
+		<SimpleData name="Endereco">Várzea da Orada</SimpleData>
+		<SimpleData name="CodigoPostal">8201-918</SimpleData>
+		<SimpleData name="LocalidadeCP">Albufeira</SimpleData>
+		<SimpleData name="LatLong">37,0845970945608 ; -8,26547110405534</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Albufeira e Olhos de Água</SimpleData>
+		<SimpleData name="Concelho">Albufeira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.26547110432521,37.0845970946466</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.15">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Marina de Cascais</SimpleData>
+		<SimpleData name="EntProprietaria">Estado Português</SimpleData>
+		<SimpleData name="EntGestora">Marcascais- Sociedade Concessionária da Marina de Cascais, S.A</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">650</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">7</SimpleData>
+		<SimpleData name="CompMaxAmarr">70</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marina-cascais.pt</SimpleData>
+		<SimpleData name="Endereco">Casa de S. Bernardo</SimpleData>
+		<SimpleData name="CodigoPostal">2750-800</SimpleData>
+		<SimpleData name="LocalidadeCP">Cascais</SimpleData>
+		<SimpleData name="LatLong">38,692156822613 ; -9,41910576264867</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41910576241476,38.6921568224721</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.16">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Marina de Lagos</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Marlagos- Iniciativas Turísticas, SA</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">462</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">30</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">5 Blue stars (IMCI); Euromarina Anchor</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinadelagos.pt</SimpleData>
+		<SimpleData name="Endereco">Edifìcio da Administração</SimpleData>
+		<SimpleData name="CodigoPostal">8600-315</SimpleData>
+		<SimpleData name="LocalidadeCP">Lagos</SimpleData>
+		<SimpleData name="LatLong">37,1111762286666 ; -8,67392589219253</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Gonçalo de Lagos</SimpleData>
+		<SimpleData name="Concelho">Lagos</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.67392589221533,37.1111762285467</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.17">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Marina de Portimão</SimpleData>
+		<SimpleData name="EntProprietaria">Marinas do Barlavento - Empreendimentos Turísticos, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Marinas do Barlavento - Empreendimentos Turísticos, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">620</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">5</SimpleData>
+		<SimpleData name="CompMaxAmarr">50</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">Jack Nichols Award 2006; Campaign XXVIII - Troféu Internacional do Turismo; Vellis Marina do Ano 2006</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinadeportimao.com.pt</SimpleData>
+		<SimpleData name="Endereco">Edifício Administrativo - Ponta da Areia</SimpleData>
+		<SimpleData name="CodigoPostal">8500-911</SimpleData>
+		<SimpleData name="LocalidadeCP">Portimão</SimpleData>
+		<SimpleData name="LatLong">37,1188258057598 ; -8,5270664025587</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Portimão</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.52706640261919,37.1188258056811</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.18">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominacao">Marina de Vilamoura</SimpleData>
+		<SimpleData name="EntProprietaria">Marina de Vilamoura, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Marina de Vilamoura, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">953</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">60</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Sim</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">ISO 14001</SimpleData>
+		<SimpleData name="OutrasCertif">ISO 9001 (Modelo de Gestão da Qualidade)</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinadevilamoura.com</SimpleData>
+		<SimpleData name="Endereco">n.d.</SimpleData>
+		<SimpleData name="CodigoPostal">8125-409</SimpleData>
+		<SimpleData name="LocalidadeCP">Vilamoura</SimpleData>
+		<SimpleData name="LatLong">37,0756876297578 ; -8,12390440047963</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quarteira</SimpleData>
+		<SimpleData name="Concelho">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.12390440034822,37.0756876295714</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.19">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Marina Montebelo Aguieira</SimpleData>
+		<SimpleData name="EntProprietaria">Sem Amarra - Empreendimentos Turísticos, Lda</SimpleData>
+		<SimpleData name="EntGestora">Montebelo Aguieira Lake Resort &amp; Spa</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">400</SimpleData>
+		<SimpleData name="CompMaxAmarr">17</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.montebeloaguieira.pt</SimpleData>
+		<SimpleData name="Endereco">Vale da Aguieira- Garafuncho</SimpleData>
+		<SimpleData name="CodigoPostal">3450-010</SimpleData>
+		<SimpleData name="LocalidadeCP">Vale da Aguieira</SimpleData>
+		<SimpleData name="LatLong">40,3446942809588 ; -8,18809350961475</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Mortágua, Vale de Remígio, Cortegaça e Almaça</SimpleData>
+		<SimpleData name="Concelho">Mortágua</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.18809350999184,40.3446942811097</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.20">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">Marina Parque das Nações</SimpleData>
+		<SimpleData name="EntProprietaria">Parque Expo</SimpleData>
+		<SimpleData name="EntGestora">Soc. Concessionária da Marina Parque das Nações, SA</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">602</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">13</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinaparquedasnacoes.pt</SimpleData>
+		<SimpleData name="Endereco">Edifício da Capitania, Passeio de Neptuno</SimpleData>
+		<SimpleData name="CodigoPostal">1990-193</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7588510988115 ; -9,0933434087076</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Parque das Nações</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.09334340901573,38.7588510989502</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.21">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Marina Porto Atlântico (Leixões)</SimpleData>
+		<SimpleData name="EntProprietaria">Administração dos Portos do Douro e Leixões, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Marina Porto Atlântico, S.A.</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">240</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">25</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinaportoatlantico.net</SimpleData>
+		<SimpleData name="Endereco">Molhe Norte</SimpleData>
+		<SimpleData name="CodigoPostal">4450-718</SimpleData>
+		<SimpleData name="LocalidadeCP">Leça da Palmeira</SimpleData>
+		<SimpleData name="LatLong">41,1874542410847 ; -8,70531586474549</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Matosinhos e Leça da Palmeira</SimpleData>
+		<SimpleData name="Concelho">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.70531586512213,41.1874542410466</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.22">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Núcleo de Recreio do Porto da Nazaré</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">128</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">18</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://www.docapesca.pt/pt/marinas-e-portos-de-recreio/item/nucleo-de-recreio-do-porto-da-nazare.html</SimpleData>
+		<SimpleData name="Endereco">Caixa Postal 1</SimpleData>
+		<SimpleData name="CodigoPostal">2450-075</SimpleData>
+		<SimpleData name="LocalidadeCP">Nazaré</SimpleData>
+		<SimpleData name="LatLong">39,5854911538639 ; -9,0750197104321</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Famalicão</SimpleData>
+		<SimpleData name="Concelho">Nazaré</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.07501971039418,39.5854911540639</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.23">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Marina do Freixo - Pólo Fluvial do Freixo</SimpleData>
+		<SimpleData name="EntProprietaria">Sport Clube do Porto</SimpleData>
+		<SimpleData name="EntGestora">B'SPORT</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">78</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">5</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.marinadofreixo.com</SimpleData>
+		<SimpleData name="Endereco">Estrada Nacional 108</SimpleData>
+		<SimpleData name="CodigoPostal">4300-316</SimpleData>
+		<SimpleData name="LocalidadeCP">Porto</SimpleData>
+		<SimpleData name="LatLong">41,1433428591754 ; -8,57762548935025</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Campanhã</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.57762548944122,41.143342858859</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.24">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio Boca do Rio</SimpleData>
+		<SimpleData name="EntProprietaria">Empreendimento Boca do Rio Resort</SimpleData>
+		<SimpleData name="EntGestora">Empreendimento Boca do Rio Resort</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">96</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">https://www.portaldomar.pt/NauticadeRecreio/MarinasePortosdeRecreio/ZonaSul/PortodeRecreioBocadoRio/index.htm</SimpleData>
+		<SimpleData name="Endereco">Mexilhoeira da Carregação </SimpleData>
+		<SimpleData name="CodigoPostal">8400-147</SimpleData>
+		<SimpleData name="LocalidadeCP">Estômbar</SimpleData>
+		<SimpleData name="LatLong">37,1478506479482 ; -8,50631703212787</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Estômbar e Parchal</SimpleData>
+		<SimpleData name="Concelho">Lagoa</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.50631703174497,37.147850647749</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.25">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio da Associação Náutica da Gafanha da Encarnação</SimpleData>
+		<SimpleData name="EntProprietaria">Associação Náutica da Gafanha da Encarnação</SimpleData>
+		<SimpleData name="EntGestora">Associação Náutica da Gafanha da Encarnação</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">140</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.ange.pt</SimpleData>
+		<SimpleData name="Endereco">Largo da Mota, n.º 1</SimpleData>
+		<SimpleData name="CodigoPostal">3830-488</SimpleData>
+		<SimpleData name="LocalidadeCP">Gafanha da Encarnação</SimpleData>
+		<SimpleData name="LatLong">40,6137442004374 ; -8,73807512215891</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Encarnação</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.7380751220502,40.613744200185</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.26">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio da Associação Náutica da Torreira</SimpleData>
+		<SimpleData name="EntProprietaria">Associação Náutica da Torreira</SimpleData>
+		<SimpleData name="EntGestora">Associação Náutica da Torreira</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">150</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Endereco">Av. Eng. Duarte Pacheco, Pavilhão Náutico</SimpleData>
+		<SimpleData name="CodigoPostal">3870-322</SimpleData>
+		<SimpleData name="LocalidadeCP">Torreira</SimpleData>
+		<SimpleData name="LatLong">40,7659912070731 ; -8,6974771396863</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Torreira</SimpleData>
+		<SimpleData name="Concelho">Murtosa</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.69747713990174,40.7659912070183</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.27">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio da Associação Náutica e Recreativa da Gafanha da Nazaré </SimpleData>
+		<SimpleData name="EntProprietaria">Associação Náutica e Recreativa da Gafanha da Nazaré</SimpleData>
+		<SimpleData name="EntGestora">Associação Náutica e Recreativa da Gafanha da Nazaré</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">71</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Localização conforme com o site da CM Ílhavo (http://www.cm-ilhavo.pt/pages/1787).</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Endereco">Forte da Barra, Apartado 91</SimpleData>
+		<SimpleData name="CodigoPostal">3830</SimpleData>
+		<SimpleData name="LocalidadeCP">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="LatLong">40,6459045223734 ; -8,69946513251426</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.69946513228677,40.6459045221696</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.28">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio da Figueira da Foz</SimpleData>
+		<SimpleData name="EntProprietaria">APFF - Administração do Porto da Figueira da Foz, S.A.</SimpleData>
+		<SimpleData name="EntGestora">APFF - Administração do Porto da Figueira da Foz, SA</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">200</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">14</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.portofigueiradafoz.pt</SimpleData>
+		<SimpleData name="Endereco">Av. de Espanha</SimpleData>
+		<SimpleData name="CodigoPostal">3080-271</SimpleData>
+		<SimpleData name="LocalidadeCP">Figueira da Foz</SimpleData>
+		<SimpleData name="LatLong">40,1474790941343 ; -8,86271422419918</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Buarcos e São Julião</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86271422434151,40.1474790942384</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.29">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio de Oeiras</SimpleData>
+		<SimpleData name="EntProprietaria">Câmara Municipal de Oeiras</SimpleData>
+		<SimpleData name="EntGestora">Oeiras Viva, EEM</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">274</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">25</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.portoderecreio.oeirasviva.pt</SimpleData>
+		<SimpleData name="Endereco">Avenida Marginal, Praia da Torre</SimpleData>
+		<SimpleData name="CodigoPostal">2780-267</SimpleData>
+		<SimpleData name="LocalidadeCP">Oeiras</SimpleData>
+		<SimpleData name="LatLong">38,6758669555111 ; -9,31980223667833</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias</SimpleData>
+		<SimpleData name="Concelho">Oeiras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.31980223684862,38.6758669554087</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.30">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio de Olhão</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">320</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://www.docapesca.pt/pt/marinas-e-portos-de-recreio/item/porto-de-recreio-de-olhao.html</SimpleData>
+		<SimpleData name="Endereco">Avenida 16 de Junho</SimpleData>
+		<SimpleData name="CodigoPostal">8700-311</SimpleData>
+		<SimpleData name="LocalidadeCP">Olhão</SimpleData>
+		<SimpleData name="LatLong">37,0232531790988 ; -7,84459671827111</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Olhão</SimpleData>
+		<SimpleData name="Concelho">Olhão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.84459671866167,37.0232531794483</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.31">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio de Sines</SimpleData>
+		<SimpleData name="EntProprietaria">APS, SA - Administração dos Portos de Sines, S.A.</SimpleData>
+		<SimpleData name="EntGestora">APS, SA - Administração dos Portos de Sines e do Algarve, SA</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">230</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">8</SimpleData>
+		<SimpleData name="CompMaxAmarr">25</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.portodesines.pt</SimpleData>
+		<SimpleData name="Endereco">Apartado 16 - ECSines</SimpleData>
+		<SimpleData name="CodigoPostal">7520-953</SimpleData>
+		<SimpleData name="LocalidadeCP">Sines</SimpleData>
+		<SimpleData name="LatLong">37,9504644117531 ; -8,86471812793588</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sines</SimpleData>
+		<SimpleData name="Concelho">Sines</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86471812768684,37.9504644115362</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.32">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio de Tavira</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Ginásio Clube Naval de Tavira</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">70</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://www.docapesca.pt/pt/marinas-e-portos-de-recreio/item/porto-de-recreio-de-tavira.html</SimpleData>
+		<SimpleData name="Endereco">Ginásio Clube de Tavira, Largo Dr. José Pires Padinha, n.º 10</SimpleData>
+		<SimpleData name="CodigoPostal">8800</SimpleData>
+		<SimpleData name="LocalidadeCP">Tavira</SimpleData>
+		<SimpleData name="LatLong">37,1182152886963 ; -7,63112941846095</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tavira (Santa Maria e Santiago)</SimpleData>
+		<SimpleData name="Concelho">Tavira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.63112941809585,37.1182152889366</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.33">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio do Guadiana</SimpleData>
+		<SimpleData name="EntProprietaria">Docapesca - Portos e Lotas, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Associação Naval do Guadiana</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">360</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">20</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.anguadiana.com</SimpleData>
+		<SimpleData name="Endereco">Av. da República- Apartado 40</SimpleData>
+		<SimpleData name="CodigoPostal">8901-909</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila Real de Santo António</SimpleData>
+		<SimpleData name="LatLong">37,1951424067808 ; -7,41426395777214</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Real de Santo António</SimpleData>
+		<SimpleData name="Concelho">Vila Real de Santo António</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.41426395789685,37.1951424069785</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.34">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio do Carregal</SimpleData>
+		<SimpleData name="EntProprietaria">NADO - Náutica Desportiva Ovarense</SimpleData>
+		<SimpleData name="EntGestora">NADO - Náutica Desportiva Ovarense</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">183</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Endereco">Porto de Recreio do Carregal </SimpleData>
+		<SimpleData name="CodigoPostal">3880-163</SimpleData>
+		<SimpleData name="LocalidadeCP">Ovar</SimpleData>
+		<SimpleData name="LatLong">40,8601915826392 ; -8,65764361630477</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã</SimpleData>
+		<SimpleData name="Concelho">Ovar</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.65764361597523,40.8601915826207</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.35">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Denominacao">Viana Marina</SimpleData>
+		<SimpleData name="EntProprietaria">Administração do Porto de Viana do Castelo, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Administração do Porto de Viana do Castelo, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">307</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">20</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">De acordo com o site da CM Viana do Castelo, é constituída por 2 docas: uma a jusante da ponte (163 postos de acostagem) e outra a montante da ponte (143 postos de acostagem)</SimpleData>
+		<SimpleData name="Website">https://www.dgrm.mm.gov.pt/web/guest/marinas-e-portos-de-recreio?inheritRedirect=true</SimpleData>
+		<SimpleData name="Endereco">Rua da Limia</SimpleData>
+		<SimpleData name="CodigoPostal">4900-405</SimpleData>
+		<SimpleData name="LocalidadeCP">Viana do Castelo</SimpleData>
+		<SimpleData name="LatLong">41,694704936508 ; -8,81994843484758</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.81994843493595,41.6947049363955</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.36">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio do Clube de Vela Costa Nova</SimpleData>
+		<SimpleData name="EntProprietaria">Clube de Vela Costa Nova</SimpleData>
+		<SimpleData name="EntGestora">n.d.</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">130</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3</SimpleData>
+		<SimpleData name="CompMaxAmarr">12</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.cvcn.pt</SimpleData>
+		<SimpleData name="Endereco">Av. José Estêvão</SimpleData>
+		<SimpleData name="CodigoPostal">3830-453</SimpleData>
+		<SimpleData name="LocalidadeCP">Costa Nova</SimpleData>
+		<SimpleData name="LatLong">40,6198522930665 ; -8,7488532850305</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Encarnação</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74885328489887,40.6198522927399</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.37">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Denominacao">Porto de Recreio do Clube Naval de Sesimbra</SimpleData>
+		<SimpleData name="EntProprietaria">Clube Naval de Sesimbra</SimpleData>
+		<SimpleData name="EntGestora">Clube Naval de Sesimbra</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">234</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">5</SimpleData>
+		<SimpleData name="CompMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.naval-sesimbra.pt</SimpleData>
+		<SimpleData name="Endereco">Porto de Abrigo de Sesimbra
+</SimpleData>
+		<SimpleData name="CodigoPostal">2970-143</SimpleData>
+		<SimpleData name="LocalidadeCP">Sesimbra</SimpleData>
+		<SimpleData name="LatLong">38,4355914542945 ; -9,11514798021259</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sesimbra (Castelo)</SimpleData>
+		<SimpleData name="Concelho">Sesimbra</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.11514798054856,38.4355914545677</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.38">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Denominacao">Tróia Marina</SimpleData>
+		<SimpleData name="EntProprietaria">SONAE Turismo </SimpleData>
+		<SimpleData name="EntGestora">Troiamarina</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Oceanica</SimpleData>
+		<SimpleData name="NrAmarracoes">187</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="CompMaxAmarr">18</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Sim</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">ISO 14001; EMAS</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.troiaresort.pt</SimpleData>
+		<SimpleData name="Endereco">Tróia</SimpleData>
+		<SimpleData name="CodigoPostal">7570-789</SimpleData>
+		<SimpleData name="LocalidadeCP">Carvalhal</SimpleData>
+		<SimpleData name="LatLong">38,4940903956016 ; -8,9015063829241</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Carvalhal</SimpleData>
+		<SimpleData name="Concelho">Grândola</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.90150638256311,38.4940903954456</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.39">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Denominacao">Cais Bartolomeu Dias</SimpleData>
+		<SimpleData name="EntProprietaria">APS - Administração dos Portos de Sines e do Algarve, S.A.</SimpleData>
+		<SimpleData name="EntGestora">APS - Administração dos Portos de Sines e do Algarve, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">69</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">14</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">http://marinasdeportugal.com/pt/marinas-portos/algarve/doca-pesca/</SimpleData>
+		<SimpleData name="Endereco">Frente Ribeirinha, Portimão</SimpleData>
+		<SimpleData name="CodigoPostal">n.d.</SimpleData>
+		<SimpleData name="LocalidadeCP">Portimão</SimpleData>
+		<SimpleData name="LatLong">37,1371866932116 ; -8,53421524010636</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Portimão</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.53421523966768,37.1371866934831</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.40">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Denominacao">Douro Marina</SimpleData>
+		<SimpleData name="EntProprietaria">Administração dos Portos do Douro e Leixões, S.A.</SimpleData>
+		<SimpleData name="EntGestora">M. Couto Alves, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">300</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">4</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">Não aplicável</SimpleData>
+		<SimpleData name="OutrasCertif">-</SimpleData>
+		<SimpleData name="BandeiraAzul">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.douromarina.com</SimpleData>
+		<SimpleData name="Endereco">Canidelo - Afurada</SimpleData>
+		<SimpleData name="CodigoPostal">4400 - 554</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila Nova de Gaia</SimpleData>
+		<SimpleData name="LatLong">41,1422741256988 ; -8,64978386749409</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Canidelo</SimpleData>
+		<SimpleData name="Concelho">Vila Nova de Gaia</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.64978386748227,41.1422741255693</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.41">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Denominacao">Cais das Quatro Águas</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">800</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Localização aproximada. Previsto um cais com postos de amarração para 800 a 1000 embarcações.</SimpleData>
+		<SimpleData name="Endereco">Rua das Quatro Águas</SimpleData>
+		<SimpleData name="LatLong">37,1166662246774 ; -7,62964743543188</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tavira (Santa Maria e Santiago)</SimpleData>
+		<SimpleData name="Concelho">Tavira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.62964743503228,37.1166662243674</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.42">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Denominacao">Porto de recreio de Cabanas</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">250</SimpleData>
+		<SimpleData name="ObservacoesTdP">Localização aproximada</SimpleData>
+		<SimpleData name="LatLong">37,1373006181907 ; -7,59393726813735</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Conceição e Cabanas de Tavira</SimpleData>
+		<SimpleData name="Concelho">Tavira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.59393726809143,37.137300618221</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.43">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Denominacao">Marina de Castelo de Bode</SimpleData>
+		<SimpleData name="EntProprietaria">MCB- PORTO DE  RECREIO, LDA</SimpleData>
+		<SimpleData name="EntGestora">MCB- PORTO DE  RECREIO, LDA</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">100</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">5</SimpleData>
+		<SimpleData name="CompMaxAmarr">7.2</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="IdentifCertifAmbiental">n.d.</SimpleData>
+		<SimpleData name="OutrasCertif">n.d.</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="ObservacoesTdP">Estudo impacto ambiental (Porto recreio de Alverangel)</SimpleData>
+		<SimpleData name="Website">www.marinacastelodobode.com </SimpleData>
+		<SimpleData name="Endereco">Quinta do Alcôr casalinho</SimpleData>
+		<SimpleData name="CodigoPostal">2300-167</SimpleData>
+		<SimpleData name="LocalidadeCP">São Pedro de Tomar</SimpleData>
+		<SimpleData name="LatLong">39,5498489781124 ; -8,30654982024026</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Pedro de Tomar</SimpleData>
+		<SimpleData name="Concelho">Tomar</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Médio Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.30654981989798,39.5498489782046</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.44">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Denominacao">Ancoradouro do Jardim Oudinot</SimpleData>
+		<SimpleData name="EntProprietaria">Porto de Aveiro, S.A.</SimpleData>
+		<SimpleData name="EntGestora">Porto de Aveiro, S.A. e Câmara Municipal de Ílhavo (pontão nascente)</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">30</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="CompMaxAmarr">12</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="CertifAmbiental">Não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Website">http://estacoesmaritimas.turismodocentro.pt/pages/994/?geo_article_id=2705 </SimpleData>
+		<SimpleData name="Endereco">Avenida do Porto Comercial, Ancoradouro do Jardim Oudinot</SimpleData>
+		<SimpleData name="CodigoPostal">3830-565</SimpleData>
+		<SimpleData name="LocalidadeCP">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="LatLong">40,6442503558001 ; -8,73138817890862</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.73138817895789,40.644250355747</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.45">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">450</SimpleData>
+		<SimpleData name="Denominacao">Marina de Vila do Conde</SimpleData>
+		<SimpleData name="EntProprietaria">Câmara Municipal de Vila do Conde</SimpleData>
+		<SimpleData name="EntGestora">Câmara Municipal de Vila do Conde</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">35</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">2</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">R. do Cais das Lavandeiras 37 a 40, </SimpleData>
+		<SimpleData name="CodigoPostal">4480-789</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila do Conde</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila do Conde</SimpleData>
+		<SimpleData name="Concelho">Vila do Conde</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74193772865157,41.350713504138</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.46">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">453</SimpleData>
+		<SimpleData name="Denominacao">Marina de Pombal</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">15</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Avenida Beira Rio</SimpleData>
+		<SimpleData name="CodigoPostal">4515-346</SimpleData>
+		<SimpleData name="LocalidadeCP">Medas</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Melres e Medas</SimpleData>
+		<SimpleData name="Concelho">Gondomar</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.45175092785144,41.0617879710519</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.47">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">454</SimpleData>
+		<SimpleData name="Denominacao">Marina de Santiago</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Rua de São Bartolomeu</SimpleData>
+		<SimpleData name="CodigoPostal">4515-581</SimpleData>
+		<SimpleData name="LocalidadeCP">Melres</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Melres e Medas</SimpleData>
+		<SimpleData name="Concelho">Gondomar</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.41491267903467,41.0727382896782</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.48">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">455</SimpleData>
+		<SimpleData name="Denominacao">Marina de Melres</SimpleData>
+		<SimpleData name="EntGestora">Margem Flamingo, Lda.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">45</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">15</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Website">https://www.marinademelres.com/</SimpleData>
+		<SimpleData name="Endereco">Rua das Quintãs</SimpleData>
+		<SimpleData name="CodigoPostal">4515-552</SimpleData>
+		<SimpleData name="LocalidadeCP">Melres</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Melres e Medas</SimpleData>
+		<SimpleData name="Concelho">Gondomar</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.40307215685289,41.0703367825922</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.49">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">456</SimpleData>
+		<SimpleData name="Denominacao">Fluvina de Entre-os-Rios</SimpleData>
+		<SimpleData name="EntGestora">João Rui Branco, Sociedade Unipessoal, Lda.</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">32</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Avenida Doutor Carvalho Mendes, 370</SimpleData>
+		<SimpleData name="CodigoPostal">4575-218</SimpleData>
+		<SimpleData name="LocalidadeCP">Entre-os-Rios</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Eja</SimpleData>
+		<SimpleData name="Concelho">Penafiel</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.29283917507625,41.083532820163</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.50">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">458</SimpleData>
+		<SimpleData name="Denominacao">Doca de Aregos</SimpleData>
+		<SimpleData name="EntGestora">Município de Resende</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">100</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Caldas de Aregos</SimpleData>
+		<SimpleData name="CodigoPostal">4660-013</SimpleData>
+		<SimpleData name="LocalidadeCP">Caldas de Aregos</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Anreade e São Romão de Aregos</SimpleData>
+		<SimpleData name="Concelho">Resende</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.01172589134668,41.1020663928839</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.51">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">459</SimpleData>
+		<SimpleData name="Denominacao">Marina da Foz do Távora</SimpleData>
+		<SimpleData name="EntGestora">Quinta do Pégo</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">12</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Foz do Rio Távora</SimpleData>
+		<SimpleData name="CodigoPostal">5120-011</SimpleData>
+		<SimpleData name="LocalidadeCP">Tabuaço</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Adorigo</SimpleData>
+		<SimpleData name="Concelho">Tabuaço</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.58276635730897,41.1568143371344</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.52">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">460</SimpleData>
+		<SimpleData name="Denominacao">Núcleo de Recreio do Rio Pinhão</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">32</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Cais do Pinhão</SimpleData>
+		<SimpleData name="CodigoPostal">5085-037</SimpleData>
+		<SimpleData name="LocalidadeCP">Pinhão</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Pinhão</SimpleData>
+		<SimpleData name="Concelho">Alijó</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.54583868479893,41.1896553197478</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.53">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">461</SimpleData>
+		<SimpleData name="Denominacao">Porto da Régua</SimpleData>
+		<SimpleData name="EntProprietaria">APDL – Administração dos Portos do Douro, Leixões e Viana do Castelo, S.A.</SimpleData>
+		<SimpleData name="EntGestora">APDL – Administração dos Portos do Douro, Leixões e Viana do Castelo, S.A.</SimpleData>
+		<SimpleData name="Tipologia">PortoRecreio</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="CaladoMaxAmarr">3.8</SimpleData>
+		<SimpleData name="CompMaxAmarr">87</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Avenida João Franco</SimpleData>
+		<SimpleData name="CodigoPostal">5050-264</SimpleData>
+		<SimpleData name="LocalidadeCP">Peso da Régua</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Peso da Régua e Godim</SimpleData>
+		<SimpleData name="Concelho">Peso da Régua</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.79070002404648,41.1609263671037</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.54">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">462</SimpleData>
+		<SimpleData name="Denominacao">Marina da Ferradosa</SimpleData>
+		<SimpleData name="EntGestora">DouroWay</SimpleData>
+		<SimpleData name="Tipologia">Marina</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">EN 222-3, Cais da Ferradosa</SimpleData>
+		<SimpleData name="CodigoPostal">5130-453</SimpleData>
+		<SimpleData name="LocalidadeCP">Vale de Figueira</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vale de Figueira</SimpleData>
+		<SimpleData name="Concelho">São João da Pesqueira</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.34619935711577,41.1438466218833</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.55">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">463</SimpleData>
+		<SimpleData name="Denominacao">Fluvina do Cais da Foz do Sabor</SimpleData>
+		<SimpleData name="EntGestora">APDL – Administração dos Portos do Douro, Leixões e Viana do Castelo</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">22</SimpleData>
+		<SimpleData name="CompMaxAmarr">8</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Praia Fluvial da Foz do Sabor</SimpleData>
+		<SimpleData name="CodigoPostal">5160-035</SimpleData>
+		<SimpleData name="LocalidadeCP">Cabeça Boa</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Cabeça Boa</SimpleData>
+		<SimpleData name="Concelho">Torre de Moncorvo</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.11365686329431,41.1784839401695</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.56">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">464</SimpleData>
+		<SimpleData name="Denominacao">Doca do Pocinho</SimpleData>
+		<SimpleData name="EntGestora">APDL – Administração dos Portos do Douro, Leixões e Viana do Castelo</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="NrAmarracoes">27</SimpleData>
+		<SimpleData name="CompMaxAmarr">10</SimpleData>
+		<SimpleData name="Restaurante">Não</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Barragem do Pocinho</SimpleData>
+		<SimpleData name="CodigoPostal">5150-502</SimpleData>
+		<SimpleData name="LocalidadeCP">Pocinho</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova de Foz Côa</SimpleData>
+		<SimpleData name="Concelho">Vila Nova de Foz Côa</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.10833886286348,41.1352448361627</coordinates></Point>
+  </Placemark>
+  <Placemark id="Marinas_2C_Portos_e_Docas_de_Recreio_.57">
+	<ExtendedData><SchemaData schemaUrl="#Marinas_2C_Portos_e_Docas_de_Recreio_">
+		<SimpleData name="OBJECTID">465</SimpleData>
+		<SimpleData name="Denominacao">Doca de Pedrouços</SimpleData>
+		<SimpleData name="EntGestora">APL – Administração do Porto de Lisboa, S.A.</SimpleData>
+		<SimpleData name="Tipologia">Doca</SimpleData>
+		<SimpleData name="Tipo">Fluvial</SimpleData>
+		<SimpleData name="NrAmarracoes">220</SimpleData>
+		<SimpleData name="Restaurante">Sim</SimpleData>
+		<SimpleData name="BandeiraAzul">Não</SimpleData>
+		<SimpleData name="Endereco">Av. Brasília 6</SimpleData>
+		<SimpleData name="CodigoPostal">1400-298</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Belém</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.2287260746442,38.696212821948</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

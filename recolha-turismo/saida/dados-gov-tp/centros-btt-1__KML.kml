@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Centros_BTT" id="Centros_BTT">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="DESIGNACAO" type="string"></SimpleField>
+	<SimpleField name="CONCELHO" type="string"></SimpleField>
+	<SimpleField name="LONGITUDE" type="float"></SimpleField>
+	<SimpleField name="LATITUDE" type="float"></SimpleField>
+	<SimpleField name="NUTII" type="string"></SimpleField>
+	<SimpleField name="NUTIII" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Centros_BTT</name>
+  <Placemark id="Centros_BTT.1">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="DESIGNACAO">Lagos</SimpleData>
+		<SimpleData name="CONCELHO">Lagos</SimpleData>
+		<SimpleData name="LONGITUDE">-8.779971</SimpleData>
+		<SimpleData name="LATITUDE">37.139387</SimpleData>
+		<SimpleData name="NUTII">Algarve</SimpleData>
+		<SimpleData name="NUTIII">Algarve</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Bensafrim e Barão de São João</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.77997100090093,37.1393870009646</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.2">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="DESIGNACAO">Odemira - Porta Santa Clara-a-Velha</SimpleData>
+		<SimpleData name="CONCELHO">Odemira</SimpleData>
+		<SimpleData name="LONGITUDE">-8.47675</SimpleData>
+		<SimpleData name="LATITUDE">37.5133333</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="Freguesia">Santa Clara-a-Velha</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.47674999926446,37.5133333006995</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.3">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="DESIGNACAO">Almodôvar</SimpleData>
+		<SimpleData name="CONCELHO">Almodôvar</SimpleData>
+		<SimpleData name="LONGITUDE">-8.062952</SimpleData>
+		<SimpleData name="LATITUDE">37.524036</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Almodôvar e Graça dos Padrões</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.06295199972507,37.5240360014712</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.4">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="DESIGNACAO">Odemira - Porta São Luís</SimpleData>
+		<SimpleData name="CONCELHO">Odemira</SimpleData>
+		<SimpleData name="LONGITUDE">-8.66593939</SimpleData>
+		<SimpleData name="LATITUDE">37.71476357</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="Freguesia">São Teotónio</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.66593939233408,37.7147635734931</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.5">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="DESIGNACAO">Odemira - Porta de Sao Teotónio</SimpleData>
+		<SimpleData name="CONCELHO">Odemira</SimpleData>
+		<SimpleData name="LONGITUDE">-8.7059612</SimpleData>
+		<SimpleData name="LATITUDE">37.5084266</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="Freguesia">São Teotónio</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.70596119955085,37.5084266005476</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.6">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="DESIGNACAO">Odemira - Porta de Odemira</SimpleData>
+		<SimpleData name="CONCELHO">Odemira</SimpleData>
+		<SimpleData name="LONGITUDE">-8.6460608</SimpleData>
+		<SimpleData name="LATITUDE">37.5969901</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="Freguesia">São Salvador e Santa Maria</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.64606080068558,37.5969901007752</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.7">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="DESIGNACAO">Ourique</SimpleData>
+		<SimpleData name="CONCELHO">Ourique</SimpleData>
+		<SimpleData name="LONGITUDE">-8.229139</SimpleData>
+		<SimpleData name="LATITUDE">37.651109</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="Freguesia">Ourique</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.22913899957717,37.65110900117</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.8">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="DESIGNACAO">Odemira - Porta de Colos</SimpleData>
+		<SimpleData name="CONCELHO">Odemira</SimpleData>
+		<SimpleData name="LONGITUDE">-8.4593333</SimpleData>
+		<SimpleData name="LATITUDE">37.7338889</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="Freguesia">Colos</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.45933329994087,37.7338889010142</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.9">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="DESIGNACAO">Serpa</SimpleData>
+		<SimpleData name="CONCELHO">Serpa</SimpleData>
+		<SimpleData name="LONGITUDE">-7.602901</SimpleData>
+		<SimpleData name="LATITUDE">37.941351</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Serpa (Salvador e Santa Maria)</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.60290099935618,37.9413510012164</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.10">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="DESIGNACAO">Arronches</SimpleData>
+		<SimpleData name="CONCELHO">Arronches</SimpleData>
+		<SimpleData name="LONGITUDE">-7.276203</SimpleData>
+		<SimpleData name="LATITUDE">39.126416</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alto Alentejo</SimpleData>
+		<SimpleData name="Freguesia">Assunção</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.27620300028308,39.1264160008258</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.11">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="DESIGNACAO">Castelo de Vide / Marvão - Porta de Beirã</SimpleData>
+		<SimpleData name="CONCELHO">Marvão</SimpleData>
+		<SimpleData name="LONGITUDE">-7.368687</SimpleData>
+		<SimpleData name="LATITUDE">39.445262</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alto Alentejo</SimpleData>
+		<SimpleData name="Freguesia">Beirã</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.3686869995058,39.44526200201</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.12">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="DESIGNACAO">Castelo de Vide / Marvão - Porta Póvoas e Meadas</SimpleData>
+		<SimpleData name="CONCELHO">Castelo de Vide</SimpleData>
+		<SimpleData name="LONGITUDE">-7.550953</SimpleData>
+		<SimpleData name="LATITUDE">39.479706</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alto Alentejo</SimpleData>
+		<SimpleData name="Freguesia">Santiago Maior</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.5509529994256,39.4797060012519</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.13">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="DESIGNACAO">Castelo de Vide / Marvão - Porta de Castelo de Vide</SimpleData>
+		<SimpleData name="CONCELHO">Castelo de Vide</SimpleData>
+		<SimpleData name="LONGITUDE">-7.450174</SimpleData>
+		<SimpleData name="LATITUDE">39.411045</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alto Alentejo</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria da Devesa</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.45017400088676,39.4110450009389</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.14">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="DESIGNACAO">Serra D' Ossa - Aldeia da Serra</SimpleData>
+		<SimpleData name="CONCELHO">Redondo</SimpleData>
+		<SimpleData name="LONGITUDE">-7.563844</SimpleData>
+		<SimpleData name="LATITUDE">38.708284</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Central</SimpleData>
+		<SimpleData name="Freguesia">Redondo</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.56384399982251,38.7082840005133</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.15">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="DESIGNACAO">Serra D' Ossa - Freixo</SimpleData>
+		<SimpleData name="CONCELHO">Redondo</SimpleData>
+		<SimpleData name="LONGITUDE">-7.5947684</SimpleData>
+		<SimpleData name="LATITUDE">38.66347209</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Central</SimpleData>
+		<SimpleData name="Freguesia">Redondo</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.59476840017206,38.6634720868951</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.16">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="DESIGNACAO">Serra D' Ossa - Rio de Moinhos</SimpleData>
+		<SimpleData name="CONCELHO">Borba</SimpleData>
+		<SimpleData name="LONGITUDE">-7.498813</SimpleData>
+		<SimpleData name="LATITUDE">38.771244</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alentejo Central</SimpleData>
+		<SimpleData name="Freguesia">Rio de Moinhos</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.49881299987442,38.7712440006057</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.17">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="DESIGNACAO">Erra - Coruche</SimpleData>
+		<SimpleData name="CONCELHO">Coruche</SimpleData>
+		<SimpleData name="LONGITUDE">-8.450506</SimpleData>
+		<SimpleData name="LATITUDE">39.000211</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Lezíria do Tejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Coruche, Fajarda e Erra</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.4505060003099,39.0002110016425</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.18">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="DESIGNACAO">Portalegre - Reguengo</SimpleData>
+		<SimpleData name="CONCELHO">Portalegre</SimpleData>
+		<SimpleData name="LONGITUDE">-7.395082</SimpleData>
+		<SimpleData name="LATITUDE">39.297783</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Alto Alentejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Reguengo e São Julião</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.39508200076802,39.2977830014802</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.19">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="DESIGNACAO">Chamusca - Arripiado - Porta principal</SimpleData>
+		<SimpleData name="CONCELHO">Chamusca</SimpleData>
+		<SimpleData name="LONGITUDE">-8.398231</SimpleData>
+		<SimpleData name="LATITUDE">39.454154</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Lezíria do Tejo</SimpleData>
+		<SimpleData name="Freguesia">Carregueira</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.39823100014119,39.4541540015022</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.20">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="DESIGNACAO">Alcanena</SimpleData>
+		<SimpleData name="CONCELHO">Alcanena</SimpleData>
+		<SimpleData name="LONGITUDE">-8.709868</SimpleData>
+		<SimpleData name="LATITUDE">39.445169</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Médio Tejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Malhou, Louriceira e Espinheiro</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.70986799877266,39.4451690007146</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.21">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="DESIGNACAO">Batalha</SimpleData>
+		<SimpleData name="CONCELHO">Batalha</SimpleData>
+		<SimpleData name="LONGITUDE">-8.717283</SimpleData>
+		<SimpleData name="LATITUDE">39.596474</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Leiria</SimpleData>
+		<SimpleData name="Freguesia">São Mamede</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.71728299945328,39.5964740015012</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.22">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="DESIGNACAO">Proença-a-Nova</SimpleData>
+		<SimpleData name="CONCELHO">Proença-a-Nova</SimpleData>
+		<SimpleData name="LONGITUDE">-7.838528</SimpleData>
+		<SimpleData name="LATITUDE">39.790452</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beira Baixa</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Sobreira Formosa e Alvito da Beira</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.83852800063944,39.7904520015468</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.23">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="DESIGNACAO">Viseu</SimpleData>
+		<SimpleData name="CONCELHO">Viseu</SimpleData>
+		<SimpleData name="LONGITUDE">-7.902587</SimpleData>
+		<SimpleData name="LATITUDE">40.659098</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="Freguesia">Viseu</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.90258700009393,40.65909800109</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.24">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="DESIGNACAO">Gardunha - Porta do Parque do Convento</SimpleData>
+		<SimpleData name="CONCELHO">Fundão</SimpleData>
+		<SimpleData name="LONGITUDE">-7.512072</SimpleData>
+		<SimpleData name="LATITUDE">40.131463</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Fundão, Valverde, Donas, Aldeia de Joanes e Aldeia Nova do Cabo</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.51207199961906,40.1314630008279</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.25">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="DESIGNACAO">Pampilhosa da Serra</SimpleData>
+		<SimpleData name="CONCELHO">Pampilhosa da Serra</SimpleData>
+		<SimpleData name="LONGITUDE">-7.85009</SimpleData>
+		<SimpleData name="LATITUDE">40.091517</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Coimbra</SimpleData>
+		<SimpleData name="Freguesia">Fajão-Vidual</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.85008999926906,40.0915170013496</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.26">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="DESIGNACAO">Arganil - Côja</SimpleData>
+		<SimpleData name="CONCELHO">Arganil</SimpleData>
+		<SimpleData name="LONGITUDE">-7.988155</SimpleData>
+		<SimpleData name="LATITUDE">40.26661</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Coimbra</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Côja e Barril de Alva</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.98815499930164,40.2666100013179</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.27">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="DESIGNACAO">Penacova</SimpleData>
+		<SimpleData name="CONCELHO">Penacova</SimpleData>
+		<SimpleData name="LONGITUDE">-8.278914</SimpleData>
+		<SimpleData name="LATITUDE">40.266878</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Coimbra</SimpleData>
+		<SimpleData name="Freguesia">Penacova</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.27891400088659,40.2668780007074</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.28">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="DESIGNACAO">Sabugal</SimpleData>
+		<SimpleData name="CONCELHO">Sabugal</SimpleData>
+		<SimpleData name="LONGITUDE">-7.08573781</SimpleData>
+		<SimpleData name="LATITUDE">40.34832536</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias do Sabugal e Aldeia de Santo António</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.08573780547387,40.3483253636782</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.29">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="DESIGNACAO">Manteigas</SimpleData>
+		<SimpleData name="CONCELHO">Manteigas</SimpleData>
+		<SimpleData name="LONGITUDE">-7.525067</SimpleData>
+		<SimpleData name="LATITUDE">40.403923</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">Manteigas (São Pedro)</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.52506699977303,40.4039230011667</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.30">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="DESIGNACAO">Mortágua</SimpleData>
+		<SimpleData name="CONCELHO">Mortágua</SimpleData>
+		<SimpleData name="LONGITUDE">-8.235359</SimpleData>
+		<SimpleData name="LATITUDE">40.389598</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Coimbra</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Mortágua, Vale de Remígio, Cortegaça e Almaça</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.23535899928312,40.3895980009757</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.31">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="DESIGNACAO">Seia</SimpleData>
+		<SimpleData name="CONCELHO">Seia</SimpleData>
+		<SimpleData name="LONGITUDE">-7.717603</SimpleData>
+		<SimpleData name="LATITUDE">40.447668</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">Santa Comba</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.71760300085663,40.4476680001343</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.32">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="DESIGNACAO">Águeda</SimpleData>
+		<SimpleData name="CONCELHO">Águeda</SimpleData>
+		<SimpleData name="LONGITUDE">-8.450728</SimpleData>
+		<SimpleData name="LATITUDE">40.556884</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Aveiro</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Recardães e Espinhel</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.45072800096606,40.5568840003443</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.33">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="DESIGNACAO">Nelas</SimpleData>
+		<SimpleData name="CONCELHO">Mangualde</SimpleData>
+		<SimpleData name="LONGITUDE">-7.8342778</SimpleData>
+		<SimpleData name="LATITUDE">40.5691111</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Moimenta de Maceira Dão e Lobelhe do Mato</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.83427779973907,40.5691111000398</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.34">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="DESIGNACAO">Vinhais</SimpleData>
+		<SimpleData name="CONCELHO">Vinhais</SimpleData>
+		<SimpleData name="LONGITUDE">-6.987652</SimpleData>
+		<SimpleData name="LATITUDE">41.858539</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="Freguesia">Vila Verde</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.98765200017428,41.8585390005891</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.35">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="DESIGNACAO">Montemuro</SimpleData>
+		<SimpleData name="CONCELHO">Cinfães</SimpleData>
+		<SimpleData name="LONGITUDE">-7.9713345</SimpleData>
+		<SimpleData name="LATITUDE">41.0048009</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Alhões, Bustelo, Gralheira e Ramires</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.97133450015403,41.0048009014008</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.36">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="DESIGNACAO">Baião</SimpleData>
+		<SimpleData name="CONCELHO">Baião</SimpleData>
+		<SimpleData name="LONGITUDE">-8.049945</SimpleData>
+		<SimpleData name="LATITUDE">41.166231</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Campelo e Ovil</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.04994500077382,41.1662310012384</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.37">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="DESIGNACAO">Valongo</SimpleData>
+		<SimpleData name="CONCELHO">Valongo</SimpleData>
+		<SimpleData name="LONGITUDE">-8.4744884</SimpleData>
+		<SimpleData name="LATITUDE">41.181572</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Campo e Sobrado</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.47448839980681,41.1815720000504</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.38">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="DESIGNACAO">Mondim de Basto</SimpleData>
+		<SimpleData name="CONCELHO">Mondim de Basto</SimpleData>
+		<SimpleData name="LONGITUDE">-7.932612</SimpleData>
+		<SimpleData name="LATITUDE">41.427495</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Ave</SimpleData>
+		<SimpleData name="Freguesia">Atei</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.9326119999945,41.4274950011795</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.39">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="DESIGNACAO">Melgaço</SimpleData>
+		<SimpleData name="CONCELHO">Melgaço</SimpleData>
+		<SimpleData name="LONGITUDE">-8.196072</SimpleData>
+		<SimpleData name="LATITUDE">42.039388</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Castro Laboreiro e Lamas de Mouro</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.19607199959571,42.0393880000832</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.40">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="DESIGNACAO">Quadrassal - Mirandela</SimpleData>
+		<SimpleData name="CONCELHO">Mirandela</SimpleData>
+		<SimpleData name="LONGITUDE">-7.10886244</SimpleData>
+		<SimpleData name="LATITUDE">41.51055386</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="Freguesia">Cedães</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.10886243604536,41.5105538608753</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.41">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="DESIGNACAO">Quadrassal - Macedo de Cavaleiros</SimpleData>
+		<SimpleData name="CONCELHO">Macedo de Cavaleiros</SimpleData>
+		<SimpleData name="LONGITUDE">-7.03471786</SimpleData>
+		<SimpleData name="LATITUDE">41.51263388</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="Freguesia">Cortiços</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.03471786045322,41.5126338832181</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.42">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="DESIGNACAO">Guarda - Porta principal do Parque Urbano do Rio Diz</SimpleData>
+		<SimpleData name="CONCELHO">Guarda</SimpleData>
+		<SimpleData name="LONGITUDE">-7.24108348</SimpleData>
+		<SimpleData name="LATITUDE">40.54881638</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">Guarda</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.24108347653983,40.5488163853264</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.43">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="DESIGNACAO">Monção - Branda St. António de Val de Poldros</SimpleData>
+		<SimpleData name="CONCELHO">Monção</SimpleData>
+		<SimpleData name="LONGITUDE">-8.29545619</SimpleData>
+		<SimpleData name="LATITUDE">41.9996206</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">Riba de Mouro</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.29545618758615,41.999620605079</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.44">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="DESIGNACAO">Montemuro e Paiva - Castro Daire</SimpleData>
+		<SimpleData name="CONCELHO">Castro Daire</SimpleData>
+		<SimpleData name="LONGITUDE">-7.92914408</SimpleData>
+		<SimpleData name="LATITUDE">40.90170073</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="Freguesia">Castro Daire</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.92914408168792,40.9017007338442</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.45">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="DESIGNACAO">Paredes de Coura</SimpleData>
+		<SimpleData name="CONCELHO">Paredes de Coura</SimpleData>
+		<SimpleData name="LONGITUDE">-8.49255201</SimpleData>
+		<SimpleData name="LATITUDE">41.91347402</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">Vascões</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.49255200740755,41.913474024683</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.46">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="DESIGNACAO">Monção - Caldas</SimpleData>
+		<SimpleData name="CONCELHO">Monção</SimpleData>
+		<SimpleData name="LONGITUDE">-8.47105229</SimpleData>
+		<SimpleData name="LATITUDE">42.07883031</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Monção e Troviscoso</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.47105228904783,42.0788303100305</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.47">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="DESIGNACAO">Póvoa de Lanhoso</SimpleData>
+		<SimpleData name="CONCELHO">Póvoa de Lanhoso</SimpleData>
+		<SimpleData name="LONGITUDE">-8.26895553</SimpleData>
+		<SimpleData name="LATITUDE">41.59734407</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Ave</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Calvos e Frades</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.26895553456503,41.5973440732917</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.48">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="DESIGNACAO">Tomar - Vale do Nabão</SimpleData>
+		<SimpleData name="CONCELHO">Tomar </SimpleData>
+		<SimpleData name="LONGITUDE">-8.40467259</SimpleData>
+		<SimpleData name="LATITUDE">39.65419637</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Médio Tejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Além da Ribeira e Pedreira</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.40467259087152,39.6541963683116</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.49">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="DESIGNACAO">Vieira do Minho</SimpleData>
+		<SimpleData name="CONCELHO">Vieira do Minho</SimpleData>
+		<SimpleData name="LONGITUDE">-8.13636217</SimpleData>
+		<SimpleData name="LATITUDE">41.63264631</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Ave</SimpleData>
+		<SimpleData name="Freguesia">Vieira do Minho</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.13636217472467,41.6326463129188</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.50">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">50</SimpleData>
+		<SimpleData name="DESIGNACAO">Vila Nova de Poiares</SimpleData>
+		<SimpleData name="CONCELHO">Vila Nova de Poiares</SimpleData>
+		<SimpleData name="LONGITUDE">-8.25590004</SimpleData>
+		<SimpleData name="LATITUDE">40.21278096</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Coimbra</SimpleData>
+		<SimpleData name="Freguesia">Poiares (Santo André)</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.25590003646993,40.2127809583973</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.51">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">51</SimpleData>
+		<SimpleData name="DESIGNACAO">Vouzela</SimpleData>
+		<SimpleData name="CONCELHO">Vouzela</SimpleData>
+		<SimpleData name="LONGITUDE">-8.10935272</SimpleData>
+		<SimpleData name="LATITUDE">40.72231115</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Vouzela e Paços de Vilharigues</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.10935271772324,40.7223111536112</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.52">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">52</SimpleData>
+		<SimpleData name="DESIGNACAO">Santa Comba Dão</SimpleData>
+		<SimpleData name="CONCELHO">Santa Comba Dão</SimpleData>
+		<SimpleData name="LONGITUDE">-8.11929765</SimpleData>
+		<SimpleData name="LATITUDE">40.4182437</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Santa Comba Dão e Couto do Mosteiro</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.1192976482301,40.4182437039616</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.53">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">53</SimpleData>
+		<SimpleData name="DESIGNACAO">Arcos de Valdevez</SimpleData>
+		<SimpleData name="CONCELHO">Arcos de Valdevez</SimpleData>
+		<SimpleData name="LONGITUDE">-8.4168747</SimpleData>
+		<SimpleData name="LATITUDE">41.84943852</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Arcos de Valdevez (São Paio) e Giela</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.41687470292144,41.8494385210521</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.54">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">54</SimpleData>
+		<SimpleData name="DESIGNACAO">Castro Verde - Porta principal do Parque da Liberdade</SimpleData>
+		<SimpleData name="CONCELHO">Castro Verde</SimpleData>
+		<SimpleData name="LONGITUDE">-8.08720457</SimpleData>
+		<SimpleData name="LATITUDE">37.70409365</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Castro Verde e Casével</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.08720457293359,37.7040936484659</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.55">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">55</SimpleData>
+		<SimpleData name="DESIGNACAO">Sardoal</SimpleData>
+		<SimpleData name="CONCELHO">Sardoal</SimpleData>
+		<SimpleData name="LONGITUDE">-8.16233282</SimpleData>
+		<SimpleData name="LATITUDE">39.54382484</SimpleData>
+		<SimpleData name="NUTII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="NUTIII">Médio Tejo</SimpleData>
+		<SimpleData name="Freguesia">Sardoal</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.16233282352478,39.5438248370874</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.56">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">56</SimpleData>
+		<SimpleData name="DESIGNACAO">Arcos de Valdevez - Porta do Mezio</SimpleData>
+		<SimpleData name="CONCELHO">Arcos de Valdevez</SimpleData>
+		<SimpleData name="LONGITUDE">-8.31352908</SimpleData>
+		<SimpleData name="LATITUDE">41.8856655</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">Soajo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.31352907837699,41.8856655033377</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.57">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">57</SimpleData>
+		<SimpleData name="DESIGNACAO">Arcos de Valdevez - Porta do Soajo</SimpleData>
+		<SimpleData name="CONCELHO">Arcos de Valdevez</SimpleData>
+		<SimpleData name="LONGITUDE">-8.26364885</SimpleData>
+		<SimpleData name="LATITUDE">41.87205043</SimpleData>
+		<SimpleData name="NUTII">Norte</SimpleData>
+		<SimpleData name="NUTIII">Alto Minho</SimpleData>
+		<SimpleData name="Freguesia">Soajo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.26364884482192,41.8720504316595</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.58">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">58</SimpleData>
+		<SimpleData name="DESIGNACAO">Castro Verde - Porta secundária de Santa Bárbara dos Padrões</SimpleData>
+		<SimpleData name="CONCELHO">Castro Verde</SimpleData>
+		<SimpleData name="LONGITUDE">-7.98684852</SimpleData>
+		<SimpleData name="LATITUDE">37.63700384</SimpleData>
+		<SimpleData name="NUTII">Alentejo</SimpleData>
+		<SimpleData name="NUTIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="Freguesia">Santa Bárbara dos Padrões</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.98684852458669,37.6370038418583</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.59">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">59</SimpleData>
+		<SimpleData name="DESIGNACAO">Chamusca - Arripiado – Porta secundária da vila da Chamusca</SimpleData>
+		<SimpleData name="CONCELHO">Chamusca</SimpleData>
+		<SimpleData name="LONGITUDE">-8.48274949</SimpleData>
+		<SimpleData name="LATITUDE">39.35665845</SimpleData>
+		<SimpleData name="NUTII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="NUTIII">Lezíria do Tejo</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da Chamusca e Pinheiro Grande</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.48274948502602,39.3566584463989</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.60">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">60</SimpleData>
+		<SimpleData name="DESIGNACAO">Gardunha - Porta do Largo Egas Moniz</SimpleData>
+		<SimpleData name="CONCELHO">Castelo Branco</SimpleData>
+		<SimpleData name="LONGITUDE">-7.50876319</SimpleData>
+		<SimpleData name="LATITUDE">40.04431805</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beira Baixa</SimpleData>
+		<SimpleData name="Freguesia">Louriçal do Campo</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.50876318911896,40.0443180516172</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.61">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">61</SimpleData>
+		<SimpleData name="DESIGNACAO">Guarda - Porta secundária da Praia Fluvial da Albufeira do Caldeirão</SimpleData>
+		<SimpleData name="CONCELHO">Guarda</SimpleData>
+		<SimpleData name="LONGITUDE">-7.33022889</SimpleData>
+		<SimpleData name="LATITUDE">40.51636483</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">União de freguesias de Corujeira e Trinta</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.33022889419564,40.516364826998</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.62">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">62</SimpleData>
+		<SimpleData name="DESIGNACAO">Oliveira do Hospital</SimpleData>
+		<SimpleData name="CONCELHO">Oliveira do Hospital</SimpleData>
+		<SimpleData name="LONGITUDE">-7.85742614</SimpleData>
+		<SimpleData name="LATITUDE">40.36269632</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Região de Coimbra</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oliveira do Hospital e São Paio de Gramaços</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.85742613774922,40.3626963171818</coordinates></Point>
+  </Placemark>
+  <Placemark id="Centros_BTT.63">
+	<ExtendedData><SchemaData schemaUrl="#Centros_BTT">
+		<SimpleData name="OBJECTID">63</SimpleData>
+		<SimpleData name="DESIGNACAO">Trancoso - Serra do Pisco</SimpleData>
+		<SimpleData name="CONCELHO">Trancoso</SimpleData>
+		<SimpleData name="LONGITUDE">-7.39700728</SimpleData>
+		<SimpleData name="LATITUDE">40.77094627</SimpleData>
+		<SimpleData name="NUTII">Centro</SimpleData>
+		<SimpleData name="NUTIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="Freguesia">Trancoso (Santa Maria)</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.39700727996642,40.7709462686641</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

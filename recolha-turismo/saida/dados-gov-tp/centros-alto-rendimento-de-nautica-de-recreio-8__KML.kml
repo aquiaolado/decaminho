@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Centros_Alto_Rendimento_de_N_C3_A1utica_de_Recreio" id="Centros_Alto_Rendimento_de_N_C3_A1utica_de_Recreio">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntGestora" type="string"></SimpleField>
+	<SimpleField name="Modalidades" type="string"></SimpleField>
+	<SimpleField name="Capacidade" type="int"></SimpleField>
+	<SimpleField name="AnoInauguracao" type="int"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Centros_Alto_Rendimento_de_N_C3_A1utica_de_Recreio</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Centros_Alto_Rendimento_de_N_C3_A1utica_de_Recreio">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Centro de Alto Rendimento de Montemor-o-Velho</SimpleData>
+		<SimpleData name="EntGestora">Comissão de Gestão Local</SimpleData>
+		<SimpleData name="Modalidades">Canoagem, remo, triatlo, natação em águas livres</SimpleData>
+		<SimpleData name="Capacidade">90</SimpleData>
+		<SimpleData name="AnoInauguracao">2010</SimpleData>
+		<SimpleData name="Website">http://www.cm-montemorvelho.pt/centro_alto_rendimento.htm</SimpleData>
+		<SimpleData name="Endereco">Centro de Alto Rendimento de Montemor-o-Velho</SimpleData>
+		<SimpleData name="CodigoPostal">3140</SimpleData>
+		<SimpleData name="LocalidadeCP">Montemor-o-Velho</SimpleData>
+		<SimpleData name="LatLong">40,175088833011 ; -8,65432564087364</SimpleData>
+		<SimpleData name="Freguesia">Granja do Ulmeiro</SimpleData>
+		<SimpleData name="Concelho">Soure</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.65432564086264,40.1750888331286</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Centros_Alto_Rendimento_de_N_C3_A1utica_de_Recreio">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Centro de Alto Rendimento de Remo do Pocinho</SimpleData>
+		<SimpleData name="EntGestora">n.d.</SimpleData>
+		<SimpleData name="Modalidades">Remo, Canoagem</SimpleData>
+		<SimpleData name="Capacidade">180</SimpleData>
+		<SimpleData name="AnoInauguracao">2016</SimpleData>
+		<SimpleData name="Website">http://www.fundacaodesporto.pt/pt/projetos-e-atividades/car-pocinho-vn-foz-coa.aspx</SimpleData>
+		<SimpleData name="Endereco">-</SimpleData>
+		<SimpleData name="CodigoPostal">-</SimpleData>
+		<SimpleData name="LocalidadeCP">-</SimpleData>
+		<SimpleData name="LatLong">41,1312537480094 ; -7,11839803163184</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova de Foz Côa</SimpleData>
+		<SimpleData name="Concelho">Vila Nova de Foz Côa</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.11839803122672,41.1312537480938</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

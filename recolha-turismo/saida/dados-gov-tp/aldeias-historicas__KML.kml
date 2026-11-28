@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Aldeias_Hist_C3_B3ricas" id="Aldeias_Hist_C3_B3ricas">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeGestora" type="string"></SimpleField>
+	<SimpleField name="E_mail" type="string"></SimpleField>
+	<SimpleField name="Link" type="string"></SimpleField>
+	<SimpleField name="Endereco_ent_gest" type="string"></SimpleField>
+	<SimpleField name="Codigo_postal" type="string"></SimpleField>
+	<SimpleField name="Localidade_CP" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="RedeAldeias" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Aldeias_Hist_C3_B3ricas</name>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.1">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Sortelha</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sortelha</SimpleData>
+		<SimpleData name="Concelho">Sabugal</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.20952191463398,40.3313169191263</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.2">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Castelo Rodrigo</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Castelo Rodrigo</SimpleData>
+		<SimpleData name="Concelho">Figueira de Castelo Rodrigo</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.96424585825402,40.8767255953581</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.3">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominacao">Castelo Mendo</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Castelo Mendo, Ade, Monteperobolso e Mesquitela</SimpleData>
+		<SimpleData name="Concelho">Almeida</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.94953761903792,40.5929861880846</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.4">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Almeida</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Almeida</SimpleData>
+		<SimpleData name="Concelho">Almeida</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.906001634769,40.725812556227</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.5">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Marialva</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Marialva</SimpleData>
+		<SimpleData name="Concelho">Mêda</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.23257088460064,40.9145612151501</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.6">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">Belmonte</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Belmonte e Colmeal da Torre</SimpleData>
+		<SimpleData name="Concelho">Belmonte</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.34832000641374,40.3593652567787</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.7">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Piodão</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Piódão</SimpleData>
+		<SimpleData name="Concelho">Arganil</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.82456538287213,40.2296437132201</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.8">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Denominacao">Trancoso</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior</SimpleData>
+		<SimpleData name="Concelho">Trancoso</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.34952725142574,40.7779961081403</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.9">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Denominacao">Monsanto</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Monsanto e Idanha-a-Velha</SimpleData>
+		<SimpleData name="Concelho">Idanha-A-Nova</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.11486443349647,40.0390035553415</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.10">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Denominacao">Idanha-a-Velha </SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Monsanto e Idanha-a-Velha</SimpleData>
+		<SimpleData name="Concelho">Idanha-A-Nova</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.14365457327489,39.9958763918675</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.11">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Denominacao">Linhares da Beira</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;http://www.aldeiashistoricasdeportugal.com/&quot; target=&quot;_blank&quot;&gt;Aldeias Históricas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Linhares</SimpleData>
+		<SimpleData name="Concelho">Celorico da Beira</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.46135830555011,40.5400502903708</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_Hist_C3_B3ricas.12">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_Hist_C3_B3ricas">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Denominacao">Castelo Novo</SimpleData>
+		<SimpleData name="EntidadeGestora">Aldeias Históricas de Portugal</SimpleData>
+		<SimpleData name="E_mail">produto@aldeiashistoricasdeportugal.com</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Rua Pedro Álvares Cabral, nº 52</SimpleData>
+		<SimpleData name="Codigo_postal">6250-086</SimpleData>
+		<SimpleData name="Localidade_CP">Belmonte</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Castelo Novo</SimpleData>
+		<SimpleData name="Concelho">Fundão</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias Históricas</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.4949553932959,40.0769868061287</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

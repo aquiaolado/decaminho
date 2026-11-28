@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Centros_Alto_Rendimento_de_Surf" id="Centros_Alto_Rendimento_de_Surf">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntGestora" type="string"></SimpleField>
+	<SimpleField name="Modalidades" type="string"></SimpleField>
+	<SimpleField name="Capacidade" type="int"></SimpleField>
+	<SimpleField name="AnoInauguracao" type="int"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Centros_Alto_Rendimento_de_Surf</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Centros_Alto_Rendimento_de_Surf">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Centro de Alto Rendimento de Surf de Viana do Castelo</SimpleData>
+		<SimpleData name="EntGestora">Surf Clube de Viana</SimpleData>
+		<SimpleData name="Modalidades">Bodyboard, Longboard, Surf</SimpleData>
+		<SimpleData name="Capacidade">30</SimpleData>
+		<SimpleData name="AnoInauguracao">2013</SimpleData>
+		<SimpleData name="Website">http://www.surfingviana.com/</SimpleData>
+		<SimpleData name="Endereco">Centro de Alto Rendimento de Viana do Castelo</SimpleData>
+		<SimpleData name="CodigoPostal">4900</SimpleData>
+		<SimpleData name="LocalidadeCP">Viana do Castelo</SimpleData>
+		<SimpleData name="LatLong">41,6785406340837 ; -8,82744791074909</SimpleData>
+		<SimpleData name="Freguesia">Darque</SimpleData>
+		<SimpleData name="Concelho">Viana do Castelo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.82744791049096,41.6785406338304</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Centros_Alto_Rendimento_de_Surf">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Centro de Alto Rendimento de Surf de Peniche</SimpleData>
+		<SimpleData name="EntGestora">Comissão de Gestão Local</SimpleData>
+		<SimpleData name="Modalidades">Bodyboard, Longboard, Surf</SimpleData>
+		<SimpleData name="Capacidade">30</SimpleData>
+		<SimpleData name="AnoInauguracao">2012</SimpleData>
+		<SimpleData name="Website">http://www.cm-peniche.pt/carsurfpeniche</SimpleData>
+		<SimpleData name="Endereco">Câmara Municipal de Peniche, Largo do Município</SimpleData>
+		<SimpleData name="CodigoPostal">2520-239</SimpleData>
+		<SimpleData name="LocalidadeCP">Peniche</SimpleData>
+		<SimpleData name="LatLong">39,3534258333336 ; -9,35773881865194</SimpleData>
+		<SimpleData name="Freguesia">Ferrel</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.35773881893237,39.3534258333402</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Centros_Alto_Rendimento_de_Surf">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Centro de Alto Rendimento de Surf de São Jacinto</SimpleData>
+		<SimpleData name="EntGestora">-</SimpleData>
+		<SimpleData name="Modalidades">Bodyboard, Longboard, Surf</SimpleData>
+		<SimpleData name="Capacidade">30</SimpleData>
+		<SimpleData name="AnoInauguracao">2016</SimpleData>
+		<SimpleData name="Website">http://www.fundacaodesporto.pt/pt/projetos-e-atividades/car-sjacinto-aveiro.aspx</SimpleData>
+		<SimpleData name="Endereco">n.d.</SimpleData>
+		<SimpleData name="CodigoPostal">n.d.</SimpleData>
+		<SimpleData name="LocalidadeCP">n.d.</SimpleData>
+		<SimpleData name="LatLong">40,6672013197876 ; -8,73950637109484</SimpleData>
+		<SimpleData name="Freguesia">São Jacinto</SimpleData>
+		<SimpleData name="Concelho">Aveiro</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.73950637096146,40.6672013194964</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Centros_Alto_Rendimento_de_Surf">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Centro de Alto Rendimento de Surf da Nazaré</SimpleData>
+		<SimpleData name="EntGestora">-</SimpleData>
+		<SimpleData name="Modalidades">Bodyboard, Longboard, Surf</SimpleData>
+		<SimpleData name="Capacidade">30</SimpleData>
+		<SimpleData name="Website">http://www.fundacaodesporto.pt/pt/projetos-e-atividades/car-nazare.aspx</SimpleData>
+		<SimpleData name="CodigoPostal">n.d.</SimpleData>
+		<SimpleData name="LocalidadeCP">n.d.</SimpleData>
+		<SimpleData name="LatLong">39,6125497296229 ; -9,0788520983575</SimpleData>
+		<SimpleData name="Freguesia">Nazaré</SimpleData>
+		<SimpleData name="Concelho">Nazaré</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.07885209856771,39.6125497295959</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>GPS TrackMaker</name>
+	<open>1</open>
+	<LookAt>
+		<longitude>-7.681705</longitude>
+		<latitude>39.88299</latitude>
+		<altitude>0</altitude>
+		<heading>0</heading>
+		<tilt>0</tilt>
+		<range>6883</range>
+	</LookAt>
+	<Style id="waypoint">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Waypoints</name>
+		<open>1</open>
+		<Placemark>
+			<name>001</name>
+			<description>1- Pc+Pc; 2- Px; Ver croqui especifico</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68723950927984,39.8724997060781,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>002</name>
+			<description>1-Ant.; 2-Pc+Pc; Ver croqui especifico</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68747035191423,39.8728219659157,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>003</name>
+			<description>1-Pc+Pc; 2-Pc+Pc; 3-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68644851356247,39.8741117226573,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>004</name>
+			<description>1- Pc; 2-Pc; 3-Px (omb.); 4-Pc+Pc; 5-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68663898755542,39.8746962377769,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>005</name>
+			<description>1-Pe+Pc; 2-Bcd; 3-Px (pilar cimento)</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.685847,39.874983,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>006</name>
+			<description>1-Bce; 2-Pc+Pc; 3-Px (casa); 4-Px; 5-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.6857335114712,39.8758628247086,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>007</name>
+			<description>1-Bce; 2-Pc+Pc; 3-Px; 4-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68628435093478,39.8773555791682,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>008</name>
+			<description>1-Anterior; 2-Px; 3-Pe+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.686565512320399,39.8777436404772,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>009</name>
+			<description>1-Anterior; 2- Bcd; 3-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68660760563346,39.8780086136559,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>010</name>
+			<description>1-Pd+Pc;2-Bcc; 3-Pc+Pe; Acessos a quinta</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.688005705456171,39.8782901984404,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>011</name>
+			<description>1-Bcc; 2-Bx; 3-Pe+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68804683687455,39.8786403887937,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>012</name>
+			<description>1-Anterior; 2-Bcd; 3-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68788805482294,39.8788771801182,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>013</name>
+			<description>1-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68759294773512,39.8797918679727,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>014</name>
+			<description>1- Bdc; 2-Pd+Pe; 3-Pc+Pc (pedra baixa)</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68737076632786,39.8800936447824,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>015</name>
+			<description>1-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68698036209486,39.8803719195276,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>016</name>
+			<description>1-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68645871440687,39.8808677758868,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>017</name>
+			<description>1-Pc+Pc; 2-Bce; Açude</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68623372847484,39.881155304521,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>018</name>
+			<description>1-Pe+Pc; 2-Pc+Pc; 3-Pc; 4-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68529103137454,39.8812119167305,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>019</name>
+			<description>1-Pc; 2-Pc; 3-Pc+Pc (pedra baixa)</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68303437450857,39.8813495360005,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>020</name>
+			<description>1-Pc; 2-Pc; Moinho</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.682515717880749,39.8820050635437,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>021</name>
+			<description>1-Pd+Pc; 2-Px; 3-Pc+Pe</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68156961386459,39.8826310828071,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>022</name>
+			<description>1-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.68038864513596,39.8823901459366,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>023</name>
+			<description>1-Bce; 2-Bdd; 3-Px (cx cimento)</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67907487814462,39.8813068267317,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>024</name>
+			<description>1-Anterior; 2-Bx; 3-Bcc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.679263,39.881937,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>025</name>
+			<description>1-Pc+Pc; 2-Px; 3-Bcc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67914038442112,39.8834294293129,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>026</name>
+			<description>1-Pc+Pc; 2-Px; 3-Pc+Pc; 4-Px (pilar cimento)</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67909881365851,39.8840938790201,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>027</name>
+			<description>1-Pd+Pc; 2-Px; 3-Pc+Pd; 4-Px; 5-Px, 6-Bee</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67842768314021,39.8845361435445,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>028</name>
+			<description>1-Anterior; 2-Px (casa); 3-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67809495373367,39.884927296724,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>029</name>
+			<description>1-Bec; 2-Pc+Pd; 3-Bx</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67577483985479,39.8858072066422,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>030</name>
+			<description>1-Pc; 2-Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67479955026906,39.8864075577696,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>031</name>
+			<description>1-Pc+Pc; 2-Pc+Pc, 3-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67471376940275,39.8867447769005,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>032</name>
+			<description>1-Bce; 2-Pd; 3-Pc; 4-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67448925166904,39.8867277455145,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>033</name>
+			<description>1-Pd+Pc, 2-Px; 3-Px, 4-Pc+Pe</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67408418678938,39.8872917827421,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>034</name>
+			<description>1-Pc+Pc; 2-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67299846359457,39.8885670112034,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>035</name>
+			<description>1-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.67187301899899,39.8870515865918,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>036</name>
+			<description>1-Pc+Pc; 2-Bcc; 3-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.671608,39.886014,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>037</name>
+			<description>1-Anterior; 2-Px; 3-Pc+Pc; 4-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.671249140004009,39.8857267531086,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>038</name>
+			<description>1-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.669241912256549,39.8843572612328,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>039</name>
+			<description>1-Pc+Pc; 2-Px, 3-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.66860921011448,39.8839673012758,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>040</name>
+			<description>1-Pc+Pc; 2-Px; 3-Pc+Pc</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.66775407283812,39.8839029361466,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>041</name>
+			<description>1-Pe+Pc; 2-Px; 3-Px; 4-Pc+Pd</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.666039249862901,39.8838449567859,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>042</name>
+			<description>1-Pc+Pc; 2-Px; 3-Pc+Pc; 4-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.66555772506879,39.8838774589081,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>043</name>
+			<description>1-Bcd; 2-Px; 3-Pe+Pe;</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.66385412691946,39.8844660080198,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>044</name>
+			<description>1-Anterior; 2-Px</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.66332895892599,39.8841993813379,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>045</name>
+			<description>Final do percurso; Casa do Povo e clube de caça;Fonte</description>
+			<styleUrl>#waypoint</styleUrl>
+			<Point>
+				<coordinates>-7.66303947496298,39.8844383288193,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder>
+		<name>Tracklogs</name>
+		<Placemark>
+			<name>PR_Rapoula</name>
+			<Style>
+				<LineStyle>
+					<color>ffff0000</color>
+					<width>1</width>
+				</LineStyle>
+			</Style>
+			<LineString>
+				<coordinates>
+					-7.68723950927984,39.8724997060781,0 -7.68747035191423,39.8728219659157,0 -7.687454,39.873032,0 -7.687039,39.873509,0 -7.686722,39.873638,0 -7.68644851356247,39.8741117226573,0 -7.686435,39.874354,0 -7.686693,39.874569,0 -7.68663898755542,39.8746962377769,0 -7.686421999999999,39.874808,0 -7.686111,39.874817,0 -7.685847,39.874983,0 -7.685886501492981,39.875361064431,0 -7.685800217639139,39.8756021991698,0 -7.6857335114712,39.8758628247086,0 -7.685769,39.876,0 -7.685983,39.876197,0 -7.686008,39.87667,0 -7.686253000000001,39.876879,0 -7.68633,39.877018,0 -7.686263986292779,39.8772522701681,0 -7.68628435093478,39.8773555791682,0 -7.686463,39.877507,0 -7.68653163934642,39.8776451106469,0 -7.686565512320399,39.8777436404772,0 -7.68662189183875,39.8779015379172,0 -7.68660760563346,39.8780086136559,0 -7.686677,39.878125,0 -7.687070000000001,39.878371,0 -7.687504000000001,39.878458,0 -7.687766000000001,39.878377,0 -7.687875,39.878263,0 -7.687945948890019,39.878253943479,0 -7.688005705456171,39.8782901984404,0 -7.68806199833216,39.8783312058459,0 -7.6881,39.87844,0 -7.68804683687455,39.8786403887937,0 -7.68788805482294,39.8788771801182,0 -7.6879080541377,39.8789602574521,0 -7.687847999999999,39.879239,0 -7.687804666533471,39.8794386096963,0 -7.687721000000001,39.879622,0 -7.68768294634157,39.8796925104741,0 -7.68759294773512,39.8797918679727,0 -7.687531710617169,39.8798486637565,0 -7.68751540801552,39.8799937466844,0 -7.68742241094269,39.8800344748283,0 -7.68737076632786,39.8800936447824,0 -7.68731396657729,39.8801072805824,0 -7.687270452469431,39.8801499698751,0 -7.687130844632689,39.8802260814219,0 -7.68698036209486,39.8803719195276,0 -7.686595999999999,39.880692,0 -7.68645871440687,39.8808677758868,0 -7.68632949322034,39.8810739523655,0 -7.68623372847484,39.881155304521,0 -7.685787999999999,39.881261,0 -7.685398999999999,39.881261,0 -7.68529103137454,39.8812119167305,0 -7.685038,39.881277,0 -7.684516,39.881171,0 -7.683995,39.881122,0 -7.683385,39.881189,0 -7.68303437450857,39.8813495360005,0 -7.68294784263044,39.881421736552,0 -7.68282418530108,39.8815944909545,0 -7.682728276914729,39.8816622983311,0 -7.68261423174458,39.8817340158448,0 -7.68260047550904,39.8818562609663,0 -7.682515717880749,39.8820050635437,0 -7.68229469553696,39.8821915382759,0 -7.68180360532421,39.882518186978,0 -7.68156961386459,39.8826310828071,0 -7.681404999999999,39.882661,0 -7.680998,39.882717,0 -7.68071913611336,39.8825946440147,0 -7.68038864513596,39.8823901459366,0 -7.68022942884411,39.8821746368497,0 -7.68006491030651,39.882037928423,0 -7.679991000000001,39.88192,0 -7.679964,39.881707,0 -7.679803,39.881476,0 -7.67958,39.881385,0 -7.679381,39.881401,0 -7.67926210112184,39.8813812402088,0 -7.67907487814462,39.8813068267317,0 -7.67910182466127,39.8814142228474,0 -7.679263,39.881937,0 -7.679248861458181,39.8820513036503,0 -7.679449,39.882351,0 -7.67955120496773,39.8825752430696,0 -7.67961672195001,39.882726377459,0 -7.679646525648599,39.8828558568487,0 -7.67962658984415,39.8829818892364,0 -7.67953661295143,39.883058302448,0 -7.67942699185478,39.883107207297,0 -7.679323806014781,39.8831198891294,0 -7.6792496099042,39.8831212437212,0 -7.679167733946731,39.8831192424926,0 -7.679064,39.883161,0 -7.67904434817397,39.8833112124246,0 -7.67914038442112,39.8834294293129,0 -7.679399,39.883696,0 -7.67939900661168,39.8838060192709,0 -7.67933102470519,39.8839469263324,0 -7.67909881365851,39.8840938790201,0 -7.678971321456189,39.8841572570059,0 -7.678863,39.884185,0 -7.67865701818698,39.8841455824428,0 -7.678454000000001,39.884138,0 -7.678424062369579,39.8842356596263,0 -7.67844179786643,39.8844516701945,0 -7.67842768314021,39.8845361435445,0 -7.678283000000001,39.884659,0 -7.678276999999999,39.884759,0 -7.6781660361002,39.884893436634,0 -7.67809495373367,39.884927296724,0 -7.677896,39.88501,0 -7.677718999999999,39.885177,0 -7.677534,39.885247,0 -7.677266078837,39.8852621504665,0 -7.677055000000001,39.885286,0 -7.676901428872971,39.8854737913943,0 -7.67682592975331,39.8856421545386,0 -7.67676793710308,39.8857914763633,0 -7.67662646511543,39.8859019408334,0 -7.676462845665481,39.8859105996487,0 -7.676277,39.885896,0 -7.67577483985479,39.8858072066422,0 -7.67563720860693,39.8859088791498,0 -7.675466575910461,39.8859036519883,0 -7.675302000000001,39.885934,0 -7.675086606684979,39.8861406070933,0 -7.67503546173035,39.8862413791963,0 -7.67490174884345,39.8863249600763,0 -7.67479955026906,39.8864075577696,0 -7.674763,39.886457,0 -7.67476115556086,39.8865571022196,0 -7.67480151548278,39.886720155512,0 -7.674791718642899,39.8867604061379,0 -7.67471376940275,39.8867447769005,0 -7.67461783326495,39.8866786977294,0 -7.67448925166904,39.8867277455145,0 -7.674493,39.886788,0 -7.674552000000001,39.886966,0 -7.674353,39.887168,0 -7.67408418678938,39.8872917827421,0 -7.673882999999999,39.88731,0 -7.67370671542714,39.8873593056864,0 -7.673485999999999,39.887518,0 -7.67335892493129,39.8877438834788,0 -7.6733433427874,39.8879581178239,0 -7.67343817334204,39.8881098875517,0 -7.673478220456861,39.8882732939333,0 -7.67341,39.888415,0 -7.67334875860704,39.888495181059,0 -7.673221999999999,39.888547,0 -7.673102235209739,39.8885673143372,0 -7.67299846359457,39.8885670112034,0 -7.67292579139563,39.88851652058,0 -7.672896158873829,39.8884348122876,0 -7.67289,39.888335,0 -7.672858999999999,39.888137,0 -7.67276286525784,39.8880183728553,0 -7.67264279326495,39.8878628260574,0 -7.672539,39.887677,0 -7.672458258740669,39.8875853162274,0 -7.6723427324121,39.8875127405614,0 -7.67221181274493,39.887400659411,0 -7.67195547830102,39.8871608288268,0 -7.67187301899899,39.8870515865918,0 -7.671819,39.88689,0 -7.67174455936351,39.8865317722119,0 -7.67171467268904,39.8862370257576,0 -7.671608,39.886014,0 -7.671519698436511,39.885908191141,0 -7.671249140004009,39.8857267531086,0 -7.67102690863365,39.8855873502335,0 -7.67085946964624,39.8854535853933,0 -7.67075,39.885311,0 -7.67059589744631,39.8851655538363,0 -7.67035679054831,39.8849879392214,0 -7.670048,39.884845,0 -7.66945589019127,39.8846345194656,0 -7.669362826670761,39.8845354184492,0 -7.669241912256549,39.8843572612328,0 -7.669171999999999,39.884272,0 -7.66905128260529,39.8841774867422,0 -7.668772000000001,39.884047,0 -7.66860921011448,39.8839673012758,0 -7.66846293480561,39.8839284723004,0 -7.668311,39.883897,0 -7.66807612565859,39.8838885431185,0 -7.66775407283812,39.8839029361466,0 -7.667459516787,39.8839032334432,0 -7.66731131468267,39.8839233977893,0 -7.667218,39.883964,0 -7.667002,39.884051,0 -7.66654644583972,39.8839687831149,0 -7.6661663285543,39.8838646399948,0 -7.666039249862901,39.8838449567859,0 -7.665850399396099,39.8838826831743,0 -7.66555772506879,39.8838774589081,0 -7.665418,39.883919,0 -7.665235,39.884062,0 -7.66399488002246,39.8843568385253,0 -7.66385412691946,39.8844660080198,0 -7.66366502441057,39.8843823389813,0 -7.663537755879029,39.884303582179,0 -7.66332895892599,39.8841993813379,0 -7.66303947496298,39.8844383288193,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Terminais_de_Cruzeiros_Existentes" id="Terminais_de_Cruzeiros_Existentes">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeGestora" type="string"></SimpleField>
+	<SimpleField name="Porto" type="string"></SimpleField>
+	<SimpleField name="Cais" type="int"></SimpleField>
+	<SimpleField name="Fundos" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Localidade" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Terminais_de_Cruzeiros_Existentes</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Terminais_de_Cruzeiros_Existentes">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Terminal de Cruzeiros de Leixões</SimpleData>
+		<SimpleData name="EntidadeGestora">Administração dos Portos do Douro, Leixões e Viana do Castelo, S.A.</SimpleData>
+		<SimpleData name="Porto">Leixões</SimpleData>
+		<SimpleData name="Cais">340</SimpleData>
+		<SimpleData name="Fundos">-10m ZH</SimpleData>
+		<SimpleData name="Website">www.apdl.pt</SimpleData>
+		<SimpleData name="Localidade">Leixões</SimpleData>
+		<SimpleData name="LatLong">41,1770957892197 ; -8,7013611313451</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Matosinhos e Leça da Palmeira</SimpleData>
+		<SimpleData name="Concelho">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.70136113089847,41.1770957894412</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Terminais_de_Cruzeiros_Existentes">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Terminal de Passageiros Norte de Leixões</SimpleData>
+		<SimpleData name="EntidadeGestora">Administração dos Portos do Douro, Leixões e Viana do Castelo, S.A.</SimpleData>
+		<SimpleData name="Porto">Leixões</SimpleData>
+		<SimpleData name="Cais">300</SimpleData>
+		<SimpleData name="Fundos">-10m ZH</SimpleData>
+		<SimpleData name="Website">www.apdl.pt</SimpleData>
+		<SimpleData name="Localidade">Leixões</SimpleData>
+		<SimpleData name="LatLong">41,1875983918656 ; -8,6984800100234</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Matosinhos e Leça da Palmeira</SimpleData>
+		<SimpleData name="Concelho">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6984800101018,41.1875983919078</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Terminais_de_Cruzeiros_Existentes">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Terminal de Cruzeiros de Portimão</SimpleData>
+		<SimpleData name="EntidadeGestora">Administração dos Portos de Sines e do Algarve, S.A.</SimpleData>
+		<SimpleData name="Porto">Portimão</SimpleData>
+		<SimpleData name="Cais">330</SimpleData>
+		<SimpleData name="Fundos">-8m ZH</SimpleData>
+		<SimpleData name="Website">www.portofportimao.com</SimpleData>
+		<SimpleData name="LatLong">37,1278390217289 ; -8,53060254074177</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Portimão</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.53060254078508,37.1278390220173</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Terminais_de_Cruzeiros_Existentes">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Terminal de Cruzeiros de Lisboa</SimpleData>
+		<SimpleData name="EntidadeGestora">Administração do Porto de Lisboa, S.A.</SimpleData>
+		<SimpleData name="Porto">Lisboa</SimpleData>
+		<SimpleData name="Cais">1086</SimpleData>
+		<SimpleData name="Fundos">Entre -8,3 e -12m ZH</SimpleData>
+		<SimpleData name="Website">www.portodelisboa.com</SimpleData>
+		<SimpleData name="Localidade">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7102655197491 ; -9,12625018653428</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria Maior</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.12625018638145,38.7102655199754</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Terminais_de_Cruzeiros_Existentes">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Terminal de Cruzeiros de Santa Apolónia</SimpleData>
+		<SimpleData name="EntidadeGestora">Administração do Porto de Lisboa, S.A.</SimpleData>
+		<SimpleData name="Porto">Lisboa</SimpleData>
+		<SimpleData name="Cais">360</SimpleData>
+		<SimpleData name="Fundos">-12m ZH</SimpleData>
+		<SimpleData name="Website">www.portodelisboa.com</SimpleData>
+		<SimpleData name="Localidade">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,713168448071 ; -9,1223275207518</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Vicente</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.12232752111511,38.7131684479188</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

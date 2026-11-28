@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Bingos" id="Bingos">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeExploradora" type="string"></SimpleField>
+	<SimpleField name="Lotacao" type="int"></SimpleField>
+	<SimpleField name="SalaEspetaculos" type="string"></SimpleField>
+	<SimpleField name="Restaurantes" type="string"></SimpleField>
+	<SimpleField name="Bares" type="string"></SimpleField>
+	<SimpleField name="ObservacoesTdP" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Bingos</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo da Amadora</SimpleData>
+		<SimpleData name="EntidadeExploradora">Ilustrinédito, Lda.</SimpleData>
+		<SimpleData name="Lotacao">668</SimpleData>
+		<SimpleData name="SalaEspetaculos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Não</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.bingos.pt/</SimpleData>
+		<SimpleData name="Endereco">Avenida Dom José I, Reboleira Sul</SimpleData>
+		<SimpleData name="CodigoPostal">2720-177</SimpleData>
+		<SimpleData name="LocalidadeCP">Reboleira</SimpleData>
+		<SimpleData name="LatLong">38,7514285023542 ; -9,22714089447446</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.22714089491744,38.7514285024606</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo de Lisboa &quot;Belenenses&quot;</SimpleData>
+		<SimpleData name="EntidadeExploradora">Belbingo, Lda.</SimpleData>
+		<SimpleData name="Lotacao">498</SimpleData>
+		<SimpleData name="SalaEspetaculos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Não</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.osbelenenses.com</SimpleData>
+		<SimpleData name="Endereco">Avenida João Crisóstomo, 15</SimpleData>
+		<SimpleData name="CodigoPostal">1000-159</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7361363897005 ; -9,14454061891481</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Avenidas Novas</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.14454061859139,38.7361363895959</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo de Lisboa &quot;Panda&quot;</SimpleData>
+		<SimpleData name="EntidadeExploradora">Saviotti - Empreendimentos Turísticos, S.A.</SimpleData>
+		<SimpleData name="Lotacao">473</SimpleData>
+		<SimpleData name="SalaEspetaculos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Não</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">não possui site</SimpleData>
+		<SimpleData name="Endereco">Avenida Paris, 5 A/D</SimpleData>
+		<SimpleData name="CodigoPostal">1000-226</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7409425429098 ; -9,13441642465879</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Areeiro</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.13441642477798,38.7409425428823</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo do Porto</SimpleData>
+		<SimpleData name="EntidadeExploradora">Pauta de Flores, Lda</SimpleData>
+		<SimpleData name="Lotacao">572</SimpleData>
+		<SimpleData name="SalaEspetaculos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Não</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.bingos.pt/</SimpleData>
+		<SimpleData name="Endereco">Rua Dr. Ricardo Jorge, 52</SimpleData>
+		<SimpleData name="CodigoPostal">4050-514</SimpleData>
+		<SimpleData name="LocalidadeCP">Trindade</SimpleData>
+		<SimpleData name="LatLong">41,1502134762633 ; -8,61188805127489</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.61188805094614,41.1502134765772</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo da Amora</SimpleData>
+		<SimpleData name="EntidadeExploradora">Surpresa Secreta, Lda.</SimpleData>
+		<SimpleData name="Lotacao">506</SimpleData>
+		<SimpleData name="SalaEspetaculos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Não</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">https://www.bingos.pt/</SimpleData>
+		<SimpleData name="Endereco">Av. 1.º de Maio - C. Comercial da Amora - Paivas</SimpleData>
+		<SimpleData name="CodigoPostal">2845-341</SimpleData>
+		<SimpleData name="LocalidadeCP">Amora</SimpleData>
+		<SimpleData name="LatLong">38,6190015151065 ; -9,11318325791155</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.11318325812264,38.6190015149598</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo de Setúbal</SimpleData>
+		<SimpleData name="EntidadeExploradora">Vitória Futebol Clube</SimpleData>
+		<SimpleData name="Lotacao">497</SimpleData>
+		<SimpleData name="SalaEspetaculos">Não</SimpleData>
+		<SimpleData name="Restaurantes">Não</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="ObservacoesTdP">-</SimpleData>
+		<SimpleData name="Website">www.vfc.pt</SimpleData>
+		<SimpleData name="Endereco">Estádio do Bonfim</SimpleData>
+		<SimpleData name="CodigoPostal">2900-882</SimpleData>
+		<SimpleData name="LocalidadeCP">Setúbal</SimpleData>
+		<SimpleData name="LatLong">38,5302056779153 ; -8,89059575197373</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.89059575234602,38.5302056778907</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Bingos">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Sala de jogo do Bingo de Coimbra</SimpleData>
+		<SimpleData name="EntidadeExploradora">Woxlyor Gamming, Lda.</SimpleData>
+		<SimpleData name="Restaurantes">Sim</SimpleData>
+		<SimpleData name="Bares">Sim</SimpleData>
+		<SimpleData name="Endereco">Estádio Cidade de Coimbra - Entrada pela Rua D. Manuel I, 16-18</SimpleData>
+		<SimpleData name="CodigoPostal">3030-320</SimpleData>
+		<SimpleData name="LocalidadeCP">Coimbra</SimpleData>
+		<SimpleData name="LatLong">40,2021589692343 ; -8,40810359053832</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.40810359021652,40.2021589695646</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

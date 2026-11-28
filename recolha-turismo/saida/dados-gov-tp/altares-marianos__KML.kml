@@ -1,0 +1,1003 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Altares_Marianos" id="Altares_Marianos">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Website_Cam_Fe" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Altares_Marianos</name>
+  <Placemark id="Altares_Marianos.1">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Bragança / Sé Nova</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-braganca-se-nova&quot; target=&quot;_blank&quot;&gt;Catedral de Bragança / Sé Nova&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Av. Eng. Adelino Amaro da Costa</SimpleData>
+		<SimpleData name="CodigoPostal">5300-146</SimpleData>
+		<SimpleData name="LocalidadeCP">Bragança</SimpleData>
+		<SimpleData name="LatLong">41,8056310001008 ; 41,8056310001008</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Sé, Santa Maria e Meixedo</SimpleData>
+		<SimpleData name="Concelho">Bragança</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.76245599971328,41.8056310001008</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.2">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Concatedral de Miranda do Douro</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/concatedral-de-miranda-do-douro&quot; target=&quot;_blank&quot;&gt;Concatedral de Miranda do Douro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">5210-184</SimpleData>
+		<SimpleData name="LocalidadeCP">Miranda do Douro</SimpleData>
+		<SimpleData name="LatLong">41,4931449999924 ; 41,4931449999924</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Miranda do Douro</SimpleData>
+		<SimpleData name="Concelho">Miranda do Douro</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.27342200025764,41.4931449999924</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.3">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Nossa Senhora da Agonia – Viana do Castelo</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-nossa-senhora-da-agonia-viana-do-castelo&quot; target=&quot;_blank&quot;&gt;Igreja de Nossa Senhora da Agonia – Viana do Castelo&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. de Monserrate</SimpleData>
+		<SimpleData name="CodigoPostal">4900-354</SimpleData>
+		<SimpleData name="LocalidadeCP">Viana do Castelo</SimpleData>
+		<SimpleData name="LatLong">41,6928890002585 ; 41,6928890002585</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela</SimpleData>
+		<SimpleData name="Concelho">Viana do Castelo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.83792899957685,41.6928890002585</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.4">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Viana do Castelo</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-viana-do-castelo&quot; target=&quot;_blank&quot;&gt;Catedral de Viana do Castelo&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. Instituto Histórico do Minho</SimpleData>
+		<SimpleData name="CodigoPostal">4900-522</SimpleData>
+		<SimpleData name="LocalidadeCP">Viana do Castelo</SimpleData>
+		<SimpleData name="LatLong">41,6934539993773 ; 41,6934539993773</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela</SimpleData>
+		<SimpleData name="Concelho">Viana do Castelo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.82726400019947,41.6934539993773</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.5">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora da Abadia - Santa Maria de Bouro</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-da-abadia-santa-maria-de-bouro&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora da Abadia - Santa Maria de Bouro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. do Santuário da Abadia</SimpleData>
+		<SimpleData name="CodigoPostal">4720-643</SimpleData>
+		<SimpleData name="LocalidadeCP">Vilela</SimpleData>
+		<SimpleData name="LatLong">41,6752419996496 ; 41,6752419996496</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Bouro (Santa Maria)</SimpleData>
+		<SimpleData name="Concelho">Amares</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.25793400013959,41.6752419996496</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.6">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Braga</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-braga&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Braga&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Dom Paio Mendes</SimpleData>
+		<SimpleData name="CodigoPostal">4700-424</SimpleData>
+		<SimpleData name="LocalidadeCP">Braga</SimpleData>
+		<SimpleData name="LatLong">41,5499850002201 ; 41,5499850002201</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Braga (Maximinos, Sé e Cividade)</SimpleData>
+		<SimpleData name="Concelho">Braga</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.4270270005285,41.5499850002201</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.7">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora do Sameiro - Braga</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-do-sameiro-braga&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora do Sameiro - Braga&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Av. Nossa Senhora do Sameiro, 44</SimpleData>
+		<SimpleData name="CodigoPostal">4715-616</SimpleData>
+		<SimpleData name="LocalidadeCP">Braga</SimpleData>
+		<SimpleData name="LatLong">41,5418360000996 ; 41,5418360000996</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Espinho</SimpleData>
+		<SimpleData name="Concelho">Braga</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.36946300024126,41.5418360000996</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.8">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Nossa Senhora da Oliveira - Guimarães</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-nossa-senhora-da-oliveira-guimaraes&quot; target=&quot;_blank&quot;&gt;Igreja de Nossa Senhora da Oliveira - Guimarães&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Oliveira</SimpleData>
+		<SimpleData name="CodigoPostal">4800-438</SimpleData>
+		<SimpleData name="LocalidadeCP">Guimarães</SimpleData>
+		<SimpleData name="LatLong">41,4429760003524 ; 41,4429760003524</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oliveira, São Paio e São Sebastião</SimpleData>
+		<SimpleData name="Concelho">Guimarães</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Ave</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.2925939996824,41.4429760003524</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.9">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Vila Real</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-vila-real&quot; target=&quot;_blank&quot;&gt;Catedral de Vila Real&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Av. Carvalho Araújo</SimpleData>
+		<SimpleData name="CodigoPostal">5000-657</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila Real</SimpleData>
+		<SimpleData name="LatLong">41,2963649996057 ; 41,2963649996057</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Real</SimpleData>
+		<SimpleData name="Concelho">Vila Real</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.7463820006272,41.2963649996057</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.10">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Santa Maria - Marco de Canaveses</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-santa-maria-marco-de-canaveses&quot; target=&quot;_blank&quot;&gt;Igreja de Santa Maria - Marco de Canaveses&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Av. Gago Coutinho</SimpleData>
+		<SimpleData name="CodigoPostal">4630-206</SimpleData>
+		<SimpleData name="LocalidadeCP">Marco de Canaveses</SimpleData>
+		<SimpleData name="LatLong">41,1885990002489 ; 41,1885990002489</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Marco</SimpleData>
+		<SimpleData name="Concelho">Marco de Canaveses</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.14537700036613,41.1885990002489</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.11">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Catedral do Porto</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-do-porto&quot; target=&quot;_blank&quot;&gt;Catedral do Porto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Terreiro da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">4050-573</SimpleData>
+		<SimpleData name="LocalidadeCP">Porto</SimpleData>
+		<SimpleData name="LatLong">41,142823999342 ; 41,142823999342</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.61118300011054,41.142823999342</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.12">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Lamego</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-lamego&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Lamego&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">5100-132</SimpleData>
+		<SimpleData name="LocalidadeCP">Lamego</SimpleData>
+		<SimpleData name="LatLong">41,0966929996758 ; 41,0966929996758</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lamego (Almacave e Sé)</SimpleData>
+		<SimpleData name="Concelho">Lamego</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.80660100048275,41.0966929996757</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.13">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora dos Remédios - Lamego</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-dos-remedios-lamego&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora dos Remédios - Lamego&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Monte de Santo Estevão</SimpleData>
+		<SimpleData name="CodigoPostal">5100-025</SimpleData>
+		<SimpleData name="LocalidadeCP">Lamego</SimpleData>
+		<SimpleData name="LatLong">41,0915330000783 ; 41,0915330000783</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lamego (Almacave e Sé)</SimpleData>
+		<SimpleData name="Concelho">Lamego</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.81687400022296,41.0915330000783</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.14">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Capela de Nossa Senhora da Lapa - Sernancelhe</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/capela-de-nossa-senhora-da-lapa-sernancelhe&quot; target=&quot;_blank&quot;&gt;Capela de Nossa Senhora da Lapa - Sernancelhe&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lapa - Quintela</SimpleData>
+		<SimpleData name="CodigoPostal">3640-170</SimpleData>
+		<SimpleData name="LocalidadeCP">Sernancelhe</SimpleData>
+		<SimpleData name="LatLong">40,8702170004648 ; 40,8702170004648</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quintela</SimpleData>
+		<SimpleData name="Concelho">Sernancelhe</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.57521800082609,40.8702170004648</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.15">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Viseu</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-viseu&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Viseu&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Adro da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">3500-195</SimpleData>
+		<SimpleData name="LocalidadeCP">Viseu</SimpleData>
+		<SimpleData name="LatLong">40,6598000003639 ; 40,6598000003639</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Viseu</SimpleData>
+		<SimpleData name="Concelho">Viseu</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.91090499987458,40.6598000003639</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.16">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Aveiro</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-aveiro&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Aveiro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Batalhão Caçadores, 10</SimpleData>
+		<SimpleData name="CodigoPostal">3810-082</SimpleData>
+		<SimpleData name="LocalidadeCP">Aveiro</SimpleData>
+		<SimpleData name="LatLong">40,6397420000361 ; 40,6397420000361</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Glória e Vera Cruz</SimpleData>
+		<SimpleData name="Concelho">Aveiro</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.65013400023731,40.6397420000361</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.17">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral da Guarda</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-da-guarda&quot; target=&quot;_blank&quot;&gt;Sé Catedral da Guarda&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. Luís de Camões</SimpleData>
+		<SimpleData name="CodigoPostal">6300-725</SimpleData>
+		<SimpleData name="LocalidadeCP">Guarda</SimpleData>
+		<SimpleData name="LatLong">40,5383309998658 ; 40,5383309998658</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Guarda</SimpleData>
+		<SimpleData name="Concelho">Guarda</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.26954199963784,40.5383309998658</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.18">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominacao">Mosteiro de Santa Maria de Lorvão - Penacova</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/mosteiro-de-santa-maria-de-lorvao-penacova&quot; target=&quot;_blank&quot;&gt;Mosteiro de Santa Maria de Lorvão - Penacova&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Evaristo Lopes Guimarães</SimpleData>
+		<SimpleData name="CodigoPostal">3360-106</SimpleData>
+		<SimpleData name="LocalidadeCP">Lorvão</SimpleData>
+		<SimpleData name="LatLong">40,2594610006813 ; 40,2594610006813</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lorvão</SimpleData>
+		<SimpleData name="Concelho">Penacova</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.31759200030358,40.2594610006813</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.19">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Coimbra / Sé Nova</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-coimbra-se-nova&quot; target=&quot;_blank&quot;&gt;Catedral de Coimbra / Sé Nova&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. Feira dos Estudantes</SimpleData>
+		<SimpleData name="CodigoPostal">3000-213</SimpleData>
+		<SimpleData name="LocalidadeCP">Coimbra</SimpleData>
+		<SimpleData name="LatLong">40,2098319998931 ; 40,2098319998931</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)</SimpleData>
+		<SimpleData name="Concelho">Coimbra</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.42458799997195,40.2098319998931</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.20">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">Santa Maria de Coimbra / Sé Velha</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santa-maria-de-coimbra-se-velha&quot; target=&quot;_blank&quot;&gt;Santa Maria de Coimbra / Sé Velha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Sé Velha</SimpleData>
+		<SimpleData name="CodigoPostal">3000-383</SimpleData>
+		<SimpleData name="LocalidadeCP">Coimbra</SimpleData>
+		<SimpleData name="LatLong">40,2088490000749 ; 40,2088490000749</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu)</SimpleData>
+		<SimpleData name="Concelho">Coimbra</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.42706699981316,40.2088490000749</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.21">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora do Pranto - Dornes</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-do-pranto-dornes&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora do Pranto - Dornes&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Nossa Senhora do Pranto, 48</SimpleData>
+		<SimpleData name="CodigoPostal">2240-611</SimpleData>
+		<SimpleData name="LocalidadeCP">Dornes</SimpleData>
+		<SimpleData name="LatLong">39,7713280002158 ; 39,7713280002158</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Nossa Senhora do Pranto</SimpleData>
+		<SimpleData name="Concelho">Ferreira do Zêzere</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Médio Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.26939199991044,39.7713280002159</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.22">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Leiria</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-leiria&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Leiria&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. Cónego Maia</SimpleData>
+		<SimpleData name="CodigoPostal">2400-175</SimpleData>
+		<SimpleData name="LocalidadeCP">Leiria</SimpleData>
+		<SimpleData name="LatLong">39,7461910003358 ; 39,7461910003358</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Leiria, Pousos, Barreira e Cortes</SimpleData>
+		<SimpleData name="Concelho">Leiria</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80675899982861,39.7461910003358</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.23">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Mosteiro da Batalha</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/mosteiro-da-batalha&quot; target=&quot;_blank&quot;&gt;Mosteiro da Batalha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. de Santa Maria da Vitória</SimpleData>
+		<SimpleData name="CodigoPostal">2440-109</SimpleData>
+		<SimpleData name="LocalidadeCP">Batalha</SimpleData>
+		<SimpleData name="LatLong">39,6591629997862 ; 39,6591629997862</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Batalha</SimpleData>
+		<SimpleData name="Concelho">Batalha</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.82555699993702,39.6591629997862</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.24">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora de Fátima</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-de-fatima&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora de Fátima&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Cova de Iria</SimpleData>
+		<SimpleData name="CodigoPostal">2496-908</SimpleData>
+		<SimpleData name="LocalidadeCP">Fátima</SimpleData>
+		<SimpleData name="LatLong">39,6315320001035 ; 39,6315320001035</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Fátima</SimpleData>
+		<SimpleData name="Concelho">Ourém</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Médio Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.67294500019702,39.6315320001035</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.25">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Capela de Nossa Senhora da Piedade - Tomar</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/capela-de-nossa-senhora-da-piedade-tomar&quot; target=&quot;_blank&quot;&gt;Capela de Nossa Senhora da Piedade - Tomar&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Capela</SimpleData>
+		<SimpleData name="CodigoPostal">2300-546</SimpleData>
+		<SimpleData name="LocalidadeCP">Tomar</SimpleData>
+		<SimpleData name="LatLong">39,6106050003703 ; 39,6106050003703</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais</SimpleData>
+		<SimpleData name="Concelho">Tomar</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Médio Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.4156080002174,39.6106050003703</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.26">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora da Nazaré</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-da-nazare&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora da Nazaré&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. de Nossa Senhora da Nazaré</SimpleData>
+		<SimpleData name="CodigoPostal">2450-065</SimpleData>
+		<SimpleData name="LocalidadeCP">Nazaré</SimpleData>
+		<SimpleData name="LatLong">39,6053949992696 ; 39,6053949992696</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Nazaré</SimpleData>
+		<SimpleData name="Concelho">Nazaré</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.07672799973905,39.6053949992695</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.27">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Mosteiro de Alcobaça</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/mosteiro-de-alcobaca&quot; target=&quot;_blank&quot;&gt;Mosteiro de Alcobaça&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. 25 de Abril</SimpleData>
+		<SimpleData name="CodigoPostal">2460-018</SimpleData>
+		<SimpleData name="LocalidadeCP">Alcobaça</SimpleData>
+		<SimpleData name="LatLong">39,5486640001575 ; 39,5486640001575</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Alcobaça e Vestiaria</SimpleData>
+		<SimpleData name="Concelho">Alcobaça</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.97950199984566,39.5486640001575</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.28">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Santa Maria - Óbidos</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-santa-maria-obidos&quot; target=&quot;_blank&quot;&gt;Igreja de Santa Maria - Óbidos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. de Santa Maria</SimpleData>
+		<SimpleData name="CodigoPostal">2510-217</SimpleData>
+		<SimpleData name="LocalidadeCP">Óbidos</SimpleData>
+		<SimpleData name="LatLong">39,3619759996945 ; 39,3619759996945</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria, São Pedro e Sobral da Lagoa</SimpleData>
+		<SimpleData name="Concelho">Óbidos</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.15690799999233,39.3619759996945</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.29">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Portalegre</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-portalegre&quot; target=&quot;_blank&quot;&gt;Catedral de Portalegre&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. do Municipio</SimpleData>
+		<SimpleData name="CodigoPostal">7300-855</SimpleData>
+		<SimpleData name="LocalidadeCP">Portalegre</SimpleData>
+		<SimpleData name="LatLong">39,2912520002682 ; 39,2912520002682</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da Sé e São Lourenço</SimpleData>
+		<SimpleData name="Concelho">Portalegre</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.43375800053518,39.2912520002682</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.30">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Santarém</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-santarem&quot; target=&quot;_blank&quot;&gt;Catedral de Santarém&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. Sá da Bandeira</SimpleData>
+		<SimpleData name="CodigoPostal">2000-135</SimpleData>
+		<SimpleData name="LocalidadeCP">Santarém</SimpleData>
+		<SimpleData name="LatLong">39,2372019994868 ; 39,2372019994868</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da cidade de Santarém</SimpleData>
+		<SimpleData name="Concelho">Santarém</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Lezíria do Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.68571000019723,39.2372019994868</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.31">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Nossa Senhora da Graça - Santarém</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-nossa-senhora-da-graca-santarem&quot; target=&quot;_blank&quot;&gt;Igreja de Nossa Senhora da Graça - Santarém&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. Pedro Álvares Cabral</SimpleData>
+		<SimpleData name="CodigoPostal">2000-091</SimpleData>
+		<SimpleData name="LocalidadeCP">Santarém</SimpleData>
+		<SimpleData name="LatLong">39,2348620000397 ; 39,2348620000397</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da cidade de Santarém</SimpleData>
+		<SimpleData name="Concelho">Santarém</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Lezíria do Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.68032399999433,39.2348620000397</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.32">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Nossa Senhora da Assunção - Elvas</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-nossa-senhora-da-assuncao-elvas&quot; target=&quot;_blank&quot;&gt;Igreja de Nossa Senhora da Assunção - Elvas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. da República</SimpleData>
+		<SimpleData name="CodigoPostal">7350-126</SimpleData>
+		<SimpleData name="LocalidadeCP">Elvas</SimpleData>
+		<SimpleData name="LatLong">38,8812600004752 ; 38,8812600004752</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Assunção, Ajuda, Salvador e Santo Ildefonso</SimpleData>
+		<SimpleData name="Concelho">Elvas</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.16408300035261,38.8812600004752</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.33">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora da Conceição - Vila Viçosa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-da-conceicao-vila-vicosa&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora da Conceição - Vila Viçosa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. Nuno Álvares Pereira</SimpleData>
+		<SimpleData name="CodigoPostal">7160-243</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila Viçosa</SimpleData>
+		<SimpleData name="LatLong">38,7809749995603 ; 38,7809749995603</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Nossa Senhora da Conceição e São Bartolomeu</SimpleData>
+		<SimpleData name="Concelho">Vila Viçosa</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.41564900016486,38.7809749995604</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.34">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Nossa Senhora de Fátima - Lisboa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-nossa-senhora-de-fatima-lisboa&quot; target=&quot;_blank&quot;&gt;Igreja de Nossa Senhora de Fátima - Lisboa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Av. Marquês de Tomar</SimpleData>
+		<SimpleData name="CodigoPostal">1050-154</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7396479993839 ; 38,7396479993839</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Avenidas Novas</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.15083499970117,38.7396479993839</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.35">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Denominacao">Mosteiro dos Jerónimos</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/mosteiro-dos-jeronimos&quot; target=&quot;_blank&quot;&gt;Mosteiro dos Jerónimos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. do Império</SimpleData>
+		<SimpleData name="CodigoPostal">1400-206</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,6978399997968 ; 38,6978399997968</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Belém</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.20564200031286,38.6978399997968</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.36">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Denominacao">Sé Patriarcal de Lisboa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-patriarcal-de-lisboa&quot; target=&quot;_blank&quot;&gt;Sé Patriarcal de Lisboa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">1100-016</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7098260001179 ; 38,7098260001179</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria Maior</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.13297500064951,38.7098260001179</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.37">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Denominacao">Capela de Nossa Senhora da Saúde - Lisboa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/capela-de-nossa-senhora-da-saude-lisboa&quot; target=&quot;_blank&quot;&gt;Capela de Nossa Senhora da Saúde - Lisboa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. Martim Moniz</SimpleData>
+		<SimpleData name="CodigoPostal">1100-341</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7158190003316 ; 38,7158190003316</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria Maior</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.13567399970043,38.7158190003317</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.38">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Denominacao">Capela de Nossa Senhora do Monte - Lisboa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/capela-de-nossa-senhora-do-monte-lisboa&quot; target=&quot;_blank&quot;&gt;Capela de Nossa Senhora do Monte - Lisboa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Senhora do Monte, 74</SimpleData>
+		<SimpleData name="CodigoPostal">1170-107</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7192610004572 ; 38,7192610004572</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Vicente</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.13254600030411,38.7192610004572</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.39">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora do Cabo - Sesimbra</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-do-cabo-sesimbra&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora do Cabo - Sesimbra&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Cabo Espichel</SimpleData>
+		<SimpleData name="CodigoPostal">2970-191</SimpleData>
+		<SimpleData name="LocalidadeCP">Sesimbra</SimpleData>
+		<SimpleData name="LatLong">38,420141999854 ; 38,420141999854</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sesimbra (Castelo)</SimpleData>
+		<SimpleData name="Concelho">Sesimbra</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.21549299938037,38.420141999854</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.40">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Setúbal</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-setubal&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Setúbal&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. de Santa Maria</SimpleData>
+		<SimpleData name="CodigoPostal">2910-601</SimpleData>
+		<SimpleData name="LocalidadeCP">Setúbal</SimpleData>
+		<SimpleData name="LatLong">38,5244479995152 ; 38,5244479995152</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)</SimpleData>
+		<SimpleData name="Concelho">Setúbal</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.88812300028762,38.5244479995153</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.41">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Denominacao">Convento de Nossa Senhora do Espinheiro - Évora</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/convento-de-nossa-senhora-do-espinheiro-evora&quot; target=&quot;_blank&quot;&gt;Convento de Nossa Senhora do Espinheiro - Évora&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Convento do Espinheiro</SimpleData>
+		<SimpleData name="CodigoPostal">7002-502</SimpleData>
+		<SimpleData name="LocalidadeCP">Évora</SimpleData>
+		<SimpleData name="LatLong">38,6015550000646 ; 38,6015550000646</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Canaviais</SimpleData>
+		<SimpleData name="Concelho">Évora</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.88838799964275,38.6015550000646</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.42">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Évora</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-evora&quot; target=&quot;_blank&quot;&gt;Catedral de Évora&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. do Marquês de Marialva</SimpleData>
+		<SimpleData name="CodigoPostal">7000-809</SimpleData>
+		<SimpleData name="LocalidadeCP">Évora</SimpleData>
+		<SimpleData name="LatLong">38,5717570000285 ; 38,5717570000285</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão)</SimpleData>
+		<SimpleData name="Concelho">Évora</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.90669500037979,38.5717570000285</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.43">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="Denominacao">Santuário de Nossa Senhora de Aires - Viana do Alentejo</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/santuario-de-nossa-senhora-de-aires-viana-do-alentejo&quot; target=&quot;_blank&quot;&gt;Santuário de Nossa Senhora de Aires - Viana do Alentejo&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pct. de Nossa Senhora de Aires</SimpleData>
+		<SimpleData name="CodigoPostal">7090-233</SimpleData>
+		<SimpleData name="LocalidadeCP">Viana do Alentejo</SimpleData>
+		<SimpleData name="LatLong">38,3408009998463 ; 38,3408009998463</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Viana do Alentejo</SimpleData>
+		<SimpleData name="Concelho">Viana do Alentejo</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.98527600032565,38.3408009998463</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.44">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Beja</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-beja&quot; target=&quot;_blank&quot;&gt;Catedral de Beja&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. do Lidador, 7</SimpleData>
+		<SimpleData name="CodigoPostal">7800-265</SimpleData>
+		<SimpleData name="LocalidadeCP">Beja</SimpleData>
+		<SimpleData name="LatLong">38,0169940003498 ; 38,0169940003498</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Beja (Santiago Maior e São João Baptista)</SimpleData>
+		<SimpleData name="Concelho">Beja</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.86457199957746,38.0169940003498</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.45">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Denominacao">Basílica de Nossa Senhora da Conceição - Castro Verde</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/basilica-de-nossa-senhora-da-conceicao-castro-verde&quot; target=&quot;_blank&quot;&gt;Basílica de Nossa Senhora da Conceição - Castro Verde&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. do Município</SimpleData>
+		<SimpleData name="CodigoPostal">7780-217</SimpleData>
+		<SimpleData name="LocalidadeCP">Castro Verde</SimpleData>
+		<SimpleData name="LatLong">37,6977990001037 ; 37,6977990001037</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Castro Verde e Casével</SimpleData>
+		<SimpleData name="Concelho">Castro Verde</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.08190999966703,37.6977990001037</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.46">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Denominacao">Sé Catedral de Silves</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/se-catedral-de-silves&quot; target=&quot;_blank&quot;&gt;Sé Catedral de Silves&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">8300-140</SimpleData>
+		<SimpleData name="LocalidadeCP">Silves</SimpleData>
+		<SimpleData name="LatLong">37,1900569998239 ; 37,1900569998239</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Silves</SimpleData>
+		<SimpleData name="Concelho">Silves</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.43871700010294,37.1900569998239</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.47">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Nossa Senhora da Graça - Sagres</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-nossa-senhora-da-graca-sagres&quot; target=&quot;_blank&quot;&gt;Igreja de Nossa Senhora da Graça - Sagres&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Fortaleza</SimpleData>
+		<SimpleData name="CodigoPostal">8650-360</SimpleData>
+		<SimpleData name="LocalidadeCP">Sagres</SimpleData>
+		<SimpleData name="LatLong">37,0005390002449 ; 37,0005390002449</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.94926700078111,37.0005390002449</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.48">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Denominacao">Catedral de Faro</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/catedral-de-faro&quot; target=&quot;_blank&quot;&gt;Catedral de Faro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Sé</SimpleData>
+		<SimpleData name="CodigoPostal">8000-138</SimpleData>
+		<SimpleData name="LocalidadeCP">Faro</SimpleData>
+		<SimpleData name="LatLong">37,0133529998678 ; 37,0133529998678</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Faro (Sé e São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93476899962044,37.0133529998678</coordinates></Point>
+  </Placemark>
+  <Placemark id="Altares_Marianos.49">
+	<ExtendedData><SchemaData schemaUrl="#Altares_Marianos">
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="Denominacao">Igreja de Santa Maria do Castelo - Tavira</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altars/igreja-de-santa-maria-do-castelo-tavira&quot; target=&quot;_blank&quot;&gt;Igreja de Santa Maria do Castelo - Tavira&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/altares-marianos&quot; target=&quot;_blank&quot;&gt;Altares Marianos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Cç. de Santa Maria</SimpleData>
+		<SimpleData name="CodigoPostal">8800-407</SimpleData>
+		<SimpleData name="LocalidadeCP">Tavira</SimpleData>
+		<SimpleData name="LatLong">37,1252759994433 ; 37,1252759994433</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tavira (Santa Maria e Santiago)</SimpleData>
+		<SimpleData name="Concelho">Tavira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.65185599960963,37.1252759994433</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Reserva_Mundial_de_Surf" id="Reserva_Mundial_de_Surf">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="Praias" type="string"></SimpleField>
+	<SimpleField name="Ondas" type="string"></SimpleField>
+	<SimpleField name="AnoClassificacao" type="int"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Reserva_Mundial_de_Surf</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - Pedra Branca</SimpleData>
+		<SimpleData name="Praias">Praia da Empa</SimpleData>
+		<SimpleData name="Ondas">Pedra Branca</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">38,9796522677445 ; -9,42204258623103</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ericeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42204258594559,38.9796522678618</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - Reef</SimpleData>
+		<SimpleData name="Praias">Praia da Empa</SimpleData>
+		<SimpleData name="Ondas">Reef</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">38,9835843554257 ; -9,42061978943458</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ericeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42061978928282,38.9835843551093</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - Ribeira d'Ilhas</SimpleData>
+		<SimpleData name="Praias">Praia de Ribeira d'Ilhas</SimpleData>
+		<SimpleData name="Ondas">Ribeira d'Ilhas</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">38,9880624721837 ; -9,41900563504845</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41900563529488,38.9880624723973</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - Cave</SimpleData>
+		<SimpleData name="Praias">Praia dos Coxos</SimpleData>
+		<SimpleData name="Ondas">Cave</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">39,0000193312969 ; -9,42465855902048</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42465855910468,39.000019331137</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - Crazy Left</SimpleData>
+		<SimpleData name="Praias">Praia dos Coxos</SimpleData>
+		<SimpleData name="Ondas">Crazy Left</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">38,9967917596162 ; -9,42474241362602</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42474241324317,38.9967917596774</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - Coxos</SimpleData>
+		<SimpleData name="Praias">Praia dos Coxos</SimpleData>
+		<SimpleData name="Ondas">Coxos</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">39,0044621006208 ; -9,42497766775111</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42497766764304,39.0044621008772</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Reserva_Mundial_de_Surf">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Reserva Mundial de Surf da Ericeira - São Lourenço</SimpleData>
+		<SimpleData name="Praias">Praia de São Lourenço</SimpleData>
+		<SimpleData name="Ondas">São Lourenço</SimpleData>
+		<SimpleData name="AnoClassificacao">2011</SimpleData>
+		<SimpleData name="Website">http://www.cm-mafra.pt/pt/turismo/reserva-mundial-de-surf-1</SimpleData>
+		<SimpleData name="LatLong">39,0118112369819 ; -9,42149859958632</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42149859944719,39.0118112371611</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

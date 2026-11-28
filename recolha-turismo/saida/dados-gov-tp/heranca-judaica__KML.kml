@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Heran_C3_A7a_Judaica" id="Heran_C3_A7a_Judaica">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Website_Cam_Fe" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Heran_C3_A7a_Judaica</name>
+  <Placemark id="Heran_C3_A7a_Judaica.1">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">50</SimpleData>
+		<SimpleData name="Denominacao">Centro de Interpretação da Cultura Sefardita do Nordeste Transmontano - Bragança</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/centro-de-interpretacao-da-cultura-sefardita-do-nordeste-transmontano-braganca&quot; target=&quot;_blank&quot;&gt;Centro de Interpretação da Cultura Sefardita do Nordeste Transmontano - Bragança&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Abílio Beça, 103</SimpleData>
+		<SimpleData name="CodigoPostal">5300-011</SimpleData>
+		<SimpleData name="LocalidadeCP">Bragança</SimpleData>
+		<SimpleData name="LatLong">41,8060990000665 ; 41,8060990000665</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Sé, Santa Maria e Meixedo</SimpleData>
+		<SimpleData name="Concelho">Bragança</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.75597499989143,41.8060990000665</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.2">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">51</SimpleData>
+		<SimpleData name="Denominacao">Memorial e Centro de Documentação Bragança Sefardita</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/memorial-e-centro-de-documentacao-braganca-sefardita&quot; target=&quot;_blank&quot;&gt;Memorial e Centro de Documentação Bragança Sefardita&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Abílio Beça, 26</SimpleData>
+		<SimpleData name="CodigoPostal">5300-012</SimpleData>
+		<SimpleData name="LocalidadeCP">Bragança</SimpleData>
+		<SimpleData name="LatLong">41,8058419996973 ; 41,8058419996973</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Sé, Santa Maria e Meixedo</SimpleData>
+		<SimpleData name="Concelho">Bragança</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.75304100066387,41.8058419996973</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.3">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">52</SimpleData>
+		<SimpleData name="Denominacao">Museu Judaico de Carção</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/museu-judaico-de-carcao&quot; target=&quot;_blank&quot;&gt;Museu Judaico de Carção&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Pç. David dos Santos</SimpleData>
+		<SimpleData name="CodigoPostal">5230-122</SimpleData>
+		<SimpleData name="LocalidadeCP">Carção</SimpleData>
+		<SimpleData name="LatLong">41,5925160004704 ; 41,5925160004704</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Carção</SimpleData>
+		<SimpleData name="Concelho">Vimioso</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.58829699968692,41.5925160004704</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.4">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">53</SimpleData>
+		<SimpleData name="Denominacao">Museu Judaico do Porto</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/museu-judaico-do-porto&quot; target=&quot;_blank&quot;&gt;Museu Judaico do Porto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. de Guerra Junqueiro, 340</SimpleData>
+		<SimpleData name="CodigoPostal">4150-386</SimpleData>
+		<SimpleData name="LocalidadeCP">Porto</SimpleData>
+		<SimpleData name="LatLong">41,1559319994059 ; 41,1559319994059</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lordelo do Ouro e Massarelos</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6369339991456,41.1559319994059</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.5">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">54</SimpleData>
+		<SimpleData name="Denominacao">Sinagoga Kadoorie - Mekor Haim - Porto</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/sinagoga-kadoorie-mekor-haim-porto&quot; target=&quot;_blank&quot;&gt;Sinagoga Kadoorie - Mekor Haim - Porto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. de Guerra Junqueiro, 340</SimpleData>
+		<SimpleData name="CodigoPostal">4150-386</SimpleData>
+		<SimpleData name="LocalidadeCP">Porto</SimpleData>
+		<SimpleData name="LatLong">41,1559319994059 ; 41,1559319994059</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lordelo do Ouro e Massarelos</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6369339991456,41.1559319994059</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.6">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">55</SimpleData>
+		<SimpleData name="Denominacao">Centro da Memória Judaica | Sinagoga - Vila Cova à Coelheira</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/centro-da-memoria-judaica-sinagoga-vila-cova-coelheira&quot; target=&quot;_blank&quot;&gt;Centro da Memória Judaica | Sinagoga - Vila Cova à Coelheira&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. do Mosteiro</SimpleData>
+		<SimpleData name="CodigoPostal">3650-120</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila Cova à Coelheira</SimpleData>
+		<SimpleData name="LatLong">40,878904999996 ; 40,878904999996</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Cova à Coelheira</SimpleData>
+		<SimpleData name="Concelho">Vila Nova de Paiva</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.8007900001324,40.878904999996</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.7">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">56</SimpleData>
+		<SimpleData name="Denominacao">Casa do Bandarra - Trancoso</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/casa-do-bandarra-trancoso&quot; target=&quot;_blank&quot;&gt;Casa do Bandarra - Trancoso&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Poço do Mestre</SimpleData>
+		<SimpleData name="CodigoPostal">6420-116</SimpleData>
+		<SimpleData name="LocalidadeCP">Trancoso</SimpleData>
+		<SimpleData name="LatLong">40,7776289996624 ; 40,7776289996624</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior</SimpleData>
+		<SimpleData name="Concelho">Trancoso</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.34819500045204,40.7776289996624</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.8">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">57</SimpleData>
+		<SimpleData name="Denominacao">Centro de Interpretação da Cultura Judaica Isaac Cardoso - Trancoso</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/centro-de-interpretacao-da-cultura-judaica-isaac-cardoso-trancoso&quot; target=&quot;_blank&quot;&gt;Centro de Interpretação da Cultura Judaica Isaac Cardoso - Trancoso&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Poço do Mestre</SimpleData>
+		<SimpleData name="CodigoPostal">6420-117</SimpleData>
+		<SimpleData name="LocalidadeCP">Trancoso</SimpleData>
+		<SimpleData name="LatLong">40,7776289996624 ; 40,7776289996624</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Trancoso (São Pedro e Santa Maria) e Souto Maior</SimpleData>
+		<SimpleData name="Concelho">Trancoso</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.34819500045204,40.7776289996624</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.9">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">58</SimpleData>
+		<SimpleData name="Denominacao">Memorial aos Refugiados e ao Cônsul Aristides Sousa Mendes - Vilar Formoso</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/memorial-aos-refugiados-e-ao-consul-aristides-sousa-mendes-vilar-formoso&quot; target=&quot;_blank&quot;&gt;Memorial aos Refugiados e ao Cônsul Aristides Sousa Mendes - Vilar Formoso&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. da Estação</SimpleData>
+		<SimpleData name="CodigoPostal">6355-272</SimpleData>
+		<SimpleData name="LocalidadeCP">Vilar Formoso</SimpleData>
+		<SimpleData name="LatLong">40,6063869998662 ; 40,6063869998662</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vilar Formoso</SimpleData>
+		<SimpleData name="Concelho">Almeida</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.83004099984566,40.6063869998661</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.10">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">59</SimpleData>
+		<SimpleData name="Denominacao">Esnoga de Malhada Sorda - Almeida</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/esnoga-de-malhada-sorda-almeida&quot; target=&quot;_blank&quot;&gt;Esnoga de Malhada Sorda - Almeida&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. do Relógio</SimpleData>
+		<SimpleData name="CodigoPostal">6355-080</SimpleData>
+		<SimpleData name="LocalidadeCP">Malhada Sorda</SimpleData>
+		<SimpleData name="LatLong">40,5350020002439 ; 40,5350020002439</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Malhada Sorda</SimpleData>
+		<SimpleData name="Concelho">Almeida</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.91404500070267,40.5350020002439</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.11">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">60</SimpleData>
+		<SimpleData name="Denominacao">Museu Judaico de Belmonte</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/museu-judaico-de-belmonte&quot; target=&quot;_blank&quot;&gt;Museu Judaico de Belmonte&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Portela, 4</SimpleData>
+		<SimpleData name="CodigoPostal">6250-088</SimpleData>
+		<SimpleData name="LocalidadeCP">Belmonte</SimpleData>
+		<SimpleData name="LatLong">40,3585859998926 ; 40,3585859998926</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Belmonte e Colmeal da Torre</SimpleData>
+		<SimpleData name="Concelho">Belmonte</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.35030900042027,40.3585859998926</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.12">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">61</SimpleData>
+		<SimpleData name="Denominacao">Sinagoga Beit Eliahu - Belmonte</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/sinagoga-beit-eliahu-belmonte&quot; target=&quot;_blank&quot;&gt;Sinagoga Beit Eliahu - Belmonte&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Fonte da Rosa, 41</SimpleData>
+		<SimpleData name="CodigoPostal">6250-041</SimpleData>
+		<SimpleData name="LocalidadeCP">Belmonte</SimpleData>
+		<SimpleData name="LatLong">40,357969999699 ; 40,357969999699</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Belmonte e Colmeal da Torre</SimpleData>
+		<SimpleData name="Concelho">Belmonte</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.3484530001949,40.3579699996991</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.13">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">62</SimpleData>
+		<SimpleData name="Denominacao">Casa da Memória Judaica da Raia Sabugalense - Sabugal</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/casa-da-memoria-judaica-da-raia-sabugalense-sabugal&quot; target=&quot;_blank&quot;&gt;Casa da Memória Judaica da Raia Sabugalense - Sabugal&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. do Castelo</SimpleData>
+		<SimpleData name="CodigoPostal">6320-365</SimpleData>
+		<SimpleData name="LocalidadeCP">Sabugal</SimpleData>
+		<SimpleData name="LatLong">40,3511570001598 ; 40,3511570001598</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias do Sabugal e Aldeia de Santo António</SimpleData>
+		<SimpleData name="Concelho">Sabugal</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.09332300006992,40.3511570001598</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.14">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">63</SimpleData>
+		<SimpleData name="Denominacao">Casa da Memória da Presença Judaica - Castelo Branco</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/casa-da-memoria-da-presenca-judaica-castelo-branco&quot; target=&quot;_blank&quot;&gt;Casa da Memória da Presença Judaica - Castelo Branco&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. das Olarias, 43</SimpleData>
+		<SimpleData name="CodigoPostal">6000-176</SimpleData>
+		<SimpleData name="LocalidadeCP">Castelo Branco</SimpleData>
+		<SimpleData name="LatLong">39,8271219997216 ; 39,8271219997216</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Castelo Branco</SimpleData>
+		<SimpleData name="Concelho">Castelo Branco</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.4928489993632,39.8271219997216</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.15">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">64</SimpleData>
+		<SimpleData name="Denominacao">Centro de Diálogo Intercultural de Leiria</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/centro-de-dialogo-intercultural-de-leiria&quot; target=&quot;_blank&quot;&gt;Centro de Diálogo Intercultural de Leiria&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Miguel Bombarda, 15</SimpleData>
+		<SimpleData name="CodigoPostal">2400-190</SimpleData>
+		<SimpleData name="LocalidadeCP">Leiria</SimpleData>
+		<SimpleData name="LatLong">39,7452539999531 ; 39,7452539999531</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Leiria, Pousos, Barreira e Cortes</SimpleData>
+		<SimpleData name="Concelho">Leiria</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80788500030801,39.7452539999531</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.16">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">65</SimpleData>
+		<SimpleData name="Denominacao">Sinagoga de Tomar | Museu Luso-Hebraico Abraão Zacuto</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/sinagoga-de-tomar-museu-luso-hebraico-abraao-zacuto&quot; target=&quot;_blank&quot;&gt;Sinagoga de Tomar | Museu Luso-Hebraico Abraão Zacuto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Dr. Joaquim Jacinto, 73</SimpleData>
+		<SimpleData name="CodigoPostal">2300-577</SimpleData>
+		<SimpleData name="LocalidadeCP">Tomar</SimpleData>
+		<SimpleData name="LatLong">39,6032369994974 ; 39,6032369994974</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tomar (São João Baptista) e Santa Maria dos Olivais</SimpleData>
+		<SimpleData name="Concelho">Tomar</SimpleData>
+		<SimpleData name="Distrito">Santarém</SimpleData>
+		<SimpleData name="NUTSIII">Médio Tejo</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.41384900007641,39.6032369994974</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.17">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">66</SimpleData>
+		<SimpleData name="Denominacao">Sinagoga Medieval de Castelo de Vide</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/sinagoga-medieval-de-castelo-de-vide&quot; target=&quot;_blank&quot;&gt;Sinagoga Medieval de Castelo de Vide&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Judiaria</SimpleData>
+		<SimpleData name="CodigoPostal">7320-190</SimpleData>
+		<SimpleData name="LocalidadeCP">Castelo de Vide</SimpleData>
+		<SimpleData name="LatLong">39,4175440002241 ; 39,4175440002241</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria da Devesa</SimpleData>
+		<SimpleData name="Concelho">Castelo de Vide</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.45675499936941,39.4175440002241</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.18">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">67</SimpleData>
+		<SimpleData name="Denominacao">Ponte da Portagem - Marvão</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/ponte-da-portagem-marvao&quot; target=&quot;_blank&quot;&gt;Ponte da Portagem - Marvão&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. da Ponte Romana</SimpleData>
+		<SimpleData name="CodigoPostal">-</SimpleData>
+		<SimpleData name="LocalidadeCP">Marvão</SimpleData>
+		<SimpleData name="LatLong">39,3837849998858 ; 39,3837849998858</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Salvador da Aramenha</SimpleData>
+		<SimpleData name="Concelho">Marvão</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.38154799976548,39.3837849998858</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.19">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">68</SimpleData>
+		<SimpleData name="Denominacao">Museu Damião de Góis e das Vítimas da Inquisição - Alenquer</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/museu-damiao-de-gois-e-das-vitimas-da-inquisicao-alenquer&quot; target=&quot;_blank&quot;&gt;Museu Damião de Góis e das Vítimas da Inquisição - Alenquer&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Cç. Damião de Góis, 11-13</SimpleData>
+		<SimpleData name="CodigoPostal">2580-296</SimpleData>
+		<SimpleData name="LocalidadeCP">Alenquer</SimpleData>
+		<SimpleData name="LatLong">39,0575689996775 ; 39,0575689996775</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Alenquer (Santo Estêvão e Triana)</SimpleData>
+		<SimpleData name="Concelho">Alenquer</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.00677900029151,39.0575689996775</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.20">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">69</SimpleData>
+		<SimpleData name="Denominacao">Centro de Interpretação da Comunidade Judaica - Torres Vedras</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/centro-de-interpretacao-da-comunidade-judaica-torres-vedras&quot; target=&quot;_blank&quot;&gt;Centro de Interpretação da Comunidade Judaica - Torres Vedras&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. Padre Jacinto Pio Sobreiro, 1-3</SimpleData>
+		<SimpleData name="CodigoPostal">2560-688</SimpleData>
+		<SimpleData name="LocalidadeCP">Torres Vedras</SimpleData>
+		<SimpleData name="LatLong">39,0934280005053 ; 39,0934280005053</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria, São Pedro e Matacães</SimpleData>
+		<SimpleData name="Concelho">Torres Vedras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.26121899995517,39.0934280005053</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.21">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">70</SimpleData>
+		<SimpleData name="Denominacao">Casa da História Judaica de Elvas</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/casa-da-historia-judaica-de-elvas&quot; target=&quot;_blank&quot;&gt;Casa da História Judaica de Elvas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. dos Açougues, 7</SimpleData>
+		<SimpleData name="CodigoPostal">7350-031</SimpleData>
+		<SimpleData name="LocalidadeCP">Elvas</SimpleData>
+		<SimpleData name="LatLong">38,881351000008 ; 38,881351000008</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Caia, São Pedro e Alcáçova</SimpleData>
+		<SimpleData name="Concelho">Elvas</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.16294099997968,38.881351000008</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.22">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">71</SimpleData>
+		<SimpleData name="Denominacao">Espaço Memória dos Exílios - Estoril</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/espaco-memoria-dos-exilios-estoril&quot; target=&quot;_blank&quot;&gt;Espaço Memória dos Exílios - Estoril&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Av. Marginal, 7152 B</SimpleData>
+		<SimpleData name="CodigoPostal">2765-192</SimpleData>
+		<SimpleData name="LocalidadeCP">São João do Estoril</SimpleData>
+		<SimpleData name="LatLong">38,7035899999529 ; 38,7035899999529</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.39624799975462,38.7035899999529</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.23">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">72</SimpleData>
+		<SimpleData name="Denominacao">Sinagoga Shaaré Tikvah - Lisboa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/sinagoga-shaare-tikvah-lisboa&quot; target=&quot;_blank&quot;&gt;Sinagoga Shaaré Tikvah - Lisboa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">R. Alexandre Herculano, 59</SimpleData>
+		<SimpleData name="CodigoPostal">1250-010</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7204690004683 ; 38,7204690004683</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo António</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.15337399981684,38.7204690004683</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.24">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">73</SimpleData>
+		<SimpleData name="Denominacao">Memorial às Vitimas do Massacre de 1506 - Lisboa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/memorial-vitimas-do-massacre-de-1506-lisboa&quot; target=&quot;_blank&quot;&gt;Memorial às Vitimas do Massacre de 1506 - Lisboa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Lg. de S. Domingos</SimpleData>
+		<SimpleData name="CodigoPostal">1150-320</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7148790000476 ; 38,7148790000476</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria Maior</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.13911800036255,38.7148790000477</coordinates></Point>
+  </Placemark>
+  <Placemark id="Heran_C3_A7a_Judaica.25">
+	<ExtendedData><SchemaData schemaUrl="#Heran_C3_A7a_Judaica">
+		<SimpleData name="OBJECTID">74</SimpleData>
+		<SimpleData name="Denominacao">Casa da Inquisição - Centro Interativo da História Judaica em Monsaraz</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/jewish-legacy/casa-da-inquisicao-centro-interativo-da-historia-judaica-em-monsaraz&quot; target=&quot;_blank&quot;&gt;Casa da Inquisição - Centro Interativo da História Judaica em Monsaraz&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/heranca-judaica&quot; target=&quot;_blank&quot;&gt;Herança Judaica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco">Tv. do Quebra-Costas</SimpleData>
+		<SimpleData name="CodigoPostal">7200-175</SimpleData>
+		<SimpleData name="LocalidadeCP">Monsaraz</SimpleData>
+		<SimpleData name="LatLong">38,4427710002775 ; 38,4427710002775</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Monsaraz</SimpleData>
+		<SimpleData name="Concelho">Reguengos de Monsaraz</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.38172799969054,38.4427710002775</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,18 @@
+{
+"type": "FeatureCollection",
+"name": "Portos_e_Marinas_com_Bandeira_Azul",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "OBJECTID": 1, "Denominação": "Marina de Albufeira", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -8.2654711040553366, "Latitude": 37.084597093652924 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 2, "Denominação": "Marina de Lagos", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -8.673925892192532, "Latitude": 37.111176227758499 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 3, "Denominação": "Doca de Santo Amaro", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -9.1760656696395184, "Latitude": 38.699659750531858 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 4, "Denominação": "Marina de Vilamoura", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -8.1239044004796259, "Latitude": 37.075687628850041 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 5, "Denominação": "Porto de Recreio de Oeiras", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -9.319802236678326, "Latitude": 38.675866954590461 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 6, "Denominação": "Marina de Portimão", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -8.5270664025587006, "Latitude": 37.118825804851618 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 8, "Denominação": "Marina de Tróia", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -8.9015063829240972, "Latitude": 38.494090394682253 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 9, "Denominação": "Marina de Cascais", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -9.4184825441565163, "Latitude": 38.693028164926517 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 11, "Denominação": "Amieira Marina", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -7.5332550691830811, "Latitude": 38.276854470382823 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 12, "Denominação": "Nova Marina Vilamoura", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -8.1240116840759242, "Latitude": 37.074189012804638 }, "geometry": null },
+{ "type": "Feature", "properties": { "OBJECTID": 13, "Denominação": "Marina de Olhão", "Tipologia": "Porto de Recreio ou Marina", "Região": "Continente", "Longitude": -7.8449008475472439, "Latitude": 37.023002673860425 }, "geometry": null }
+]
+}

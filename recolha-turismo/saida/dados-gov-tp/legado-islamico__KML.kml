@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Legado_Isl_C3_A2mico" id="Legado_Isl_C3_A2mico">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Website_Cam_Fe" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Legado_Isl_C3_A2mico</name>
+  <Placemark id="Legado_Isl_C3_A2mico.1">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">75</SimpleData>
+		<SimpleData name="Denominacao">Banhos Islâmicos</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/banhos-islamic&quot; target=&quot;_blank&quot;&gt;Banhos Islâmicos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo D. Pedro 1º, Loulé</SimpleData>
+		<SimpleData name="CodigoPostal">8100-606</SimpleData>
+		<SimpleData name="LocalidadeCP">Loulé</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Loulé (São Clemente)</SimpleData>
+		<SimpleData name="Concelho">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.0238442902936,37.1392558497541</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.2">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">76</SimpleData>
+		<SimpleData name="Denominacao">Casa da Cultura Islâmica e Mediterrânica</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/casa-da-cultura-islamica-e-mediterranica&quot; target=&quot;_blank&quot;&gt;Casa da Cultura Islâmica e Mediterrânica&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo da República, Jardim Cancela de Abreu</SimpleData>
+		<SimpleData name="CodigoPostal">8300-111</SimpleData>
+		<SimpleData name="LocalidadeCP">Silves</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Silves</SimpleData>
+		<SimpleData name="Concelho">Silves</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.4470738394432,37.1897003801778</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.3">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">77</SimpleData>
+		<SimpleData name="Denominacao">Castelo de Alandroal</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/castelo-de-alandroal&quot; target=&quot;_blank&quot;&gt;Castelo de Alandroal&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Castelo de Alandroal</SimpleData>
+		<SimpleData name="CodigoPostal">7250-116</SimpleData>
+		<SimpleData name="LocalidadeCP">Alandroal</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Alandroal (Nossa Senhora da Conceição), São Brás dos Matos (Mina do Bugalho) e Juromenha (Nossa Senhora do Loreto)</SimpleData>
+		<SimpleData name="Concelho">Alandroal</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.40326885909361,38.7018620600653</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.4">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">78</SimpleData>
+		<SimpleData name="Denominacao">Castelo de Paderne</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/castelo-de-paderne&quot; target=&quot;_blank&quot;&gt;Castelo de Paderne&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Paderne</SimpleData>
+		<SimpleData name="CodigoPostal">8201-926</SimpleData>
+		<SimpleData name="LocalidadeCP">Paderne</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Paderne (Albufeira)</SimpleData>
+		<SimpleData name="Concelho">Albufeira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.19974768924433,37.1572713397272</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.5">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">79</SimpleData>
+		<SimpleData name="Denominacao">Castelo de Salir</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/castelo-de-salir&quot; target=&quot;_blank&quot;&gt;Castelo de Salir&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo Pedro Dias, Salir</SimpleData>
+		<SimpleData name="CodigoPostal">8100-200</SimpleData>
+		<SimpleData name="LocalidadeCP">Salir</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Salir</SimpleData>
+		<SimpleData name="Concelho">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.04656997006426,37.2427855100645</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.6">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">80</SimpleData>
+		<SimpleData name="Denominacao">Castelo e Muralhas de Silves</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/castelo-e-muralhas-de-silves&quot; target=&quot;_blank&quot;&gt;Castelo e Muralhas de Silves&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo do Castelo</SimpleData>
+		<SimpleData name="CodigoPostal">8300-144</SimpleData>
+		<SimpleData name="LocalidadeCP">Silves</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Paderne (Albufeira)</SimpleData>
+		<SimpleData name="Concelho">Albufeira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.4378150107093,37.1909437594347</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.7">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">81</SimpleData>
+		<SimpleData name="Denominacao">Centro de Interpretação do Património Islâmico</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/centro-de-interpretacao-do-patrimonio-islamico&quot; target=&quot;_blank&quot;&gt;Centro de Interpretação do Património Islâmico&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Praça do Município</SimpleData>
+		<SimpleData name="CodigoPostal">8300-117</SimpleData>
+		<SimpleData name="LocalidadeCP">Silves</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Silves</SimpleData>
+		<SimpleData name="Concelho">Silves</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.43967491052132,37.1887301500099</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.8">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">82</SimpleData>
+		<SimpleData name="Denominacao">Cidade velha de Faro</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/cidade-velha-de-faro&quot; target=&quot;_blank&quot;&gt;Cidade velha de Faro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Cidade Velha de Faro</SimpleData>
+		<SimpleData name="CodigoPostal">8000-167</SimpleData>
+		<SimpleData name="LocalidadeCP">Faro</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Faro (Sé e São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93466397039405,37.0127282099385</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.9">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">83</SimpleData>
+		<SimpleData name="Denominacao">Fortaleza de Juromenha</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/fortaleza-de-juromenha&quot; target=&quot;_blank&quot;&gt;Fortaleza de Juromenha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Juromenha</SimpleData>
+		<SimpleData name="CodigoPostal">7250-242</SimpleData>
+		<SimpleData name="LocalidadeCP">Alandroal</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Alandroal (Nossa Senhora da Conceição), São Brás dos Matos (Mina do Bugalho) e Juromenha (Nossa Senhora do Loreto)</SimpleData>
+		<SimpleData name="Concelho">Alandroal</SimpleData>
+		<SimpleData name="Distrito">Évora</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Central</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.23918445060561,38.7382568406499</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.10">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">84</SimpleData>
+		<SimpleData name="Denominacao">Igreja Moçárabe de São Pedro de Lourosa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/igreja-mocarabe-de-sao-pedro-de-lourosa&quot; target=&quot;_blank&quot;&gt;Igreja Moçárabe de São Pedro de Lourosa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo Monumento Nacional - Lourosa</SimpleData>
+		<SimpleData name="CodigoPostal">3400-404</SimpleData>
+		<SimpleData name="LocalidadeCP">Lourosa</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lourosa</SimpleData>
+		<SimpleData name="Concelho">Oliveira do Hospital</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93169228953527,40.3174765402334</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.11">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">85</SimpleData>
+		<SimpleData name="Denominacao">Mosteiro de Lorvão</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/mosteiro-de-lorvao&quot; target=&quot;_blank&quot;&gt;Mosteiro de Lorvão&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">R. Evaristo Lopes Guimarães, Lorvão</SimpleData>
+		<SimpleData name="CodigoPostal">3360-106</SimpleData>
+		<SimpleData name="LocalidadeCP">Lorvão</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lorvão</SimpleData>
+		<SimpleData name="Concelho">Penacova</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.31699435922989,40.2595443107354</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.12">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">86</SimpleData>
+		<SimpleData name="Denominacao">Museu Cerro da Vila</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/museu-cerro-da-vila&quot; target=&quot;_blank&quot;&gt;Museu Cerro da Vila&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Av. Cerro da Vila, Vilamoura</SimpleData>
+		<SimpleData name="CodigoPostal">8125-507</SimpleData>
+		<SimpleData name="LocalidadeCP">Quarteira</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quarteira</SimpleData>
+		<SimpleData name="Concelho">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.11979304036321,37.0800090601006</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.13">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">87</SimpleData>
+		<SimpleData name="Denominacao">Núcleo de Arqueologia do Castelo da Vila de Alcoutim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/casa-da-cultura-islamica-e-mediterranica&quot; target=&quot;_blank&quot;&gt;Núcleo de Arqueologia do Castelo da Vila de Alcoutim&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Castelo de Alcoutim</SimpleData>
+		<SimpleData name="CodigoPostal">8970-055</SimpleData>
+		<SimpleData name="LocalidadeCP">Alcoutim</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Alcoutim e Pereiro</SimpleData>
+		<SimpleData name="Concelho">Alcoutim</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.47179792031764,37.4706512100057</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.14">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">88</SimpleData>
+		<SimpleData name="Denominacao">Museu Municipal de Aljezur</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/museu-municipal-de-aljezur&quot; target=&quot;_blank&quot;&gt;Museu Municipal de Aljezur&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Rua do Gabão</SimpleData>
+		<SimpleData name="CodigoPostal">8670-086</SimpleData>
+		<SimpleData name="LocalidadeCP">Aljezur</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aljezur</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80323262994314,37.3192334699445</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.15">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">89</SimpleData>
+		<SimpleData name="Denominacao">Museu Municipal de Arqueologia de Serpa</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/museu-municipal-de-arqueologia-de-serpa&quot; target=&quot;_blank&quot;&gt;Museu Municipal de Arqueologia de Serpa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo do Castelo</SimpleData>
+		<SimpleData name="CodigoPostal">7830-428</SimpleData>
+		<SimpleData name="LocalidadeCP">Serpa</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Serpa (Salvador e Santa Maria)</SimpleData>
+		<SimpleData name="Concelho">Serpa</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Baixo Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.59682674052529,37.944693609579</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.16">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">90</SimpleData>
+		<SimpleData name="Denominacao">Museu Municipal de Arqueologia de Silves</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/casa-da-cultura-islamica-e-mediterranica&quot; target=&quot;_blank&quot;&gt;Museu Municipal de Arqueologia de Silves&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Rua da Porta de Loulé, 8</SimpleData>
+		<SimpleData name="CodigoPostal">8300-119</SimpleData>
+		<SimpleData name="LocalidadeCP">Silves</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Silves</SimpleData>
+		<SimpleData name="Concelho">Silves</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.43861778028149,37.1890759802628</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.17">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">91</SimpleData>
+		<SimpleData name="Denominacao">Museu Municipal de Faro</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/museu-municipal-de-faro&quot; target=&quot;_blank&quot;&gt;Museu Municipal de Faro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Largo Dom Afonso III 14, Faro</SimpleData>
+		<SimpleData name="CodigoPostal">8000-149</SimpleData>
+		<SimpleData name="LocalidadeCP">Faro</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Faro (Sé e São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93345827048433,37.0131411197725</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.18">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">92</SimpleData>
+		<SimpleData name="Denominacao">Museu da Farmácia</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/museu-da-farmacia&quot; target=&quot;_blank&quot;&gt;Museu da Farmácia&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Rua Eng. Ferreira Dias 728</SimpleData>
+		<SimpleData name="CodigoPostal">4100-246</SimpleData>
+		<SimpleData name="LocalidadeCP">Porto</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ramalde</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6452772397891,41.1752375698903</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.19">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">93</SimpleData>
+		<SimpleData name="Denominacao">Núcleo Histórico de Cacela Velha</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/nucleo-historico-de-cacela-velha&quot; target=&quot;_blank&quot;&gt;Núcleo Histórico de Cacela Velha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Cacela Velha</SimpleData>
+		<SimpleData name="CodigoPostal">8900-019</SimpleData>
+		<SimpleData name="LocalidadeCP">Cacela Velha</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova de Cacela</SimpleData>
+		<SimpleData name="Concelho">Vila Real de Santo António</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.5461853707182,37.1571522494851</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.20">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">94</SimpleData>
+		<SimpleData name="Denominacao">Silves</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/silves&quot; target=&quot;_blank&quot;&gt;Silves&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Silves</SimpleData>
+		<SimpleData name="CodigoPostal">8300-139</SimpleData>
+		<SimpleData name="LocalidadeCP">Silves</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Silves</SimpleData>
+		<SimpleData name="Concelho">Silves</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.43892200014235,37.1899100001315</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.21">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">95</SimpleData>
+		<SimpleData name="Denominacao">Tesouro da Sé de Braga</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/tesouro-da-se-de-braga&quot; target=&quot;_blank&quot;&gt;Tesouro da Sé de Braga&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Rua Dom Paio Mendes</SimpleData>
+		<SimpleData name="CodigoPostal">4700-424</SimpleData>
+		<SimpleData name="LocalidadeCP">Braga</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Braga (Maximinos, Sé e Cividade)</SimpleData>
+		<SimpleData name="Concelho">Braga</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.42736679996282,41.5504722600254</coordinates></Point>
+  </Placemark>
+  <Placemark id="Legado_Isl_C3_A2mico.22">
+	<ExtendedData><SchemaData schemaUrl="#Legado_Isl_C3_A2mico">
+		<SimpleData name="OBJECTID">96</SimpleData>
+		<SimpleData name="Denominacao">Aljezur</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.pathsoffaith.com/pt-pt/islamic-legacy/aljezur&quot; target=&quot;_blank&quot;&gt;Aljezur&lt;/a&gt;</SimpleData>
+		<SimpleData name="Website_Cam_Fe">-</SimpleData>
+		<SimpleData name="Endereco">Aljezur</SimpleData>
+		<SimpleData name="CodigoPostal">8670-086</SimpleData>
+		<SimpleData name="LocalidadeCP">Aljezur</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aljezur</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80341499962391,37.3192260001442</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul" id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominação" type="string"></SimpleField>
+	<SimpleField name="Tipologia" type="string"></SimpleField>
+	<SimpleField name="Longitude" type="float"></SimpleField>
+	<SimpleField name="Latitude" type="float"></SimpleField>
+	<SimpleField name="Região" type="string"></SimpleField>
+	<SimpleField name="DICO" type="int"></SimpleField>
+</Schema>
+<Folder><name>Embarca_C3_A7_C3_B5es_com_Bandeira_Azul</name>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.1">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominação">Vitor Oliveira</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-6.897103</SimpleData>
+		<SimpleData name="Latitude">41.575464</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">405</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.89710299992132,41.575464000116</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.2">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominação">Sun Boat I</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-8.528557</SimpleData>
+		<SimpleData name="Latitude">37.116493</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">811</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.52855700052632,37.1164929997898</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.3">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominação">Sun Cat I</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-8.528487</SimpleData>
+		<SimpleData name="Latitude">37.116489</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">811</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.52848700020613,37.1164889998264</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.4">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominação">Azibeiro</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-6.897133</SimpleData>
+		<SimpleData name="Latitude">41.575473</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">405</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.89713300005855,41.5754729997242</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.5">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominação">MINKE</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-9.17605346</SimpleData>
+		<SimpleData name="Latitude">38.69981241</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">1106</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.17605345587624,38.6998124135929</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.6">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominação">ACALA</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-8.88751649</SimpleData>
+		<SimpleData name="Latitude">38.52114351</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">1512</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.88751649194375,38.5211435159293</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.7">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominação">I DISCOVERY</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-9.17613168</SimpleData>
+		<SimpleData name="Latitude">38.69959118</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">1106</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.17613168206948,38.699591178006</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.8">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominação">II Odisseia</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-9.17612334</SimpleData>
+		<SimpleData name="Latitude">38.69960725</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">1106</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.17612333851714,38.6996072508856</coordinates></Point>
+  </Placemark>
+  <Placemark id="Embarca_C3_A7_C3_B5es_com_Bandeira_Azul.9">
+	<ExtendedData><SchemaData schemaUrl="#Embarca_C3_A7_C3_B5es_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominação">Maggiore</SimpleData>
+		<SimpleData name="Tipologia">Embarcacao de ecoturismo</SimpleData>
+		<SimpleData name="Longitude">-9.0934167</SimpleData>
+		<SimpleData name="Latitude">38.75746634</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="DICO">1106</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.09341669627153,38.7574663457426</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

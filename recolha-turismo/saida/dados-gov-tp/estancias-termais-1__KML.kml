@@ -1,0 +1,1045 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Est_C3_A2ncias_Termais" id="Est_C3_A2ncias_Termais">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntExplora" type="string"></SimpleField>
+	<SimpleField name="IndicTerapeu" type="string"></SimpleField>
+	<SimpleField name="ProgrBemEstar" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Email" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="Lat" type="string"></SimpleField>
+	<SimpleField name="Lon" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Est_C3_A2ncias_Termais</name>
+  <Placemark id="Est_C3_A2ncias_Termais.1">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Banhos de Alcafache</SimpleData>
+		<SimpleData name="EntExplora">TERMAS SULFUROSAS DE ALCAFACHE, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;http://www.termasdealcafache.pt/&quot; target=&quot;_blank&quot;&gt;Termas de Alcafache Spa Termal&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">reservas@termasdealcafache.pt</SimpleData>
+		<SimpleData name="Endereco">Rua do Balneário</SimpleData>
+		<SimpleData name="CodigoPostal">3530-029</SimpleData>
+		<SimpleData name="LocalidadeCP">Alcafache</SimpleData>
+		<SimpleData name="Lat">40,60601188</SimpleData>
+		<SimpleData name="Lon">-7,86968936</SimpleData>
+		<SimpleData name="LatLong">40,60601188;-7,86968936</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São João de Lourosa</SimpleData>
+		<SimpleData name="Concelho">Viseu</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.86968936398454,40.606011879801</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.2">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Fonte Santa de Almeida</SimpleData>
+		<SimpleData name="EntExplora">ALMEIDA MUNICÍPIA - EMPRESA DE REABILITAÇÃO URBANA, DESENVOLVIMENTO ECONÓMICO E GESTÃO DE EQUIPAMENTOS; E.E.M.</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; www.almeidamunicipia.pt&quot; target=&quot;_blank&quot;&gt;Termas de Almeida Fonte Santa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@almeidamunicipia.pt</SimpleData>
+		<SimpleData name="Endereco">Encosta da Fonte Santa</SimpleData>
+		<SimpleData name="CodigoPostal">6350-130</SimpleData>
+		<SimpleData name="LocalidadeCP">Almeida</SimpleData>
+		<SimpleData name="Lat">40,74591824</SimpleData>
+		<SimpleData name="Lon">-6,94930416</SimpleData>
+		<SimpleData name="LatLong">40,74591824;-6,94930416</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Almeida</SimpleData>
+		<SimpleData name="Concelho">Almeida</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.94930416037031,40.7459182435361</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.3">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Termas da Sulfúrea</SimpleData>
+		<SimpleData name="EntExplora"></SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdeportugal.pt/rede-termas/termas-da-sulfurea-cabeco-de-vide&quot; target=&quot;_blank&quot;&gt;Termas da Sulfúrea&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termassulfurea@gmail.com</SimpleData>
+		<SimpleData name="Endereco">Av. Da Libertação, 45 D</SimpleData>
+		<SimpleData name="CodigoPostal">7460-004</SimpleData>
+		<SimpleData name="LocalidadeCP">Cabeço de Vide</SimpleData>
+		<SimpleData name="Lat">39,13529902</SimpleData>
+		<SimpleData name="Lon">-7,57957705</SimpleData>
+		<SimpleData name="LatLong">39,13529902;-7,57957705</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Cabeço de Vide</SimpleData>
+		<SimpleData name="Concelho">Fronteira</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.57957704969113,39.1352990175332</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.4">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Caldas da Rainha</SimpleData>
+		<SimpleData name="EntExplora">Município das Caldas da Rainha</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas
+Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.cm-caldas-rainha.pt&quot; target=&quot;_blank&quot;&gt;Termas das Caldas da Rainha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">hospital.termal@cm-caldas-rainha.pt</SimpleData>
+		<SimpleData name="Endereco">Centro Hospitalar das Caldas da Rainha , Largo Rainha Dona Leonor</SimpleData>
+		<SimpleData name="CodigoPostal">2500-176</SimpleData>
+		<SimpleData name="LocalidadeCP">Caldas da Rainha</SimpleData>
+		<SimpleData name="Lat">39,40321489</SimpleData>
+		<SimpleData name="Lon">-9,1323103</SimpleData>
+		<SimpleData name="LatLong">39,40321489;-9,1323103</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Caldas da Rainha - Nossa Senhora do Pópulo, Coto e São Gregório</SimpleData>
+		<SimpleData name="Concelho">Caldas da Rainha</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.1323103030348,39.4032148924968</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.5">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Caldelas</SimpleData>
+		<SimpleData name="EntExplora">EMPRESA DAS ÁGUAS MINERO-MEDICINAIS DE CALDELAS, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Circulatório, Aparelho Digestivo, Aparelho Nefro-Urinário, Metabólica-Endócrina, Pele, Reumáticas e Músculo-Esqueléticas, Sistema Nervoso</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termasdecaldelas.pt&quot; target=&quot;_blank&quot;&gt;Termas de Caldelas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">mail@termasdecaldelas.pt</SimpleData>
+		<SimpleData name="Endereco">Termas de Caldelas</SimpleData>
+		<SimpleData name="CodigoPostal">4720-263</SimpleData>
+		<SimpleData name="LocalidadeCP">Caldelas</SimpleData>
+		<SimpleData name="Lat">41,6679247</SimpleData>
+		<SimpleData name="Lon">-8,36927034</SimpleData>
+		<SimpleData name="LatLong">41,6679247;-8,36927034</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Caldelas, Sequeiros e Paranhos</SimpleData>
+		<SimpleData name="Concelho">Amares</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.36927034215553,41.6679246971177</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.6">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Termas do Carvalhal</SimpleData>
+		<SimpleData name="EntExplora">MUNICÍPIO DE CASTRO DAIRE</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termasdocarvalhal.com&quot; target=&quot;_blank&quot;&gt;Termas do Carvalhal&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdocarvalhal.com</SimpleData>
+		<SimpleData name="Endereco">Rua do Balneário</SimpleData>
+		<SimpleData name="CodigoPostal">3600-398</SimpleData>
+		<SimpleData name="LocalidadeCP">Mamouros</SimpleData>
+		<SimpleData name="Lat">40,8519942</SimpleData>
+		<SimpleData name="Lon">-7,93187198</SimpleData>
+		<SimpleData name="LatLong">40,8519942;-7,93187198</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Mamouros, Alva e Ribolhos</SimpleData>
+		<SimpleData name="Concelho">Castro Daire</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93187198223649,40.8519942020955</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.7">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Curia</SimpleData>
+		<SimpleData name="EntExplora">SOCIEDADE DAS ÁGUAS DA CURIA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Nefro-Urinário, Metabólica-Endócrina, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;reservas@termasdacuria.com&quot; target=&quot;_blank&quot;&gt;Termas da Curia&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termas@termasdacuria.com</SimpleData>
+		<SimpleData name="Endereco">Termas da Curia</SimpleData>
+		<SimpleData name="CodigoPostal">3780-541</SimpleData>
+		<SimpleData name="LocalidadeCP">Tamengos</SimpleData>
+		<SimpleData name="Lat">40,42704898</SimpleData>
+		<SimpleData name="Lon">-8,46401524</SimpleData>
+		<SimpleData name="LatLong">40,42704898;-8,46401524</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tamengos, Aguim e Óis do Bairro</SimpleData>
+		<SimpleData name="Concelho">Anadia</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.46401523565838,40.4270489780876</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.8">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Caldas do Gerês</SimpleData>
+		<SimpleData name="EntExplora">EMPRESA DAS ÁGUAS DO GERÊS, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Circulatório, Aparelho Digestivo, Metabólica-Endócrina, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.https://www.termasdogeres.pt/&quot; target=&quot;_blank&quot;&gt;Caldas do Gerês&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">info@termasdogeres.pt</SimpleData>
+		<SimpleData name="Endereco">Av. Manuel Francisco da Costa, 125</SimpleData>
+		<SimpleData name="CodigoPostal">4845-067</SimpleData>
+		<SimpleData name="LocalidadeCP">Gerês</SimpleData>
+		<SimpleData name="Lat">41,72877692</SimpleData>
+		<SimpleData name="Lon">-8,1620954</SimpleData>
+		<SimpleData name="LatLong">41,72877692;-8,1620954</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vilar da Veiga</SimpleData>
+		<SimpleData name="Concelho">Terras de Bouro</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.16209540508338,41.7287769186873</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.9">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Luso</SimpleData>
+		<SimpleData name="EntExplora">SOCIEDADE DA ÁGUA DE LUSO</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Circulatório, Aparelho Nefro-Urinário, Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;http://www.termasdeluso.pt&quot; target=&quot;_blank&quot;&gt;Termas de Luso&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdeluso.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Álvaro Castelões</SimpleData>
+		<SimpleData name="CodigoPostal">3050-230</SimpleData>
+		<SimpleData name="LocalidadeCP">Luso</SimpleData>
+		<SimpleData name="Lat">40,38471381</SimpleData>
+		<SimpleData name="Lon">-8,3781484</SimpleData>
+		<SimpleData name="LatLong">40,38471381;-8,3781484</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Luso</SimpleData>
+		<SimpleData name="Concelho">Mealhada</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.37814840198995,40.384713810641</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.10">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Caldas e Fonte Santa de Manteigas</SimpleData>
+		<SimpleData name="EntExplora">FUNDAÇÃO INATEL</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.inatel.pt&quot; target=&quot;_blank&quot;&gt;Caldas de Manteigas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">inatel.manteigas@inatel.pt</SimpleData>
+		<SimpleData name="Endereco">Caldas de Manteigas</SimpleData>
+		<SimpleData name="CodigoPostal">6260-012</SimpleData>
+		<SimpleData name="LocalidadeCP">Manteigas</SimpleData>
+		<SimpleData name="Lat">40,38485917</SimpleData>
+		<SimpleData name="Lon">-7,54521581</SimpleData>
+		<SimpleData name="LatLong">40,38485917;-7,54521581</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Manteigas (São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Manteigas</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.54521581364215,40.3848591726321</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.11">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Melgaço</SimpleData>
+		<SimpleData name="EntExplora">GRUPO PINTO DA COSTA &amp; CARRIÇO LDA.</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termasdemelgaco.pt&quot; target=&quot;_blank&quot;&gt;Melgaço&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdemelgaco.pt</SimpleData>
+		<SimpleData name="Endereco">Parque do Peso - Paderne</SimpleData>
+		<SimpleData name="CodigoPostal">4960-207</SimpleData>
+		<SimpleData name="LocalidadeCP">Melgaço - Portugal</SimpleData>
+		<SimpleData name="Lat">42,10657116</SimpleData>
+		<SimpleData name="Lon">-8,28226226</SimpleData>
+		<SimpleData name="LatLong">42,10657116;-8,28226226</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Prado e Remoães</SimpleData>
+		<SimpleData name="Concelho">Melgaço</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.28226226449564,42.1065711619661</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.12">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Caldas de Monchique</SimpleData>
+		<SimpleData name="EntExplora">SOCIEDADE DAS TERMAS DE MONCHIQUE II, LDA.</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;monchiquetermalresort.com&quot; target=&quot;_blank&quot;&gt;Caldas de Monchique&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">spatermal.monchique@unlockhotels.com</SimpleData>
+		<SimpleData name="Endereco">Caldas de Monchique</SimpleData>
+		<SimpleData name="CodigoPostal">8550-232</SimpleData>
+		<SimpleData name="LocalidadeCP">Faro</SimpleData>
+		<SimpleData name="Lat">37,28483871</SimpleData>
+		<SimpleData name="Lon">-8,55418284</SimpleData>
+		<SimpleData name="LatLong">37,28483871;-8,55418284</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Monchique</SimpleData>
+		<SimpleData name="Concelho">Monchique</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.55418283549622,37.2848387090286</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.13">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Fonte Santa de Monfortinho</SimpleData>
+		<SimpleData name="EntExplora">XIPU, GESTÃO E ADMINISTRAÇÃO DE ACTIVOS, LDA.</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Metabólica-Endócrina, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termasdemonfortinho.com&quot; target=&quot;_blank&quot;&gt;Termas de Monfortinho&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">secretaria@termasdemonfortinho.com</SimpleData>
+		<SimpleData name="Endereco">Termas de Monfortinho</SimpleData>
+		<SimpleData name="CodigoPostal">6060-072</SimpleData>
+		<SimpleData name="LocalidadeCP">Monfortinho</SimpleData>
+		<SimpleData name="Lat">40,00132075</SimpleData>
+		<SimpleData name="Lon">-6,87529505</SimpleData>
+		<SimpleData name="LatLong">40,00132075;-6,87529505</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Monfortinho e Salvaterra do Extremo</SimpleData>
+		<SimpleData name="Concelho">Idanha-A-Nova</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.87529505431627,40.0013207551611</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.14">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Fadagosa de Nisa</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Metabólica-Endócrinas, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdenisa.cm-nisa.pt/&quot; target=&quot;_blank&quot;&gt;Termas de Nisa&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termasdenisa@cm-nisa.pt</SimpleData>
+		<SimpleData name="Endereco">Penedo Furado</SimpleData>
+		<SimpleData name="CodigoPostal">6050-358</SimpleData>
+		<SimpleData name="LocalidadeCP">Nisa</SimpleData>
+		<SimpleData name="Lat">39,45161407</SimpleData>
+		<SimpleData name="Lon">-7,69628783</SimpleData>
+		<SimpleData name="LatLong">39,45161407;-7,69628783</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Arez e Amieira do Tejo</SimpleData>
+		<SimpleData name="Concelho">Nisa</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.69628783059227,39.4516140695944</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.15">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Pedras Salgadas</SimpleData>
+		<SimpleData name="EntExplora">VMPS - ÁGUAS E TURISMO, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Metabólica-Endócrinas, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.pedrassalgadaspark.com/pt/&quot; target=&quot;_blank&quot;&gt;Termas de Pedras Salgadas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">reservations@pedrassalgadaspark.com</SimpleData>
+		<SimpleData name="Endereco">Parque Pedras Salgadas</SimpleData>
+		<SimpleData name="CodigoPostal">5450-140</SimpleData>
+		<SimpleData name="LocalidadeCP">Bornes de Aguiar</SimpleData>
+		<SimpleData name="Lat">41,54932758</SimpleData>
+		<SimpleData name="Lon">-7,60601891</SimpleData>
+		<SimpleData name="LatLong">41,54932758;-7,60601891</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Bornes de Aguiar</SimpleData>
+		<SimpleData name="Concelho">Vila Pouca de Aguiar</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.60601891067185,41.5493275774316</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.16">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Caldas de Sangemil</SimpleData>
+		<SimpleData name="EntExplora">TONDELVIVA - INVESTIMENTOS URBANOS SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; http://termasdesangemil.cm-tondela.pt&quot; target=&quot;_blank&quot;&gt;Termas de Sangemil&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termasdesangemil@cm-tondela.pt</SimpleData>
+		<SimpleData name="Endereco">Termas de Sangemil, Lajeosa do Dão</SimpleData>
+		<SimpleData name="CodigoPostal">3460-160</SimpleData>
+		<SimpleData name="LocalidadeCP">Lajeosa do Dão</SimpleData>
+		<SimpleData name="Lat">40,52558409</SimpleData>
+		<SimpleData name="Lon">-7,96633977</SimpleData>
+		<SimpleData name="LatLong">40,52558409;-7,96633977</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lajeosa do Dão</SimpleData>
+		<SimpleData name="Concelho">Tondela</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.96633976925795,40.5255840920046</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.17">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Termas de São Pedro do Sul</SimpleData>
+		<SimpleData name="EntExplora">TERMALISTUR - TERMAS DE S. PEDRO DO SUL E.M., S.A.</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termas-spsul.com&quot; target=&quot;_blank&quot;&gt;Termas de São Pedro do Sul&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termas-spsul.com</SimpleData>
+		<SimpleData name="Endereco">Praça Dr. António José de Almeida</SimpleData>
+		<SimpleData name="CodigoPostal">3660-692</SimpleData>
+		<SimpleData name="LocalidadeCP">Várzea</SimpleData>
+		<SimpleData name="Lat">40,73905964</SimpleData>
+		<SimpleData name="Lon">-8,09265014</SimpleData>
+		<SimpleData name="LatLong">40,73905964;-8,09265014</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de São Pedro do Sul, Várzea e Baiões</SimpleData>
+		<SimpleData name="Concelho">São Pedro do Sul</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.09265013952466,40.739059645228</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.18">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">Termas de São Vicente</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termasdesaovicente.pt/pt/home&quot; target=&quot;_blank&quot;&gt;Termas de São Vicente&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdesaovicente.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Alameda D. Rosa Branca Archer nº51</SimpleData>
+		<SimpleData name="CodigoPostal">4575-373</SimpleData>
+		<SimpleData name="LocalidadeCP">Pinheiro PNF</SimpleData>
+		<SimpleData name="Lat">41,11792736</SimpleData>
+		<SimpleData name="Lon">-8,29492319</SimpleData>
+		<SimpleData name="LatLong">41,11792736;-8,29492319</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Termas de São Vicente</SimpleData>
+		<SimpleData name="Concelho">Penafiel</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.29492319017861,41.1179273601011</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.19">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Caldas da Saúde</SimpleData>
+		<SimpleData name="EntExplora">EMPRESA DAS CALDAS DA SAÚDE, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.caldasdasaude.pt&quot; target=&quot;_blank&quot;&gt;Caldas da Saúde&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termas@caldasdasaude.pt</SimpleData>
+		<SimpleData name="Endereco">Rua das Termas, nº. 754</SimpleData>
+		<SimpleData name="CodigoPostal">4784-907</SimpleData>
+		<SimpleData name="LocalidadeCP">Santo Tirso</SimpleData>
+		<SimpleData name="Lat">41,36902185</SimpleData>
+		<SimpleData name="Lon">-8,47957133</SimpleData>
+		<SimpleData name="LatLong">41,36902185;-8,47957133</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Areias, Sequeiró, Lama e Palmeira</SimpleData>
+		<SimpleData name="Concelho">Santo Tirso</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.47957133268739,41.3690218476469</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.20">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Unhais da Serra</SimpleData>
+		<SimpleData name="EntExplora">SOCIEDADE TERMAL DE UNHAIS DA SERRA, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Circulatório, Aparelho Digestivo, Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.h2otel.com.pt/&quot; target=&quot;_blank&quot;&gt;Termas de Unhais da Serra&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@aquadome.com.pt</SimpleData>
+		<SimpleData name="Endereco">H2otel / Aquadome - Termas de Unhais da Serra</SimpleData>
+		<SimpleData name="CodigoPostal">6215-674</SimpleData>
+		<SimpleData name="LocalidadeCP">Unhais da Serra</SimpleData>
+		<SimpleData name="Lat">40,26527264</SimpleData>
+		<SimpleData name="Lon">-7,62445205</SimpleData>
+		<SimpleData name="LatLong">40,26527264;-7,62445205</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Unhais da Serra</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.62445204565458,40.2652726384646</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.21">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Termas do Vale da Mó</SimpleData>
+		<SimpleData name="EntExplora">CÂMARA MUNICIPAL DA ANADIA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Sangue</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.cm-anadia.pt/pages/653&quot; target=&quot;_blank&quot;&gt;Termas do Vale da Mó&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">ambv@cm-anadia.pt</SimpleData>
+		<SimpleData name="Endereco">Praça do Município</SimpleData>
+		<SimpleData name="CodigoPostal">3780-480</SimpleData>
+		<SimpleData name="LocalidadeCP">Moita</SimpleData>
+		<SimpleData name="Lat">40,43982347</SimpleData>
+		<SimpleData name="Lon">-8,37411283</SimpleData>
+		<SimpleData name="LatLong">40,43982347;-8,37411283</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Moita</SimpleData>
+		<SimpleData name="Concelho">Anadia</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.37411282837388,40.4398234755054</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.22">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Vidago</SimpleData>
+		<SimpleData name="EntExplora"></SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas, Sistema Nervoso</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.vidagopalace.com&quot; target=&quot;_blank&quot;&gt;Termas de Vidago&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">spa@vidagopalace.com</SimpleData>
+		<SimpleData name="Endereco">Parque de Vidago Apartado 16,</SimpleData>
+		<SimpleData name="CodigoPostal">5425-307</SimpleData>
+		<SimpleData name="LocalidadeCP">Vidago</SimpleData>
+		<SimpleData name="Lat">41,63350624</SimpleData>
+		<SimpleData name="Lon">-7,57575651</SimpleData>
+		<SimpleData name="LatLong">41,63350624;-7,57575651</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vidago (União das freguesias de Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras)</SimpleData>
+		<SimpleData name="Concelho">Chaves</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.57575650670294,41.6335062459187</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.23">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Caldas de Chaves</SimpleData>
+		<SimpleData name="EntExplora">GESTÃO DE EQUIPAMENTOS DO MUNICÍPIO DE CHAVES, EEM</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; www.termasdechaves.com&quot; target=&quot;_blank&quot;&gt;Termas de Chaves&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdechaves.com</SimpleData>
+		<SimpleData name="Endereco">Largo das Caldas</SimpleData>
+		<SimpleData name="CodigoPostal">5400-534</SimpleData>
+		<SimpleData name="LocalidadeCP">Chaves</SimpleData>
+		<SimpleData name="Lat">41,73847968</SimpleData>
+		<SimpleData name="Lon">-7,47285041</SimpleData>
+		<SimpleData name="LatLong">41,73847968;-7,47285041</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Maria Maior</SimpleData>
+		<SimpleData name="Concelho">Chaves</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.47285041345397,41.7384796782675</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.24">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Denominacao">Caldas do Cró</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; www.termasdocro.com&quot; target=&quot;_blank&quot;&gt;Termas do Cró&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdocro.com</SimpleData>
+		<SimpleData name="Endereco">Parque Termal do Cró, Estrada Nacional 324, km 123 </SimpleData>
+		<SimpleData name="CodigoPostal">6324-011</SimpleData>
+		<SimpleData name="LocalidadeCP">Rapoula do Côa</SimpleData>
+		<SimpleData name="Lat">40,44269532</SimpleData>
+		<SimpleData name="Lon">-7,04408547</SimpleData>
+		<SimpleData name="LatLong">40,44269532;-7,04408547</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Rapoula do Côa</SimpleData>
+		<SimpleData name="Concelho">Sabugal</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.04408546887983,40.4426953257651</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.25">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Felgueira</SimpleData>
+		<SimpleData name="EntExplora">COMPANHIA DAS ÁGUAS MEDICINAIS DA FELGUEIRA S.A.</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; www.termasdafelgueira.pt&quot; target=&quot;_blank&quot;&gt;Caldas da Felgueira&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termas@termasdafelgueira.pt</SimpleData>
+		<SimpleData name="Endereco">Av. António Marques - Caldas da Felgueira</SimpleData>
+		<SimpleData name="CodigoPostal">3525-201</SimpleData>
+		<SimpleData name="LocalidadeCP">Canas de Senhorim</SimpleData>
+		<SimpleData name="Lat">40,48863454</SimpleData>
+		<SimpleData name="Lon">-7,86359944</SimpleData>
+		<SimpleData name="LatLong">40,48863454;-7,86359944</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Canas de Senhorim</SimpleData>
+		<SimpleData name="Concelho">Nelas</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Viseu Dão Lafões</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.86359944033174,40.4886345387212</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.26">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Denominacao">Caldas de São Jorge</SimpleData>
+		<SimpleData name="EntExplora">SOCIEDADE DE TURISMO DE SANTA MARIA DA FEIRA, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.termas-sjorge.com&quot; target=&quot;_blank&quot;&gt;Termas de S. Jorge&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">info@termas-sjorge.com</SimpleData>
+		<SimpleData name="Endereco">Praça de S. Jorge</SimpleData>
+		<SimpleData name="CodigoPostal">4505-679</SimpleData>
+		<SimpleData name="LocalidadeCP">Caldas de São Jorge</SimpleData>
+		<SimpleData name="Lat">40,96859894</SimpleData>
+		<SimpleData name="Lon">-8,50044061</SimpleData>
+		<SimpleData name="LatLong">40,96859894;-8,50044061</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Caldas de São Jorge e Pigeiros</SimpleData>
+		<SimpleData name="Concelho">Santa Maria da Feira</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.50044060709248,40.9685989449127</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.27">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Denominacao">Caldas das Taipas</SimpleData>
+		<SimpleData name="EntExplora">Taipas Turitermas C.I.R.L</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.taipastermal.com&quot; target=&quot;_blank&quot;&gt;Caldas das Taipas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">info@taipastermal.com</SimpleData>
+		<SimpleData name="Endereco">Largo das Termas nº79</SimpleData>
+		<SimpleData name="CodigoPostal">4805-079</SimpleData>
+		<SimpleData name="LocalidadeCP">Caldas das Taipas, Guimarães</SimpleData>
+		<SimpleData name="Lat">41,48791222</SimpleData>
+		<SimpleData name="Lon">-8,34245742</SimpleData>
+		<SimpleData name="LatLong">41,48791222;-8,34245742</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Caldelas</SimpleData>
+		<SimpleData name="Concelho">Guimarães</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Ave</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.34245742126692,41.4879122170009</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.28">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Denominacao">Águas Santas do Vimeiro</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Circulatório, Aparelho Digestivo, Aparelho Respiratório, Pele</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;http://www.hotelgolfmarvimeiro.pt&quot; target=&quot;_blank&quot;&gt;Termas do Vimeiro&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termasvimeiro@hotelgolfmarvimeiro.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Fonte dos Frades</SimpleData>
+		<SimpleData name="CodigoPostal">2560-071</SimpleData>
+		<SimpleData name="LocalidadeCP">Maceira</SimpleData>
+		<SimpleData name="Lat">39,17447437</SimpleData>
+		<SimpleData name="Lon">-9,33755337</SimpleData>
+		<SimpleData name="LatLong">39,17447437;-9,33755337</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de A dos Cunhados e Maceira</SimpleData>
+		<SimpleData name="Concelho">Torres Vedras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.33755337266427,39.1744743738013</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.29">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Denominacao">Termas das Águas</SimpleData>
+		<SimpleData name="EntExplora">Associação das Termas de Portugal - Delegação Centro</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Não</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.cm-penamacor.pt/servicos-municipais/termas&quot; target=&quot;_blank&quot;&gt;Termas das Águas&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">secretaria.gap@cm-penamacor.pt </SimpleData>
+		<SimpleData name="Endereco">Avenida da Fonte Santa</SimpleData>
+		<SimpleData name="CodigoPostal">6090-011</SimpleData>
+		<SimpleData name="LocalidadeCP">Águas</SimpleData>
+		<SimpleData name="Lat">40,10465462</SimpleData>
+		<SimpleData name="Lon">-7,20533028</SimpleData>
+		<SimpleData name="LatLong">40,10465462;-7,20533028</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Penamacor</SimpleData>
+		<SimpleData name="Concelho">Penamacor</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.20533028299179,40.1046546220668</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.30">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Denominacao">Termas da Terronha</SimpleData>
+		<SimpleData name="EntExplora">Município de Vimioso</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;www.cm-vimioso.pt/p/termas&quot; target=&quot;_blank&quot;&gt;Termas da Terronha&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termasdevimioso@cm-vimioso.pt</SimpleData>
+		<SimpleData name="Endereco">E.N 218, Ponte sobre o Rio Angueira</SimpleData>
+		<SimpleData name="CodigoPostal">5230-000</SimpleData>
+		<SimpleData name="LocalidadeCP">Vimioso</SimpleData>
+		<SimpleData name="Lat">41,57101153</SimpleData>
+		<SimpleData name="Lon">-6,50081893</SimpleData>
+		<SimpleData name="LatLong">41,57101153;-6,50081893</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vimioso</SimpleData>
+		<SimpleData name="Concelho">Vimioso</SimpleData>
+		<SimpleData name="Distrito">Bragança</SimpleData>
+		<SimpleData name="NUTSIII">Terras de Trás-os-Montes</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-6.50081893245353,41.5710115301277</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.31">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Denominacao">Piedade</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; https://www.yourhotelspa.com/termas-da-piedade/&quot; target=&quot;_blank&quot;&gt;Termas da Piedade&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termasdapiedade@yourhotelspa.com</SimpleData>
+		<SimpleData name="Endereco">Rua Manuel Rodrigues Serrazina</SimpleData>
+		<SimpleData name="CodigoPostal">2460-743</SimpleData>
+		<SimpleData name="LocalidadeCP">Vestiaria</SimpleData>
+		<SimpleData name="Lat">39,56926508</SimpleData>
+		<SimpleData name="Lon">-9,00177413</SimpleData>
+		<SimpleData name="LatLong">39,56926508;-9,00177413</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Alcobaça</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.00177413100914,39.5692650846242</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.32">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Denominacao">Caldas das Murtas</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; https://www.cm-amarante.pt/pt/termas-de-amarante&quot; target=&quot;_blank&quot;&gt;Termas da Piedade&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">termasdeamarante@cm-amarante.pt</SimpleData>
+		<SimpleData name="Endereco">Parque Termal das Murtas</SimpleData>
+		<SimpleData name="CodigoPostal">4600-758</SimpleData>
+		<SimpleData name="LocalidadeCP">Amarante</SimpleData>
+		<SimpleData name="Lat">41,27161986</SimpleData>
+		<SimpleData name="Lon">-8,07453689</SimpleData>
+		<SimpleData name="LatLong">41,27161986;-8,07453689</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Amarante</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Tâmega e Sousa</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.07453689012304,41.2716198626788</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.33">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Denominacao">Caldas de Monção</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot; http://termasdemoncao.com/termas/&quot; target=&quot;_blank&quot;&gt;Caldas de Monção&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">tesalmoncao@tesal.com</SimpleData>
+		<SimpleData name="Endereco">Avenida das Caldas</SimpleData>
+		<SimpleData name="CodigoPostal">4950-442</SimpleData>
+		<SimpleData name="LocalidadeCP">Monção</SimpleData>
+		<SimpleData name="Lat">42,07916021</SimpleData>
+		<SimpleData name="Lon">-8,47327945</SimpleData>
+		<SimpleData name="LatLong">42,07916021;-8,47327945</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Monção</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.47327945338567,42.0791602120924</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.34">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Denominacao">Termas de Moimenta</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.termasdamoimenta.com/&quot; target=&quot;_blank&quot;&gt;Termas da Moimenta&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdamoimenta.com</SimpleData>
+		<SimpleData name="Endereco">Av. D. Manuel, 18</SimpleData>
+		<SimpleData name="CodigoPostal">4840-100</SimpleData>
+		<SimpleData name="LocalidadeCP">Terras de Bouro</SimpleData>
+		<SimpleData name="Lat">41,71360615</SimpleData>
+		<SimpleData name="Lon">-8,31469635</SimpleData>
+		<SimpleData name="LatLong">41,71360615;-8,31469635</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Terras de Bouro</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.31469635464707,41.7136061533104</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.35">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Denominacao">Caldas de Vizela</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas, Sistema Nervoso</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://www.vizela.pt/termas/&quot; target=&quot;_blank&quot;&gt;Caldas de Vizela&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">tesalvizela@tesal.com</SimpleData>
+		<SimpleData name="Endereco">Rua das Termas, 37</SimpleData>
+		<SimpleData name="CodigoPostal">4815-416</SimpleData>
+		<SimpleData name="LocalidadeCP">Vizela</SimpleData>
+		<SimpleData name="Lat">41,37381813</SimpleData>
+		<SimpleData name="Lon">-8,30910338</SimpleData>
+		<SimpleData name="LatLong">41,37381813;-8,30910338</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Vizela</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Ave</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.30910337811112,41.3738181330841</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.36">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Denominacao">Termas do Bicanho</SimpleData>
+		<SimpleData name="EntExplora">Grupo de Desenvolvimento das Termas de Portugal</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdobicanho.com/&quot; target=&quot;_blank&quot;&gt;Termas do Bicanho&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdobicanho.com</SimpleData>
+		<SimpleData name="Endereco">Termas do Bicanho – Samuel</SimpleData>
+		<SimpleData name="CodigoPostal">3130-112</SimpleData>
+		<SimpleData name="LocalidadeCP">Soure</SimpleData>
+		<SimpleData name="Lat">40,08488744</SimpleData>
+		<SimpleData name="Lon">-8,74005977</SimpleData>
+		<SimpleData name="LatLong">40,08488744;-8,74005977</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Soure</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74005976731246,40.0848874364156</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.37">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Denominacao">Termas de São Tiago</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdesaotiago.com/</SimpleData>
+		<SimpleData name="Email">hoteltermasdesaotiago@gmail.com</SimpleData>
+		<SimpleData name="Endereco">Quinta do Cafalado</SimpleData>
+		<SimpleData name="CodigoPostal">6090-543</SimpleData>
+		<SimpleData name="LocalidadeCP">Penamacor</SimpleData>
+		<SimpleData name="Lat">40,1613358</SimpleData>
+		<SimpleData name="Lon">-7,17329142</SimpleData>
+		<SimpleData name="LatLong">40,1613358;-7,17329142</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Penamacor</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.17329142102265,40.1613357986571</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.38">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Denominacao">Termas de São Miguel</SimpleData>
+		<SimpleData name="EntExplora">Grupo de Desenvolvimento das Termas de Portugal</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdesaomiguel.com/&quot; target=&quot;_blank&quot;&gt;Termas de São Miguel&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@termasdesaomiguel.com</SimpleData>
+		<SimpleData name="Endereco">erra da Esgalhada – Mata Municipal</SimpleData>
+		<SimpleData name="CodigoPostal">6370-183</SimpleData>
+		<SimpleData name="LocalidadeCP">Fornos de Algodres</SimpleData>
+		<SimpleData name="Lat">40,62401346</SimpleData>
+		<SimpleData name="Lon">-7,54277523</SimpleData>
+		<SimpleData name="LatLong">40,62401346;-7,54277523</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Fornos de Algodres</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.54277522666081,40.6240134658474</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.39">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Denominacao">Longroiva</SimpleData>
+		<SimpleData name="EntExplora">-</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Respiratório, Reumáticas e Músculo-Esqueléticas</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdeportugal.pt/rede-termas/termas-longroiva</SimpleData>
+		<SimpleData name="Email">geral@termasdelongroiva.com</SimpleData>
+		<SimpleData name="Endereco">Lugar do Rossio</SimpleData>
+		<SimpleData name="CodigoPostal">6430-071</SimpleData>
+		<SimpleData name="LocalidadeCP">Longroiva</SimpleData>
+		<SimpleData name="Lat">40,96516072</SimpleData>
+		<SimpleData name="Lon">-7,21023726</SimpleData>
+		<SimpleData name="LatLong">40,96516072;-7,21023726</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Concelho">Mêda</SimpleData>
+		<SimpleData name="Distrito">Guarda</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.2102372601627,40.9651607231736</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.40">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Denominacao">Caldas Santas de Carvalhelhos</SimpleData>
+		<SimpleData name="EntExplora">ÁGUAS DE CARVALHELHOS, SA</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Circulatório, Aparelho Digestivo, Aparelho Respiratório, Pele</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">&lt;a href=&quot;https://termasdeportugal.pt/rede-termas/santas-de-carvalhelhos&quot; target=&quot;_blank&quot;&gt;Caldas Santas de Carvalhelhos&lt;/a&gt;</SimpleData>
+		<SimpleData name="Email">geral@carvalhelhos.pt</SimpleData>
+		<SimpleData name="Endereco">Rua das Caldas Santas, 9</SimpleData>
+		<SimpleData name="CodigoPostal">5460-120</SimpleData>
+		<SimpleData name="LocalidadeCP">Carvalhelhos, Boticas</SimpleData>
+		<SimpleData name="Lat">41,69564596</SimpleData>
+		<SimpleData name="Lon">-7,72873715</SimpleData>
+		<SimpleData name="LatLong">41,69564596;-7,72873715</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Beça</SimpleData>
+		<SimpleData name="Concelho">Boticas</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.7287371489844,41.6956459598456</coordinates></Point>
+  </Placemark>
+  <Placemark id="Est_C3_A2ncias_Termais.41">
+	<ExtendedData><SchemaData schemaUrl="#Est_C3_A2ncias_Termais">
+		<SimpleData name="OBJECTID">449</SimpleData>
+		<SimpleData name="Denominacao">Balneário Pedagógico de Vidago</SimpleData>
+		<SimpleData name="EntExplora">Vidagustermas</SimpleData>
+		<SimpleData name="IndicTerapeu">Aparelho Digestivo, Aparelho Respiratório, Pele, Reumáticas e Músculo-Esqueléticas, Sistema Nervoso</SimpleData>
+		<SimpleData name="ProgrBemEstar">Sim</SimpleData>
+		<SimpleData name="Website">https://bpvidago.pt/</SimpleData>
+		<SimpleData name="Email">reservas.bpvidago@chaves.pt</SimpleData>
+		<SimpleData name="Endereco">Rua João de Oliveira</SimpleData>
+		<SimpleData name="CodigoPostal">5425-352</SimpleData>
+		<SimpleData name="LocalidadeCP">Vidago</SimpleData>
+		<SimpleData name="Lat">41,63289317</SimpleData>
+		<SimpleData name="Lon">-7,5703726</SimpleData>
+		<SimpleData name="LatLong">41,63289317;-7,5703726</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras</SimpleData>
+		<SimpleData name="Concelho">Chaves</SimpleData>
+		<SimpleData name="Distrito">Vila Real</SimpleData>
+		<SimpleData name="NUTSIII">Alto Tâmega e Barroso</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.57037260047296,41.6328931755777</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

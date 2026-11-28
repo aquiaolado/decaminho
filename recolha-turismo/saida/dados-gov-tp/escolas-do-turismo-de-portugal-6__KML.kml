@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Escolas_do_Turismo_de_Portugal" id="Escolas_do_Turismo_de_Portugal">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="CapacidadeEscola" type="int"></SimpleField>
+	<SimpleField name="CET" type="string"></SimpleField>
+	<SimpleField name="IdentCET" type="string"></SimpleField>
+	<SimpleField name="FormacaoDualOTJ" type="string"></SimpleField>
+	<SimpleField name="IdentCursosFormDualOTJ" type="string"></SimpleField>
+	<SimpleField name="CursosDuplaCertif" type="string"></SimpleField>
+	<SimpleField name="IdentCursosDuplaCertif" type="string"></SimpleField>
+	<SimpleField name="FormContinuaProfissional" type="string"></SimpleField>
+	<SimpleField name="HotelAplicacao" type="string"></SimpleField>
+	<SimpleField name="CapacAlojamentoHotel" type="int"></SimpleField>
+	<SimpleField name="RestauranteAplicacao" type="string"></SimpleField>
+	<SimpleField name="CapacRestauranteEmPe" type="int"></SimpleField>
+	<SimpleField name="CapacRestauranteSentado" type="int"></SimpleField>
+	<SimpleField name="ServicoCatering" type="string"></SimpleField>
+	<SimpleField name="Auditorio" type="string"></SimpleField>
+	<SimpleField name="CapacAuditorio" type="int"></SimpleField>
+	<SimpleField name="SalaReunioes" type="string"></SimpleField>
+	<SimpleField name="CapacSalaReunioes" type="int"></SimpleField>
+	<SimpleField name="WorkshopsSeminarios" type="string"></SimpleField>
+	<SimpleField name="AluguerOutrosEspacos" type="string"></SimpleField>
+	<SimpleField name="IdentOutrosEspacos" type="string"></SimpleField>
+	<SimpleField name="ObservacoesTdP" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Endereco" type="string"></SimpleField>
+	<SimpleField name="CodigoPostal" type="string"></SimpleField>
+	<SimpleField name="LocalidadeCP" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Escolas_do_Turismo_de_Portugal</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo do Porto</SimpleData>
+		<SimpleData name="CapacidadeEscola">400</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacAlojamentoHotel">17</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">70</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">50</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">212</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">75</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Salas de Análise e Provas Sensoriais, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Cozinhas Produção, Salas de Informática, outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Hotel concessionado. Duas salas com capacidade, respetivamente, para 50 e 25 pessoas. Foi indicado o valor total (75).</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Rua da Firmeza, 71</SimpleData>
+		<SimpleData name="CodigoPostal">4000-228</SimpleData>
+		<SimpleData name="LocalidadeCP">Porto</SimpleData>
+		<SimpleData name="LatLong">41,1503955040899 ; -8,60175515755097</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Bonfim</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6017551578475,41.1503955042527</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Viana do Castelo</SimpleData>
+		<SimpleData name="CapacidadeEscola">150</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">120</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">80</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Não</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">25</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatro técnico (36 pessoas), Anfiteatros de Cozinha e Bar, Bar Pedagógico, Cozinhas Pedagógicas, Salas de Informática, Outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Anfiteatro técnico com capacidade para 36 pessoas, equipado com LCD e sistema de som.</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Castelo de Santiago da Barra</SimpleData>
+		<SimpleData name="CodigoPostal">4900-360</SimpleData>
+		<SimpleData name="LocalidadeCP">Viana do Castelo</SimpleData>
+		<SimpleData name="LatLong">41,6887250127455 ; -8,83857244734366</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela</SimpleData>
+		<SimpleData name="Concelho">Viana do Castelo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.83857244754349,41.6887250130101</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo do Douro-Lamego</SimpleData>
+		<SimpleData name="CapacidadeEscola">350</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacAlojamentoHotel">7</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">75</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">40</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">300</SimpleData>
+		<SimpleData name="SalaReunioes">Não</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Salas de Análise e Provas Sensoriais, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Salas de Informática, Outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Hotel em processo de abertura.</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Quinta de São Carlos - Rua Visconde de Arneirós</SimpleData>
+		<SimpleData name="CodigoPostal">5100-210</SimpleData>
+		<SimpleData name="LocalidadeCP">Lamego</SimpleData>
+		<SimpleData name="LatLong">41,090402057422 ; -7,81421881026411</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lamego (Almacave e Sé)</SimpleData>
+		<SimpleData name="Concelho">Lamego</SimpleData>
+		<SimpleData name="Distrito">Viseu</SimpleData>
+		<SimpleData name="NUTSIII">Douro</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.81421881021182,41.0904020576987</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Coimbra</SimpleData>
+		<SimpleData name="CapacidadeEscola">400</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">150</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">80</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">150</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">40</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais,  Salas de Informática, Outros</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Quinta da Boavista</SimpleData>
+		<SimpleData name="CodigoPostal">3030-076</SimpleData>
+		<SimpleData name="LocalidadeCP">Coimbra</SimpleData>
+		<SimpleData name="LatLong">40,1897492531497 ; -8,41904511840014</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo António dos Olivais</SimpleData>
+		<SimpleData name="Concelho">Coimbra</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.41904511798781,40.189749253402</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Lisboa</SimpleData>
+		<SimpleData name="CapacidadeEscola">450</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacAlojamentoHotel">19</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">0</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">36</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">145</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Salas de Análise e Provas Sensoriais, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Cozinhas Produção, Salas de Informática, Outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Hotel concessionado. Capacidade das salas reunião/formação não disponível</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Saraiva de Carvalho, 41</SimpleData>
+		<SimpleData name="CodigoPostal">1269-099</SimpleData>
+		<SimpleData name="LocalidadeCP">Lisboa</SimpleData>
+		<SimpleData name="LatLong">38,7172016992991 ; -9,15983982780254</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Campo de Ourique</SimpleData>
+		<SimpleData name="Concelho">Lisboa</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.15983982799187,38.7172016994555</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo do Estoril</SimpleData>
+		<SimpleData name="CapacidadeEscola">300</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">100</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">72</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">500</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">150</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">4 salas para reuniões/formação. Dependendo da sala, é possível disponibilizar datashow, tela de projeção e sistema de som. Capacidade média entre 40 a 150 pessoas.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Av. Condes de Barcelona</SimpleData>
+		<SimpleData name="CodigoPostal">2769-510</SimpleData>
+		<SimpleData name="LocalidadeCP">Estoril</SimpleData>
+		<SimpleData name="LatLong">38,7173329964449 ; -9,39243583028331</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.39243582996319,38.7173329961589</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Portalegre</SimpleData>
+		<SimpleData name="CapacidadeEscola">250</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">80</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">40</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Não</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">40</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Salas de Análise e Provas Sensoriais, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Cozinhas Produção, Salas de Informática, Outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Fábrica Robinson - Largo do Jardim Operário, 5</SimpleData>
+		<SimpleData name="CodigoPostal">7300-901</SimpleData>
+		<SimpleData name="LocalidadeCP">Portalegre</SimpleData>
+		<SimpleData name="LatLong">39,2890998499105 ; -7,42591735313575</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da Sé e São Lourenço</SimpleData>
+		<SimpleData name="Concelho">Portalegre</SimpleData>
+		<SimpleData name="Distrito">Portalegre</SimpleData>
+		<SimpleData name="NUTSIII">Alto Alentejo</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.42591735292009,39.2890998496118</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo do Algarve - Faro</SimpleData>
+		<SimpleData name="CapacidadeEscola">300</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacAlojamentoHotel">11</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">90</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">60</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">200</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">40</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Salas de Análise e Provas Sensoriais, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Cozinhas Produção, Salas de Informática, Outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Hotel explorado diretamente pela Escola.</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Largo de São Francisco</SimpleData>
+		<SimpleData name="CodigoPostal">8000-142</SimpleData>
+		<SimpleData name="LocalidadeCP">Faro</SimpleData>
+		<SimpleData name="LatLong">37,0124903409166 ; -7,9310044927041</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Faro (Sé e São Pedro)</SimpleData>
+		<SimpleData name="Concelho">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.93100449264135,37.012490340732</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Portimão</SimpleData>
+		<SimpleData name="CapacidadeEscola">200</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">60</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">40</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">120</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">25</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Cozinhas Pedagógicas, Salas de Informática, Outros.</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Professor Doutor Montalvão Marques</SimpleData>
+		<SimpleData name="CodigoPostal">8500-722</SimpleData>
+		<SimpleData name="LocalidadeCP">Portimão</SimpleData>
+		<SimpleData name="LatLong">37,1360163848501 ; -8,54115469910894</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Portimão</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.54115469918636,37.1360163847986</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Vila Real de Santo António</SimpleData>
+		<SimpleData name="CapacidadeEscola">125</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão e Produção de Cozinha</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Não</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Não aplicável</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">80</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">50</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Não</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">60</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Bares Pedagógicos, Cozinhas Produção, Salas de Informática, Outros</SimpleData>
+		<SimpleData name="ObservacoesTdP">Nada a assinalar</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Rua Teófilo Braga</SimpleData>
+		<SimpleData name="CodigoPostal">8900-303</SimpleData>
+		<SimpleData name="LocalidadeCP">Vila Real de Santo António</SimpleData>
+		<SimpleData name="LatLong">37,194357585179 ; -7,4186932281207</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Real de Santo António</SimpleData>
+		<SimpleData name="Concelho">Vila Real de Santo António</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.41869322806767,37.1943575850966</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo do Oeste </SimpleData>
+		<SimpleData name="CapacidadeEscola">210</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Não</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">100</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">40</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">70</SimpleData>
+		<SimpleData name="SalaReunioes">Sim</SimpleData>
+		<SimpleData name="CapacSalaReunioes">24</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Cozinhas Produção, Salas de Informática, Outros</SimpleData>
+		<SimpleData name="ObservacoesTdP">EHT do Oeste é composta por 2 pólos o das Caldas da Rainha (150 alunos) e o de Óbidos (60 alunos), que é uma unidade especializada em pastelaria.</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Largo da Universidade - Edifício 2</SimpleData>
+		<SimpleData name="CodigoPostal">2500-208 </SimpleData>
+		<SimpleData name="LocalidadeCP">Caldas da Rainha</SimpleData>
+		<SimpleData name="LatLong">39,4022350808661 ; -9,14341843815318</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Caldas da Rainha - Santo Onofre e Serra do Bouro</SimpleData>
+		<SimpleData name="Concelho">Caldas da Rainha</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.14341843774857,39.4022350811038</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Escolas_do_Turismo_de_Portugal">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Escola de Hotelaria e Turismo de Setúbal</SimpleData>
+		<SimpleData name="CapacidadeEscola">300</SimpleData>
+		<SimpleData name="CET">Sim</SimpleData>
+		<SimpleData name="IdentCET">Gestão Hoteleira em Restauração e Bebidas, Gestão Hoteleira em Alojamento, Gestão e Produção de Cozinha, Gestão e Produção de Pastelaria, Gestão do Turismo, Culinary Arts</SimpleData>
+		<SimpleData name="FormacaoDualOTJ">Sim</SimpleData>
+		<SimpleData name="IdentCursosFormDualOTJ">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Técnicas de Receção Hoteleira</SimpleData>
+		<SimpleData name="CursosDuplaCertif">Sim</SimpleData>
+		<SimpleData name="IdentCursosDuplaCertif">Técnicas de Cozinha/Pastelaria, Técnicas de Serviço de Restauração e Bebidas, Operações Turísticas e Hoteleiras</SimpleData>
+		<SimpleData name="FormContinuaProfissional">Sim</SimpleData>
+		<SimpleData name="HotelAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacAlojamentoHotel">22</SimpleData>
+		<SimpleData name="RestauranteAplicacao">Sim</SimpleData>
+		<SimpleData name="CapacRestauranteEmPe">80</SimpleData>
+		<SimpleData name="CapacRestauranteSentado">40</SimpleData>
+		<SimpleData name="ServicoCatering">Sim</SimpleData>
+		<SimpleData name="Auditorio">Sim</SimpleData>
+		<SimpleData name="CapacAuditorio">80</SimpleData>
+		<SimpleData name="SalaReunioes">Não</SimpleData>
+		<SimpleData name="CapacSalaReunioes">0</SimpleData>
+		<SimpleData name="WorkshopsSeminarios">Sim</SimpleData>
+		<SimpleData name="AluguerOutrosEspacos">Sim</SimpleData>
+		<SimpleData name="IdentOutrosEspacos">Anfiteatros de Cozinha e Bar, Salas de Análise e Provas Sensoriais, Bares Pedagógicos, Cozinhas Pedagógicas, Cozinhas Individuais, Cozinhas Produção, Salas de Informática, Outros</SimpleData>
+		<SimpleData name="ObservacoesTdP">EHT de Setúbal, tem um pólo que se localiza no Parque do Bonfim.</SimpleData>
+		<SimpleData name="Website">www.escolas.turismodeportugal.pt</SimpleData>
+		<SimpleData name="Endereco">Av. Luisa Todi, 5 - Baluarte do Cais</SimpleData>
+		<SimpleData name="CodigoPostal">2900-461</SimpleData>
+		<SimpleData name="LocalidadeCP">Setúbal</SimpleData>
+		<SimpleData name="LatLong">38,5227977424758 ; -8,88841733852781</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça)</SimpleData>
+		<SimpleData name="Concelho">Setúbal</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.88841733868033,38.522797742788</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

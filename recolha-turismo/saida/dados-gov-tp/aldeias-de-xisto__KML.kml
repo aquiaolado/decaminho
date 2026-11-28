@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Aldeias_de_Xisto" id="Aldeias_de_Xisto">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="EntidadeGestora" type="string"></SimpleField>
+	<SimpleField name="E_mail" type="string"></SimpleField>
+	<SimpleField name="Link" type="string"></SimpleField>
+	<SimpleField name="Endereco_ent_gest" type="string"></SimpleField>
+	<SimpleField name="Codigo_postal" type="string"></SimpleField>
+	<SimpleField name="Localidade_CP" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="RedeAldeias" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Aldeias_de_Xisto</name>
+  <Placemark id="Aldeias_de_Xisto.1">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Casal Novo</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lousã e Vilarinho</SimpleData>
+		<SimpleData name="Concelho">Lousã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.23573848089681,40.0923035279322</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.2">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Talasnal</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lousã e Vilarinho</SimpleData>
+		<SimpleData name="Concelho">Lousã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.2265336957087,40.0920398190792</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.3">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Chiqueiro</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lousã e Vilarinho</SimpleData>
+		<SimpleData name="Concelho">Lousã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.23313239549404,40.0862506681061</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.4">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Candal</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lousã e Vilarinho</SimpleData>
+		<SimpleData name="Concelho">Lousã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.20289295156546,40.0810193229753</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.5">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Cerdeira</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lousã e Vilarinho</SimpleData>
+		<SimpleData name="Concelho">Lousã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.19495712654771,40.0939514416719</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.6">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Ferraria de São João</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Cumeeira</SimpleData>
+		<SimpleData name="Concelho">Penela</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.32372428670855,39.9737924796372</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.7">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Fajão</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Fajão-Vidual</SimpleData>
+		<SimpleData name="Concelho">Pampilhosa da Serra</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.92242418659438,40.1497769027727</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.8">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Janeiro de Baixo</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Janeiro de Baixo</SimpleData>
+		<SimpleData name="Concelho">Pampilhosa da Serra</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.80532602160001,40.0459669107303</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.9">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Comareira</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Góis</SimpleData>
+		<SimpleData name="Concelho">Góis</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.15288419694101,40.1270850077362</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.10">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Aigra Nova</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Góis</SimpleData>
+		<SimpleData name="Concelho">Góis</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.15418350489659,40.1203037016516</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.11">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominacao">Pena</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Góis</SimpleData>
+		<SimpleData name="Concelho">Góis</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.13494939876889,40.1109526452362</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.12">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Aigra Velha</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Góis</SimpleData>
+		<SimpleData name="Concelho">Góis</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.14929482820466,40.1086714792597</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.13">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Benfeita</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Benfeita</SimpleData>
+		<SimpleData name="Concelho">Arganil</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.94483516496142,40.2300040045937</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.14">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Vila Cova ALta</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Vila Cova de Alva e Anseriz</SimpleData>
+		<SimpleData name="Concelho">Arganil</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.94212688900857,40.2832478726407</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.15">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Gondramaz</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova</SimpleData>
+		<SimpleData name="Concelho">Miranda do Corvo</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.27336279601136,40.062126131462</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.16">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Figueira</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Sobreira Formosa e Alvito da Beira</SimpleData>
+		<SimpleData name="Concelho">Proença-A-Nova</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.85305305450446,39.7520670415015</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.17">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Denominacao">Álvaro</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Álvaro</SimpleData>
+		<SimpleData name="Concelho">Oleiros</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.96595561370986,39.9758190177117</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.18">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Sarzedas</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sarzedas</SimpleData>
+		<SimpleData name="Concelho">Castelo Branco</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.68700466829395,39.8503451032063</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.19">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Denominacao">Martim Branco</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Almaceda</SimpleData>
+		<SimpleData name="Concelho">Castelo Branco</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.62650135344762,39.9467881185029</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.20">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Denominacao">Casal de São Simão</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aguda</SimpleData>
+		<SimpleData name="Concelho">Figueiró dos Vinhos</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.32276820076852,39.9165444334471</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.21">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Denominacao">Mosteiro</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Pedrógão Grande</SimpleData>
+		<SimpleData name="Concelho">Pedrógão Grande</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.18517645478718,39.9380892884567</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.22">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Denominacao">Janeiro de Cima</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Janeiro de Cima e Bogas de Baixo</SimpleData>
+		<SimpleData name="Concelho">Fundão</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.80031678830198,40.0677007331773</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.23">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Denominacao">Barroca</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Barroca</SimpleData>
+		<SimpleData name="Concelho">Fundão</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.71706958213922,40.1077634969266</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.24">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Denominacao">Água Formosa</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila de Rei</SimpleData>
+		<SimpleData name="Concelho">Vila de Rei</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.10120106706858,39.6344772849101</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.25">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Denominacao">Sobral de São Miguel</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sobral de São Miguel</SimpleData>
+		<SimpleData name="Concelho">Covilhã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beiras e Serra da Estrela</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.74044405485248,40.2101302542695</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.26">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Denominacao">Pedrógão Pequeno</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Pedrógão Pequeno</SimpleData>
+		<SimpleData name="Concelho">Sertã</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Castelo Branco</SimpleData>
+		<SimpleData name="NUTSIII">Beira Baixa</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.12998266476697,39.9025593391661</coordinates></Point>
+  </Placemark>
+  <Placemark id="Aldeias_de_Xisto.27">
+	<ExtendedData><SchemaData schemaUrl="#Aldeias_de_Xisto">
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="Denominacao">Aldeia das Dez</SimpleData>
+		<SimpleData name="EntidadeGestora">ADXTUR – Agência para o Desenvolvimento Turístico das Aldeias de Xisto</SimpleData>
+		<SimpleData name="E_mail">info@aldeiasdoxisto.pt</SimpleData>
+		<SimpleData name="Link">&lt;a href=&quot;https://aldeiasdoxisto.pt/&quot; target=&quot;_blank&quot;&gt;Aldeias de Xisto&lt;/a&gt;</SimpleData>
+		<SimpleData name="Endereco_ent_gest">Casa Grande - Centro Dinamizador</SimpleData>
+		<SimpleData name="Codigo_postal">6230-137</SimpleData>
+		<SimpleData name="Localidade_CP">Barroca</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aldeia das Dez</SimpleData>
+		<SimpleData name="Concelho">Oliveira do Hospital</SimpleData>
+		<SimpleData name="RedeAldeias">Aldeias de Xisto</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.86619826375373,40.2956503176354</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

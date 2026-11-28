@@ -1,0 +1,698 @@
+{
+ "ert-norte": {
+  "fase": "feito",
+  "paginas": 64,
+  "geo": 0,
+  "erros": 4,
+  "notas": [
+   "2026-11-28 03:13:05 feito",
+   "2026-11-28 03:40:30 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:43:38 não abre: https://www.portoenorte.pt",
+   "2026-11-28 03:43:52 https://www.visitportoandnorth.travel: 128 URLs no sitemap",
+   "2026-11-28 03:43:52 64 páginas escolhidas",
+   "2026-11-28 03:45:55 feito"
+  ]
+ },
+ "ert-centro": {
+  "fase": "paginas",
+  "paginas": 8810,
+  "geo": 6,
+  "erros": 11,
+  "notas": [
+   "2026-11-28 03:25:52 2500 páginas escolhidas",
+   "2026-11-28 03:40:30 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:49:15 https://www.centerofportugal.com: 9583 URLs no sitemap",
+   "2026-11-28 03:51:17 https://turismodocentro.pt: 12178 URLs no sitemap",
+   "2026-11-28 03:51:20 15417 páginas escolhidas",
+   "2026-11-28 10:08:10 ERRO ValueError('Invalid IPv6 URL')"
+  ]
+ },
+ "ert-lisboa": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:10:38 0 páginas escolhidas",
+   "2026-11-28 03:10:38 feito",
+   "2026-11-28 03:40:30 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:40:33 não abre: https://www.visitlisboa.com",
+   "2026-11-28 03:40:34 0 páginas escolhidas",
+   "2026-11-28 03:40:34 feito"
+  ]
+ },
+ "ert-alentejo": {
+  "fase": "feito",
+  "paginas": 3502,
+  "geo": 0,
+  "erros": 3,
+  "notas": [
+   "2026-11-28 03:38:34 feito",
+   "2026-11-28 03:40:31 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:40:43 https://www.visitalentejo.pt: 29920 URLs no sitemap",
+   "2026-11-28 03:40:58 https://www.visitribatejo.pt: 6138 URLs no sitemap",
+   "2026-11-28 03:41:00 3640 páginas escolhidas",
+   "2026-11-28 05:49:45 feito"
+  ]
+ },
+ "ert-algarve": {
+  "fase": "feito",
+  "paginas": 1,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:09:14 feito",
+   "2026-11-28 03:40:31 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:40:44 https://www.visitalgarve.pt: 0 URLs no sitemap",
+   "2026-11-28 03:40:47 https://www.visitalgarve.pt: 1 URLs por rastreio",
+   "2026-11-28 03:40:47 1 páginas escolhidas",
+   "2026-11-28 03:40:49 feito"
+  ]
+ },
+ "ert-acores": {
+  "fase": "feito",
+  "paginas": 480,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 04:01:43 https://trails.visitazores.com: 0 URLs no sitemap",
+   "2026-11-28 04:01:48 https://trails.visitazores.com: 1 URLs por rastreio",
+   "2026-11-28 04:01:52 não abre: https://turismo.azores.gov.pt",
+   "2026-11-28 04:01:56 não abre: https://parquesnaturais.azores.gov.pt",
+   "2026-11-28 04:01:56 480 páginas escolhidas",
+   "2026-11-28 04:22:49 feito"
+  ]
+ },
+ "ert-madeira": {
+  "fase": "feito",
+  "paginas": 2432,
+  "geo": 0,
+  "erros": 28,
+  "notas": [
+   "2026-11-28 03:40:34 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:42:00 https://www.visitmadeira.com: 7479 URLs no sitemap",
+   "2026-11-28 03:42:22 https://ifcn.madeira.gov.pt: 0 URLs no sitemap",
+   "2026-11-28 06:10:38 https://ifcn.madeira.gov.pt: 1006 URLs por rastreio",
+   "2026-11-28 06:10:39 2501 páginas escolhidas",
+   "2026-11-28 07:58:20 feito"
+  ]
+ },
+ "tp-visitportugal": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:10:53 feito",
+   "2026-11-28 03:40:49 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:41:02 https://www.visitportugal.com: 0 URLs no sitemap",
+   "2026-11-28 03:41:04 https://www.visitportugal.com: 0 URLs por rastreio",
+   "2026-11-28 03:41:04 0 páginas escolhidas",
+   "2026-11-28 03:41:04 feito"
+  ]
+ },
+ "tp-business": {
+  "fase": "feito",
+  "paginas": 1540,
+  "geo": 0,
+  "erros": 14,
+  "notas": [
+   "2026-11-28 03:32:19 240 páginas escolhidas",
+   "2026-11-28 03:41:04 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:47:32 https://business.turismodeportugal.pt: 0 URLs no sitemap",
+   "2026-11-28 04:54:06 https://business.turismodeportugal.pt: 1451 URLs por rastreio",
+   "2026-11-28 04:54:06 1451 páginas escolhidas",
+   "2026-11-28 06:02:09 feito"
+  ]
+ },
+ "cim-altominho": {
+  "fase": "feito",
+  "paginas": 1586,
+  "geo": 37,
+  "erros": 3,
+  "notas": [
+   "2026-11-28 03:20:43 feito",
+   "2026-11-28 03:45:55 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 03:46:08 https://www.cim-altominho.pt: 5500 URLs no sitemap",
+   "2026-11-28 03:46:14 não abre: https://www.visitaltominho.pt",
+   "2026-11-28 03:46:16 1604 páginas escolhidas",
+   "2026-11-28 04:51:57 feito"
+  ]
+ },
+ "cim-cavado": {
+  "fase": "feito",
+  "paginas": 441,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:21:14 34 páginas escolhidas",
+   "2026-11-28 03:22:39 feito",
+   "2026-11-28 04:22:49 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 04:23:17 https://www.cimcavado.pt: 441 URLs no sitemap",
+   "2026-11-28 04:23:18 441 páginas escolhidas",
+   "2026-11-28 04:40:26 feito"
+  ]
+ },
+ "cim-ave": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 8,
+  "notas": [
+   "2026-11-28 03:24:41 feito",
+   "2026-11-28 04:40:26 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 04:41:26 não abre: https://www.cim-ave.pt",
+   "2026-11-28 04:42:26 não abre: https://www.visitave.pt",
+   "2026-11-28 04:42:26 0 páginas escolhidas",
+   "2026-11-28 04:42:26 feito"
+  ]
+ },
+ "am-porto": {
+  "fase": "feito",
+  "paginas": 1,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:24:56 feito",
+   "2026-11-28 04:42:26 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 04:42:39 https://portal.amp.pt: 0 URLs no sitemap",
+   "2026-11-28 04:42:42 https://portal.amp.pt: 1 URLs por rastreio",
+   "2026-11-28 04:42:42 1 páginas escolhidas",
+   "2026-11-28 04:42:44 feito"
+  ]
+ },
+ "cim-altotamega": {
+  "fase": "feito",
+  "paginas": 1609,
+  "geo": 0,
+  "erros": 7,
+  "notas": [
+   "2026-11-28 03:29:00 feito",
+   "2026-11-28 04:42:44 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 04:43:23 https://www.cimat.pt: 1609 URLs no sitemap",
+   "2026-11-28 04:44:24 não abre: https://www.visitaltotamega.pt",
+   "2026-11-28 04:44:25 1609 páginas escolhidas",
+   "2026-11-28 05:55:04 feito"
+  ]
+ },
+ "cim-tamegasousa": {
+  "fase": "feito",
+  "paginas": 6,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:29:31 feito",
+   "2026-11-28 04:51:57 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 04:52:10 https://www.cimtamegaesousa.pt: 0 URLs no sitemap",
+   "2026-11-28 04:52:25 https://www.cimtamegaesousa.pt: 6 URLs por rastreio",
+   "2026-11-28 04:52:25 6 páginas escolhidas",
+   "2026-11-28 04:52:38 feito"
+  ]
+ },
+ "cim-douro": {
+  "fase": "feito",
+  "paginas": 682,
+  "geo": 1,
+  "erros": 4,
+  "notas": [
+   "2026-11-28 03:33:47 feito",
+   "2026-11-28 04:52:38 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 04:53:17 https://www.cimdouro.pt: 684 URLs no sitemap",
+   "2026-11-28 04:54:19 não abre: https://www.visitdouro.pt",
+   "2026-11-28 04:54:19 683 páginas escolhidas",
+   "2026-11-28 05:20:45 feito"
+  ]
+ },
+ "cim-ttm": {
+  "fase": "feito",
+  "paginas": 854,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 03:39:09 feito",
+   "2026-11-28 05:20:45 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 05:20:58 https://www.cim-ttm.pt: 0 URLs no sitemap",
+   "2026-11-28 05:57:14 https://www.cim-ttm.pt: 853 URLs por rastreio",
+   "2026-11-28 05:57:14 853 páginas escolhidas",
+   "2026-11-28 06:32:11 feito"
+  ]
+ },
+ "cim-aveiro": {
+  "fase": "inicio",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 05:49:45 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 05:49:58 https://www.regiaodeaveiro.pt: 0 URLs no sitemap",
+   "2026-11-28 08:48:05 ERRO ValueError('Invalid IPv6 URL')"
+  ]
+ },
+ "cim-coimbra": {
+  "fase": "feito",
+  "paginas": 1717,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 05:55:04 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 05:56:37 https://cim-regiaodecoimbra.pt: 1822 URLs no sitemap",
+   "2026-11-28 05:56:38 1717 páginas escolhidas",
+   "2026-11-28 07:10:19 feito"
+  ]
+ },
+ "cim-leiria": {
+  "fase": "feito",
+  "paginas": 1110,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 06:02:09 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 06:03:04 https://www.cimregiaodeleiria.pt: 1110 URLs no sitemap",
+   "2026-11-28 06:03:05 1110 páginas escolhidas",
+   "2026-11-28 06:49:52 feito"
+  ]
+ },
+ "cim-vdl": {
+  "fase": "feito",
+  "paginas": 3517,
+  "geo": 89,
+  "erros": 8,
+  "notas": [
+   "2026-11-28 06:32:11 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 06:32:47 https://www.cimvdl.pt: 2601 URLs no sitemap",
+   "2026-11-28 06:33:24 https://www.visitviseudaolafoes.pt: 1052 URLs no sitemap",
+   "2026-11-28 06:33:25 3525 páginas escolhidas",
+   "2026-11-28 09:09:41 feito"
+  ]
+ },
+ "cim-bse": {
+  "fase": "feito",
+  "paginas": 1240,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 06:49:52 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 06:50:28 https://www.cimbse.pt: 1254 URLs no sitemap",
+   "2026-11-28 06:50:28 1254 páginas escolhidas",
+   "2026-11-28 07:42:49 feito"
+  ]
+ },
+ "cim-bb": {
+  "fase": "feito",
+  "paginas": 615,
+  "geo": 0,
+  "erros": 14,
+  "notas": [
+   "2026-11-28 07:10:19 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 07:10:32 https://www.cimbb.pt: 1240 URLs no sitemap",
+   "2026-11-28 07:10:32 620 páginas escolhidas",
+   "2026-11-28 07:43:41 feito"
+  ]
+ },
+ "cim-mediotejo": {
+  "fase": "feito",
+  "paginas": 3142,
+  "geo": 0,
+  "erros": 9,
+  "notas": [
+   "2026-11-28 07:42:49 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 07:43:04 https://mediotejo.pt: 0 URLs no sitemap",
+   "2026-11-28 09:57:37 https://mediotejo.pt: 3142 URLs por rastreio",
+   "2026-11-28 09:58:38 não abre: https://www.turismomediotejo.pt",
+   "2026-11-28 09:58:39 3142 páginas escolhidas",
+   "2026-11-28 12:18:19 feito"
+  ]
+ },
+ "cim-oeste": {
+  "fase": "feito",
+  "paginas": 124,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 07:43:41 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 07:43:54 https://www.oestecim.pt: 125 URLs no sitemap",
+   "2026-11-28 07:43:59 não abre: https://www.visitoeste.pt",
+   "2026-11-28 07:43:59 125 páginas escolhidas",
+   "2026-11-28 07:49:12 feito"
+  ]
+ },
+ "cim-leziria": {
+  "fase": "feito",
+  "paginas": 3905,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 07:49:12 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 07:49:25 https://www.cimlt.eu: 0 URLs no sitemap",
+   "2026-11-28 11:04:07 https://www.cimlt.eu: 3961 URLs por rastreio",
+   "2026-11-28 11:04:08 3961 páginas escolhidas",
+   "2026-11-28 14:14:19 feito"
+  ]
+ },
+ "am-lisboa": {
+  "fase": "feito",
+  "paginas": 3868,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 07:58:20 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 07:59:44 https://www.aml.pt: 4325 URLs no sitemap",
+   "2026-11-28 07:59:44 3868 páginas escolhidas",
+   "2026-11-28 10:43:49 feito"
+  ]
+ },
+ "cim-alentejolitoral": {
+  "fase": "feito",
+  "paginas": 613,
+  "geo": 0,
+  "erros": 4,
+  "notas": [
+   "2026-11-28 08:48:05 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 08:48:17 https://www.cimal.pt: 0 URLs no sitemap",
+   "2026-11-28 09:16:32 https://www.cimal.pt: 613 URLs por rastreio",
+   "2026-11-28 09:16:32 613 páginas escolhidas",
+   "2026-11-28 09:42:16 feito"
+  ]
+ },
+ "cim-baixoalentejo": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 2,
+  "notas": [
+   "2026-11-28 09:09:41 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 09:10:42 não abre: https://www.cimbal.org",
+   "2026-11-28 09:10:42 0 páginas escolhidas",
+   "2026-11-28 09:10:42 feito"
+  ]
+ },
+ "cim-alentejocentral": {
+  "fase": "feito",
+  "paginas": 14016,
+  "geo": 1,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 09:10:42 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 09:14:43 https://www.cimac.pt: 17271 URLs no sitemap",
+   "2026-11-28 09:14:44 14099 páginas escolhidas",
+   "2026-11-28 19:13:51 feito"
+  ]
+ },
+ "cim-altoalentejo": {
+  "fase": "feito",
+  "paginas": 2231,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 09:42:16 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 09:42:54 https://www.cimaa.pt: 2231 URLs no sitemap",
+   "2026-11-28 09:42:54 2231 páginas escolhidas",
+   "2026-11-28 11:16:37 feito"
+  ]
+ },
+ "cim-algarve": {
+  "fase": "feito",
+  "paginas": 891,
+  "geo": 0,
+  "erros": 1,
+  "notas": [
+   "2026-11-28 10:08:10 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 10:08:23 https://www.amal.pt: 0 URLs no sitemap",
+   "2026-11-28 10:46:39 https://www.amal.pt: 891 URLs por rastreio",
+   "2026-11-28 10:46:39 891 páginas escolhidas",
+   "2026-11-28 11:24:55 feito"
+  ]
+ },
+ "rede-romanico": {
+  "fase": "feito",
+  "paginas": 2084,
+  "geo": 10,
+  "erros": 11,
+  "notas": [
+   "2026-11-28 10:43:49 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 10:44:02 https://www.rotadoromanico.com: 2084 URLs no sitemap",
+   "2026-11-28 10:44:02 2084 páginas escolhidas",
+   "2026-11-28 12:32:35 feito"
+  ]
+ },
+ "rede-aldeiashistoricas": {
+  "fase": "feito",
+  "paginas": 1,
+  "geo": 0,
+  "erros": 15,
+  "notas": [
+   "2026-11-28 11:16:37 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 11:24:25 https://www.aldeiashistoricasdeportugal.com: 0 URLs no sitemap",
+   "2026-11-28 11:24:28 https://www.aldeiashistoricasdeportugal.com: 1 URLs por rastreio",
+   "2026-11-28 11:24:28 1 páginas escolhidas",
+   "2026-11-28 11:24:30 feito"
+  ]
+ },
+ "rede-aldeiasxisto": {
+  "fase": "feito",
+  "paginas": 2614,
+  "geo": 2,
+  "erros": 4,
+  "notas": [
+   "2026-11-28 11:24:30 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 11:24:47 https://aldeiasdoxisto.pt: 5222 URLs no sitemap",
+   "2026-11-28 11:24:47 2616 páginas escolhidas",
+   "2026-11-28 13:43:29 feito"
+  ]
+ },
+ "rede-aldeiasmontanha": {
+  "fase": "feito",
+  "paginas": 99,
+  "geo": 28,
+  "erros": 21,
+  "notas": [
+   "2026-11-28 11:24:55 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 11:25:08 https://www.aldeiasdemontanha.pt: 0 URLs no sitemap",
+   "2026-11-28 11:41:00 https://www.aldeiasdemontanha.pt: 127 URLs por rastreio",
+   "2026-11-28 11:41:00 127 páginas escolhidas",
+   "2026-11-28 11:48:14 feito"
+  ]
+ },
+ "rede-aldeiasportugal": {
+  "fase": "feito",
+  "paginas": 769,
+  "geo": 0,
+  "erros": 1,
+  "notas": [
+   "2026-11-28 11:48:14 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 11:49:02 https://www.aldeiasdeportugal.pt: 770 URLs no sitemap",
+   "2026-11-28 11:49:02 769 páginas escolhidas",
+   "2026-11-28 12:23:36 feito"
+  ]
+ },
+ "rede-judiarias": {
+  "fase": "feito",
+  "paginas": 67,
+  "geo": 0,
+  "erros": 2,
+  "notas": [
+   "2026-11-28 12:18:19 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:18:32 https://www.redejudiariasportugal.com: 0 URLs no sitemap",
+   "2026-11-28 12:22:23 https://www.redejudiariasportugal.com: 67 URLs por rastreio",
+   "2026-11-28 12:22:23 67 páginas escolhidas",
+   "2026-11-28 12:25:10 feito"
+  ]
+ },
+ "rede-linhastorres": {
+  "fase": "feito",
+  "paginas": 547,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:23:36 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:24:04 https://www.rhlt.pt: 968 URLs no sitemap",
+   "2026-11-28 12:24:04 547 páginas escolhidas",
+   "2026-11-28 12:47:45 feito"
+  ]
+ },
+ "rede-viaalgarviana": {
+  "fase": "feito",
+  "paginas": 34,
+  "geo": 1,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:25:10 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:25:29 https://www.viaalgarviana.org: 34 URLs no sitemap",
+   "2026-11-28 12:25:29 34 páginas escolhidas",
+   "2026-11-28 12:27:07 feito"
+  ]
+ },
+ "rede-rotavicentina": {
+  "fase": "feito",
+  "paginas": 1003,
+  "geo": 4,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:27:07 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:29:07 https://rotavicentina.com: 3440 URLs no sitemap",
+   "2026-11-28 12:29:07 1011 páginas escolhidas",
+   "2026-11-28 13:14:23 feito"
+  ]
+ },
+ "rede-caminhosfatima": {
+  "fase": "feito",
+  "paginas": 87,
+  "geo": 88,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:32:35 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:33:02 https://www.caminhosdefatima.org: 87 URLs no sitemap",
+   "2026-11-28 12:33:02 87 páginas escolhidas",
+   "2026-11-28 12:41:38 feito"
+  ]
+ },
+ "rede-santiago": {
+  "fase": "feito",
+  "paginas": 1,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:41:38 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:41:52 https://caminhoportuguesdesantiago.com: 0 URLs no sitemap",
+   "2026-11-28 12:41:55 https://caminhoportuguesdesantiago.com: 1 URLs por rastreio",
+   "2026-11-28 12:41:55 1 páginas escolhidas",
+   "2026-11-28 12:41:57 feito"
+  ]
+ },
+ "rede-fresco": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 2,
+  "notas": [
+   "2026-11-28 12:41:57 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:42:58 não abre: https://www.rotadofresco.com",
+   "2026-11-28 12:42:58 0 páginas escolhidas",
+   "2026-11-28 12:42:58 feito"
+  ]
+ },
+ "rede-alqueva": {
+  "fase": "feito",
+  "paginas": 216,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:42:58 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:43:24 https://www.alqueva.com.pt: 281 URLs no sitemap",
+   "2026-11-28 12:43:24 216 páginas escolhidas",
+   "2026-11-28 12:53:11 feito"
+  ]
+ },
+ "polo-serraestrela": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 2,
+  "notas": [
+   "2026-11-28 12:47:45 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:48:46 não abre: https://www.visitserradaestrela.pt",
+   "2026-11-28 12:48:46 0 páginas escolhidas",
+   "2026-11-28 12:48:46 feito"
+  ]
+ },
+ "polo-leiriafatima": {
+  "fase": "feito",
+  "paginas": 10785,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:48:46 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:51:42 https://www.leiria-fatima.pt: 12679 URLs no sitemap",
+   "2026-11-28 12:51:44 10785 páginas escolhidas",
+   "2026-11-28 20:26:51 feito"
+  ]
+ },
+ "geo-arouca": {
+  "fase": "feito",
+  "paginas": 638,
+  "geo": 24,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 12:53:11 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 12:56:55 https://aroucageopark.pt: 1789 URLs no sitemap",
+   "2026-11-28 12:56:56 641 páginas escolhidas",
+   "2026-11-28 13:25:08 feito"
+  ]
+ },
+ "geo-naturtejo": {
+  "fase": "feito",
+  "paginas": 395,
+  "geo": 77,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 13:14:23 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 13:14:36 https://www.naturtejo.com: 398 URLs no sitemap",
+   "2026-11-28 13:14:36 395 páginas escolhidas",
+   "2026-11-28 13:37:41 feito"
+  ]
+ },
+ "geo-terrascavaleiros": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 13:25:08 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 13:25:21 https://www.geoparkterrasdecavaleiros.net: 0 URLs no sitemap",
+   "2026-11-28 13:25:23 https://www.geoparkterrasdecavaleiros.net: 0 URLs por rastreio",
+   "2026-11-28 13:25:23 0 páginas escolhidas",
+   "2026-11-28 13:25:23 feito"
+  ]
+ },
+ "geo-estrela": {
+  "fase": "feito",
+  "paginas": 2,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 13:25:23 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 13:25:36 https://www.geoparkestrela.pt: 0 URLs no sitemap",
+   "2026-11-28 13:25:41 https://www.geoparkestrela.pt: 2 URLs por rastreio",
+   "2026-11-28 13:25:41 2 páginas escolhidas",
+   "2026-11-28 13:25:47 feito"
+  ]
+ },
+ "geo-oeste": {
+  "fase": "feito",
+  "paginas": 0,
+  "geo": 0,
+  "erros": 2,
+  "notas": [
+   "2026-11-28 13:25:47 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 13:26:47 não abre: https://www.geoparqueoeste.pt",
+   "2026-11-28 13:26:47 0 páginas escolhidas",
+   "2026-11-28 13:26:47 feito"
+  ]
+ },
+ "geo-acores": {
+  "fase": "feito",
+  "paginas": 1325,
+  "geo": 0,
+  "erros": 9,
+  "notas": [
+   "2026-11-28 13:26:47 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 13:27:00 https://www.azoresgeopark.com: 3 URLs no sitemap",
+   "2026-11-28 14:29:44 https://www.azoresgeopark.com: 1326 URLs por rastreio",
+   "2026-11-28 14:29:44 1326 páginas escolhidas",
+   "2026-11-28 15:29:05 feito"
+  ]
+ },
+ "geo-algarvensis": {
+  "fase": "feito",
+  "paginas": 468,
+  "geo": 0,
+  "erros": 0,
+  "notas": [
+   "2026-11-28 13:37:41 versão 2: volta a descobrir todas as URLs (as páginas já lidas não se repetem)",
+   "2026-11-28 13:37:55 https://www.geoparquealgarvensis.pt: 0 URLs no sitemap",
+   "2026-11-28 13:58:44 https://www.geoparquealgarvensis.pt: 469 URLs por rastreio",
+   "2026-11-28 13:58:44 469 páginas escolhidas",
+   "2026-11-28 14:18:40 feito"
+  ]
+ }
+}

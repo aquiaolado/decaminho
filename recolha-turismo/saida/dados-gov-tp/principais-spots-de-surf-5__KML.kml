@@ -1,0 +1,2325 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Principais_Spots_de_Surf" id="Principais_Spots_de_Surf">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominacao" type="string"></SimpleField>
+	<SimpleField name="Campeonatos" type="string"></SimpleField>
+	<SimpleField name="Website" type="string"></SimpleField>
+	<SimpleField name="Localidade" type="string"></SimpleField>
+	<SimpleField name="LatLong" type="string"></SimpleField>
+	<SimpleField name="FiabilidadeGeo" type="string"></SimpleField>
+	<SimpleField name="Freguesia" type="string"></SimpleField>
+	<SimpleField name="Concelho" type="string"></SimpleField>
+	<SimpleField name="Distrito" type="string"></SimpleField>
+	<SimpleField name="NUTSIII" type="string"></SimpleField>
+	<SimpleField name="NUTSII" type="string"></SimpleField>
+	<SimpleField name="ERT" type="string"></SimpleField>
+</Schema>
+<Folder><name>Principais_Spots_de_Surf</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominacao">Moledo do Minho</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/porto-e-nort</SimpleData>
+		<SimpleData name="Localidade">Moledo</SimpleData>
+		<SimpleData name="LatLong">41,8502518645835 ; -8,86713990105666</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Moledo e Cristelo</SimpleData>
+		<SimpleData name="Concelho">Caminha</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86713990125117,41.8502518644631</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominacao">Vila Praia de Âncora</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Vila Praia de Âncora</SimpleData>
+		<SimpleData name="LatLong">41,8118919158875 ; -8,86469484996421</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Praia de Âncora</SimpleData>
+		<SimpleData name="Concelho">Caminha</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86469484964288,41.8118919157879</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominacao">Praia da Arda / Bico</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/porto-e-nort</SimpleData>
+		<SimpleData name="Localidade">Afife</SimpleData>
+		<SimpleData name="LatLong">41,7694532181315 ; -8,87463638784649</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Afife</SimpleData>
+		<SimpleData name="Concelho">Viana do Castelo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.87463638811123,41.7694532180038</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominacao">Cabedelo / Luziamar / PC</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Darque</SimpleData>
+		<SimpleData name="LatLong">41,6793158394318 ; -8,83248105677323</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Darque</SimpleData>
+		<SimpleData name="Concelho">Viana do Castelo</SimpleData>
+		<SimpleData name="Distrito">Viana do Castelo</SimpleData>
+		<SimpleData name="NUTSIII">Alto Minho</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.83248105694182,41.6793158395784</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominacao">Praia de Ofir</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Esposende</SimpleData>
+		<SimpleData name="LatLong">41,5170387716608 ; -8,78807771183825</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Apúlia e Fão</SimpleData>
+		<SimpleData name="Concelho">Esposende</SimpleData>
+		<SimpleData name="Distrito">Braga</SimpleData>
+		<SimpleData name="NUTSIII">Cávado</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78807771153687,41.5170387718841</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominacao">Aguçadoura</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/porto-e-nort</SimpleData>
+		<SimpleData name="Localidade">Aguçadoura</SimpleData>
+		<SimpleData name="LatLong">41,4332062757791 ; -8,78429443265561</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Aguçadoura e Navais</SimpleData>
+		<SimpleData name="Concelho">Póvoa de Varzim</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78429443246329,41.4332062758816</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">7</SimpleData>
+		<SimpleData name="Denominacao">Codicheira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Estela</SimpleData>
+		<SimpleData name="LatLong">41,440710659147 ; -8,78033670939538</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Aguçadoura e Navais</SimpleData>
+		<SimpleData name="Concelho">Póvoa de Varzim</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78033670954466,41.4407106591571</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominacao">Verde a Redonda / Leixão</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Praias Verde a Redonda</SimpleData>
+		<SimpleData name="LatLong">41,3853497725978 ; -8,77279705768009</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias da Póvoa de Varzim, Beiriz e Argivai</SimpleData>
+		<SimpleData name="Concelho">Póvoa de Varzim</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.7727970577369,41.3853497724404</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominacao">Olinda Norte a Senhora da Guia (Praia Azul)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Vila do Conde</SimpleData>
+		<SimpleData name="LatLong">41,3464116264602 ; -8,75386511928866</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila do Conde</SimpleData>
+		<SimpleData name="Concelho">Vila do Conde</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.75386511971793,41.3464116262244</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">10</SimpleData>
+		<SimpleData name="Denominacao">Azurara</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Azurara</SimpleData>
+		<SimpleData name="LatLong">41,3394095644328 ; -8,74463163716439</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Azurara</SimpleData>
+		<SimpleData name="Concelho">Vila do Conde</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74463163694978,41.3394095647497</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominacao">Memória</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Perafita</SimpleData>
+		<SimpleData name="LatLong">41,2303046674022 ; -8,7218977934342</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Perafita, Lavra e Santa Cruz do Bispo</SimpleData>
+		<SimpleData name="Concelho">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.72189779328982,41.2303046676639</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominacao">Leça da Palmeira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Leça da Palmeira</SimpleData>
+		<SimpleData name="LatLong">41,1892383493657 ; -8,70660780358264</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Matosinhos e Leça da Palmeira</SimpleData>
+		<SimpleData name="Concelho">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.70660780329911,41.1892383490952</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominacao">Porto (Internacional)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/porto-e-nort</SimpleData>
+		<SimpleData name="Localidade">Nevogilde</SimpleData>
+		<SimpleData name="LatLong">41,1715304876681 ; -8,68860755061699</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Aldoar, Foz do Douro e Nevogilde</SimpleData>
+		<SimpleData name="Concelho">Porto</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.68860755028214,41.1715304874535</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">14</SimpleData>
+		<SimpleData name="Denominacao">Francemar a Miramar Sul</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Arcozelo</SimpleData>
+		<SimpleData name="LatLong">41,0666144125534 ; -8,65715524473333</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Arcozelo</SimpleData>
+		<SimpleData name="Concelho">Vila Nova de Gaia</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.65715524507441,41.0666144127378</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">15</SimpleData>
+		<SimpleData name="Denominacao">Espinho (Baía e Rua 37)</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/porto-e-norte/espinho</SimpleData>
+		<SimpleData name="Localidade">Espinho</SimpleData>
+		<SimpleData name="LatLong">41,0004764309861 ; -8,64694367392682</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Espinho</SimpleData>
+		<SimpleData name="Concelho">Espinho</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.64694367392996,41.0004764312357</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">16</SimpleData>
+		<SimpleData name="Denominacao">Esmoriz/Barrinha</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Esmoriz</SimpleData>
+		<SimpleData name="LatLong">40,9610930534007 ; -8,65366665386396</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Esmoriz</SimpleData>
+		<SimpleData name="Concelho">Ovar</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.6536666538382,40.9610930535673</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">17</SimpleData>
+		<SimpleData name="Denominacao">Cortegaça</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Cortegaça</SimpleData>
+		<SimpleData name="LatLong">40,9498921289595 ; -8,65698391395667</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Esmoriz</SimpleData>
+		<SimpleData name="Concelho">Ovar</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.65698391389183,40.9498921286589</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">18</SimpleData>
+		<SimpleData name="Denominacao">São Pedro da Maceda</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Maceda</SimpleData>
+		<SimpleData name="LatLong">40,9207334266551 ; -8,66190250863342</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Maceda</SimpleData>
+		<SimpleData name="Concelho">Ovar</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.66190250897432,40.9207334263166</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">19</SimpleData>
+		<SimpleData name="Denominacao">Furadouro</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Ovar</SimpleData>
+		<SimpleData name="LatLong">40,8735440209943 ; -8,67770235997597</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Ovar, São João, Arada e São Vicente de Pereira Jusã</SimpleData>
+		<SimpleData name="Concelho">Ovar</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.67770236026241,40.8735440207011</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">20</SimpleData>
+		<SimpleData name="Denominacao">São Jacinto</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">São Jacinto</SimpleData>
+		<SimpleData name="LatLong">40,6693849651067 ; -8,74686349876968</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Jacinto</SimpleData>
+		<SimpleData name="Concelho">Aveiro</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74686349857824,40.6693849654251</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">21</SimpleData>
+		<SimpleData name="Denominacao">Praia da Barra</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/centro-de-portugal/praia-da-barra</SimpleData>
+		<SimpleData name="Localidade">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="LatLong">40,6334617429768 ; -8,74951692982953</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.74951692968804,40.6334617432806</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">22</SimpleData>
+		<SimpleData name="Denominacao">Costa Nova</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Gafanha da Nazaré</SimpleData>
+		<SimpleData name="LatLong">40,6185277505396 ; -8,75296085596764</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Encarnação</SimpleData>
+		<SimpleData name="Concelho">Ílhavo</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.75296085579,40.6185277502616</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">23</SimpleData>
+		<SimpleData name="Denominacao">Vagueira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Vagueira</SimpleData>
+		<SimpleData name="LatLong">40,5617295014385 ; -8,77034233227419</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Gafanha da Boa Hora</SimpleData>
+		<SimpleData name="Concelho">Vagos</SimpleData>
+		<SimpleData name="Distrito">Aveiro</SimpleData>
+		<SimpleData name="NUTSIII">Região de Aveiro</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.7703423321713,40.5617295015432</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">24</SimpleData>
+		<SimpleData name="Denominacao">Praia de Mira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Praia de Mira</SimpleData>
+		<SimpleData name="LatLong">40,4520438560217 ; -8,80501174614312</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Praia de Mira</SimpleData>
+		<SimpleData name="Concelho">Mira</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80501174605826,40.4520438561353</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">25</SimpleData>
+		<SimpleData name="Denominacao">Palheirão</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Tocha</SimpleData>
+		<SimpleData name="LatLong">40,3877954808115 ; -8,82474525828387</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Tocha</SimpleData>
+		<SimpleData name="Concelho">Cantanhede</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.82474525799177,40.3877954809053</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">26</SimpleData>
+		<SimpleData name="Denominacao">Praia Tocha</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Tocha</SimpleData>
+		<SimpleData name="LatLong">40,3289555113022 ; -8,84495478847695</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Tocha</SimpleData>
+		<SimpleData name="Concelho">Cantanhede</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.84495478809264,40.3289555109718</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">27</SimpleData>
+		<SimpleData name="Denominacao">Quiaios</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Quiaios</SimpleData>
+		<SimpleData name="LatLong">40,2171807985396 ; -8,89378656239381</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quiaios</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.893786561947,40.2171807987702</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">28</SimpleData>
+		<SimpleData name="Denominacao">Murtinheira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Quiaios</SimpleData>
+		<SimpleData name="LatLong">40,2171807985396 ; -8,89378656239381</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quiaios</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.893786561947,40.2171807987702</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">29</SimpleData>
+		<SimpleData name="Denominacao">Praia do Cabo Mondego / Tamargueira (Buarcos)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/centro-de-portugal/buarcos</SimpleData>
+		<SimpleData name="Localidade">Cabo Mondego</SimpleData>
+		<SimpleData name="LatLong">40,1685868314891 ; -8,88754101854532</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Buarcos e São Julião</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.88754101864598,40.1685868316182</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">30</SimpleData>
+		<SimpleData name="Denominacao">Figueira da Foz (praia do Cabedelo)</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/centro-de-portugal/cabedelo</SimpleData>
+		<SimpleData name="Localidade">Figueira da Foz</SimpleData>
+		<SimpleData name="LatLong">40,1362245156786 ; -8,86276740557181</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Pedro</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86276740550465,40.1362245156346</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">31</SimpleData>
+		<SimpleData name="Denominacao">Cova</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">São Pedro</SimpleData>
+		<SimpleData name="LatLong">40,1272499251641 ; -8,86398254463072</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Pedro</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86398254491138,40.1272499249847</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">32</SimpleData>
+		<SimpleData name="Denominacao">Costa de Lavos</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Lavos</SimpleData>
+		<SimpleData name="LatLong">40,0906547609328 ; -8,87688722063053</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Lavos</SimpleData>
+		<SimpleData name="Concelho">Figueira da Foz</SimpleData>
+		<SimpleData name="Distrito">Coimbra</SimpleData>
+		<SimpleData name="NUTSIII">Região de Coimbra</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.87688722036187,40.0906547606046</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">33</SimpleData>
+		<SimpleData name="Denominacao">Osso da Baleia</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Carriço</SimpleData>
+		<SimpleData name="LatLong">40,0033729113043 ; -8,91382654512666</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Carriço</SimpleData>
+		<SimpleData name="Concelho">Pombal</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.91382654491946,40.0033729113859</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">34</SimpleData>
+		<SimpleData name="Denominacao">Pedrogão</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Coimbrão</SimpleData>
+		<SimpleData name="LatLong">39,9237827408579 ; -8,95154045423257</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Coimbrão</SimpleData>
+		<SimpleData name="Concelho">Leiria</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.95154045440722,39.9237827406476</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">35</SimpleData>
+		<SimpleData name="Denominacao">Vieira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Vieira de Leiria</SimpleData>
+		<SimpleData name="LatLong">39,8761601761151 ; -8,97208034968665</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vieira de Leiria</SimpleData>
+		<SimpleData name="Concelho">Marinha Grande</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.97208034983528,39.8761601760729</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">36</SimpleData>
+		<SimpleData name="Denominacao">São Pedro de Moel</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">São Pedro de Moel</SimpleData>
+		<SimpleData name="LatLong">39,7548248199718 ; -9,03304103210997</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Marinha Grande</SimpleData>
+		<SimpleData name="Concelho">Marinha Grande</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Região de Leiria</SimpleData>
+		<SimpleData name="NUTSII">Centro</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.03304103202708,39.7548248199102</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">37</SimpleData>
+		<SimpleData name="Denominacao">Paredes da Vitória</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Paredes da Vitória</SimpleData>
+		<SimpleData name="LatLong">39,702345963006 ; -9,05036875083943</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Pataias e Martingança</SimpleData>
+		<SimpleData name="Concelho">Alcobaça</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.05036875052681,39.702345963249</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">38</SimpleData>
+		<SimpleData name="Denominacao">Praia do Norte / Nazaré</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Nazaré</SimpleData>
+		<SimpleData name="LatLong">39,6104150030868 ; -9,08486438649443</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Nazaré</SimpleData>
+		<SimpleData name="Concelho">Nazaré</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.0848643862204,39.6104150032462</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">39</SimpleData>
+		<SimpleData name="Denominacao">Praia da Vila / Nazaré</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Nazaré</SimpleData>
+		<SimpleData name="LatLong">39,5990977688952 ; -9,07352750793816</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Nazaré</SimpleData>
+		<SimpleData name="Concelho">Nazaré</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.07352750809593,39.5990977690289</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">40</SimpleData>
+		<SimpleData name="Denominacao">Praia do Sul </SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Nazaré</SimpleData>
+		<SimpleData name="LatLong">39,5849004938648 ; -9,07954139682762</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Famalicão</SimpleData>
+		<SimpleData name="Concelho">Nazaré</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.07954139654645,39.5849004937552</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">41</SimpleData>
+		<SimpleData name="Denominacao">Foz do Arelho</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Foz do Arelho</SimpleData>
+		<SimpleData name="LatLong">39,432761069852 ; -9,23010842033244</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Foz do Arelho</SimpleData>
+		<SimpleData name="Concelho">Caldas da Rainha</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.23010842016974,39.4327610695547</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">42</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Almagreira)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Ferrel</SimpleData>
+		<SimpleData name="LatLong">39,379510048182 ; -9,31271397544433</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ferrel</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.31271397499637,39.3795100480042</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">43</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Praia dos Belgas)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Ferrel</SimpleData>
+		<SimpleData name="LatLong">39,3883283095949 ; -9,2960641638499</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ferrel</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.29606416383759,39.3883283094294</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">44</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Consolação)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Consolação</SimpleData>
+		<SimpleData name="LatLong">39,3268924650178 ; -9,35877357557473</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Atouguia da Baleia</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.35877357573173,39.326892464822</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">45</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Lagido)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/lagido</SimpleData>
+		<SimpleData name="Localidade">Ilha do Baleal</SimpleData>
+		<SimpleData name="LatLong">39,3742120268594 ; -9,33899939840301</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ferrel</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.33899939796362,39.3742120269113</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">46</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Molhe Leste)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/cantinho-da-baia</SimpleData>
+		<SimpleData name="Localidade">Peniche</SimpleData>
+		<SimpleData name="LatLong">39,3495008290137 ; -9,36616702855576</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Peniche</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.36616702852364,39.349500828815</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">47</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Porto Batel)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Atouguia da Baleia</SimpleData>
+		<SimpleData name="LatLong">39,3111879584714 ; -9,34653829874613</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Atouguia da Baleia</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.34653829877984,39.3111879585872</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">48</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Praia Norte)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Peniche</SimpleData>
+		<SimpleData name="LatLong">39,3604144837742 ; -9,3540522378902</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ferrel</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.35405223810921,39.3604144840141</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">49</SimpleData>
+		<SimpleData name="Denominacao">Peniche (Supertubos)</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/super-tubos</SimpleData>
+		<SimpleData name="Localidade">Atouguia da Baleia</SimpleData>
+		<SimpleData name="LatLong">39,3439029314697 ; -9,36281822574568</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Atouguia da Baleia</SimpleData>
+		<SimpleData name="Concelho">Peniche</SimpleData>
+		<SimpleData name="Distrito">Leiria</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.36281822592542,39.3439029317599</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">50</SimpleData>
+		<SimpleData name="Denominacao">Areia Branca</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/areia-branca</SimpleData>
+		<SimpleData name="Localidade">Praia da Areia Branca</SimpleData>
+		<SimpleData name="LatLong">39,2665699855006 ; -9,33574261225421</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lourinhã e Atalaia</SimpleData>
+		<SimpleData name="Concelho">Lourinhã</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.33574261249492,39.266569985285</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">51</SimpleData>
+		<SimpleData name="Denominacao">Areal Sul</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Areia Branca</SimpleData>
+		<SimpleData name="LatLong">39,2563477804432 ; -9,33792794586369</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lourinhã e Atalaia</SimpleData>
+		<SimpleData name="Concelho">Lourinhã</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.33792794588322,39.2563477802208</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">52</SimpleData>
+		<SimpleData name="Denominacao">Peralta</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Portelas</SimpleData>
+		<SimpleData name="LatLong">39,2451867750383 ; -9,34101597710991</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Lourinhã e Atalaia</SimpleData>
+		<SimpleData name="Concelho">Lourinhã</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.34101597743592,39.2451867747364</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">53</SimpleData>
+		<SimpleData name="Denominacao">Santa Rita</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Valongo</SimpleData>
+		<SimpleData name="LatLong">39,171152818632 ; -9,35903942396232</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de A dos Cunhados e Maceira</SimpleData>
+		<SimpleData name="Concelho">Torres Vedras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.35903942405521,39.17115281844</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">54</SimpleData>
+		<SimpleData name="Denominacao">Santa Cruz (Navio, Marante e Pisão)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/santa-cruz</SimpleData>
+		<SimpleData name="Localidade">Santa Cruz</SimpleData>
+		<SimpleData name="LatLong">39,1391305324777 ; -9,37977175360551</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de A dos Cunhados e Maceira</SimpleData>
+		<SimpleData name="Concelho">Torres Vedras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.3797717538885,39.1391305321809</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">55</SimpleData>
+		<SimpleData name="Denominacao">Praia Azul</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Santa Cruz</SimpleData>
+		<SimpleData name="LatLong">39,1067909388721 ; -9,39794503400693</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Silveira</SimpleData>
+		<SimpleData name="Concelho">Torres Vedras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Oeste</SimpleData>
+		<SimpleData name="NUTSII">Oeste e Vale do Tejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Centro de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.3979450341073,39.1067909387977</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">56</SimpleData>
+		<SimpleData name="Denominacao">Ribeira d' Ilhas</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/ribeira-d-ilhas</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9880624794389 ; -9,41900563056323</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41900563080329,38.9880624793797</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">57</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (São Lourenço)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">39,0118112442373 ; -9,42149859509992</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42149859495561,39.0118112441412</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">58</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Praia dos Coxos)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">39,0044621078763 ; -9,42497766326551</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42497766315149,39.004462107858</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">59</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Cave)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">39,0000193385524 ; -9,42465855453514</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santo Isidoro</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42465855461309,39.0000193388164</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">60</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Reef)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9835843626811 ; -9,42061978494981</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ericeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.42061978479123,38.9835843627904</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">61</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Pedra Branca)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9796522749999 ; -9,42204258174663</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ericeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.422042581454,38.979652274845</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">62</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Praia do Norte)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9668671353684 ; -9,41971470210441</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ericeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41971470249808,38.9668671351583</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">63</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Praia do Sul)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9564349702437 ; -9,41551306493168</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Ericeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41551306452196,38.9564349700236</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">64</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (Foz do Lizandro)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/foz-do-lizandro</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9429618598813 ; -9,41558202018856</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Carvoeira</SimpleData>
+		<SimpleData name="Concelho">Mafra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41558202010149,38.9429618600083</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">65</SimpleData>
+		<SimpleData name="Denominacao">Ericeira (São Julião)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,9318100672542 ; -9,41981563388314</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de São João das Lampas e Terrugem</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.41981563361016,38.9318100673759</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">66</SimpleData>
+		<SimpleData name="Denominacao">Magoito</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Magoito</SimpleData>
+		<SimpleData name="LatLong">38,8644499715733 ; -9,44925654711053</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de São João das Lampas e Terrugem</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.44925654711637,38.8644499718221</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">67</SimpleData>
+		<SimpleData name="Denominacao">Azenhas do Mar</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Azenhas do Mar</SimpleData>
+		<SimpleData name="LatLong">38,8403807273723 ; -9,46234934316286</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Colares</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.46234934326206,38.8403807272394</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">68</SimpleData>
+		<SimpleData name="Denominacao">Praia das Maçãs</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Praia das Maçãs</SimpleData>
+		<SimpleData name="LatLong">38,8256389126297 ; -9,47026389682817</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Colares</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.47026389707221,38.8256389124544</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">69</SimpleData>
+		<SimpleData name="Denominacao">Praia Pequena</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Rodízio</SimpleData>
+		<SimpleData name="LatLong">38,820262497056 ; -9,47357519475151</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Colares</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.4735751950073,38.8202624967459</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">70</SimpleData>
+		<SimpleData name="Denominacao">Praia Grande</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/praia-grande</SimpleData>
+		<SimpleData name="Localidade">Alto do Rodízio</SimpleData>
+		<SimpleData name="LatLong">38,8139721432491 ; -9,47759988627496</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Colares</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.47759988643202,38.8139721430836</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">71</SimpleData>
+		<SimpleData name="Denominacao">Adraga</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Almoçageme</SimpleData>
+		<SimpleData name="LatLong">38,8044823644258 ; -9,48418282965074</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Colares</SimpleData>
+		<SimpleData name="Concelho">Sintra</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.48418282976727,38.8044823645131</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">72</SimpleData>
+		<SimpleData name="Denominacao">Cascais (Guincho)</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/guincho</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,7257019902291 ; -9,47637918688539</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.47637918645369,38.7257019905734</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">73</SimpleData>
+		<SimpleData name="Denominacao">Cascais (Crismina)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,7198524984213 ; -9,47921521510485</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.47921521541636,38.719852498303</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">74</SimpleData>
+		<SimpleData name="Denominacao">Cascais (Rata)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Monte Estoril</SimpleData>
+		<SimpleData name="LatLong">38,7020171477564 ; -9,40906332056872</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.4090633206821,38.7020171478324</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">75</SimpleData>
+		<SimpleData name="Denominacao">Cascais (Tamariz)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Estoril</SimpleData>
+		<SimpleData name="LatLong">38,7028895280812 ; -9,39898124498252</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.39898124527913,38.7028895283952</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">76</SimpleData>
+		<SimpleData name="Denominacao">Poça</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">São João do Estoril</SimpleData>
+		<SimpleData name="LatLong">38,7022267869916 ; -9,39194386560026</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.39194386580122,38.7022267868458</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">77</SimpleData>
+		<SimpleData name="Denominacao">Cascais (São Pedro)</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">São Pedro do Estoril</SimpleData>
+		<SimpleData name="LatLong">38,6940389722504 ; -9,37087754190865</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Cascais e Estoril</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.37087754234529,38.6940389723898</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">78</SimpleData>
+		<SimpleData name="Denominacao">Parede</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Parede</SimpleData>
+		<SimpleData name="LatLong">38,6858555921302 ; -9,35358660032878</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Carcavelos e Parede</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.35358659997497,38.6858555918981</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">79</SimpleData>
+		<SimpleData name="Denominacao">Carcavelos</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/carcavelos</SimpleData>
+		<SimpleData name="Localidade">Carcavelos</SimpleData>
+		<SimpleData name="LatLong">38,6796868606465 ; -9,33481314079338</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Carcavelos e Parede</SimpleData>
+		<SimpleData name="Concelho">Cascais</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.33481314094181,38.679686860862</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">80</SimpleData>
+		<SimpleData name="Denominacao">Torre</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Alto da Barra</SimpleData>
+		<SimpleData name="LatLong">38,6760389257245 ; -9,32332042469801</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias</SimpleData>
+		<SimpleData name="Concelho">Oeiras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.3233204248785,38.6760389260056</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">81</SimpleData>
+		<SimpleData name="Denominacao">Santo Amaro</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Santo Amaro de Oeiras</SimpleData>
+		<SimpleData name="LatLong">38,6852125828778 ; -9,31000373799228</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias</SimpleData>
+		<SimpleData name="Concelho">Oeiras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.31000373802125,38.6852125825476</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">82</SimpleData>
+		<SimpleData name="Denominacao">Paço de Arcos</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Paço de Arcos</SimpleData>
+		<SimpleData name="LatLong">38,6907117847913 ; -9,29635492797401</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias</SimpleData>
+		<SimpleData name="Concelho">Oeiras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.29635492783383,38.6907117844515</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">83</SimpleData>
+		<SimpleData name="Denominacao">Caxias</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Caxias</SimpleData>
+		<SimpleData name="LatLong">38,6987032444585 ; -9,27776233217688</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Oeiras e São Julião da Barra, Paço de Arcos e Caxias</SimpleData>
+		<SimpleData name="Concelho">Oeiras</SimpleData>
+		<SimpleData name="Distrito">Lisboa</SimpleData>
+		<SimpleData name="NUTSIII">Grande Lisboa</SimpleData>
+		<SimpleData name="NUTSII">Grande Lisboa</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.27776233200668,38.6987032442945</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">84</SimpleData>
+		<SimpleData name="Denominacao">Bico do Mexilhoeiro</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,6579186887817 ; -9,0922035633422</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Barreiro e Lavradio</SimpleData>
+		<SimpleData name="Concelho">Barreiro</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.09220356370115,38.6579186890982</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">85</SimpleData>
+		<SimpleData name="Denominacao">Costa da Caparica (São João Lorosae)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/sao-joao-lorosae</SimpleData>
+		<SimpleData name="Localidade">Costa da Caparica</SimpleData>
+		<SimpleData name="LatLong">38,6607715089333 ; -9,25621095201327</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Caparica e Trafaria</SimpleData>
+		<SimpleData name="Concelho">Almada</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.25621095243333,38.6607715089092</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">86</SimpleData>
+		<SimpleData name="Denominacao">Lagoa de Albufeira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,5116818698412 ; -9,18233686425684</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sesimbra (Castelo)</SimpleData>
+		<SimpleData name="Concelho">Sesimbra</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.18233686406481,38.5116818700066</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">87</SimpleData>
+		<SimpleData name="Denominacao">Praia das Bicas</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">38,4649964346442 ; -9,19229950253198</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sesimbra (Castelo)</SimpleData>
+		<SimpleData name="Concelho">Sesimbra</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.19229950216259,38.4649964343889</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">88</SimpleData>
+		<SimpleData name="Denominacao">Sesimbra</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Sesimbra</SimpleData>
+		<SimpleData name="LatLong">38,4431381290168 ; -9,10549502763737</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sesimbra (Santiago)</SimpleData>
+		<SimpleData name="Concelho">Sesimbra</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.10549502766182,38.4431381289717</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">89</SimpleData>
+		<SimpleData name="Denominacao">Melides</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Melides</SimpleData>
+		<SimpleData name="LatLong">38,1284527218247 ; -8,79374595732953</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Melides</SimpleData>
+		<SimpleData name="Concelho">Grândola</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.79374595701213,38.1284527216219</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">90</SimpleData>
+		<SimpleData name="Denominacao">São Torpes / Pontão / Trinca Espinhas</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/alentejo/sao-torpes</SimpleData>
+		<SimpleData name="Localidade">São Torpes</SimpleData>
+		<SimpleData name="LatLong">37,9197925553006 ; -8,80468899404725</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sines</SimpleData>
+		<SimpleData name="Concelho">Sines</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80468899395311,37.9197925555571</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">91</SimpleData>
+		<SimpleData name="Denominacao">São Torpes / Pico Louco</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,9260418758995 ; -8,80814642144098</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sines</SimpleData>
+		<SimpleData name="Concelho">Sines</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.80814642173378,37.9260418758159</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">92</SimpleData>
+		<SimpleData name="Denominacao">Oliveirinha / L-Point</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,8944878360913 ; -8,79715127771684</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Porto Covo</SimpleData>
+		<SimpleData name="Concelho">Sines</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.79715127801476,37.8944878362647</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">93</SimpleData>
+		<SimpleData name="Denominacao">Porto Côvo / Praia Grande</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,8571940791418 ; -8,79260669173392</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Porto Covo</SimpleData>
+		<SimpleData name="Concelho">Sines</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.79260669200924,37.8571940792516</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">94</SimpleData>
+		<SimpleData name="Denominacao">Aivados</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,8127505371624 ; -8,79454182049978</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova de Milfontes</SimpleData>
+		<SimpleData name="Concelho">Odemira</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.79454182033642,37.8127505370314</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">95</SimpleData>
+		<SimpleData name="Denominacao">Malhão</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/alentejo/malhao</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,7858268288015 ; -8,80141482999384</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova de Milfontes</SimpleData>
+		<SimpleData name="Concelho">Odemira</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.8014148296769,37.7858268290658</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">96</SimpleData>
+		<SimpleData name="Denominacao">Vila Nova de Milfontes</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Vila Nova de Milfontes</SimpleData>
+		<SimpleData name="LatLong">37,7188325544874 ; -8,79019096529973</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila Nova de Milfontes</SimpleData>
+		<SimpleData name="Concelho">Odemira</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.79019096500507,37.7188325545413</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">97</SimpleData>
+		<SimpleData name="Denominacao">Zambujeira do Mar</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Zambujeira do Mar</SimpleData>
+		<SimpleData name="LatLong">37,5231143622434 ; -8,78692005416465</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Teotónio</SimpleData>
+		<SimpleData name="Concelho">Odemira</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78692005442684,37.5231143622274</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">98</SimpleData>
+		<SimpleData name="Denominacao">Alteirinhos</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Zambujeira do Mar</SimpleData>
+		<SimpleData name="LatLong">37,5189898505162 ; -8,78781402750797</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Teotónio</SimpleData>
+		<SimpleData name="Concelho">Odemira</SimpleData>
+		<SimpleData name="Distrito">Beja</SimpleData>
+		<SimpleData name="NUTSIII">Alentejo Litoral</SimpleData>
+		<SimpleData name="NUTSII">Alentejo</SimpleData>
+		<SimpleData name="ERT">Turismo do Alentejo</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.78781402725489,37.5189898506581</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">99</SimpleData>
+		<SimpleData name="Denominacao">Praia de Odeceixe</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Odeceixe</SimpleData>
+		<SimpleData name="LatLong">37,4419861096737 ; -8,79704953472753</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Odeceixe</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.7970495348257,37.4419861094197</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">100</SimpleData>
+		<SimpleData name="Denominacao">Amoreira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,351605349814 ; -8,84451196592461</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aljezur</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.84451196626828,37.3516053499129</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">101</SimpleData>
+		<SimpleData name="Denominacao">Monte Clérigo</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,3427761971083 ; -8,85266196604017</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aljezur</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.85266196581944,37.3427761973805</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">102</SimpleData>
+		<SimpleData name="Denominacao">Arrifana</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/algarve/arrifana</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,2943040610233 ; -8,86570201972875</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Aljezur</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86570202007818,37.294304060788</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">103</SimpleData>
+		<SimpleData name="Denominacao">Vale Figueiras</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,2484558865427 ; -8,86892887155408</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Bordeira</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86892887188499,37.2484558867571</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">104</SimpleData>
+		<SimpleData name="Denominacao">Bordeira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,197332249366 ; -8,90301427219319</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Bordeira</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.90301427214114,37.1973322492806</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">105</SimpleData>
+		<SimpleData name="Denominacao">Amado</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/algarve/amado</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,1662064552899 ; -8,90247359653681</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Bordeira</SimpleData>
+		<SimpleData name="Concelho">Aljezur</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.90247359683288,37.1662064553022</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">106</SimpleData>
+		<SimpleData name="Denominacao">Murração</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,1551515658538 ; -8,9087351774975</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila do Bispo e Raposeira</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.90873517775671,37.155151566083</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">107</SimpleData>
+		<SimpleData name="Denominacao">Cordoama</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/algarve/cordoama</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,1093070775567 ; -8,93704521031952</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila do Bispo e Raposeira</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.93704521023658,37.1093070777367</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">108</SimpleData>
+		<SimpleData name="Denominacao">Castelejo</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,1002387716312 ; -8,94561556209853</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila do Bispo e Raposeira</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.94561556205188,37.1002387717367</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">109</SimpleData>
+		<SimpleData name="Denominacao">Ponta Ruiva</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,0687988945046 ; -8,9634584686941</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.96345846885865,37.068798894448</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">110</SimpleData>
+		<SimpleData name="Denominacao">Telheiro</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,0461951049849 ; -8,97909632645508</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.97909632605322,37.0461951051878</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">111</SimpleData>
+		<SimpleData name="Denominacao">Beliche</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,025852925019 ; -8,9640743159885</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.96407431608818,37.0258529250582</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">112</SimpleData>
+		<SimpleData name="Denominacao">Tonel</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Sagres</SimpleData>
+		<SimpleData name="LatLong">37,0063747963778 ; -8,9481014911421</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.94810149149719,37.0063747963163</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">113</SimpleData>
+		<SimpleData name="Denominacao">Mareta</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Sagres</SimpleData>
+		<SimpleData name="LatLong">37,0058499532456 ; -8,93839334511723</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.93839334522112,37.0058499535149</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">114</SimpleData>
+		<SimpleData name="Denominacao">Martinhal</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Martinhal</SimpleData>
+		<SimpleData name="LatLong">37,0201264622232 ; -8,92553379847715</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Sagres</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.92553379843558,37.0201264618688</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">115</SimpleData>
+		<SimpleData name="Denominacao">Zavial</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">n.d.</SimpleData>
+		<SimpleData name="LatLong">37,0457573686979 ; -8,86933349766405</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Vila do Bispo e Raposeira</SimpleData>
+		<SimpleData name="Concelho">Vila do Bispo</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.86933349734348,37.0457573683967</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">116</SimpleData>
+		<SimpleData name="Denominacao">Porto de Mós</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Porto de Mós</SimpleData>
+		<SimpleData name="LatLong">37,0855504898571 ; -8,69174829206159</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Gonçalo de Lagos</SimpleData>
+		<SimpleData name="Concelho">Lagos</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.69174829228076,37.0855504898498</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">117</SimpleData>
+		<SimpleData name="Denominacao">Meia Praia</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Meia Praia</SimpleData>
+		<SimpleData name="LatLong">37,117596834606 ; -8,64607685652292</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">São Gonçalo de Lagos</SimpleData>
+		<SimpleData name="Concelho">Lagos</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.64607685627463,37.1175968347928</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">118</SimpleData>
+		<SimpleData name="Denominacao">Alvor</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Alvor</SimpleData>
+		<SimpleData name="LatLong">37,1225813423894 ; -8,59505159427923</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Alvor</SimpleData>
+		<SimpleData name="Concelho">Portimão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.59505159412583,37.1225813425186</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">119</SimpleData>
+		<SimpleData name="Denominacao">Forte Novo</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Quarteira</SimpleData>
+		<SimpleData name="LatLong">37,0603400335616 ; -8,08661215390878</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Quarteira</SimpleData>
+		<SimpleData name="Concelho">Loulé</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.08661215376666,37.060340033556</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">120</SimpleData>
+		<SimpleData name="Denominacao">Faro</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/algarve/faro</SimpleData>
+		<SimpleData name="Localidade">Praia de Faro</SimpleData>
+		<SimpleData name="LatLong">37,0056076850398 ; -7,99149315923809</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Montenegro</SimpleData>
+		<SimpleData name="Concelho">Faro</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.99149315955867,37.0056076853684</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">121</SimpleData>
+		<SimpleData name="Denominacao">Cavacos</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Marim</SimpleData>
+		<SimpleData name="LatLong">37,0367877839965 ; -7,79425487053797</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Moncarapacho e Fuseta</SimpleData>
+		<SimpleData name="Concelho">Olhão</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.79425487052648,37.0367877842992</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">122</SimpleData>
+		<SimpleData name="Denominacao">Terra Estreita</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Santa Luzia</SimpleData>
+		<SimpleData name="LatLong">37,1012000274719 ; -7,63794647720938</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Santa Luzia</SimpleData>
+		<SimpleData name="Concelho">Tavira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.63794647676718,37.1012000275947</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">123</SimpleData>
+		<SimpleData name="Denominacao">Ilha de Tavira</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Ilha de Tavira</SimpleData>
+		<SimpleData name="LatLong">37,1128732164272 ; -7,61898589969595</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Tavira (Santa Maria e Santiago)</SimpleData>
+		<SimpleData name="Concelho">Tavira</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.61898589955864,37.1128732164499</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">124</SimpleData>
+		<SimpleData name="Denominacao">Alagoa / Altura</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Altura</SimpleData>
+		<SimpleData name="LatLong">37,1702007973395 ; -7,49659638958223</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Altura</SimpleData>
+		<SimpleData name="Concelho">Castro Marim</SimpleData>
+		<SimpleData name="Distrito">Faro</SimpleData>
+		<SimpleData name="NUTSIII">Algarve</SimpleData>
+		<SimpleData name="NUTSII">Algarve</SimpleData>
+		<SimpleData name="ERT">Região de Turismo do Algarve</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-7.49659638984287,37.170200797488</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">125</SimpleData>
+		<SimpleData name="Denominacao">Costa da Caparica (CDS)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/cds</SimpleData>
+		<SimpleData name="Localidade">Costa da Caparica</SimpleData>
+		<SimpleData name="LatLong">38,647410677438 ; -9,24321462203528</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Costa da Caparica</SimpleData>
+		<SimpleData name="Concelho">Almada</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.24321462187441,38.6474106771436</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">126</SimpleData>
+		<SimpleData name="Denominacao">Costa da Caparica (Fonte da Telha)</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">http://www.portugalsurfguide.pt/spots/lisboa-regiao/fonte-da-telha</SimpleData>
+		<SimpleData name="Localidade">Fonte da Telha</SimpleData>
+		<SimpleData name="LatLong">38,5731862774168 ; -9,19575230773857</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Costa da Caparica</SimpleData>
+		<SimpleData name="Concelho">Almada</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.19575230811113,38.5731862772888</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">127</SimpleData>
+		<SimpleData name="Denominacao">Costa da Caparica - Paraíso</SimpleData>
+		<SimpleData name="Campeonatos">Sim</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Costa da Caparica</SimpleData>
+		<SimpleData name="LatLong">38,6423547369762 ; -9,23880857525702</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">Costa da Caparica</SimpleData>
+		<SimpleData name="Concelho">Almada</SimpleData>
+		<SimpleData name="Distrito">Setúbal</SimpleData>
+		<SimpleData name="NUTSIII">Península de Setúbal</SimpleData>
+		<SimpleData name="NUTSII">Península de Setúbal</SimpleData>
+		<SimpleData name="ERT">Entidade Regional de Turismo da Região de Lisboa</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-9.23880857495033,38.6423547371494</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#Principais_Spots_de_Surf">
+		<SimpleData name="OBJECTID">128</SimpleData>
+		<SimpleData name="Denominacao">Praia do Aterro</SimpleData>
+		<SimpleData name="Campeonatos">Não</SimpleData>
+		<SimpleData name="Website">n.d.</SimpleData>
+		<SimpleData name="Localidade">Leça da Palmeira</SimpleData>
+		<SimpleData name="LatLong">41,2087986064557 ; -8,71525136592088</SimpleData>
+		<SimpleData name="FiabilidadeGeo">Fiavel</SimpleData>
+		<SimpleData name="Freguesia">União das freguesias de Matosinhos e Leça da Palmeira</SimpleData>
+		<SimpleData name="Concelho">Matosinhos</SimpleData>
+		<SimpleData name="Distrito">Porto</SimpleData>
+		<SimpleData name="NUTSIII">Área Metropolitana do Porto</SimpleData>
+		<SimpleData name="NUTSII">Norte</SimpleData>
+		<SimpleData name="ERT">Turismo do Porto e Norte de Portugal</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-8.71525136601346,41.2087986061531</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Portos_e_Marinas_com_Bandeira_Azul" id="Portos_e_Marinas_com_Bandeira_Azul">
+	<SimpleField name="OBJECTID" type="int"></SimpleField>
+	<SimpleField name="Denominação" type="string"></SimpleField>
+	<SimpleField name="Tipologia" type="string"></SimpleField>
+	<SimpleField name="Região" type="string"></SimpleField>
+	<SimpleField name="Longitude" type="float"></SimpleField>
+	<SimpleField name="Latitude" type="float"></SimpleField>
+</Schema>
+<Folder><name>Portos_e_Marinas_com_Bandeira_Azul</name>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.1">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">1</SimpleData>
+		<SimpleData name="Denominação">Marina de Albufeira</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-8.26547110405534</SimpleData>
+		<SimpleData name="Latitude">37.0845970936529</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.2">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">2</SimpleData>
+		<SimpleData name="Denominação">Marina de Lagos</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-8.67392589219253</SimpleData>
+		<SimpleData name="Latitude">37.1111762277585</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.3">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">3</SimpleData>
+		<SimpleData name="Denominação">Doca de Santo Amaro</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-9.17606566963952</SimpleData>
+		<SimpleData name="Latitude">38.6996597505319</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.4">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">4</SimpleData>
+		<SimpleData name="Denominação">Marina de Vilamoura</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-8.12390440047963</SimpleData>
+		<SimpleData name="Latitude">37.07568762885</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.5">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">5</SimpleData>
+		<SimpleData name="Denominação">Porto de Recreio de Oeiras</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-9.31980223667833</SimpleData>
+		<SimpleData name="Latitude">38.6758669545905</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.6">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">6</SimpleData>
+		<SimpleData name="Denominação">Marina de Portimão</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-8.5270664025587</SimpleData>
+		<SimpleData name="Latitude">37.1188258048516</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.7">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">8</SimpleData>
+		<SimpleData name="Denominação">Marina de Tróia</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-8.9015063829241</SimpleData>
+		<SimpleData name="Latitude">38.4940903946823</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.8">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">9</SimpleData>
+		<SimpleData name="Denominação">Marina de Cascais</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-9.41848254415652</SimpleData>
+		<SimpleData name="Latitude">38.6930281649265</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.9">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">11</SimpleData>
+		<SimpleData name="Denominação">Amieira Marina</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-7.53325506918308</SimpleData>
+		<SimpleData name="Latitude">38.2768544703828</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.10">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">12</SimpleData>
+		<SimpleData name="Denominação">Nova Marina Vilamoura</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-8.12401168407592</SimpleData>
+		<SimpleData name="Latitude">37.0741890128046</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+  <Placemark id="Portos_e_Marinas_com_Bandeira_Azul.11">
+	<ExtendedData><SchemaData schemaUrl="#Portos_e_Marinas_com_Bandeira_Azul">
+		<SimpleData name="OBJECTID">13</SimpleData>
+		<SimpleData name="Denominação">Marina de Olhão</SimpleData>
+		<SimpleData name="Tipologia">Porto de Recreio ou Marina</SimpleData>
+		<SimpleData name="Região">Continente</SimpleData>
+		<SimpleData name="Longitude">-7.84490084754724</SimpleData>
+		<SimpleData name="Latitude">37.0230026738604</SimpleData>
+	</SchemaData></ExtendedData>
+  </Placemark>
+</Folder>
+</Document></kml>
