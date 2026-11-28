@@ -62,6 +62,7 @@ def main():
     corpo = ['<h2>Paisagem e plantas</h2><p class="lead">O que vês da janela e no caminho: a vegetação de cada região, os habitats, '
              'as árvores que são mesmo nossas' + (', o que está em flor em cada mês' if F else '') + (' e os sítios onde as plantas valem a viagem' if B else '') + '.</p>']
     idx = [('regioes', 'Regiões'), ('habitats', 'Habitats'), ('arvores', 'Árvores autóctones')]
+    if F and F.get('calendario'): idx.insert(0, ('calendario', 'Quando floresce?'))
     if F: idx.insert(0, ('flor', 'Em flor este mês'))
     if B: idx.insert(1 if F else 0, ('sitios', 'Sítios botânicos'))
     corpo.append('<div class="idx">' + ''.join(f'<a href="#{i}">{e(n)}</a>' for i, n in idx) + '</div>')
@@ -82,13 +83,29 @@ def main():
 
     if B:
         li = []
-        for s in sorted(B['lugares'], key=lambda x: norm(x['nome'])):
-            ep = (' · melhor em ' + ', '.join(MESES[m - 1] for m in s['epoca'])) if s.get('epoca') else ''
-            nome = f'<a href="{mapa(s["lat"], s["lon"], s["nome"])}">{e(s["nome"])}</a>' if s.get('lat') else e(s['nome'])
-            li.append(f'<div class="it" data-f><b>🌿 {nome}</b> <small class="note">{e(s.get("concelho", ""))}{e(ep)}</small>'
-                      f'<p style="margin:6px 0">{e(s.get("paisagem", ""))}</p>' + (chips(s.get('plantas_nomes', [])[:8]) if s.get('plantas_nomes') else '') + '</div>')
+        for s_ in sorted(B['lugares'], key=lambda x: norm(x['nome'])):
+            ep = (' · melhor em ' + ', '.join(MESES[m - 1] for m in s_['epoca'])) if s_.get('epoca') else ''
+            nome = f'<a href="{mapa(s_["lat"], s_["lon"], s_["nome"])}">{e(s_["nome"])}</a>' if s_.get('lat') else e(s_['nome'])
+            pl = [p['comum'] or p['cientifico'] for p in s_.get('plantas', [])]
+            li.append(f'<div class="it" data-f><b>🌿 {nome}</b> <small class="note">{e(", ".join(s_.get("concelhos", [])))}{e(ep)}</small>'
+                      f'<p style="margin:6px 0">{e(s_.get("paisagem", ""))}</p>' + (chips(pl[:12]) if pl else '') +
+                      (f'<p class="note" style="margin:4px 0">{e(s_["epoca_porque"])}</p>' if s_.get('epoca_porque') else '') +
+                      (f'<p class="note" style="margin:4px 0">Acesso: {e(s_["acesso"])}</p>' if s_.get('acesso') else '') +
+                      f'<p class="fonte">{e(s_["fonte"])}' + (f' · ponto no mapa: {e(s_["coord_ref"])} (aproximado)' if s_.get('coord_ref') else '') + '</p></div>')
         corpo.append(f'<section class="g" id="sitios"><h3>Sítios de interesse botânico <small class="note">{len(li)}</small></h3>'
-                     f'<p class="note">Lugares escolhidos pelos botânicos pela flora que guardam. Fonte: {e(B.get("fonte", ""))}.</p>' + ''.join(li) + '</section>')
+                     '<p class="note">Os 50 lugares que os botânicos da coleção «Botânica em Português» escolheram pela flora que guardam. '
+                     'O ponto no mapa é o de uma aldeia, serra ou praia de referência, não o contorno do sítio.</p>' + ''.join(li) + '</section>')
+
+    if F and F.get('calendario'):
+        corpo.append(f'<section class="g" id="calendario"><h3>Quando floresce? <small class="note">{len(F["calendario"])} plantas</small></h3>'
+                     '<p class="note">Escreve o nome de uma planta (ou usa a pesquisa de cima) para saber em que meses é vista a florir em Portugal.</p>'
+                     '<div id="cal" class="note">A carregar…</div><script>(function(){var M=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"],el=document.getElementById("cal"),q=document.getElementById("fq"),D=null;'
+                     'function n(s){return s.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();}'
+                     'function d(){if(!D)return;var v=n(q.value.trim());if(v.length<3){el.textContent="Escreve pelo menos 3 letras na pesquisa de cima.";return;}'
+                     'var L=D.filter(function(r){return n(r[0]+" "+r[1]).indexOf(v)>=0;}).slice(0,40);'
+                     'el.innerHTML=L.map(function(r){return "<div class=it><b>"+r[0]+"</b> <i>"+r[1]+"</i><br>"+M.map(function(m,i){return r[2].indexOf(i+1)>=0?"<b style=\\"color:var(--acc)\\">"+m+"</b>":"<span style=\\"opacity:.35\\">"+m+"</span>";}).join(" ")+(r[3]?"<br><small>"+r[3]+"</small>":"")+"</div>";}).join("")||"Nenhuma planta com esse nome.";}'
+                     'fetch("flores.json").then(function(r){return r.json();}).then(function(j){D=j;d();});if(q)q.addEventListener("input",d);})();</script>'
+                     '<p class="fonte">Meses: observações «a florir» no iNaturalist. Nomes e habitat: Guia da Flora e Guia de Bolso da Flora de Portugal Continental (Imprensa Nacional).</p></section>')
 
     li = []
     for r in regs:
@@ -112,7 +129,7 @@ def main():
     for a in sorted(A['arvores'], key=lambda x: norm(x['comum'])):
         nt = f' · <a href="{P}natureza/#arvore_notavel">{a["notaveis"]} árvore{"s" if a["notaveis"] > 1 else ""} notáve{"is" if a["notaveis"] > 1 else "l"}</a>' if a['notaveis'] else ''
         li.append(f'<div class="it" data-f><b>{e(a["comum"].capitalize())}</b> <i class="note">{e(a["cientifico"])}</i>'
-                  f'<small class="note"> · folha {e(a["folha"])} · até {a["altura_max_m"]} m{nt}</small>'
+                  + (f'<small class="note"> · folha {e(a["folha"])} · até {a["altura_max_m"]} m{nt}</small>' if a.get('altura_max_m') else f'<small class="note"> · {e(a.get("porte", ""))}{nt}</small>') +
                   f'<p style="margin:6px 0">{e(a["onde"])} {e(a["curiosidade"])}</p></div>')
     exo = ', '.join(sorted(A['exoticas'].values()))
     corpo.append(f'<section class="g" id="arvores"><h3>Árvores autóctones <small class="note">{len(li)}</small></h3>'
@@ -121,6 +138,8 @@ def main():
 
     d = raiz / 'paisagem'
     d.mkdir(exist_ok=True)
+    if F and F.get('calendario'):
+        (d / 'flores.json').write_text(json.dumps(F['calendario'], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (d / 'index.html').write_text(pagina(P, 'Paisagem e plantas', 'A vegetação de cada região de Portugal, os habitats, as árvores autóctones e o que está em flor em cada mês.',
                                          ESTILO + MAIS_ESTILO + ''.join(corpo) + FILTRO, 'paisagem/'), encoding='utf-8')
     print('paisagem/', round(len(''.join(corpo)) / 1024), 'KB; paisagem.js', len(js['c']), 'concelhos')
