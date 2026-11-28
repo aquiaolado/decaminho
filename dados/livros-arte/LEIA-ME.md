@@ -34,3 +34,10 @@ Livros de arte: `historia-arte-portuguesa-1/2/3` (HAP), `serrao-historia-arte-po
 Igual a estilos-por-local, mas só conta numa janela de ±300 caracteres à volta de cada ocorrência do nome (janelas sobrepostas juntam-se).
 Colunas `sec_I`…`sec_XXI`: «século/séc. + numeral romano» (também «séculos XV e XVI») e anos 1000–1999 agrupados por século.
 «romano» não conta dentro de «românico» nem com maiúscula a meio da frase (nome de pessoa). Script: `estilos_janela.py`.
+
+## factos-arte.tsv (passo 7)
+Factos escritos por leitura (palavras nossas, nunca frases dos livros) para os 1 291 locais de ocorrencias-por-local.csv,
+a partir de até 5 trechos curtos (±400 caracteres) por local, comparados com a história do site (comum/historias_monumento.json).
+Colunas: `id_local`, `tipo` (F facto, 8–60 palavras, máx. 2 por local; E estilos «estilo: parte»; X sem facto útil, com o motivo), `fonte` (obra e página), `texto`.
+Verificado por script (`factos_lotes.py verificar`): nenhuma sequência de 7 palavras igual aos trechos, tamanho, anos presentes nos trechos.
+Os trechos de leitura ficam só no PC (dados-indice/lotes).
