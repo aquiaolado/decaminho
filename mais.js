@@ -95,12 +95,13 @@
     if(hd==null||isNaN(hd)||(vel!=null&&vel<8)||Date.now()-JANT<40000) return;
     let melhor=null;
     for(const m of candidatos()){ if(Math.abs(m.lat-lat)>0.03||Math.abs(m.lon-lon)>0.04||JANS.has(k(m))) continue;
-      const d=dist(lat,lon,m.lat,m.lon); if(d<0.25||d>2.5) continue;
-      const rel=((bearing(lat,lon,m.lat,m.lon)-hd)+540)%360-180; if(Math.abs(rel)<30||Math.abs(rel)>140) continue;
+      // 28 nov 2026: fora da autoestrada só o que está mesmo ao lado (600 m), e nunca o que já ficou para trás
+      const d=dist(lat,lon,m.lat,m.lon); if(d<0.25||d>((vel||0)*3.6>=70?2.5:0.6)) continue;
+      const rel=((bearing(lat,lon,m.lat,m.lon)-hd)+540)%360-180; if(Math.abs(rel)<30||Math.abs(rel)>100) continue;
       if(!melhor||d<melhor.d) melhor={m,d,rel}; }
     if(!melhor) return;
     JANS.add(k(melhor.m)); JANT=Date.now();
-    const lado=melhor.rel<0?'À tua esquerda':'À tua direita', atras=Math.abs(melhor.rel)>100?', já a ficar para trás':'';
+    const lado=melhor.rel<0?'À tua esquerda':'À tua direita', atras='';
     const txt=`${lado}${atras}, a ${melhor.d<1?Math.round(melhor.d*10)*100+' metros':String(Math.round(melhor.d*10)/10).replace('.',',')+' quilómetros'}: ${nomeVis(melhor.m)}.`;
     speak(txt); toast('🪟 '+txt);
   }
