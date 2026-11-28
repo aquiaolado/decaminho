@@ -1,0 +1,984 @@
+{
+ "versao": 1,
+ "sobre": "«A casa desta terra»: a arquitetura popular de cada região de Portugal continental, em 30 regiões ligadas aos 278 concelhos (alguns concelhos de serra têm duas). Textos próprios do De Caminho (CC BY 4.0), escritos a partir do Inquérito à Arquitectura Popular em Portugal (Sindicato Nacional dos Arquitectos, 1961; 3.ª ed., Associação dos Arquitectos Portugueses, 1988, zonas 1 a 6) e de V. Moutinho, Arquitectura Popular Portuguesa. Os «exemplos» são casas e aldeias que o Inquérito estudou. Faltam os Açores e a Madeira, que o Inquérito não cobriu. Gerado a 28/11/2026.",
+ "zonas": {
+  "1": "Minho, Douro Litoral e Beira Litoral",
+  "2": "Trás-os-Montes e Alto Douro",
+  "3": "Beiras",
+  "4": "Estremadura e Ribatejo",
+  "5": "Alentejo",
+  "6": "Algarve e Baixo Alentejo"
+ },
+ "casas": [
+  {
+   "id": "minho",
+   "zona": 1,
+   "nome": "A casa de lavoura do Minho",
+   "texto": "Terra de muita chuva, muito milho e propriedades pequenas: as casas espalham-se pelos campos, cada família junto do que cultiva. A casa de lavoura é de granito, fecha-se para sudoeste, de onde vem a chuva, e abre-se para um pátio que serve de sala ao ar livre. Em cima vive-se, em baixo ficam o lagar, a corte dos animais e as alfaias. À volta, a eira, o espigueiro para secar o milho longe dos ratos e o sequeiro para o feijão. A varanda, muitas vezes de pedra, é a marca destas casas.",
+   "materiais": [
+    "granito",
+    "telha",
+    "madeira"
+   ],
+   "elementos": [
+    "espigueiro",
+    "eira",
+    "sequeiro",
+    "varanda",
+    "pátio"
+   ],
+   "exemplos": [
+    "Casa de Calvelhe, em Creixomil, grande casa de lavoura",
+    "Casa de Pomarchão (Ponte de Lima), solar da Ribeira Lima",
+    "Noras de Ovar",
+    "Moinhos de vento da Apúlia (Esposende)",
+    "Engenho de linho de Perafita (Penafiel)"
+   ],
+   "concelhos": [
+    "Viana do Castelo",
+    "Caminha",
+    "Vila Nova de Cerveira",
+    "Valença",
+    "Monção",
+    "Paredes de Coura",
+    "Ponte de Lima",
+    "Barcelos",
+    "Esposende",
+    "Braga",
+    "Vila Verde",
+    "Amares",
+    "Póvoa de Lanhoso",
+    "Guimarães",
+    "Vila Nova de Famalicão",
+    "Vizela",
+    "Fafe",
+    "Felgueiras",
+    "Lousada",
+    "Paços de Ferreira",
+    "Santo Tirso",
+    "Trofa",
+    "Póvoa de Varzim",
+    "Vila do Conde",
+    "Maia",
+    "Matosinhos",
+    "Porto",
+    "Valongo",
+    "Gondomar",
+    "Vila Nova de Gaia",
+    "Paredes",
+    "Penafiel",
+    "Amarante",
+    "Marco de Canaveses",
+    "Celorico de Basto",
+    "Cabeceiras de Basto",
+    "Baião"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 1"
+  },
+  {
+   "id": "serras-minho",
+   "zona": 1,
+   "nome": "A casa das serras do Minho",
+   "texto": "Nas serras da Peneda, do Soajo e do Gerês vive-se do gado e de um pouco de milho. As casas são de granito em blocos bem esquadriados, com varanda e cozinha no piso de cima, mais fortes do que as dos vales. O que mais se vê são os espigueiros: em vez de um por casa, juntam-se dezenas na mesma laje de granito, que serve de eira comum, no sítio de mais sol e vento. É o retrato de uma vida de trabalho em comum. Ainda há espigueiros de cana cobertos de colmo.",
+   "materiais": [
+    "granito",
+    "colmo",
+    "cana"
+   ],
+   "elementos": [
+    "espigueiro",
+    "eira comum",
+    "varanda",
+    "branda e inverneira"
+   ],
+   "exemplos": [
+    "Soajo (Arcos de Valdevez): espigueiros em grupo sobre a rocha",
+    "Lindoso (Ponte da Barca): eira comum rodeada de espigueiros",
+    "Lamas de Mouro (Melgaço), aldeia de montanha com igreja românica"
+   ],
+   "concelhos": [
+    "Melgaço",
+    "Arcos de Valdevez",
+    "Ponte da Barca",
+    "Terras de Bouro",
+    "Vieira do Minho"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 1"
+  },
+  {
+   "id": "ria-feira",
+   "zona": 1,
+   "nome": "A casa entre o Douro e o Vouga",
+   "texto": "A sul do Douro o granito dá lugar às terras baixas de areia e barro, que se alargam até Coimbra. As casas espalham-se ao longo das estradas e dos campos de milho. Aqui o espigueiro chama-se canastro. Junto à costa e à ria, a casa abre-se à vida da lavoura e do mar, e nos poços de Ovar ainda se lembram as noras que tiravam água para as hortas.",
+   "materiais": [
+    "granito",
+    "adobe",
+    "telha"
+   ],
+   "elementos": [
+    "canastro",
+    "eira",
+    "nora"
+   ],
+   "exemplos": [
+    "Noras dos quintais de Ovar"
+   ],
+   "concelhos": [
+    "Espinho",
+    "Santa Maria da Feira",
+    "Ovar",
+    "Estarreja",
+    "Murtosa",
+    "Oliveira de Azeméis",
+    "São João da Madeira",
+    "Albergaria-a-Velha",
+    "Aveiro",
+    "Ílhavo",
+    "Vagos",
+    "Oliveira do Bairro",
+    "Águeda",
+    "Anadia",
+    "Mealhada",
+    "Cantanhede"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 1"
+  },
+  {
+   "id": "freita",
+   "zona": 1,
+   "nome": "A casa das serras da Freita e do Arestal",
+   "texto": "Nas encostas de xisto da Freita e do Arestal as aldeias são pequenos grupos de casas encostados aos poucos campos que dá para cultivar. Casas de xisto ou granito, telhados de lousa, colmo ou telha, pouco mudadas há séculos. Na região de Arouca os canastros têm os lados inclinados e assentam numa base fechada.",
+   "materiais": [
+    "xisto",
+    "granito",
+    "lousa",
+    "colmo"
+   ],
+   "elementos": [
+    "canastro",
+    "eira"
+   ],
+   "exemplos": [
+    "Chão de Espinho (Arouca), aldeia ao pé da serra da Freita"
+   ],
+   "concelhos": [
+    "Arouca",
+    "Castelo de Paiva",
+    "Vale de Cambra",
+    "Sever do Vouga"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 1"
+  },
+  {
+   "id": "terra-fria",
+   "zona": 2,
+   "nome": "A casa da Terra Fria transmontana",
+   "texto": "No planalto de Bragança e de Miranda o inverno é duro e as aldeias são fechadas, com a vida organizada em comum. A casa tem dois pisos: em baixo a corte e as arrumações, em cima a habitação, a que se sobe por escadas de pedra por fora. Por dentro é escura, com poucas frestas. Em Miranda o granito velho dá o tom e as casas fecham-se para a rua: quase sem janelas, com um grande portal de carro de duas folhas que dá para o curral, onde a palha se fazia estrume.",
+   "materiais": [
+    "xisto",
+    "granito",
+    "lousa",
+    "madeira"
+   ],
+   "elementos": [
+    "escada exterior",
+    "portal de carro",
+    "curral",
+    "forno do povo"
+   ],
+   "exemplos": [
+    "Rio de Onor (Bragança): duas aldeias com o mesmo nome, uma portuguesa e outra espanhola, governadas pelos vizinhos",
+    "Aldeias de Miranda do Douro, com os grandes portais de carro",
+    "Alpendre dos feirantes de Caçarelhos (Vimioso)"
+   ],
+   "concelhos": [
+    "Bragança",
+    "Vinhais",
+    "Vimioso",
+    "Miranda do Douro",
+    "Mogadouro",
+    "Macedo de Cavaleiros"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 2"
+  },
+  {
+   "id": "barroso",
+   "zona": 2,
+   "nome": "A casa do Barroso e das serras do Alvão e do Marão",
+   "texto": "No granito do Barroso as aldeias ficam a meia encosta, abrigadas. Os telhados de colmo grosso contrastam com as empenas de granito. O gado manda: em muitas aldeias o boi de cobrição era de todos. O forno do povo, de lajes de granito por causa do colmo, ficava sempre aceso, com dias para cada família, e era abrigo e lugar de conversa. Nas aldeias do Marão as casas são pequenas e cobertas de lousa, com as juntas pintadas de cal.",
+   "materiais": [
+    "granito",
+    "colmo",
+    "lousa"
+   ],
+   "elementos": [
+    "colmo",
+    "forno do povo",
+    "varanda",
+    "espigueiro"
+   ],
+   "exemplos": [
+    "Pitões das Júnias (Montalegre): ruas estreitas e colmo preso com varas por causa do vento",
+    "Lamas de Olo (Vila Real): celeiro comunitário",
+    "Montes, aldeia da serra do Marão"
+   ],
+   "concelhos": [
+    "Montalegre",
+    "Boticas",
+    "Chaves",
+    "Ribeira de Pena",
+    "Vila Pouca de Aguiar",
+    "Mondim de Basto",
+    "Valpaços",
+    "Vila Real"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 2"
+  },
+  {
+   "id": "douro",
+   "zona": 2,
+   "nome": "A casa do Alto Douro e da Terra Quente",
+   "texto": "O xisto e os socalcos mandam no Douro: vinha, oliveira, amendoeira e fruta, tudo à custa de muito trabalho. A unidade da terra é a quinta, que pode ser armazém de vinho ou casa senhorial com brasão, tetos de madeira lavrada e escadaria. As aldeias escondem-se nas dobras dos vales; outras crescem à beira das estradas para o comércio. Nas aldeias de montanha a torre sineira substitui a torre da igreja, e há alpendres de feira com mesas de pedra.",
+   "materiais": [
+    "xisto",
+    "granito",
+    "telha"
+   ],
+   "elementos": [
+    "quinta",
+    "socalcos",
+    "alpendre de feira",
+    "lagar"
+   ],
+   "exemplos": [
+    "Quintas do Douro com casa senhorial e armazém de vinho"
+   ],
+   "concelhos": [
+    "Peso da Régua",
+    "Mesão Frio",
+    "Santa Marta de Penaguião",
+    "Sabrosa",
+    "Alijó",
+    "Murça",
+    "Mirandela",
+    "Vila Flor",
+    "Carrazeda de Ansiães",
+    "Alfândega da Fé",
+    "Torre de Moncorvo",
+    "Freixo de Espada à Cinta",
+    "Vila Nova de Foz Côa",
+    "São João da Pesqueira",
+    "Tabuaço",
+    "Armamar",
+    "Lamego"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 2"
+  },
+  {
+   "id": "beira-alta",
+   "zona": 3,
+   "nome": "A casa de granito da Beira Alta",
+   "texto": "É a casa que mais se repete nas Beiras: retangular, de dois pisos, com os animais e as alfaias em baixo e a habitação em cima, a que se chega por uma escada de pedra exterior. Muitas vezes não tem chaminé: há uma sala com a lareira no chão onde se cozinha e quartos pequenos, às vezes sem janela. A varanda coberta, virada a sudoeste para apanhar o sol do inverno, foi a grande novidade do século XIX, e às vezes é toda envidraçada.",
+   "materiais": [
+    "granito",
+    "telha",
+    "madeira"
+   ],
+   "elementos": [
+    "escada exterior",
+    "varanda",
+    "alpendre",
+    "canastro"
+   ],
+   "exemplos": [
+    "Moreira de Rei (Trancoso), aldeia que cresceu à volta da igreja",
+    "Trancoso, vila à sombra do castelo",
+    "Carregal do Sal, que cresceu com o caminho de ferro"
+   ],
+   "concelhos": [
+    "Viseu",
+    "Mangualde",
+    "Nelas",
+    "Penalva do Castelo",
+    "Sátão",
+    "Vila Nova de Paiva",
+    "Aguiar da Beira",
+    "Fornos de Algodres",
+    "Celorico da Beira",
+    "Trancoso",
+    "Moimenta da Beira",
+    "Sernancelhe",
+    "Penedono",
+    "Mêda",
+    "Tarouca",
+    "São Pedro do Sul",
+    "Vouzela",
+    "Oliveira de Frades",
+    "Tondela",
+    "Carregal do Sal",
+    "Santa Comba Dão",
+    "Mortágua",
+    "Tábua",
+    "Oliveira do Hospital",
+    "Gouveia",
+    "Seia",
+    "Guarda",
+    "Manteigas",
+    "Pinhel"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "montemuro",
+   "zona": 3,
+   "nome": "A casa da serra de Montemuro",
+   "texto": "Na serra de Montemuro a casa mais antiga é térrea, de granito e de uma só divisão, coberta de colmo preso às traves por fiadas de pedras atadas com palha entrançada. Nas aldeias maiores, perto da estrada de Castro Daire para Lamego, já há casas de dois pisos, com o colmo bem rematado na cumeeira. Os canastros são importantes e há muitos cruzeiros de pedra, alguns bem lavrados.",
+   "materiais": [
+    "granito",
+    "colmo"
+   ],
+   "elementos": [
+    "colmo",
+    "canastro",
+    "cruzeiro",
+    "pátio de carro"
+   ],
+   "exemplos": [
+    "Aldeias da serra de Montemuro, com os seus cruzeiros"
+   ],
+   "concelhos": [
+    "Castro Daire",
+    "Cinfães",
+    "Resende"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "raia-beira",
+   "zona": 3,
+   "nome": "A casa da raia da Beira",
+   "texto": "Junto à fronteira, para lá do Côa, as aldeias são poucas e a pedra manda: grandes lajes de granito, as lanchas, servem para muros, pilares, chãos e telhados dos anexos. A casa costuma ser térrea, com paredes grossas, cal à volta das portas e janelas e um banco de pedra à porta em vez de varanda. As aldeias mais antigas abrigaram-se à sombra dos castelos.",
+   "materiais": [
+    "granito",
+    "cal"
+   ],
+   "elementos": [
+    "lancha de granito",
+    "banco de pedra",
+    "castelo"
+   ],
+   "exemplos": [
+    "Nave de Haver e Malhada Sorda (Almeida)",
+    "Sortelha e Sabugal, aldeias à sombra do castelo"
+   ],
+   "concelhos": [
+    "Almeida",
+    "Figueira de Castelo Rodrigo",
+    "Sabugal"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "cova-beira",
+   "zona": 3,
+   "nome": "A casa das encostas da Estrela",
+   "texto": "Nas aldeias da encosta da Estrela, como o Paul, as casas chegam a ter três pisos: em baixo o gado e as arrumações, em cima a habitação, ligada por uma escada de madeira interior. As paredes são de pedra redonda com lascas de xisto e barro vermelho, com granito nos cunhais e nas padieiras. A toda a volta do último piso corre uma varanda de madeira, algumas com balaústres lavrados. Nas terras da raia foram muitas as comunidades judaicas: as casas têm ao lado da porta da habitação uma porta mais larga, a da loja ou oficina.",
+   "materiais": [
+    "xisto",
+    "granito",
+    "barro",
+    "madeira"
+   ],
+   "elementos": [
+    "varanda",
+    "porta de loja",
+    "judiaria"
+   ],
+   "exemplos": [
+    "Paul e Erada (Covilhã)",
+    "Belmonte e Covilhã, com as ruas da antiga judiaria",
+    "Chafariz de Alpedrinha (Fundão)"
+   ],
+   "concelhos": [
+    "Covilhã",
+    "Fundão",
+    "Belmonte"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "beira-baixa",
+   "zona": 3,
+   "nome": "A casa da Beira Baixa",
+   "texto": "Na Beira Baixa o clima já é continental e o chão é de xisto. Em aldeias como Malpica do Tejo as ruas são largas e limpas, com as casas em fila, à maneira do sul. As paredes são de lascas de xisto à vista, com cal só à volta das portas e janelas. A cozinha fica muitas vezes no piso de cima e há prateleiras de lousa com loiça decorativa, como no Alentejo. O chão é de barro e bosta, amarelo e liso de tanto ser esfregado.",
+   "materiais": [
+    "xisto",
+    "cal",
+    "barro"
+   ],
+   "elementos": [
+    "cal",
+    "prateleira de loiça",
+    "pelourinho"
+   ],
+   "exemplos": [
+    "Malpica do Tejo (Castelo Branco)"
+   ],
+   "concelhos": [
+    "Castelo Branco",
+    "Idanha-a-Nova",
+    "Penamacor",
+    "Vila Velha de Ródão"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "xisto",
+   "zona": 3,
+   "nome": "A casa de xisto das serras do centro",
+   "texto": "Nas serras da Lousã, do Açor e do pinhal interior as aldeias fazem-se com a pedra que há: xisto escuro, em lascas, assentes quase sem argamassa, com telhados de lousa. As casas encostam-se umas às outras nas encostas, em ruas estreitas e escadinhas, viradas ao sol e perto da água. Em baixo guarda-se o gado e a lenha, em cima vive-se à volta da lareira.",
+   "materiais": [
+    "xisto",
+    "lousa",
+    "madeira"
+   ],
+   "elementos": [
+    "xisto",
+    "lousa",
+    "socalcos",
+    "forno comunitário"
+   ],
+   "exemplos": [],
+   "concelhos": [
+    "Lousã",
+    "Góis",
+    "Arganil",
+    "Pampilhosa da Serra",
+    "Oleiros",
+    "Sertã",
+    "Proença-a-Nova",
+    "Vila de Rei",
+    "Figueiró dos Vinhos",
+    "Castanheira de Pera",
+    "Pedrógão Grande",
+    "Penela",
+    "Miranda do Corvo",
+    "Vila Nova de Poiares",
+    "Penacova",
+    "Mação"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "beira-ribatejo",
+   "zona": 3,
+   "nome": "A casa entre a Beira e o Ribatejo",
+   "texto": "À medida que se desce para o Mondego e o Ribatejo a casa muda: as paredes são de alvenaria rebocada e tudo é caiado. Já há escada interior a ligar os dois pisos, a planta é mais regular e as pessoas vivem mais afastadas dos animais. As fachadas são mais cuidadas, com molduras nas portas e janelas, beirados bem feitos e, às vezes, chaminés decoradas. Até as alminhas são maiores e mais trabalhadas.",
+   "materiais": [
+    "calcário",
+    "cal",
+    "telha"
+   ],
+   "elementos": [
+    "chaminé",
+    "alminhas",
+    "beiral"
+   ],
+   "exemplos": [],
+   "concelhos": [
+    "Coimbra",
+    "Condeixa-a-Nova",
+    "Montemor-o-Velho",
+    "Soure",
+    "Figueira da Foz",
+    "Pombal",
+    "Ansião",
+    "Alvaiázere",
+    "Ferreira do Zêzere",
+    "Tomar",
+    "Ourém",
+    "Sardoal"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 3"
+  },
+  {
+   "id": "pinhal-leiria",
+   "zona": 4,
+   "nome": "A casa do pinhal de Leiria e da costa",
+   "texto": "Na costa baixa, junto ao pinhal, as casas dos pescadores eram de madeira e levantavam-se em estacas, para ficarem acima da areia. Tinham um ou dois pisos, telhado de duas águas e a cozinha ligada à varanda. Logo ao lado ficavam o barracão das redes e dos barcos e o curral dos bois que puxavam as redes. Para o interior as casas passam a ser baixas, de adobe ou taipa, com um alpendre largo à entrada e telhas de vidro para dar luz lá dentro.",
+   "materiais": [
+    "madeira",
+    "adobe",
+    "taipa"
+   ],
+   "elementos": [
+    "palheiro",
+    "alpendre",
+    "telha de vidro"
+   ],
+   "exemplos": [
+    "Casas de pescadores junto ao pinhal de Leiria",
+    "Moinhos de vento de madeira, triangulares, da zona do pinhal"
+   ],
+   "concelhos": [
+    "Leiria",
+    "Marinha Grande",
+    "Batalha",
+    "Porto de Mós",
+    "Alcobaça",
+    "Nazaré",
+    "Mira"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 4"
+  },
+  {
+   "id": "saloio",
+   "zona": 4,
+   "nome": "A casa saloia e do Oeste",
+   "texto": "Entre a serra de Sintra e Mafra a casa saloia é de pedra, cúbica, com telhado de quatro águas, rodeada de muros de pedra seca, na aldeia ou no campo. Entra-se para uma sala de entrada que é o centro da casa; daí se vai à cozinha, aos quartos e, havendo, à escada para o andar. Toda a costa ventosa se encheu de moinhos de vento redondos, de pedra, e há poços comuns com bebedouros para os animais. Mais a norte a cal cobre tudo, em Peniche até os telhados.",
+   "materiais": [
+    "calcário",
+    "cal",
+    "pedra seca"
+   ],
+   "elementos": [
+    "moinho de vento",
+    "poço",
+    "calçada",
+    "cal"
+   ],
+   "exemplos": [
+    "Casas dos Ilhéus da Picanceira (Mafra), casa coletiva para trabalhadores do campo",
+    "Casas caiadas de Peniche"
+   ],
+   "concelhos": [
+    "Sintra",
+    "Mafra",
+    "Cascais",
+    "Oeiras",
+    "Amadora",
+    "Lisboa",
+    "Odivelas",
+    "Loures",
+    "Torres Vedras",
+    "Lourinhã",
+    "Peniche",
+    "Óbidos",
+    "Caldas da Rainha",
+    "Bombarral",
+    "Cadaval",
+    "Alenquer",
+    "Arruda dos Vinhos",
+    "Sobral de Monte Agraço"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 4"
+  },
+  {
+   "id": "ribatejo",
+   "zona": 4,
+   "nome": "A casa do Ribatejo",
+   "texto": "Nas lezírias as aldeias alinham-se em ruas compridas e largas, com casas térreas, adegas, lagares e de vez em quando um portão para o pátio. A casa é de tijolo, calcário mole ou adobe, com as divisões em fila umas atrás das outras, a chaminé bem proporcionada e o forno e a adega como anexos. Tudo é caiado, mas o rodapé, os cunhais e as molduras das portas pintam-se de preto, ocre, azul, vermelho ou verde. O tijolo usa-se também em muros e fachadas. Nas margens do Tejo, os avieiros, vindos da Vieira de Leiria, faziam as casas sobre estacas por causa das cheias.",
+   "materiais": [
+    "tijolo",
+    "adobe",
+    "cal"
+   ],
+   "elementos": [
+    "barra",
+    "chaminé",
+    "casa avieira",
+    "adega"
+   ],
+   "exemplos": [
+    "Casas dos avieiros nas margens do Tejo"
+   ],
+   "concelhos": [
+    "Santarém",
+    "Cartaxo",
+    "Azambuja",
+    "Vila Franca de Xira",
+    "Benavente",
+    "Salvaterra de Magos",
+    "Almeirim",
+    "Alpiarça",
+    "Chamusca",
+    "Golegã",
+    "Torres Novas",
+    "Entroncamento",
+    "Vila Nova da Barquinha",
+    "Alcanena",
+    "Rio Maior",
+    "Coruche",
+    "Constância",
+    "Abrantes"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 4"
+  },
+  {
+   "id": "setubal",
+   "zona": 4,
+   "nome": "A casa da península de Setúbal",
+   "texto": "Na península de Setúbal as casas são térreas e compridas, de taipa, com poucas aberturas e tetos baixos, e parecem fechadas para a rua. Por dentro dividem-se com tabiques de madeira. Vão-se acrescentando anexos, o forno e a chaminé larga, às vezes contrafortes, e tudo caiado contrasta com o verde do campo. Na margem sul do Tejo, a partir de Alcochete, havia moinhos de maré, e nas salinas as casas do sal, de pedra ou madeira. No Cabo Espichel as hospedarias dos romeiros saloios formam um conjunto de 1757.",
+   "materiais": [
+    "taipa",
+    "cal",
+    "madeira"
+   ],
+   "elementos": [
+    "moinho de maré",
+    "contraforte",
+    "salina"
+   ],
+   "exemplos": [
+    "Hospedarias do Cabo Espichel (Sesimbra), de 1757",
+    "Casas do sal de Alcochete",
+    "Moinhos de maré do Tejo"
+   ],
+   "concelhos": [
+    "Almada",
+    "Seixal",
+    "Barreiro",
+    "Moita",
+    "Montijo",
+    "Alcochete",
+    "Palmela",
+    "Setúbal",
+    "Sesimbra"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 4"
+  },
+  {
+   "id": "norte-alentejano",
+   "zona": 5,
+   "nome": "A casa do Norte Alentejano de granito",
+   "texto": "Entre o Tejo e Portalegre a casa ainda tem muito da Beira: granito nas paredes, nas molduras e nas escadas exteriores, dois pisos e varanda, mas com grade de tijolo. Os animais ficam afastados da habitação por um quintal comprido. Nas vilas de serra as ruas íngremes sobem até ao castelo e abrem-se em largos e perspetivas inesperadas.",
+   "materiais": [
+    "granito",
+    "tijolo",
+    "cal"
+   ],
+   "elementos": [
+    "varanda",
+    "escada exterior",
+    "castelo"
+   ],
+   "exemplos": [
+    "Gavião: casa com pé-direito de 2,26 m",
+    "Castelo de Vide, com a praça da Fonte",
+    "Marvão, Galegos e Alegrete",
+    "Castelo da Flor da Rosa (Crato)"
+   ],
+   "concelhos": [
+    "Gavião",
+    "Nisa",
+    "Castelo de Vide",
+    "Marvão",
+    "Portalegre",
+    "Crato"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 5"
+  },
+  {
+   "id": "barros-alentejo",
+   "zona": 5,
+   "nome": "A casa dos barros do Alto Alentejo",
+   "texto": "Nas terras de barro de Alter, Elvas e Campo Maior tudo é caiado e a cozinha manda na casa: a chaminé grande aparece na fachada e faz parte do desenho. Muitas casas têm só uma abertura para a rua, a porta, dominada pela chaminé. Entra-se direto para a cozinha, com o quarto e a despensa ao lado e um sobrado baixo por cima. Os pastores faziam abrigos redondos de pedra seca e giesta, de origem muito antiga.",
+   "materiais": [
+    "barro",
+    "cal",
+    "tijolo"
+   ],
+   "elementos": [
+    "chaminé",
+    "cal",
+    "casa redonda"
+   ],
+   "exemplos": [
+    "Alter Pedroso (Alter do Chão): casa de chaminé na fachada e abrigo redondo de pastor",
+    "Quartéis de Elvas e de Ouguela (Campo Maior), casas em fila para as famílias dos soldados"
+   ],
+   "concelhos": [
+    "Ponte de Sor",
+    "Alter do Chão",
+    "Avis",
+    "Sousel",
+    "Fronteira",
+    "Monforte",
+    "Arronches",
+    "Elvas",
+    "Campo Maior",
+    "Mora"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 5"
+  },
+  {
+   "id": "marmore",
+   "zona": 5,
+   "nome": "A casa das terras do mármore",
+   "texto": "Na serra de Ossa e nas terras de Estremoz, Borba e Vila Viçosa há mais água e casas de dois pisos. A chaminé sobe pela fachada a partir do primeiro andar. Nas vilas as portas e janelas levam molduras de mármore, e a pedra usa-se tanto como a cal. Nas casas térreas, as portas com contrafortes, a chaminé e os degraus irregulares no chão inclinado dão movimento ao conjunto.",
+   "materiais": [
+    "mármore",
+    "cal",
+    "xisto"
+   ],
+   "elementos": [
+    "chaminé",
+    "contraforte",
+    "mármore"
+   ],
+   "exemplos": [
+    "Juromenha (Alandroal)"
+   ],
+   "concelhos": [
+    "Estremoz",
+    "Borba",
+    "Vila Viçosa",
+    "Alandroal"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 5"
+  },
+  {
+   "id": "evora",
+   "zona": 5,
+   "nome": "A casa da planície de Évora",
+   "texto": "Na planície de Évora a arquitetura é cheia e maciça, rica em abóbadas, abobadilhas e cúpulas, que ainda hoje inspiram arquitetos. Os montes espalham-se pelas grandes herdades: um telhado largo e baixo que acompanha o declive abriga a casa do feitor e a dos trabalhadores, com o forno de cúpula à frente. Nas vilas o granito contrasta com a cal.",
+   "materiais": [
+    "granito",
+    "cal",
+    "tijolo"
+   ],
+   "elementos": [
+    "monte alentejano",
+    "abóbada",
+    "forno"
+   ],
+   "exemplos": [
+    "Monte da Abaneja, perto de Évora",
+    "Monsaraz (Reguengos de Monsaraz), vila medieval amuralhada",
+    "Abóbadas de Portel"
+   ],
+   "concelhos": [
+    "Évora",
+    "Arraiolos",
+    "Montemor-o-Novo",
+    "Vendas Novas",
+    "Viana do Alentejo",
+    "Redondo",
+    "Reguengos de Monsaraz",
+    "Portel"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 5"
+  },
+  {
+   "id": "beja",
+   "zona": 5,
+   "nome": "A casa dos barros de Beja",
+   "texto": "Nas terras de trigo de Beja a casa é térrea e horizontal, de taipa sempre caiada. Portas e janelas são simples buracos na parede, fechados com portadas de madeira. A cozinha fica atrás, a toda a largura, com o forno do pão numa ponta e a lareira na outra; a luz entra só pelos postigos das portas e o ar pelas telhas soltas. Por trás da fachada lisa esconde-se uma divisão quase clássica.",
+   "materiais": [
+    "taipa",
+    "cal"
+   ],
+   "elementos": [
+    "taipa",
+    "forno",
+    "portada"
+   ],
+   "exemplos": [
+    "Casa de Peroguarda (Ferreira do Alentejo)",
+    "Rua do Ulmo, em Beja, com uma rara janela de rótula de origem mourisca"
+   ],
+   "concelhos": [
+    "Beja",
+    "Alvito",
+    "Cuba",
+    "Vidigueira",
+    "Ferreira do Alentejo"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 5"
+  },
+  {
+   "id": "alem-guadiana",
+   "zona": 5,
+   "nome": "A casa de além-Guadiana",
+   "texto": "Entre o Guadiana e a fronteira ficaram marcas dos mouros: abóbadas e pequenas cúpulas, hortas escondidas atrás de muros altos e caiados, casas quase sem aberturas. Os montes organizam-se à volta de um pátio, com grades de ferro salientes nas janelas. Barrancos olha para a Andaluzia: na fala, nos costumes e nas casas com varandas e grades nas janelas baixas.",
+   "materiais": [
+    "taipa",
+    "pedra",
+    "cal"
+   ],
+   "elementos": [
+    "pátio",
+    "grade",
+    "abóbada"
+   ],
+   "exemplos": [
+    "Monte Branco da Serra (Moura)",
+    "Montes da Serra da Gata (Barrancos), com caminho de ronda e guarita"
+   ],
+   "concelhos": [
+    "Moura",
+    "Serpa",
+    "Barrancos",
+    "Mourão"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 5"
+  },
+  {
+   "id": "sado",
+   "zona": 6,
+   "nome": "A casa do vale do Sado e da costa alentejana",
+   "texto": "No vale do Sado há arrozais, hortas e montado, e grandes herdades com pouca gente. Na costa de areia e no Sado ainda havia casas de pescadores de caniço ou colmo, nas paredes e no telhado, ou só no telhado, com paredes de adobe e chaminé de alvenaria. Na costa alentejana encontram-se as casas mais cuidadas destas paragens.",
+   "materiais": [
+    "caniço",
+    "colmo",
+    "adobe"
+   ],
+   "elementos": [
+    "cabana de colmo",
+    "chaminé"
+   ],
+   "exemplos": [
+    "Comporta (Alcácer do Sal), com casas de colmo"
+   ],
+   "concelhos": [
+    "Alcácer do Sal",
+    "Grândola",
+    "Santiago do Cacém",
+    "Sines",
+    "Odemira"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 6"
+  },
+  {
+   "id": "campo-branco",
+   "zona": 6,
+   "nome": "A casa do Baixo Alentejo de xisto",
+   "texto": "No Baixo Alentejo, entre o Sado e Mértola, o clima seco junta as pessoas em aldeias concentradas no meio dos campos de cereal. Constrói-se com taipa e xisto, tudo caiado. Como em todo o país, sobrevivem cabanas redondas de pedra com telhado cónico, herança de tempos pré-históricos.",
+   "materiais": [
+    "taipa",
+    "xisto",
+    "cal"
+   ],
+   "elementos": [
+    "taipa",
+    "casa redonda"
+   ],
+   "exemplos": [],
+   "concelhos": [
+    "Aljustrel",
+    "Castro Verde",
+    "Ourique",
+    "Almodôvar",
+    "Mértola"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 6"
+  },
+  {
+   "id": "serra-algarvia",
+   "zona": 6,
+   "nome": "A casa da serra do Caldeirão",
+   "texto": "Na serra algarvia, a mais pobre e menos povoada, as casas são de xisto, caiadas por dentro e muitas vezes por fora, com várias divisões em fila a níveis diferentes. O telhado tem uma só água, virada para a chuva. Não há chaminé: no inverno cozinha-se na lareira e o fumo sai pelas telhas; no verão usa-se o forno de fora, junto à porta. À frente fica um terreiro calcetado, à sombra da parreira, com um banco de pedra até ao forno.",
+   "materiais": [
+    "xisto",
+    "cal"
+   ],
+   "elementos": [
+    "forno",
+    "parreira",
+    "casa redonda"
+   ],
+   "exemplos": [
+    "Cachopo e Fuseta da Serra (Tavira): construções redondas de pedra, cobertas de colmo ou telha",
+    "Quinta da Cumeada (serra do Caldeirão)"
+   ],
+   "concelhos": [
+    "Alcoutim",
+    "Loulé",
+    "Tavira",
+    "São Brás de Alportel"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 6"
+  },
+  {
+   "id": "monchique",
+   "zona": 6,
+   "nome": "A casa da serra de Monchique",
+   "texto": "Monchique é uma exceção no Algarve: chove muito e cultiva-se milho, como no norte. As casas são isoladas, de pedra à vista, caiadas só à entrada, com telhado de uma água e sem chaminé; o forno está na cozinha e a corte do gado faz parte da casa. Constrói-se com a pedra da serra, a foiaíte, e para os lados de Aljezur com xisto.",
+   "materiais": [
+    "foiaíte",
+    "xisto",
+    "cal"
+   ],
+   "elementos": [
+    "forno",
+    "corte"
+   ],
+   "exemplos": [],
+   "concelhos": [
+    "Monchique",
+    "Aljezur"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 6"
+  },
+  {
+   "id": "algarve",
+   "zona": 6,
+   "nome": "A casa do litoral e do barrocal algarvio",
+   "texto": "Não há uma casa algarvia, há maneiras de morar. No litoral e no barrocal a casa vive com os anexos: estábulo, pocilga, galinheiro com pombal, forno e eira, e um pátio à frente sombreado pela parreira. No barrocal o terraço plano, a açoteia, serve para secar figos, cereais e abóboras. A cal cobre tudo, até os terraços, e as chaminés rendilhadas são um orgulho.",
+   "materiais": [
+    "calcário",
+    "cal",
+    "tijolo"
+   ],
+   "elementos": [
+    "açoteia",
+    "chaminé algarvia",
+    "parreira",
+    "eira"
+   ],
+   "exemplos": [
+    "Ponte de Santo Estêvão (Silves)",
+    "Quatro Estradas (Lagos)",
+    "Açoteias de Porches a São Bartolomeu de Messines e até Tavira",
+    "Arenito vermelho em Silves"
+   ],
+   "concelhos": [
+    "Lagos",
+    "Vila do Bispo",
+    "Portimão",
+    "Lagoa",
+    "Silves",
+    "Albufeira",
+    "Loulé",
+    "Faro",
+    "São Brás de Alportel",
+    "Tavira",
+    "Castro Marim",
+    "Vila Real de Santo António"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 6"
+  },
+  {
+   "id": "olhao",
+   "zona": 6,
+   "nome": "A casa de açoteia de Olhão",
+   "texto": "Olhão e a Fuseta devem a sua originalidade às ligações com a costa do Magrebe. Só a partir de 1790 se fizeram ali casas de alvenaria. São retangulares, cobertas por abóbadas de tijolo sobre as quais fica o terraço, a açoteia, a que se sobe por uma escada de fora. De uma das abóbadas sai a chaminé em balão, e algumas casas de dois pisos têm um mirante no alto.",
+   "materiais": [
+    "tijolo",
+    "cal"
+   ],
+   "elementos": [
+    "açoteia",
+    "mirante",
+    "abóbada"
+   ],
+   "exemplos": [
+    "Casas de açoteia de Olhão e da Fuseta"
+   ],
+   "concelhos": [
+    "Olhão"
+   ],
+   "fonte": "Inquérito à Arquitectura Popular em Portugal, zona 6"
+  }
+ ]
+}

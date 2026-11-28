@@ -16,7 +16,7 @@ raiz = pathlib.Path(__file__).resolve().parent.parent
 CAB = ('// Notas genéricas do De Caminho («para que servia», estilos, santos, nome da terra, paisagem, história, mesa, glossário). '
        'Gerado por ferramentas/genericas_site.py a partir de comum/notas_genericas.json (base comum): não editar à mão. '
        'Textos próprios, licença CC BY 4.0.\nconst GENERICAS = ')
-LIMITE = {'tipo': 1, 'estilo': 2, 'santo': 1, 'toponimo': 1, 'paisagem': 1, 'historia': 2, 'mesa': 2, 'glossario': 8}
+LIMITE = {'tipo': 1, 'estilo': 2, 'santo': 1, 'toponimo': 1, 'paisagem': 1, 'historia': 2, 'mesa': 2, 'glossario': 8, 'casa': 1}
 
 
 def norm(s):
