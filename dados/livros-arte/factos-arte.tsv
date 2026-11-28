@@ -1084,7 +1084,189 @@ pat-Q2103718	X		índice remissivo
 pat-Q21169941	X		índice remissivo
 pat-Q2440071	X		trecho fala de São Tiago de Évora
 pat-Q25440418	X		trecho fala da praça de touros de Queluz
-pat-Q66942970	F	História da Arte Portuguesa, vol. 3, foto 86	A Casa do Paço foi construída depois de 1690 pelo bispo de Coimbra, D. João de Melo, como residência de verão. Nos seus salões encontra-se um conjunto de azulejos de grande interesse, considerado dos mais notáveis desta região.
+pat-Q25442719-fonte-monumental	X		trecho fala da fonte de Nova Orleães, outro lugar
+pat-Q25445063	F	História da Arte Portuguesa, vol. 1, p. c. 170	A igreja de Lourosa tem data certa, 912, dada por inscrição. Os seus arcos, o aparelho de grandes silhares com perpianhos e a modenatura são tão parecidos com os da catedral da Idanha que parecem obra dos mesmos canteiros.
+pat-Q25446831	X		trecho fala da capela de São Sebastião de Carvalheiras, em Braga
+pat-Q28226108	X		trecho fala da igreja matriz de Ponta Delgada, em São Miguel, não de Santa Cruz das Flores
+pat-Q2839732	X		trecho fala de pintores renascentistas, nada sobre a igreja da Póvoa
+pat-Q28679099	X		retábulo num convento de São Francisco sem localização clara
+pat-Q28680412	X		trecho fala da igreja de Fátima em Lisboa, de Pardal Monteiro
+pat-Q2882332	F	Pedro Dias, O Manuelino, p. 37	Dos paços de Évora resta a Galeria das Damas, muito maltratada com o tempo e profundamente reconstruída. Mostra forte influência mudéjar, com janelas geminadas (ajimeces) e arcos ultrapassados no topo.
+pat-Q2882332	E	Pedro Dias, O Manuelino, p. 37	mudéjar: Galeria das Damas
+pat-Q2969701	F	História da Arte Portuguesa, vol. 1, p. 196-197	O castelo de Leiria foi construído por Afonso Henriques por volta de 1135 e foi tão importante no esforço de consolidar o território que os muçulmanos o arrasaram em 1140.
+pat-Q2970726	X		trecho confuso por erros de OCR e com data que não bate com o site
+pat-Q3064721	X		só aparece num índice remissivo
+pat-Q30939332	X		trecho fala de outras igrejas azulejadas, não de Esmoriz
+pat-Q3214525	X		menção de passagem ao laboratório, sem falar do edifício
+pat-Q3267185	F	Vítor Serrão, História da Arte em Portugal, p. 81	O mosteiro de Tibães teve uma remodelação maneirista em 1628, pelo arquitecto Manuel Álvares. Levou a um vasto programa de redecoração dos seus espaços antigos.
+pat-Q3267185	F	Vítor Serrão, História da Arte em Portugal, p. 81	Frei Cipriano da Cruz, escultor beneditino, trabalhou anos em várias alas de Tibães. Na sacristia fez um impressionante ciclo de figuras alegóricas, cheias de vibração plástica.
+pat-Q3267185	E	Vítor Serrão, História da Arte em Portugal, p. 81	maneirismo: remodelação de 1628
+pat-Q3391585	X		bibliografia, a editora Universidade Aberta aparece só como referência
+pat-Q35732069	F	História da Arte Portuguesa, vol. 2, p. 334	A matriz de Moncarapacho é do pedreiro André Pilarte, que antes de 1517 trabalhou nos Jerónimos de Belém. Com Alcoutim e a Misericórdia de Tavira, formou uma escola algarvia do primeiro Renascimento, com um espaço novo.
+pat-Q35732069	E	História da Arte Portuguesa, vol. 2, p. 334	renascimento
+pat-Q372509	F	História da Arte Portuguesa, vol. 1, p. 228	Em Ermelo, o que sobrou do mosteiro dá um exemplo muito interessante, com bom apoio de documentos, do românico em Portugal. A parte visível hoje deve vir de obras do século XIII.
+pat-Q372509	E	História da Arte Portuguesa, vol. 1, p. 228	românico
+pat-Q3775726	F	História da Arte Portuguesa, vol. 2, p. 22-23	O castelo da Feira aparece no capítulo do manuelino, com a vista geral datada de cerca de 1480 (com dúvida). A organização dos seus espaços é comparada à dos palácios italianos do século XV.
+pat-Q37813269	F	História da Arte Portuguesa, vol. 3, p. 453	Norte Júnior desenhou em 1930 os interiores do Royal Cine, imitando o art déco. Benvindo Ceia, que chefiou a decoração, pintou mulheres estilizadas, grinaldas e desenhos geométricos em raios.
+pat-Q37813269	E	História da Arte Portuguesa, vol. 3, p. 453	art déco: interiores
+pat-Q3919805	F	História da Arte Portuguesa, vol. 3, p. 534	Raul Chorão Ramalho projectou este centro comercial a partir de 1949. Foi uma obra pioneira, moderna sem ser agressiva, e inaugurou uma nova fase de construção no bairro do Restelo. Os pormenores e a escala foram muito cuidados.
+pat-Q3919805	E	História da Arte Portuguesa, vol. 3, p. 534	modernismo
+pat-Q39566185	F	Vítor Serrão, História da Arte em Portugal, p. 179	A igreja foi feita entre 1729 e 1733. Tem planta guarinesca, que lembra a do santuário da Consulata, em Turim, e uma boa fachada classicista com galilé incorporada.
+pat-Q39566185	F	Vítor Serrão, História da Arte em Portugal, p. 179	Entre os que trabalharam na igreja esteve Manuel Nunes Negrão. Foi um dos empreiteiros de Ludwig nas obras da capela-mor da Sé de Évora.
+pat-Q39566185	E	Vítor Serrão, História da Arte em Portugal, p. 179	barroco: planta guarinesca
+pat-Q39713653	X		trecho fala dos Agostinhos de Estremoz
+pat-Q39713674	F	História da Arte Portuguesa, vol. 1, p. 246-247	Santo Isidoro é um templo tardio, do século XIII, de corpo e cabeceira rectangulares e tecto de madeira. Tem decoração muito pouca, só motivos geométricos simples e modilhões lisos. A fachada lembra a de Cabeça Santa, mas com óculo em vez de fresta.
+pat-Q39713674	E	História da Arte Portuguesa, vol. 1, p. 246-247	românico
+pat-Q39713705	X		só aparece num índice remissivo
+pat-Q39713726	F	Pedro Dias, O Manuelino, p. 109	Este cruzeiro, feito em pedra de Ançã, está entre os mais interessantes do género pelas imagens que mostra. Tem os símbolos dos quatro evangelistas e cenas da Paixão, e a figura de Cristo é grosseira.
+pat-Q39713743	F	Pedro Dias, O Manuelino, p. 57	Esta igreja é um exemplo tardio do estilo manuelino. Já mostra na fachada sinais do Renascimento que vinha a chegar, como os medalhões da torre dos sinos.
+pat-Q39713743	F	Pedro Dias, O Manuelino, p. 57	Do conjunto, o portal é o que mais interessa. Junta pináculos laterais ainda góticos com arcos exteriores próprios da fase manuelina.
+pat-Q39713743	E	Pedro Dias, O Manuelino, p. 57	manuelino; gótico: pináculos do portal
+pat-Q39713789	F	Vítor Serrão, História da Arte em Portugal, p. 162	O magnífico túmulo do bispo D. Manuel de Moura Manuel, de Miranda, é a melhor obra do escultor Laprade. Foi feito num espaço da capela em que já tinha trabalhado o arquitecto João Antunes.
+pat-Q40195517	F	História da Arte Portuguesa, vol. 3, p. c. 78	A Casa da Ínsua é citada como o exemplo beirão do solar campestre, a casa-mãe de uma família nobre ligada à posse da terra, a par de solares do Entre Douro e Minho.
+pat-Q40215441-rua-da-sofia-402125-84298	F	História da Arte Portuguesa, vol. 2, p. 348-349	A Rua da Sofia, projectada por volta de 1535 (com dúvida), fez parte da reforma urbanística de Coimbra ligada a frei Brás de Braga. Era uma rua longa, fora de muralhas e paralela ao Mondego, com lotes para colégios e residências de estudantes.
+pat-Q40215441-rua-da-sofia-402137-84308	F	História da Arte Portuguesa, vol. 2, p. 348-349	A Rua da Sofia, projectada por volta de 1535 (com dúvida), fez parte da reforma urbanística de Coimbra ligada a frei Brás de Braga. Era uma rua longa, fora de muralhas e paralela ao Mondego, com lotes para colégios e residências de estudantes.
+pat-Q42755204	F	História da Arte Portuguesa, vol. 3, foto 222	O bloco da Carvalhosa foi projectado em 1945 por Arménio Losa, Arménio Taveira e Cassiano Barbosa. Foi obra inovadora na construção privada, pelo bom aproveitamento do lote e pela nova relação com a rua.
+pat-Q42755204	E	História da Arte Portuguesa, vol. 3, foto 222	modernismo
+pat-Q42755254	X		trecho fala de azulejos em outras igrejas, sem citar a da Foz
+pat-Q48865023	X		trecho fala de retábulos de Beja, Ferreira do Alentejo e Évora
+pat-Q48869233	F	História da Arte Portuguesa, vol. 3, p. 413	A Real Fábrica das Sedas e Anexas tinha aulas de «debuxo» para formar artífices. A Fábrica do Rato foi-lhe anexada em 1779.
+pat-Q4892877	X		trecho fala do paço de Vila Viçosa, não do de Guimarães
+pat-Q4999612	X		só legenda de fotografia do interior, sem informação
+pat-Q5049757	X		trecho confuso por OCR e com datação que não bate com o site
+pat-Q5049782	F	Pedro Dias, O Manuelino, p. 46	No ano de 1513 estava a trabalhar nas obras deste castelo um mestre biscainho, Pêro Lopes.
+pat-Q5049786	X		trecho fala de outro castelo e só tem legenda da planta
+pat-Q5049815	F	História da Arte Portuguesa, vol. 1, p. 396-397	O castelo de Penedono tem planta triangular e é um exemplo em escala menor: junta uma defesa mais virtual à habitação permanente, com o interior todo organizado para funções de paço.
+pat-Q5049818	F	História da Arte Portuguesa, vol. 2, p. 308-309	Por volta de 1450 um arquitecto discípulo de Michelozzo fez os portais e a galeria com colunas proto-jónicas do castelo de Porto de Mós. Terá sido a primeira construção à maneira da antiga Roma no Portugal de Quatrocentos.
+pat-Q5049818	E	História da Arte Portuguesa, vol. 2, p. 308-309	renascimento: portais e galeria
+pat-Q5050437	F	Pedro Dias, O Manuelino, p. 68	Este castelo é muito curioso, porque se liga à igreja matriz de uma maneira rara. As muralhas são mais baixas do que nos castelos medievais, com ameias largas e torres redondas, algumas de remate cónico.
+pat-Q5117977	X		trecho fala de Santarém e do Porto, não de Ponta Delgada
+pat-Q5120699	X		só aparece numa lista de colaboradores de um arquitecto, nada sobre o edifício
+pat-Q5166189	X		trecho fala do convento de São Francisco do Recife
+pat-Q5394084	F	História da Arte Portuguesa, vol. 2, p. 396-397	Em 1595 Nicolau de Frias deu o seu parecer sobre as obras necessárias no chafariz d'El Rei e noutros de Lisboa. Propôs dar-lhes dignidade com materiais nobres e melhores acessos.
+pat-Q54475085	X		trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa
+pat-Q54481410	X		trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa
+pat-Q54566003	X		trecho fala da capela de Santa Catarina em Roma
+pat-Q54822652	X		trecho fala da capela dos Reis Magos de São Marcos, em Coimbra
+pat-Q56650348	F	História da Arte Portuguesa, vol. 2, p. 232	O Seminário Maior de Coimbra guarda o painel do Calvário, que pertenceu a um retábulo com três registos sobre a vida da Virgem e a infância e a Paixão de Cristo. Foi obra de oficina, onde Vasco Fernandes ainda era jovem.
+pat-Q570538	F	História da Arte Portuguesa, vol. 1, p. 63	Os motivos pintados nos esteios da anta de Antelas são conhecidos por um desenho de Veiga Ferreira e Abel Viana, publicado em 1957.
+pat-Q5764072	F	História da Arte Portuguesa, vol. 2, p. c. 80	No tempo de D. Manuel, Lisboa sofria com a falta de água e houve a preocupação de consertar os principais chafarizes, entre eles o dos Cavalos e o d'El Rei.
+pat-Q5994060	F	Pedro Dias, O Manuelino, p. 26	A igreja matriz da Batalha foi projectada por Mateus Fernandes, mas a morte impediu-o de a acabar, e o filho do mesmo nome dirigiu a maior parte da obra.
+pat-Q5994060	F	Pedro Dias, O Manuelino, p. 26	Muito alterada, a igreja ainda conserva o corpo e a capela-mor abobadada. Nos cantos do topo da nave vêem-se os arranques das nervuras de uma abóbada que nunca se fez.
+pat-Q5994187	X		trecho fala da igreja de São Tiago de Évora
+pat-Q5994200	X		trecho nem menciona a igreja
+pat-Q5994256	X		trecho fala da igreja de São João Baptista de Moura
+pat-Q5994264	F	Vítor Serrão, História da Arte em Portugal, p. 51	Em São Julião de Setúbal, o pintor António de Aguilar Osório fez uma decoração brutesca numa parte do interior da igreja.
+pat-Q5994288	X		menção de passagem, num trecho com OCR quase ilegível
+pat-Q5994314	F	Vítor Serrão, História da Arte em Portugal, p. 67	O tecto de caixotões da igreja foi pintado em 1693 por Manuel de Freitas Padrão, de Guimarães. Mostra passos da vida de São Vicente e deixa já ver paisagens.
+pat-Q5994320	F	Vítor Serrão, História da Arte em Portugal, p. 155	Por volta de 1690, o arquitecto Antunes traçou obras para a igreja do convento do Louriçal, numa busca de ir além do estilo chão.
+pat-Q5994351	F	Vítor Serrão, História da Arte em Portugal, p. 246	A igreja do hospital tem um tecto pintado com arquitecturas fingidas em perspectiva, da mesma mão que pintou a Biblioteca Joanina de Coimbra. Nos altares há três telas da Vida da Virgem.
+pat-Q6033898	F	Pedro Dias, O Manuelino, p. 107	O museu tem uma Deposição de Cristo no Túmulo em escultura nórdica. Sem grande qualidade, é típica de uma corrente que gostava do teatral e do dramático, vinda já do século XV.
+pat-Q60377754	X		trecho fala do cine-teatro do Casino Estoril
+pat-Q62392226	X		trecho fala da igreja de São Tiago de Évora
+pat-Q63062162	X		trecho fala da capela de Nossa Senhora da Conceição de Guimarães
+pat-Q63203860	X		trecho fala de pinturas em São Roque, sem relação com a capela
+pat-Q63203917	X		trecho fala de pinturas em São Roque, sem relação com a capela
+pat-Q63977728	F	História da Arte Portuguesa, vol. 3, p. 158-159	O chafariz da Junqueira foi projectado em 1820 pelo arquitecto Honorato, que o autor considera um chafariz modesto.
+pat-Q65038078	X		só aparece num índice remissivo
+pat-Q65165821	X		trecho fala da Quinta da Piedade da Póvoa de Santa Iria
+pat-Q65166891	X		trecho fala de Santa Clara-a-Velha de Coimbra
+pat-Q65665711	F	Vítor Serrão, História da Arte em Portugal, p. 108	A matriz de São João das Lampas tem azulejos de padrão com registos figurativos, datados de 1665.
+pat-Q66693463	X		só aparece num índice remissivo
+pat-Q66813007	X		trecho fala de uma capela de outra vila, com palácio e casa dos Ribafria
+pat-Q66813050	X		trecho fala de casas de Viana do Castelo
+pat-Q66813086-outeiro-dos-riscos-2-408314-83314	F	História da Arte Portuguesa, vol. 1, p. 48	O Outeiro dos Riscos é citado entre os sítios de gravuras rupestres onde a rocha foi por vezes preparada antes de gravar e a composição foi pensada. Estes lugares ficam em geral a meia encosta ou no alto dos montes.
+pat-Q66813086-outeiro-dos-riscos-2-408332-83315	F	História da Arte Portuguesa, vol. 1, p. 48	O Outeiro dos Riscos é citado entre os sítios de gravuras rupestres onde a rocha foi por vezes preparada antes de gravar e a composição foi pensada. Estes lugares ficam em geral a meia encosta ou no alto dos montes.
+pat-Q66813110	F	Vítor Serrão, História da Arte em Portugal, p. 195	O retábulo de talha do hospital da Misericórdia de Beja é dos que seguiram de propósito o rococó, nas obras mais avançadas da talha da região.
+pat-Q66813110	E	Vítor Serrão, História da Arte em Portugal, p. 195	rococó: retábulo
+pat-Q66813158	X		lista de exemplos sem dizer nada sobre a casa
+pat-Q66813187	X		trecho fala de muralha e estaleiros de Lisboa
+pat-Q66813199	X		trecho fala da Casa da Torre de Castro, em Carrazedo
+pat-Q66813286	X		só aparece num índice remissivo
+pat-Q66813429	X		trecho fala da Casa de Vila Boa de Quires, em Marco de Canaveses
+pat-Q66813454	X		trecho fala de Outeiro Seco, em Chaves
+pat-Q66813469	X		trecho vago e sem localizar bem a igreja de Linhares
+pat-Q66813495	X		bibliografia
+pat-Q66813502	F	Vítor Serrão, História da Arte em Portugal, p. 251	O tecto de caixotões da igreja de Avantos foi pintado em 1773 por Damião de Bustamante, um pintor modesto natural de Valladolid.
+pat-Q66813552	X		só aparece num índice remissivo
+pat-Q66813571	X		trecho fala da capela das Almas de Ferreira do Alentejo
+pat-Q66813573	X		trecho fala da Quinta do Prado do Porto
+pat-Q66813654	F	Vítor Serrão, História da Arte em Portugal, p. 211	Os azulejos da igreja são de 1753 e saíram da oficina de Policarpo, que pintou as obras de misericórdia, oito, para equilibrar as cenas. Mostram já a evolução para o gosto rococó.
+pat-Q66813654	E	Vítor Serrão, História da Arte em Portugal, p. 211	rococó: azulejos
+pat-Q66813726	X		trecho fala da gruta do Escoural
+pat-Q66813730	X		trecho sobre o chafariz de Lisboa, não de Évora
+pat-Q66813777	X		só aparece num índice remissivo
+pat-Q66813787	F	Pedro Dias, O Manuelino, p. 80	A capela-mor da Misericórdia de Redondo tem uma cobertura muito interessante, com arcaria curva e combados em forma de grandes pétalas.
+pat-Q66813787	E	Pedro Dias, O Manuelino, p. 80	manuelino: abóbada da capela-mor
+pat-Q66813814	F	História da Arte Portuguesa, vol. 3, p. 76	Esta igreja vilaviçosense, de 1756, aparece como exemplo do barroco regional alentejano. É mais singela do que a igreja de Elvas dedicada ao Senhor Jesus da Piedade.
+pat-Q66813814	E	História da Arte Portuguesa, vol. 3, p. 76	barroco
+pat-Q66813817	X		trecho fala de uma Igreja da Esperança desaparecida, em Beja
+pat-Q66813846	X		trecho fala de um painel de Almada Negreiros, nada sobre uma casa de Faro
+pat-Q66813866	F	História da Arte Portuguesa, vol. 2, p. 82	O pelourinho de Loulé foi um dos destruídos pelos liberais a partir de 1834, que viam nos pelourinhos símbolos de tirania.
+pat-Q66813893	F	História da Arte Portuguesa, vol. 2, p. 18-19	O portal da matriz de Portimão mostra como se espalhou o gótico final da Batalha, no tipo chamado «decorado».
+pat-Q66813893	E	História da Arte Portuguesa, vol. 2, p. 18-19	gótico: portal
+pat-Q66813957	F	História da Arte Portuguesa, vol. 2, p. 316-317	Um contrato de 1524, feito em Lamego com o pintor Henrique Fernandes, de Viseu, encomendou a pintura do retábulo desta igreja. A talha era do entalhador Arnao de Carvalho.
+pat-Q66813991-igreja-de-sao-vicente	X		trecho fala de São Vicente de Sousa, em Felgueiras
+pat-Q66814018	X		não é claro se os paços do concelho citados são os de Pinhel
+pat-Q66814141	F	Vítor Serrão, História da Arte em Portugal, p. 215	Os azulejos da capela de São Jacinto do Coto, nas Caldas, são atribuídos pelo estilo a uma mesma oficina de azulejaria barroca.
+pat-Q66814141	E	Vítor Serrão, História da Arte em Portugal, p. 215	barroco: azulejos
+pat-Q66814157	X		bibliografia
+pat-Q66814175	F	História da Arte Portuguesa, vol. 2, p. 86-87	O pelourinho de Pedrógão Grande tem foral de 1513. Sobre um ábaco quadrado assenta uma enorme esfera armilar, rematada por uma pequena pinha torsa.
+pat-Q66814177	X		trecho fala da obra de Policarpo de Oliveira Bernardes em geral, sem citar Peniche
+pat-Q66814235	F	Vítor Serrão, História da Arte em Portugal, p. 207	Esta ermida fica ao pé do solar de D. Carlos. Os seus azulejos contam milagres da santa e têm frisos à volta feitos pelo Mestre P.M.P.
+pat-Q66814241	X		trecho fala da capela de Nossa Senhora dos Remédios de Santos-o-Velho
+pat-Q66814281	F	Vítor Serrão, História da Arte em Portugal, p. 116	O palácio tem duas salas com silhares de azulejo ornamentais, cheios de elementos de acanto que vêm da decoração tradicional de tectos.
+pat-Q66814281	E	Vítor Serrão, História da Arte em Portugal, p. 116	barroco: azulejos
+pat-Q66814307	X		trecho cortado e confuso sobre o que a garagem marca
+pat-Q66814309	X		trecho trata do palácio quinhentista de D. João III, com datação que não bate com o site
+pat-Q66814346	X		só aparece num índice remissivo
+pat-Q66814356	X		trecho fala da capela de São Roque na igreja de Lisboa
+pat-Q66814358	X		trecho confuso por OCR, sem dados claros sobre o paço
+pat-Q66814399	X		citação de passagem, não se percebe o que diz da pia
+pat-Q66814401	X		trecho fala de Santa Engrácia e outras obras de Lisboa
+pat-Q66814405	X		trecho fala de Santa Engrácia e outras obras de Lisboa
+pat-Q66814445	F	Vítor Serrão, História da Arte em Portugal, p. 213	Os azulejos da quinta são dos que mostram a colaboração de Teotónio dos Santos e Valentim de Almeida, sob a direcção do Mestre P.M.P.
+pat-Q66814445	E	Vítor Serrão, História da Arte em Portugal, p. 213	barroco: azulejos
+pat-Q66814451	F	História da Arte Portuguesa, vol. 2, p. 82	O pelourinho de Sintra foi destruído por particulares.
+pat-Q66814480	F	História da Arte Portuguesa, vol. 2, p. 476-477	A capela guarda um grande Pentecostes, pintura maneirista de uma série em que há outro, no antigo Seminário de Santarém.
+pat-Q66814480	E	História da Arte Portuguesa, vol. 2, p. 476-477	maneirismo: pintura
+pat-Q66814487	X		atribuição do arquitecto cortada no trecho
+pat-Q66814505	X		trecho fala dos obeliscos do Bom Jesus, em Braga
+pat-Q66814507	F	História da Arte Portuguesa, vol. 2, p. 88-89	O pelourinho de Povos é dos de coluna dividida por um anel, trabalhada em estrias torsas e cheia de rosetas e ramagens, ao contrário dos de pinha cónica lisa.
+pat-Q66814593	F	História da Arte Portuguesa, vol. 2, p. 86-87	O pelourinho de Cabeço de Vide tem foral de 1512 e uma pinha em cogulho vegetalista, apoiada num fuste de seis faces.
+pat-Q66814599	X		só aparece num índice remissivo, ligado a Alcácer do Sal
+pat-Q66814624	F	História da Arte Portuguesa, vol. 3, foto 76	A capela do Calvário de Nisa tem corpo cilíndrico e cúpula em meia esfera, e é exemplo do primeiro classicismo alentejano, de planta centralizada.
+pat-Q66814785	X		menção de passagem à escola, sem falar do edifício
+pat-Q66814910	F	História da Arte Portuguesa, vol. 1, p. 54	A gruta da Marmota tem um nível de enterramento megalítico do Neolítico Final, onde os mortos eram acompanhados de ocre vermelho.
+pat-Q66814917	F	Pedro Dias, O Manuelino, p. 109	O cruzeiro do Cartaxo é um deslumbrante exemplo da técnica decorativa manuelina. As imagens, mais arcaicas, perdem-se na delicadeza do rendilhado e nos emblemas de D. Manuel.
+pat-Q66814917	E	Pedro Dias, O Manuelino, p. 109	manuelino
+pat-Q66815073	X		trecho fala da ermida de São Sebastião da Moita
+pat-Q66815129	F	História da Arte Portuguesa, vol. 1, p. 48	A Laje das Fogaças é um dos poucos sítios de arte rupestre com figuras de animais e de pessoas. Quase sempre dominam os sinais abstractos.
+pat-Q66815135	X		trecho fala da Casa da Torre de Castro, em Carrazedo
+pat-Q66815148	F	História da Arte Portuguesa, vol. 2, p. 82	O pelourinho de Castro Laboreiro foi destruído pelos liberais a partir de 1834, que o viam como símbolo de tirania.
+pat-Q66815187	F	História da Arte Portuguesa, vol. 3, p. c. 78	O solar de Bertiandos acentua as linhas horizontais e tem decoração sóbria. O que mais se nota é a imponente escadaria nobre, que sai do centro da casa.
+pat-Q66815435	F	História da Arte Portuguesa, vol. 2, p. 157	Um escultor de Coimbra fez este túmulo entre 1439 e 1440. A arca vem assinada e datada, e mostra a Anunciação, os símbolos dos evangelistas e várias figuras da Virgem.
+pat-Q66815449	X		trecho fala de estátuas de guerreiros castrejos, não da inscrição
+pat-Q66815576	F	História da Arte Portuguesa, vol. 1, p. 310-311	No portal principal há um animal híbrido, com corpo de lagarto e cauda que acaba em cabeça de serpente, a tentar mordê-la. Representa o mal a destruir-se a si próprio e protegia a entrada.
+pat-Q66815576	E	História da Arte Portuguesa, vol. 1, p. 310-311	românico: portal
+pat-Q66815611	X		trecho fala do pelourinho de Arcos de Valdevez
+pat-Q66815653	X		trecho fala de paços da Beira Baixa, sem localizar a casa de Viseu
+pat-Q66815907	F	Vítor Serrão, História da Arte em Portugal, p. 118	Esta igreja foi construída de raiz em 1642, dentro da fortaleza de São João Baptista. Tem frontaria de proporções atarracadas, de gosto militar e popular, e um amplo espaço interior.
+pat-Q66815984	X		trecho fala da igreja do Socorro de Lisboa
+pat-Q66815993	X		só citada numa lista de conjuntos de azulejos
+pat-Q66816004	X		trecho fala da igreja de São Pedro de Alcântara, em Lisboa
+pat-Q66816015	X		trecho fala de painéis de azulejo de Jorge Colaço, nada sobre a casa
+pat-Q66816107	X		trecho fala da capela dos Reis Magos de São Marcos, em Coimbra
+pat-Q66941802	X		bibliografia
+pat-Q66941991	F	Pedro Dias, O Manuelino, p. 72	O Paço de Sub-Ripas tem um belo portal delimitado por fortes calabres, como as casas dos Cunhas e dos Alpoins.
+pat-Q66941991	E	Pedro Dias, O Manuelino, p. 72	manuelino: portal
+pat-Q66942404	X		trecho cortado, sem dados claros sobre o paço
+pat-Q66942503	X		trecho fala da Casa das Colunas de Mafra
+pat-Q66942510	F	Pedro Dias, O Manuelino, p. 71	A igreja matriz de Ega, da Ordem Militar de Cristo, é obra de um jovem construtor natural da Batalha, morto no fim de 1521, que fez também o Claustro do Silêncio de Santa Cruz.
+pat-Q66942547	X		trecho fala de esculturas quatrocentistas, sem citar a capela
+pat-Q66942619	X		trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa
+pat-Q66942689	X		trecho fala da capela de Nossa Senhora da Conceição de São Roque, em Lisboa
+pat-Q66942970	F	História da Arte Portuguesa, vol. 3, foto 86	A Casa do Paço foi mandada erguer, depois de 1690, por D. João de Melo, bispo de Coimbra, para ali passar o verão. Nos salões veem-se azulejos de grande interesse, que o autor destaca neste edifício.
 pat-Q66943618	X		O trecho fala de uma igreja da Assunção em Cascais, não de Tentúgal.
 pat-Q66944498	X		O trecho refere o convento de Santo António da Lourinhã, não o de Penela.
 pat-Q66952025	X		O trecho fala de um cálice da capela com este nome em Aveiro, outro lugar.
@@ -1114,7 +1296,7 @@ pat-Q7126267	F	História da Arte Portuguesa, vol. 1, p. 161	Os capitéis do Pal�
 pat-Q7199605	F	História da Arte Portuguesa, vol. 1, p. 238-239	O museu guarda os poucos vestígios da primeira igreja do mosteiro beneditino de São Salvador de Fonte Arcada, fundado em 1067, antes de o templo ser totalmente refeito no século XIII.
 pat-Q7282050	X		Trecho é bibliografia, sem informação sobre o museu.
 pat-Q73760615	X		O trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa.
-pat-Q73763549	F	História da Arte Portuguesa, vol. 3, p. 449	Raul Lino decorou os interiores da Casa dos Penedos em 1920-1922, com estilização de motivos ao gosto de Pillement e pilastras neoclássicas. Fez frescos para a sala de jantar e para o tecto da sala de baile.
+pat-Q73763549	F	História da Arte Portuguesa, vol. 3, p. 449	Raul Lino decorou os interiores da Casa dos Penedos ao gosto de Pillement, com pilastras e entablamento neoclássicos. Fez frescos para a sala de jantar e para o tecto da sala de baile.
 pat-Q73766683	F	História da Arte Portuguesa, vol. 3, p. 131	O Palácio Centeno, em Lisboa, tem painéis de azulejos de tema mitológico, com cenas da Vida de Diana.
 pat-Q73768483	X		O trecho fala do chafariz d'El Rei de Lisboa, não do de Almeida.
 pat-Q73768692	X		O trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa.
@@ -1123,13 +1305,214 @@ pat-Q73772314	X		O trecho fala da igreja de São João Baptista em Angra do Hero
 pat-Q73772870	X		Trecho sobre azulejo em geral; Real não é tratado.
 pat-Q73773003	X		O trecho fala do convento dos Capuchos de Loures, outro lugar.
 pat-Q73852185	X		Trecho é bibliografia, sem informação sobre a Câmara de Silves.
-pat-Q7402284	F	Vítor Serrão, História da Arte em Portugal, p. 169	A igreja de São Vicente, em Braga, é apontada como exemplo de fachada-retábulo, uma frontaria desenhada como um retábulo, característica do barroco joanino.
-pat-Q74473719	F	Vítor Serrão, História da Arte em Portugal, p. 249	O tecto da igreja de Nossa Senhora dos Remédios de Castro Verde foi pintado em 1732-1733, mas já desapareceu. O mesmo pintor fez os tectos do grande santuário de Castro Verde.
+pat-Q7402284	F	Vítor Serrão, História da Arte em Portugal, p. 169	São Vicente, em Braga, é dado como exemplo de fachada-retábulo: a frontaria foi pensada como um altar de talha, solução própria do barroco joanino.
+pat-Q74473719	F	Vítor Serrão, História da Arte em Portugal, p. 249	Um tecto pintado para a igreja de Nossa Senhora dos Remédios, em Castro Verde, data de 1732-1733 e perdeu-se. O pintor trabalhara pouco antes nos tectos do grande santuário da vila.
 pat-Q74473728	X		O trecho fala da capela-mor da igreja de Santa Justa de Lisboa.
 pat-Q74473824	X		Trecho é um índice remissivo, sem informação sobre a igreja.
-pat-Q74474022	F	Vítor Serrão, História da Arte em Portugal, p. 102	Francisco Pereira da Cunha fez em 1712 o retábulo da capela de Santo António de Portel. Hoje está desmontado e guarda-se na sacristia da ermida de São Pedro, perto da vila.
+pat-Q74474022	F	Vítor Serrão, História da Arte em Portugal, p. 102	Francisco Pereira da Cunha fez, em 1712, o retábulo desta capela de Santo António em Portel. Chegou até hoje em peças soltas, que estão arrumadas numa ermida vizinha, a de São Pedro.
 pat-Q74474202	F	Vítor Serrão, História da Arte em Portugal, p. 213	A capela da Casa do Corpo Santo fazia parte do Palácio dos Cabedos, renovado por João Antunes. Tem azulejos de albarradas no pátio e cenas de montaria assinadas P. M. P. nas salas.
 pat-Q74474265	X		O trecho fala da igreja do Espírito Santo de Évora, não da de Portel.
+pat-Q74474512	X		Trecho é um índice remissivo, sem informação sobre a igreja.
+pat-Q7564030	F	História da Arte Portuguesa, vol. 3, p. 442-443	Em 1906 o Palácio Sotto Mayor foi decorado ao gosto francês e historicista: o hall, a escadaria e a sala de jantar imitam o renascimento, e há vestíbulos império e Luís XVI e um bilhar oriental. Dirigiu a decoração o arquitecto João Piloto.
+pat-Q7564030	E	História da Arte Portuguesa, vol. 3, p. 442-443	revivalismo: interiores
+pat-Q75748229	X		O trecho fala de cerâmica islâmica nos museus de Mértola e Silves, não de Albufeira.
+pat-Q75992103	X		Trecho é um índice remissivo, sem informação sobre Cela.
+pat-Q7603888	F	História da Arte Portuguesa, vol. 1, p. 158	Nos silhares muito gastos da Porta de Almedina ainda se adivinham sinais de um grande arco ultrapassado, herança da cidade muçulmana. É dos poucos vestígios dessa época que restam nas portas de Coimbra.
+pat-Q76463840	X		Nos silhares muito gastos da Porta de Almedina ainda se adivinham sinais de um grande arco ultrapassado, herdado do tempo em que Coimbra era cidade muçulmana.
+pat-Q76947343	X		O trecho fala do Banco de Portugal em Lisboa, não de Braga.
+pat-Q76948446	X		Trecho sobre guadamecis no museu de Viana, sem menção à casa.
+pat-Q76949159	X		O trecho fala da capela de Santo António de Portel, não de Pernes.
+pat-Q76949176	X		Trecho sobre um frade escultor do mosteiro de São Bento da Baía, outro lugar.
+pat-Q76953371	X		O trecho fala da igreja dos Clérigos do Porto, não de São Pedro de Vila Real.
+pat-Q76955048	F	Pedro Dias, O Manuelino, p. 86	A Casa da Alfândega do Funchal vale sobretudo pelo tecto de madeira em laçaria mudéjar, de forma octogonal alongada. Ao centro, as rosas entrelaçadas lembram os desenhos do último gótico.
+pat-Q76955048	E	Pedro Dias, O Manuelino, p. 86	mudéjar: cobertura de madeira
+pat-Q76955070	X		O trecho fala da capela das Almas de Ferreira do Alentejo, outro lugar.
+pat-Q76956199	F	História da Arte Portuguesa, vol. 1, p. 466-467	A capela guardou um pequeno cálice, hoje no Museu de Aveiro, datado dos finais do século XV. Está muito ornamentado e quase não distingue a copa, o nó e o pé.
+pat-Q76956866	X		O trecho fala do convento dos Capuchos de Loures, outro lugar.
+pat-Q76956879	F	Vítor Serrão, História da Arte em Portugal, p. 24	Neste convento das Gaeiras, o pintor André Reinoso trabalhou entre 1628 e 1630. A sua pintura foi novidade absoluta: deixou o maneirismo e adoptou o estilo tenebrista, com luz modelada.
+pat-Q76956879	E	Vítor Serrão, História da Arte em Portugal, p. 24	barroco: pintura
+pat-Q76957031	X		O trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa.
+pat-Q76957563	X		Trecho é um índice remissivo, sem informação sobre a igreja.
+pat-Q7826968	X		Trecho é um índice remissivo, sem informação sobre a torre.
+pat-Q805446	X		O trecho só cita a estátua de passagem, entre obras populares.
+pat-Q808731	X		O trecho fala da igreja de São João de Deus de Montemor-o-Novo.
+pat-Q8342497	F	História da Arte Portuguesa, vol. 1, p. c. 168	O castelo de Paderne tem uma entrada ladeada por uma torre albarrã, ou seja, uma torre saliente destacada da muralha, elemento típico das fortalezas islâmicas do Algarve.
+pat-Q83639186	X		O trecho fala da Dume sueva em geral, sem referir a igreja paroquial actual.
+pat-Q86971902	X		O trecho fala da igreja de Santa Cruz de Santarém.
+pat-Q90314963	X		Trecho é um índice remissivo, sem informação sobre a quinta.
+pat-Q90332594	X		Trecho é um índice remissivo, sem informação sobre a quinta.
+pat-Q90334724	X		O trecho está truncado e não identifica com clareza a ermida de Arroios.
+pat-Q9034352	F	História da Arte Portuguesa, vol. 1, p. 291	O castelo de Paderne tem uma torre albarrã junto à entrada, isto é, uma torre saliente construída fora da linha da muralha.
+pat-Q9034352	F	História da Arte Portuguesa, vol. 1, p. 291	O mosteiro terá sido fundado pelos Hospitalários ainda no Condado Portucalense, por doação de D. Teresa feita entre 1122 e 1128.
+pat-Q9034352	E	História da Arte Portuguesa, vol. 1, p. 291	românico: claustro
+pat-Q9088858	F	História da Arte Portuguesa, vol. 1, p. 216	Entre as torres medievais do Norte e do Centro, a Torre das Cabaças, em Santarém, é apontada como uma torre talvez de função apenas militar, sem ligação a uma igreja.
+pat-Q9088859	F	História da Arte Portuguesa, vol. 1, p. 130-131	Da Torre de Ares, em Tavira, vêm lucernas paleocristãs hoje no Museu Nacional de Arqueologia. Numa vê-se um cisne numa gaiola aberta, símbolo da alma libertada, e noutra uma raposa que ateia fogo.
+pat-Q9088941	X		O trecho fala de uma mesquita do Garb al-Andalus, não da torre de Évora.
+pat-Q917274	X		O trecho fala de um pavilhão em Queluz, não da Casa da Música do Porto.
+pat-Q92301507	X		O trecho fala do Palácio Valmor de Ventura Terra, outro edifício.
+pat-Q93901160	F	Pedro Dias, O Manuelino, p. 64	A casa dos Melo Alvim, em Viana, tem uma larga fachada ao longo da rua. As janelas do andar nobre têm belas molduras naturalistas e o topo é coroado por ameias decorativas, no início do século XVI.
+pat-Q93901160	E	Pedro Dias, O Manuelino, p. 64	manuelino: janelas do andar nobre
+pat-Q95835622	X		O trecho fala de retábulos de Setúbal e Oleiros, não do Louriçal.
+pat-Q96212224	X		O trecho fala de uma calçada na praça da República de Redondo, outro lugar.
+pat-Q96213543	X		Sem trechos para esta igreja.
+pat-Q96279018	X		O trecho não deixa claro de que vila fala; não identifica esta ermida.
+pat-Q96322698	X		O trecho fala da capela das Almas de Ferreira do Alentejo, outro lugar.
+pat-Q96739196	X		O trecho fala de Santa Eulália da Cumeeira, sem menção a Fermentões.
+pat-Q96739701	X		Trecho é bibliografia, sem informação sobre Polvoreira.
+pat-Q96741385	X		O trecho fala da capela dos Remédios de Lisboa, outro lugar.
+pat-Q96741884	X		Trecho é bibliografia, sem informação sobre Azurém.
+pat-Q96777150	X		O trecho fala de São Romão de Neiva, sem menção a Rendufe.
+pat-Q968458	X		O trecho só refere a Central Tejo como local de uma performance artística, nada sobre o edifício.
+pat-Q9695427	X		O trecho fala da capela da Rainha Santa Isabel de Estremoz.
+pat-Q9695581	X		Trecho é um índice remissivo, sem informação sobre a capela.
+pat-Q9695644	X		O trecho fala dos azulejos da capela de Nossa Senhora do Monte de Frielas, outro lugar.
+pat-Q9695712	X		O trecho fala da capela das Almas de Ferreira do Alentejo, outro lugar.
+pat-Q9696067	F	História da Arte Portuguesa, vol. 3, foto 76	A capela do Calvário de Portalegre tem corpo cilíndrico e planta em cruz grega. É apontada como exemplo alentejano de arquitectura de planta centralizada do primeiro classicismo, no século XVII.
+pat-Q9698266	F	História da Arte Portuguesa, vol. 3, p. c. 544	A capela do Calvário de Portalegre tem corpo cilíndrico e planta em cruz grega. É apontada como exemplo alentejano de planta centralizada do primeiro classicismo, no século XVII.
+pat-Q9705141	F	História da Arte Portuguesa, vol. 2, p. 86-87	O pelourinho de Cabeço de Vide é dos tempos do foral de 1512. Tem o fuste sextavado, rematado por uma pinha decorada com folhagem.
+pat-Q9739319	F	Pedro Dias, O Manuelino, p. 72	O Chafariz dos Canos é lembrado entre os edifícios manuelinos de Torres Vedras, a par do castelo e das igrejas de São Pedro e de Santiago.
+pat-Q97553523	X		O trecho fala do baptistério chamado Beatus Fons num texto antigo, não da Fonte Santa de Lisboa.
+pat-Q98714869	X		O trecho fala da capela de Santo António de Portel, não de Ferreira do Alentejo.
+pat-Q98714879	X		O trecho fala da capela de Santo António de Portel, não de Porto de Mós.
+pat-Q99244194-hospital-termal-das-caldas-da-rainha	F	Vítor Serrão, História da Arte em Portugal, p. 183	Em 1747 o engenheiro-mor Manuel da Maia ficou à frente da construção do hospital termal das Caldas, com a colaboração de Elias Sebastião Poppe.
+pat-Q99521256	X		O trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa.
+pat-Q99590929	X		O trecho fala da igreja de São Domingos de Abrantes, outro lugar.
+pat-Q99590970	X		O trecho fala de uma igreja de São Cristóvão que parece ser a de Lisboa, sem identificar Portalegre.
+pat-aguiar-da-beira-antigos-pacos-do-concelho-aguiar-da-beira	X		O trecho refere paços do concelho de uma vila que não se identifica, distinta de Aguiar.
+pat-alandroal-santa-luzia	X		O trecho fala do Forte de Santa Luzia de Elvas.
+pat-alandroal-santo-ildefonso-1	X		Trecho é um índice remissivo, sem informação sobre este local.
+pat-alcobaca-igreja-matriz-da-vestiaria-tambem-denominada-igreja-de-nossa	F	História da Arte Portuguesa, vol. 2, p. 120	No ábaco do arco triunfal da igreja da Vestiaria há duas romãs. A voltada para a nave está fechada e a voltada para a capela-mor está aberta, com os grãos à vista, imagem do ofertório da Missa.
+pat-alcobaca-igreja-matriz-da-vestiaria-tambem-denominada-igreja-de-nossa	E	História da Arte Portuguesa, vol. 2, p. 120	manuelino: arco triunfal
+pat-alenquer-convento-de-nossa-senhora-da-visitacao	F	Vítor Serrão, História da Arte em Portugal, p. 215	Há aqui um painel de azulejos com o santo a ser tentado por uma cortesã. É tema muito semelhante ao de outro painel, na capela franciscana de Santarém.
+pat-aljustrel-tholos-do-monte-do-outeiro	F	História da Arte Portuguesa, vol. 1, p. 54	O tholos do Monte do Outeiro, em Aljustrel, é um dos monumentos megalíticos de que se conhecem a planta e o corte, levantados nos estudos de Georg e Vera Leisner entre 1956 e 1968.
+pat-almada-rua-da-judiaria-silos-e-museu	X		O trecho fala da Rua da Judiaria de Lisboa, não de Almada.
+pat-almeida-igreja-de-nossa-senhora-da-assuncao-matriz-de-vale-da-mula	X		Trecho com OCR ilegível, sem referência clara a Vale da Mula.
+pat-almeida-igreja-de-santa-maria-madalena-matriz-de-cabreira	X		Trecho é bibliografia, sem informação sobre Cabreira.
+pat-amarante-igreja-de-santo-estevao-matriz-de-vila-cha-do-marao	X		Trecho é um índice remissivo, sem informação sobre esta igreja.
+pat-arganil-igreja-de-sao-pedro-matriz-de-sao-pedro-de-alva	X		Trecho é bibliografia, sem informação sobre esta igreja.
+pat-arronches-ponte-romana	X		Trecho é um índice remissivo, sem informação sobre a ponte.
+pat-avis-terrosa-1	X		O trecho fala de pintura, não deste local.
+pat-avis-terrosa-2	X		O trecho fala de pintura, não deste local.
+pat-avis-terrosa-3	X		O trecho fala de pintura, não deste local.
+pat-avis-terrosa-4	X		O trecho fala de pintura, não deste local.
+pat-avis-terrosa-5	X		O trecho fala de pintura, não deste local.
+pat-baiao-igreja-de-santa-maria-matriz-de-gove	X		Trecho é bibliografia, sem informação sobre Gove.
+pat-barcelos-igreja-de-nossa-senhora-da-conceicao-matriz-de-chouto	X		O trecho fala de azulejos de outras igrejas, sem menção a Chouto.
+pat-barcelos-passeio-dos-assentos	F	História da Arte Portuguesa, vol. 3, p. 217	O Passeio dos Assentos, em Barcelos, foi feito entre 1780 e 1783 por iniciativa da Casa de Bragança. É dado como exemplo dos jardins públicos portugueses do século XVIII.
+pat-beja-ermida-de-santo-antonio-beja	X		O trecho fala de ermidas de Faro, não de Beja.
+pat-beja-ermida-de-sao-pedro-nos-arredores-de-beja	X		O trecho fala da ermida de São Pedro de Portel, não de Beja.
+pat-beja-ermida-de-sao-sebastiao-beja	X		O trecho fala da ermida de São Sebastião de Setúbal.
+pat-borba-igreja-de-santo-antonio	X		Sem trechos para esta igreja.
+pat-braga-igreja-de-sao-pedro-matriz-de-sao-pedro-de-este	X		O trecho fala da igreja de São Pedro de Palmela, outro lugar.
+pat-braganca-atalaia-vimioso	X		O trecho fala de uma igreja da Atalaia sem a situar em Vimioso.
+pat-braganca-igreja-de-nossa-senhora-da-assuncao-matriz-de-rio-frio	X		O trecho fala da igreja de Aguiar, não de Rio Frio.
+pat-braganca-ponte-romana-outeiro-braganca	X		Trecho é um índice remissivo, sem informação sobre a ponte.
+pat-braganca-porta-do-sol	X		O trecho fala de uma Porta do Sol de outra cidade, não de Bragança.
+pat-caminha-pacos-do-concelho-caminha	X		O trecho fala de paços mudéjares de Évora e Sintra, não de Caminha.
+pat-cascais-igreja-de-nossa-senhora-dos-remedios-matriz-de-carcavelos	X		O trecho fala da igreja dos Remédios de Castro Verde.
+pat-castelo-branco-igreja-de-sao-pedro-matriz-de-escalos-de-cima	X		O trecho fala de São Pedro de Alcântara, em Lisboa.
+pat-castelo-branco-igreja-de-sao-pedro-matriz-de-salgueiro-do-campo	X		O trecho fala de São Pedro de Alcântara, em Lisboa.
+pat-chaves-igreja-de-nossa-senhora-da-assuncao-matriz-de-calvao	X		O trecho fala da igreja de Aguiar, não de Calvão.
+pat-chaves-igreja-de-nossa-senhora-da-assuncao-matriz-de-vilela-do-tamega	X		O trecho fala da igreja de Aguiar, não de Vilela do Tâmega.
+pat-chaves-igreja-de-nossa-senhora-da-conceicao-matriz-de-roriz	X		O trecho fala da igreja da Conceição de Vila Viçosa.
+pat-chaves-igreja-de-nossa-senhora-da-conceicao-matriz-de-vidago	X		O trecho fala da igreja da Conceição de Vila Viçosa.
+pat-chaves-igreja-de-santa-clara-matriz-de-sanjurge	X		O trecho fala de Santa Clara-a-Velha de Coimbra, outro lugar.
+pat-coimbra-igreja-de-sao-joao-baptista-matriz-de-brasfemes	X		O trecho fala da igreja de São João Baptista de Moura.
+pat-coimbra-igreja-de-sao-joao-baptista-matriz-de-sao-joao-do-campo	X		O trecho fala da igreja de São João Baptista de Moura.
+pat-covilha-jardim-publico-covilha	X		O trecho fala de jardins de Lisboa, Coimbra e Barcelos, sem menção à Covilhã.
+pat-crato-igreja-de-nossa-senhora-da-luz-matriz-de-vale-do-peso	X		O trecho fala da igreja de Nossa Senhora da Luz de Carnide, outro lugar.
+pat-cuba-ermida-de-sao-sebastiao-cuba	X		O trecho fala da ermida de São Sebastião de Setúbal.
+pat-dgpc-155664	X		Trecho é um índice remissivo, sem informação sobre a capela.
+pat-elvas-falcato-1	X		Trecho é um índice de nomes, sem informação sobre este local.
+pat-elvas-farisoa-1	X		Trecho é um índice remissivo, sem informação sobre este local.
+pat-estremoz-igreja-de-santo-antonio-matriz-de-arcos	X		Sem trechos para esta igreja.
+pat-estremoz-igreja-de-sao-lourenco-matriz-de-sao-lourenco-mamporcao	X		O trecho fala da igreja de São Lourenço de Carnide, outro lugar.
+pat-evora-cabanas-10	X		O trecho fala de símbolos da arte paleolítica em geral, sem menção a este local.
+pat-evora-cabanas-8	X		O trecho fala de símbolos da arte paleolítica em geral, sem menção a este local.
+pat-evora-fonte-coberta	X		O trecho fala da fonte coberta de Ourém, outro lugar.
+pat-evora-freixo-de-baixo-4	X		O trecho fala de uma torre de Freixo de Baixo perto de Amarante, outro lugar.
+pat-evora-freixo-de-baixo-5	X		O trecho fala de uma torre de Freixo de Baixo perto de Amarante, outro lugar.
+pat-evora-igreja-de-nossa-senhora-da-assuncao-matriz-de-nossa-senhora-da-tourega	X		O trecho fala da igreja da Assunção de Cascais.
+pat-evora-provenca-2	X		O trecho fala de influências na pintura de Nuno Gonçalves, sem menção a este local.
+pat-felgueiras-igreja-de-santo-estevao-matriz-de-regadas	X		O trecho fala da igreja de Santo Estêvão de Urgezes.
+pat-figueira-da-foz-casa-do-paco-ou-paco-do-bispo-de-coimbra	F	História da Arte Portuguesa, vol. 3, foto 86	Esta casa foi mandada fazer depois de 1690 por D. João de Melo, bispo de Coimbra, como residência de verão. Nos salões há azulejos de grande qualidade, elogiados por um estudioso do azulejo.
+pat-guarda-antigos-pacos-do-concelho	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-guarda-igreja-de-nossa-senhora-da-assuncao-matriz-de-cavadoude	X		O trecho fala de uma pia baptismal da Sé de Coimbra, sem menção a Cavadoude.
+pat-horta-agencia-da-caixa-geral-de-depositos	F	História da Arte Portuguesa, vol. 3, p. c. 2	A agência da Horta, de Teotónio Pereira e Pedro Botelho, é de 1983 a 1985. É uma obra contextualista: faz referência directa aos telhados dos Açores e ao perfil urbano da cidade.
+pat-idanha-a-nova-antigos-pacos-do-concelho-idanha-a-velha	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-lamego-casa-do-poco	F	Pedro Dias, O Manuelino, p. 67	Junto ao adro da Sé de Lamego, numa quelha, a Casa do Poço tem janelas manuelinas muito belas.
+pat-lamego-casa-do-poco	E	Pedro Dias, O Manuelino, p. 67	manuelino: janelas
+pat-lamego-igreja-de-sao-pedro-matriz-de-penude	X		O trecho fala de São Pedro de Alcântara, em Lisboa.
+pat-lamego-porta-do-sol-castelo	X		O trecho fala de uma Porta do Sol de outra cidade, não de Lamego.
+pat-lisboa-ermida-do-espirito-santo-santo-estevdo	X		Trecho é um índice remissivo, sem informação sobre a ermida.
+pat-lisboa-escola-secundaria-de-benfica	X		Trecho com OCR ilegível, sem dados claros sobre a escola.
+pat-lisboa-igreja-de-sao-juliao-sao-nicolau	X		O trecho fala da igreja de São Julião de Setúbal.
+pat-lisboa-paco-do-lumiar	X		Trecho com OCR muito confuso, sem facto claro sobre o Paço do Lumiar.
+pat-loures-igreja-de-santo-estevao-matriz-de-santo-estevao-das-gales	X		Trecho é um índice remissivo, sem informação sobre esta igreja.
+pat-loures-igreja-de-sao-lourenco-matriz-de-arranho	X		O trecho fala da igreja de São Lourenço de Portalegre.
+pat-marvao-casa-do-governador	X		O trecho fala de uma casa do governador numa cidade colonial.
+pat-matosinhos-sepulturas-escavadas-na-rocha	X		O trecho fala de sepulturas escavadas na rocha em geral, sem menção a Matosinhos.
+pat-miranda-do-douro-abrigo-rupestre-da-solhapa	X		Trecho é bibliografia, apenas cita um artigo sobre o abrigo.
+pat-mogadouro-igreja-de-sao-bento-matriz-de-meirinhos	X		O trecho fala da igreja de São Bento de Bragança e outras no Brasil.
+pat-mogadouro-igreja-paroquial-de-algozinho	F	História da Arte Portuguesa, vol. 1, p. 3	Nos modilhões da igreja de Algozinho aparecem o Sol e a Lua, provavelmente numa versão deformada do sentido original. Outros modilhões têm caras muito expressivas, que parecem procurar alguém com o olhar.
+pat-moncao-ponte-romanica-dos-pinheiros	X		O trecho fala da ponte românica de Coimbra.
+pat-mondim-de-basto-antigos-pacos-do-concelho-mondim-de-basto	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-mondim-de-basto-capela-das-almas	X		O trecho fala da capela das Almas de Ferreira do Alentejo.
+pat-monforte-santo-antonio-2	X		O trecho fala da capela de Santo António de Portel.
+pat-moura-igreja-de-sao-miguel-matriz-de-povoa	X		O trecho fala da igreja de São Miguel de Alfama, em Lisboa.
+pat-nisa-capela-do-calvario	X		O trecho refere a capela do Calvário em Nisa, sem certeza de ser esta.
+pat-paredes-igreja-de-sao-pedro-matriz-de-arreigada	X		O trecho fala de São Pedro de Óbidos, outro lugar.
+pat-paredes-igreja-de-sao-pedro-matriz-de-sobreira	X		O trecho fala de São Pedro de Óbidos, outro lugar.
+pat-penalva-do-castelo-casa-da-insua-tambem-conhecida-pelo-solar-dos-albuquerques-i	F	História da Arte Portuguesa, vol. 3, p. c. 78	A Casa da Ínsua é apontada como o exemplo beirão de solar campestre, a par dos grandes solares do Entre Douro e Minho, como Bertiandos.
+pat-penamacor-torre-de-vigia-penamacor	X		Trecho é um glossário de termos, sem informação sobre esta torre.
+pat-penedono-antigos-pacos-do-concelho-penedono	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-penela-convento-de-santo-antonio-incluindo-a-respectiva-cerca	X		O trecho fala do convento de Santo António da Lourinhã.
+pat-pinhel-igreja-de-sao-joao-baptista-matriz-de-moimentinha	X		O trecho fala da igreja de São João Baptista de Moura.
+pat-ponta-delgada-igreja-de-nossa-senhora-da-luz-matriz-de-fenais-da-luz	X		O trecho fala da igreja de Nossa Senhora da Luz de Carnide.
+pat-ponte-de-lima-igreja-de-santo-andre-matriz-de-santa-cruz-do-lima	X		Trecho é bibliografia, sem informação sobre esta igreja.
+pat-ponte-de-lima-igreja-de-santo-andre-matriz-de-vitorino-dos-piaes	X		Trecho é bibliografia, sem informação sobre esta igreja.
+pat-portel-igreja-de-nossa-senhora-da-assuncao-matriz-de-oriola	X		O trecho fala da igreja de Aguiar, não de Oriola.
+pat-portel-igreja-de-vera-cruz-de-marmelar	X		Trecho é um índice remissivo, sem informação sobre esta igreja.
+pat-povoa-de-lanhoso-igreja-de-santo-andre-matriz-de-friande	X		Trecho é um índice remissivo, sem informação sobre esta igreja.
+pat-redondo-capela-de-sao-goncalo-a-cerca-de-5-km-de-redondo	X		O trecho fala da capela de São Gonçalo de Amarante do Funchal.
+pat-redondo-igreja-de-nossa-senhora-da-assuncao-matriz-de-montoito	X		O trecho fala da igreja de Aguiar, não de Montoito.
+pat-reguengos-de-monsaraz-pacos-do-concelho	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-sabugal-sepulturas-escavadas-na-rocha-sortelha	X		O trecho fala de sepulturas escavadas na rocha em geral, sem menção a Sortelha.
+pat-santa-comba-dao-igreja-da-misericordia-santa-comba-dao	F	Vítor Serrão, História da Arte em Portugal, p. 194	O risco da igreja da Misericórdia de Santa Comba Dão é atribuído a um mestre de pedraria e entalhe que também superintendeu a construção da Biblioteca Joanina, em Coimbra.
+pat-santa-cruz-da-graciosa-igreja-de-santa-cruz-matriz-de-santa-cruz-da-graciosa	X		O trecho fala da igreja de Santa Cruz de Santarém.
+pat-santo-tirso-igreja-de-sao-cristovao-matriz-de-refojos-de-riba-de-ave	X		O trecho fala da igreja de São Cristóvão de Lisboa.
+pat-sernancelhe-torre-atalaia	X		O trecho fala de uma torre atalaia de Lisboa.
+pat-serpa-boa-vista	X		O trecho fala da Rua da Boa Vista, em Lisboa.
+pat-serpa-igreja-de-santa-catarina-matriz-de-quintos	X		O trecho fala da igreja de Santa Catarina do Monte Sinai, em Lisboa.
+pat-sines-monte-novo	X		O trecho fala de um abrigo na serra do Monte Novo, sem a situar em Sines.
+pat-sintra-capela-real	F	História da Arte Portuguesa, vol. 2, p. 21	A Capela Real tem um tecto de alfarge e pintura mural com um padrão que repete a pomba do Espírito Santo, a invocação do templo.
+pat-tabua-antigos-pacos-do-concelho-tabua	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-tavira-igreja-paroquial-de-sao-tiago-tavira	X		O trecho fala da igreja de São Tiago de Évora, outro lugar.
+pat-torre-de-moncorvo-antigos-pacos-do-concelho-torre-de-moncorvo	X		O trecho refere paços do concelho de uma vila não identificada.
+pat-torre-de-moncorvo-solar-dos-tavoras	X		O trecho situa o solar dos Távoras em Souro Pires, não em Torre de Moncorvo.
+pat-torres-novas-igreja-de-santo-antonio	X		Sem trechos para esta igreja.
+pat-torres-novas-villa-romana-de-cardilio	F	História da Arte Portuguesa, vol. 1, p. 108	Da villa romana de Cardílio vem um mosaico do século IV, conhecido como mosaico de Cardílio e Avita ou das Estações.
+pat-torres-novas-villa-romana-de-cardilio	E	História da Arte Portuguesa, vol. 1, p. 108	romano: mosaico
+pat-torres-vedras-igreja-paroquial-de-sao-tiago	X		O trecho fala da igreja de São Tiago de Beja.
+pat-velas-praca-da-republica-jardim-municipal-e-coreto	X		O trecho fala da praça da República de Redondo, outro lugar.
+pat-viana-do-castelo-edificio-modernista	X		O trecho fala de um edifício modernista sem o identificar em Viana do Castelo.
+pat-viana-do-castelo-igreja-de-sao-pedro-matriz-de-serreleis	X		Trecho é bibliografia, sem informação sobre esta igreja.
+pat-vila-nova-de-cerveira-igreja-de-santa-maria-matriz-de-silva	X		O trecho fala de pintores e da igreja de Santa Maria de Pontevedra.
+pat-vila-pouca-de-aguiar-sepulturas-escavadas-na-rocha	X		O trecho fala de sepulturas escavadas na rocha em geral, sem menção a este local.
+pat-vila-real-igreja-de-santo-andre-matriz-de-campea	X		Trecho é um índice remissivo, sem informação sobre esta igreja.
+pat-vila-real-igreja-de-sao-pedro-matriz-de-vale-de-nogueiras	X		O trecho fala da igreja dos Clérigos do Porto.
+pat-vila-verde-igreja-de-santa-maria-matriz-de-duas-igrejas	X		O trecho fala da igreja da Golegã, outro lugar.
+pat-vila-verde-igreja-de-santa-maria-matriz-de-turiz	X		O trecho fala da igreja da Golegã, outro lugar.
+pat-vila-vicosa-apostolos-1	X		O trecho fala de pintura em Lisboa, sem relação com este local.
+pat-vila-vicosa-apostolos-2	X		O trecho fala de pintura em Lisboa, sem relação com este local.
+pat-vila-vicosa-igreja-da-senhora-da-conceicao-antiga-igreja-de-santa-maria-do-castelo	F	Vítor Serrão, História da Arte em Portugal, p. 209	Policarpo de Oliveira Bernardes revestiu de azulejos uma das capelas laterais desta igreja, com um rico programa de arquitecturas fingidas e uma cenografia barroca bastante complexa.
+pat-vila-vicosa-igreja-da-senhora-da-conceicao-antiga-igreja-de-santa-maria-do-castelo	E	Vítor Serrão, História da Arte em Portugal, p. 209	barroco: azulejos de capela lateral
+pat-vila-vicosa-igreja-de-santa-maria-antiga-matriz-de-ciladas	X		O trecho fala da igreja de Santa Maria de Óbidos.
+pat-vila-vicosa-igreja-de-sao-joao-baptista-matriz-de-vila-boim	X		O trecho fala da igreja de São João Baptista de Angra do Heroísmo.
+pat-vimioso-igreja-de-sao-pedro-matriz-de-sao-martinho-de-angueira	X		O trecho fala de São Pedro de Óbidos, outro lugar.
+pat-vimioso-igreja-de-sao-pedro-matriz-de-silva	X		O trecho fala de São Pedro de Óbidos, outro lugar.
+pat-viseu-igreja-de-sao-pedro-matriz-de-lordosa	X		Trecho é bibliografia, sem informação sobre esta igreja.
+pat-viseu-pedralta-1	F	História da Arte Portuguesa, vol. 1, p. 63	O dólmen da Pedralta, em Cota, tem um esteio pintado, estudado por Manuel Farinha dos Santos em 1972.
 pat-Q70207922	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
 pat-Q96279022	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
 pat-Q96739740	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
