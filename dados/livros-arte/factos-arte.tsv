@@ -930,8 +930,8 @@ pat-Q1129406	F	História da Arte Portuguesa, vol. 2, p. 394-395	O claustro do co
 pat-Q113106094	F	História da Arte Portuguesa, vol. 3, p. 542	Olivais Norte (1955-1958) foi um ensaio à escala reduzida, com 40 hectares, do plano dos Olivais Sul, de 186 hectares. Os Olivais foram o laboratório definitivo da arquitectura moderna em Lisboa.
 pat-Q113106094	E	História da Arte Portuguesa, vol. 3, p. 542	modernismo
 pat-Q113485289	F	Vítor Serrão, História da Arte em Portugal, p. 262	Em 1769 André Soares riscou a igreja dos Santos Passos de Guimarães, uma peça sublime de paredes ondulantes e cenário aparatoso.
-pat-Q113485289	F	Vítor Serrão, História da Arte em Portugal, p. 262	As torres foram desfeadas pelos remates demasiado altos que o arquitecto portuense Pedro Ferreira lhes acrescentou cerca de um século depois, prejudicando o sentido original da fachada.
-pat-Q114409260	F	Vítor Serrão, História da Arte em Portugal, p. 108	O livro cita a igreja entre as que têm pintura de brutescos com temas emblemáticos, como custódias do Santíssimo Sacramento e cenas das litanias da Virgem.
+pat-Q113485289	F	Vítor Serrão, História da Arte em Portugal, p. 262	Um século mais tarde, o arquitecto portuense Pedro Ferreira juntou às torres remates demasiado altos. Isso estragou a fachada e alterou o sentido que tinha de início.
+pat-Q114409260	F	Vítor Serrão, História da Arte em Portugal, p. 108	O livro cita a igreja entre as que têm pintura de brutescos com temas emblemáticos, como custódias do Santíssimo Sacramento e litanias da Virgem.
 pat-Q10386011	X		trecho fala de São Pedro de Palmela, não de Alenquer
 pat-Q103995089	X		trecho fala de Fonte Arcada e Fafe, não do Colégio de São Paulo
 pat-Q104165595	X		trecho cita Ermelo perto de Ponte da Barca, outro local
@@ -1043,10 +1043,10 @@ pat-Q139040293	X		trecho fala da CGD do Lumiar
 pat-Q139579213	X		trecho fala da CGD do Lumiar
 pat-Q139701384	F	Vítor Serrão, História da Arte em Portugal, p. 9	De um retábulo desmembrado deste convento vêm uma tábua da Adoração dos Pastores, hoje no Museu Nacional de Arte Antiga, e ainda uma Anunciação, uma Porciúncula e três pinturas da predela.
 pat-Q1402131	F	História da Arte Portuguesa, vol. 3, p. c. 202	Vieira Portuense, quando ainda vivia em Inglaterra, deu à Feitoria Inglesa do Porto um quadro que mostra o rei Eduardo I e Leonor de Castela.
-pat-Q1497352	F	História da Arte Portuguesa, vol. 3, p. 421	Em 1940 pintaram-se frescos para o edifício do Diário de Notícias, projectado por Pardal Monteiro.
+pat-Q1497352	F	História da Arte Portuguesa, vol. 3, p. 421	O edifício do Diário de Notícias, projectado por Pardal Monteiro, recebeu frescos pintados em 1940.
 pat-Q15727585	F	Vítor Serrão, História da Arte em Portugal, p. 231	Um pintor setecentista, já viúvo, ingressou no Convento do Beato António de Xabregas. Largou então os pincéis, escreveu aí a sua longa autobiografia e viveu apenas mais nove anos.
 pat-Q1657864	F	Vítor Serrão, História da Arte em Portugal, p. 207	Uma capela lateral desta igreja tem azulejos feitos em oficina. Estão citados entre os conjuntos de referência da azulejaria barroca de azul e branco.
-pat-Q1687006	F	História da Arte Portuguesa, vol. 1, p. 92-93	A ponte de Vila Formosa, sobre a ribeira de Seda entre Ponte de Sor e Alter do Chão, ficava na via romana de Lisboa a Mérida. Está entre as que mostram melhor o modo de construir dos romanos.
+pat-Q1687006	F	História da Arte Portuguesa, vol. 1, p. 92-93	Esta ponte romana passa sobre a ribeira de Seda, na zona de Alter do Chão, e fazia parte do caminho que ligava Olisipo a Emerita. Está entre as que mostram melhor o modo de construir dos romanos.
 pat-Q1687006	E	História da Arte Portuguesa, vol. 1, p. 92-93	romano
 pat-Q17117438	F	Vítor Serrão, História da Arte em Portugal, p. 119	A igreja do Carmo foi obra da corte dos Bragança, de arquitecto desconhecido, talvez Teodósio de Frias. Usa vãos de duplo quadrado e capelas laterais sem passagens entre si.
 pat-Q17117697	F	Vítor Serrão, História da Arte em Portugal, p. 64	António de Oliveira Bernardes, grande mestre do azulejo, pintou também a óleo as grandes telas do corpo do convento, contratadas em 1696.
@@ -1084,6 +1084,52 @@ pat-Q2103718	X		índice remissivo
 pat-Q21169941	X		índice remissivo
 pat-Q2440071	X		trecho fala de São Tiago de Évora
 pat-Q25440418	X		trecho fala da praça de touros de Queluz
+pat-Q66942970	F	História da Arte Portuguesa, vol. 3, foto 86	A Casa do Paço foi construída depois de 1690 pelo bispo de Coimbra, D. João de Melo, como residência de verão. Nos seus salões encontra-se um conjunto de azulejos de grande interesse, considerado dos mais notáveis desta região.
+pat-Q66943618	X		O trecho fala de uma igreja da Assunção em Cascais, não de Tentúgal.
+pat-Q66944498	X		O trecho refere o convento de Santo António da Lourinhã, não o de Penela.
+pat-Q66952025	X		O trecho fala de um cálice da capela com este nome em Aveiro, outro lugar.
+pat-Q66952027	X		O trecho fala da capela do Santo Cristo junto aos Arcos do Jardim em Coimbra, não de Eiras.
+pat-Q67231036	X		Trecho com OCR ilegível, sem referência clara a Castelo Bom.
+pat-Q67600966	F	História da Arte Portuguesa, vol. 1, p. 380	A igreja de Barcos é citada como exemplo das igrejas do Norte onde o gosto gótico, o modelo novo, demorou a impor-se: a tradição românica manteve-se nelas até ao século XV.
+pat-Q67625200	X		O trecho fala da capela de Nossa Senhora da Conceição da igreja de São Roque, em Lisboa.
+pat-Q6787901	X		O trecho não fala da matriz da Póvoa de Varzim.
+pat-Q68157409	X		O trecho fala de São Romão de Neiva, outro lugar.
+pat-Q68158064	X		Trecho sobre pintura em Cascais, sem menção a Vide.
+pat-Q68361041	X		Trecho é um índice remissivo, sem informação sobre Castelo Melhor.
+pat-Q68660308	X		O trecho fala de outras localidades; Carragosa não é tratada.
+pat-Q68697570	X		O trecho fala de outras localidades; Izeda não é tratada.
+pat-Q6875345	F	Vítor Serrão, História da Arte em Portugal, p. 227	A igreja da Misericórdia de Braga tem um retábulo joanino, feito em 1735 para Marceliano de Araújo. Uma das telas que o integram é do pintor bracarense José Lopes da Maia.
+pat-Q6875345	E	Vítor Serrão, História da Arte em Portugal, p. 227	joanino: retábulo
+pat-Q68756520	X		Trecho sobre pintura em Lisboa, sem menção a França.
+pat-Q68759007	X		O trecho fala da capela de Santo António de Portel, não de Bragança.
+pat-Q69129677	X		O trecho fala da capela do Senhor da Boa Morte de Sendim (Miranda), outro lugar.
+pat-Q69132832	X		Trecho sobre tectos pintados no Brasil, sem menção a Bemposta.
+pat-Q69822351	X		O trecho fala da igreja do Espírito Santo de Évora, outro lugar.
+pat-Q70103555	F	História da Arte Portuguesa, vol. 1, p. 68	O Museu da Sociedade Martins Sarmento guarda o carro sacrificial de Vilela, em Paredes, uma peça da pré-história e proto-história do Norte do país.
+pat-Q70141047	X		Trecho é um índice remissivo, sem informação sobre o mosteiro.
+pat-Q70247888	X		O trecho fala da igreja de Nossa Senhora da Graça de Santarém, não de Nisa.
+pat-Q70251734	X		O trecho refere a capela do Calvário em Nisa, sem certeza de ser a de Alpalhão.
+pat-Q7111322	F	História da Arte Portuguesa, vol. 2, p. 24	O paço do castelo de Ourém foi construído entre 1450 e 1460. Seguia a arquitectura militar avançada do norte e centro-leste de Itália, com uma estrutura compacta e sistemas modernos de defesa activa.
+pat-Q7126267	F	História da Arte Portuguesa, vol. 1, p. 161	Os capitéis do Palácio Cadaval, em Évora, são do século X e terão vindo de um edifício palatino. A sua decoração geométrica transforma as folhas de acanto num reticulado quase abstracto.
+pat-Q7199605	F	História da Arte Portuguesa, vol. 1, p. 238-239	O museu guarda os poucos vestígios da primeira igreja do mosteiro beneditino de São Salvador de Fonte Arcada, fundado em 1067, antes de o templo ser totalmente refeito no século XIII.
+pat-Q7282050	X		Trecho é bibliografia, sem informação sobre o museu.
+pat-Q73760615	X		O trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa.
+pat-Q73763549	F	História da Arte Portuguesa, vol. 3, p. 449	Raul Lino decorou os interiores da Casa dos Penedos em 1920-1922, com estilização de motivos ao gosto de Pillement e pilastras neoclássicas. Fez frescos para a sala de jantar e para o tecto da sala de baile.
+pat-Q73766683	F	História da Arte Portuguesa, vol. 3, p. 131	O Palácio Centeno, em Lisboa, tem painéis de azulejos de tema mitológico, com cenas da Vida de Diana.
+pat-Q73768483	X		O trecho fala do chafariz d'El Rei de Lisboa, não do de Almeida.
+pat-Q73768692	X		O trecho fala da Caixa Geral de Depósitos do Lumiar, em Lisboa.
+pat-Q73771219	X		Trecho é um índice remissivo, sem informação sobre a igreja.
+pat-Q73772314	X		O trecho fala da igreja de São João Baptista em Angra do Heroísmo, outro lugar.
+pat-Q73772870	X		Trecho sobre azulejo em geral; Real não é tratado.
+pat-Q73773003	X		O trecho fala do convento dos Capuchos de Loures, outro lugar.
+pat-Q73852185	X		Trecho é bibliografia, sem informação sobre a Câmara de Silves.
+pat-Q7402284	F	Vítor Serrão, História da Arte em Portugal, p. 169	A igreja de São Vicente, em Braga, é apontada como exemplo de fachada-retábulo, uma frontaria desenhada como um retábulo, característica do barroco joanino.
+pat-Q74473719	F	Vítor Serrão, História da Arte em Portugal, p. 249	O tecto da igreja de Nossa Senhora dos Remédios de Castro Verde foi pintado em 1732-1733, mas já desapareceu. O mesmo pintor fez os tectos do grande santuário de Castro Verde.
+pat-Q74473728	X		O trecho fala da capela-mor da igreja de Santa Justa de Lisboa.
+pat-Q74473824	X		Trecho é um índice remissivo, sem informação sobre a igreja.
+pat-Q74474022	F	Vítor Serrão, História da Arte em Portugal, p. 102	Francisco Pereira da Cunha fez em 1712 o retábulo da capela de Santo António de Portel. Hoje está desmontado e guarda-se na sacristia da ermida de São Pedro, perto da vila.
+pat-Q74474202	F	Vítor Serrão, História da Arte em Portugal, p. 213	A capela da Casa do Corpo Santo fazia parte do Palácio dos Cabedos, renovado por João Antunes. Tem azulejos de albarradas no pátio e cenas de montaria assinadas P. M. P. nas salas.
+pat-Q74474265	X		O trecho fala da igreja do Espírito Santo de Évora, não da de Portel.
 pat-Q70207922	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
 pat-Q96279022	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
 pat-Q96739740	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
