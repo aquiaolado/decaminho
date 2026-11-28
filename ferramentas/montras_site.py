@@ -342,6 +342,10 @@ class Montras:
             self.casa = json.loads((raiz / 'dados' / 'montras' / 'casa.json').read_text(encoding='utf-8'))
         except (OSError, ValueError):
             self.casa = None
+        try:  # 28 nov 2026: «Quem nasceu / morreu em …» e «Aqui aconteceu» (ferramentas/quem_viveu_site.py)
+            self.quem = json.loads((raiz / 'dados' / 'montras' / 'quem_viveu.json').read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            self.quem = None
         self.pas = defaultdict(list)
         try:
             for x in json.loads((raiz / 'passeios' / 'indice.json').read_text(encoding='utf-8'))['d']: self.pas[x[8]].append(x)
@@ -474,6 +478,9 @@ class Montras:
         if self.casa:
             from casa_site import bloco_terra as bloco_casa
             o.append(bloco_casa(conc, self.casa, pre=pre))
+        if self.quem:
+            from quem_viveu_site import bloco_terra as bloco_quem
+            o.append(bloco_quem(conc, self.quem, pre=pre))
         o.append(self.sem_lugar(conc, pre=pre))
         o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)
