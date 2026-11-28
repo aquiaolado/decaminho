@@ -38,6 +38,7 @@
       ['Passear e ouvir', '#passear', 'Um toque e anda à vontade: ao passar perto de um sítio, a história aparece e é lida.', 1],
       ['Passeios a pé', '#ir=pe', '1 a 3 horas, em círculo, pelo centro histórico.', 1],
       ['O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'],
+      ['Roteiros de um dia', 'roteiros/', 'Fortalezas da Raia, Castelos templários do Tejo e mais de 90 dias pelo país, pela ordem certa.'],
       ['Temas por zona', 'zonas/', 'Castelos perto de Lisboa, antas perto de Évora, mosteiros perto do Porto…'],
       ['De comboio', 'estacoes/', 'O que ver a pé desde cada estação, a menos de 20 minutos.'],
       ['Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída da A1, A2, A25…'],

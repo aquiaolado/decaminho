@@ -6,7 +6,8 @@ museus, jardins e parques conhecidos, e pastelarias com doces conventuais. A rec
 (ferramentas/recolher_camada2_osm.py, porque a nuvem não chega ao Overpass) e o resultado vai para a base comum
 (comum/lugares_osm.json no asfeiras). Correr:
     python3 ferramentas/extras_site.py ../asfeiras/comum/lugares_osm.json ../asfeiras/comum/lugares_natureza.json \
-        ../asfeiras/comum/lugares_geologia.json ../asfeiras/comum/natural_pt.json ../asfeiras/comum/lugares_camaras.json ../asfeiras/comum/lugares_botanica.json
+        ../asfeiras/comum/lugares_geologia.json ../asfeiras/comum/natural_pt.json ../asfeiras/comum/lugares_camaras.json ../asfeiras/comum/lugares_botanica.json \
+        ../asfeiras/comum/lugares_guias.json
 (o segundo ficheiro, natureza e percursos, desde 14 nov 2026: ferramentas/natureza_para_comum.py; o terceiro, património
 geológico, desde 16 nov 2026: ferramentas/geologia_para_comum.py) e depois python3 ferramentas/versao_locais.py.
 Dados © contribuidores do OpenStreetMap, licença ODbL: a atribuição aparece no mapa e na privacidade.
@@ -15,7 +16,7 @@ import json, math, pathlib, sys
 
 raiz = pathlib.Path(__file__).resolve().parent.parent
 TIPOS = ['miradouro', 'cascata', 'praia_fluvial', 'arvore_notavel', 'museu', 'jardim', 'doce_conventual',
-         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque', 'centro_interpretacao', 'sitio_camara', 'sitio_botanico']
+         'percurso', 'area_protegida', 'estrada_panoramica', 'praia', 'geossitio', 'geoparque', 'centro_interpretacao', 'sitio_camara', 'sitio_botanico', 'sitio_guia']
 NATUREZA = TIPOS[7:11]
 # património geológico (comum/lugares_geologia.json, 16 nov 2026: ferramentas/geologia_para_comum.py)
 GEO_CLASSE = {'geossitio': 'Geossítio', 'monumento_natural': 'Monumento natural', 'geomonumento': 'Geomonumento',
@@ -135,6 +136,15 @@ def main():
             pl = [p['comum'] or p['cientifico'] for p in x.get('plantas', [])][:4]
             info = ' · '.join(i for i in ['melhor em ' + ', '.join(MES[m - 1] for m in sorted(x['epoca'])) if x.get('epoca') else '', ', '.join(pl), x.get('paisagem', '')] if i)
             out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index('sitio_botanico'), '', '', info, 'paisagem/#sitios'])
+    # «Recomendado nos guias» (comum/lugares_guias.json, 28 nov 2026): sítios que os guias de viagem citam e nos faltavam, localizados no OSM
+    if len(sys.argv) > 7:
+        for x in json.load(open(sys.argv[7], encoding='utf-8'))['lugares']:
+            if oficial(x): fora += 1; continue
+            t = x['tipo_lugar'] if x['tipo_lugar'] in TIPOS else 'sitio_guia'
+            osm = x.get('osm', '')
+            url = ('https://www.openstreetmap.org/' + {'n': 'node', 'w': 'way', 'r': 'relation'}[osm[0]] + '/' + osm[1:]) if osm[:1] in 'nwr' and osm else ''
+            info = ' · '.join(v for v in (x.get('tipo_nome') if t == 'sitio_guia' else '', 'Recomendado nos guias de viagem') if v)
+            out.append([x['nome'], round(x['lat'], 5), round(x['lon'], 5), TIPOS.index(t), '', '', info, url])
     # praias fluviais com Bandeira Azul (Turismo de Portugal), pela proximidade (400 m)
     for r in out:
         if r[3] == TIPOS.index('praia_fluvial') and any(math.hypot((r[1] - a) * 111000, (r[2] - b) * 87000) < 400 for a, b in ba_fluv):
