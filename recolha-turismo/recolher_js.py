@@ -8,7 +8,8 @@ import json, os, re, sys, time, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import recolher_turismo as R
 
-SITES_JS = [('ert-algarve', 'https://www.visitalgarve.pt/'), ('ert-norte', 'https://www.visitportoandnorth.travel/')]
+SITES_JS = [('ert-algarve', 'https://www.visitalgarve.pt/'), ('ert-norte', 'https://www.visitportoandnorth.travel/'),
+            ('rede-aldeiashistoricas', 'https://www.aldeiashistoricasdeportugal.com/'), ('cim-tamegasousa', 'https://www.cimtamegaesousa.pt/')]
 PAUSA = 3.0
 
 def dados_gov():
