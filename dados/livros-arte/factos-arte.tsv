@@ -252,11 +252,11 @@ pat-Q120721329	X		Os trechos falam da Igreja de Nossa Senhora da Piedade de Sant
 pat-Q130742521	F	Vítor Serrão, História da Arte em Portugal, p. 266	O entalhador bracarense José Álvares de Araújo, que também fazia desenhos de arquitectura, traçou os planos do templo dos terceiros franciscanos de Ponte de Lima.
 pat-Q1478288-palacio-nacional-da-ajuda	F	Vítor Serrão, História da Arte em Portugal, p. 233	A célebre baixela Germain divide-se hoje entre este palácio e o Museu de Arte Antiga. D. João V encomendou-a em Paris a Thomas Germain, por volta de 1724. Perdeu-se em 1755 e D. José mandou refazê-la em 1756, a François Thomas Germain.
 pat-Q1478288-palacio-nacional-da-ajuda	F	História da Arte Portuguesa, vol. 2, p. 196-197	O palácio guarda várias salvas de prata decoradas com batalhas. Numa delas, soldados armados à europeia combatem figuras de aspecto vagamente oriental.
-pat-Q1549939	F	Vítor Serrão, História da Arte em Portugal, p. 92	O retábulo da Árvore de Jessé foi feito em 1718 por Filipe da Silva e António Gomes. Aparece como exemplo da talha barroca portuguesa.
+pat-Q1549939	F	Vítor Serrão, História da Arte em Portugal, p. 92	O retábulo da Árvore de Jessé, em talha barroca, é obra de dois mestres, Filipe da Silva e António Gomes, e data de 1718.
 pat-Q1549939	E	Vítor Serrão, História da Arte em Portugal, p. 92	barroco: talha
-pat-Q1549939	F	Vítor Serrão, História da Arte em Portugal, p. 266	Manuel Pereira Campanhã fez em 1764 o retábulo da Capela de Nossa Senhora da Soledade, nesta igreja, e também as esculturas que o acompanham.
-pat-Q17117461	F	História da Arte Portuguesa, vol. 2, p. 226	O pintor flamengo Frei Carlos professou neste convento hieronimita em 1517. Pintou sobretudo para ele e para outros conventos da mesma ordem.
-pat-Q17117461	F	História da Arte Portuguesa, vol. 2, p. 92	O convento teve um porta-paz em prata branca, da década de 1510, que de todos os portais manuelinos é o que mais lembra o trabalho dos metais preciosos.
+pat-Q1549939	F	Vítor Serrão, História da Arte em Portugal, p. 266	Em 1764, Manuel Pereira Campanhã executou o retábulo e as esculturas da capela dedicada a Nossa Senhora da Soledade, dentro desta igreja.
+pat-Q17117461	F	História da Arte Portuguesa, vol. 2, p. 226	Frei Carlos, pintor de origem flamenga, professou neste convento hieronimita. A sua obra parece ter sido feita para ele e para outros conventos da mesma ordem.
+pat-Q17117461	F	História da Arte Portuguesa, vol. 2, p. 92	Do convento vem um porta-paz de prata branca, da segunda década de Quinhentos. Entre os portais manuelinos, é o que mais recorda as técnicas da ourivesaria.
 pat-Q17117463	F	História da Arte Portuguesa, vol. 2, p. 466-467	Do convento agostinho da Graça vem uma das grandes obras-primas da pintura de cavalete portuguesa: uma Madalena de grande intensidade, que mistura desejo e arrebatamento místico.
 pat-Q17117463	F	Vítor Serrão, História da Arte em Portugal, p. 231	Em 1736, o pintor Vieira fez para este convento um quadro de Santo Agostinho a pisar a heresia, hoje no Museu Nacional de Arte Antiga. É de estilo barroco romano.
 pat-Q1977280	F	Vítor Serrão, História da Arte em Portugal, p. 175	A capela-mor tem estátuas do escultor paduano Bellini, e a sua decoração em mármore foi dirigida por um mestre que também trabalhou na capela do Paço da Ribeira.
@@ -264,16 +264,217 @@ pat-Q1977280	F	Vítor Serrão, História da Arte em Portugal, p. 104	O retábulo
 pat-Q2658498	F	História da Arte Portuguesa, vol. 1, p. 186-187	No Estado Novo, o castelo e a capela românica de S. Miguel serviram de cenário em cartazes de propaganda com D. Afonso Henriques, para simbolizar o nascimento da nação.
 pat-Q2781524	F	História da Arte Portuguesa, vol. 3, p. 110-111	A talha da capela-mor, de 1745, é de Miguel Francisco da Silva e segue um desenho de Nicolau Nasoni.
 pat-Q2781524	F	História da Arte Portuguesa, vol. 3, p. 110-111	Esse retábulo tem poucos elementos de arquitectura e dá destaque à decoração: flores, grinaldas, festões e anjos.
-pat-Q4885138	F	Vítor Serrão, História da Arte em Portugal, p. 155	João Antunes fez o risco do palacete de D. Catarina de Bragança no Paço da Bemposta, em 1701.
-pat-Q4885138	F	Vítor Serrão, História da Arte em Portugal, p. 197	No vestíbulo da capela do paço há duas esculturas em pedra, uma Santa Isabel e um São João Baptista, feitas por um escultor formado em Roma.
+pat-Q4885138	F	Vítor Serrão, História da Arte em Portugal, p. 155	O arquitecto João Antunes desenhou, em 1701, o palacete que D. Catarina de Bragança mandou fazer no Paço da Bemposta.
+pat-Q4885138	F	Vítor Serrão, História da Arte em Portugal, p. 197	Dois santos de pedra, Santa Isabel e São João Baptista, ficam no vestíbulo da capela. São de um escultor que se formou em Roma.
 pat-Q5116936	F	História da Arte Portuguesa, vol. 2, p. 78-79	A fachada sul manuelina sobreviveu ao terramoto só no portal, que foi integrado na nova igreja de António Ferreira Cangalhas. Tem arco de volta perfeita, num rectângulo com remate rendilhado ao gosto do gótico final.
-pat-Q5116936	F	Pedro Dias, O Manuelino, p. 102	No tímpano do portal há um relevo com o rei D. Manuel e D. Leonor. Os autores terão vindo da escola dos Jerónimos, em Belém.
+pat-Q5116936	F	Pedro Dias, O Manuelino, p. 102	O relevo do tímpano do portal mostra D. Manuel e D. Leonor. Os artistas que o fizeram terão saído da escola de Belém, ligada aos Jerónimos.
 pat-Q5116936	E	História da Arte Portuguesa, vol. 2, p. 78-79	manuelino: portal; gótico: remate do portal
 pat-Q54565996	X		Os trechos são só bibliografia e falam de outros arquitectos e lugares; nada sobre esta igreja.
 pat-Q5994220	F	Vítor Serrão, História da Arte em Portugal, p. 197	O grupo de Cristo Crucificado entre dois anjos, que está nesta igreja, foi talhado em 1730, para Mafra, por um escultor que estudou em Roma e seguiu os modelos romanos.
 pat-Q5994220	F	História da Arte Portuguesa, vol. 3, p. c. 128	A igreja tem azulejos com o tema bíblico do Cântico dos Cânticos.
 pat-Q66814282	F	História da Arte Portuguesa, vol. 3, p. 441	A Sala de Baile do palácio foi decorada por Leandro Braga, que se inspirou numa sala de espelhos de outro palácio. Era um decorador de estilos variados.
 pat-Q66814577	X		Os trechos falam da Ordem Terceira de Faro, Coimbra e Ouro Preto, não da de Elvas.
+pat-Q66814591	F	História da Arte Portuguesa, vol. 2, p. 474-475	A igreja guarda uma bela tábua da Visitação, obra de um grande pintor religioso que trabalhava acima da média dos pintores a óleo do país e foi muito copiado.
+pat-Q66814612	X		Os trechos falam da Madalena de Olivença, de Chaves e de Lisboa, não da igreja de Monforte.
+pat-Q66814651	X		Os trechos falam do Salvador de Elvas, Serpa e Arcos de Valdevez, não de Freixo de Baixo.
+pat-Q66814660	F	História da Arte Portuguesa, vol. 3, p. c. 115	Em 1754, Frei Vilaça fez o retábulo da capela-mor do convento, que hoje já não existe.
+pat-Q66942654	F	História da Arte Portuguesa, vol. 2, p. 414	Na visão da Igreja, os humanistas podiam ser inimigos por defenderem ideias novas, como acontecia com Damião de Góis e com alguns mestres do Colégio das Artes de Coimbra.
+pat-Q66942793	X		Os trechos falam da Praça do Comércio de Lisboa, não de Coimbra.
+pat-Q66944038	X		Os trechos falam de São Miguel de Alfama, em Lisboa, não de Penela.
+pat-Q68160703	X		Bibliografia e obras de outros lugares; nenhum trecho fala da igreja de Trancoso.
+pat-Q76955643	X		Os trechos são bibliografia ou falam de retábulos de Viseu e de outros locais, sem ligação ao Convento dos Néris.
+pat-Q76957304	X		Os trechos só citam a Faculdade de Letras em bibliografias; nada sobre este edifício.
+pat-Q8342841	F	História da Arte Portuguesa, vol. 2, p. c. 484	O bispo D. Martim Afonso Mexia encomendou o retábulo da capela-mor. A grande tela do centro, algo dura, mostra a Assunção da Virgem.
+pat-Q8342841	F	História da Arte Portuguesa, vol. 2, p. 486-487	O retábulo da Capela do Santíssimo Sacramento tem telas de cerca de 1605-1606, feitas sobretudo em oficina, com ecos do estilo do Escorial.
+pat-Q9054487	F	História da Arte Portuguesa, vol. 3, p. c. 78	O palácio tem planta quadrada, com torreões nos cantos, e as quatro fachadas são todas diferentes. Destacam-se os frontões quebrados e invertidos. Os jardins descem em socalcos até ao Douro.
+pat-Q9054487	F	Vítor Serrão, História da Arte em Portugal, p. 259	Atribuem-se a Nasoni os murais de alguns salões, de tradição bolonhesa, que reflectem a sua prática de pintura cenográfica.
+pat-Q96787302	X		Os trechos falam do Salvador de Serpa e de obras de outros lugares, nada sobre Balazar.
+pat-Q96993466	X		Os trechos falam de Santa Catarina de Monsaraz e de Lisboa, não das Caldas da Rainha.
+pat-Q98429006	X		Os trechos falam de Santo André de Trobe (Galiza), de Mafra e de bibliografia; nada sobre Santiago do Cacém.
+pat-Q999002	F	História da Arte Portuguesa, vol. 3, p. 156	O antigo Terreiro do Paço mudou de nome para Praça do Comércio, em honra dos comerciantes, a classe que se queria favorecer. É a grande praça real da cidade, junto ao Tejo.
+pat-Q999002	F	História da Arte Portuguesa, vol. 3, p. c. 100	Eugénio dos Santos desenhou, por volta de 1759, uma estátua a cavalo para o meio da praça, com pedestal e dois grupos de figuras. A estátua que lá se vê é obra de Machado de Castro.
+pat-arraiolos-pinheiro-1	X		Os trechos falam de decoração de hotéis, de pintores e de outros lugares; nada sobre Pinheiro, em Arraiolos.
+pat-arraiolos-pinheiro-2	X		Os trechos falam de decoração de hotéis, de pintores e de outros lugares; nada sobre Pinheiro, em Arraiolos.
+pat-braga-cruzeiros-2-dos-campos-das-hortas-e-de-sant-ana	X		Os trechos falam de abóbadas da Sé de Braga e de bibliografia, não dos cruzeiros indicados.
+pat-evora-seminario-maior-antigo-real-colegio-de-nossa-senhora-da-purificacao	X		Os trechos falam de seminários de outras cidades (Porto, Coimbra, Braga); nada sobre o de Évora.
+pat-matosinhos-igreja-do-salvador-matriz-de-lavra	X		Os trechos falam do Salvador de Elvas, Serpa e Arcos de Valdevez; nada sobre Lavra.
+pat-sintra-quinta-do-marques-em-belas-incluindo-o-palacio-e-ainda-uma-c	X		Os trechos falam da Quinta do Marquês de Pombal, que parece ser a de Oeiras; não é claro que seja a de Belas.
+pat-Q102047359	X		Os trechos falam de azulejos e retábulos de outros lugares; nenhum fala de Celeirós.
+pat-Q102315947	X		Os trechos falam de azulejos e retábulos de outros lugares; nenhum fala de Navarra.
+pat-Q102322310	X		Os trechos são índices e obras de outros lugares; nada sobre a igreja de Penso.
+pat-Q10300360	X		Os trechos falam de outras igrejas da Conceição (Lisboa, Vila Viçosa, Atouguia); não se refere a de Faro.
+pat-Q10300426	F	Vítor Serrão, História da Arte em Portugal, p. 126	Esta igreja é a peça-chave das igrejas de planta centralizada do tempo da Restauração. Foi desenhada por João Nunes Tinoco como celebração das vitórias portuguesas contra os castelhanos.
+pat-Q10300527	F	Pedro Dias, O Manuelino, p. 21	A capela-mor é sóbria e faz pensar em obra de Juan Guas na Cartuja del Paular. O arco triunfal assemelha-se a uma porta da Catedral de Toledo, a da escada de D. Pedro Tenório.
+pat-Q10300527	F	Pedro Dias, O Manuelino, p. 102	Foi o mestre Mateus Fernandes quem dirigiu a obra manuelina. Na torre esbelta e original, por fora, estão em tamanho natural o anjo Gabriel e a Virgem, na cena da Anunciação.
+pat-Q10300527	E	História da Arte Portuguesa, vol. 2, p. 44-45	manuelino
+pat-Q10300607	X		Os trechos falam do relicário de Santa Bárbara de Nexe e de Santa Bárbara da Terceira, não de Santa Maria.
+pat-Q10300956	F	História da Arte Portuguesa, vol. 3, p. 126-127	Os azulejos da capela-mor desta igreja são obra do pintor-azulejador Nicolau de Freitas e estão assinados e datados de 1734. Foi uma das suas obras datadas mais antigas.
+pat-Q10356322	F	Vítor Serrão, História da Arte em Portugal, p. 12	A capela da Quinta guarda quatro telas barrocas que mostram milagres de Cristo. Pertencem à fase de um pintor seiscentista de Lisboa e os historiadores ainda as não estudaram a fundo.
+pat-Q10356322	F	Vítor Serrão, História da Arte em Portugal, p. 225	Na Quinta da Cardiga está hoje um grande Calvário pintado a óleo, muito parecido com o Calvário dos Cardais, e feito pelo mesmo pintor barroco que fez uma boa Última Ceia.
+pat-Q10368299	F	Pedro Dias, O Manuelino, p. 80	A igreja tem nave única coberta por abóbada de nervuras. É uma das igrejas de Vila Viçosa que seguem esse modelo, numa fase já muito avançada do estilo manuelino.
+pat-Q10368299	E	Pedro Dias, O Manuelino, p. 80	manuelino: abóbada
+pat-Q10368299	F	História da Arte Portuguesa, vol. 3, p. 124-125	Dentro desta igreja há uma capela dedicada ao Senhor do Santo Nome de Jesus, com azulejos setecentistas. O livro conta-a entre os conjuntos azulejares do barroco do século XVIII.
+pat-Q10383768	X		trechos falam do Palácio da Pena, da Torre do Relógio de Lisboa e só citam a de Caminha de passagem, sem a descreverem
+pat-Q10383770	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre a torre da Figueira da Foz
+pat-Q10383773	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Alegrete
+pat-Q108279206	X		trechos falam da Capela dos Mareantes de Caminha, não desta capela de Gaia
+pat-Q110124444	X		trechos tratam de outras torres do relógio e nada dizem sobre Arruda dos Vinhos
+pat-Q110884344	X		trechos falam da Capela de São João Baptista em São Roque e da escola de Mafra, não da Capela de Ribamar
+pat-Q11905732	F	Vítor Serrão, História da Arte em Portugal, p. 209	O ciclo de azulejos da Misericórdia é deslumbrante. Foi feito por Policarpo de Oliveira Bernardes, a partir de modelos do pai, António, e forma uma obra de arte total com o tecto brutescado de Manuel Gomes.
+pat-Q11905732	F	Vítor Serrão, História da Arte em Portugal, p. 92	O retábulo-mor, de 1718, é do escultor Ambrósio Coelho e é um dos mais importantes da época. Tem estatuária barroca, como a Visitação da Virgem e São Joaquim e Sant'Ana. Os altares colaterais são de 1719.
+pat-Q11905732	E	Vítor Serrão, História da Arte em Portugal, p. 92	barroco: talha; barroco: azulejos
+pat-Q120559115	X		trechos falam do Colégio dos Jesuítas de Santarém e do Liceu de Beja; nada sobre este colégio
+pat-Q122235584	X		trechos falam de São Domingos de Castelo, Abrantes ou Guimarães, não de Coimbra
+pat-Q124711507	X		trechos falam do Convento da Trindade de Lisboa, não de Santarém
+pat-Q124958849	F	História da Arte Portuguesa, vol. 2, p. 242	O retábulo da Santíssima Trindade foi pintado para este convento, com uma Transfiguração de ecos de Rafael. Hoje o conjunto completo está no Museu Nacional de Arte Antiga.
+pat-Q124958849	F	História da Arte Portuguesa, vol. 3, p. 413	O Palácio Trindade, antigo convento, tem jardins decorados com azulejos de Luís Ferreira, encomendados por um fabricante de cerveja galego de apelido Garcia, morto em 1876.
+pat-Q129521712	X		trechos falam de igrejas de Évora, Beja e Lisboa; nada sobre Tremês
+pat-Q133810110	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre a torre de Sintra
+pat-Q137592806	X		trechos falam de outras igrejas de São Pedro; nada sobre Sobral da Adiça
+pat-Q1657873	X		trechos são bibliografia ou falam de pintores e de outras igrejas; nada sobre a Ericeira
+pat-Q25446953	F	Vítor Serrão, História da Arte em Portugal, p. 76	Em três altares do lado do Evangelho ficaram bons retábulos barrocos de talha. Atribuem-se ao entalhador António Vaz de Castro, que em 1664 assinou um contrato para fazer retábulos para esta igreja.
+pat-Q25446953	E	Vítor Serrão, História da Arte em Portugal, p. 76	barroco: retábulos
+pat-Q2968395	X		trechos falam do Castelo de Évora Monte e não do castelo ou das cercas da cidade de Évora
+pat-Q3663664	F	Vítor Serrão, História da Arte em Portugal, p. 228	No espaldar do cadeiral da Sé de Aveiro admira-se uma série de telas de pintura erudita, peças de qualidade invulgar que podem ter sido oferta de devotos ou vindas de outro lugar.
+pat-Q432290-lisboa-pombalina	X		trechos são só bibliografia e referências ao livro de José-Augusto França
+pat-Q445864	F	Vítor Serrão, História da Arte em Portugal, p. 162	Na capela da Vista Alegre, dedicada à Senhora da Penha, repousa o prelado D. Manuel de Moura Manuel, que foi bispo de Miranda. O seu túmulo é o trabalho de maior fôlego do escultor francês Claude de Laprade.
+pat-Q445864	F	Vítor Serrão, História da Arte em Portugal, p. 163	Na mesma capela, Laprade esculpiu o ossuário da mãe do bispo e o baldaquino do altar-mor, em madeira entalhada e dourada, que fica dentro do camarim de mármore e usa colunas em forma de figuras humanas.
+pat-Q48876886	X		trechos falam das igrejas da Conceição de Lisboa e de Vila Viçosa, nada sobre Tavira
+pat-Q54475151	X		trechos tratam de decoração art déco no Porto em geral, sem nomear este edifício
+pat-Q54802080	F	Vítor Serrão, História da Arte em Portugal, p. 259	Nasoni inspirou-se em modelos romanos de Carlo Rainaldi, como Santa Maria in Campitelli, na nave oval e no barroquismo da fachada. Eram soluções inusuais no Porto. O juiz da Irmandade, Jerónimo de Távora e Noronha, protegeu-o.
+pat-Q54802080	F	História da Arte Portuguesa, vol. 3, foto 59	A fachada tem frontões de desenho pouco canónico e decoração de palmas, cascas e florões, a par de objectos de culto como turíbulo, naveta, báculo, cruzes papais e tiaras.
+pat-Q54802080	E	História da Arte Portuguesa, vol. 3, foto 59	barroco
+pat-Q5994115	F	Pedro Dias, O Manuelino, p. 83	No início do século XVI um arquitecto de nome desconhecido aproveitou a antiga mesquita: lançou novos pilares, esculpiu os capitéis e cobriu tudo com abóbada de cruzaria à mesma altura. Por fora pôs ameias de feição mudéjar.
+pat-Q5994115	F	Pedro Dias, O Manuelino, p. 75	A capela-mor tem uma teia densa de nervuras, formada por duas abóbadas de cinco chaves. O óculo sobre o pórtico lembra o da sala do capítulo do Convento de Cristo, em Tomar.
+pat-Q5994115	E	Pedro Dias, O Manuelino, p. 83	manuelino: abóbadas; mudéjar: ameias
+pat-Q60999461	X		trechos falam da Pena, de Caminha e de retábulos do Convento do Carmo; nada sobre a torre de Vila de Frades
+pat-Q66813138	X		trechos falam de outras igrejas de São Pedro; nada sobre Moura
+pat-Q66814442	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Queluz
+pat-Q66814557-d-miguel-2	X		trechos falam de Évora e de pintura; nada sobre este local de Elvas
+pat-Q66942089	X		trechos falam de São Domingos de Castelo, Abrantes ou Guimarães, não da capela-mor de Coimbra
+pat-Q66942202	X		trechos são bibliografia sem referência ao Instituto de Coimbra
+pat-Q66943690	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Tentúgal
+pat-Q66943985	F	História da Arte Portuguesa, vol. 1, p. 444-445	Esta capela pequena, feita em granito, funciona como um museu de escultura. Para lá dos túmulos do fundador e da mulher, guarda um retábulo de pedra, uma Virgem com o Menino e um cavaleiro armado que segura um escudo com brasão.
+pat-Q67376599	X		trechos falam de outras igrejas e de talha em geral; nada sobre Castelo Mendo
+pat-Q7595118	F	Vítor Serrão, História da Arte em Portugal, p. 77	Em 1658 trabalhou nesta igreja o escultor Domingos Martins Peixoto, num momento de transição entre o maneirismo e o barroco na talha do Norte do país.
+pat-Q76947437	X		trechos falam da Igreja de Nossa Senhora dos Prazeres de Beja e de pintura; nada sobre a igreja da Madeira
+pat-Q92206104	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Pernes
+pat-Q96772706	X		trechos falam do Convento da Trindade de Lisboa, não dos Frades Trinos de Lagos
+pat-Q9696074	X		trechos falam da Capela do Espírito Santo do Paço de Sintra, de Viseu e do Cartaxo; nada sobre Eiras
+pat-Q98429003	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Santiago do Cacém
+pat-Q98640203	X		trechos falam de relicários e igrejas de Santa Bárbara de outros lugares; nada sobre a Lourinhã
+pat-Q9871965	F	Vítor Serrão, História da Arte em Portugal, p. 73	Em 1644 o escultor Manuel Jorge Barradas esculpiu neste convento os túmulos com elefantes de pedra da capela do Inquisidor-mor, D. Francisco de Castro. Chegaram inteiros até hoje.
+pat-Q9871965	F	Vítor Serrão, História da Arte em Portugal, p. 73	O retábulo-mor é atribuído a Jerónimo Correia e conta-se entre as obras-primas da escultura da época. É uma peça serliana de grande apuro, com um sacrário imponente ornado de baixos-relevos eruditos.
+pat-albufeira-torre-do-relogio-albufeira	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Albufeira
+pat-alenquer-igreja-da-misericordia-alenquer	X		trechos falam de Torres Vedras, da Merceana e de azulejos de outras igrejas; nada sobre a Misericórdia de Alenquer
+pat-almeida-igreja-de-sao-pedro-matriz-de-sao-pedro-de-rio-seco	X		trechos falam de outras igrejas de São Pedro; nada sobre Rio Seco
+pat-avis-cardoso-1	X		trechos são bibliografia e falam do pintor Avelar Rebelo; nada sobre este local de Avis
+pat-barrancos-torre-do-relogio-barrancos	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Barrancos
+pat-macao-torre-do-relogio	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Mação
+pat-montemor-o-velho-casa-de-cha	X		trechos falam da Casa de Chá da Boa Nova, em Leça da Palmeira, e de Monsanto; nada sobre Montemor-o-Velho
+pat-mora-carvalho-2	X		trechos são bibliografia e falam de São Vicente de Fora; nada sobre Brotas
+pat-mora-carvalho-3	X		trechos são bibliografia e falam de São Vicente de Fora; nada sobre Brotas
+pat-moura-igreja-de-sao-pedro	X		trechos falam de outras igrejas de São Pedro; nada sobre Moura
+pat-moura-sao-bernardo	X		trechos falam do Mosteiro de Alcobaça e de São Bernardo em geral; nada sobre Moura
+pat-ourique-torre-do-relogio-ourique	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre Ourique
+pat-sintra-torre-do-relogio-sao-martinho	X		trechos tratam da Pena, de Lisboa e de Caminha; nada sobre a torre de Sintra
+pat-viana-do-castelo-igreja-de-santa-maria-matriz-de-carreco	X		trechos falam de igrejas românicas do Lima, de Pontevedra e bibliografia; nada sobre Carreço
+pat-Q102174063	X		trechos falam de azulejos de Almada e Barradas em outros edifícios; nada sobre o tribunal de Alenquer
+pat-Q102180373	X		trecho só lista outras igrejas com azulejos de tapete; nada sobre Mosteiro de Vieira do Minho
+pat-Q102352757	X		trechos falam da capela do Senhor dos Passos de Penafiel, de Lisboa e de Évora, não de Braga
+pat-Q10300501	X		trechos falam dos Jesuítas de Santarém e de outras obras; nada sobre o Carmo de Angra
+pat-Q10300684	F	História da Arte Portuguesa, vol. 1, p. 246-247	A igreja foi primeiro parte de um mosteiro beneditino e depois passou aos Cónegos Regrantes de Santo Agostinho. Estes promoveram uma grande campanha de obras no século XIII, de que datam a fachada e os portais.
+pat-Q10300684	F	História da Arte Portuguesa, vol. 1, p. 266-267	No capitel do portal principal há dois quadrúpedes frente a frente, provavelmente leões, de carácter heráldico e muito estilizados. Há outro capitel do portal com símbolos de Cristo, que protegiam a entrada da igreja.
+pat-Q10300684	E	História da Arte Portuguesa, vol. 1, p. 266-267	românico: portal
+pat-Q10300783	X		trechos só repetem a sala da irmandade já contada no site ou falam de uma imagem sem autor legível
+pat-Q10300798	F	Vítor Serrão, História da Arte em Portugal, p. 51	Em 1700 o tecto de caixotões da igreja foi pintado com brutescos pelos pintores Lourenço Nunes Varela e Miguel dos Santos, uma dupla que repetiu a fórmula noutras igrejas lisboetas.
+pat-Q10300798	F	Vítor Serrão, História da Arte em Portugal, p. 190	O retábulo-mor foi talhado entre 1723 e 1728 por Manuel de Brito, entalhador de grande mérito. A obra mostra já uma evolução do estilo joanino na arquitectura do conjunto.
+pat-Q10300798	E	Vítor Serrão, História da Arte em Portugal, p. 190	joanino: retábulo-mor
+pat-Q10300814	X		trechos falam de outras igrejas de São Pedro e de talha em geral; nada sobre Amarante
+pat-Q10300859	F	História da Arte Portuguesa, vol. 1, p. 470-471	A matriz de Ponta Delgada guarda paramentos do fim do século XV: uma casula e dois pares de dalmáticas, em tecido vindo de Itália. Na casula estão bordados os brasões do rei inglês Eduardo III e de John Grandisson, bispo de Exeter.
+pat-Q10300859	E	Pedro Dias, O Manuelino, p. 81	manuelino: portal
+pat-Q10300875	X		trechos só falam de São Vicente de outros lugares ou de azulejos de forma vaga, sem clareza sobre Évora
+pat-Q10300877	F	Vítor Serrão, História da Arte em Portugal, p. 115	Os azulejos de São Vítor, em Braga, são de cerca de 1692 e foram feitos por Gabriel del Barco, que os autores consideram a sua obra máxima. Foram colocados pelo lisboeta António Antunes, por ordem do arcebispo D. Luís de Sousa.
+pat-Q10300877	E	Vítor Serrão, História da Arte em Portugal, p. 133	chão
+pat-Q10344002	F	Vítor Serrão, História da Arte em Portugal, p. 179	Santo António do Tojal tem um fontenário do Palácio da Mitra desenhado por António Canevari, o arquitecto a quem se deve também o projecto do palácio.
+pat-Q10356405	F	História da Arte Portuguesa, vol. 3, p. 215	A Quinta do Viso, no Porto, foi construída entre 1746 e 1758. Pertence ao grupo de quintas portuenses de meados de Setecentos, tal como a da Prelada e a de Santo Ovídio.
+pat-Q10356405	F	História da Arte Portuguesa, vol. 3, p. 221	O jardim da Quinta do Viso teve um labirinto, que já desapareceu, associado a Nasoni. Estes labirintos ficavam em zonas recatadas e simbolizavam um caminho de peregrinação para o corpo e para a alma.
+pat-Q10358374	F	Pedro Dias, O Manuelino, p. 86	Na Casa da Alfândega do Funchal, o que mais interessa em termos artísticos é o teto de madeira, com laçaria mudéjar e uma forma octogonal alongada. É raro um edifício civil chegar até hoje.
+pat-Q10358374	F	Pedro Dias, O Manuelino, p. 86	No centro liso do teto, a laçaria desenha rosas, um motivo típico da fase final do gótico.
+pat-Q10358374	E	Pedro Dias, O Manuelino, p. 86	mudéjar: cobertura de madeira
+pat-Q10383733	F	Vítor Serrão, História da Arte em Portugal, p. 136	A Torre de Aborim é citada como exemplo das casas-torre de espírito goticizante, que mantêm memórias medievais na arquitectura doméstica do Entre-Douro-e-Minho, ao lado da Torre dos Metelos e da Torre de Castro.
+pat-Q105397207	F	Vítor Serrão, História da Arte em Portugal, p. 252	O teto da igreja de São Bento, em Bragança, tem pintura em perspectiva da autoria de Manuel Caetano Fortuna, datada de 1763.
+pat-Q107050188	X		trechos falam de Ferreira de Aves e de uma igreja românica de outro concelho, não de Paredes de Coura
+pat-Q108435830	F	História da Arte Portuguesa, vol. 2, p. 168-169	Na matriz de Ourém está o túmulo do conde D. Afonso, atribuído ao escultor Diogo Pires-o-Velho e feito entre 1485 e 1487.
+pat-Q108435830	F	História da Arte Portuguesa, vol. 2, p. 308-309	Em 1453 o conde D. Afonso encomendou a Lucca della Robbia figuras em terracota vidrada, talvez para a igreja de Ourém. Foi a primeira encomenda estrangeira desse tipo que fez a fortuna da oficina florentina.
+pat-Q111535534	X		trechos só listam Santa Marta de Évora num índice ou em enumeração, ou falam de um retábulo sem clareza sobre este edifício
+pat-Q111917623	F	Vítor Serrão, História da Arte em Portugal, p. 51	Um teto pintado do Colégio de São Paulo, de 1689, relaciona-se com a oficina do pintor eborense Lourenço Nunes Varela, que também fez os tetos de São Mamede e de São Tiago.
+pat-Q11336481	F	Vítor Serrão, História da Arte em Portugal, p. 185	O Palácio das Necessidades nasceu em 1742, de uma promessa feita a Nossa Senhora das Necessidades. Era um palacete real colado a uma igreja e a uma casa da Congregação do Oratório. As obras acabaram em 1750.
+pat-Q11336481	F	Vítor Serrão, História da Arte em Portugal, p. 197	Na igreja do palácio há duas esculturas, um São Paulo e um São Camilo de Lélis, apreciadas pelo volume das formas e pela anatomia de rigor clássico.
+pat-Q114102394	F	Vítor Serrão, História da Arte em Portugal, p. 179	O projecto da igreja de São João Baptista de Campo Maior é de Manuel de Azevedo Fortes, feito em 1734-1737; ficou pronta por volta de 1760. É uma obra barroca sóbria, de linguagem tradicional.
+pat-Q114102394	E	Vítor Serrão, História da Arte em Portugal, p. 179	barroco
+pat-Q116788871	X		trecho fala da igreja de Santo António de Lisboa (testamento de D. João II) ou do Brasil, não de Vila Viçosa
+pat-Q121137989	X		trechos falam da capela do Espírito Santo de outros lugares (Turcifal, Cartaxo), não de Óbidos
+pat-Q121484303	X		trechos falam de capelas de Nossa Senhora da Conceição de Guimarães, Canas de Senhorim e Setúbal, não de Óbidos
+pat-Q123050889	F	História da Arte Portuguesa, vol. 3, p. 526	A Praça do Império foi o núcleo de uma grande exposição nacional, aberta diante do Mosteiro dos Jerónimos. O arquitecto-chefe era Cottinelli Telmo, que chamou muitos artistas modernos a colaborar.
+pat-Q123949192	X		trechos falam da capela do Senhor dos Passos de Penafiel, Beja ou Lisboa, não de Santo Tirso
+pat-Q130216836	X		trechos falam de Santa Clara-a-Nova de Coimbra, não de Almodôvar
+pat-Q130248625	X		trechos falam de capelas do Senhor dos Passos de Penafiel, Lisboa ou Évora, não de Penedono
+pat-Q136648698	F	Vítor Serrão, História da Arte em Portugal, p. 155	Em 1696 houve um projecto de obras para a igreja de Santos-o-Velho, em Lisboa. O risco foi dado pelo arquitecto João Antunes e executado pelo pedreiro Gonçalo da Costa.
+pat-Q1435854	X		trechos falam de fontes luminosas de cafés e de uma fonte nos Estados Unidos, não da Fonte Luminosa de Lisboa
+pat-Q14541205	X		trechos são bibliografia ou falam do colégio jesuíta de Santarém, não do Funchal
+pat-Q16484693	F	História da Arte Portuguesa, vol. 1, p. 46-47	O abrigo recebeu o nome do arqueólogo Jorge Pinho Monteiro, que o encontrou e morreu cedo. Tem um conjunto de figuras humanas muito interessante, numa pintura de estilo esquemático, parecida com a de outros abrigos alentejanos.
+pat-Q16990265	F	História da Arte Portuguesa, vol. 3, p. 333	O monumento é de A. Tomás da Fonseca, com esculturas de Alberto Simões e Simões de Almeida. A sua linguagem é mais naturalista, o que anuncia a arte do período seguinte.
+pat-Q17117442	X		trechos só citam uma cruz num índice ou o convento das Donas de Coimbra, sem clareza sobre Santarém
+pat-Q17118527	X		trecho fala de uma imagem da igreja de São Mamede sem dizer qual (Lisboa ou Évora) nem o autor
+pat-Q18480638	X		trechos falam de capelas do Senhor dos Passos de Penafiel, Évora e dos Jerónimos, não do Cartaxo
+pat-Q21169937	F	Vítor Serrão, História da Arte em Portugal, p. 115	Pouco antes de 1703, Gabriel del Barco começou na capela-mor da matriz do Sardoal um grande ciclo de azulejos. Morreu antes de o acabar, e o trabalho foi concluído pelo azulejador Manuel dos Santos.
+pat-Q21169937	F	História da Arte Portuguesa, vol. 2, p. 236	Sete pinturas da matriz do Sardoal, publicadas em 1931, deram nome aos chamados Mestres do Sardoal, um grupo de pintores de formulário ainda gótico.
+pat-Q21169937	E	Pedro Dias, O Manuelino, p. 74	manuelino
+pat-Q2123277	F	História da Arte Portuguesa, vol. 3, p. 223	No jardim da Quinta do Chantre há duas fontes de espaldar alto, formado por um arco em nicho com estátuas de Mercúrio e de Diana. A sua monumentalidade vem do valor da escultura.
+pat-Q25427435	F	História da Arte Portuguesa, vol. 1, p. 386-387	A Capela dos Ferreiros é das mais antigas capelas deste tipo, feitas por particulares dentro de uma igreja. Encaixa bem na estrutura românica, tem cabeceira poligonal de três panos e abóbada de nervuras, com acabamento muito cuidado.
+pat-Q3487677	F	História da Arte Portuguesa, vol. 1, p. 466-467	Do Mosteiro de Odivelas veio provavelmente um cálice do século XV, com as armas de Portugal nos botões do nó e a inicial P, talvez de D. Pedro, duque de Coimbra. Mostra uma oferta da Casa Real.
+pat-Q3487677	F	História da Arte Portuguesa, vol. 2, p. 168-169	O mosteiro teve uma capela dedicada a D. Filipa de Lencastre, cuja pintura se assemelha à de outras obras ligadas ao infante D. Pedro, como o seu altar no Panteão Real da Batalha.
+pat-Q3780689	F	História da Arte Portuguesa, vol. 2, p. 9	O portal axial da matriz de Vila do Conde é atribuído a João de Castilho e datado de cerca de 1511, embora com dúvida.
+pat-Q3826131	X		trechos falam de outros teatros e de exposições, nada sobre o Teatro Rivoli do Porto
+pat-Q48988931	F	Vítor Serrão, História da Arte em Portugal, p. 206	Os azulejos de Frielas, de cerca de 1698, foram encomenda dos nobres Sousas à oficina de Bernardes. O desenho é tão delicado, na linha dos melhores azulejos holandeses, que enganou o frade que os descreveu em 1707.
+pat-Q48988931	F	Vítor Serrão, História da Arte em Portugal, p. 204	Os azulejos da capela da Quinta da Ramada, em Frielas, foram mudados em 1919 por Raul Lino para a Casa de Santa Maria. Hoje estão remontados, sem grande rigor, em várias salas.
+pat-Q48988931	E	Vítor Serrão, História da Arte em Portugal, p. 206	barroco: azulejos
+pat-Q5141523	X		trechos falam de capelas de Nossa Senhora da Conceição de outros lugares ou de Gabriel del Barco, não de Braga
+pat-Q5150411	F	História da Arte Portuguesa, vol. 2, p. 388-389	A capela do edifício actual do Colégio Militar é obra de Baltasar Álvares, feita entre 1610 e 1618.
+pat-Q53806946	X		trechos falam do Convento do Salvador de Évora e de Braga, não de Lisboa
+pat-Q5741868	F	História da Arte Portuguesa, vol. 2, p. 348-349	Nas legendas dos autores, o interior e o corte da ermida de Tomar são atribuídos a João de Castilho e datados de 1547. Tomar surge como capital do Renascimento português.
+pat-Q5994118	X		trechos falam da Nossa Senhora da Conceição dos Freires de Lisboa ou de Vila Viçosa, não de Ermida
+pat-Q5994135	F	História da Arte Portuguesa, vol. 1, p. 212	A igreja de Águas Santas é um caso raro de irregularidade: tem naves desiguais e uma cabeceira com dois absidíolos de épocas diferentes. O do norte é semicircular e românico, e o do sul, mais recente, é quadrangular.
+pat-Q5994135	E	História da Arte Portuguesa, vol. 1, p. 212	românico: absidíolo norte
+pat-Q5994326	F	Vítor Serrão, História da Arte em Portugal, p. 102	O corpo da igreja do Espírito Santo de Évora está coberto por talha dourada total, de lavor muito fino, feita em associação com Francisco Machado. Tem golfinhos, monstros marinhos, leões, quimeras e grifos.
+pat-avis-lameira-1	X		menção a autor Lameira, não a este lugar
+pat-avis-lameira-2	X		menção a autor Lameira, não a este lugar
+pat-avis-lameira-3	X		menção a autor Lameira, não a este lugar
+pat-avis-lameira-4	X		menção a autor Lameira, não a este lugar
+pat-avis-lameira-5	X		menção a autor Lameira, não a este lugar
+pat-avis-lameira-6	X		menção a autor Lameira, não a este lugar
+pat-beja-edificio-e4	X		trechos sobre outros edifícios, sem identificar este
+pat-braganca-domus-municipalis	X		menção de passagem e índice remissivo
+pat-castelo-branco-palacio-da-justica-castelo-branco	X		trechos sobre outro Palácio da Justiça
+pat-lamego-palacio-da-justica	X		trechos sobre outro Palácio da Justiça
+pat-lamego-torre-de-menagem-do-castelo	X		trechos sobre torres de outros castelos
+pat-leiria-palacio-da-justica	X		trechos sobre outro Palácio da Justiça
+pat-madalena-igreja-de-santa-maria-madalena-matriz-de-madalena	X		trechos sobre outras igrejas de Santa Maria Madalena
+pat-moncao-igreja-de-santa-maria-matriz-de-moreira	X		trechos sobre outras igrejas de Santa Maria
+pat-montemor-o-novo-silveiras	X		menções a família Silveira, outros lugares
+pat-tomar-palacio-da-justica	X		trechos sobre outro Palácio da Justiça
+pat-viseu-palacio-da-justica	X		trechos sobre outro Palácio da Justiça
+pat-Q100274390	X		trechos sem relação com esta igreja
+pat-Q100274409	X		trechos sem relação com esta igreja
+pat-Q102314868	X		trechos sobre azulejaria de outros lugares
+pat-Q102315020	X		trechos sobre azulejaria de outros lugares
+pat-Q102315298	X		trechos sobre outros assuntos
+pat-Q102324272	X		trechos sobre azulejaria de outros lugares
+pat-Q102332730	X		trechos sobre azulejaria de outros lugares
+pat-Q102333469	X		trechos sobre azulejaria de outros lugares
+pat-Q10279508	X		bibliografia apenas
+pat-coimbra-porta-ferrea-na-universidade	F	Vítor Serrão, História da Arte em Portugal, p. 68	A Porta Férrea foi desenhada pelo arquitecto António Tavares em 1637, como um arco triunfal festivo, seguindo modelos do norte da Europa. Os escultores de calcário que decoraram nichos e remates tinham, nessa época, um nível modesto.
 pat-Q70207922	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
 pat-Q96279022	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
 pat-Q96739740	X		trechos sobre outras igrejas de Santiago, nenhum fala deste templo
