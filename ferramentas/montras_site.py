@@ -313,6 +313,10 @@ class Montras:
             self.trad = json.loads((raiz / 'dados' / 'montras' / 'tradicoes.json').read_text(encoding='utf-8'))
         except (OSError, ValueError):
             self.trad = None
+        try:  # 28 nov 2026: «A casa desta terra», Inquérito à Arquitectura Popular (ferramentas/casa_site.py)
+            self.casa = json.loads((raiz / 'dados' / 'montras' / 'casa.json').read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            self.casa = None
         self.pas = defaultdict(list)
         try:
             for x in json.loads((raiz / 'passeios' / 'indice.json').read_text(encoding='utf-8'))['d']: self.pas[x[8]].append(x)
@@ -440,6 +444,9 @@ class Montras:
         if self.trad:
             from tradicoes_site import bloco_terra as bloco_trad
             o.append(bloco_trad(conc, self.trad, pre=pre))
+        if self.casa:
+            from casa_site import bloco_terra as bloco_casa
+            o.append(bloco_casa(conc, self.casa, pre=pre))
         o.append(self.sem_lugar(conc, pre=pre))
         o.append(self.passeio(conc, pre=pre))
         if parte == 'topo': return '\n'.join(o)
