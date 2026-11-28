@@ -33,6 +33,11 @@ EXT_PDF = re.compile(r'\.pdf(\?|$)', re.I)
 EXT_SALTAR = re.compile(r'\.(jpg|jpeg|png|gif|webp|svg|mp4|mp3|zip|docx?|xlsx?|pptx?|css|js|ico|woff2?)(\?|$)', re.I)
 COORD = re.compile(r'(?<![\d.])(3[6-9]|4[0-2]|3[2-3])\.(\d{4,})\s*[,; ]\s*(-?(?:[6-9]|[12]\d|3[01])\.\d{4,})')
 
+def dominio_de(u):
+    """netloc ou '' para ligações malformadas (ex.: «Invalid IPv6 URL»), que se ignoram."""
+    try: return urllib.parse.urlsplit(u).netloc
+    except ValueError: return ''
+
 def agora():
     return time.strftime('%Y-%m-%d %H:%M:%S')
 
@@ -162,8 +167,9 @@ class Site:
             try: ex.feed(d.decode('utf-8', 'replace'))
             except Exception: continue
             for h in ex.ligacoes:
-                v = urllib.parse.urljoin(u, h).split('#')[0]
-                if urllib.parse.urlsplit(v).netloc == dominio and not EXT_SALTAR.search(v) and not EXT_PDF.search(v) and v not in vistos and not LINGUAS_OUTRAS.search(v):
+                try: v = urllib.parse.urljoin(u, h).split('#')[0]
+                except ValueError: continue
+                if dominio_de(v) == dominio and not EXT_SALTAR.search(v) and not EXT_PDF.search(v) and v not in vistos and not LINGUAS_OUTRAS.search(v):
                     fila.append(v)
         return urls
 
@@ -207,9 +213,10 @@ class Site:
         texto = re.sub(r'\n\s*\n+', '\n', texto).strip()
         ligs = []; ficheiros = []
         for h in ex.ligacoes:
-            v = urllib.parse.urljoin(url, h).split('#')[0]
+            try: v = urllib.parse.urljoin(url, h).split('#')[0]
+            except ValueError: continue
             if EXT_GEO.search(v) or EXT_PDF.search(v): ficheiros.append(v)
-            elif urllib.parse.urlsplit(v).netloc == urllib.parse.urlsplit(url).netloc: ligs.append(v)
+            elif dominio_de(v) and dominio_de(v) == dominio_de(url): ligs.append(v)
             elif re.search(r'google\.[a-z.]+/maps|maps\.app|openstreetmap|wikiloc|komoot|outdooractive', v): ficheiros.append(v)
         coords = list(dict.fromkeys('%s.%s,%s' % m for m in COORD.findall(texto + ' ' + ' '.join(ex.ligacoes))))[:200]
         reg = {'url': url, 'titulo': html.unescape(ex.titulo.strip())[:300], 'h1': ex.h1.strip()[:300],
