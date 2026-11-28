@@ -305,6 +305,11 @@ class Montras:
         except (OSError, ValueError):
             self.ctx = {'concelhos': {}, 'freguesias': {}}
         self.ctx_c = {self.slug(k): v for k, v in self.ctx.get('concelhos', {}).items()}
+        try:  # 28 nov 2026: «O que vês na paisagem», vegetação da região (ferramentas/paisagem_site.py)
+            veg = json.loads((raiz / 'dados' / 'montras' / 'paisagem.json').read_text(encoding='utf-8'))
+            self.veg = {self.slug(c): r for r in veg['regioes'] for c in r['concelhos']}
+        except (OSError, ValueError, KeyError):
+            self.veg = {}
         try:  # 26 nov 2026: «Aconteceu em …», datas da História de Portugal (ferramentas/datas_site.py)
             self.datas = json.loads((raiz / 'dados' / 'montras' / 'datas_historia.json').read_text(encoding='utf-8'))['factos']
         except (OSError, ValueError, KeyError):
@@ -430,6 +435,7 @@ class Montras:
         o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
         o.append(self.camara(conc))
         o.append(self.terra(self.ctx_c.get(self.slug(conc)), conc))
+        o.append(self.paisagem(self.veg.get(self.slug(conc)), pre))
         if self.datas:
             from datas_site import bloco_terra
             o.append(bloco_terra(conc, self.datas, pre=pre))
@@ -482,6 +488,14 @@ class Montras:
     SOLO = [('floresta', 'Floresta', '#3f7d4a'), ('matos', 'Mato', '#8aa05a'), ('pastagem', 'Pastagens e campos abertos', '#c9b458'),
             ('agricola', 'Cultivo', '#e0a24a'), ('artificial', 'Cidade e casas', '#9a8f87'), ('agua_zonas_humidas', 'Água', '#4f8fbf'),
             ('solo_nu_rocha', 'Rocha e areia', '#cfc6b8')]
+
+    def paisagem(self, r, pre):
+        """«O que vês na paisagem»: a vegetação da região (A Vegetação de Portugal, Imprensa Nacional 2021; texto próprio)."""
+        if not r: return ''
+        e = self.e
+        return (f'<div class="card mt"><b>O que vês na paisagem</b><p class="note" style="margin:6px 0 10px">{e(r["nome"])}</p>'
+                f'<p style="margin:0 0 8px">{e(r["texto"])}</p><p class="note" style="margin:0">{e(", ".join(r["paisagens"]).capitalize())}.'
+                f' {e(r["quando"])} <a href="{pre}paisagem/#r-{r["id"]}">Paisagem e plantas</a></p></div>')
 
     def terra(self, c, nome, freg=False):
         """«A terra por onde passas»: gente, chão, clima e trabalho (INE Censos 2021, Copernicus, ESA WorldCover, WorldClim)."""
