@@ -1,0 +1,55 @@
+id;camada;nome;urls
+ert-norte;regiao;Porto e Norte;https://www.portoenorte.pt/|https://www.visitportoandnorth.travel/
+ert-centro;regiao;Centro de Portugal;https://www.centerofportugal.com/|https://turismodocentro.pt/
+ert-lisboa;regiao;Lisboa;https://www.visitlisboa.com/
+ert-alentejo;regiao;Alentejo e Ribatejo;https://www.visitalentejo.pt/|https://www.visitribatejo.pt/
+ert-algarve;regiao;Algarve;https://www.visitalgarve.pt/
+ert-acores;regiao;Açores;https://www.visitazores.com/|https://trails.visitazores.com/|https://turismo.azores.gov.pt/|https://parquesnaturais.azores.gov.pt/
+ert-madeira;regiao;Madeira;https://www.visitmadeira.com/|https://ifcn.madeira.gov.pt/
+tp-visitportugal;nacional;Visit Portugal;https://www.visitportugal.com/
+tp-business;nacional;Turismo de Portugal (rotas);https://business.turismodeportugal.pt/
+cim-altominho;cim;Alto Minho;https://www.cim-altominho.pt/|https://www.visitaltominho.pt/
+cim-cavado;cim;Cávado;https://www.cimcavado.pt/
+cim-ave;cim;Ave;https://www.cim-ave.pt/|https://www.visitave.pt/
+am-porto;am;Área Metropolitana do Porto;https://portal.amp.pt/
+cim-altotamega;cim;Alto Tâmega e Barroso;https://www.cimat.pt/|https://www.visitaltotamega.pt/
+cim-tamegasousa;cim;Tâmega e Sousa;https://www.cimtamegaesousa.pt/
+cim-douro;cim;Douro;https://www.cimdouro.pt/|https://www.visitdouro.pt/
+cim-ttm;cim;Terras de Trás-os-Montes;https://www.cim-ttm.pt/
+cim-aveiro;cim;Região de Aveiro;https://www.regiaodeaveiro.pt/
+cim-coimbra;cim;Região de Coimbra;https://cim-regiaodecoimbra.pt/
+cim-leiria;cim;Região de Leiria;https://www.cimregiaodeleiria.pt/
+cim-vdl;cim;Viseu Dão Lafões;https://www.cimvdl.pt/|https://www.visitviseudaolafoes.pt/
+cim-bse;cim;Beiras e Serra da Estrela;https://www.cimbse.pt/
+cim-bb;cim;Beira Baixa;https://www.cimbb.pt/
+cim-mediotejo;cim;Médio Tejo;https://mediotejo.pt/|https://www.turismomediotejo.pt/
+cim-oeste;cim;Oeste;https://www.oestecim.pt/|https://www.visitoeste.pt/
+cim-leziria;cim;Lezíria do Tejo;https://www.cimlt.eu/
+am-lisboa;am;Área Metropolitana de Lisboa;https://www.aml.pt/
+cim-alentejolitoral;cim;Alentejo Litoral;https://www.cimal.pt/
+cim-baixoalentejo;cim;Baixo Alentejo;https://www.cimbal.org/
+cim-alentejocentral;cim;Alentejo Central;https://www.cimac.pt/
+cim-altoalentejo;cim;Alto Alentejo;https://www.cimaa.pt/
+cim-algarve;cim;AMAL Algarve;https://www.amal.pt/
+rede-romanico;rede;Rota do Românico;https://www.rotadoromanico.com/
+rede-aldeiashistoricas;rede;Aldeias Históricas de Portugal;https://www.aldeiashistoricasdeportugal.com/
+rede-aldeiasxisto;rede;Aldeias do Xisto;https://aldeiasdoxisto.pt/
+rede-aldeiasmontanha;rede;Aldeias de Montanha;https://www.aldeiasdemontanha.pt/
+rede-aldeiasportugal;rede;Aldeias de Portugal;https://www.aldeiasdeportugal.pt/
+rede-judiarias;rede;Rede de Judiarias;https://www.redejudiariasportugal.com/
+rede-linhastorres;rede;Rota Histórica das Linhas de Torres;https://www.rhlt.pt/
+rede-viaalgarviana;rede;Via Algarviana;https://www.viaalgarviana.org/
+rede-rotavicentina;rede;Rota Vicentina;https://rotavicentina.com/
+rede-caminhosfatima;rede;Caminhos de Fátima;https://www.caminhosdefatima.org/
+rede-santiago;rede;Caminhos de Santiago (Portugal);https://caminhoportuguesdesantiago.com/
+rede-fresco;rede;Rota do Fresco;https://www.rotadofresco.com/
+rede-alqueva;polo;Alqueva;https://www.alqueva.com.pt/
+polo-serraestrela;polo;Serra da Estrela;https://www.visitserradaestrela.pt/
+polo-leiriafatima;polo;Leiria-Fátima;https://www.leiria-fatima.pt/
+geo-arouca;geoparque;Arouca Geopark;https://aroucageopark.pt/
+geo-naturtejo;geoparque;Naturtejo Geopark;https://www.naturtejo.com/
+geo-terrascavaleiros;geoparque;Terras de Cavaleiros Geopark;https://www.geoparkterrasdecavaleiros.net/
+geo-estrela;geoparque;Estrela Geopark;https://www.geoparkestrela.pt/
+geo-oeste;geoparque;Geoparque Oeste;https://www.geoparqueoeste.pt/
+geo-acores;geoparque;Azores Geopark;https://www.azoresgeopark.com/
+geo-algarvensis;geoparque;Algarvensis;https://www.geoparquealgarvensis.pt/
