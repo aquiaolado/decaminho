@@ -1,0 +1,4202 @@
+[
+ {
+  "nome": "Afloramentos de carbonatos do Norte de Portugal",
+  "distrito": "Bragança",
+  "concelhos": [
+   "Vinhais",
+   "Bragança",
+   "Freixo de Espada à Cinta",
+   "Figueira de Castelo Rodrigo"
+  ],
+  "local": "Dine (Fresulfe), Cova de Lua, São Pedro de Sarracenos, Varge, Castro Vicente",
+  "lat": 41.8892,
+  "lon": -6.82164,
+  "coord_fonte": "osm",
+  "coord_ref": "Cova de Lua, Bragança",
+  "area_ha": "",
+  "paisagem": "Manchas raras de calcário e dolomito no meio de xistos e granitos transmontanos, com flora calcícola que não aparece nas rochas vizinhas.",
+  "habitats": [
+   "afloramentos calcários",
+   "prados secos",
+   "matos baixos",
+   "fendas de rocha"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Antirrhinum lopesianum",
+    "comum": "Dragão-das-Arribas"
+   },
+   {
+    "cientifico": "Delphinium fissum",
+    "comum": ""
+   },
+   {
+    "cientifico": "Jasonia tuberosa",
+    "comum": "Jasónia"
+   },
+   {
+    "cientifico": "Staehelina dubia",
+    "comum": "Pincel"
+   },
+   {
+    "cientifico": "Sideritis montserratiana",
+    "comum": "Siderita-do-Nordeste"
+   },
+   {
+    "cientifico": "Murbeckiella sousae",
+    "comum": "Agrião-da-Rocha, Murbequiela-das-Rochas"
+   },
+   {
+    "cientifico": "Iris boissieri",
+    "comum": "Lírio-do-Gerês"
+   },
+   {
+    "cientifico": "Santolina semidentata",
+    "comum": "Marcetão-de-Trás-Os-Montes"
+   },
+   {
+    "cientifico": "Silene boryi",
+    "comum": "Silene-duriense"
+   },
+   {
+    "cientifico": "Velezia rigida",
+    "comum": "Cravinho-Rígido"
+   },
+   {
+    "cientifico": "Linum trigynum",
+    "comum": "Linho-Amarelo-de-Pétalas-Pequenas"
+   },
+   {
+    "cientifico": "Hornungia petraea",
+    "comum": "Mastruço-das-Rochas"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "O livro aponta o início da primavera como a melhor altura em Castro Vicente, pela abundância de flores.",
+   "fonte": "livro"
+  },
+  "acesso": "Afloramentos junto a aldeias; um deles ficou à vista com obras na EN308.",
+  "ameacas": "Pedreiras antigas com recuperação lenta da vegetação; espécies Vulneráveis e Em Perigo.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 8,
+  "paginas": "8-17"
+ },
+ {
+  "nome": "Afloramentos ultramáficos do Nordeste de Portugal",
+  "distrito": "Bragança",
+  "concelhos": [
+   "Macedo de Cavaleiros",
+   "Bragança",
+   "Vinhais"
+  ],
+  "local": "Maciço de Morais (Limãos, Morais) e maciço de Bragança-Vinhais",
+  "lat": 41.49005,
+  "lon": -6.77613,
+  "coord_fonte": "osm",
+  "coord_ref": "Morais, Macedo de Cavaleiros",
+  "area_ha": "",
+  "paisagem": "Rochas escuras ricas em ferro e magnésio, solos hostis à maioria das plantas, com matos ralos e endemismos próprios.",
+  "habitats": [
+   "afloramentos ultrabásicos",
+   "prados ralos",
+   "matos baixos",
+   "taludes rochosos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Notholaena marantae",
+    "comum": "Douradinha-de-Marante, Feto-de-Marante"
+   },
+   {
+    "cientifico": "Alyssum serpyllifolium",
+    "comum": "Tomelos"
+   },
+   {
+    "cientifico": "Seseli montanum",
+    "comum": "Cominho-dos-Montes"
+   },
+   {
+    "cientifico": "Arenaria querioides",
+    "comum": "Arenária-de-Montanha"
+   },
+   {
+    "cientifico": "Armeria eriophylla",
+    "comum": "Arméria-Lanuda, Arméria-de-Bragança"
+   },
+   {
+    "cientifico": "Silene legionensis",
+    "comum": "Silene-de-Leão"
+   },
+   {
+    "cientifico": "Antirrhinum rothmaleri",
+    "comum": ""
+   },
+   {
+    "cientifico": "Anthyllis sampaioana",
+    "comum": ""
+   },
+   {
+    "cientifico": "Dianthus laricifolius",
+    "comum": "Cravina-das-Pesqueiras"
+   },
+   {
+    "cientifico": "Avenula pratensis",
+    "comum": "Aveia-de-Trás-Os-Montes"
+   },
+   {
+    "cientifico": "Festuca brigantina",
+    "comum": ""
+   },
+   {
+    "cientifico": "Armeria langei",
+    "comum": ""
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5
+   ],
+   "porque": "O texto diz que em maio se veem nos taludes quase todos os endemismos locais.",
+   "fonte": "livro"
+  },
+  "acesso": "Em Morais: depois de Limãos, na casa florestal virar para sudeste rumo a Morais; alguns pontos têm acesso automóvel difícil.",
+  "ameacas": "Endemismos raros e ameaçados em áreas muito pequenas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 18,
+  "paginas": "18-33"
+ },
+ {
+  "nome": "Areias envolventes do estuário do Sado",
+  "distrito": "Setúbal",
+  "concelhos": [
+   "Grândola",
+   "Alcácer do Sal",
+   "Setúbal"
+  ],
+  "local": "Península de Tróia e areais à volta do estuário",
+  "lat": 38.43674,
+  "lon": -8.83564,
+  "coord_fonte": "osm",
+  "coord_ref": "Tróia, Grândola",
+  "area_ha": "",
+  "paisagem": "Grande mancha arenosa de dunas, paleodunas e pinhais à volta do Sado, com flora das areias exclusiva do sudoeste ibérico.",
+  "habitats": [
+   "dunas primárias",
+   "dunas cinzentas",
+   "pinhais sobre areia",
+   "matos psamófilos",
+   "zimbrais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Linaria bipunctata",
+    "comum": "Ansarina-do-Sudoeste"
+   },
+   {
+    "cientifico": "Thymus carnosus",
+    "comum": "Tomilho-das-Praias"
+   },
+   {
+    "cientifico": "Armeria pungens",
+    "comum": "Craveiro-das-Areias, Arméria-das-Praias"
+   },
+   {
+    "cientifico": "Juniperus navicularis",
+    "comum": "Piorro, Zimbro-Galego"
+   },
+   {
+    "cientifico": "Ulex australis",
+    "comum": "Tojo-do-Sado, Tojo-Mourisco"
+   },
+   {
+    "cientifico": "Linaria polygalifolia",
+    "comum": "Ansarina-da-Praia"
+   },
+   {
+    "cientifico": "Thymus capitellatus",
+    "comum": "Tomilho-do-Mato"
+   },
+   {
+    "cientifico": "Otanthus maritimus",
+    "comum": "Cordeirinhos-da-Praia"
+   },
+   {
+    "cientifico": "Elymus farctus",
+    "comum": "Feno-das-Praias"
+   },
+   {
+    "cientifico": "Silene littorea",
+    "comum": "Alfinetes-das-Areias"
+   },
+   {
+    "cientifico": "Artemisia crithmifolia",
+    "comum": "Madorneira, Erva-Lombrigueira"
+   },
+   {
+    "cientifico": "Corema album",
+    "comum": "Camarinha, Camarinheira"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Floração primaveril nas areias; em primaveras quentes e chuvosas as clareiras enchem-se de anuais.",
+   "fonte": "livro"
+  },
+  "acesso": "Passadiços elevados levam dos parques de estacionamento às praias.",
+  "ameacas": "Pisoteio, erosão costeira e subida do mar.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 34,
+  "paginas": "34-47"
+ },
+ {
+  "nome": "Batólito de Arga",
+  "distrito": "Viana do Castelo",
+  "concelhos": [
+   "Caminha",
+   "Viana do Castelo",
+   "Ponte de Lima"
+  ],
+  "local": "Serra de Arga: chã de São João, chã Grande, Arga de Cima",
+  "lat": 41.81554,
+  "lon": -8.71577,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra de Arga",
+  "area_ha": "",
+  "paisagem": "Ilha de granito no alto de uma serra xistosa, com chãs abertas de urzais, cervunais e turfeiras.",
+  "habitats": [
+   "urzais húmidos",
+   "cervunais",
+   "turfeiras",
+   "fendas de granito"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Succisa pinnatifida",
+    "comum": "Escabiosa-dos-Montes"
+   },
+   {
+    "cientifico": "Armeria humilis",
+    "comum": "Arméria-Miúda"
+   },
+   {
+    "cientifico": "Genista berberidea",
+    "comum": "Arranha-Lobos"
+   },
+   {
+    "cientifico": "Ranunculus bupleuroides",
+    "comum": "Ranúnculo-Folha-de-Bupleuro"
+   },
+   {
+    "cientifico": "Betula pubescens",
+    "comum": "Bidoeiro, Bétula"
+   },
+   {
+    "cientifico": "Gentiana pneumonanthe",
+    "comum": "Genciana-dos-Brejos, Genciana-Azul"
+   },
+   {
+    "cientifico": "Erica tetralix",
+    "comum": "Margariça, Urze-das-Turfeiras"
+   },
+   {
+    "cientifico": "Drosera rotundifolia",
+    "comum": "Orvalhinha-de-Folha-Redonda, Rorela"
+   },
+   {
+    "cientifico": "Drosera intermedia",
+    "comum": "Orvalhinha-de-Folha-Estreita, Rorela"
+   },
+   {
+    "cientifico": "Lycopodiella inundata",
+    "comum": "Licopódio-dos-Brejos"
+   },
+   {
+    "cientifico": "Scrophularia herminii",
+    "comum": "Chupadeira, Escrofulária-da-Estrela"
+   },
+   {
+    "cientifico": "Scorzonera humilis",
+    "comum": "Escorcioneira-dos-Brejos"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6,
+    7
+   ],
+   "porque": "Inferido: turfeiras e prados de montanha atlântica florescem do fim da primavera ao verão.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Incêndios frequentes, drenagem de turfeiras, pisoteio de cavalos e invasoras lenhosas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 48,
+  "paginas": "48-55"
+ },
+ {
+  "nome": "Bemposta do Douro",
+  "distrito": "Bragança",
+  "concelhos": [
+   "Mogadouro"
+  ],
+  "local": "Bemposta, planalto mirandês, Parque Natural do Douro Internacional",
+  "lat": 41.31434,
+  "lon": -6.5013,
+  "coord_fonte": "osm",
+  "coord_ref": "Bemposta, Mogadouro",
+  "area_ha": "",
+  "paisagem": "Planalto e arribas do Douro internacional com mosaico mediterrânico, rochedos e areais de antigas cheias junto ao rio.",
+  "habitats": [
+   "arribas",
+   "leitos de cheia",
+   "prados secos",
+   "fendas de rocha"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Isatis platyloba",
+    "comum": "Pastel-Bravo"
+   },
+   {
+    "cientifico": "Pistorinia hispanica",
+    "comum": "Pistorínia, Conchelos-da-Água"
+   },
+   {
+    "cientifico": "Plantago albicans",
+    "comum": "Tanchagem-Alvadia"
+   },
+   {
+    "cientifico": "Linum austriacum",
+    "comum": "Linho-Austríaco"
+   },
+   {
+    "cientifico": "Coronilla minima",
+    "comum": "Pascoinhas-do-douro"
+   },
+   {
+    "cientifico": "Dianthus lusitanus",
+    "comum": "Cravina-Brava"
+   },
+   {
+    "cientifico": "Scrophularia valdesii",
+    "comum": ""
+   },
+   {
+    "cientifico": "Festuca duriotagana",
+    "comum": "Festuca-dos-Leitos-de-Cheia"
+   },
+   {
+    "cientifico": "Silene boryi",
+    "comum": "Silene-duriense"
+   },
+   {
+    "cientifico": "Rumex roseus",
+    "comum": "Labaça-das-Areias, Labaça-Rosada"
+   },
+   {
+    "cientifico": "Euphorbia serrata",
+    "comum": "Leiteira-dentada, Leiteira-Serrada"
+   },
+   {
+    "cientifico": "Andryala ragusina",
+    "comum": "Orelhas-de-Coelho"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "O livro destaca o início da primavera para ver as raridades dos leitos de cheia.",
+   "fonte": "livro"
+  },
+  "acesso": "",
+  "ameacas": "Artificialização dos leitos dos rios; espécies ameaçadas como a cravina-do-douro.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 56,
+  "paginas": "56-63"
+ },
+ {
+  "nome": "Brejos da Marateca",
+  "distrito": "Setúbal",
+  "concelhos": [
+   "Palmela",
+   "Alcácer do Sal"
+  ],
+  "local": "Ribeira da Marateca e afluentes",
+  "lat": 38.53506,
+  "lon": -8.75348,
+  "coord_fonte": "osm",
+  "coord_ref": "Ribeira da Marateca",
+  "area_ha": "",
+  "paisagem": "Brejos turfosos ao longo da ribeira, entre pinhais e montados sobre areias, refúgio de flora atlântica no sul.",
+  "habitats": [
+   "turfeiras",
+   "urzais húmidos",
+   "charcos temporários",
+   "salgueirais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Erica ciliaris",
+    "comum": "Lameirinha, Urze-Carapaça, Cordões-de-Freira"
+   },
+   {
+    "cientifico": "Genista ancistrocarpa",
+    "comum": "Aliaga-Maior"
+   },
+   {
+    "cientifico": "Cirsium welwitschii",
+    "comum": "Cardo-dos-Brejos"
+   },
+   {
+    "cientifico": "Gentiana pneumonanthe",
+    "comum": "Genciana-dos-Brejos, Genciana-Azul"
+   },
+   {
+    "cientifico": "Euphorbia uliginosa",
+    "comum": "Leiteira-dos-Brejos"
+   },
+   {
+    "cientifico": "Drosera intermedia",
+    "comum": "Orvalhinha-de-Folha-Estreita, Rorela"
+   },
+   {
+    "cientifico": "Utricularia gibba",
+    "comum": "Utriculária-Menor"
+   },
+   {
+    "cientifico": "Pinguicula lusitanica",
+    "comum": "Pinguícula"
+   },
+   {
+    "cientifico": "Erica erigena",
+    "comum": "Urze-dos-Brejos"
+   },
+   {
+    "cientifico": "Hypericum elodes",
+    "comum": "Hipericão-dos-Brejos"
+   },
+   {
+    "cientifico": "Cheirolophus uliginosus",
+    "comum": "Lava-Pé-dos-Brejos"
+   },
+   {
+    "cientifico": "Anagallis tenella",
+    "comum": "Morrião-das-Turfeiras"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6
+   ],
+   "porque": "Inferido das referências a colheitas em maio e às plantas de brejo em flor.",
+   "fonte": "inferido"
+  },
+  "acesso": "Sem trilhos sinalizados; levar calçado impermeável; há gado bovino e melgas.",
+  "ameacas": "Drenagem, florestação, pressão urbana e agrícola, pisoteio do gado; sem proteção legal.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 64,
+  "paginas": "64-77"
+ },
+ {
+  "nome": "Cabo Espichel",
+  "distrito": "Setúbal",
+  "concelhos": [
+   "Sesimbra"
+  ],
+  "local": "Cabo Espichel, extremo ocidental da cadeia da Arrábida",
+  "lat": 38.41397,
+  "lon": -9.22217,
+  "coord_fonte": "osm",
+  "coord_ref": "Cabo Espichel",
+  "area_ha": "",
+  "paisagem": "Planalto calcário varrido pelo vento que acaba em arribas altíssimas sobre o mar, com matos rasteiros e endemismos.",
+  "habitats": [
+   "arribas calcárias",
+   "matos baixos",
+   "fendas de rocha",
+   "prados secos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Euphorbia pedroi",
+    "comum": "Tabaiba-do-Espichel, Eufórbia-de-Gomes-Pedro"
+   },
+   {
+    "cientifico": "Lavatera maritima",
+    "comum": "Malva-Marítima"
+   },
+   {
+    "cientifico": "Thymus villosus",
+    "comum": "Tomilho-Peludo, Erva-Azeitoneira"
+   },
+   {
+    "cientifico": "Withania frutescens",
+    "comum": "Tomateiro-da-Arrábida, Erva-Moura-Sonífera-da-Arrábida"
+   },
+   {
+    "cientifico": "Scrophularia sublyrata",
+    "comum": "Escrofulária-do-Litoral"
+   },
+   {
+    "cientifico": "Ulex densus",
+    "comum": "Tojo-da-Charneca, Tojo-Gatunho"
+   },
+   {
+    "cientifico": "Salvia sclareoides",
+    "comum": "Salva-do-Sul, Salva-Viscosa-dos-Montes"
+   },
+   {
+    "cientifico": "Arabis sadina",
+    "comum": "Arabeta-Sadina"
+   },
+   {
+    "cientifico": "Iberis procumbens",
+    "comum": "Assembleias"
+   },
+   {
+    "cientifico": "Klasea boetica",
+    "comum": "Serrátula-Lusitana"
+   },
+   {
+    "cientifico": "Convolvulus lineatus",
+    "comum": "Corriola-Prateada"
+   },
+   {
+    "cientifico": "Asplenium marinum",
+    "comum": "Feto-Marinho"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: a flora calcícola mediterrânica do cabo floresce sobretudo na primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "Trilhos antigos de pescadores descem às escarpas.",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 78,
+  "paginas": "78-87"
+ },
+ {
+  "nome": "Encostas de Arruda dos Pisões",
+  "distrito": "Santarém",
+  "concelhos": [
+   "Rio Maior",
+   "Santarém"
+  ],
+  "local": "Encostas entre Arruda dos Pisões e Tremês; estrada de Malaqueijo",
+  "lat": 39.31653,
+  "lon": -8.83835,
+  "coord_fonte": "osm",
+  "coord_ref": "Arruda dos Pisões, Rio Maior",
+  "area_ha": "",
+  "paisagem": "Encostas calcárias à beira de um planalto entre Rio Maior e Santarém, com flora mais típica do leste ibérico.",
+  "habitats": [
+   "encostas calcárias",
+   "matos baixos",
+   "taludes",
+   "prados secos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Linum narbonense",
+    "comum": "Linho-Bonito"
+   },
+   {
+    "cientifico": "Euphorbia flavicoma",
+    "comum": ""
+   },
+   {
+    "cientifico": "Bupleurum rigidum",
+    "comum": "Bupleuro-Rígido"
+   },
+   {
+    "cientifico": "Globularia vulgaris",
+    "comum": "Globulária-Vulgar"
+   },
+   {
+    "cientifico": "Lavandula latifolia",
+    "comum": "Alfazema-Brava"
+   },
+   {
+    "cientifico": "Aristolochia pistolochia",
+    "comum": "Erva-das-Candeias, Pistolóquia"
+   },
+   {
+    "cientifico": "Knautia subscaposa",
+    "comum": "Escabiosa-dos-Escapos"
+   },
+   {
+    "cientifico": "Catananche caerulea",
+    "comum": "Chicória-Fina"
+   },
+   {
+    "cientifico": "Cephalaria leucantha",
+    "comum": "Saudades-Brancas, Suspiros-Brancos-dos-Montes"
+   },
+   {
+    "cientifico": "Euphorbia nicaeensis",
+    "comum": "Leiteira-de-Nice"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: o texto realça a floração vistosa do linho-bonito e das calcícolas.",
+   "fonte": "inferido"
+  },
+  "acesso": "Pelos taludes da estrada que desce de Malaqueijo a Arruda dos Pisões.",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 88,
+  "paginas": "88-97"
+ },
+ {
+  "nome": "Eolianitos da costa sudoeste",
+  "distrito": "Faro",
+  "concelhos": [
+   "Vila do Bispo",
+   "Aljezur"
+  ],
+  "local": "Costa vicentina, dunas consolidadas",
+  "lat": 37.18405,
+  "lon": -8.89497,
+  "coord_fonte": "osm",
+  "coord_ref": "Carrapateira, Aljezur",
+  "area_ha": "",
+  "paisagem": "Dunas antigas cimentadas em rocha à beira do Atlântico, com matos batidos pelo vento e endemismos vicentinos.",
+  "habitats": [
+   "dunas consolidadas",
+   "matos costeiros",
+   "fendas de rocha",
+   "palmitais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Iberis pectinata",
+    "comum": "Assembleias-Penteadas"
+   },
+   {
+    "cientifico": "Avenula hackelii",
+    "comum": "Aveia-do-Sudoeste"
+   },
+   {
+    "cientifico": "Biscutella sempervirens",
+    "comum": "Biscutela-Vicentina"
+   },
+   {
+    "cientifico": "Chamaerops humilis",
+    "comum": "Palmeira-Anã, Palmeira-das-Vassouras, Palmito"
+   },
+   {
+    "cientifico": "Limonium echioides",
+    "comum": "Limónio-das-Verrugas"
+   },
+   {
+    "cientifico": "Teucrium vicentinum",
+    "comum": ""
+   },
+   {
+    "cientifico": "Ephedra fragilis",
+    "comum": "Cornicabra, Gestrela, Éfedra"
+   },
+   {
+    "cientifico": "Arenaria algarbiensis",
+    "comum": "Arenária-do-Algarve"
+   },
+   {
+    "cientifico": "Narcissus calcicola",
+    "comum": "Narciso-Calcícola, Nininas"
+   },
+   {
+    "cientifico": "Allium chamaemoly",
+    "comum": "Alho-Anão"
+   },
+   {
+    "cientifico": "Stipa tenacissima",
+    "comum": "Esparto, Grama-Esparto"
+   },
+   {
+    "cientifico": "Astragalus tragacantha",
+    "comum": "Alquitira-do-Algarve"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: endemismos costeiros e narcisos florescem do fim do inverno à primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 98,
+  "paginas": "98-105"
+ },
+ {
+  "nome": "Litoral de Viana, da Areosa a Montedor",
+  "distrito": "Viana do Castelo",
+  "concelhos": [
+   "Viana do Castelo"
+  ],
+  "local": "Areosa, Carreço, Montedor, chã de Afife",
+  "lat": 41.75108,
+  "lon": -8.87349,
+  "coord_fonte": "osm",
+  "coord_ref": "Farol de Montedor",
+  "area_ha": "",
+  "paisagem": "Costa rochosa baixa entre a veiga agrícola da Areosa e o mar, com o farol de Montedor no topo.",
+  "habitats": [
+   "rochedos costeiros",
+   "praias de calhau",
+   "sapais",
+   "dunas",
+   "prados litorais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Armeria pubigera",
+    "comum": "Arméria-da-Boa-Nova"
+   },
+   {
+    "cientifico": "Asplenium marinum",
+    "comum": "Feto-Marinho"
+   },
+   {
+    "cientifico": "Cochlearia danica",
+    "comum": "Cocleária"
+   },
+   {
+    "cientifico": "Honckenya peploides",
+    "comum": "Sapinho-das-Praias"
+   },
+   {
+    "cientifico": "Romulea clusiana",
+    "comum": "Noselha-Maior"
+   },
+   {
+    "cientifico": "Serapias cordigera",
+    "comum": "Erva-Língua-Maior, Serapião-de-Flores-Grandes"
+   },
+   {
+    "cientifico": "Narcissus pseudonarcissus",
+    "comum": "Narciso-Trombeta-dourado"
+   },
+   {
+    "cientifico": "Crithmum maritimum",
+    "comum": "Funcho-Marítimo, Perrexil-do-Mar"
+   },
+   {
+    "cientifico": "Ophioglossum lusitanicum",
+    "comum": "Língua-de-Cobra, Língua-de-Cobra-Menor"
+   },
+   {
+    "cientifico": "Plantago maritima",
+    "comum": "Tanchagem-Marítima"
+   },
+   {
+    "cientifico": "Calystegia soldanella",
+    "comum": "Couve-Marinha, Soldanela, Chapeleta"
+   },
+   {
+    "cientifico": "Juncus acutus",
+    "comum": "Junco-Agudo"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Meados de março para as romúleas em flor; junho para a orquídea Serapias cordigera.",
+   "fonte": "livro"
+  },
+  "acesso": "Pela EN13 até Carreço e a pé pela orla; estrada de Carreço sobe a Santa Luzia.",
+  "ameacas": "Pisoteio no verão, pressão urbanística e acácia-de-espigas em Montedor.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 106,
+  "paginas": "106-115"
+ },
+ {
+  "nome": "Mata da Margaraça",
+  "distrito": "Coimbra",
+  "concelhos": [
+   "Arganil"
+  ],
+  "local": "Pardieiros, freguesia de Benfeita, serra do Açor",
+  "lat": 40.21729,
+  "lon": -7.92706,
+  "coord_fonte": "osm",
+  "coord_ref": "Mata da Margaraça",
+  "area_ha": 72,
+  "paisagem": "Bosque antigo numa encosta de xisto virada a norte, com carvalhos, azereiros e loureiros entre 600 e 850 m.",
+  "habitats": [
+   "carvalhal",
+   "azereiral",
+   "bosque ripícola",
+   "soutos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Prunus lusitanica",
+    "comum": "Azereiro"
+   },
+   {
+    "cientifico": "Quercus robur",
+    "comum": "Carvalho-Alvarinho, Carvalho-Roble"
+   },
+   {
+    "cientifico": "Castanea sativa",
+    "comum": "Castanheiro"
+   },
+   {
+    "cientifico": "Laurus nobilis",
+    "comum": "Loureiro, Louro"
+   },
+   {
+    "cientifico": "Ilex aquifolium",
+    "comum": "Azevinho, Visqueiro, Pica-Folha"
+   },
+   {
+    "cientifico": "Arbutus unedo",
+    "comum": "Medronheiro, Êrvodo, Ervedeiro"
+   },
+   {
+    "cientifico": "Lilium martagon",
+    "comum": "Martagão"
+   },
+   {
+    "cientifico": "Narcissus asturiensis",
+    "comum": "Narciso-das-Astúrias, Narciso-Menor"
+   },
+   {
+    "cientifico": "Cephalanthera longifolia",
+    "comum": "Heleborina-Branca"
+   },
+   {
+    "cientifico": "Neottia nidus-avis",
+    "comum": "Orquídea-Ninho-de-Pássaro"
+   },
+   {
+    "cientifico": "Circaea lutetiana",
+    "comum": "Erva-de-Santo-Estêvão, Erva-das-Feiticeiras"
+   },
+   {
+    "cientifico": "Primula acaulis",
+    "comum": "Primaveras, Rosas-da-Páscoa, Pão-de-Leite"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: primavera para os narcisos, prímulas e orquídeas do bosque.",
+   "fonte": "inferido"
+  },
+  "acesso": "Mata Nacional com trilhos; chega-se por Benfeita.",
+  "ameacas": "Incêndios (1978, 1987 e 2017, este com 90% da mata ardida); cercada por eucaliptal e acacial.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 116,
+  "paginas": "116-123"
+ },
+ {
+  "nome": "Morro do Jaspe",
+  "distrito": "Setúbal",
+  "concelhos": [
+   "Setúbal"
+  ],
+  "local": "Serra da Arrábida, vale do Solitário, antiga pedreira do Jaspe",
+  "lat": 38.45777,
+  "lon": -9.01017,
+  "coord_fonte": "osm",
+  "coord_ref": "Pedreira do Jaspe, Setúbal",
+  "area_ha": "",
+  "paisagem": "Encosta calcária soalheira da Arrábida, com matagal mediterrânico denso e rochedos com flora rara de climas quentes.",
+  "habitats": [
+   "matagal mediterrânico",
+   "rochedos calcários",
+   "fendas de rocha",
+   "prados secos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Volutaria crupinoides",
+    "comum": "Centáurea-Magrebina"
+   },
+   {
+    "cientifico": "Fagonia cretica",
+    "comum": "Fagónia"
+   },
+   {
+    "cientifico": "Asplenium petrarchae",
+    "comum": "Avencão-Peludo"
+   },
+   {
+    "cientifico": "Cosentinia vellea",
+    "comum": "Feto-Labiado-Peludo"
+   },
+   {
+    "cientifico": "Stipa offneri",
+    "comum": "Esparto-da-Arrábida"
+   },
+   {
+    "cientifico": "Ornithogalum concinnum",
+    "comum": "Cebolinho-Puro"
+   },
+   {
+    "cientifico": "Juniperus turbinata",
+    "comum": "Sabina-da-Praia, Zimbro"
+   },
+   {
+    "cientifico": "Osyris lanceolata",
+    "comum": "Sândalo-Africano, Cássia-de-Folha-Larga"
+   },
+   {
+    "cientifico": "Phillyrea latifolia",
+    "comum": "Aderno, Aderno-de-Folhas-Largas"
+   },
+   {
+    "cientifico": "Quercus coccifera",
+    "comum": "Carrasco, Carrasqueiro"
+   },
+   {
+    "cientifico": "Jasminum fruticans",
+    "comum": "Jasmineiro-do-Monte, Jasmineiro-do-Campo"
+   },
+   {
+    "cientifico": "Ceratonia siliqua",
+    "comum": "Alfarrobeira"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: flora calcícola mediterrânica em flor na primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "Por Azeitão e Casais da Serra, ou pela estrada da costa; caminho de terra até à pedreira.",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 124,
+  "paginas": "124-133"
+ },
+ {
+  "nome": "Nordeste leonês: a serra de Montesinho",
+  "distrito": "Bragança",
+  "concelhos": [
+   "Bragança",
+   "Vinhais"
+  ],
+  "local": "Serra de Montesinho, aldeias de França e Montesinho, rio Sabor",
+  "lat": 41.8624,
+  "lon": -6.76424,
+  "coord_fonte": "osm",
+  "coord_ref": "Montesinho, Bragança",
+  "area_ha": "",
+  "paisagem": "Serra fria acima dos 750 m com lameiros, cervunais, urzais e bidoais, de clima quase centro-europeu.",
+  "habitats": [
+   "lameiros",
+   "cervunais",
+   "turfeiras",
+   "bidoais",
+   "urzais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Festuca rothmaleri",
+    "comum": ""
+   },
+   {
+    "cientifico": "Carex elata",
+    "comum": "Carriço-Grande-dos-Rios"
+   },
+   {
+    "cientifico": "Luzula henriquesii",
+    "comum": ""
+   },
+   {
+    "cientifico": "Hispidella hispanica",
+    "comum": "Hispidela"
+   },
+   {
+    "cientifico": "Nardus stricta",
+    "comum": "Cervum, Nardo"
+   },
+   {
+    "cientifico": "Sorbus aucuparia",
+    "comum": "Tramazeira, Cornogodinho"
+   },
+   {
+    "cientifico": "Erica australis",
+    "comum": "Urgueira, Urze-Vermelha, Torga-Vermelha"
+   },
+   {
+    "cientifico": "Erica tetralix",
+    "comum": "Margariça, Urze-das-Turfeiras"
+   },
+   {
+    "cientifico": "Genista anglica",
+    "comum": "Aliaga"
+   },
+   {
+    "cientifico": "Pedicularis sylvatica",
+    "comum": "Erva-Piolheira"
+   },
+   {
+    "cientifico": "Agrostis hesperica",
+    "comum": "Erva-Fina-Ocidental"
+   },
+   {
+    "cientifico": "Trifolium pratense",
+    "comum": "Trevo-dos-Prados, Trevo-Rosado"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6,
+    7
+   ],
+   "porque": "Inferido: lameiros e cervunais de montanha florescem no fim da primavera e início do verão.",
+   "fonte": "inferido"
+  },
+  "acesso": "Percurso aconselhado a partir da aldeia de França, ao longo do rio Sabor.",
+  "ameacas": "Fim do pastoreio tradicional, drenagem, adubação dos cervunais e abandono.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 134,
+  "paginas": "134-141"
+ },
+ {
+  "nome": "Península do Ancão e pinhais do Garrão",
+  "distrito": "Faro",
+  "concelhos": [
+   "Loulé"
+  ],
+  "local": "Praia do Garrão e península do Ancão, Ria Formosa",
+  "lat": 37.04116,
+  "lon": -8.05283,
+  "coord_fonte": "osm",
+  "coord_ref": "Praia do Garrão, Loulé",
+  "area_ha": "",
+  "paisagem": "Dunas, pinhais e sapais no extremo oeste da Ria Formosa, último reduto da flora arenosa do Sotavento.",
+  "habitats": [
+   "dunas",
+   "pinhais sobre areia",
+   "sapais",
+   "matos psamófilos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Thymus albicans",
+    "comum": "Tomilho-Alvadio"
+   },
+   {
+    "cientifico": "Stauracanthus genistoides",
+    "comum": "Tojo-Manso, Tojo-Chamusco"
+   },
+   {
+    "cientifico": "Arenaria algarbiensis",
+    "comum": "Arenária-do-Algarve"
+   },
+   {
+    "cientifico": "Linaria munbyana",
+    "comum": "Ansarina-Anã-das-dunas"
+   },
+   {
+    "cientifico": "Linaria pedunculata",
+    "comum": "Ansarina-Roxa-das-Praias"
+   },
+   {
+    "cientifico": "Ononis variegata",
+    "comum": "Joina-Marinha"
+   },
+   {
+    "cientifico": "Cistus libanotis",
+    "comum": "Esteva-Folha-de-Alecrim"
+   },
+   {
+    "cientifico": "Dipcadi serotinum",
+    "comum": "Jacinto-da-Tarde, Jacinto-Serôdio"
+   },
+   {
+    "cientifico": "Otanthus maritimus",
+    "comum": "Cordeirinhos-da-Praia"
+   },
+   {
+    "cientifico": "Pancratium maritimum",
+    "comum": "Lírio-das-Areias, Narciso-das-Areias"
+   },
+   {
+    "cientifico": "Crucianella maritima",
+    "comum": "Granza-da-Praia, Granza-Marítima"
+   },
+   {
+    "cientifico": "Medicago marina",
+    "comum": "Luzerna-das-Praias"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: a flora das dunas e o tomilho-alvadio estão no auge na primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Urbanização e turismo, destruição da duna primária, trilhos e invasoras (chorão, erva-das-pampas).",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 142,
+  "paginas": "142-153"
+ },
+ {
+  "nome": "Pesqueiras do rio Minho",
+  "distrito": "Viana do Castelo",
+  "concelhos": [
+   "Monção",
+   "Melgaço"
+  ],
+  "local": "Margem do rio Minho, troço de cerca de 30 km",
+  "lat": 42.02788,
+  "lon": -8.41733,
+  "coord_fonte": "osm",
+  "coord_ref": "Monção, Viana do Castelo",
+  "area_ha": "",
+  "paisagem": "Margens rochosas do Minho com pesqueiras de pedra, praias de calhau e lagoas, entre vinhas de alvarinho.",
+  "habitats": [
+   "margens rochosas",
+   "bosque ripícola",
+   "lagoas",
+   "prados húmidos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Nymphoides peltata",
+    "comum": "Golfão-Pequeno, Golfo-Menor"
+   },
+   {
+    "cientifico": "Osmunda regalis",
+    "comum": "Feto-Real"
+   },
+   {
+    "cientifico": "Potentilla rupestris",
+    "comum": ""
+   },
+   {
+    "cientifico": "Allium schoenoprasum",
+    "comum": "Cebolinho"
+   },
+   {
+    "cientifico": "Thelypteris palustris",
+    "comum": "Feto-dos-Pântanos"
+   },
+   {
+    "cientifico": "Spiraea hypericifolia",
+    "comum": "Grinalda, Espireia"
+   },
+   {
+    "cientifico": "Inula salicina",
+    "comum": "Énula-Folha-de-Salgueiro"
+   },
+   {
+    "cientifico": "Lysimachia vulgaris",
+    "comum": "Lisimáquia-Vulgar, Erva-Moedeira"
+   },
+   {
+    "cientifico": "Vincetoxicum hirundinaria",
+    "comum": ""
+   },
+   {
+    "cientifico": "Galium broterianum",
+    "comum": "Solda-Ripícola"
+   },
+   {
+    "cientifico": "Celtis australis",
+    "comum": "Lodoeiro, Lódão"
+   },
+   {
+    "cientifico": "Cucubalus baccifer",
+    "comum": "Erva-Cuco, Uvas-do-diabo"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "porque": "Maio-junho para o cebolinho e as flores de primavera; julho a setembro para o golfão-pequeno em flor.",
+   "fonte": "livro"
+  },
+  "acesso": "Caminhos de acesso à margem; andar pela beira-rio é muitas vezes impraticável.",
+  "ameacas": "Eucaliptos, acácias, lixo e entulho; drenagem de zonas húmidas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 154,
+  "paginas": "154-161"
+ },
+ {
+  "nome": "Planalto vicentino",
+  "distrito": "Faro",
+  "concelhos": [
+   "Vila do Bispo"
+  ],
+  "local": "Sagres e cabo de São Vicente",
+  "lat": 37.02265,
+  "lon": -8.99666,
+  "coord_fonte": "osm",
+  "coord_ref": "Cabo de São Vicente",
+  "area_ha": "",
+  "paisagem": "Planalto ventoso e plano no extremo sudoeste, com solos muito variados e matos rasteiros cheios de endemismos.",
+  "habitats": [
+   "matos rasteiros",
+   "solos calcários",
+   "areias",
+   "arribas"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Viola arborescens",
+    "comum": "Violeta-de-Sagres"
+   },
+   {
+    "cientifico": "Ulex erinaceus",
+    "comum": "Tojo-de-Sagres"
+   },
+   {
+    "cientifico": "Astragalus tragacantha",
+    "comum": "Alquitira-do-Algarve"
+   },
+   {
+    "cientifico": "Avenula hackelii",
+    "comum": "Aveia-do-Sudoeste"
+   },
+   {
+    "cientifico": "Biscutella sempervirens",
+    "comum": "Biscutela-Vicentina"
+   },
+   {
+    "cientifico": "Diplotaxis siifolia",
+    "comum": "Grizandra-Vicentina, Grizandra-de-Sagres"
+   },
+   {
+    "cientifico": "Limonium nydeggeri",
+    "comum": "Limónio-de-São-Vicente"
+   },
+   {
+    "cientifico": "Herniaria algarvica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Triplachne nitens",
+    "comum": "Erva-Brilhante"
+   },
+   {
+    "cientifico": "Linaria algarviana",
+    "comum": "Pombinhas-do-Algarve"
+   },
+   {
+    "cientifico": "Jonopsidium acaule",
+    "comum": "Cocleária-Menor"
+   },
+   {
+    "cientifico": "Cytinus ruber",
+    "comum": "Coalhadas-Vermelhas, Pútegas-Vermelhas"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: os endemismos vicentinos florescem do fim do inverno à primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 162,
+  "paginas": "162-169"
+ },
+ {
+  "nome": "Serra do Cercal",
+  "distrito": "Setúbal",
+  "concelhos": [
+   "Santiago do Cacém",
+   "Odemira",
+   "Sines"
+  ],
+  "local": "Serra do Cercal e serra de São Luís; monte de Santo Isidoro (373 m)",
+  "lat": 37.73078,
+  "lon": -8.68711,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra do Cercal",
+  "area_ha": "",
+  "paisagem": "Serra litoral baixa de xistos, com sobreirais, carvalhiças e matos húmidos de influência atlântica.",
+  "habitats": [
+   "sobreiral",
+   "carvalhal",
+   "matos",
+   "vales húmidos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Bupleurum acutifolium",
+    "comum": "Bupleuro-do-Cercal, Beleza-do-Cercal"
+   },
+   {
+    "cientifico": "Klasea algarbiensis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Quercus lusitanica",
+    "comum": "Carvalhiça"
+   },
+   {
+    "cientifico": "Quercus suber",
+    "comum": "Sobreiro, Sobreira, Sobro, Chaparro"
+   },
+   {
+    "cientifico": "Quercus canariensis",
+    "comum": "Carvalho-de-Monchique"
+   },
+   {
+    "cientifico": "Davallia canariensis",
+    "comum": "Feto-dos-Carvalhos, Cabrinha"
+   },
+   {
+    "cientifico": "Stipa gigantea",
+    "comum": "Baracejo, Garacejo"
+   },
+   {
+    "cientifico": "Stauracanthus boivinii",
+    "comum": "Tojo-Gatum"
+   },
+   {
+    "cientifico": "Viburnum tinus",
+    "comum": "Folhado, Loureiro-do-Jardim"
+   },
+   {
+    "cientifico": "Euphorbia transtagana",
+    "comum": "Leiteira-do-Sudoeste"
+   },
+   {
+    "cientifico": "Centaurea fraylensis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Quercus marianica",
+    "comum": ""
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: primavera e início do verão para o bupleuro-do-cercal e os matos floridos.",
+   "fonte": "inferido"
+  },
+  "acesso": "EN390, no troço entre Cercal e Vila Nova de Milfontes.",
+  "ameacas": "Monoculturas de eucalipto, abandono e incêndios.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 170,
+  "paginas": "170-175"
+ },
+ {
+  "nome": "Serra do Gerês e o vale superior do rio Homem",
+  "distrito": "Braga",
+  "concelhos": [
+   "Terras de Bouro"
+  ],
+  "local": "Mata da Albergaria, vale do rio Homem até à Portela do Homem",
+  "lat": 41.78795,
+  "lon": -8.14215,
+  "coord_fonte": "osm",
+  "coord_ref": "Mata da Albergaria",
+  "area_ha": "",
+  "paisagem": "Vale granítico de origem glaciar com carvalhais antigos, rios cristalinos e prados de altitude no Parque Nacional.",
+  "habitats": [
+   "carvalhal",
+   "prados de altitude",
+   "turfeiras",
+   "fendas de granito",
+   "bosque ripícola"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Iris boissieri",
+    "comum": "Lírio-do-Gerês"
+   },
+   {
+    "cientifico": "Thymelaea broteriana",
+    "comum": "Trovisco-do-Gerês, Timeleia-do-Gerês"
+   },
+   {
+    "cientifico": "Paradisea lusitanica",
+    "comum": "Varinha-de-São-José, Açucena-Portuguesa"
+   },
+   {
+    "cientifico": "Erythronium dens-canis",
+    "comum": "Dente-de-Cão"
+   },
+   {
+    "cientifico": "Narcissus triandrus",
+    "comum": "Cantarinhos, Copinhos, Campanários"
+   },
+   {
+    "cientifico": "Laserpitium eliasii",
+    "comum": "Salsa-Brava-dos-Bosques"
+   },
+   {
+    "cientifico": "Narthecium ossifragum",
+    "comum": "Quebra-Ossos"
+   },
+   {
+    "cientifico": "Gymnadenia conopsea",
+    "comum": "Orquídea-Fragrante"
+   },
+   {
+    "cientifico": "Dactylorhiza maculata",
+    "comum": "Satirião-Manchado"
+   },
+   {
+    "cientifico": "Quercus robur",
+    "comum": "Carvalho-Alvarinho, Carvalho-Roble"
+   },
+   {
+    "cientifico": "Merendera montana",
+    "comum": "Quita-Merendas, Noselha-dos-Montes"
+   },
+   {
+    "cientifico": "Lilium martagon",
+    "comum": "Martagão"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "porque": "Abril-maio para narcisos e trovisco-do-gerês; a partir de junho lírio-do-gerês, martagão e hipericão.",
+   "fonte": "livro"
+  },
+  "acesso": "Estrada de 12 km até à fronteira da Portela do Homem; de julho a setembro há portagem para carros na mata.",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 176,
+  "paginas": "176-185"
+ },
+ {
+  "nome": "Serras de Monchique",
+  "distrito": "Faro",
+  "concelhos": [
+   "Monchique"
+  ],
+  "local": "Fóia (902 m) e Picota (774 m)",
+  "lat": 37.3156,
+  "lon": -8.59644,
+  "coord_fonte": "osm",
+  "coord_ref": "Fóia, Monchique",
+  "area_ha": "",
+  "paisagem": "Serra de sienito mais húmida do que as planícies à volta, com sobreirais, carvalhais e adelfeiras nos vales.",
+  "habitats": [
+   "sobreiral",
+   "carvalhal",
+   "vales ripícolas",
+   "matos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Rhododendron ponticum",
+    "comum": "Adelfeira, Adelfa, Loendro"
+   },
+   {
+    "cientifico": "Quercus canariensis",
+    "comum": "Carvalho-de-Monchique"
+   },
+   {
+    "cientifico": "Campanula primulifolia",
+    "comum": "Campainhas-de-Monchique"
+   },
+   {
+    "cientifico": "Senecio lopezii",
+    "comum": "Erva-Loira-de-Monchique"
+   },
+   {
+    "cientifico": "Quercus estremadurensis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Centaurea fraylensis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Cistus populifolius",
+    "comum": "Estevão, Lada"
+   },
+   {
+    "cientifico": "Myrica faya",
+    "comum": "Samouco"
+   },
+   {
+    "cientifico": "Davallia canariensis",
+    "comum": "Feto-dos-Carvalhos, Cabrinha"
+   },
+   {
+    "cientifico": "Arnica montana",
+    "comum": "Arnica"
+   },
+   {
+    "cientifico": "Armeria beirana",
+    "comum": "Arméria-das-Beiras"
+   },
+   {
+    "cientifico": "Quercus marianica",
+    "comum": ""
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: adelfeiras e campainhas-de-monchique florescem na primavera tardia.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Expansão do eucalipto e incêndios recorrentes.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 186,
+  "paginas": "186-193"
+ },
+ {
+  "nome": "Serra de Nogueira",
+  "distrito": "Bragança",
+  "concelhos": [
+   "Bragança",
+   "Macedo de Cavaleiros"
+  ],
+  "local": "Rebordãos, Santuário de Nossa Senhora da Serra",
+  "lat": 41.71731,
+  "lon": -6.85545,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra de Nogueira",
+  "area_ha": "",
+  "paisagem": "Serra coberta pelo maior carvalhal de Portugal continental, com soutos e orlas floridas em solos básicos.",
+  "habitats": [
+   "carvalhal",
+   "soutos",
+   "orlas herbáceas",
+   "afloramentos rochosos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Quercus pyrenaica",
+    "comum": "Carvalho-Negral, Carvalho-das-Beiras"
+   },
+   {
+    "cientifico": "Festuca elegans",
+    "comum": "Festuca-Elegante, Laborinho-Elegante"
+   },
+   {
+    "cientifico": "Erica arborea",
+    "comum": "Urze-Branca, Urze-Arbórea"
+   },
+   {
+    "cientifico": "Corydalis cava",
+    "comum": "Cotovias"
+   },
+   {
+    "cientifico": "Arabis glabra",
+    "comum": ""
+   },
+   {
+    "cientifico": "Dianthus hyssopifolius",
+    "comum": "Cravina-Graúda"
+   },
+   {
+    "cientifico": "Dactylorhiza elata",
+    "comum": "Satirião-Bastardo, Orquídea-dos-Brejos"
+   },
+   {
+    "cientifico": "Neottia nidus-avis",
+    "comum": "Orquídea-Ninho-de-Pássaro"
+   },
+   {
+    "cientifico": "Aster aragonensis",
+    "comum": "Estrela-de-Aragão"
+   },
+   {
+    "cientifico": "Primula acaulis",
+    "comum": "Primaveras, Rosas-da-Páscoa, Pão-de-Leite"
+   },
+   {
+    "cientifico": "Euonymus europaeus",
+    "comum": "Evónimo, Barrete-de-Padre"
+   },
+   {
+    "cientifico": "Viola riviniana",
+    "comum": "Violeta-Brava, Violeta-de-Bosque"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6,
+    10,
+    11
+   ],
+   "porque": "Maio para orlas e orquídeas; a folha rebenta no fim de abril e as cores de outono vão até novembro.",
+   "fonte": "livro"
+  },
+  "acesso": "EN206 a partir do cruzamento da Mosca, desvio para o santuário; estrada de terra do castelo.",
+  "ameacas": "Herbivoria do javali sobre plantas raras.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 194,
+  "paginas": "194-201"
+ },
+ {
+  "nome": "Serras do Porto",
+  "distrito": "Porto",
+  "concelhos": [
+   "Valongo",
+   "Gondomar",
+   "Paredes"
+  ],
+  "local": "Serras de Santa Justa, Pias e Castiçal; aldeia de Couce",
+  "lat": 41.15928,
+  "lon": -8.48628,
+  "coord_fonte": "osm",
+  "coord_ref": "Couce, Valongo",
+  "area_ha": "",
+  "paisagem": "Serras de xisto às portas do Porto, com vales sombrios onde sobrevivem fetos relíquia de climas subtropicais.",
+  "habitats": [
+   "vales sombrios",
+   "bosque ripícola",
+   "matos",
+   "minas antigas"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Culcita macrocarpa",
+    "comum": "Feto-do-Cabelinho, Cabelinha"
+   },
+   {
+    "cientifico": "Dryopteris guanchica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Vandenboschia speciosa",
+    "comum": "Feto-Filme"
+   },
+   {
+    "cientifico": "Palhinhaea cernua",
+    "comum": "Pinheirinho, Musgo-do-Mato"
+   },
+   {
+    "cientifico": "Narcissus cyclamineus",
+    "comum": "Martelinhos, Pucarinhos, Machadinhos"
+   },
+   {
+    "cientifico": "Drosophyllum lusitanicum",
+    "comum": "Pinheiro-Baboso, Erva-Pinheira-Orvalhada, Baba-de-Lobo"
+   },
+   {
+    "cientifico": "Pinguicula lusitanica",
+    "comum": "Pinguícula"
+   },
+   {
+    "cientifico": "Lycopodiella inundata",
+    "comum": "Licopódio-dos-Brejos"
+   },
+   {
+    "cientifico": "Genista berberidea",
+    "comum": "Arranha-Lobos"
+   },
+   {
+    "cientifico": "Drosera intermedia",
+    "comum": "Orvalhinha-de-Folha-Estreita, Rorela"
+   },
+   {
+    "cientifico": "Ruscus aculeatus",
+    "comum": "Gilbardeira, Erva-dos-Vasculhos, Gibaubeiro"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4
+   ],
+   "porque": "Inferido: os martelinhos florescem no fim do inverno; os fetos veem-se todo o ano.",
+   "fonte": "inferido"
+  },
+  "acesso": "Estrada calcetada até ao rio; carvalhais perto da aldeia de Couce.",
+  "ameacas": "Eucaliptais, acácias, háquea-picante e incêndios; colheita de fetos raros.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 202,
+  "paginas": "202-207"
+ },
+ {
+  "nome": "Vale encaixado do Castelo de Paderne",
+  "distrito": "Faro",
+  "concelhos": [
+   "Albufeira",
+   "Loulé"
+  ],
+  "local": "Castelo de Paderne, ribeira de Quarteira até Patã de Cima",
+  "lat": 37.15713,
+  "lon": -8.20048,
+  "coord_fonte": "osm",
+  "coord_ref": "Castelo de Paderne",
+  "area_ha": "",
+  "paisagem": "Vale do Barrocal com matos mediterrânicos, pomares de sequeiro e galeria ripícola junto às ruínas do castelo.",
+  "habitats": [
+   "matos mediterrânicos",
+   "pomares de sequeiro",
+   "galeria ripícola",
+   "prados anuais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Thymus lotocephalus",
+    "comum": "Tomilho-Cabeçudo, Erva-Ursa"
+   },
+   {
+    "cientifico": "Narcissus willkommii",
+    "comum": "Junquilho-do-Barrocal, Junquilho-do-Algarve"
+   },
+   {
+    "cientifico": "Centaurea occasus",
+    "comum": ""
+   },
+   {
+    "cientifico": "Globularia alypum",
+    "comum": "Coroa-de-Frade"
+   },
+   {
+    "cientifico": "Thymbra capitata",
+    "comum": "Tomilho, Tomilho-de-Creta"
+   },
+   {
+    "cientifico": "Asteriscus aquaticus",
+    "comum": "Pampilho-Aquático"
+   },
+   {
+    "cientifico": "Campanula erinus",
+    "comum": "Campainhas-Pequenas, Campânulas-Pequenas"
+   },
+   {
+    "cientifico": "Fedia cornucopiae",
+    "comum": "Chuchapitos, Cornucópia, Alface-de-Argel"
+   },
+   {
+    "cientifico": "Arisarum simorrhinum",
+    "comum": "Candeias, Capuz-de-Frade"
+   },
+   {
+    "cientifico": "Astragalus epiglottis",
+    "comum": "Saveirinho-Prateado"
+   },
+   {
+    "cientifico": "Centaurea pullata",
+    "comum": "Cardinho-das-Almorreimas, Centáurea-Parda"
+   },
+   {
+    "cientifico": "Convolvulus althaeoides",
+    "comum": "Corriola-Rosada, Campainhas"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "porque": "Prados floridos do fim do inverno ao fim da primavera, segundo o texto.",
+   "fonte": "livro"
+  },
+  "acesso": "Percurso pedestre à volta do Castelo de Paderne.",
+  "ameacas": "Abandono dos pomares e a invasora azeda (Oxalis pes-caprae).",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 208,
+  "paginas": "208-213"
+ },
+ {
+  "nome": "Zonas húmidas de Covões, Cantanhede",
+  "distrito": "Coimbra",
+  "concelhos": [
+   "Cantanhede",
+   "Vagos"
+  ],
+  "local": "Febres, Camarneira, Covões; Covão do Lobo; lagoa dos Coadiçais",
+  "lat": 40.42944,
+  "lon": -8.61191,
+  "coord_fonte": "osm",
+  "coord_ref": "Covões, Cantanhede",
+  "area_ha": "",
+  "paisagem": "Lagoas e pauis escondidos entre pinhais e eucaliptais, com plantas aquáticas e de paul raras na Beira Litoral.",
+  "habitats": [
+   "lagoas",
+   "pauis",
+   "prados húmidos",
+   "carvalhal"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Succisella carvalhoana",
+    "comum": "Escabiosa-dos-Pauis"
+   },
+   {
+    "cientifico": "Utricularia australis",
+    "comum": "Utriculária"
+   },
+   {
+    "cientifico": "Dactylorhiza elata",
+    "comum": "Satirião-Bastardo, Orquídea-dos-Brejos"
+   },
+   {
+    "cientifico": "Cirsium filipendulum",
+    "comum": "Cardo-Filipêndula"
+   },
+   {
+    "cientifico": "Serratula tinctoria",
+    "comum": "Serrátula-dos-Tintureiros"
+   },
+   {
+    "cientifico": "Nymphaea alba",
+    "comum": "Golfão-Branco, Nenúfar-Branco"
+   },
+   {
+    "cientifico": "Schoenoplectus lacustris",
+    "comum": "Bunho"
+   },
+   {
+    "cientifico": "Erica lusitanica",
+    "comum": "Urze-Portuguesa"
+   },
+   {
+    "cientifico": "Baldellia repens",
+    "comum": "Baldélia-Rastejante"
+   },
+   {
+    "cientifico": "Cicendia filiformis",
+    "comum": "Cicêndia"
+   },
+   {
+    "cientifico": "Ranunculus flammula",
+    "comum": "Ranúnculo-Inflamatório"
+   },
+   {
+    "cientifico": "Quercus lusitanica",
+    "comum": "Carvalhiça"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6
+   ],
+   "porque": "Maio e junho para as flores amarelas das utriculárias; a urze-portuguesa floresce de dezembro a março.",
+   "fonte": "livro"
+  },
+  "acesso": "Parque de merendas junto à lagoa dos Coadiçais.",
+  "ameacas": "Expansão do eucalipto, que aguenta solos encharcados; pedreiras e indústria.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo I (INCM, 2020)",
+  "pagina": 214,
+  "paginas": "214-225"
+ },
+ {
+  "nome": "Algoz",
+  "distrito": "Faro",
+  "concelhos": [
+   "Silves"
+  ],
+  "local": "Algoz, Algarve central",
+  "lat": 37.16794,
+  "lon": -8.30321,
+  "coord_fonte": "osm",
+  "coord_ref": "Algoz, Silves",
+  "area_ha": "",
+  "paisagem": "Planície agrícola com pomares de sequeiro, pastagens e antigas extrações, abrigo da maior população de diabelha-do-algarve.",
+  "habitats": [
+   "matos sobre areia",
+   "pastagens",
+   "clareiras",
+   "pinhais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Plantago algarbiensis",
+    "comum": "Diabelha-do-Algarve"
+   },
+   {
+    "cientifico": "Tuberaria globulariifolia",
+    "comum": "Alcar-do-Gerês"
+   },
+   {
+    "cientifico": "Thymus lotocephalus",
+    "comum": "Tomilho-Cabeçudo, Erva-Ursa"
+   },
+   {
+    "cientifico": "Drosophyllum lusitanicum",
+    "comum": "Pinheiro-Baboso, Erva-Pinheira-Orvalhada, Baba-de-Lobo"
+   },
+   {
+    "cientifico": "Echinops strigosus",
+    "comum": "Cardo-de-Isca"
+   },
+   {
+    "cientifico": "Anacamptis coriophora",
+    "comum": "Erva-Perceveja, Erva-do-Salepo"
+   },
+   {
+    "cientifico": "Limonium diffusum",
+    "comum": "Limónio-Branco"
+   },
+   {
+    "cientifico": "Scilla odorata",
+    "comum": ""
+   },
+   {
+    "cientifico": "Stauracanthus boivinii",
+    "comum": "Tojo-Gatum"
+   },
+   {
+    "cientifico": "Thymelaea villosa",
+    "comum": "Trovisco-Alvar"
+   },
+   {
+    "cientifico": "Eryngium dilatatum",
+    "comum": "Cardo-Azul-dos-Matos"
+   },
+   {
+    "cientifico": "Halimium halimifolium",
+    "comum": "Sargaça-das-Areias, Sargaça-Maior"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Primavera; algumas plantas características só florescem a partir do fim de maio.",
+   "fonte": "livro"
+  },
+  "acesso": "",
+  "ameacas": "Expansão da zona industrial, trilhos, lixo e entulho, plantações florestais e fogos; fora de áreas protegidas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 9,
+  "paginas": "9-16"
+ },
+ {
+  "nome": "Arribas e dunas do Malhão",
+  "distrito": "Beja",
+  "concelhos": [
+   "Odemira"
+  ],
+  "local": "Praia do Malhão, a norte de Vila Nova de Milfontes",
+  "lat": 37.78672,
+  "lon": -8.80144,
+  "coord_fonte": "osm",
+  "coord_ref": "Praia do Malhão, Odemira",
+  "area_ha": "",
+  "paisagem": "Arribas e dunas no Parque Natural do Sudoeste Alentejano, com charcos temporários e matos de zimbro.",
+  "habitats": [
+   "dunas",
+   "arribas",
+   "charcos temporários",
+   "matos de zimbro"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Thymus camphoratus",
+    "comum": "Tomilho-Canforado, Tomilho-do-Sudoeste"
+   },
+   {
+    "cientifico": "Diplotaxis siifolia",
+    "comum": "Grizandra-Vicentina, Grizandra-de-Sagres"
+   },
+   {
+    "cientifico": "Juncus emmanuelis",
+    "comum": "Junco-dos-Charcos, Junco-de-dom-Manuel"
+   },
+   {
+    "cientifico": "Jonopsidium acaule",
+    "comum": "Cocleária-Menor"
+   },
+   {
+    "cientifico": "Juniperus navicularis",
+    "comum": "Piorro, Zimbro-Galego"
+   },
+   {
+    "cientifico": "Juniperus turbinata",
+    "comum": "Sabina-da-Praia, Zimbro"
+   },
+   {
+    "cientifico": "Corema album",
+    "comum": "Camarinha, Camarinheira"
+   },
+   {
+    "cientifico": "Ophrys fusca",
+    "comum": "Erva-Moscardo-Meia-Lua"
+   },
+   {
+    "cientifico": "Himantoglossum robertianum",
+    "comum": "Salepeira-Grande"
+   },
+   {
+    "cientifico": "Gennaria diphylla",
+    "comum": "Satirião-de-duas-Folhas"
+   },
+   {
+    "cientifico": "Cytinus hypocistis",
+    "comum": "Coalhadas, Pútegas-Amarelas"
+   },
+   {
+    "cientifico": "Ranunculus peltatus",
+    "comum": "Borboleta-d’Água , Ranúnculo-Aquático"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4
+   ],
+   "porque": "No início da primavera há orquídeas e os charcos estão cheios.",
+   "fonte": "livro"
+  },
+  "acesso": "A pé por trilhos sinalizados, ou pelo acesso de terra à praia a partir da CM1072 entre Brunheiras e Ribeira.",
+  "ameacas": "Espécies ameaçadas; respeitar as regras dos trilhos.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 17,
+  "paginas": "17-24"
+ },
+ {
+  "nome": "Berlengas",
+  "distrito": "Leiria",
+  "concelhos": [
+   "Peniche"
+  ],
+  "local": "Ilha da Berlenga, Estelas e Farilhões",
+  "lat": 39.41433,
+  "lon": -9.51103,
+  "coord_fonte": "osm",
+  "coord_ref": "Berlenga Grande",
+  "area_ha": "",
+  "paisagem": "Arquipélago granítico rosado a 10 km do cabo Carvoeiro, com falésias, encostas verdes e flora endémica própria.",
+  "habitats": [
+   "falésias",
+   "cascalheiras",
+   "prados costeiros",
+   "fendas de rocha"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Armeria berlengensis",
+    "comum": "Arméria-das-Berlengas"
+   },
+   {
+    "cientifico": "Pulicaria microcephala",
+    "comum": ""
+   },
+   {
+    "cientifico": "Herniaria lusitanica",
+    "comum": "Herniária-Lusitana, Erva-Seca"
+   },
+   {
+    "cientifico": "Echium rosulatum",
+    "comum": "Soagem-das-Víboras, Cardo-das-Víboras"
+   },
+   {
+    "cientifico": "Silene uniflora",
+    "comum": ""
+   },
+   {
+    "cientifico": "Calendula suffruticosa",
+    "comum": "Erva-Vaqueira-das-Areias"
+   },
+   {
+    "cientifico": "Angelica pachycarpa",
+    "comum": "Angélica-do-Mar"
+   },
+   {
+    "cientifico": "Narcissus bulbocodium",
+    "comum": "Campainhas-Amarelas, Cucos, Campainhas-dos-Montes"
+   },
+   {
+    "cientifico": "Linaria spartea",
+    "comum": "Ansarina-dos-Campos, Avelino"
+   },
+   {
+    "cientifico": "Lobularia maritima",
+    "comum": "Açafate-da-Praia, Escudinha"
+   },
+   {
+    "cientifico": "Frankenia laevis",
+    "comum": "Rasteira, Urze-Marinha"
+   },
+   {
+    "cientifico": "Silene scabriflora",
+    "comum": "Silene-Áspera"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "porque": "Início da primavera para a calêndula; abril-maio e maio-julho para outras endémicas em flor.",
+   "fonte": "livro"
+  },
+  "acesso": "Barco a partir de Peniche; trilho na ilha até ao forte.",
+  "ameacas": "Chorão-das-praias invasor, gaivotas e pisoteio dos visitantes.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 25,
+  "paginas": "25-32"
+ },
+ {
+  "nome": "Costa do cabo Carvoeiro ao Baleal",
+  "distrito": "Leiria",
+  "concelhos": [
+   "Peniche"
+  ],
+  "local": "Península de Peniche até ao Baleal; miradouro da Cruz dos Remédios",
+  "lat": 39.35929,
+  "lon": -9.40884,
+  "coord_fonte": "osm",
+  "coord_ref": "Cabo Carvoeiro, Peniche",
+  "area_ha": "",
+  "paisagem": "Costa calcária recortada com lapiás e arribas, seguida de dunas, na ZEC Peniche/Santa Cruz.",
+  "habitats": [
+   "arribas calcárias",
+   "lapiás",
+   "dunas",
+   "prados costeiros"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Limonium multiflorum",
+    "comum": "Limónio-Florífero"
+   },
+   {
+    "cientifico": "Armeria welwitschii",
+    "comum": "Erva-divina, Raiz-divina"
+   },
+   {
+    "cientifico": "Limonium virgatum",
+    "comum": "Limónio-das-Arribas"
+   },
+   {
+    "cientifico": "Limonium plurisquamatum",
+    "comum": ""
+   },
+   {
+    "cientifico": "Frankenia laevis",
+    "comum": "Rasteira, Urze-Marinha"
+   },
+   {
+    "cientifico": "Corema album",
+    "comum": "Camarinha, Camarinheira"
+   },
+   {
+    "cientifico": "Verbascum litigiosum",
+    "comum": "Verbasco-das-Areias, Verbasco-de-Folhas-Grossas"
+   },
+   {
+    "cientifico": "Salix arenaria",
+    "comum": "Salgueiro-das-Areias, Vimeiro-das-Areias"
+   },
+   {
+    "cientifico": "Otanthus maritimus",
+    "comum": "Cordeirinhos-da-Praia"
+   },
+   {
+    "cientifico": "Scrophularia sublyrata",
+    "comum": "Escrofulária-do-Litoral"
+   },
+   {
+    "cientifico": "Lavatera arborea",
+    "comum": "Malvaísco-Maior, Malva-Arbórea"
+   },
+   {
+    "cientifico": "Helichrysum italicum",
+    "comum": ""
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Em junho os limónios florescem e tingem de rosa o lapiás; nas dunas há flores na primavera.",
+   "fonte": "livro"
+  },
+  "acesso": "Miradouro da Cruz dos Remédios e estrada costeira.",
+  "ameacas": "Chorão-das-praias e apanha excessiva de limónios.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 33,
+  "paginas": "33-40"
+ },
+ {
+  "nome": "Cumeadas de São Pedro do Açor e Cebola",
+  "distrito": "Coimbra",
+  "concelhos": [
+   "Arganil",
+   "Pampilhosa da Serra",
+   "Covilhã"
+  ],
+  "local": "São Pedro do Açor (1340 m) e picoto da Cebola (1418 m)",
+  "lat": 40.18169,
+  "lon": -7.80909,
+  "coord_fonte": "osm",
+  "coord_ref": "Picoto da Cebola",
+  "area_ha": "",
+  "paisagem": "Cumes de xisto e quartzito da serra do Açor, com urzais, prados rupícolas e vistas até ao mar.",
+  "habitats": [
+   "urzais",
+   "prados rupícolas",
+   "fendas de rocha",
+   "bosquetes de bétula"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Arabis beirana",
+    "comum": ""
+   },
+   {
+    "cientifico": "Arenaria querioides",
+    "comum": "Arenária-de-Montanha"
+   },
+   {
+    "cientifico": "Festuca summilusitana",
+    "comum": "Festuca-da-Montanha"
+   },
+   {
+    "cientifico": "Narcissus asturiensis",
+    "comum": "Narciso-das-Astúrias, Narciso-Menor"
+   },
+   {
+    "cientifico": "Jurinea humilis",
+    "comum": "Jurínea"
+   },
+   {
+    "cientifico": "Saxifraga fragosoi",
+    "comum": "Saxífraga-das-Rochas"
+   },
+   {
+    "cientifico": "Allium scorzonerifolium",
+    "comum": "Alho-Amarelo"
+   },
+   {
+    "cientifico": "Solidago virgaurea",
+    "comum": "Vara-de-Ouro"
+   },
+   {
+    "cientifico": "Gagea soleirolii",
+    "comum": "Estrela-do-Inverno, Gágea-da-Montanha"
+   },
+   {
+    "cientifico": "Erythronium dens-canis",
+    "comum": "Dente-de-Cão"
+   },
+   {
+    "cientifico": "Teucrium salviastrum",
+    "comum": "Pólio-das-Montanhas, Pólio-das-Rochas"
+   },
+   {
+    "cientifico": "Betula pubescens",
+    "comum": "Bidoeiro, Bétula"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: narcisos e gágeas no início da primavera; prados rupícolas no fim da primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Incêndios frequentes e perda de solo.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 41,
+  "paginas": "41-48"
+ },
+ {
+  "nome": "Gabros do Torrão, Odivelas e Beringel",
+  "distrito": "Beja",
+  "concelhos": [
+   "Alcácer do Sal",
+   "Ferreira do Alentejo",
+   "Beja"
+  ],
+  "local": "Maciços de gabro do Torrão, Odivelas e Beringel",
+  "lat": 38.29478,
+  "lon": -8.22215,
+  "coord_fonte": "osm",
+  "coord_ref": "Torrão, Alcácer do Sal",
+  "area_ha": "",
+  "paisagem": "Colinas de gabro com clareiras de matos e prados, onde vivem as maiores populações de várias raridades.",
+  "habitats": [
+   "prados sobre gabro",
+   "clareiras de matos",
+   "carrascais",
+   "afloramentos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Scorzonera hispanica",
+    "comum": "Escorcioneira-de-Folha-Crispada"
+   },
+   {
+    "cientifico": "Catananche lutea",
+    "comum": "Chicória-Amarela"
+   },
+   {
+    "cientifico": "Cynara tournefortii",
+    "comum": "Alcachofra-Rasteira"
+   },
+   {
+    "cientifico": "Onosma tricerosperma",
+    "comum": "Olho-de-Lobo"
+   },
+   {
+    "cientifico": "Scilla peruviana",
+    "comum": "Cila-do-Peru, Albarrã-do-Peru"
+   },
+   {
+    "cientifico": "Galium viscosum",
+    "comum": "Solda-Perfumada"
+   },
+   {
+    "cientifico": "Tulipa sylvestris",
+    "comum": "Tulipa-Brava"
+   },
+   {
+    "cientifico": "Otospermum glabrum",
+    "comum": "Margaça-Glabra"
+   },
+   {
+    "cientifico": "Klasea baetica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Fritillaria lusitanica",
+    "comum": "Fritilária-Lusitana"
+   },
+   {
+    "cientifico": "Teucrium spinosum",
+    "comum": "Camédrio-Espinhoso"
+   },
+   {
+    "cientifico": "Valeriana tuberosa",
+    "comum": "Valeriana-Comum"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: a alcachofra-rasteira e outras raridades florescem do início ao fim da primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Parques fotovoltaicos (100 ha de afloramentos destruídos em Beringel), extração de gabro e agricultura.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 49,
+  "paginas": "49-62"
+ },
+ {
+  "nome": "Herdade da Coitadinha",
+  "distrito": "Beja",
+  "concelhos": [
+   "Barrancos"
+  ],
+  "local": "Herdade da Coitadinha, ribeira do Murtigão, Noudar",
+  "lat": 38.17997,
+  "lon": -7.04033,
+  "coord_fonte": "osm",
+  "coord_ref": "Herdade da Coitadinha",
+  "area_ha": 1000,
+  "paisagem": "Montados e ribeiras do Baixo Alentejo raiano à volta do castelo de Noudar, com loendrais e tamujais.",
+  "habitats": [
+   "montado",
+   "loendrais",
+   "tamujais",
+   "prados temporariamente húmidos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Nepeta multibracteata",
+    "comum": "Nêveda-Ramosa"
+   },
+   {
+    "cientifico": "Flueggea tinctoria",
+    "comum": "Tamujo"
+   },
+   {
+    "cientifico": "Nerium oleander",
+    "comum": "Loendro, Cevadilha"
+   },
+   {
+    "cientifico": "Cleome violacea",
+    "comum": "Cleome-Violeta, Mostarda-Louca"
+   },
+   {
+    "cientifico": "Castellia tuberculosa",
+    "comum": "Festuca-Tuberculosa"
+   },
+   {
+    "cientifico": "Narcissus serotinus",
+    "comum": "Narciso-do-Outono, Narciso-da-Tarde"
+   },
+   {
+    "cientifico": "Linaria oblongifolia",
+    "comum": ""
+   },
+   {
+    "cientifico": "Spiranthes aestivalis",
+    "comum": "Tranças-de-Verão, Espiral-do-Verão"
+   },
+   {
+    "cientifico": "Dianthus crassipes",
+    "comum": "Cravina-do-Sul"
+   },
+   {
+    "cientifico": "Geranium malviflorum",
+    "comum": "Gerânio-Flor-de-Malva"
+   },
+   {
+    "cientifico": "Serapias cordigera",
+    "comum": "Erva-Língua-Maior, Serapião-de-Flores-Grandes"
+   },
+   {
+    "cientifico": "Rosa pouzinii",
+    "comum": "Roseira-de-Pés-Glandulosos"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    10
+   ],
+   "porque": "Fim de abril com os prados floridos; o narciso-do-outono floresce no outono.",
+   "fonte": "livro"
+  },
+  "acesso": "EN258 (km 84 a 104); percurso desde o Monte da Coitadinha em direção a Noudar.",
+  "ameacas": "Espécies quase ameaçadas; novas pressões sobre o território.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 63,
+  "paginas": "63-74"
+ },
+ {
+  "nome": "Lagoa de Óbidos",
+  "distrito": "Leiria",
+  "concelhos": [
+   "Óbidos",
+   "Caldas da Rainha"
+  ],
+  "local": "Lagoa de Óbidos e a sua bacia (440 km²)",
+  "lat": 39.40823,
+  "lon": -9.20968,
+  "coord_fonte": "osm",
+  "coord_ref": "Lagoa de Óbidos",
+  "area_ha": "",
+  "paisagem": "Lagoa costeira com braços, juncais, turfeiras e prados floridos sobre calcários e areias.",
+  "habitats": [
+   "lagoa costeira",
+   "juncais",
+   "turfeiras",
+   "prados húmidos",
+   "bosque ripícola"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Carex paniculata",
+    "comum": "Carriço-Maior"
+   },
+   {
+    "cientifico": "Cheirolophus uliginosus",
+    "comum": "Lava-Pé-dos-Brejos"
+   },
+   {
+    "cientifico": "Geranium sanguineum",
+    "comum": "Gerânio-Sanguíneo, Bico-de-Grou-Sanguíneo"
+   },
+   {
+    "cientifico": "Isoetes durieui",
+    "comum": ""
+   },
+   {
+    "cientifico": "Leucanthemum lacustre",
+    "comum": ""
+   },
+   {
+    "cientifico": "Zostera marina",
+    "comum": "Seba, Limo-Fita"
+   },
+   {
+    "cientifico": "Lathyrus nudicaulis",
+    "comum": "Chícharo-despido, Chícharo-dos-Brejos"
+   },
+   {
+    "cientifico": "Scorzonera humilis",
+    "comum": "Escorcioneira-dos-Brejos"
+   },
+   {
+    "cientifico": "Erica erigena",
+    "comum": "Urze-dos-Brejos"
+   },
+   {
+    "cientifico": "Pinguicula lusitanica",
+    "comum": "Pinguícula"
+   },
+   {
+    "cientifico": "Lysimachia ephemerum",
+    "comum": "Lisimáquia-Branca"
+   },
+   {
+    "cientifico": "Cladium mariscus",
+    "comum": "Junco-Espadana"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: prados floridos e plantas de turfeira na primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "Antigos caminhos de pastores, taludes e orlas.",
+  "ameacas": "Drenagem, pressão humana sobre a lagoa e invasoras.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 75,
+  "paginas": "75-94"
+ },
+ {
+  "nome": "Litoral de Lagoa",
+  "distrito": "Faro",
+  "concelhos": [
+   "Lagoa"
+  ],
+  "local": "Cerca de 17 km de arribas calcárias",
+  "lat": 37.08977,
+  "lon": -8.41271,
+  "coord_fonte": "osm",
+  "coord_ref": "Praia da Marinha, Lagoa",
+  "area_ha": "",
+  "paisagem": "Arribas calcárias recortadas, com leixões, algares e vales suspensos, de grande beleza.",
+  "habitats": [
+   "arribas calcárias",
+   "lajeados",
+   "matos costeiros",
+   "charcos temporários"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Lycium intricatum",
+    "comum": "Cambroeira-das-Arribas"
+   },
+   {
+    "cientifico": "Asteriscus maritimus",
+    "comum": "Pampilho-Marítimo"
+   },
+   {
+    "cientifico": "Damasonium bourgaei",
+    "comum": "Estrela-dos-Charcos"
+   },
+   {
+    "cientifico": "Limonium ovalifolium",
+    "comum": ""
+   },
+   {
+    "cientifico": "Limonium echioides",
+    "comum": "Limónio-das-Verrugas"
+   },
+   {
+    "cientifico": "Crithmum maritimum",
+    "comum": "Funcho-Marítimo, Perrexil-do-Mar"
+   },
+   {
+    "cientifico": "Aizoon hispanicum",
+    "comum": "Estrelinha-das-Arribas, Aizoa"
+   },
+   {
+    "cientifico": "Daucus carota",
+    "comum": "Cenoura-Brava"
+   },
+   {
+    "cientifico": "Thymbra capitata",
+    "comum": "Tomilho, Tomilho-de-Creta"
+   },
+   {
+    "cientifico": "Fumana thymifolia",
+    "comum": "Fumana-Folha-de-Tomilho"
+   },
+   {
+    "cientifico": "Atriplex halimus",
+    "comum": "Salgadeira"
+   },
+   {
+    "cientifico": "Pistacia lentiscus",
+    "comum": "Aroeira, Lentisco, Alfostigueiro"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    12,
+    1,
+    3,
+    4,
+    5
+   ],
+   "porque": "Um narciso floresce no início do inverno; o resto da flora sobretudo na primavera.",
+   "fonte": "livro"
+  },
+  "acesso": "Percurso ao longo das arribas.",
+  "ameacas": "Expansão de exóticas como o chorão-das-praias e equipamentos turísticos.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 95,
+  "paginas": "95-104"
+ },
+ {
+  "nome": "Maciço da Gralheira",
+  "distrito": "Aveiro",
+  "concelhos": [
+   "Arouca",
+   "Vale de Cambra",
+   "São Pedro do Sul"
+  ],
+  "local": "Serras da Freita, Arada e São Macário",
+  "lat": 40.86698,
+  "lon": -8.26694,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra da Freita",
+  "area_ha": "",
+  "paisagem": "Serra de xisto e granito com pouco mais de 1100 m, matos floridos, prados de rocha e carvalhais nos vales.",
+  "habitats": [
+   "urzais",
+   "prados rupícolas",
+   "carvalhal",
+   "vidoais",
+   "ribeiras"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Murbeckiella sousae",
+    "comum": "Agrião-da-Rocha, Murbequiela-das-Rochas"
+   },
+   {
+    "cientifico": "Ranunculus henriquesii",
+    "comum": "Ranúnculo-do-Vouga, Botão-d’Oiro-do-Vouga"
+   },
+   {
+    "cientifico": "Scilla ramburei",
+    "comum": "Cila-dos-Prados, Jacinto-das-Serras"
+   },
+   {
+    "cientifico": "Leucojum trichophyllum",
+    "comum": "Campainhas-da-Primavera, Lágrimas-da-Primavera"
+   },
+   {
+    "cientifico": "Scilla monophyllos",
+    "comum": "Cila-de-Uma-Folha"
+   },
+   {
+    "cientifico": "Thymus caespititius",
+    "comum": "Tormentelo, Alecrim-da-Serra"
+   },
+   {
+    "cientifico": "Ranunculus nigrescens",
+    "comum": "Ranúnculo-Serrano"
+   },
+   {
+    "cientifico": "Erica cinerea",
+    "comum": "Queiró, Urze-Roxa"
+   },
+   {
+    "cientifico": "Erica ciliaris",
+    "comum": "Lameirinha, Urze-Carapaça, Cordões-de-Freira"
+   },
+   {
+    "cientifico": "Allium scorzonerifolium",
+    "comum": "Alho-Amarelo"
+   },
+   {
+    "cientifico": "Halimium ocymoides",
+    "comum": "Sargaço-Branco, Mato-Branco"
+   },
+   {
+    "cientifico": "Conopodium majus",
+    "comum": "Agreicho, Castanha-Subterrânea-Menor, Batata-da-Índia"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6,
+    7
+   ],
+   "porque": "Em maio os matos colorem a serra de São Macário à Freita; o amarelo chega ao máximo no verão.",
+   "fonte": "livro"
+  },
+  "acesso": "Taludes de estrada, pousios e afloramentos, até ao radar da Freita.",
+  "ameacas": "Parques eólicos, estradas, plantações florestais e incêndios (2017).",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 105,
+  "paginas": "105-114"
+ },
+ {
+  "nome": "Margens do Baixo Tejo",
+  "distrito": "Santarém",
+  "concelhos": [
+   "Santarém"
+  ],
+  "local": "Margens e taludes do Tejo; Alto do Vale",
+  "lat": "",
+  "lon": "",
+  "coord_fonte": "nenhuma",
+  "coord_ref": "",
+  "area_ha": "",
+  "paisagem": "Margens e taludes do Tejo com bosques ribeirinhos e azinhais, importantes sobretudo para musgos e hepáticas.",
+  "habitats": [
+   "bosque ripícola",
+   "azinhais",
+   "taludes",
+   "solos abertos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Narcissus fernandesii",
+    "comum": "Junquilho-Menor"
+   },
+   {
+    "cientifico": "Quercus rotundifolia",
+    "comum": "Azinheira, Azinho, Carrasco, Sardão"
+   },
+   {
+    "cientifico": "Populus nigra",
+    "comum": "Choupo-Negro, Álamo-Negro"
+   },
+   {
+    "cientifico": "Fraxinus angustifolia",
+    "comum": "Freixo"
+   },
+   {
+    "cientifico": "Quercus faginea",
+    "comum": "Pedamarro, Carvalho-Cerquinho"
+   },
+   {
+    "cientifico": "Rumex bucephalophorus",
+    "comum": "Catacuzes, Azeda-de-Cão"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "porque": "Inferido: os briófitos estão mais vistosos nos meses húmidos.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Matas de produção, urbanização, barragens e estradas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 115,
+  "paginas": "115-124"
+ },
+ {
+  "nome": "Matos da praia de Vale Figueiras",
+  "distrito": "Faro",
+  "concelhos": [
+   "Aljezur"
+  ],
+  "local": "Praia de Vale Figueiras, entre Arrifana e Carrapateira",
+  "lat": 37.24736,
+  "lon": -8.86878,
+  "coord_fonte": "osm",
+  "coord_ref": "Praia de Vale Figueira, Aljezur",
+  "area_ha": "",
+  "paisagem": "Matos sobre areias e calcários por cima de uma praia selvagem da costa vicentina.",
+  "habitats": [
+   "matos psamófilos",
+   "dunas",
+   "rochedos calcários"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Stauracanthus boivinii",
+    "comum": "Tojo-Gatum"
+   },
+   {
+    "cientifico": "Rhaponticoides fraylensis",
+    "comum": "Cardazola-Roxa, Centáurea-Vicentina"
+   },
+   {
+    "cientifico": "Scorzonera baetica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Eryngium dilatatum",
+    "comum": "Cardo-Azul-dos-Matos"
+   },
+   {
+    "cientifico": "Thymus villosus",
+    "comum": "Tomilho-Peludo, Erva-Azeitoneira"
+   },
+   {
+    "cientifico": "Thymus camphoratus",
+    "comum": "Tomilho-Canforado, Tomilho-do-Sudoeste"
+   },
+   {
+    "cientifico": "Teucrium vincentinum",
+    "comum": "Pólio-Vicentino"
+   },
+   {
+    "cientifico": "Stauracanthus spectabilis",
+    "comum": "Tojo-Bonito, Tojo-Chamusco"
+   },
+   {
+    "cientifico": "Biscutella sempervirens",
+    "comum": "Biscutela-Vicentina"
+   },
+   {
+    "cientifico": "Centaurea polyacantha",
+    "comum": "Ouriço-das-dunas, Cardazola-das-Areias"
+   },
+   {
+    "cientifico": "Cistus palhinhae",
+    "comum": ""
+   },
+   {
+    "cientifico": "Odontitella virgata",
+    "comum": "Erva-Mata-Pulga-Amarela"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: matos e leguminosas em flor na primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "Parque de estacionamento junto à praia.",
+  "ameacas": "Eucaliptais, estradas, vedações e construção dispersa.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 125,
+  "paginas": "125-134"
+ },
+ {
+  "nome": "Mina de Aparis",
+  "distrito": "Beja",
+  "concelhos": [
+   "Barrancos"
+  ],
+  "local": "Antiga mina de cobre de Aparis",
+  "lat": 38.12527,
+  "lon": -7.07742,
+  "coord_fonte": "osm",
+  "coord_ref": "Mina de Aparis",
+  "area_ha": "",
+  "paisagem": "Mina de cobre abandonada no Alentejo profundo, com solos ricos em metal onde só vivem plantas tolerantes.",
+  "habitats": [
+   "escombreiras mineiras",
+   "montado",
+   "prados"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Erica andevalensis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Coincya transtagana",
+    "comum": "Mostarda-Alentejana"
+   },
+   {
+    "cientifico": "Chamaemelum mixtum",
+    "comum": ""
+   },
+   {
+    "cientifico": "Echium plantagineum",
+    "comum": "Soagem, Chupa-Mel, Língua-de-Vaca"
+   },
+   {
+    "cientifico": "Silene colorata",
+    "comum": "Silene-Rosada"
+   },
+   {
+    "cientifico": "Tolpis barbata",
+    "comum": "Olho-de-Mocho"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: montados coloridos na primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Uma urze ameaçada depende do local; uma 'recuperação' da mina poderia destruí-la.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 135,
+  "paginas": "135-140"
+ },
+ {
+  "nome": "Nave de Haver",
+  "distrito": "Guarda",
+  "concelhos": [
+   "Almeida"
+  ],
+  "local": "Planalto de Nave de Haver (840–850 m)",
+  "lat": 40.52273,
+  "lon": -6.83406,
+  "coord_fonte": "osm",
+  "coord_ref": "Nave de Haver, Almeida",
+  "area_ha": "",
+  "paisagem": "Planalto granítico junto à raia, com carvalhais, prados e charcos temporários, onde a primavera chega tarde.",
+  "habitats": [
+   "carvalhal",
+   "prados",
+   "charcos temporários",
+   "clareiras de saibro"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Centaurea amblensis",
+    "comum": "Centáurea-Raiana"
+   },
+   {
+    "cientifico": "Anacamptis morio",
+    "comum": "Erva-do-Salepo, Fatua, Testículo-de-Cão"
+   },
+   {
+    "cientifico": "Linaria incarnata",
+    "comum": "Ansarina-Roxa"
+   },
+   {
+    "cientifico": "Iris lusitanica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Elatine brochonii",
+    "comum": "Elatina-dos-Charcos"
+   },
+   {
+    "cientifico": "Littorella uniflora",
+    "comum": "Tanchagem-dos-Charcos, Litorela"
+   },
+   {
+    "cientifico": "Cicendia filiformis",
+    "comum": "Cicêndia"
+   },
+   {
+    "cientifico": "Trifolium ochroleucon",
+    "comum": "Trevo-do-Nordeste"
+   },
+   {
+    "cientifico": "Genista tournefortii",
+    "comum": "Aliaga-da-Estremadura"
+   },
+   {
+    "cientifico": "Stipa lagascae",
+    "comum": "Baracejo-do-Nordeste"
+   },
+   {
+    "cientifico": "Asphodelus serotinus",
+    "comum": "Abrótea-Tardia, Gamonitos"
+   },
+   {
+    "cientifico": "Thapsia minor",
+    "comum": "Tápsia-Menor"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    5,
+    6
+   ],
+   "porque": "Maio é o mês do planalto: os carvalhos rebentam e os charcos enchem-se de flores.",
+   "fonte": "livro"
+  },
+  "acesso": "",
+  "ameacas": "",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 141,
+  "paginas": "141-152"
+ },
+ {
+  "nome": "Olivais tradicionais dos solos básicos não calcários do Baixo Alentejo",
+  "distrito": "Beja",
+  "concelhos": [
+   "Beja",
+   "Serpa",
+   "Ferreira do Alentejo",
+   "Aljustrel",
+   "Cuba",
+   "Moura"
+  ],
+  "local": "Olivais entre Beringel, Trigaches e Mombeja",
+  "lat": 38.09081,
+  "lon": -7.97143,
+  "coord_fonte": "osm",
+  "coord_ref": "Trigaches, Beja",
+  "area_ha": "",
+  "paisagem": "Olivais antigos lavrados que na primavera se cobrem de flores de seara raras, a desaparecer com o olival intensivo.",
+  "habitats": [
+   "olivais tradicionais",
+   "searas",
+   "pousios"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Linaria ricardoi",
+    "comum": "Linária-dos-Olivais"
+   },
+   {
+    "cientifico": "Adonis microcarpa",
+    "comum": "Adónis-Menor, Lágrima-de-Sangue"
+   },
+   {
+    "cientifico": "Adonis annua",
+    "comum": "Adónis, Olho-de-Perdiz"
+   },
+   {
+    "cientifico": "Vaccaria hispanica",
+    "comum": "Flor-das-Vacas"
+   },
+   {
+    "cientifico": "Galium viscosum",
+    "comum": "Solda-Perfumada"
+   },
+   {
+    "cientifico": "Bupleurum lancifolium",
+    "comum": "Perfolhada"
+   },
+   {
+    "cientifico": "Biarum mendax",
+    "comum": "Jarro-dos-Olivais, Jarro-Clandestino-dos-Olivais"
+   },
+   {
+    "cientifico": "Nigella papillosa",
+    "comum": "Nigela-das-Searas, Alpivre-dos-Campos, Nigela-dos-Baldios"
+   },
+   {
+    "cientifico": "Ononis biflora",
+    "comum": "Joina-de-duas-Flores"
+   },
+   {
+    "cientifico": "Asperula arvensis",
+    "comum": "Aspérula-dos-Campos"
+   },
+   {
+    "cientifico": "Glaucium corniculatum",
+    "comum": "Papoila-Cornuda, Dormideira-Cornicular"
+   },
+   {
+    "cientifico": "Agrostemma githago",
+    "comum": "Axenuz, Beijos-de-Freira, Nigela-dos-Trigos"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5
+   ],
+   "porque": "Fim de abril, com os campos salpicados de adónis, linárias e papoilas.",
+   "fonte": "livro"
+  },
+  "acesso": "Estradas Beringel–Mombeja e para Trigaches.",
+  "ameacas": "Troca por olival intensivo e superintensivo; várias espécies Vulneráveis ou Em Perigo.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 153,
+  "paginas": "153-168"
+ },
+ {
+  "nome": "Planalto Superior da serra da Estrela",
+  "distrito": "Guarda",
+  "concelhos": [
+   "Seia",
+   "Manteigas",
+   "Covilhã",
+   "Gouveia"
+  ],
+  "local": "Planalto acima dos 1700 m; Torre (1993 m)",
+  "lat": 40.32182,
+  "lon": -7.61381,
+  "coord_fonte": "osm",
+  "coord_ref": "Torre, Seia",
+  "area_ha": "",
+  "paisagem": "Planalto granítico moldado por glaciares, com lagoas, cervunais, turfeiras e rochedos, no ponto mais alto do continente.",
+  "habitats": [
+   "cervunais",
+   "turfeiras",
+   "lagoas",
+   "rochedos",
+   "zimbrais de altitude"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Gentiana lutea",
+    "comum": "Argençana, Genciana"
+   },
+   {
+    "cientifico": "Veratrum album",
+    "comum": "Heléboro-Branco, Erva-do-Lobo, Surbia"
+   },
+   {
+    "cientifico": "Teesdaliopsis conferta",
+    "comum": "Assembleias-da-Montanha"
+   },
+   {
+    "cientifico": "Silene foetida",
+    "comum": "Silene-da-Estrela"
+   },
+   {
+    "cientifico": "Festuca henriquesii",
+    "comum": "Festuca-da-Estrela"
+   },
+   {
+    "cientifico": "Campanula herminii",
+    "comum": "Campainhas-da-Estrela"
+   },
+   {
+    "cientifico": "Senecio pyrenaicus",
+    "comum": "Erva-Loira-da-Estrela"
+   },
+   {
+    "cientifico": "Veronica nevadensis",
+    "comum": "Verónica-da-Estrela"
+   },
+   {
+    "cientifico": "Reseda gredensis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Cryptogramma crispa",
+    "comum": "Feto-Salsa"
+   },
+   {
+    "cientifico": "Alchemilla transiens",
+    "comum": "Erva-de-Cetim, Alquemila"
+   },
+   {
+    "cientifico": "Sagina saginoides",
+    "comum": "Sapinho-da-Estrela"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    6,
+    7,
+    8
+   ],
+   "porque": "Inferido: em altitude a floração acontece no verão (julho é o mês mais quente).",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Turismo de massas e clima; 21 espécies do planalto em categorias de ameaça.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 169,
+  "paginas": "169-180"
+ },
+ {
+  "nome": "Rocha da Pena",
+  "distrito": "Faro",
+  "concelhos": [
+   "Loulé"
+  ],
+  "local": "Rocha da Pena (479 m), Barrocal",
+  "lat": 37.25397,
+  "lon": -8.09879,
+  "coord_fonte": "osm",
+  "coord_ref": "Rocha da Pena, Loulé",
+  "area_ha": "",
+  "paisagem": "Relevo calcário em forma de mesa no Barrocal, com encostas íngremes, pomares de sequeiro e matagais.",
+  "habitats": [
+   "rochedos calcários",
+   "matagais",
+   "pomares de sequeiro",
+   "prados"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Bellevalia hackelii",
+    "comum": "Jacinto-Azul-do-Barrocal"
+   },
+   {
+    "cientifico": "Arabis verna",
+    "comum": "Arabeta-Roxa"
+   },
+   {
+    "cientifico": "Lavatera triloba",
+    "comum": "Malva-Peganhenta"
+   },
+   {
+    "cientifico": "Micropus supinus",
+    "comum": "Algodoeiro-Anão"
+   },
+   {
+    "cientifico": "Lactuca viminea",
+    "comum": "Alface-Brava-das-Rochas"
+   },
+   {
+    "cientifico": "Ulex argenteus",
+    "comum": "Tojo-Prateado"
+   },
+   {
+    "cientifico": "Cheilanthes acrostica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Astragalus echinatus",
+    "comum": "Alfavaca-Rasteira"
+   },
+   {
+    "cientifico": "Geropogon hybridus",
+    "comum": "Barbas-de-Bode-Menor, Craveiro-da-Serra"
+   },
+   {
+    "cientifico": "Thlaspi perfoliatum",
+    "comum": "Assembleias-Perfoliadas"
+   },
+   {
+    "cientifico": "Ajuga iva",
+    "comum": "Erva-Crina, Iva-Moscada"
+   },
+   {
+    "cientifico": "Astragalus epiglottis",
+    "comum": "Saveirinho-Prateado"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "porque": "Inferido: a flora do Barrocal floresce do fim do inverno à primavera.",
+   "fonte": "inferido"
+  },
+  "acesso": "Percurso pedestre que sobe a Rocha da Pena e cruza o planalto.",
+  "ameacas": "Abandono agrícola; espécies ameaçadas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 181,
+  "paginas": "181-192"
+ },
+ {
+  "nome": "Senhora do Monte e serra de Ervilhaio",
+  "distrito": "Viseu",
+  "concelhos": [
+   "São João da Pesqueira"
+  ],
+  "local": "Monte da Senhora do Vencimento e serra de Ervilhaio",
+  "lat": 41.15913,
+  "lon": -7.44409,
+  "coord_fonte": "osm",
+  "coord_ref": "Senhora do Vencimento, São João da Pesqueira",
+  "area_ha": "",
+  "paisagem": "Serras calcárias no Alto Douro Vinhateiro, com miradouro sobre o concelho e muitas orquídeas.",
+  "habitats": [
+   "prados calcícolas",
+   "matos",
+   "afloramentos"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Anacamptis morio",
+    "comum": "Erva-do-Salepo, Fatua, Testículo-de-Cão"
+   },
+   {
+    "cientifico": "Neotinea ustulata",
+    "comum": "Orquídea-Chamuscada"
+   },
+   {
+    "cientifico": "Dactylorhiza sulphurea",
+    "comum": "Orquídea-Sulfurosa"
+   },
+   {
+    "cientifico": "Gagea soleirolii",
+    "comum": "Estrela-do-Inverno, Gágea-da-Montanha"
+   },
+   {
+    "cientifico": "Serapias perez-chiscanoi",
+    "comum": ""
+   },
+   {
+    "cientifico": "Orchis mascula",
+    "comum": "Satirião-Macho, Salepeira-Maior, Pata-de-Lobo"
+   },
+   {
+    "cientifico": "Neotinea maculata",
+    "comum": "Neotínea-Maculada"
+   },
+   {
+    "cientifico": "Armeria transmontana",
+    "comum": "Craveiro-do-Monte, Craveiro-divino"
+   },
+   {
+    "cientifico": "Hyoscyamus niger",
+    "comum": "Meimendro-Negro"
+   },
+   {
+    "cientifico": "Saxifraga dichotoma",
+    "comum": ""
+   },
+   {
+    "cientifico": "Narcissus triandrus",
+    "comum": "Cantarinhos, Copinhos, Campanários"
+   },
+   {
+    "cientifico": "Euphorbia oxyphylla",
+    "comum": "Leitarega, Engorda-Piças, Eufórbia-Nordestina"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Início de março com tapetes amarelos de gágeas; orquídeas em abril-maio; mais flores no fim de maio e junho.",
+   "fonte": "livro"
+  },
+  "acesso": "Bermas de estrada até ao santuário.",
+  "ameacas": "Desconhecimento do valor natural do sítio.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 193,
+  "paginas": "193-198"
+ },
+ {
+  "nome": "Serra da Carregueira e bacia da ribeira das Jardas",
+  "distrito": "Lisboa",
+  "concelhos": [
+   "Sintra"
+  ],
+  "local": "Freguesia de Belas; Monte Suímo (291 m)",
+  "lat": 38.7962,
+  "lon": -9.28967,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra da Carregueira, Sintra",
+  "area_ha": "",
+  "paisagem": "Pequeno planalto de calcário e basalto entre Belas e Meleças, com carvalhais, carrascais e prados.",
+  "habitats": [
+   "carvalhal cerquinho",
+   "carrascais",
+   "prados",
+   "linhas de água"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Daveaua anthemoides",
+    "comum": "Margarida-de-daveau"
+   },
+   {
+    "cientifico": "Quercus faginea",
+    "comum": "Pedamarro, Carvalho-Cerquinho"
+   },
+   {
+    "cientifico": "Quercus suber",
+    "comum": "Sobreiro, Sobreira, Sobro, Chaparro"
+   },
+   {
+    "cientifico": "Ulex densus",
+    "comum": "Tojo-da-Charneca, Tojo-Gatunho"
+   },
+   {
+    "cientifico": "Bupleurum fruticosum",
+    "comum": "Beleza, Mata-Boi"
+   },
+   {
+    "cientifico": "Ulex jussiaei",
+    "comum": "Tojo-durázio"
+   },
+   {
+    "cientifico": "Antirrhinum linkianum",
+    "comum": "Bocas-de-Lobo-do-Oeste, Papões"
+   },
+   {
+    "cientifico": "Silene longicilia",
+    "comum": "Silene-Calcícola"
+   },
+   {
+    "cientifico": "Triglochin laxiflora",
+    "comum": "Junquinho-dos-Brejos"
+   },
+   {
+    "cientifico": "Cheirolophus sempervirens",
+    "comum": "Lava-Pé, Viomal"
+   },
+   {
+    "cientifico": "Juncus valvatus",
+    "comum": "Junco-da-Estremadura"
+   },
+   {
+    "cientifico": "Aster aragonensis",
+    "comum": "Estrela-de-Aragão"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: a margarida-de-daveau foi descoberta aqui em flor, em junho.",
+   "fonte": "inferido"
+  },
+  "acesso": "Delimitada pela EN117, pela EN250 e pela Estrada do Telhal.",
+  "ameacas": "Incêndios, arroteias, pisoteio e lixo.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 199,
+  "paginas": "199-206"
+ },
+ {
+  "nome": "Serra de Ficalho",
+  "distrito": "Beja",
+  "concelhos": [
+   "Moura",
+   "Serpa"
+  ],
+  "local": "Talefe (518 m)",
+  "lat": 37.97547,
+  "lon": -7.30822,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra de Ficalho",
+  "area_ha": "",
+  "paisagem": "Serra calcária raiana, verdadeira ilha de biodiversidade com flora herbácea rara.",
+  "habitats": [
+   "matos",
+   "prados calcícolas",
+   "azinhais",
+   "linhas de água temporárias"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Paeonia broteri",
+    "comum": "Rosa-Albardeira, Rosa-de-Lobo, Erva-de-Santa-Clara, Erva-Casta"
+   },
+   {
+    "cientifico": "Astragalus stella",
+    "comum": "Alfavaca-Estrelada"
+   },
+   {
+    "cientifico": "Lomelosia simplex",
+    "comum": "Escabiosa-Simples"
+   },
+   {
+    "cientifico": "Hypericum pubescens",
+    "comum": "Hipericão-Pubescente"
+   },
+   {
+    "cientifico": "Trigonella ovalis",
+    "comum": ""
+   },
+   {
+    "cientifico": "Campanula transtagana",
+    "comum": ""
+   },
+   {
+    "cientifico": "Narcissus papyraceus",
+    "comum": "Mija-Burro, Narciso-do-Barrocal"
+   },
+   {
+    "cientifico": "Pyrus bourgaeana",
+    "comum": "Catapereiro, Pereira-Brava, Cachipirro"
+   },
+   {
+    "cientifico": "Ulex eriocladus",
+    "comum": "Tojo-Prateado-do-Alentejo"
+   },
+   {
+    "cientifico": "Anacamptis laxiflora",
+    "comum": "Orquídea-Lassa"
+   },
+   {
+    "cientifico": "Lavatera triloba",
+    "comum": "Malva-Peganhenta"
+   },
+   {
+    "cientifico": "Lagoecia cuminoides",
+    "comum": "Cominho-Bastardo"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5
+   ],
+   "porque": "Abril é o mês destacado (há um passeio anual ao cume nessa altura).",
+   "fonte": "livro"
+  },
+  "acesso": "Acessível pela EN260.",
+  "ameacas": "Abandono dos terrenos de cima e ameaças ao estrato herbáceo.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 207,
+  "paginas": "207-214"
+ },
+ {
+  "nome": "Serra de Sintra",
+  "distrito": "Lisboa",
+  "concelhos": [
+   "Sintra",
+   "Cascais"
+  ],
+  "local": "Serra de Sintra, Cabo da Roca, Monge, Peninha",
+  "lat": 38.77305,
+  "lon": -9.2667,
+  "coord_fonte": "osm",
+  "coord_ref": "Serra de Sintra",
+  "area_ha": "",
+  "paisagem": "Maciço ígneo húmido junto ao mar, com bosques, fetos relíquia e endemismos dos rochedos.",
+  "habitats": [
+   "bosques húmidos",
+   "fendas de granito",
+   "matos",
+   "escarpas costeiras"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Silene cintrana",
+    "comum": ""
+   },
+   {
+    "cientifico": "Dianthus cintranus",
+    "comum": "Cravina-de-Sintra"
+   },
+   {
+    "cientifico": "Coincya cintrana",
+    "comum": ""
+   },
+   {
+    "cientifico": "Daphne laureola",
+    "comum": "Trovisco-Louro"
+   },
+   {
+    "cientifico": "Prunus lusitanica",
+    "comum": "Azereiro"
+   },
+   {
+    "cientifico": "Laurus nobilis",
+    "comum": "Loureiro, Louro"
+   },
+   {
+    "cientifico": "Woodwardia radicans",
+    "comum": "Feto-do-Botão, Feto-do-Gerês"
+   },
+   {
+    "cientifico": "Davallia canariensis",
+    "comum": "Feto-dos-Carvalhos, Cabrinha"
+   },
+   {
+    "cientifico": "Pteris incompleta",
+    "comum": ""
+   },
+   {
+    "cientifico": "Asplenium hemionitis",
+    "comum": "Feto-Folha-de-Hera"
+   },
+   {
+    "cientifico": "Blechnum spicant",
+    "comum": "Feto-Pente"
+   },
+   {
+    "cientifico": "Primula acaulis",
+    "comum": "Primaveras, Rosas-da-Páscoa, Pão-de-Leite"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "Inferido: primavera para as cravinas e silenes endémicas.",
+   "fonte": "inferido"
+  },
+  "acesso": "Estrada Real e Monserrate.",
+  "ameacas": "Grande incêndio de 1966 e invasoras.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 215,
+  "paginas": "215-222"
+ },
+ {
+  "nome": "Serra dos Candeeiros, para norte do Arco da Memória",
+  "distrito": "Leiria",
+  "concelhos": [
+   "Alcobaça",
+   "Porto de Mós"
+  ],
+  "local": "Arco da Memória, Cabeço Grande",
+  "lat": 39.50156,
+  "lon": -8.89597,
+  "coord_fonte": "osm",
+  "coord_ref": "Arco da Memória, Alcobaça",
+  "area_ha": "",
+  "paisagem": "Montanha calcária de 30 km com terra rossa, lapiás e matos, no Parque Natural das Serras de Aire e Candeeiros.",
+  "habitats": [
+   "matos calcícolas",
+   "carvalhal cerquinho",
+   "rochedos",
+   "prados"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Inula montana",
+    "comum": "Énula-dos-Montes"
+   },
+   {
+    "cientifico": "Paeonia officinalis",
+    "comum": "Rosa-Albardeira-Peluda, Peónia-das-Boticas, Erva-de-Santa-Rosa, Erva-Casta"
+   },
+   {
+    "cientifico": "Phlomis lychnitis",
+    "comum": "Salva-Brava, Salva-da-Serra"
+   },
+   {
+    "cientifico": "Sorbus domestica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Narcissus calcicola",
+    "comum": "Narciso-Calcícola, Nininas"
+   },
+   {
+    "cientifico": "Saxifraga cintrana",
+    "comum": "Quaresmas-de-Sintra"
+   },
+   {
+    "cientifico": "Arenaria grandiflora",
+    "comum": ""
+   },
+   {
+    "cientifico": "Helianthemum apenninum",
+    "comum": "Sargacinha-Branca"
+   },
+   {
+    "cientifico": "Koeleria vallesiana",
+    "comum": "Erva-Redonda-Lanar"
+   },
+   {
+    "cientifico": "Senecio minutus",
+    "comum": "Erva-Loira-Mínima"
+   },
+   {
+    "cientifico": "Thalictrum speciosissimum",
+    "comum": "Ruibarbo-dos-Pobres"
+   },
+   {
+    "cientifico": "Epipactis tremolsii",
+    "comum": "Heleborina-Vermelha"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "porque": "A énula-dos-montes floresce em maio ou junho; narcisos e peónias antes, na primavera.",
+   "fonte": "livro"
+  },
+  "acesso": "Caminho de terra a partir da rua da Memória; percurso pedestre até ao Cabeço Grande.",
+  "ameacas": "Incêndios rurais.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 223,
+  "paginas": "223-234"
+ },
+ {
+  "nome": "Serras de Sousel",
+  "distrito": "Portalegre",
+  "concelhos": [
+   "Sousel",
+   "Estremoz"
+  ],
+  "local": "Serra do Caixeiro e serras vizinhas, junto à EN245",
+  "lat": 38.89826,
+  "lon": -7.67589,
+  "coord_fonte": "osm",
+  "coord_ref": "Santa Vitória do Ameixial",
+  "area_ha": "",
+  "paisagem": "Serras calcárias modestas entre olivais, com quatro raridades botânicas descobertas há pouco.",
+  "habitats": [
+   "matos calcícolas",
+   "olivais",
+   "bermas"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Valerianella multidentata",
+    "comum": ""
+   },
+   {
+    "cientifico": "Daucus arcanus",
+    "comum": "Cenoura-Miúda, Cenoura-Anã"
+   },
+   {
+    "cientifico": "Chaenorhinum rubrifolium",
+    "comum": ""
+   },
+   {
+    "cientifico": "Haplophyllum linifolium",
+    "comum": "Arruda-Elegante"
+   },
+   {
+    "cientifico": "Erophaca baetica",
+    "comum": "Alfavaca-dos-Montes, Alfavaca-Silvestre"
+   },
+   {
+    "cientifico": "Ophrys sphegodes",
+    "comum": "Erva-Aranha"
+   },
+   {
+    "cientifico": "Iberis ciliata",
+    "comum": "Assembleias-Rosadas"
+   },
+   {
+    "cientifico": "Ophrys scolopax",
+    "comum": "Flor-dos-Passarinhos, Erva-Abelha-de-Bico"
+   },
+   {
+    "cientifico": "Gladiolus illyricus",
+    "comum": ""
+   },
+   {
+    "cientifico": "Hyacinthoides hispanica",
+    "comum": "Jacinto-dos-Campos"
+   },
+   {
+    "cientifico": "Pistacia terebinthus",
+    "comum": "Cornalheira, Terebinto"
+   },
+   {
+    "cientifico": "Dorycnium pentaphyllum",
+    "comum": "Erva-Mata-Pulgas"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5
+   ],
+   "porque": "Abril para as plantas em flor; em maio várias já estão em fruto.",
+   "fonte": "livro"
+  },
+  "acesso": "De Sousel pela EN245 para Santa Vitória do Ameixial.",
+  "ameacas": "Área muito reduzida; as quatro raridades estão ameaçadas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 235,
+  "paginas": "235-242"
+ },
+ {
+  "nome": "Ultrabásicos de Cabeço de Vide",
+  "distrito": "Portalegre",
+  "concelhos": [
+   "Fronteira",
+   "Alter do Chão"
+  ],
+  "local": "Cabeço de Vide",
+  "lat": 39.1341,
+  "lon": -7.58855,
+  "coord_fonte": "osm",
+  "coord_ref": "Cabeço de Vide, Fronteira",
+  "area_ha": "",
+  "paisagem": "Rochas ultrabásicas alentejanas com azinhais e matos singulares e endemismos destes solos.",
+  "habitats": [
+   "azinhais",
+   "matos de abrolhos",
+   "prados rupícolas"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Genista hystrix",
+    "comum": "Abrolhos, Escova"
+   },
+   {
+    "cientifico": "Armeria linkiana",
+    "comum": "Arméria-Branca"
+   },
+   {
+    "cientifico": "Dianthus laricifolius",
+    "comum": "Cravina-das-Pesqueiras"
+   },
+   {
+    "cientifico": "Reseda virgata",
+    "comum": "Reseda-Cavalar"
+   },
+   {
+    "cientifico": "Centaurea bethurica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Pistorinia hispanica",
+    "comum": "Pistorínia, Conchelos-da-Água"
+   },
+   {
+    "cientifico": "Kickxia commutata",
+    "comum": "Esporas-Perenes"
+   },
+   {
+    "cientifico": "Rhamnus lycioides",
+    "comum": ""
+   },
+   {
+    "cientifico": "Asparagus aphyllus",
+    "comum": "Espargo-Bravo-Maior, Corruda-Maior"
+   },
+   {
+    "cientifico": "Linaria oblongifolia",
+    "comum": ""
+   },
+   {
+    "cientifico": "Melica ciliata",
+    "comum": "Mélica-Ciliada"
+   },
+   {
+    "cientifico": "Thymus mastichina",
+    "comum": "Tomilho, Bela-Luz, Sal-Puro"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    4,
+    5,
+    6
+   ],
+   "porque": "Herbáceas vivazes floridas na primavera e no início do verão.",
+   "fonte": "livro"
+  },
+  "acesso": "",
+  "ameacas": "Endemismos quase ameaçados.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 243,
+  "paginas": "243-252"
+ },
+ {
+  "nome": "Vale da Campeã",
+  "distrito": "Vila Real",
+  "concelhos": [
+   "Vila Real"
+  ],
+  "local": "Serra do Marão, vale da Campeã",
+  "lat": 41.29168,
+  "lon": -7.87801,
+  "coord_fonte": "osm",
+  "coord_ref": "Campeã, Vila Real",
+  "area_ha": "",
+  "paisagem": "Vale granítico do Marão com turfeiras e prados húmidos de montanha, refúgio da arnica.",
+  "habitats": [
+   "turfeiras",
+   "urzais húmidos",
+   "cervunais",
+   "carvalhal"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Arnica montana",
+    "comum": "Arnica"
+   },
+   {
+    "cientifico": "Teucrium salviastrum",
+    "comum": "Pólio-das-Montanhas, Pólio-das-Rochas"
+   },
+   {
+    "cientifico": "Drosera rotundifolia",
+    "comum": "Orvalhinha-de-Folha-Redonda, Rorela"
+   },
+   {
+    "cientifico": "Murbeckiella sousae",
+    "comum": "Agrião-da-Rocha, Murbequiela-das-Rochas"
+   },
+   {
+    "cientifico": "Narthecium ossifragum",
+    "comum": "Quebra-Ossos"
+   },
+   {
+    "cientifico": "Drosera intermedia",
+    "comum": "Orvalhinha-de-Folha-Estreita, Rorela"
+   },
+   {
+    "cientifico": "Erica ciliaris",
+    "comum": "Lameirinha, Urze-Carapaça, Cordões-de-Freira"
+   },
+   {
+    "cientifico": "Erica tetralix",
+    "comum": "Margariça, Urze-das-Turfeiras"
+   },
+   {
+    "cientifico": "Nardus stricta",
+    "comum": "Cervum, Nardo"
+   },
+   {
+    "cientifico": "Succisa pinnatifida",
+    "comum": "Escabiosa-dos-Montes"
+   },
+   {
+    "cientifico": "Genista micrantha",
+    "comum": "Aliaga-de-Flor-Pequena"
+   },
+   {
+    "cientifico": "Quercus robur",
+    "comum": "Carvalho-Alvarinho, Carvalho-Roble"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    6,
+    7
+   ],
+   "porque": "Inferido: arnica e plantas de turfeira florescem no início do verão.",
+   "fonte": "inferido"
+  },
+  "acesso": "",
+  "ameacas": "Drenagem, pisoteio do gado e perda de habitat.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 253,
+  "paginas": "253-260"
+ },
+ {
+  "nome": "Vale do rio Mente",
+  "distrito": "Bragança",
+  "concelhos": [
+   "Vinhais",
+   "Chaves",
+   "Valpaços"
+  ],
+  "local": "Rio Mente, São Jomil, Passos de Lomba; praia fluvial de Sandim",
+  "lat": 41.8552,
+  "lon": -7.18622,
+  "coord_fonte": "osm",
+  "coord_ref": "Sandim, Vinhais",
+  "area_ha": "",
+  "paisagem": "Vale encaixado com galerias de amieiro e bosques sombrios, quase inacessível e por isso bem conservado.",
+  "habitats": [
+   "galeria ripícola",
+   "bosque caducifólio",
+   "prados",
+   "giestais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Allium ursinum",
+    "comum": "Alho-dos-Ursos, Alho-Ursino"
+   },
+   {
+    "cientifico": "Viburnum lantana",
+    "comum": ""
+   },
+   {
+    "cientifico": "Pimpinella major",
+    "comum": ""
+   },
+   {
+    "cientifico": "Alnus lusitanica",
+    "comum": ""
+   },
+   {
+    "cientifico": "Acer monspessulanum",
+    "comum": "Zelha"
+   },
+   {
+    "cientifico": "Arabis juressi",
+    "comum": "Arabeta-do-Gerês"
+   },
+   {
+    "cientifico": "Orchis mascula",
+    "comum": "Satirião-Macho, Salepeira-Maior, Pata-de-Lobo"
+   },
+   {
+    "cientifico": "Rorippa pyrenaica",
+    "comum": "Agrião-do-Norte"
+   },
+   {
+    "cientifico": "Stachys sylvatica",
+    "comum": "Rabo-de-Raposa-de-Trás-Os-Montes, Betónica-Silvestre, Peixinho-da-Cerca"
+   },
+   {
+    "cientifico": "Narcissus triandrus",
+    "comum": "Cantarinhos, Copinhos, Campanários"
+   },
+   {
+    "cientifico": "Asphodelus serotinus",
+    "comum": "Abrótea-Tardia, Gamonitos"
+   },
+   {
+    "cientifico": "Humulus lupulus",
+    "comum": "Lúpulo"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    3,
+    4,
+    5,
+    9
+   ],
+   "porque": "Março-abril para os narcisos; mais tarde as abróteas; em setembro flores rosadas nos prados.",
+   "fonte": "livro"
+  },
+  "acesso": "Praia fluvial de Sandim, junto à CM1053 entre Vinhais e Chaves; o resto do vale é de acesso difícil.",
+  "ameacas": "Eucaliptos, pinheiros e invasoras nos vales vizinhos.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 261,
+  "paginas": "261-270"
+ },
+ {
+  "nome": "Vertentes calcomargosas de Sicó",
+  "distrito": "Coimbra",
+  "concelhos": [
+   "Penela",
+   "Ansião"
+  ],
+  "local": "Cumeeira, Lagarteira, Fartosa, monte Jerumelo",
+  "lat": 40.02191,
+  "lon": -8.43906,
+  "coord_fonte": "osm",
+  "coord_ref": "Fartosa, Penela",
+  "area_ha": "",
+  "paisagem": "Encostas de calcários e margas com prados e matos muito ricos em orquídeas, na serra de Sicó.",
+  "habitats": [
+   "prados calcícolas",
+   "matos",
+   "carrascais"
+  ],
+  "plantas": [
+   {
+    "cientifico": "Andropogon distachyos",
+    "comum": "Erva-Barbada-de-duas-Espigas"
+   },
+   {
+    "cientifico": "Ophrys fusca",
+    "comum": "Erva-Moscardo-Meia-Lua"
+   },
+   {
+    "cientifico": "Iris planifolia",
+    "comum": "Lírio-de-Amor-Perfeito"
+   },
+   {
+    "cientifico": "Iris subbiflora",
+    "comum": "Lírio-de-Poupa"
+   },
+   {
+    "cientifico": "Fumana ericifolia",
+    "comum": "Fumana-Folha-de-Urze"
+   },
+   {
+    "cientifico": "Hippocrepis ciliata",
+    "comum": "Erva-Ferradura-Ciliada"
+   },
+   {
+    "cientifico": "Astragalus glaux",
+    "comum": "Alfavaca-Rosada"
+   },
+   {
+    "cientifico": "Himantoglossum robertianum",
+    "comum": "Salepeira-Grande"
+   },
+   {
+    "cientifico": "Orchis italica",
+    "comum": "Erva-dos-Macaquinhos, Salepeira-dos-Macaquinhos,"
+   },
+   {
+    "cientifico": "Orchis anthropophora",
+    "comum": "Erva-do-Homem-Enforcado, Rapazinhos"
+   },
+   {
+    "cientifico": "Anacamptis pyramidalis",
+    "comum": "Satirião-Menor, Orquídea-Piramidal"
+   },
+   {
+    "cientifico": "Epipactis tremolsii",
+    "comum": "Heleborina-Vermelha"
+   }
+  ],
+  "epoca": {
+   "meses": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "porque": "As orquídeas começam em fevereiro e diversificam-se a partir de meados de março.",
+   "fonte": "livro"
+  },
+  "acesso": "EM609 entre Janeanes e Casmilo, perto do cruzamento com a EN347-1.",
+  "ameacas": "Propriedades privadas vedadas.",
+  "livro": "Sítios de Interesse Botânico de Portugal Continental, Tomo II (INCM, 2021)",
+  "pagina": 271,
+  "paginas": "271-277"
+ }
+]
