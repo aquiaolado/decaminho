@@ -1,0 +1,622 @@
+[
+ {
+  "cientifico": "Juniperus communis",
+  "comum": "Zimbro-Rasteiro",
+  "autoctone": "sim",
+  "onde": "Matos rasteiros das montanhas mais altas (Estrela, Gerês).",
+  "porte": "arbusto rasteiro",
+  "curiosidade": "Em Portugal só cresce rente ao chão, moldado pelo frio e pelo vento das cumeadas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 23
+ },
+ {
+  "cientifico": "Juniperus navicularis",
+  "comum": "Piorro, Zimbro-Galego",
+  "autoctone": "sim",
+  "onde": "Areias ácidas do litoral sudoeste, sobretudo à volta do Sado.",
+  "porte": "arbusto",
+  "curiosidade": "Endemismo português das areias do Sado e da costa alentejana.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 23
+ },
+ {
+  "cientifico": "Juniperus turbinata",
+  "comum": "Sabina-da-Praia, Zimbro",
+  "autoctone": "sim",
+  "onde": "Dunas, arribas e encostas rochosas do litoral, sobretudo a sul.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Forma zimbrais de grande valor nas dunas e arribas costeiras.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 23
+ },
+ {
+  "cientifico": "Juniperus oxycedrus",
+  "comum": "Zimbro-Comum, Oxicedro",
+  "autoctone": "sim",
+  "onde": "Matagais e bosques de locais soalheiros, sobretudo no interior.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Da sua madeira destilava-se o óleo de cade, usado em medicina popular e veterinária.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 23
+ },
+ {
+  "cientifico": "Pinus sylvestris",
+  "comum": "Pinheiro-de-Casquinha, Pinheiro-Silvestre",
+  "autoctone": "sim",
+  "onde": "Pinhais de montanha; espontâneo sobretudo no Gerês.",
+  "porte": "árvore",
+  "curiosidade": "É um dos três pinheiros espontâneos do país; a casca alaranjada no alto do tronco ajuda a reconhecê-lo.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 23
+ },
+ {
+  "cientifico": "Pinus pinaster",
+  "comum": "Pinheiro-Bravo",
+  "autoctone": "sim",
+  "onde": "Pinhais em solos ácidos, do litoral às serras; muito plantado no século XX.",
+  "porte": "árvore",
+  "curiosidade": "Foi cultivado em massa para madeira e resina e marca a paisagem do centro e norte.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 24
+ },
+ {
+  "cientifico": "Pinus pinea",
+  "comum": "Pinheiro-Manso",
+  "autoctone": "sim",
+  "onde": "Pinhais em solos ácidos e arenosos, sobretudo no sul e no litoral.",
+  "porte": "árvore",
+  "curiosidade": "Cultivado pelo pinhão; a copa larga em forma de guarda-sol é inconfundível.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 24
+ },
+ {
+  "cientifico": "Taxus baccata",
+  "comum": "Teixo, Teixeira",
+  "autoctone": "sim",
+  "onde": "Bosques mistos de montanha em locais sombrios: Gerês, Estrela e Caramulo.",
+  "porte": "árvore",
+  "curiosidade": "No Caramulo conhece-se um único teixo espontâneo, um macho; a planta é muito venenosa.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 24
+ },
+ {
+  "cientifico": "Ephedra fragilis",
+  "comum": "Cornicabra, Gestrela, Éfedra",
+  "autoctone": "sim",
+  "onde": "Arribas litorais da costa sudoeste e do Barlavento algarvio.",
+  "porte": "arbusto",
+  "curiosidade": "Única gnetófita do país; foi a partir desta planta que se isolou a efedrina.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 24
+ },
+ {
+  "cientifico": "Quercus robur",
+  "comum": "Carvalho-Alvarinho, Carvalho-Roble",
+  "autoctone": "sim",
+  "onde": "Bosques caducifólios do noroeste e centro litoral, em solos frescos; isolados em Sintra e São Mamede.",
+  "porte": "árvore",
+  "curiosidade": "Árvore dominante dos carvalhais de clima atlântico.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 26
+ },
+ {
+  "cientifico": "Quercus pyrenaica",
+  "comum": "Carvalho-Negral, Carvalho-das-Beiras",
+  "autoctone": "sim",
+  "onde": "Norte e Centro, muito abundante no interior, em solos ácidos.",
+  "porte": "árvore",
+  "curiosidade": "Aguenta verões secos, por isso domina as regiões interiores; na serra de Nogueira forma o maior carvalhal do país.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 26
+ },
+ {
+  "cientifico": "Quercus faginea subsp. faginea",
+  "comum": "Pedamarro, Carvalho-Cerquinho",
+  "autoctone": "sim",
+  "onde": "Quadrante nordeste do país.",
+  "porte": "árvore",
+  "curiosidade": "Faz parte do complexo dos carvalhos-cerquinhos, de folha marcescente.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Quercus faginea subsp. broteroi",
+  "comum": "Carvalho-Cerquinho",
+  "autoctone": "sim",
+  "onde": "Centro e Sul do país, por vezes junto a linhas de água.",
+  "porte": "árvore",
+  "curiosidade": "As folhas secas ficam presas à árvore durante o inverno (folha marcescente).",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Quercus lusitanica",
+  "comum": "Carvalhiça",
+  "autoctone": "sim",
+  "onde": "Faixa litoral a sul do Vouga, entrando pelo vale do Tejo; solos ácidos.",
+  "porte": "arbusto",
+  "curiosidade": "É o único carvalho do país que é sempre arbustivo.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Quercus rotundifolia",
+  "comum": "Azinheira, Azinho, Carrasco, Sardão",
+  "autoctone": "sim",
+  "onde": "Quase todo o país, menos a faixa litoral centro-norte; montados e bosques.",
+  "porte": "árvore",
+  "curiosidade": "Resiste tanto à seca total como ao frio do inverno; dá a bolota doce dos montados.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Quercus canariensis",
+  "comum": "Carvalho-de-Monchique",
+  "autoctone": "sim",
+  "onde": "Só nos arredores da serra de Monchique, em vales frescos.",
+  "porte": "árvore",
+  "curiosidade": "Espécie relíquia raríssima; cruzada com o cerquinho originou o carvalho-mariânico.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Quercus coccifera",
+  "comum": "Carrasco, Carrasqueiro",
+  "autoctone": "sim",
+  "onde": "Matagais mediterrânicos; a forma arbórea só na orla litoral atlântica.",
+  "porte": "arbusto (por vezes árvore)",
+  "curiosidade": "Há uma subespécie arbórea, rivasmartinezii, que alguns autores tratam como espécie própria.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Quercus suber",
+  "comum": "Sobreiro, Sobreira, Sobro, Chaparro",
+  "autoctone": "sim",
+  "onde": "Praticamente todo o território abaixo dos 1000 m, em solos ácidos.",
+  "porte": "árvore",
+  "curiosidade": "Árvore nacional de Portugal; o país é um dos maiores produtores mundiais de cortiça.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Castanea sativa",
+  "comum": "Castanheiro",
+  "autoctone": "duvidoso",
+  "onde": "Norte e interior centro, em soutos e matas de montanha.",
+  "porte": "árvore",
+  "curiosidade": "Terá desaparecido do território por mudanças do clima e sido reintroduzido no primeiro milénio a.C.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 27
+ },
+ {
+  "cientifico": "Alnus glutinosa",
+  "comum": "Amieiro",
+  "autoctone": "sim",
+  "onde": "Bosques ribeirinhos e paludosos de norte a sul.",
+  "porte": "árvore",
+  "curiosidade": "Um estudo recente propõe que os amieiros portugueses sejam uma espécie ibérica própria, Alnus lusitanica.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 28
+ },
+ {
+  "cientifico": "Corylus avellana",
+  "comum": "Aveleira",
+  "autoctone": "sim",
+  "onde": "Bosques caducifólios e ribeirinhos em locais sombrios, sobretudo no norte.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "É a aveleira que dá as avelãs; floresce no fim do inverno, antes de ter folhas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 28
+ },
+ {
+  "cientifico": "Myrica faya",
+  "comum": "Samouco",
+  "autoctone": "sim",
+  "onde": "Duas áreas separadas: serras do sudoeste e litoral centro.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Também é nativa da Macaronésia, onde integra a laurissilva.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 28
+ },
+ {
+  "cientifico": "Betula pubescens",
+  "comum": "Bidoeiro, Bétula",
+  "autoctone": "sim",
+  "onde": "Turfeiras e margens de rios nas zonas de montanha.",
+  "porte": "árvore pequena",
+  "curiosidade": "Foi muito plantada pelos serviços florestais, o que dificulta saber que populações são nativas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 28
+ },
+ {
+  "cientifico": "Myrica gale",
+  "comum": "Samouco-do-Brabante",
+  "autoctone": "sim",
+  "onde": "Turfeiras, brejos e margens de lagoas, quase sempre perto do litoral.",
+  "porte": "arbusto",
+  "curiosidade": "Arbusto aromático de folha caduca, pouco frequente.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 28
+ },
+ {
+  "cientifico": "Salix repens",
+  "comum": "Salgueiro-Anão, Vimeiro-Anão",
+  "autoctone": "sim",
+  "onde": "Turfeiras e matos húmidos das montanhas do norte.",
+  "porte": "arbusto rasteiro",
+  "curiosidade": "Alguns autores juntam-no ao salgueiro-das-areias numa só espécie.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 31
+ },
+ {
+  "cientifico": "Salix salviifolia",
+  "comum": "Borrazeira-Branca, Seiceiro-Branco, Sazeiro",
+  "autoctone": "sim",
+  "onde": "Margens de rios de norte a sul, com uma subespécie a sul e outra no centro e norte.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Uma das borrazeiras mais fáceis de identificar no terreno.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 31
+ },
+ {
+  "cientifico": "Populus nigra",
+  "comum": "Choupo-Negro, Álamo-Negro",
+  "autoctone": "duvidoso",
+  "onde": "Bosques ribeirinhos; muito cultivado.",
+  "porte": "árvore",
+  "curiosidade": "O cultivo antigo deixa dúvidas sobre se é mesmo nativo em Portugal.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 31
+ },
+ {
+  "cientifico": "Salix atrocinerea",
+  "comum": "Borrazeira-Preta, Seiceiro-Negro, Salgueiro-Preto",
+  "autoctone": "sim",
+  "onde": "Bosques e matagais ribeirinhos de norte a sul, em solos ácidos.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Salgueiro muito comum, das linhas de água às bermas húmidas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 31
+ },
+ {
+  "cientifico": "Populus tremula",
+  "comum": "Choupo-Tremedor",
+  "autoctone": "duvidoso",
+  "onde": "Pontual na região norte, junto a cursos de água.",
+  "porte": "árvore",
+  "curiosidade": "É o mais raro dos três choupos do país; as folhas tremem com a mais leve brisa.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 31
+ },
+ {
+  "cientifico": "Populus alba",
+  "comum": "Choupo-Branco, Álamo, Albarinho",
+  "autoctone": "duvidoso",
+  "onde": "Bosques ribeirinhos; também cultivado.",
+  "porte": "árvore",
+  "curiosidade": "A face de baixo das folhas é branca e algodoada.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 31
+ },
+ {
+  "cientifico": "Salix arenaria",
+  "comum": "Salgueiro-das-Areias, Vimeiro-das-Areias",
+  "autoctone": "sim",
+  "onde": "Depressões húmidas das dunas do litoral norte e centro.",
+  "porte": "arbusto",
+  "curiosidade": "Salgueiro exclusivamente arbustivo das areias.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 32
+ },
+ {
+  "cientifico": "Jasminum fruticans",
+  "comum": "Jasmineiro-do-Monte, Jasmineiro-do-Campo",
+  "autoctone": "sim",
+  "onde": "Matagais, sebes e orlas de bosques.",
+  "porte": "arbusto",
+  "curiosidade": "Único jasmineiro nativo, de flores amarelas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 34
+ },
+ {
+  "cientifico": "Phillyrea angustifolia",
+  "comum": "Lentisco-Bastardo, Aderno-de-Folhas-Estreitas",
+  "autoctone": "sim",
+  "onde": "Matagais em locais secos e quentes.",
+  "porte": "arbusto",
+  "curiosidade": "Parente da oliveira, de folhas estreitas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 34
+ },
+ {
+  "cientifico": "Olea europaea var. sylvestris",
+  "comum": "Zambujeiro, Zambujo, Oliveira-Brava",
+  "autoctone": "sim",
+  "onde": "Matagais secos e quentes, sobretudo no sul.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "É o zambujeiro, a forma brava e espinhosa da oliveira.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 34
+ },
+ {
+  "cientifico": "Fraxinus angustifolia subsp. angustifolia",
+  "comum": "Freixo",
+  "autoctone": "sim",
+  "onde": "Bosques ribeirinhos e encostas frescas.",
+  "porte": "árvore",
+  "curiosidade": "Cultivado pela madeira e como forragem para o gado.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 34
+ },
+ {
+  "cientifico": "Ligustrum vulgare",
+  "comum": "Alfenheiro, Alfena, Sant’Antoninhas",
+  "autoctone": "sim",
+  "onde": "Matagais ribeirinhos, sebes e orlas de bosques.",
+  "porte": "arbusto",
+  "curiosidade": "Alfenheiro nativo; outros alfenheiros dos jardins vêm da Ásia.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 34
+ },
+ {
+  "cientifico": "Phillyrea latifolia",
+  "comum": "Aderno, Aderno-de-Folhas-Largas",
+  "autoctone": "sim",
+  "onde": "Matagais e bosques, em qualquer tipo de solo.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "A espécie Phillyrea media parece ser apenas uma variação desta.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 34
+ },
+ {
+  "cientifico": "Laurus nobilis",
+  "comum": "Loureiro, Louro",
+  "autoctone": "sim",
+  "onde": "Matagais e bosques ribeirinhos em locais sombrios e húmidos.",
+  "porte": "árvore pequena",
+  "curiosidade": "Única laurácea nativa do continente, de linhagem muito antiga.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Euonymus europaeus",
+  "comum": "Evónimo, Barrete-de-Padre",
+  "autoctone": "sim",
+  "onde": "Sebes e orlas de bosques ribeirinhos, em solos profundos.",
+  "porte": "arbusto",
+  "curiosidade": "Também chamado barrete-de-padre pela forma dos frutos.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Ilex aquifolium",
+  "comum": "Azevinho, Visqueiro, Pica-Folha",
+  "autoctone": "sim",
+  "onde": "Bosques caducifólios e matagais ribeirinhos sombrios, sobretudo no norte.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Única aquifoliácea do país; é uma espécie protegida.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Buxus sempervirens",
+  "comum": "Buxo",
+  "autoctone": "sim",
+  "onde": "Leitos de cheia e vales rochosos encaixados.",
+  "porte": "arbusto",
+  "curiosidade": "Único representante da sua família em Portugal.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Cornus sanguinea",
+  "comum": "Sanguinho-Legítimo",
+  "autoctone": "sim",
+  "onde": "Sebes, orlas de bosques caducifólios e matagais.",
+  "porte": "arbusto",
+  "curiosidade": "Única cornácea nativa; os ramos avermelham no inverno.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Tamarix africana",
+  "comum": "Tamargueira, Tamargueira-de-Espigas-Grossas",
+  "autoctone": "sim",
+  "onde": "Margens e leitos de ribeiras de regime torrencial.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "As tamargueiras são difíceis de distinguir entre si; há cinco no país.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Acer monspessulanum",
+  "comum": "Zelha",
+  "autoctone": "sim",
+  "onde": "Matagais e orlas de bosques, sobretudo no nordeste.",
+  "porte": "árvore pequena",
+  "curiosidade": "Um dos dois áceres nativos do continente.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 38
+ },
+ {
+  "cientifico": "Acer pseudoplatanus",
+  "comum": "Bordo , Padreiro, Plátano-Bastardo",
+  "autoctone": "sim",
+  "onde": "Bosques caducifólios de montanha.",
+  "porte": "árvore",
+  "curiosidade": "O outro ácer nativo, de folhas grandes.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 39
+ },
+ {
+  "cientifico": "Pistacia terebinthus",
+  "comum": "Cornalheira, Terebinto",
+  "autoctone": "sim",
+  "onde": "Matagais em locais secos e rochosos.",
+  "porte": "arbusto",
+  "curiosidade": "De folha caduca, ao contrário da aroeira.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 39
+ },
+ {
+  "cientifico": "Ulmus minor",
+  "comum": "Ulmeiro, Olmo, Negrilho",
+  "autoctone": "sim",
+  "onde": "Bosques ribeirinhos e sebes; também cultivado.",
+  "porte": "árvore",
+  "curiosidade": "Os ulmeiros grandes são cada vez mais raros por causa da grafiose.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 39
+ },
+ {
+  "cientifico": "Pistacia lentiscus",
+  "comum": "Aroeira, Lentisco, Alfostigueiro",
+  "autoctone": "sim",
+  "onde": "Matagais de zonas quentes, em qualquer solo.",
+  "porte": "arbusto",
+  "curiosidade": "A aroeira mantém a folha todo o ano.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 39
+ },
+ {
+  "cientifico": "Ulmus glabra",
+  "comum": "Lamagueiro, Ulmeiro-da-Montanha",
+  "autoctone": "sim",
+  "onde": "Bosques caducifólios e ribeirinhos de montanha.",
+  "porte": "árvore",
+  "curiosidade": "O lamagueiro é o ulmeiro das montanhas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 39
+ },
+ {
+  "cientifico": "Celtis australis",
+  "comum": "Lodoeiro, Lódão",
+  "autoctone": "sim",
+  "onde": "Bosques de encosta e ribeirinhos em solos frescos; muito plantado em ruas.",
+  "porte": "árvore",
+  "curiosidade": "O lódão é usado em arruamentos mas também é nativo.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 39
+ },
+ {
+  "cientifico": "Myrtus communis",
+  "comum": "Murta, Murteira, Martunheira",
+  "autoctone": "sim",
+  "onde": "Matagais e barrancos em locais algo húmidos.",
+  "porte": "arbusto",
+  "curiosidade": "Único representante nativo das mirtáceas, a família do eucalipto.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 40
+ },
+ {
+  "cientifico": "Rhamnus cathartica",
+  "comum": "Cambra, Cambroeiro, Espinheiro-Cerval",
+  "autoctone": "sim",
+  "onde": "Orlas de bosques em solos húmidos, sobretudo no nordeste.",
+  "porte": "arbusto",
+  "curiosidade": "Os frutos são purgativos, daí o nome científico.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Rhamnus oleoides",
+  "comum": "Espinheiro-Preto",
+  "autoctone": "sim",
+  "onde": "Matagais de solos secos e pedregosos, de norte a sul.",
+  "porte": "arbusto",
+  "curiosidade": "Distingue-se do raro R. lycioides pelas folhas sem pelos.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Chamaerops humilis",
+  "comum": "Palmeira-Anã, Palmeira-das-Vassouras, Palmito",
+  "autoctone": "sim",
+  "onde": "Matos quentes de solos secos, sobretudo no Algarve e na Arrábida.",
+  "porte": "arbusto (palmeira)",
+  "curiosidade": "Única palmeira nativa da Europa continental.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Viburnum tinus",
+  "comum": "Folhado, Loureiro-do-Jardim",
+  "autoctone": "sim",
+  "onde": "Matagais, bosques e margens de linhas de água.",
+  "porte": "arbusto",
+  "curiosidade": "O folhado floresce no inverno.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Rhamnus alaternus",
+  "comum": "Sanguinho-das-Sebes, Aderno-Bastardo",
+  "autoctone": "sim",
+  "onde": "Matagais e sebes, em qualquer solo.",
+  "porte": "arbusto",
+  "curiosidade": "Arbusto de folha perene muito comum.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Frangula alnus",
+  "comum": "Sanguinho, Sanguinho-de-Água, Langarinho",
+  "autoctone": "sim",
+  "onde": "Bosques ribeirinhos e paludosos de norte a sul.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "Tem duas subespécies, uma delas no litoral sudoeste.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Viburnum opulus",
+  "comum": "Noveleiro, Caneleiro",
+  "autoctone": "sim",
+  "onde": "Orlas de bosques ribeirinhos de montanha.",
+  "porte": "arbusto",
+  "curiosidade": "Os frutos vermelhos e brilhantes ficam nos ramos depois de caírem as folhas.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Sambucus ebulus",
+  "comum": "Sabugueirinho, Ébulo, Sabugueiro-Anão",
+  "autoctone": "sim",
+  "onde": "Sebes e orlas de bosques ribeirinhos, em solos profundos.",
+  "porte": "planta herbácea alta",
+  "curiosidade": "Parece um sabugueiro pequeno, mas renasce todos os anos da raiz.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Sambucus nigra",
+  "comum": "Sabugueiro, Candelheiro, Canineiro",
+  "autoctone": "sim",
+  "onde": "Orlas de bosques ribeirinhos e sebes.",
+  "porte": "arbusto ou pequena árvore",
+  "curiosidade": "As flores e os frutos são usados em xaropes e licores.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 41
+ },
+ {
+  "cientifico": "Ficus carica",
+  "comum": "Figueira, Baforeira",
+  "autoctone": "duvidoso",
+  "onde": "Margens de rios, barrancos e escarpas; muito cultivada.",
+  "porte": "árvore pequena",
+  "curiosidade": "Não se sabe se é nativa ou se foi introduzida há muito tempo.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 42
+ },
+ {
+  "cientifico": "Ceratonia siliqua",
+  "comum": "Alfarrobeira",
+  "autoctone": "duvidoso",
+  "onde": "Matagais e escarpas em solos básicos, sobretudo no sul.",
+  "porte": "árvore",
+  "curiosidade": "Cultivada há séculos no Algarve pela alfarroba; há dúvidas sobre se é nativa.",
+  "livro": "Guia da Flora de Portugal Continental (Botânica em Português 6)",
+  "pagina": 42
+ }
+]
