@@ -52,6 +52,21 @@ def copiar_camaras(asf):
         print('ligações das câmaras:', len(json.loads(f.read_text(encoding='utf-8'))['concelhos']), 'concelhos')
 
 
+TURISMO = raiz / 'dados' / 'montras' / 'turismo_oficial.json'  # de asfeiras comum/propostas_oficiais.json (28 nov 2026)
+
+
+def copiar_turismo(asf):
+    """«Turismo desta terra» (28 nov 2026): a região de turismo, o site da CIM e as páginas oficiais que passam pelo concelho.
+    Só nomes e ligações, de asfeiras comum/propostas_oficiais.json (ferramentas/turismo_oficial/)."""
+    f = asf / 'comum' / 'propostas_oficiais.json'
+    if f.exists():
+        d = json.loads(f.read_text(encoding='utf-8'))
+        TURISMO.parent.mkdir(parents=True, exist_ok=True)
+        TURISMO.write_text(json.dumps({'recolhido': d.get('recolhido', ''), 'entidades': {k: v['nome'] for k, v in d['entidades'].items()},
+                                       'terras': d.get('terras', {})}, ensure_ascii=False), encoding='utf-8')
+        print('turismo oficial:', len(d.get('terras', {})), 'concelhos')
+
+
 def js(f):
     s = (raiz / f).read_text(encoding='utf-8')
     return json.loads(s[s.index('{'):s.rindex('}') + 1])
@@ -301,6 +316,11 @@ class Montras:
         except (OSError, ValueError):
             self.cam, self.cam_data = {}, ''
         try:
+            self.tur = json.loads(TURISMO.read_text(encoding='utf-8'))
+            self.tur['_s'] = {self.slug(k): v for k, v in self.tur['terras'].items()}
+        except (OSError, ValueError):
+            self.tur = {'entidades': {}, '_s': {}}
+        try:
             self.ctx = json.loads((raiz / 'dados' / 'montras' / 'terra_contexto.json').read_text(encoding='utf-8'))  # ferramentas/contexto_site.py
         except (OSError, ValueError):
             self.ctx = {'concelhos': {}, 'freguesias': {}}
@@ -442,6 +462,7 @@ class Montras:
              f'<p class="note" style="margin:10px 0 0">Quem vai de passagem escolhe onde parar pelo que vê no mapa. Cada sítio que a câmara, as juntas ou quem cá vive nos ajudarem a localizar passa a aparecer aqui e no caminho de quem passa.</p></div>']
         o.append(self.ilustrada(conc, urls_loc=getattr(self, 'urls_loc', {}), pre=pre))
         o.append(self.camara(conc))
+        o.append(self.turismo(conc))
         o.append(self.terra(self.ctx_c.get(self.slug(conc)), conc))
         o.append(self.paisagem(self.veg.get(self.slug(conc)), pre))
         if self.datas:
@@ -498,6 +519,21 @@ class Montras:
         if m: mes = f', verificadas em {["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"][int(m[2]) - 1]} de {m[1]}'
         return (f'<div class="card mt"><b>Da própria câmara</b><p class="note" style="margin:6px 0 10px">O que a Câmara Municipal de {e(conc)} '
                 f'mostra a quem a visita: ligações para os sites oficiais{mes}.</p><div class="row" style="display:flex;flex-wrap:wrap;gap:8px">{"".join(bt)}</div></div>')
+
+    def turismo(self, conc):
+        """«Turismo desta terra»: o que propõem a região de turismo, a CIM e as redes oficiais (só nomes e ligações)."""
+        t = self.tur['_s'].get(self.slug(conc))
+        if not t: return ''
+        e = self.e
+        bt = [f'<a class="btn sec" href="{e(t["regiao"][1])}" target="_blank" rel="noopener">🧭 {e(t["regiao"][0])}</a>']
+        if t.get('cim'): bt.append(f'<a class="btn sec" href="{e(t["cim"][1])}" target="_blank" rel="noopener">🗺️ {e(t["cim"][0])}</a>')
+        T = {'rota': 'Rota', 'percurso': 'Percurso', 'roteiro': 'Roteiro', 'ficha': ''}
+        li = ''.join(f'<li>{(T[x[1]] + ": ") if T[x[1]] else ""}<a href="{e(x[3])}" target="_blank" rel="noopener">{e(x[2])}</a>'
+                     f' · {e(self.tur["entidades"].get(x[0], ""))}</li>' for x in t['propostas'][:8])
+        lista = f'<p class="note" style="margin:12px 0 4px">O que os sites oficiais propõem aqui:</p><ul style="margin:0;padding-left:18px">{li}</ul>' if li else ''
+        return (f'<div class="card mt"><b>Turismo desta terra</b><p class="note" style="margin:6px 0 10px">Quem conhece o território: '
+                f'a região de turismo{" e a comunidade intermunicipal" if t.get("cim") else ""} de {e(conc)}.</p>'
+                f'<div class="row" style="display:flex;flex-wrap:wrap;gap:8px">{"".join(bt)}</div>{lista}</div>')
 
     SOLO = [('floresta', 'Floresta', '#3f7d4a'), ('matos', 'Mato', '#8aa05a'), ('pastagem', 'Pastagens e campos abertos', '#c9b458'),
             ('agricola', 'Cultivo', '#e0a24a'), ('artificial', 'Cidade e casas', '#9a8f87'), ('agua_zonas_humidas', 'Água', '#4f8fbf'),
@@ -633,4 +669,5 @@ if __name__ == '__main__':
     asf = pathlib.Path(args[0] if args else '../asfeiras').resolve()
     unid = pathlib.Path(args[1] if len(args) > 1 else '/mnt/project-files/juntas/unidades-por-junta.csv')
     copiar_camaras(asf)
+    copiar_turismo(asf)
     if '--so-camaras' not in sys.argv: calcular(asf, unid)
