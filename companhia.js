@@ -119,11 +119,18 @@
       if(n&&n[1]) add('nota','n:'+n[0],()=>'Sabias que '+n[0]+' recebeu foral de '+n[1]+' em '+n[2]+'?'+(n[3]?' No fim do século dezanove tinha '+n[3].toLocaleString('pt-PT')+' fogos, quer dizer, casas habitadas.':''));
       if(typeof prodVoz==='function') add('produto','pr:'+conc,()=>prodVoz(m0));
     }
+    // 28 nov 2026: a estrada ou a zona com história por onde se vai. As Linhas de Torres: a menos de 2 km de uma das suas obras militares
+    if(typeof linhasTorres==='function'&&!ditos.has('lt')){ const o=perto(p,2,linhasTorres,1)[0];
+      if(o) add('estrada','lt',()=>'Estás a passar pelas Linhas de Torres. A partir de outubro de 1809, por ordem de Wellington, começou a erguer-se em segredo uma cadeia de fortes de mar a rio para defender Lisboa, com mais de 150 redutos. Entre 9 e 11 de outubro de 1810 as tropas recolheram-se às Linhas e o exército francês de Masséna parou diante delas; em fevereiro de 1811 começou a retirada. Nestes montes à volta ainda há fortes dessa altura.',{ecra:()=>'⚔️ As Linhas de Torres'}); }
+    // «Aqui ainda é…» (epocas.js): a zona da cidade por onde se vai, com o texto todo (de carro, o aviso só diz o nome da zona)
+    if(typeof epocaEm==='function'&&typeof EP!=='undefined'&&EP.length){ const z=epocaEm(p.lat,p.lon); if(z) add('epoca','ep:'+z.n+z.f,()=>epTexto(z),{ecra:()=>'🕰️ '+z.f}); }
     // «Histórias à volta» (historias.js: o que já não existe, quem viveu, aqui aconteceu…) a menos de 1 km, as que a viagem ainda não disse
     if(typeof HI!=='undefined'&&HI.length){ for(const h of HI){ if(Math.abs(h.lat-p.lat)>0.012||Math.abs(h.lon-p.lon)>0.016) continue; if(typeof hiDitas!=='undefined'&&hiDitas.has(h)) continue;
         const d=dist(p.lat,p.lon,h.lat,h.lon); if(d>Math.max(1,h.r/1000)) continue;
         add('historia-local','hi:'+h.t+h.lat,()=>{ if(typeof hiDitas!=='undefined') hiDitas.add(h); return h.t.replace(/[«»]/g,'')+'. '+(typeof hiTexto==='function'?hiTexto(h):h.x); },{ecra:()=>h.t}); } }
     else if(typeof prepHist==='function') prepHist();
+    // perto das Linhas de Torres, a pergunta dos fortes (que fala dos da costa) não se faz
+    let ltP; const ltPerto=()=>ltP!==undefined?ltP:(ltP=typeof linhasTorres==='function'&&perto(p,4,linhasTorres,1).length>0);
     // os textos gerais («para que servia», a história, a mesa, os nomes das terras, os estilos, os santos) e as perguntas: tirados
     // do que há à volta (2 km; no «Sem parar», quando se esgota, 5 e 12 km), mas não falam de nenhum sítio em concreto
     for(const {m} of perto(p,2*f,null,30*Math.ceil(f))){
@@ -131,7 +138,7 @@
       for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
         add(fam,'g:'+x.n[0],()=>(fam==='toponimo'||fam==='historia'?'Sabias que… ':'')+frases(x.n[3],3));
       const gt=(g.tipo||[])[0];
-      if(gt&&!pend&&!/^(capela|igreja|ermida|casa|edif|solar|pal[aá]cio|quinta|museu|est[aá]tua|praia|jardim|miradouro|serra|lagoa|esta[cç][aã]o|apeadeiro)/i.test(gt.n[2])) add('pergunta','p:'+gt.n[0],()=>{ const t=gt.n[2], pl=/^(As|Os)\s/.test(gt.n[3])||/s$/.test(minus(t).split(/\s+/)[0]);
+      if(gt&&!pend&&!(typeof linhasTorres==='function'&&(linhasTorres(m)||/^forte/i.test(gt.n[2])&&ltPerto()))&&!/^(capela|igreja|ermida|casa|edif|solar|pal[aá]cio|quinta|museu|est[aá]tua|praia|jardim|miradouro|serra|lagoa|esta[cç][aã]o|apeadeiro)/i.test(gt.n[2])) add('pergunta','p:'+gt.n[0],()=>{ const t=gt.n[2], pl=/^(As|Os)\s/.test(gt.n[3])||/s$/.test(minus(t).split(/\s+/)[0]);
         pend={chave:'r:'+gt.n[0],at:agora()+Math.max(90,(RIT[modo]||300)*0.6),txt:'Lembras-te da pergunta? Aqui vai a resposta. '+gt.n[3]+(gt.n[4]?' '+frases(gt.n[4],1):'')};
         const sj=String(gt.n[3]).match(/^(Uma|Um|As|Os|A|O)\s+((?:primeir[oa]s?|antig[oa]s?|velh[oa]s?|grandes?|pequen[oa]s?)\s+)?([^\s,.;:()]+)/), suj=sj?({Uma:'uma',A:'uma',Um:'um',O:'um',As:'as',Os:'os'}[sj[1]]+' '+((sj[2]||'')+sj[3]).toLowerCase()):artigo(t,gt.n[3]);
         return 'Uma pergunta para ires pensando: para que '+(sj?(/^(As|Os)$/.test(sj[1])?'serviam ':'servia '):(pl?'serviam ':'servia '))+suj+'? Daqui a pouco conto-te.'; });
@@ -146,7 +153,7 @@
     // 28 nov 2026: o que é do sítio ao lado passa à frente do enchimento (vai ficar para trás daqui a nada)
     { const ao=L.filter(c=>c.ao&&c.tipo!==ultTipo); if(ao.length) return ao[0]; }
     // depois, o que é da terra onde se está (lendas, histórias à volta, a gente, os produtos, o foral, o chão, a paisagem); só no fim os textos gerais
-    { const LOC=['lenda','historia-local','terra','produto','nota','chao','paisagem'], lc=L.filter(c=>LOC.includes(c.tipo)&&c.tipo!==ultTipo);
+    { const LOC=['estrada','epoca','historia-local','lenda','terra','produto','nota','chao','paisagem'], lc=L.filter(c=>LOC.includes(c.tipo)&&c.tipo!==ultTipo);
       if(lc.length){ const mn=Math.min(...lc.map(c=>usados[c.tipo]||0)); return lc.find(c=>(usados[c.tipo]||0)===mn); } }
     const pool=L.filter(c=>c.tipo!==ultTipo), base=pool.length?pool:L;
     const min=Math.min(...base.map(c=>usados[c.tipo]||0)), melhores=base.filter(c=>(usados[c.tipo]||0)===min);
