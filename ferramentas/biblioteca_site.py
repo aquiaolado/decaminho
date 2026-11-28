@@ -56,6 +56,7 @@ ESTANTES = [
     ]),
     ('natureza', 'Natureza e chão', 'Ar livre.', [
         ('Natureza e percursos', 'natureza/', 'Áreas protegidas, cascatas, árvores notáveis, miradouros, praias fluviais.'),
+        ('Paisagem e plantas', 'paisagem/', 'O que vês na paisagem em cada região, os habitats, as árvores autóctones e o que está em flor.'),
         ('A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'),
         ('Percursos pedestres', 'percurso/', 'Mais de mil trilhos com o traçado.'),
     ]),

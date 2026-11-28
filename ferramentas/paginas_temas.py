@@ -264,6 +264,7 @@ def natureza():
     corpo = ['<h2>Natureza e percursos</h2><p class="lead">O que vale a pena ver lá fora: parques e reservas, percursos marcados, cascatas, árvores com história, miradouros e praias de rio.</p>',
              '<div class="resumo">' + ''.join(resumo) + '</div>',
              '<p class="note">Toca num nome para o ver no mapa; nos percursos, abre a ficha com o traçado, o que há pelo caminho e o modo «Fazer este percurso». Na ida, mostramos a natureza que fica no caminho.</p>',
+             '<p><a class="btn sec" href="../paisagem/">Paisagem e plantas: o que vês em cada região, árvores autóctones e o que está em flor</a></p>',
              filtro('Procurar um parque, um percurso, uma cascata…')] + partes
     corpo.append('<p class="note">OpenStreetMap (ODbL); ICNF e Turismo de Portugal (CC BY 4.0); Wikidata (CC0).</p>')
     escrever('natureza', 'Natureza e percursos', 'Áreas protegidas, percursos pedestres, cascatas, árvores notáveis, miradouros e praias fluviais de Portugal.', ''.join(corpo))

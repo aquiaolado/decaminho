@@ -111,7 +111,14 @@
     return false;
   }
 
-  let concVisto=null, concDito=null;
+  let concVisto=null, concDito=null, regDita;
+  // região de vegetação de um concelho (paisagem.js); Lagoa e Calheta existem em dois sítios: decide pela longitude
+  // o que está em flor por estes dias (paisagem.js, iNaturalist): três nomes, para juntar à frase da paisagem
+  const emFlor=p=>{ const F=typeof PAISAGEM!=='undefined'&&PAISAGEM.f; if(!F||!p) return '';
+    const r=p.lon<-20?'acores':p.lat<34?'madeira':p.lat>=41?'norte':p.lat>=39.5?'centro':'sul', L=((F[r]||{})[new Date().getMonth()+1]||[]).slice(0,3);
+    return L.length===3?' Por esta altura vê-se em flor: '+L[0]+', '+L[1]+' e '+L[2]+'.':''; };
+  const regiaoDe=(c,p)=>{ if(typeof PAISAGEM==='undefined') return null; const C=PAISAGEM.c;
+    if(C[c]!=null) return C[c]; const k=c+(p&&p.lon<-20?' (Açores)':c==='Lagoa'?' (Algarve)':' (Madeira)'); return C[k]!=null?C[k]:null; };
   function tick(){
     if(window.RADIO&&RADIO.aTocar()) return;   // com a Rádio do caminho a tocar, a companhia fica calada
     const p=ondeEstou(false), t=agora();
@@ -136,7 +143,11 @@
       if(c&&c===concVisto&&concDito===null) concDito=c;   // o concelho onde se começa não se anuncia
       if(c&&c===concVisto&&c!==concDito&&CONTEXTO[c]&&!(window.Voz&&Voz.aFalar())&&t-ultOcup>=15){
         concDito=c; const k='ctx:'+c+':'+new Date().toISOString().slice(0,10);
-        if(!ditos.has(k)){ ditos.add(k); guardarDitos(); dizer(CONTEXTO[c],null,null,'🗺️ '+CONTEXTO[c]); return; } }
+        if(!ditos.has(k)){ ditos.add(k); guardarDitos();
+          // 28 nov 2026: «O que vês na paisagem» (paisagem.js): ao mudar de região de vegetação, junta uma frase sobre o que se vê
+          const rg=regiaoDe(c,p), fr=(rg!=null&&rg!==regDita&&regDita!==undefined)?' '+PAISAGEM.r[rg][2]+emFlor(p):''; if(rg!=null) regDita=rg;
+          dizer(CONTEXTO[c]+fr,null,null,'🗺️ '+CONTEXTO[c]+fr); return; } }
+      if(c&&regDita===undefined) regDita=regiaoDe(c,p);   // a região onde se começa não se anuncia
       if(c) concVisto=c; }
     if(pausa){ // guarda por onde passou, para contar numa frase quando voltar
       for(const {m,d} of perto(p,0.8)) if(d<0.8&&scoreOf(m)>=3&&!passou.includes(m)) passou.push(m);
