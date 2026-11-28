@@ -1,5 +1,0 @@
-# Endereço curto e estável do autocolante QR: decaminho.pt/s/Q123456 ou /s/S1234 (24 nov 2026). Nunca muda, mesmo que a página mude.
-<IfModule mod_rewrite.c>
-  RewriteEngine On
-  RewriteRule ^([QS][0-9]{1,12})/?$ index.php?c=$1 [QSA,L]
-</IfModule>
