@@ -18,6 +18,7 @@ ESTANTES = [
         ('Companhia de viagem', '#ir=gps', 'Uma coisa de cada vez pelo caminho, com silêncios pelo meio.'),
         ('Rádio do caminho', '#radio', 'As histórias gravadas, umas atrás das outras.'),
         ('O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'),
+        ('Roteiros de um dia', 'roteiros/', 'Sítios que os guias de viagem juntam no mesmo dia, pela ordem certa.'),
         ('De comboio', 'estacoes/', 'O que ver a pé desde cada estação de comboio.'),
         ('Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída das autoestradas.'),
         ('Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos com passaporte, carimbos e certificado.'),
