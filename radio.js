@@ -36,10 +36,12 @@
   function anterior(){ if(!ligado) return; if(au&&au.currentTime>5){ au.currentTime=0; return; } if(i>0){ i--; tocarM(fila[i]); } else if(au){ au.currentTime=0; } }
   function pausa(){ if(!au) return; if(au.paused){ au.play().catch(()=>{}); if(MS) navigator.mediaSession.playbackState='playing'; } else { au.pause(); if(MS) navigator.mediaSession.playbackState='paused'; } barra(fila[i]); }
   function parar(){ ligado=false; clearTimeout(espera); if(au){ au.pause(); au.removeAttribute('src'); } if(MS){ try{ navigator.mediaSession.metadata=null; navigator.mediaSession.playbackState='none'; }catch(e){} } const b=$('radio'); if(b) b.hidden=true; }
-  if(MS){ const A=(k,f)=>{ try{ navigator.mediaSession.setActionHandler(k,f); }catch(e){} };
+  // 28 nov 2026: a Companhia «Sem parar» também usa estes botões; ao começar a rádio, voltam a ser da rádio
+  function maos(){ if(!MS) return; const A=(k,f)=>{ try{ navigator.mediaSession.setActionHandler(k,f); }catch(e){} };
     A('play',()=>{ if(au&&au.paused) pausa(); }); A('pause',()=>{ if(au&&!au.paused) pausa(); });
     A('nexttrack',()=>{ if(au) au.pause(); seguinte(); }); A('previoustrack',anterior); A('stop',parar);
     A('seekbackward',()=>{ if(au) au.currentTime=Math.max(0,au.currentTime-10); }); A('seekforward',()=>{ if(au) au.currentTime=Math.min(au.duration||1e9,au.currentTime+10); }); }
+  maos();
 
   // ---------- a barra no ecrã (para quem não tem carro com ecrã) ----------
   function barra(m,bloq){ let b=$('radio'); if(!b){ b=document.createElement('div'); b.id='radio'; b.className='radio'; b.setAttribute('role','region'); b.setAttribute('aria-label','Rádio do caminho'); document.body.appendChild(b);
@@ -50,7 +52,7 @@
       ${bloq?'<small class="rn">Toca em ▶ para começar (o navegador pede um toque).</small>':''}`; }
 
   // ---------- começar ----------
-  function tocar(op){ op=op||{}; tocados=new Set(); ligado=true; fila=[]; i=-1;
+  function tocar(op){ op=op||{}; tocados=new Set(); ligado=true; fila=[]; i=-1; maos(); if(window.Companhia&&Companhia.aFalarSempre&&Companhia.aFalarSempre()) Companhia.pausar();
     const gps=typeof watch!=='undefined'&&watch!=null&&typeof pos!=='undefined'&&pos;
     if(op.ida||(!op.p&&typeof ida!=='undefined'&&ida&&ida.stops)){ fonte='ida'; fila=deIda(op.ida||ida); }
     else if(gps&&!op.p){ fonte='gps'; }
