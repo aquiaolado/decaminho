@@ -32,6 +32,7 @@ ESTANTES = [
         ('O meu sábado', '#sabado', 'Quanto tempo tens e com quem vais: o dia fica pronto.'),
         ('Este fim de semana', 'fim-de-semana/', 'Feiras, mercados e festas por concelho.'),
         ('Calendário do caminho', 'calendario/', 'Os dias do património e as épocas, mês a mês.'),
+        ('Tradições do ano', 'tradicoes/', 'Do Entrudo ao Natal: o que se fazia em cada terra, quando, e onde ainda se faz.'),
     ]),
     ('terras', 'Terras', 'Quero ver uma terra.', [
         ('Terras', 'terras/', 'Os 308 concelhos e as 3 259 freguesias, cada um com a sua montra.'),

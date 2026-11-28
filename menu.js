@@ -18,6 +18,7 @@
       ['Séries de monumentos', 'series/', 'Vilas medievais, castelos da raia, pontes, moinhos…'],
       ['O século XX no caminho', 'seculo-xx/', 'Da República ao 25 de Abril e à Expo 98: linha do tempo, séries, caminhos e passeios.'],
       ['Neste dia', 'neste-dia/', 'O que aconteceu hoje na História de Portugal, e onde foi.'],
+      ['Tradições do ano', 'tradicoes/', 'Do Entrudo ao Natal: o que se fazia em cada terra, e onde ainda se faz.'],
       ['Lendas', 'lendas/', 'As lendas que se contam em cada terra, com a fonte.'],
       ['Ruas', 'rua/', 'A tua rua, as ruas com história e a rua mais… do país.'],
       ['A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'],

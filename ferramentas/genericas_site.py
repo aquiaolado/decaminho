@@ -48,6 +48,13 @@ def carregar(asf):
     for x in json.load(open(asf / 'comum' / 'lugares_patrimonio.json', encoding='utf-8'))['lugares']:
         if x.get('estilo') and x.get('wikidata'):
             estilos[x['wikidata']] = x['estilo']
+    # 28 nov 2026: estilos lidos nos livros de arte (comum/factos_arte.json, escritos por nós) juntam-se aos da Wikidata
+    fa = asf / 'comum' / 'factos_arte.json'
+    if fa.exists():
+        for a in json.load(open(fa, encoding='utf-8'))['lugares']:
+            if a.get('q') and a.get('estilos'):
+                e = ' | '.join(x['e'] for x in a['estilos'])
+                estilos[a['q']] = (estilos[a['q']] + ' | ' + e) if a['q'] in estilos else e
     return {'f': src['familias'], 'n': notas, 'e': estilos}
 
 
@@ -126,7 +133,7 @@ def main():
         return
     corpo = json.dumps(G, ensure_ascii=False, separators=(',', ':'))
     (raiz / 'genericas.js').write_text(CAB + corpo + ';\n', encoding='utf-8')
-    print(f'genericas.js: {len(G["n"])} notas, {len(G["e"])} locais com estilo da Wikidata.')
+    print(f'genericas.js: {len(G["n"])} notas, {len(G["e"])} locais com estilo (Wikidata + livros de arte).')
 
 
 if __name__ == '__main__':
