@@ -40,8 +40,8 @@ hd30	0	188	188	Comunidades cristãs	Já não há só cristãos isolados: surgem 
 0.22	0	Século III	254	Os primeiros cristãos	Uma carta de S. Cipriano mostra comunidades cristãs já com bispos na Hispânia. As primeiras notícias seguras do atual território português, os bispos de Ossónoba e de Évora, surgem por volta do ano 300, no Concílio de Elvira.	church	0			M1 284, 286	Data revista: a versão anterior dizia c. 185; o vol. I do Mattoso só dá notícias seguras a partir do século III.	
 hd32	0	288	288	As cinco províncias	Diocleciano reorganiza a Hispânia em cinco províncias, entre elas a Lusitânia e a Galécia.	map	0	D	10	M1 ~243; M8 61; HG Século IV		auto
 0.24	0	297	297	A Galécia	O Noroeste torna-se uma província à parte, onde Braga é um dos centros principais.	map	0	D	10	M1 ~243; HG Século IV; DE 131		
-hd36	0	297	297	Contra o priscilianismo	A Igreja começa a reprimir os seguidores de Prisciliano.	church	0	D	10			a confirmar
-hd37	0	297	297	O Concílio de Saragoça	O primeiro concílio de Saragoça condena o priscilianismo, caminho que levará à execução dos seus chefes.	church	0	D	10	M3 310; M7 574		auto
+hd36	0	297	297	Contra o priscilianismo	A Igreja começa a reprimir os seguidores de Prisciliano.	church	0	D	10		Data a rever: o I Concílio de Saragoça, contra os priscilianistas, é de 380.	a confirmar
+hd37	0	297	297	O Concílio de Saragoça	O primeiro concílio de Saragoça condena o priscilianismo, caminho que levará à execução dos seus chefes.	church	0	D	10	M3 310; M7 574	Data a rever: o I Concílio de Saragoça costuma ser datado de 380.	auto
 0.65	0	303–305	303	A perseguição de Diocleciano	O imperador Diocleciano manda perseguir os cristãos. Há mártires também na Península Ibérica.	flame	0	D	10	HG Século IV; DE 131		
 0.25	0	c. 380	380	Prisciliano	As ideias do bispo Prisciliano espalham-se pelo Noroeste e são perseguidas pela Igreja.	church	0		11	M1 ~287, 288, 289		
 0.26	0	409	409	Os povos germânicos	Suevos, Vândalos e Alanos atravessam os Pirenéus e espalham-se pela Península.	swords	1	D	10	M1 289, ~305; RR 1166; HG 409-411; FA1 ~78		
@@ -93,7 +93,7 @@ hd86	0	850	850	Ordonho I	O rei asturiano Ordonho I leva o reino até à Galiza e
 hd87	0	910	910	Afonso III das Astúrias	No reinado de Afonso III, a fronteira cristã chega ao Mondego e são repovoadas Portucale, Coimbra, Viseu e Lamego.	crown	0	D	14	M1 ~451; RR 36		auto
 hd90	0	910	910	A partilha de 910	Os filhos de Afonso III dividem o reino. Ordonho fica com a Galiza, apoiado pelos condes portucalenses.	crown	0	D	14	M1 536		auto
 hd91	0	913	913	Ordonho II em Évora	O rei Ordonho II faz uma expedição até Évora.	swords	0	D	14	M1 ~402; M8 63		auto
-hd92	0	916	916	Valdejunquera	Abd al-Rahman III responde e derrota Ordonho II em Valdejunquera.	swords	0	D	14	M1 ~422; M8 63		auto
+hd92	0	916	916	Valdejunquera	Abd al-Rahman III responde e derrota Ordonho II em Valdejunquera.	swords	0	D	14	M1 ~422; M8 63	Data a rever: Valdejunquera costuma ser datada de 920.	auto
 hd93	0	924	924	A liturgia moçárabe	Um legado do papa reconhece a liturgia visigótica conservada pelos moçárabes.	church	0	D	14			a confirmar
 0.46	0	929	929	O Califado de Córdova	Abd al-Rahman III proclama-se califa. O al-Andalus vive o seu apogeu.	arch	0			M1 418, 423, 536; RR 66, 1166; HG 711		
 0.47	0	950	950	Mumadona Dias	A condessa reparte as terras pelos filhos e funda em Guimarães um mosteiro e um castelo.	castle	0	D	14	M1 533, ~537		
@@ -108,7 +108,7 @@ hd104	0	982	982	Bermudo II	Os condes galegos escolhem Bermudo II, ungido rei em 
 0.48	0	987	987	Almançor em Coimbra	Almançor conquista Coimbra e a fronteira recua para o Douro.	flame	0		15	M1 ~503, ~539		
 hd105	0	987	987	Revolta vencida	Gonçalo Mendes revolta-se contra Bermudo II e é derrotado.	flame	0	D	15	M1 ~539; M8 296		auto
 0.49	0	997	997	Almançor	O chefe militar de Córdova faz razias no Norte cristão e saqueia Santiago de Compostela.	flame	1			M1 423, ~503; RR 67		
-hd106	0	999	999	Morre Mumadona	Por esta altura morre Mumadona Dias.	church	0	D	15	M1 ~537		auto
+hd106	0	999	999	Morre Mumadona	Por esta altura morre Mumadona Dias.	church	0	D	15	M1 ~537	Data a rever: Mumadona terá morrido por volta de 968.	auto
 0.50	0	1028	1028	O cerco de Viseu	Afonso V de Leão morre a cercar Viseu.	castle	0	D	15	M1 538, 541		
 0.63	0	1031	1031	As taifas	O califado de Córdova desaparece e o al-Andalus parte-se em pequenos reinos rivais. A oeste, o mais forte é a taifa de Badajoz.	map	0			OM1 56; RR 1166; DE 264		
 0.51	0	1035	1035	A batalha de César	Bermudo III derrota os muçulmanos em território hoje português.	swords	0	D	15			
