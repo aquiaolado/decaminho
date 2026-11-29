@@ -491,7 +491,7 @@ hd564	1	1411	1411	O primeiro engenho de papel	É dada licença para um engenho d
 hd565	1	1412	1412	D. Duarte no governo	D. Duarte começa a governar ao lado do pai.	crown	0	D	58			a confirmar
 hd566	1	1412	1412	Granada	D. João I oferece-se para ajudar na conquista de Granada.	swords	0	D	58			a confirmar
 hd567	1	1412	1412	Falta pão	Uma crise de cereais traz carestia e fome.	bell	0	D	58			a confirmar
-hd568	1	1412	1412	O livro de D. Duarte	D. Duarte escreve o Livro da Ensinança de Bem Cavalgar Toda a Sela.	book	0	D	58			a confirmar
+hd568	1	1412	1412	O livro de D. Duarte	D. Duarte escreve o Livro da Ensinança de Bem Cavalgar Toda a Sela.	book	0	D	58		Data a rever: o Livro da Ensinança é geralmente datado dos anos 1430 e ficou inacabado em 1438.	a confirmar
 hd569	1	1413	1413	Espiões em Ceuta	O prior do Hospital passa por Ceuta e traz informações que animam o rei a atacar.	ship	0	D	58			a confirmar
 hd570	1	1414	1414	Proibido vender aos mouros	Fica proibido levar alimentos e outros bens para terras de mouros.	scroll	0	D	58			a confirmar
 hd571	1	1414	1414	Preparativos secretos	Os infantes preparam em segredo a expedição contra Ceuta.	ship	0	D	58			a confirmar
@@ -529,11 +529,11 @@ hd608	1	1422	1422	Sesmarias do infante	D. Henrique pode dar terras suas e da Ord
 hd609	1	1422	1422	O rol dos besteiros	É reformado o rol dos besteiros do conto, que mostra quantos moradores tinha cada terra.	scroll	0	D	60	M2 350; RR 1051; FA3 ~240		auto
 hd611	1	1424	1424	Grã-Canária	Uma frota de D. Henrique tenta, sem êxito, conquistar a Grã-Canária.	ship	0	D	60	M8 308; FA2 91; FA3 ~759		auto
 hd612	1	1424	1424	As Canárias e o papa	O papa reconhece direitos a Portugal sobre as ilhas das Canárias ainda não cristianizadas.	church	0	D	60	M8 308		auto
-hd613	1	1424	1424	As Sete Partidas	O infante D. Pedro parte numa longa viagem pela Europa, que dura quatro anos.	map	0	D	60			a confirmar
+hd613	1	1424	1424	As Sete Partidas	O infante D. Pedro parte numa longa viagem pela Europa, que dura quatro anos.	map	0	D	60		Data a rever: a partida do infante D. Pedro é geralmente datada de 1425.	a confirmar
 hd614	1	1424	1424	A carta de Pizzigano	Uma carta náutica italiana mostra as costas da Europa e de África e as ilhas atlânticas.	map	0	D	60			a confirmar
 hd616	1	1425	1425	Mais Canárias	Nova expedição às Canárias.	ship	0	D	60			a confirmar
 hd617	1	1425	1425	Povoar a Madeira	Começa o povoamento efetivo da Madeira e do Porto Santo.	ship	0	D	60			a confirmar
-hd618	1	1425	1425	A carta de Bruges	O infante D. Pedro escreve a D. Duarte uma carta com conselhos de governo.	paper	0	D	60			a confirmar
+hd618	1	1425	1425	A carta de Bruges	O infante D. Pedro escreve a D. Duarte uma carta com conselhos de governo.	paper	0	D	60		Data a rever: a Carta de Bruges é geralmente datada de 1426.	a confirmar
 hd619	1	1426	1426	O papa queixa-se	O papa estranha que os bispos não reajam às interferências do rei.	church	0	D	60			a confirmar
 hd620	1	1426	1426	Concílio de Braga	Reúne-se em Braga um concílio em defesa das liberdades da Igreja.	church	0	D	60			a confirmar
 hd621	1	1426	1426	Gonçalo Velho	Frei Gonçalo Velho navega pela costa africana.	ship	0	D	61	FA3 766		auto
@@ -576,7 +576,7 @@ hd659	1	1436	1436	Bula sobre Marrocos	O papa estimula a conquista de Marrocos e 
 hd660	1	1436	1436	Fome	Nova crise de cereais.	bell	0	D	62			a confirmar
 1.79	1	1437	1437	O desastre de Tânger	O ataque a Tânger falha e o infante D. Fernando fica refém, até morrer em Fez.	swords	1	D	62	M2 ~330, ~526; OM1 ~191, ~292; RR 215, 256; DE 319, 414		
 hd662	1	1437	1437	O Leal Conselheiro	D. Duarte escreve o Leal Conselheiro.	book	0	D	63			a confirmar
-1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0	D	63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62		
+1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0	D	63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62	Data a rever: D. Pedro foi entregue a regência pelas Cortes de Lisboa no fim de 1439.	
 hd663	1	1438	1438	D. Fernando em Fez	O infante D. Fernando, refém, é levado para Fez.	castle	0	D	63			a confirmar
 hd664	1	1438	1438	As Cortes de Leiria	As Cortes discutem o que fazer depois de Tânger: devolver Ceuta ou deixar o infante cativo.	ballot	0	D	63			a confirmar
 hd665	1	1438	1438	Morre D. Duarte	D. Duarte morre em Tomar, provavelmente de peste.	crown	0	D	63			a confirmar
@@ -625,7 +625,7 @@ hd713	1	1445	1445	Cabo dos Mastros	Álvaro Fernandes chega ao cabo dos Mastros.	
 hd714	1	1445	1445	Pelo Rio do Ouro	João Fernandes entra pelo Rio do Ouro à procura de notícias do Preste João.	map	0	D	66	FA2 78		auto
 hd716	1	1445	1445	Gonçalo de Sintra	Gonçalo de Sintra descobre uma angra onde morre a combater.	ship	0	D	66	FA3 766		auto
 hd717	1	1445	1445	Rendas para Ceuta	O papa dá rendas de outras igrejas à de Ceuta.	church	0	D	66	HG 1514		auto
-hd718	1	1445	1445	O rio Gâmbia	Vicente Dias leva Cadamosto e chega ao rio Gâmbia.	ship	0	D	66	FA2 79; FA3 214		auto
+hd718	1	1445	1445	O rio Gâmbia	Vicente Dias leva Cadamosto e chega ao rio Gâmbia.	ship	0	D	66	FA2 79; FA3 214	Data a rever: as viagens de Cadamosto à Gâmbia são de 1455–1456.	auto
 hd719	1	1445	1445	O pastel	D. Henrique recebe o monopólio vitalício do pastel, planta para tingir.	coin	0	D	66			a confirmar
 hd720	1	1445	1445	Tider	Uma expedição sai de Lagos contra a ilha de Tider.	swords	0	D	66	FA3 766		auto
 hd721	1	1445	1445	Governador de Ceuta	O conde de Arraiolos torna-se governador de Ceuta.	castle	0	D	66			a confirmar
@@ -714,9 +714,9 @@ hd831	1	1461	1461	Cabo de Santana	Pedro de Sintra chega ao cabo de Santana.	ship
 hd832	1	1461	1461	Santa Luzia e S. Nicolau	Diogo Afonso descobre mais ilhas de Cabo Verde.	map	0	D	72			a confirmar
 hd833	1	1462	1462	Povoar Santiago	Começa o povoamento da ilha de Santiago, com escravos trazidos da Guiné.	ship	0	D	72			a confirmar
 hd834	1	1462	1462	Santo Antão e S. Vicente	São descobertas as ilhas de Santo Antão e São Vicente.	map	0	D	72			a confirmar
-hd836	1	1462	1462	Nasce Albuquerque	Nasce Afonso de Albuquerque.	crown	0	D	72			a confirmar
+hd836	1	1462	1462	Nasce Albuquerque	Nasce Afonso de Albuquerque.	crown	0	D	72		Data a rever: o nascimento de Afonso de Albuquerque é muitas vezes datado de 1453.	a confirmar
 hd837	1	1463	1463	Crónica de D. Pedro de Meneses	Zurara escreve a crónica do primeiro capitão de Ceuta.	book	0	D	72			a confirmar
-hd839	1	1463	1463	A Navigazione	Cadamosto publica o relato das suas viagens.	book	0	D	72			a confirmar
+hd839	1	1463	1463	A Navigazione	Cadamosto publica o relato das suas viagens.	book	0	D	72		Data a rever: o relato de Cadamosto foi escrito por volta de 1463, mas só impresso em 1507.	a confirmar
 hd840	1	1463	1463	O trato de Arguim	A feitoria do comércio de Arguim passa de Lagos para Lisboa.	ship	0	D	72	M8 308; HG 1468		auto
 hd841	1	1463	1463	Nova expedição	D. Afonso V parte para Marrocos com o irmão.	ship	0	D	72			a confirmar
 hd842	1	1464	1464	Tânger outra vez	Falha nova tentativa de conquistar Tânger.	swords	0	D	72			a confirmar
@@ -747,7 +747,7 @@ hd869	1	1472	1472	Fome	Crise de cereais e fome.	bell	0	D	73			a confirmar
 hd870	1	1473	1473	As Desertas	O duque de Viseu recebe as Desertas e o Porto Santo.	map	0	D	73			a confirmar
 hd871	1	1473	1473	Fernão Gomes	É prolongado o arrendamento do comércio da Guiné a Fernão Gomes.	ship	0	D	73	OM1 ~306		auto
 hd872	1	1473	1473	Larache	O duque de Guimarães recebe Larache, no Norte de África.	castle	0	D	73			a confirmar
-hd874	1	1473	1473	O casamento de D. João	Acerta-se o casamento do príncipe D. João com D. Leonor.	crown	0	D	73	M8 310; OM1 ~306		auto
+hd874	1	1473	1473	O casamento de D. João	Acerta-se o casamento do príncipe D. João com D. Leonor.	crown	0	D	73	M8 310; OM1 ~306	Data a rever: o casamento do príncipe D. João com D. Leonor celebrou-se em 1471.	auto
 hd875	1	1473	1473	Moços no Estudo	O Estudo de Lisboa tem 41 moços pagos pelo rei.	book	0	D	73	M2 424; RR 1054; DE 353		auto
 hd876	1	1473	1473	O Gabão	Lopo Gonçalves descobre o rio Gabão e o cabo com o seu nome.	ship	0	D	73	OM1 ~306	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd877	1	1474	1474	Ilhas por achar	Fernão Teles recebe as ilhas que viesse a encontrar no oceano.	map	0	D	73	FA2 111		auto
