@@ -40,6 +40,10 @@ def aceita(idm, artigo):
     if at[-1] in tt and len(at) >= 2 and _DF[at[-1]] < 150 and at[-1] not in _COMUNS: return True  # apelido distintivo
     if any(w in tt and _DF[w] < 15 and len(w) >= 5 for w in at): return True
     return ov >= 2 or (a in txt and (len(at) > 1 or _DF[at[0]] < 40))
+# imagens escolhidas à mão na Commons (imagens_mao.tsv, 29/11/2026: procura com commons_procura.py no PC do Paulo); servidas pela Commons
+if os.path.exists('imagens_mao.tsv'):
+    for r in csv.DictReader(open('imagens_mao.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        IM[r['id']] = [r['thumb'], r['autor'], r['licenca'], r['commons']]
 ACEITES = []
 # imagens automáticas (imagens_auto.py): miniatura servida pela Commons
 if os.path.exists('imagens_auto.tsv'):
@@ -60,12 +64,18 @@ for r in rows:
     if r['id'] not in IM and REI and int(r['ano']) >= REI[0][0]:
         k = bisect.bisect_right([a for a, _ in REI], int(r['ano'])) - 1
         if REI[k][1]: IM[r['id']] = REI[k][1]
+# fichas desenvolvidas (fichas.tsv: id<TAB>texto, parágrafos separados por « ¶ »), escritas de raiz
+FX = {}
+if os.path.exists('fichas.tsv'):
+    for l in io.open('fichas.tsv', encoding='utf-8'):
+        if '\t' in l and not l.startswith('id\t'):
+            a, b = l.rstrip('\n').split('\t', 1); FX[a] = [x.strip() for x in b.split(' ¶ ') if x.strip()]
 ev = []
 for r in rows:
     pg = int(r['pag_em_datas']) if r['pag_em_datas'] else None
     ev.append([int(r['epoca']), r['data'], r['titulo'], r['texto'], r['desenho'], pg,
                int(r['ano']), int(r['essencial'] or 0), r['cronologias'],
-               r['livros'].replace('~', ''), r['nota'], {'auto': 1, 'a confirmar': 2}.get(r.get('estado') or '', 0)] + ([IM[r['id']]] if r['id'] in IM else []))
+               r['livros'].replace('~', ''), r['nota'], {'auto': 1, 'a confirmar': 2}.get(r.get('estado') or '', 0)] + ([IM.get(r['id']), FX[r['id']]] if r['id'] in FX else [IM[r['id']]] if r['id'] in IM else []))
 ev.sort(key=lambda x: (x[6], x[0]))
 js = 'const ev=' + json.dumps(ev, ensure_ascii=False) + ';'
 p = '../index.html'

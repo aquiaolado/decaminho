@@ -56,3 +56,10 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 
 ### Vista inicial (29/11/2026)
 - A página abre centrada em 1143 (fundação do reino, Tratado de Zamora), com zoom aberto de cerca de um século (1095–1190) e o Tratado de Zamora no cartão. 1143 tem uma linha dourada fixa («1143 · Fundação do reino») e o botão «↺ 1143» (ou a tecla Home) volta a esta vista. Código no fim de `../index.html` (função `home`).
+
+### Painel grande, viagem e fichas (29/11/2026)
+- Novo desenho (pedido do Paulo, a partir de um vídeo de exemplo): em cima um painel com os momentos em grande (imagem grande, data, título, resumo) que desliza de lado; por baixo uma fila de colunas com os momentos à volta; em baixo a linha do tempo, mais baixa (250 px), e o minimapa.
+- Viagem: cada momento fica o tempo de o ler (7 s ou mais, conforme o texto), com barra de progresso dourada; pára enquanto o rato está sobre o painel ou as colunas; botão «Ritmo» (calmo / lento / rápido). Arrastar o painel para o lado muda de momento.
+- Clicar num momento (painel ou coluna) pára a viagem e abre a ficha em grande (`<dialog>`): imagem grande (a Commons serve o original a 1600 px por `Special:FilePath`; se falhar, fica a miniatura), resumo, texto desenvolvido, fontes; ← → e Esc funcionam dentro da ficha.
+- `fichas.tsv`: texto desenvolvido de cada momento (id, parágrafos separados por « ¶ »), escrito de raiz. Feito para os 176 essenciais; as fontes com volume e página são as da coluna `livros`, que a ficha mostra. Os outros momentos mostram o resumo e uma nota de que a ficha está por escrever.
+- `imagens_mao.tsv`: imagens escolhidas à mão na Commons (só domínio público e licenças livres), servidas pela Commons. 33 essenciais que não tinham imagem própria, incluindo as gravuras do Côa (Penascosa). Candidatos obtidos com `commons_procura.py` no PC do Paulo (a rede deste ambiente não chega à Wikimedia). Ficam sem imagem própria: 1869 (fim da escravatura), 1.º de Maio de 1974, independências de 1975 e 25 de Novembro.
