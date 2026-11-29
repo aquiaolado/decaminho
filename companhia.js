@@ -15,10 +15,10 @@
 (function(){
   if(typeof M==='undefined') return;
   const RIT={pouco:600,vez:300,muito:120,sempre:0};        // segundos entre falas
-  const NOMES={off:'Desligada',sempre:'Sem parar (até carregares em Parar)',pouco:'Pouco (de 10 em 10 min)',vez:'De vez em quando (5 min)',muito:'Muito (2 min)'};
+  const NOMES={off:'Desligada',auto:'Conforme o andamento (a pé muito, de carro pouco)',sempre:'Sem parar (até carregares em Parar)',pouco:'Pouco (de 10 em 10 min)',vez:'De vez em quando (5 min)',muito:'Muito (2 min)'};
   const ler=(k,d)=>{ try{ return localStorage.getItem(k)||d; }catch(e){ return d; } };
   const gravar=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
-  let modo=ler('dc_comp','off'), pausa=modo==='sempre', ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false, ultT=0, conducao=0, avisoPausa=0;
+  let modo=ler('dc_comp','off'), pausa=modo==='sempre'||modo==='auto', ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false, ultT=0, conducao=0, avisoPausa=0;
   const usados={}, passou=[], ditos=new Set();
   try{ JSON.parse(sessionStorage.getItem('dc_comp_ditos')||'[]').forEach(k=>ditos.add(k)); }catch(e){}
   const guardarDitos=()=>{ try{ sessionStorage.setItem('dc_comp_ditos',JSON.stringify([...ditos].slice(-400))); }catch(e){} };
@@ -41,7 +41,7 @@
     const viva=typeof watch!=='undefined'&&watch!=null||posN>=2&&agora()-posMudou<90;   // GPS ligado ou viagem de ensaio a andar
     if(gP&&(viva||!aqui)){ emCasa=!viva; return gP; }   // um ponto parado escolhido (procura, mapa): como em casa
     if(aqui) return aqui;
-    if(modo==='sempre') casa=true; emCasa=true;
+    if(comBarra()) casa=true; emCasa=true;
     if(casa&&typeof map!=='undefined'&&map&&map.getCenter){ const c=map.getCenter(); return {lat:c.lat,lng:c.lng,lon:c.lng}; }
     return null;
   }
@@ -107,14 +107,12 @@
             :'Neste dia, há '+anos+' anos, ali em '+n+': '+nd.t; },{m,ao:true,ecra:()=>'📅 Neste dia, em '+nd.ano+': '+nd.t}); }
     }
     // a terra onde se está (o concelho e a freguesia do sítio mais perto, até 3 km): lendas, foral, produtos, a gente, a paisagem
-    const m0=(perto(p,3).sort((a,b)=>a.d-b.d)[0]||{}).m;
+    const o0=perto(p,3).sort((a,b)=>a.d-b.d)[0]||{}, m0=o0.m, m0d=o0.d;
     if(m0&&m0.conc){ const conc=m0.conc;
       if(typeof CONTEXTO!=='undefined'&&CONTEXTO[conc]) add('terra','ctx:'+conc+':'+new Date().toISOString().slice(0,10),()=>CONTEXTO[conc].replace(/^Estás a entrar em ([^.]+)\./,'Estás em $1.'),{ecra:()=>'🗺️ '+conc});
       const rg=regiaoDe(conc,m0); if(rg!=null&&PAISAGEM.r[rg]) add('paisagem','pg:'+rg,()=>PAISAGEM.r[rg][2]+emFlor(m0),{ecra:()=>'🌿 '+PAISAGEM.r[rg][1]});
-      for(const lt of (typeof lendasDe==='function'?lendasDe(m0).terra:[])) add('lenda','l:'+lt.t,()=>'Por estas terras de '+(m0.freg&&m0.freg.length<30?m0.freg.replace(/^União das freguesias de /,''):conc)+' há uma lenda. '+contaSe(lt.r));
-      // as lendas das outras freguesias do mesmo concelho (é a terra onde se está, não um sítio longe)
-      if(typeof LENDAS!=='undefined'&&typeof normF==='function'){ const cn='|'+normF(conc);
-        for(const k in LENDAS.f) if(k.endsWith(cn)) for(const i of LENDAS.f[k]){ const lt=LENDAS.l[i]; if(lt) add('lenda','l:'+lt.t,()=>'Aqui no concelho de '+conc+' conta-se uma lenda. '+contaSe(lt.r)); } }
+      // 29 nov 2026: só as lendas da freguesia onde se está (o sítio mais perto a menos de 600 m); nunca de outro bairro da cidade
+      if(m0d<=0.6) for(const lt of (typeof lendasDe==='function'?lendasDe(m0).terra:[])) add('lenda','l:'+lt.t,()=>'Por estas terras de '+(m0.freg&&m0.freg.length<30?m0.freg.replace(/^União das freguesias de /,''):conc)+' há uma lenda. '+contaSe(lt.r));
       const n=typeof notaDe==='function'?notaDe(m0):null;
       if(n&&n[1]) add('nota','n:'+n[0],()=>'Sabias que '+n[0]+' recebeu foral de '+n[1]+' em '+n[2]+'?'+(n[3]?' No fim do século dezanove tinha '+n[3].toLocaleString('pt-PT')+' fogos, quer dizer, casas habitadas.':''));
       if(typeof prodVoz==='function') add('produto','pr:'+conc,()=>prodVoz(m0));
@@ -131,17 +129,23 @@
     else if(typeof prepHist==='function') prepHist();
     // perto das Linhas de Torres, a pergunta dos fortes (que fala dos da costa) não se faz
     let ltP; const ltPerto=()=>ltP!==undefined?ltP:(ltP=typeof linhasTorres==='function'&&perto(p,4,linhasTorres,1).length>0);
-    // os textos gerais («para que servia», a história, a mesa, os nomes das terras, os estilos, os santos) e as perguntas: tirados
-    // do que há à volta (2 km; no «Sem parar», quando se esgota, 5 e 12 km), mas não falam de nenhum sítio em concreto
-    for(const {m} of perto(p,2*f,null,30*Math.ceil(f))){
-      const g=typeof genDe==='function'?(genDe(m)||{}):{};
-      for(const fam of ['paisagem','historia','mesa','toponimo','estilo','santo']) for(const x of (g[fam]||[]))
-        add(fam,'g:'+x.n[0],()=>(fam==='toponimo'||fam==='historia'?'Sabias que… ':'')+frases(x.n[3],3));
+    // 29 nov 2026 (Paulo, Caparica → Av. João XXI): os textos gerais só ligados ao que se passa. Primeiro um aspeto do que acabou
+    // de passar (era maneirista? fala-se do maneirismo; para que servia; o santo), depois o que vem a seguir. Nunca um tema solto.
+    const rel=[]; const t0=agora();
+    for(const r of recentes) if(t0-r.t<900) rel.push({m:r.m,quando:'passou'});
+    if(!emCasa){ const v=vC(); for(const o of perto(p,Math.min(6,alcC()*3)+0.1,null,40)){ if(rel.some(r=>r.m===o.m)) continue;
+        const a=typeof aoLado==='function'?aoLado(p.lat,p.lon,o.m,hdC(),Math.max(v,20)*3):null; if(a&&a.d>alcC()*0.8) rel.push({m:o.m,quando:'frente',d:a.d}); } }
+    for(const {m,quando} of rel.slice(0,8)){
+      const g=typeof genDe==='function'?(genDe(m)||{}):{}, n=curto(m);
+      const pre=n==='um dos sítios daqui'?(quando==='passou'?'Ainda sobre o sítio por onde acabaste de passar: ':'Daqui a nada passas por um sítio destes. '):(quando==='passou'?'Ainda sobre '+n+', por onde passaste: ':'Daqui a nada passas por '+n+'. ');
+      for(const fam of ['estilo','tipo','santo','historia','toponimo']) for(const x of (g[fam]||[]).slice(0,1)){
+        if(fam==='tipo'&&(typeof linhasTorres==='function'&&linhasTorres(m))) continue;
+        add(fam,'g:'+x.n[0],()=>pre+frases(x.n[3],3),{m,rel:true,ecra:()=>(quando==='passou'?'↩ ':'↪ ')+nomeVis(m).replace('…','')+' · '+x.n[2]}); }
       const gt=(g.tipo||[])[0];
-      if(gt&&!pend&&!(typeof linhasTorres==='function'&&(linhasTorres(m)||/^forte/i.test(gt.n[2])&&ltPerto()))&&!/^(capela|igreja|ermida|casa|edif|solar|pal[aá]cio|quinta|museu|est[aá]tua|praia|jardim|miradouro|serra|lagoa|esta[cç][aã]o|apeadeiro)/i.test(gt.n[2])) add('pergunta','p:'+gt.n[0],()=>{ const t=gt.n[2], pl=/^(As|Os)\s/.test(gt.n[3])||/s$/.test(minus(t).split(/\s+/)[0]);
-        pend={chave:'r:'+gt.n[0],at:agora()+Math.max(90,(RIT[modo]||300)*0.6),txt:'Lembras-te da pergunta? Aqui vai a resposta. '+gt.n[3]+(gt.n[4]?' '+frases(gt.n[4],1):'')};
+      if(quando==='passou'&&gt&&!pend&&!(typeof linhasTorres==='function'&&linhasTorres(m))&&!/^(capela|igreja|ermida|casa|edif|solar|pal[aá]cio|quinta|museu|est[aá]tua|praia|jardim|miradouro|serra|lagoa|esta[cç][aã]o|apeadeiro)/i.test(gt.n[2])) add('pergunta','p:'+gt.n[0],()=>{ const t=gt.n[2], pl=/^(As|Os)\s/.test(gt.n[3])||/s$/.test(minus(t).split(/\s+/)[0]);
+        pend={chave:'r:'+gt.n[0],at:agora()+Math.max(90,ritmo()*0.6),txt:'Lembras-te da pergunta? Aqui vai a resposta. '+gt.n[3]+(gt.n[4]?' '+frases(gt.n[4],1):'')};
         const sj=String(gt.n[3]).match(/^(Uma|Um|As|Os|A|O)\s+((?:primeir[oa]s?|antig[oa]s?|velh[oa]s?|grandes?|pequen[oa]s?)\s+)?([^\s,.;:()]+)/), suj=sj?({Uma:'uma',A:'uma',Um:'um',O:'um',As:'as',Os:'os'}[sj[1]]+' '+((sj[2]||'')+sj[3]).toLowerCase()):artigo(t,gt.n[3]);
-        return 'Uma pergunta para ires pensando: para que '+(sj?(/^(As|Os)$/.test(sj[1])?'serviam ':'servia '):(pl?'serviam ':'servia '))+suj+'? Daqui a pouco conto-te.'; });
+        return 'Uma pergunta para ires pensando, a propósito de '+(n==='um dos sítios daqui'?'onde passaste':n)+': para que '+(sj?(/^(As|Os)$/.test(sj[1])?'serviam ':'servia '):(pl?'serviam ':'servia '))+suj+'? Daqui a pouco conto-te.'; },{m,rel:true});
     }
     return L;
   }
@@ -152,6 +156,8 @@
     if(ultTipo!=='conto'){ const cs=L.filter(c=>c.tipo==='conto').sort((a,b)=>a.w-b.w); if(cs.length) return cs[0]; }
     // 28 nov 2026: o que é do sítio ao lado passa à frente do enchimento (vai ficar para trás daqui a nada)
     { const ao=L.filter(c=>c.ao&&c.tipo!==ultTipo); if(ao.length) return ao[0]; }
+    // 29 nov 2026: depois, um aspeto do que acabou de passar ou do que vem a seguir (pela ordem: o mais recente primeiro)
+    { const rl=L.filter(c=>c.rel&&c.tipo!==ultTipo); if(rl.length) return rl[0]; }
     // depois, o que é da terra onde se está (lendas, histórias à volta, a gente, os produtos, o foral, o chão, a paisagem); só no fim os textos gerais
     { const LOC=['estrada','epoca','historia-local','lenda','terra','produto','nota','chao','paisagem'], lc=L.filter(c=>LOC.includes(c.tipo)&&c.tipo!==ultTipo);
       if(lc.length){ const mn=Math.min(...lc.map(c=>usados[c.tipo]||0)); return lc.find(c=>(usados[c.tipo]||0)===mn); } }
@@ -164,14 +170,23 @@
   const RAIOS=[1,2.5,6];   // só alarga os textos gerais, nunca os sítios (28 nov 2026)
   function falarUma(p,raios){
     for(const f of (raios||[1])) for(let i=0;i<6;i++){ const c=escolher(p,f); if(!c) break; ditos.add(c.chave); guardarDitos();
-      const t=String(c.txt()||'').trim(); if(!t) continue; usados[c.tipo]=(usados[c.tipo]||0)+1; ultTipo=c.tipo; ultimo={tipo:c.tipo,m:c.m||null,ao:!!c.ao}; return dizer(t,null,c.audio?c.audio():null,c.ecra?c.ecra():null); }
+      const t=String(c.txt()||'').trim(); if(!t) continue; usados[c.tipo]=(usados[c.tipo]||0)+1; ultTipo=c.tipo; ultimo={tipo:c.tipo,m:c.m||null,ao:!!c.ao}; if(c.ao&&c.m) marcarPassou(c.m); return dizer(t,null,c.audio?c.audio():null,c.ecra?c.ecra():null); }
     return false;
   }
   // ---------- «Sem parar» (28 nov 2026) ----------
   // a seguir a cada fala, a próxima vem logo (3 s), sem esperar pelo relógio de 10 s, que o navegador atrasa com o ecrã desligado
-  let prox=null, esgotou=false, ultimo=null;
-  const semParar=()=>modo==='sempre'&&!pausa;
-  function encadear(){ if(!semParar()) return; clearTimeout(prox); prox=setTimeout(seguinteJa,3000); }
+  let prox=null, esgotou=false, ultimo=null; const recentes=[];
+  // o que acabou de passar (avisos da estrada e histórias dos sítios ao lado), o mais recente primeiro
+  function marcarPassou(m){ if(!m) return; const i=recentes.findIndex(r=>r.m===m); if(i>=0) recentes.splice(i,1); recentes.unshift({m,t:agora()}); recentes.length=Math.min(recentes.length,6); }
+  // 29 nov 2026 (Paulo: «não ser tão abusivo… a pé quero muita intensidade, na estrada e na autoestrada não tanta»): o modo
+  // «Conforme o andamento» é contínuo a pé (com 10 s de silêncio entre coisas, como a música entre peças de um audioguia) e, de carro,
+  // fala de vez em quando: de 3 em 3 min na estrada, de 5 em 5 na autoestrada. O «Sem parar» continua a ser contínuo sempre.
+  const comBarra=()=>modo==='sempre'||modo==='auto';
+  const continuo=()=>modo==='sempre'||(modo==='auto'&&vC()<10);
+  const folga=()=>modo==='sempre'?3:10;
+  const ritmo=()=>modo==='auto'?(vC()>=80?300:180):(RIT[modo]||300);
+  const semParar=()=>continuo()&&!pausa;
+  function encadear(){ if(!semParar()) return; clearTimeout(prox); prox=setTimeout(seguinteJa,folga()*1000); }
   function seguinteJa(){ clearTimeout(prox); prox=null; if(!semParar()) return; if(window.RADIO&&RADIO.aTocar()) return; if(window.Voz&&Voz.aFalar()) return;
     const p=ondeEstou(true); if(!p){ mostrar('Liga a localização, escolhe um sítio no mapa ou começa uma viagem, e eu vou contando.'); return; }
     if(pend&&agora()>=pend.at){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
@@ -188,7 +203,7 @@
   }
   // manter a página acordada com o ecrã desligado: um som inaudível em ciclo (o navegador não adormece páginas que tocam som)
   // e os controlos de multimédia no ecrã bloqueado e nos auscultadores: pausa, seguinte e parar
-  let acorda=null;
+  let acorda=null, acordaOn=false;
   function somMudo(){ const n=8000*2, b=new ArrayBuffer(44+n*2), v=new DataView(b), w=(o,t)=>{ for(let i=0;i<t.length;i++) v.setUint8(o+i,t.charCodeAt(i)); };
     w(0,'RIFF'); v.setUint32(4,36+n*2,true); w(8,'WAVEfmt '); v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,1,true); v.setUint32(24,8000,true); v.setUint32(28,16000,true); v.setUint16(32,2,true); v.setUint16(34,16,true); w(36,'data'); v.setUint32(40,n*2,true);
     for(let i=0;i<n;i++) v.setInt16(44+i*2,(Math.random()*3|0)-1,true);
@@ -198,11 +213,11 @@
     A('play',()=>{ if(pausa) bp.onclick(); }); A('pause',()=>{ if(!pausa) bp.onclick(); }); A('stop',()=>desligar());
     A('nexttrack',()=>outra()); A('previoustrack',null); A('seekbackward',null); A('seekforward',null);
     try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Companhia de viagem',artist:'De Caminho',album:'Sem parar',artwork:[{src:'marca/icone-512.png',sizes:'512x512',type:'image/png'}]}); navigator.mediaSession.playbackState=pausa?'paused':'playing'; }catch(e){} }
-  function acordado(ligar){
+  function acordado(ligar){ acordaOn=!!ligar;
     if(ligar){ try{ if(!acorda){ acorda=new Audio(somMudo()); acorda.loop=true; acorda.volume=0.05; } const pr=acorda.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} maos(); }
-    else{ if(acorda) try{ acorda.pause(); }catch(e){} if(MS) try{ navigator.mediaSession.playbackState=modo==='sempre'?'paused':'none'; }catch(e){} }
+    else{ if(acorda) try{ acorda.pause(); }catch(e){} if(MS) try{ navigator.mediaSession.playbackState=comBarra()?'paused':'none'; }catch(e){} }
   }
-  function outra(){ if(modo!=='sempre') return; if(pausa){ pausa=false; estado(); acordado(true); } if(window.Voz) Voz.calar(); clearTimeout(prox); prox=setTimeout(seguinteJa,400); }
+  function outra(){ if(!comBarra()) return; if(pausa){ pausa=false; estado(); acordado(true); } if(window.Voz) Voz.calar(); clearTimeout(prox); prox=setTimeout(seguinteJa,400); }
   function desligar(){ modo='off'; gravar('dc_comp','off'); if(sel) sel.value='off'; pausa=false; clearTimeout(prox); if(window.Voz) Voz.calar(); acordado(false); gpsProprio(false);
     if(MS) try{ navigator.mediaSession.metadata=null; navigator.mediaSession.playbackState='none'; }catch(e){} estado(); mostrar('Companhia desligada. Quando quiseres, escolhe outra vez «Sem parar».'); }
   // ao voltar a ver o ecrã: se o navegador cortou a voz enquanto estava desligado, continua logo
@@ -218,7 +233,9 @@
     if(C[c]!=null) return C[c]; const k=c+(p&&p.lon<-20?' (Açores)':c==='Lagoa'?' (Algarve)':' (Madeira)'); return C[k]!=null?C[k]:null; };
   function tick(){
     if(window.RADIO&&RADIO.aTocar()) return;   // com a Rádio do caminho a tocar, a companhia fica calada
-    const p=ondeEstou(modo==='sempre'), t=agora();
+    const p=ondeEstou(comBarra()), t=agora();
+    // no «Conforme o andamento», o som inaudível que mantém a página acordada só a pé (de carro deixa a música do telemóvel em paz)
+    if(modo==='auto'&&!pausa&&continuo()!==acordaOn) acordado(continuo());
     const gps=typeof watch!=='undefined'&&watch!=null;
     // fim da viagem: fecha o que ficou em aberto
     if(emGps&&!gps&&modo!=='off'&&pend){ const r=pend; pend=null; dizer('Antes de acabar: '+r.txt.replace(/^Lembras-te da pergunta\? /,'lembras-te da pergunta? ')); }
@@ -252,7 +269,7 @@
       for(const {m,d} of perto(p,0.8)) if(d<0.8&&scoreOf(m)>=3&&!passou.includes(m)) passou.push(m);
       return; }
     if(window.Voz&&Voz.aFalar()){ ultOcup=t; return; }
-    if(t-ultOcup<(modo==='sempre'?3:40)) return;  // silêncio depois de qualquer fala (também dos avisos); no «Sem parar», 3 s
+    if(t-ultOcup<(continuo()?folga():40)) return;  // silêncio depois de qualquer fala (também dos avisos); no «Sem parar», 3 s
     // parou ao pé de um monumento com história (a menos de 250 m, sem andar há um minuto): conta-a logo, uma vez
     if(t-ultMov>=60&&t-ultMov<1800&&typeof contoDe==='function'){
       const o=perto(p,0.25).filter(o=>contoNovo(o.m)>=0).sort((a,b)=>a.d-b.d)[0];
@@ -271,10 +288,10 @@
       const o=perto(p,0.2).filter(o=>!ditos.has('ce:'+key(o.m))&&CE.paraLocal(o.m).length).sort((a,b)=>a.d-b.d)[0];
       if(o){ const m=o.m, f=CE.frase(m), md=CE.ultimo; ditos.add('ce:'+key(m)); guardarDitos();
         if(f&&md){ dizer(f,null,null,'🕰️ '+f); botaoCE(md); return; } } }
-    if(modo==='sempre'){ if(!prox) seguinteJa(); return; }  // «Sem parar»: nunca se cala por estar parado
+    if(continuo()){ if(!prox) seguinteJa(); return; }  // «Sem parar»: nunca se cala por estar parado
     if(t-ultMov>600) return;                      // parado há mais de 10 min: fica calada
     if(pend&&t>=pend.at){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
-    if(t-ultFala<(RIT[modo]||300)) return;
+    if(t-ultFala<ritmo()) return;
     falarUma(p);
   }
   setInterval(tick,10000);
@@ -298,15 +315,33 @@
   arrumar(); if(perfS) perfS.addEventListener('change',arrumar);
   const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
   document.getElementById('compr').onclick=()=>{ if(window.RADIO) RADIO.tocar(); else if(typeof toast==='function') toast('Um momento, a rádio ainda está a carregar.'); };
-  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; const b=document.getElementById('compe'); if(b) b.remove(); const r=document.getElementById('compbt'); if(r) r.textContent=txt; }
+  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; const b=document.getElementById('compe'); if(b) b.remove(); const r=document.getElementById('compbt'); if(r) r.textContent=txt; pipTxt=txt; if(typeof pipDesenha==='function') pipDesenha(); }
   // 28 nov 2026: no «Sem parar», uma barra fixa em baixo, sempre à vista, com Pausar, Outra e Parar
   const bar=document.createElement('div'); bar.id='compbar'; bar.className='radio'; bar.hidden=true; bar.setAttribute('role','region'); bar.setAttribute('aria-label','Companhia de viagem');
-  bar.innerHTML='<span class="rk">🎧 Companhia de viagem · sem parar</span><span class="rt" id="compbt">A preparar a primeira coisa…</span>'+
-    '<span class="rb"><button type="button" id="compbp" aria-label="Pausar">❚❚</button><button type="button" id="compbn" aria-label="Outra coisa">⏭</button><button type="button" class="x" id="compbx">Parar</button></span>';
+  bar.innerHTML='<span class="rk" id="compbk">🎧 Companhia de viagem</span><span class="rt" id="compbt">A preparar a primeira coisa…</span>'+
+    '<span class="rb"><button type="button" id="compbw" aria-label="Janela por cima do Google Maps" title="Janela pequena por cima de outras apps (Google Maps)" hidden>⧉</button><button type="button" id="compbp" aria-label="Pausar">❚❚</button><button type="button" id="compbn" aria-label="Outra coisa">⏭</button><button type="button" class="x" id="compbx">Parar</button></span>';
   document.body.appendChild(bar);
   document.getElementById('compbp').onclick=()=>bp.onclick();
   document.getElementById('compbn').onclick=()=>outra();
   document.getElementById('compbx').onclick=()=>desligar();
+  // 29 nov 2026: janela flutuante (Picture-in-Picture). O navegador não deixa uma página ficar por cima de outras apps, mas deixa
+  // um vídeo: desenha-se o que a Companhia está a dizer num canvas, passa-se a vídeo e abre-se em janela pequena, que fica por cima
+  // do Google Maps. Os botões da janela (▶/❚❚) pausam e continuam a Companhia.
+  const PIP=document.pictureInPictureEnabled&&!!HTMLCanvasElement.prototype.captureStream; let pipC=null, pipV=null, pipTxt='', pipTit='';
+  function pipDesenha(){ if(!pipC) return; const g=pipC.getContext('2d'), W=pipC.width, H=pipC.height;
+    g.fillStyle='#1f2a24'; g.fillRect(0,0,W,H); g.fillStyle='#e9b28f'; g.font='600 22px Inter, sans-serif'; g.fillText('🎧 De Caminho'+(pausa?' · em pausa':''),22,40);
+    g.fillStyle='#f6f3ec'; g.font='500 27px Inter, sans-serif'; const pal=String(pipTxt||'A preparar a primeira coisa…').split(/\s+/); let l='', y=86, n=0;
+    for(const w of pal){ const t=l?l+' '+w:w; if(g.measureText(t).width>W-44){ g.fillText(l,22,y); y+=36; l=w; if(++n>=5){ l+=' …'; break; } } else l=t; } if(l) g.fillText(l,22,y); }
+  async function pipAbrir(){ try{
+      if(document.pictureInPictureElement){ await document.exitPictureInPicture(); return; }
+      if(!pipC){ pipC=document.createElement('canvas'); pipC.width=640; pipC.height=300; pipV=document.createElement('video'); pipV.muted=true; pipV.playsInline=true;
+        pipDesenha(); pipV.srcObject=pipC.captureStream(2);
+        pipV.addEventListener('pause',()=>{ if(document.pictureInPictureElement===pipV&&!pausa){ bp.onclick(); pipV.play().catch(()=>{}); } });
+        pipV.addEventListener('leavepictureinpicture',()=>{});
+        setInterval(()=>{ if(document.pictureInPictureElement===pipV) pipDesenha(); },1000); }
+      pipDesenha(); await pipV.play(); await pipV.requestPictureInPicture();
+    }catch(e){ if(typeof toast==='function') toast('Este telemóvel não deixa abrir a janela pequena por cima das outras apps.'); } }
+  if(PIP){ const bw=document.getElementById('compbw'); bw.hidden=false; bw.onclick=pipAbrir; }
   // botão para abrir a ficha do sítio com o esquema já aberto (fica até à fala seguinte)
   function botaoEsq(m,e){ setTimeout(()=>{ if(!ct||document.getElementById('compe')) return; const b=document.createElement('button'); b.type='button'; b.id='compe'; b.textContent='📐 Abrir «'+e[1]+'»';
     b.onclick=()=>{ if(typeof esqVoz==='function') esqVoz(m); if(typeof showHero==='function'){ showHero({m,d:0,b:0}); const h=document.getElementById('hero'); if(h&&h.scrollIntoView) h.scrollIntoView({behavior:'smooth'}); } };
@@ -315,24 +350,24 @@
     ct.parentNode.insertBefore(a,ct); },0); }
   // 27 nov 2026: desligada, a caixa fica numa linha, para não empurrar os resultados para baixo
   function estado(){ box.classList.toggle('off',modo==='off'); bp.hidden=modo==='off'; bp.textContent=pausa?'▶ Continuar':'⏸ Pausar'; bp.classList.toggle('on',pausa);
-    bar.hidden=modo!=='sempre'; const b=document.getElementById('compbp'); if(b){ b.textContent=pausa?'▶':'❚❚'; b.setAttribute('aria-label',pausa?'Continuar':'Pausar'); }
-    if(modo==='sempre'&&pausa){ const r=document.getElementById('compbt'); if(r) r.textContent='Em pausa. Toca em ▶ para eu continuar a contar.'; } }
-  sel.onchange=()=>{ const era=modo; modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-(RIT[modo]||300)+20; estado(); if(typeof conta==='function') conta('companhia');
-    if(modo==='sempre'){ if(window.RADIO&&RADIO.aTocar()) RADIO.parar(); acordado(true); gpsProprio(true); esgotou=false; clearTimeout(prox); prox=setTimeout(seguinteJa,800); }
-    else if(era==='sempre'){ clearTimeout(prox); prox=null; acordado(false); if(MS) try{ navigator.mediaSession.metadata=null; navigator.mediaSession.playbackState='none'; }catch(e){} } };
+    bar.hidden=!comBarra(); const b=document.getElementById('compbp'); if(b){ b.textContent=pausa?'▶':'❚❚'; b.setAttribute('aria-label',pausa?'Continuar':'Pausar'); }
+    if(comBarra()&&pausa){ const r=document.getElementById('compbt'); if(r) r.textContent='Em pausa. Toca em ▶ para eu continuar a contar.'; } }
+  sel.onchange=()=>{ const era=modo; modo=sel.value; gravar('dc_comp',modo); pausa=false; if(window.Voz) Voz.acordar(); ultFala=agora()-ritmo()+20; estado(); if(typeof conta==='function') conta('companhia');
+    if(comBarra()){ if(window.RADIO&&RADIO.aTocar()) RADIO.parar(); acordado(continuo()); gpsProprio(true); esgotou=false; clearTimeout(prox); prox=setTimeout(seguinteJa,800); }
+    else if(era==='sempre'||era==='auto'){ clearTimeout(prox); prox=null; acordado(false); if(MS) try{ navigator.mediaSession.metadata=null; navigator.mediaSession.playbackState='none'; }catch(e){} } };
   bp.onclick=()=>{
-    if(!pausa){ pausa=true; passou.length=0; clearTimeout(prox); prox=null; if(window.Voz) Voz.calar(); if(modo==='sempre') acordado(false); estado(); return; }
+    if(!pausa){ pausa=true; passou.length=0; clearTimeout(prox); prox=null; if(window.Voz) Voz.calar(); if(comBarra()) acordado(false); estado(); return; }
     pausa=false; estado(); ultFala=agora(); if(window.Voz) Voz.acordar();
-    if(modo==='sempre'){ acordado(true); gpsProprio(true); }
+    if(comBarra()){ acordado(continuo()); gpsProprio(true); }
     const nomes=passou.slice(0,3).map(curto).filter(n=>n!=='um dos sítios daqui'); passou.length=0;
     if(nomes.length) dizer('Enquanto estiveste em silêncio, passaste por '+(nomes.length>1?nomes.slice(0,-1).join(', ')+' e '+nomes[nomes.length-1]:nomes[0])+'. Vamos lá.');
     else if(pend&&agora()>=pend.at){ const r=pend; pend=null; dizer(r.txt); }
-    else if(modo==='sempre'){ clearTimeout(prox); prox=setTimeout(seguinteJa,500); }
+    else if(continuo()){ clearTimeout(prox); prox=setTimeout(seguinteJa,500); }
   };
   bj.onclick=()=>{ if(window.Voz) Voz.acordar(); const p=ondeEstou(true);
     if(!p){ mostrar('Escolhe um sítio no mapa, começa uma viagem ou joga uma viagem de ensaio, e eu conto-te coisas de lá.'); return; }
     if(pend){ const r=pend; pend=null; ditos.add(r.chave); dizer(r.txt); return; }
     if(!falarUma(p,modo==='sempre'?RAIOS:null)) mostrar('Por aqui já te contei tudo o que sei. Experimenta noutro sítio do mapa.'); };
   estado();
-  window.Companhia={tick,dizer,escolher:(p,f)=>escolher(p||ondeEstou(true),f),candidatos:(p,f)=>candidatos(p||ondeEstou(true),f),parar:desligar,pausar:()=>{ if(!pausa) bp.onclick(); },aFalarSempre:semParar,ultimo:()=>ultimo};
+  window.Companhia={tick,dizer,escolher:(p,f)=>escolher(p||ondeEstou(true),f),candidatos:(p,f)=>candidatos(p||ondeEstou(true),f),parar:desligar,pausar:()=>{ if(!pausa) bp.onclick(); },aFalarSempre:semParar,ultimo:()=>ultimo,passou:marcarPassou};
 })();
