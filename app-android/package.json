@@ -1,0 +1,17 @@
+{
+  "name": "decaminho-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "App Android do De Caminho: casca Capacitor que abre o decaminho.pt e junta a voz nativa e o serviço em primeiro plano.",
+  "scripts": {
+    "sync": "cap sync android",
+    "apk": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11"
+  }
+}

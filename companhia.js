@@ -196,11 +196,17 @@
   function gpsProprio(ligar){
     if(!ligar){ if(aquiW!=null&&navigator.geolocation) navigator.geolocation.clearWatch(aquiW); aquiW=null; return; }
     if(aquiW!=null||!navigator.geolocation||(typeof watch!=='undefined'&&watch!=null)) return;
-    aquiW=navigator.geolocation.watchPosition(g=>{ const c=g.coords, t=Date.now(); aqui={lat:c.latitude,lon:c.longitude};
+    aquiW=navigator.geolocation.watchPosition(g=>posAqui(g.coords),()=>{ gpsProprio(false); },{enableHighAccuracy:true,maximumAge:10000,timeout:30000});
+  }
+  function posAqui(c){ const t=Date.now(); aqui={lat:c.latitude,lon:c.longitude};
       if(c.speed!=null&&!isNaN(c.speed)) vAqui=c.speed*3.6; else if(aquiAnt&&t>aquiAnt.t) vAqui=dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)/((t-aquiAnt.t)/3600000);
       if(c.heading!=null&&!isNaN(c.heading)&&c.speed>1) hdAqui=c.heading; else if(aquiAnt&&dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)>0.03) hdAqui=bearing(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon);
-      if(!aquiAnt||dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)>0.03||t-aquiAnt.t>60000) aquiAnt={lat:aqui.lat,lon:aqui.lon,t}; },()=>{ gpsProprio(false); },{enableHighAccuracy:true,maximumAge:10000,timeout:30000});
-  }
+      if(!aquiAnt||dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)>0.03||t-aquiAnt.t>60000) aquiAnt={lat:aqui.lat,lon:aqui.lon,t}; }
+  // na app Android (29 nov 2026): com o ecrã bloqueado o GPS da página pára, mas o serviço da app continua a mandar a posição;
+  // o botão Parar do aviso desliga a Companhia
+  const APP=window.DCApp||null;
+  if(APP){ APP.aoPosicao(p=>{ if(aquiW!=null&&p&&p.lat!=null) posAqui({latitude:p.lat,longitude:p.lon,speed:p.vel!=null?p.vel:null,heading:p.rumo!=null?p.rumo:null}); });
+    APP.aoParar(()=>{ if(modo!=='off') desligar(); }); }
   // manter a página acordada com o ecrã desligado: um som inaudível em ciclo (o navegador não adormece páginas que tocam som)
   // e os controlos de multimédia no ecrã bloqueado e nos auscultadores: pausa, seguinte e parar
   let acorda=null, acordaOn=false;
@@ -214,6 +220,8 @@
     A('nexttrack',()=>outra()); A('previoustrack',null); A('seekbackward',null); A('seekforward',null);
     try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Companhia de viagem',artist:'De Caminho',album:'Sem parar',artwork:[{src:'marca/icone-512.png',sizes:'512x512',type:'image/png'}]}); navigator.mediaSession.playbackState=pausa?'paused':'playing'; }catch(e){} }
   function acordado(ligar){ acordaOn=!!ligar;
+    // na app: o serviço em primeiro plano mantém tudo acordado; o som inaudível pararia a música dos outros
+    if(APP){ let t=''; try{ t=pipTxt; }catch(e){} APP.acompanhar(ligar,t); return; }
     if(ligar){ try{ if(!acorda){ acorda=new Audio(somMudo()); acorda.loop=true; acorda.volume=0.05; } const pr=acorda.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} maos(); }
     else{ if(acorda) try{ acorda.pause(); }catch(e){} if(MS) try{ navigator.mediaSession.playbackState=comBarra()?'paused':'none'; }catch(e){} }
   }
@@ -315,7 +323,7 @@
   arrumar(); if(perfS) perfS.addEventListener('change',arrumar);
   const sel=document.getElementById('compm'), bp=document.getElementById('compp'), bj=document.getElementById('compj'), ct=document.getElementById('compt');
   document.getElementById('compr').onclick=()=>{ if(window.RADIO) RADIO.tocar(); else if(typeof toast==='function') toast('Um momento, a rádio ainda está a carregar.'); };
-  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; const b=document.getElementById('compe'); if(b) b.remove(); const r=document.getElementById('compbt'); if(r) r.textContent=txt; pipTxt=txt; if(typeof pipDesenha==='function') pipDesenha(); }
+  function mostrar(txt){ if(ct) ct.textContent='🎧 '+txt; const b=document.getElementById('compe'); if(b) b.remove(); const r=document.getElementById('compbt'); if(r) r.textContent=txt; pipTxt=txt; if(typeof pipDesenha==='function') pipDesenha(); if(APP&&acordaOn) APP.mostrar(txt); }
   // 28 nov 2026: no «Sem parar», uma barra fixa em baixo, sempre à vista, com Pausar, Outra e Parar
   const bar=document.createElement('div'); bar.id='compbar'; bar.className='radio'; bar.hidden=true; bar.setAttribute('role','region'); bar.setAttribute('aria-label','Companhia de viagem');
   bar.innerHTML='<span class="rk" id="compbk">🎧 Companhia de viagem</span><span class="rt" id="compbt">A preparar a primeira coisa…</span>'+

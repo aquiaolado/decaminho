@@ -201,17 +201,50 @@
     return (g && vs.find(v => v.name === g)) || vs[0] || null;
   }
 
+  // ---------- na app Android do De Caminho (29 nov 2026) ----------
+  // A app (Capacitor) abre este mesmo site e junta o plugin «DeCaminho»: a voz do telemóvel lida pelo Android, que
+  // baixa a música (Spotify, rádio) em vez de a parar e continua com o ecrã bloqueado. No navegador nada disto existe.
+  let NAT;
+  function nat(){
+    if(NAT !== undefined) return NAT;
+    const C = typeof window !== 'undefined' ? window.Capacitor : null;
+    NAT = (C && C.isNativePlatform && C.isNativePlatform() && C.isPluginAvailable && C.isPluginAvailable('DeCaminho')) ? C.registerPlugin('DeCaminho') : null;
+    return NAT;
+  }
+  // DCApp: o que a Companhia usa na app (serviço em primeiro plano, aviso com o que está a contar, GPS com o ecrã bloqueado)
+  if(typeof window !== 'undefined' && !window.DCApp) Object.defineProperty(window, 'DCApp', { configurable: true, get(){
+    const n = nat(); if(!n) return null;
+    return { nativa: true,
+      acompanhar: (ligar, texto) => n.acompanhar({ ligar: !!ligar, texto: texto || '' }).catch(() => {}),
+      mostrar: texto => n.mostrar({ texto: String(texto || '').slice(0, 400) }).catch(() => {}),
+      aoPosicao: fn => n.addListener('posicao', fn),
+      aoParar: fn => n.addListener('parar', fn) };
+  } });
+
   // ---------- falar ----------
   let geracao = 0, ativo = false;
   let AUD = null;
-  function calar(){ geracao++; ativo = false; if(S) S.cancel(); if(AUD){ try{ AUD.pause(); }catch(e){} AUD = null; } }
+  function calar(){ geracao++; ativo = false; if(S) S.cancel(); if(AUD){ try{ AUD.pause(); }catch(e){} AUD = null; } if(nat()) nat().calar().catch(() => {}); }
+  // na app: a voz gravada e a do telemóvel passam pelo Android (baixa a música, segue com o ecrã bloqueado)
+  function falarNativo(txt, op){
+    calar(); const g = geracao; ativo = true;
+    const fim = () => { if(g !== geracao) return; ativo = false; if(op.aoAcabar) op.aoAcabar(); };
+    const porVoz = () => { if(g !== geracao) return; const lista = frases(normalizar(txt));
+      if(!lista.length){ fim(); return; }
+      nat().falar({ frases: lista, rate: op.rate || 1 }).then(r => { if(!r || r.estado !== 'calado') fim(); }, fim); };
+    if(op.audio){ let url = op.audio; try{ url = new URL(op.audio, location.href).href; }catch(e){}
+      nat().tocar({ url }).then(r => { if(r && r.estado === 'erro') porVoz(); else if(!r || r.estado !== 'calado') fim(); }, porVoz); }
+    else porVoz();
+    return true;
+  }
   // voz fraca: o aparelho não tem nenhuma voz boa de Portugal (para o site sugerir instalar uma)
-  function fraca(){ const v = melhorVoz(); return !v || pontos(v) < 1300; }
+  function fraca(){ if(nat()) return false; const v = melhorVoz(); return !v || pontos(v) < 1300; }
   // true enquanto houver texto a ler (também nas pausas entre frases)
   function aFalar(){ return ativo || !!(S && S.speaking); }
   // falar(texto, {aoAcabar, rate}) — devolve false se o aparelho não tiver voz
   function falar(txt, op){
     op = op || {};
+    if(nat()) return falarNativo(txt, op);
     // voz gravada (ficheiro de áudio gerado com uma voz neural livre): se falhar, lê com a voz do aparelho
     if(op.audio && typeof Audio !== 'undefined'){
       calar(); const g = geracao, a = new Audio(op.audio); AUD = a; ativo = true;
@@ -249,7 +282,8 @@
   // desbloquear a voz no telemóvel (tem de ser dentro de um toque)
   function acordar(){ if(S) try{ S.speak(new SpeechSynthesisUtterance('')); }catch(e){} }
 
-  const Voz = { normalizar, frases, falar, calar, aFalar, fraca, acordar, vozes, melhorVoz, escolher, guardada, pontos, aoMudar: null, disponivel: !!S };
+  const Voz = { normalizar, frases, falar, calar, aFalar, fraca, acordar, vozes, melhorVoz, escolher, guardada, pontos, aoMudar: null, nativa: () => !!nat() };
+  Object.defineProperty(Voz, 'disponivel', { enumerable: true, get: () => !!S || !!nat() });
   if(typeof window !== 'undefined') window.Voz = Voz;
   if(typeof module !== 'undefined') module.exports = Voz;
 })();
