@@ -152,6 +152,18 @@ public class Voz {
 
     public void calar() { main.post(this::pararTudo); }
 
+    /** Pausa e retoma o ficheiro gravado (a rádio do caminho e o «Ouvir a história» têm botão de pausa). */
+    public void pausar() { main.post(() -> { if (mp != null) { try { if (mp.isPlaying()) mp.pause(); } catch (Exception ignored) {} largarFoco(); } }); }
+    public void retomar() { main.post(() -> { if (mp != null) { pedirFoco(); try { mp.start(); } catch (Exception ignored) {} } }); }
+    public void irPara(int ms) { main.post(() -> { if (mp != null) try { mp.seekTo(ms); } catch (Exception ignored) {} }); }
+    /** posição e duração do ficheiro, em segundos: {pos, dur, aTocar} */
+    public double[] estado() {
+        MediaPlayer m = mp;
+        if (m == null) return new double[] { 0, 0, 0 };
+        try { return new double[] { m.getCurrentPosition() / 1000.0, Math.max(0, m.getDuration()) / 1000.0, m.isPlaying() ? 1 : 0 }; }
+        catch (Exception e) { return new double[] { 0, 0, 0 }; }
+    }
+
     private void pararTudo() {
         geracao++;
         if (tts != null && pronto) tts.stop();
