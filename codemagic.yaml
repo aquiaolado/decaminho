@@ -1,0 +1,33 @@
+# App do De Caminho para iPhone (29 nov 2026): compila num Mac do Codemagic (plano gratuito, sem cartão)
+# e envia para o TestFlight, onde quem o Paulo convidar instala a app sem ela estar na App Store.
+# Corre só à mão (botão «Start new build» no Codemagic). O código da app está em app-android/ (Android e iPhone).
+# Antes da 1.ª vez (ver app-android/LEIA.md): conta Apple Developer, app pt.decaminho.app no App Store Connect,
+# chave da API do App Store Connect guardada no Codemagic com o nome «DeCaminho».
+workflows:
+  ios-testflight:
+    name: De Caminho no iPhone (TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    integrations:
+      app_store_connect: DeCaminho
+    environment:
+      node: 22
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: pt.decaminho.app
+    scripts:
+      - name: Dependências e site
+        script: cd app-android && npm ci && npx cap sync ios
+      - name: Assinatura
+        script: xcode-project use-profiles --project app-android/ios/App/App.xcodeproj
+      - name: Número desta compilação
+        script: cd app-android/ios/App && agvtool new-version -all $BUILD_NUMBER
+      - name: Compilar
+        script: xcode-project build-ipa --project app-android/ios/App/App.xcodeproj --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
