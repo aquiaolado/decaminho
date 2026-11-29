@@ -46,6 +46,9 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 .dot.sel{background:var(--gold);width:16px;height:16px;margin-left:-8px;top:206px}
 .zoom{position:absolute;right:10px;top:10px;display:flex;gap:6px;z-index:3}
 .zoom button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 20px/1 sans-serif;cursor:pointer}
+.zoom .home{width:auto;padding:0 12px;border-radius:999px;font:700 14px "Alegreya Sans",sans-serif;border-color:var(--gold)}
+.m0{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--gold);pointer-events:none}
+.m0 span{position:absolute;top:276px;left:6px;font:700 12px/16px "Alegreya Sans",sans-serif;color:light-dark(#8a6400,var(--gold));white-space:nowrap}
 .hint{position:absolute;left:12px;top:12px;font-size:13px;color:var(--soft);z-index:2;background:var(--card);padding:2px 6px;border-radius:4px}
 .mini{position:relative;height:34px;margin:0;background:var(--bg);cursor:pointer;touch-action:none;border-bottom:1px solid var(--line)}
 .mseg{position:absolute;top:6px;bottom:6px;opacity:.85}
@@ -63,7 +66,7 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 .dc small{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
 .src a{color:inherit}.src b{color:var(--k)}
 .note{max-width:900px;margin:0 auto 40px;padding:0 16px;font-size:13px;color:var(--soft);text-align:center}
-@media(max-width:620px){.dc{grid-template-columns:1fr}.tile,.foto{max-width:260px}.detail{grid-template-columns:40px minmax(0,1fr) 40px;gap:6px}.nav{width:40px;height:40px}.hint{display:none}.chip{padding:0 10px}}
+@media(max-width:620px){.dc{grid-template-columns:1fr}.tile,.foto{max-width:260px}.detail{grid-template-columns:40px minmax(0,1fr) 40px;gap:6px}.nav{width:40px;height:40px}.hint{display:none}.chip{padding:0 10px}.zoom{top:auto;bottom:4px;right:6px}.zoom button{width:36px;height:36px}.m0 span{left:auto;right:6px}}
 </style>
 </head>
 <body>
@@ -80,7 +83,7 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 </header>
 <div class="stage" id="stage" aria-label="Linha do tempo">
  <span class="hint">Arrasta ← →</span>
- <div class="zoom"><button id="zo" aria-label="Afastar">−</button><button id="zi" aria-label="Aproximar">+</button></div>
+ <div class="zoom"><button id="z0" class="home" aria-label="Voltar a 1143, fundação do reino" title="Voltar a 1143, fundação do reino">↺ 1143</button><button id="zo" aria-label="Afastar">−</button><button id="zi" aria-label="Aproximar">+</button></div>
  <div class="axis"></div>
  <div id="layer"></div>
 </div>
@@ -164,6 +167,8 @@ const TC=[];const addT=(a,b,st,g)=>{for(let y=a;y<=b;y+=st)TC.push([y,g])};
 addT(-20000,-5000,5000,0);addT(-4000,-1000,1000,1);addT(-900,-100,100,2);addT(100,2000,100,2);addT(-250,0,50,3);addT(1050,2000,50,3);addT(1100,2020,10,4);addT(1900,2025,5,5);
 TC.sort((a,b)=>a[1]-b[1]);
 const tickEls=[];
+// 1143: fundação do reino (Tratado de Zamora), marco fixo da cronologia
+const P0=mp(1143),m0=document.createElement('i');m0.className='m0';m0.innerHTML='<span>1143 · Fundação do reino</span>';layer.prepend(m0);
 const fy=y=>y<0?`${-y} a.C.`:y===0?'1':`${y}`;
 const vis=i=>{const e=ev[i];if(!on.has(e.c))return false;if(essOnly&&!e[7])return false;if(cnfOnly&&e[11]===2)return false;const t=norm(q.value.trim());return !t||norm(e[1]+' '+e[2]+' '+e[3]).includes(t)};
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -183,6 +188,7 @@ function render(){
  // selected first: reserve its lane
  for(const i of order){const x=X(ev[i].p);if(x<-200||x>SW+10)continue;let L=-1;for(let l=0;l<lanes.length;l++){if(last[l]+6<x){L=l;break}}if(i===sel&&L<0){L=lanes.length-1}if(L>=0){last[L]=x+els[i].w;placed.set(i,L)}}
  ev.forEach((e,i)=>{const o=els[i];if(!vs.has(i)){o.d.style.display=o.s.style.display=o.b.style.display='none';return}const x=X(e.p);const inv=x<-10||x>SW+10;o.d.style.display=inv?'none':'';o.d.style.left=x+'px';o.d.classList.toggle('sel',i===sel);const L=placed.get(i);if(L===undefined||x<-200||x>SW){o.b.style.display=o.s.style.display='none';return}o.b.style.display=o.s.style.display='';o.b.style.left=x+'px';o.b.style.top=lanes[L]+'px';o.b.classList.toggle('sel',i===sel);o.s.style.left=x+'px';o.s.style.top=(lanes[L]+24)+'px';o.s.style.height=(208-lanes[L]-24)+'px'});
+ {const x=X(P0);m0.style.display=x<-150||x>SW+2?'none':'';m0.style.left=x+'px'}
  win.style.left=x0*100+'%';win.style.width=100/k+'%';
 }
 function detail(){
@@ -226,8 +232,13 @@ const play=$('play');
 function stopPlay(){if(timer){clearInterval(timer);timer=null;play.textContent='▶ Viajar';play.classList.remove('on')}}
 play.onclick=()=>{if(timer){stopPlay();return}play.textContent='❚❚ Parar';play.classList.add('on');if(V.indexOf(sel)>=V.length-1)select(V[0],true);else move(1);timer=setInterval(()=>{if(V.indexOf(sel)>=V.length-1){stopPlay();return}move(1)},3500)};
 const ro=new ResizeObserver(()=>render());ro.observe(stage);
-// start: Afonso Henriques era, zoomed
-k=6;sel=Math.max(0,ev.findIndex(e=>e[6]===1128));filt();centerOn(ev[sel].p,false);
+// vista inicial: centrada em 1143, com cerca de um século à volta (1095–1190)
+const I0=Math.max(0,ev.findIndex(e=>e[6]===1143&&/Zamora/.test(e[2])),ev.findIndex(e=>e[6]===1143));
+const K0=1/(2*Math.max(P0-mp(1095),mp(1190)-P0));
+function home(smooth){stopPlay();if(V.includes(I0))sel=I0;detail();const tk=K0,tc=P0;if(!smooth||window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){k=tk;clamp();centerOn(tc,false);return}const sk=k,sc=x0+.5/k,t0=performance.now();cancelAnimationFrame(anim);const stepH=t=>{const u=Math.min(1,(t-t0)/600),ee=u<.5?2*u*u:1-(-2*u+2)**2/2;k=Math.exp(Math.log(sk)+(Math.log(tk)-Math.log(sk))*ee);x0=sc+(tc-sc)*ee-.5/k;render();if(u<1)anim=requestAnimationFrame(stepH)};anim=requestAnimationFrame(stepH)}
+$('z0').onclick=()=>home(true);
+document.addEventListener('keydown',e=>{if(e.target!==q&&(e.key==='Home'||e.key==='0')){e.preventDefault();home(true)}});
+sel=I0;filt();home(false);
 }
 </script>
 </body>
