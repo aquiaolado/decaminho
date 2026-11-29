@@ -1,0 +1,13 @@
+{
+  "appId": "pt.decaminho.app",
+  "appName": "De Caminho",
+  "webDir": "www",
+  "server": {
+    "url": "https://decaminho.pt/",
+    "errorPath": "sem-rede.html",
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f4efe4"
+  }
+}

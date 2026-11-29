@@ -96,7 +96,7 @@ main{max-width:980px}
 </main>
 <footer>Traçados: OpenStreetMap (ODbL, © contribuidores do OpenStreetMap) e Turismo de Portugal (CC BY 4.0). Património: Património Cultural, I.P., Wikidata (CC0). Mapa: OpenFreeMap, OpenMapTiles, © OpenStreetMap. · <a href="../privacidade/">Privacidade</a></footer>
 <script src="../lib/leaflet/leaflet.js"></script>
-<script src="../voz.js?v=04d6c89665"></script>
+<script src="../voz.js?v=15061b70d8"></script>
 <script>
 // Percursos pedestres (18 nov 2026): cada percurso tem aqui a sua ficha, sem mandar para outro site.
 // Dados: percursos/indice.json e percursos/t/<id>.json (ferramentas/percursos_site.py). A posição nunca sai do aparelho.
@@ -462,7 +462,7 @@ async function guardar(){
   const b=$('guardar'); b.disabled=true; b.textContent='A guardar…';
   try{
     if('serviceWorker' in navigator && !navigator.serviceWorker.controller){ try{ await navigator.serviceWorker.register('../sw.js',{scope:'../'}); await navigator.serviceWorker.ready; }catch(e){} }
-    const base=['./','../percursos/t/'+encodeURIComponent(P.id)+'.json','../lib/leaflet/leaflet.js','../lib/leaflet/leaflet.css','../voz.js?v=04d6c89665','../paginas.css','../fontes/fontes.css','../marca/simbolo.svg','../lib/maplibre/maplibre-gl.js','../lib/maplibre/maplibre-gl.css','../lib/maplibre/leaflet-maplibre-gl.js'];
+    const base=['./','../percursos/t/'+encodeURIComponent(P.id)+'.json','../lib/leaflet/leaflet.js','../lib/leaflet/leaflet.css','../voz.js?v=15061b70d8','../paginas.css','../fontes/fontes.css','../marca/simbolo.svg','../lib/maplibre/maplibre-gl.js','../lib/maplibre/maplibre-gl.css','../lib/maplibre/leaflet-maplibre-gl.js'];
     for(const u of base){ try{ await fetch(u,{cache:'reload'}); }catch(e){} }
     let ok=0, total=0;
     if(VETOR){ // mapa vetorial do OpenFreeMap (pensado para uso público): os mosaicos à volta do traçado, até ao zoom 14
