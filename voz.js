@@ -221,6 +221,66 @@
       aoParar: fn => n.addListener('parar', fn) };
   } });
 
+  // Na app, todo o áudio do site (rádio do caminho, «Ouvir a história», histórias gravadas) passa pelo leitor do Android:
+  // dentro da app o leitor da página às vezes não toca, e o do Android baixa a música dos outros e segue com o ecrã bloqueado.
+  // Faz de «Audio» com o que o site usa: src, play(), pause(), paused, ended, currentTime, duration, loop e os eventos.
+  function audioNativo(n){
+    let atual = null;
+    const abs = v => { try{ return v ? new URL(v, location.href).href : ''; }catch(e){ return v || ''; } };
+    function NAudio(src){ this._src = abs(src); this.paused = true; this.ended = false; this.loop = false; this.volume = 1; this.muted = false;
+      this.preload = 'auto'; this._pos = 0; this._dur = NaN; this._g = 0; this._aberto = false; this._ev = {};
+      this.onplay = this.onpause = this.onended = this.onerror = this.ontimeupdate = this.onloadedmetadata = null; }
+    const P = NAudio.prototype;
+    Object.defineProperty(P, 'src', { get(){ return this._src; }, set(v){ this._parar(); this._src = abs(v); this._pos = 0; this.ended = false; } });
+    Object.defineProperty(P, 'currentTime', { get(){ return this._pos; }, set(v){ this._pos = +v || 0; if(this === atual && this._aberto) n.irPara({ seg: this._pos }).catch(() => {}); } });
+    Object.defineProperty(P, 'duration', { get(){ return this._dur; } });
+    P.setAttribute = function(k, v){ if(k === 'src') this.src = v; };
+    P.removeAttribute = function(k){ if(k === 'src'){ this._parar(); this._src = ''; } };
+    P.load = function(){};
+    P.canPlayType = function(){ return 'probably'; };
+    P.addEventListener = function(t, f){ (this._ev[t] = this._ev[t] || []).push(f); };
+    P.removeEventListener = function(t, f){ const l = this._ev[t]; if(l){ const i = l.indexOf(f); if(i >= 0) l.splice(i, 1); } };
+    P._emit = function(t){ const e = { type: t, target: this, currentTarget: this }; try{ if(this['on' + t]) this['on' + t](e); }catch(x){ setTimeout(() => { throw x; }); }
+      (this._ev[t] || []).slice().forEach(f => { try{ f(e); }catch(x){ setTimeout(() => { throw x; }); } }); };
+    P._relogio = function(){ clearInterval(this._t); this._t = setInterval(() => {
+      if(this !== atual || this.paused || !this._aberto){ clearInterval(this._t); return; }
+      n.estadoAudio().then(e => { if(this !== atual) return; this._pos = e.pos; if(e.dur && this._dur !== e.dur){ this._dur = e.dur; this._emit('loadedmetadata'); } this._emit('timeupdate'); }).catch(() => {}); }, 1000); };
+    P.play = function(){
+      if(!this._src) return Promise.reject(new Error('Sem ficheiro'));
+      if(this === atual && this._aberto){ if(this.paused){ this.paused = false; n.retomar().catch(() => {}); this._emit('play'); this._relogio(); } return Promise.resolve(); }
+      if(atual && atual !== this) atual._largar();
+      atual = this; const g = ++this._g, ini = this._pos; this.paused = false; this.ended = false; this._aberto = true;
+      n.tocar({ url: this._src }).then(r => {
+        if(g !== this._g) return;
+        this._aberto = false; if(atual === this) atual = null; clearInterval(this._t);
+        const e = r && r.estado;
+        if(e === 'fim' && this.loop && !this.paused){ this._pos = 0; this.play(); return; }
+        const tocava = !this.paused; this.paused = true;
+        if(e === 'erro') this._emit('error');
+        else if(e === 'fim'){ this.ended = true; this._pos = this._dur || this._pos; this._emit('pause'); this._emit('ended'); }
+        else if(tocava) this._emit('pause');   // outra voz tomou o lugar
+      }, () => { if(g !== this._g) return; this._aberto = false; this.paused = true; this._emit('error'); });
+      if(ini > 0) n.irPara({ seg: ini }).catch(() => {});
+      this._emit('play'); this._relogio();
+      return Promise.resolve();
+    };
+    P.pause = function(){ if(this.paused) return; this.paused = true; if(this === atual && this._aberto) n.pausar().catch(() => {}); this._emit('pause'); };
+    P._largar = function(){ this._g++; this._aberto = false; clearInterval(this._t); if(!this.paused){ this.paused = true; this._emit('pause'); } };
+    P._parar = function(){ const era = this === atual && this._aberto; this._largar(); if(era){ atual = null; n.calar().catch(() => {}); } };
+    window.Audio = NAudio;
+  }
+  // Na app, a posição pedida uma vez vem do Android (a da página pode nunca responder); se falhar, tenta a da página
+  function posicaoNativa(n){
+    const G = navigator.geolocation; if(!G) return;
+    const orig = G.getCurrentPosition.bind(G);
+    try{ G.getCurrentPosition = function(ok, ko, op){
+      n.ondeEstou({ espera: Math.min((op && op.timeout) || 10000, 15000) }).then(p => ok({ timestamp: p.t || Date.now(),
+        coords: { latitude: p.lat, longitude: p.lon, accuracy: p.precisao || 50, speed: p.vel != null ? p.vel : null, heading: p.rumo != null ? p.rumo : null, altitude: null, altitudeAccuracy: null } }),
+        () => orig(ok, ko, op));
+    }; }catch(e){}
+  }
+  if(typeof window !== 'undefined'){ const n0 = nat(); if(n0){ audioNativo(n0); posicaoNativa(n0); } }
+
   // ---------- falar ----------
   let geracao = 0, ativo = false;
   let AUD = null;
