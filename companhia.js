@@ -18,7 +18,7 @@
   const NOMES={off:'Desligada',auto:'Conforme o andamento (a pé muito, de carro pouco)',sempre:'Sem parar (até carregares em Parar)',pouco:'Pouco (de 10 em 10 min)',vez:'De vez em quando (5 min)',muito:'Muito (2 min)'};
   const ler=(k,d)=>{ try{ return localStorage.getItem(k)||d; }catch(e){ return d; } };
   const gravar=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
-  let modo=ler('dc_comp','off'), pausa=modo==='sempre'||modo==='auto', ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false, ultT=0, conducao=0, avisoPausa=0;
+  let modo=ler('dc_comp',window.DCApp?'auto':'off'), pausa=modo==='sempre'||modo==='auto', ultFala=0, ultOcup=0, ultTipo='', pend=null, ultChao='', ultPos=null, ultMov=0, emGps=false, ultT=0, conducao=0, avisoPausa=0;
   const usados={}, passou=[], ditos=new Set();
   try{ JSON.parse(sessionStorage.getItem('dc_comp_ditos')||'[]').forEach(k=>ditos.add(k)); }catch(e){}
   const guardarDitos=()=>{ try{ sessionStorage.setItem('dc_comp_ditos',JSON.stringify([...ditos].slice(-400))); }catch(e){} };
@@ -196,17 +196,25 @@
   function gpsProprio(ligar){
     if(!ligar){ if(aquiW!=null&&navigator.geolocation) navigator.geolocation.clearWatch(aquiW); aquiW=null; return; }
     if(aquiW!=null||!navigator.geolocation||(typeof watch!=='undefined'&&watch!=null)) return;
-    aquiW=navigator.geolocation.watchPosition(g=>posAqui(g.coords),()=>{ gpsProprio(false); },{enableHighAccuracy:true,maximumAge:10000,timeout:30000});
+    aquiW=navigator.geolocation.watchPosition(g=>posAqui(g.coords),()=>{ gpsProprio(false); if(window.DCApp&&modo!=='off') setTimeout(()=>{ if(modo!=='off') gpsProprio(true); },20000); },{enableHighAccuracy:true,maximumAge:10000,timeout:30000});
   }
   function posAqui(c){ const t=Date.now(); aqui={lat:c.latitude,lon:c.longitude};
       if(c.speed!=null&&!isNaN(c.speed)) vAqui=c.speed*3.6; else if(aquiAnt&&t>aquiAnt.t) vAqui=dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)/((t-aquiAnt.t)/3600000);
       if(c.heading!=null&&!isNaN(c.heading)&&c.speed>1) hdAqui=c.heading; else if(aquiAnt&&dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)>0.03) hdAqui=bearing(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon);
-      if(!aquiAnt||dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)>0.03||t-aquiAnt.t>60000) aquiAnt={lat:aqui.lat,lon:aqui.lon,t}; }
+      if(!aquiAnt||dist(aquiAnt.lat,aquiAnt.lon,aqui.lat,aqui.lon)>0.03||t-aquiAnt.t>60000) aquiAnt={lat:aqui.lat,lon:aqui.lon,t};
+      arrancaSozinha(); }
   // na app Android (29 nov 2026): com o ecrã bloqueado o GPS da página pára, mas o serviço da app continua a mandar a posição;
   // o botão Parar do aviso desliga a Companhia
   const APP=window.DCApp||null;
-  if(APP){ APP.aoPosicao(p=>{ if(aquiW!=null&&p&&p.lat!=null) posAqui({latitude:p.lat,longitude:p.lon,speed:p.vel!=null?p.vel:null,heading:p.rumo!=null?p.rumo:null}); });
-    APP.aoParar(()=>{ if(modo!=='off') desligar(); }); }
+  // 29 nov 2026 (Paulo: «na app devia estar ligada por defeito»): na app a Companhia vem em «Conforme o andamento» e começa a falar
+  // sozinha quando se está em andamento (3 posições seguidas a 8 km/h ou mais); em casa, parado, fica calada. Se a pessoa a pausar,
+  // não volta a arrancar sozinha até reabrir a app; se a desligar, fica desligada (a escolha fica guardada).
+  let aMao=false, emAndamento=0;
+  function arrancaSozinha(){ if(!APP||modo!=='auto'||!pausa||aMao) return; emAndamento=vAqui>=8?emAndamento+1:0;
+    if(emAndamento>=3){ emAndamento=0; try{ bp.onclick(); }catch(e){} } }
+  if(APP){ APP.aoPosicao(p=>{ if(p&&p.lat!=null) posAqui({latitude:p.lat,longitude:p.lon,speed:p.vel!=null?p.vel:null,heading:p.rumo!=null?p.rumo:null}); });
+    APP.aoParar(()=>{ if(modo!=='off') desligar(); });
+    if(modo==='auto') setTimeout(()=>gpsProprio(true),3000); }
   // manter a página acordada com o ecrã desligado: um som inaudível em ciclo (o navegador não adormece páginas que tocam som)
   // e os controlos de multimédia no ecrã bloqueado e nos auscultadores: pausa, seguinte e parar
   let acorda=null, acordaOn=false;
@@ -221,7 +229,7 @@
     try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Companhia de viagem',artist:'De Caminho',album:'Sem parar',artwork:[{src:'marca/icone-512.png',sizes:'512x512',type:'image/png'}]}); navigator.mediaSession.playbackState=pausa?'paused':'playing'; }catch(e){} }
   function acordado(ligar){ acordaOn=!!ligar;
     // na app: o serviço em primeiro plano mantém tudo acordado; o som inaudível pararia a música dos outros
-    if(APP){ let t=''; try{ t=pipTxt; }catch(e){} APP.acompanhar(ligar,t); return; }
+    if(APP){ let t=''; try{ t=pipTxt; }catch(e){} APP.acompanhar(!!ligar||(modo!=='off'&&!pausa),t); return; }   // na app, de carro também (os avisos de 3 em 3 min precisam do ecrã bloqueado)
     if(ligar){ try{ if(!acorda){ acorda=new Audio(somMudo()); acorda.loop=true; acorda.volume=0.05; } const pr=acorda.play(); if(pr&&pr.catch) pr.catch(()=>{}); }catch(e){} maos(); }
     else{ if(acorda) try{ acorda.pause(); }catch(e){} if(MS) try{ navigator.mediaSession.playbackState=comBarra()?'paused':'none'; }catch(e){} }
   }
@@ -364,7 +372,7 @@
     if(comBarra()){ if(window.RADIO&&RADIO.aTocar()) RADIO.parar(); acordado(continuo()); gpsProprio(true); esgotou=false; clearTimeout(prox); prox=setTimeout(seguinteJa,800); }
     else if(era==='sempre'||era==='auto'){ clearTimeout(prox); prox=null; acordado(false); if(MS) try{ navigator.mediaSession.metadata=null; navigator.mediaSession.playbackState='none'; }catch(e){} } };
   bp.onclick=()=>{
-    if(!pausa){ pausa=true; passou.length=0; clearTimeout(prox); prox=null; if(window.Voz) Voz.calar(); if(comBarra()) acordado(false); estado(); return; }
+    if(!pausa){ aMao=true; pausa=true; passou.length=0; clearTimeout(prox); prox=null; if(window.Voz) Voz.calar(); if(comBarra()) acordado(false); estado(); return; }
     pausa=false; estado(); ultFala=agora(); if(window.Voz) Voz.acordar();
     if(comBarra()){ acordado(continuo()); gpsProprio(true); }
     const nomes=passou.slice(0,3).map(curto).filter(n=>n!=='um dos sítios daqui'); passou.length=0;
