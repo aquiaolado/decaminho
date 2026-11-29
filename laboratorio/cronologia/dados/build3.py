@@ -45,6 +45,10 @@ ACEITES = []
 if os.path.exists('imagens_auto.tsv'):
     for r in csv.DictReader(open('imagens_auto.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
         if r['ficheiro'] and r['id'] not in IM and r['id'] not in FORA and not AFORA.search(r['artigo']) and not FFORA.search(r['ficheiro']) and aceita(r['id'], r['artigo']): IM[r['id']] = ['img/%s.jpg' % r['id'] if os.path.exists('../img/%s.jpg' % r['id']) else r['thumb'], r['autor'], r['licenca'], r['commons']]; ACEITES.append((r['id'], r['thumb']))
+# imagens pelo título (imagens_titulo.py, 29/11/2026): para os que ficavam só com o retrato do rei
+if os.path.exists('imagens_titulo.tsv'):
+    for r in csv.DictReader(open('imagens_titulo.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        if r['ficheiro'] and r['id'] not in IM and r['id'] not in FORA and not FFORA.search(r['ficheiro']): IM[r['id']] = ['img/%s.jpg' % r['id'] if os.path.exists('../img/%s.jpg' % r['id']) else r['thumb'], r['autor'], r['licenca'], r['commons']]; ACEITES.append((r['id'], r['thumb']))
 io.open('imagens_auto_aceites.tsv', 'w', encoding='utf-8', newline='\n').write(''.join('%s\t%s\n' % x for x in ACEITES))
 # sem imagem própria: retrato de quem reinava ou presidia nesse ano (reinados.tsv, reinados.py), como contexto
 import bisect
