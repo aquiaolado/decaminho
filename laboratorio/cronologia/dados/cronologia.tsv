@@ -3335,7 +3335,7 @@ hd3752	4	1824	1824	Loulé assassinado	O marquês de Loulé, conselheiro do rei, 
 hd3756	4	1824	1824	Os forais	É revogada a lei dos forais.	scroll	0	D	205	M4 107; M5 326		auto
 hd3757	4	1824	1824	Nova revolta miguelista	Falha outra tentativa de revolta miguelista.	flame	0	D	205	M5 8; HG 1823		auto
 hd3758	4	1824	1824	A Vista Alegre	É fundada a fábrica da Vista Alegre, em Ílhavo.	factory	0	D	205	M5 356; M7 ~86; DE 113; FA5 357		auto
-hd3759	4	1824	1824	Camões	Garrett publica o poema Camões.	book	0	D	205			a confirmar
+hd3759	4	1824	1824	Camões	Garrett publica o poema Camões.	book	0	D	205		Data a rever: o poema Camões saiu em 1825.	a confirmar
 4.14	4	1825	1825	O Brasil reconhecido	Portugal reconhece a independência do Brasil.	scroll	0	D	205	OM1 ~359, ~606; OM2 91; RR 654, 839; HG 1755; DE 13, 95; TG 166		
 hd3762	4	1825	1825	As escolas de cirurgia	São fundadas as escolas régias de cirurgia de Lisboa e Porto.	book	0	D	206	M8 328		auto
 4.15	4	1826	1826	A Carta	D. Pedro IV outorga a Carta Constitucional, que durará quase até ao fim da monarquia.	scroll	1	D	206	M5 352, ~320; M6 112; OM2 36, 41; RR 655, 658; HG 1823; DE 40, 54		
@@ -3515,7 +3515,7 @@ hd3975	4	1861	1861	Os bens das freiras	Vendem-se os bens das freiras e das igrej
 hd3976	4	1861	1861	A Associação 1.º de Dezembro	Nasce em reação ao iberismo.	flag	0	D	221			a confirmar
 hd3978	4	1861	1861	Exposição no Porto	Nova exposição industrial no Porto.	factory	0	D	221	M8 ~335		auto
 hd3979	4	1861	1861	O Sul do Tejo	Abre a linha do Barreiro a Vendas Novas e a Setúbal.	train	0	D	221	CH12 176		auto
-hd3980	4	1861	1861	As Memórias do Cárcere	Camilo publica as Memórias do Cárcere.	book	0	D	221	M6 44; RR 728	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
+hd3980	4	1861	1861	As Memórias do Cárcere	Camilo publica as Memórias do Cárcere.	book	0	D	221	M6 44; RR 728	Os outros livros falam disto perto de um ano antes; confirmar a data. Data a rever: as Memórias do Cárcere saíram em 1862.	auto
 hd3981	4	1861	1861	Angoche	Os portugueses conquistam o sultanato de Angoche.	swords	0	D	221	M8 ~335		auto
 hd3982	4	1862	1862	D. Maria Pia	D. Luís casa com D. Maria Pia de Saboia.	crown	0	D	221			a confirmar
 hd3983	4	1862	1862	Sem congregações	As congregações religiosas são proibidas.	church	0	D	221			a confirmar
