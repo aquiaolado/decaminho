@@ -31,24 +31,24 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 .chip:focus-visible,.btn:focus-visible,#q:focus-visible,.pinb:focus-visible,.nav:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #q{min-height:40px;border-radius:999px;border:0;padding:0 14px;font:16px "Alegreya Sans",sans-serif;width:min(220px,100%);color:#14213d;background:#fff}
 #count{font-size:14px;color:#dfe7fb;white-space:nowrap}
-.stage{position:relative;height:250px;overflow:hidden;background:var(--card);border-bottom:1px solid var(--line);cursor:grab;touch-action:none;user-select:none}
+.stage{position:relative;height:164px;overflow:hidden;background:var(--card);border-bottom:1px solid var(--line);cursor:grab;touch-action:none;user-select:none}
 .stage.drag{cursor:grabbing}
-.axis{position:absolute;left:0;right:0;top:170px;height:3px;background:var(--cob);opacity:.6}
-.era{position:absolute;top:176px;height:28px;overflow:hidden;color:#fff;font:500 12px/28px "Alegreya Sans",sans-serif;padding:0 6px;white-space:nowrap;border-right:2px solid var(--card)}
-.tick{position:absolute;top:212px;transform:translateX(-50%);font-size:12px;color:var(--soft);white-space:nowrap}
+.axis{position:absolute;left:0;right:0;top:110px;height:3px;background:var(--cob);opacity:.6}
+.era{position:absolute;top:116px;height:22px;overflow:hidden;color:#fff;font:500 12px/22px "Alegreya Sans",sans-serif;padding:0 6px;white-space:nowrap;border-right:2px solid var(--card)}
+.tick{position:absolute;top:144px;transform:translateX(-50%);font-size:12px;color:var(--soft);white-space:nowrap}
 .tick::before{content:"";position:absolute;left:50%;top:-8px;height:6px;width:1px;background:var(--soft)}
-.dot{position:absolute;top:164px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--k);border:2px solid var(--card);pointer-events:none}
+.dot{position:absolute;top:104px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--k);border:2px solid var(--card);pointer-events:none}
 .pinb{position:absolute;transform:translateX(-7px);border:0;background:var(--card);color:var(--ink);font:500 13px/1.2 "Alegreya Sans",sans-serif;padding:3px 8px 3px 7px;border-left:3px solid var(--k);border-radius:2px 6px 6px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:170px;cursor:pointer;box-shadow:0 2px 8px -4px rgba(10,30,80,.5)}
 .pinb b{color:var(--k);margin-right:4px}
 .pinb::after{content:"";position:absolute}
 .stem{position:absolute;width:1px;background:var(--k);opacity:.5;pointer-events:none}
 .pinb.sel{background:var(--gold);color:#14213d;border-left-color:#14213d}.pinb.sel b{color:#14213d}
-.dot.sel{background:var(--gold);width:16px;height:16px;margin-left:-8px;top:162px}
-.zoom{position:absolute;right:10px;top:10px;display:flex;gap:6px;z-index:3}
+.dot.sel{background:var(--gold);width:16px;height:16px;margin-left:-8px;top:102px}
+.zoom{position:absolute;right:10px;top:6px;display:flex;gap:6px;z-index:3}
 .zoom button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 20px/1 sans-serif;cursor:pointer}
 .zoom .home{width:auto;padding:0 12px;border-radius:999px;font:700 14px "Alegreya Sans",sans-serif;border-color:var(--gold)}
 .m0{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--gold);pointer-events:none}
-.m0 span{position:absolute;top:232px;left:6px;font:700 12px/16px "Alegreya Sans",sans-serif;color:light-dark(#8a6400,var(--gold));white-space:nowrap}
+.m0 span{position:absolute;top:144px;left:6px;font:700 12px/16px "Alegreya Sans",sans-serif;color:light-dark(#8a6400,var(--gold));white-space:nowrap}
 .hint{position:absolute;left:12px;top:12px;font-size:13px;color:var(--soft);z-index:2;background:var(--card);padding:2px 6px;border-radius:4px}
 .mini{position:relative;height:34px;margin:0;background:var(--bg);cursor:pointer;touch-action:none;border-bottom:1px solid var(--line)}
 .mseg{position:absolute;top:6px;bottom:6px;opacity:.85}
@@ -68,7 +68,7 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 .note{max-width:900px;margin:0 auto 40px;padding:0 16px;font-size:13px;color:var(--soft);text-align:center}
 
 /* painel de momentos em grande (em cima) + colunas de texto + linha do tempo (em baixo) */
-.pano{position:relative;height:clamp(300px,calc(100svh - 520px),640px);overflow:hidden;background:#0b1630;touch-action:pan-y;user-select:none}
+.pano{position:relative;height:clamp(200px,calc(100svh - var(--hh,120px) - 320px),640px);overflow:hidden;background:#0b1630;touch-action:pan-y;user-select:none}
 .ptrack{position:absolute;inset:0}
 .pp{position:absolute;top:14px;bottom:14px;left:0;width:var(--pw);border-radius:14px;overflow:hidden;background:#13254a;color:#fff;cursor:pointer;opacity:.4;transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .9s;box-shadow:0 18px 40px -22px #000;display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr)}
 .pp.nt{transition:none}
@@ -93,12 +93,12 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 .prog i{display:block;height:100%;width:0;background:var(--gold)}
 .pano .ind{position:absolute;left:14px;top:10px;z-index:4;font-size:13px;color:#dfe7fb;background:rgba(5,12,30,.55);padding:2px 8px;border-radius:4px;display:none}
 .pano.hold .ind{display:block}
-.cols{position:relative;height:142px;overflow:hidden;background:var(--card);border-bottom:1px solid var(--line)}
-.cl{position:absolute;top:0;bottom:0;left:0;width:var(--cw);padding:12px 16px 10px;border-left:1px solid var(--line);cursor:pointer;transition:transform .9s cubic-bezier(.2,.7,.2,1),background .3s;overflow:hidden}
+.cols{position:relative;height:110px;overflow:hidden;background:var(--card);border-bottom:1px solid var(--line)}
+.cl{position:absolute;top:0;bottom:0;left:0;width:var(--cw);padding:9px 16px 8px;border-left:1px solid var(--line);cursor:pointer;transition:transform .9s cubic-bezier(.2,.7,.2,1),background .3s;overflow:hidden}
 .cl.nt{transition:none}
 .cl b{display:block;font:700 18px/1.1 Alegreya,serif;color:var(--k)}
 .cl strong{display:block;font-weight:700;font-size:15px;line-height:1.2;margin-top:3px}
-.cl span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.35;color:var(--soft);margin-top:3px}
+.cl span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.35;color:var(--soft);margin-top:3px}
 .cl.cur{background:light-dark(#fff8e0,#1d2f5a);box-shadow:inset 0 4px 0 var(--gold)}
 .cl:hover{background:light-dark(#f6f8fd,#182c55)}
 .speed{min-height:40px;border-radius:999px;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:500 14px "Alegreya Sans",sans-serif;padding:0 12px;cursor:pointer}
@@ -126,6 +126,10 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 @media(max-width:760px){.pp{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.pp .ph{grid-column:1;grid-row:1}.pp .pt{grid-column:1;grid-row:2;background:rgba(5,12,30,.8);padding:12px 14px}.pp h2{font-size:22px}.pp p{-webkit-line-clamp:3;font-size:14px}.pn{width:40px;height:40px;margin-top:-60px}.pn.prev{left:4px}.pn.next{right:4px}.pano{height:clamp(380px,62svh,560px)}.fx{grid-template-columns:1fr;overflow-y:auto}.ft{max-height:none;overflow:visible}.fim img{max-height:50vh}}
 @media(prefers-reduced-motion:reduce){.pp,.cl{transition:none}}
 @media(max-width:620px){.dc{grid-template-columns:1fr}.tile,.foto{max-width:260px}.detail{grid-template-columns:40px minmax(0,1fr) 40px;gap:6px}.nav{width:40px;height:40px}.hint{display:none}.chip{padding:0 10px}.zoom{top:auto;bottom:4px;right:6px}.zoom button{width:36px;height:36px}.m0 span{left:auto;right:6px}}
+
+.pp .pt{overflow:hidden}
+@media(min-width:761px) and (max-height:900px){.pp .pt{padding:16px 24px;gap:6px}.pp h2{font-size:clamp(22px,2.4vw,32px)}.pp p{-webkit-line-clamp:3;font-size:15px}.pp .pd{font-size:16px;padding:4px 8px}.pp .po{padding:4px 12px}header{padding:8px max(3vw,14px) 8px}.ctl{margin-top:6px}.chip,.btn,.speed,#q{min-height:34px}.hint{display:none}}
+@media(min-width:761px) and (max-height:680px){.pp p{-webkit-line-clamp:2}.pp .pk{display:none}.pp h2{font-size:24px}.pp .pt{padding:10px 20px}.sub{display:none}}
 </style>
 </head>
 <body>
@@ -159,6 +163,8 @@ h1{font-size:clamp(24px,3.4vw,34px);line-height:1.05}
 <dialog id="ficha" aria-label="Ficha do momento"><button class="fclose" id="fclose" aria-label="Fechar">✕</button><div class="fx" id="fx"></div></dialog>
 <p class="note">Cronologia própria, com textos escritos de raiz, feita a partir de várias cronologias: a <i>História de Portugal em Datas</i> (coord. António Simões Rodrigues, apêndice autonomizado da <i>História de Portugal</i> de José Mattoso, até 1994), a <i>Timeline of Portuguese history</i> da Wikipedia, a cronologia do site Pequenas Historietas (sem autor nem fontes indicadas, usada só para cruzar) e obras gerais de referência. Cada momento indica as cronologias onde aparece e, nas épocas já revistas, as páginas das histórias de Portugal onde a data foi confirmada (Mattoso, Oliveira Marques, Rui Ramos, <i>História Global de Portugal</i>, Tengarrinha, <i>Dicionário Enciclopédico</i>, Fortunato de Almeida, Pinheiro Chagas); as notas assinalam datas revistas ou em que os livros divergem. As imagens são de domínio público ou de licença livre (Wikimedia Commons), com autor e licença indicados; onde ainda não há imagem própria aparece o retrato de quem reinava ou presidia, ou um desenho de azulejo. Clica num momento para abrir a ficha completa.</p>
 <script>
+{const hd=document.querySelector('header');const setH=()=>document.documentElement.style.setProperty('--hh',hd.offsetHeight+'px');setH();addEventListener('resize',setH);if(window.ResizeObserver)new ResizeObserver(setH).observe(hd);}
+
 {
 const eras=[
 ['Antes de Portugal','até 1096','Vol. I'],
@@ -246,12 +252,12 @@ function render(){
  tickEls.forEach(t=>t.remove());tickEls.length=0;const acc=[];
  for(const [y] of TC){const x=X(mp(y));if(x<20||x>SW-20)continue;if(acc.some(a=>Math.abs(a-x)<64))continue;acc.push(x);const t=document.createElement('span');t.className='tick';t.style.left=x+'px';t.textContent=fy(y);layer.append(t);tickEls.push(t)}
  // pins in 5 lanes
- const lanes=[10,40,70,100,130],last=lanes.map(()=>-1e9),vs=new Set(V);
+ const lanes=[8,32,56,80],last=lanes.map(()=>-1e9),vs=new Set(V);
  const order=V.slice().sort((a,b)=>(b===sel)-(a===sel)||ev[a].p-ev[b].p);
  const placed=new Map();
  // selected first: reserve its lane
  for(const i of order){const x=X(ev[i].p);if(x<-200||x>SW+10)continue;let L=-1;for(let l=0;l<lanes.length;l++){if(last[l]+6<x){L=l;break}}if(i===sel&&L<0){L=lanes.length-1}if(L>=0){last[L]=x+els[i].w;placed.set(i,L)}}
- ev.forEach((e,i)=>{const o=els[i];if(!vs.has(i)){o.d.style.display=o.s.style.display=o.b.style.display='none';return}const x=X(e.p);const inv=x<-10||x>SW+10;o.d.style.display=inv?'none':'';o.d.style.left=x+'px';o.d.classList.toggle('sel',i===sel);const L=placed.get(i);if(L===undefined||x<-200||x>SW){o.b.style.display=o.s.style.display='none';return}o.b.style.display=o.s.style.display='';o.b.style.left=x+'px';o.b.style.top=lanes[L]+'px';o.b.classList.toggle('sel',i===sel);o.s.style.left=x+'px';o.s.style.top=(lanes[L]+24)+'px';o.s.style.height=(164-lanes[L]-24)+'px'});
+ ev.forEach((e,i)=>{const o=els[i];if(!vs.has(i)){o.d.style.display=o.s.style.display=o.b.style.display='none';return}const x=X(e.p);const inv=x<-10||x>SW+10;o.d.style.display=inv?'none':'';o.d.style.left=x+'px';o.d.classList.toggle('sel',i===sel);const L=placed.get(i);if(L===undefined||x<-200||x>SW){o.b.style.display=o.s.style.display='none';return}o.b.style.display=o.s.style.display='';o.b.style.left=x+'px';o.b.style.top=lanes[L]+'px';o.b.classList.toggle('sel',i===sel);o.s.style.left=x+'px';o.s.style.top=(lanes[L]+24)+'px';o.s.style.height=(104-lanes[L]-24)+'px'});
  {const x=X(P0);m0.style.display=x<-150||x>SW+2?'none':'';m0.style.left=x+'px'}
  win.style.left=x0*100+'%';win.style.width=100/k+'%';
 }
