@@ -3738,10 +3738,10 @@ hd4238	5	1894	1894	A Crise	Teixeira Bastos escreve sobre a crise nacional.	book	
 5.43	5	1895	1895	Os painéis de S. Vicente	Joaquim de Vasconcelos identifica em S. Vicente de Fora os painéis do século XV atribuídos a Nuno Gonçalves.	church	0	D	244	M3 127; M6 233; OM2 33; FA6 433		
 hd4239	5	28 de março de 1895	1895	A lei eleitoral	Revoga-se a representação das minorias.	ballot	0	D	242	M8 336; TG 277	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
 hd4240	5	14 de agosto de 1895	1895	A reforma de Jaime Moniz	O ensino secundário é reformado por Jaime Moniz.	book	0	D	242	M5 702; M6 308; HG 1614; DE 73		auto
-hd4241	5	outubro de 1895	1895	Loubet em Lisboa	Visita Lisboa o presidente francês Émile Loubet.	crown	0	D	242			a confirmar
+hd4241	5	outubro de 1895	1895	Loubet em Lisboa	Visita Lisboa o presidente francês Émile Loubet.	crown	0	D	242		Data a rever: a visita de Loubet a Lisboa foi em 1905.	a confirmar
 hd4243	5	1895	1895	Congresso socialista em Tomar	O Partido Socialista reúne em Tomar.	ballot	0	D	243			a confirmar
 hd4244	5	17 de novembro de 1895	1895	Eleições sem oposição	Novas eleições sem as forças da oposição.	ballot	0	D	243	M6 222		auto
-hd4249	5	1895	1895	Nasce Florbela	Nasce em Vila Viçosa Florbela Espanca.	book	0	D	244	M6 636	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
+hd4249	5	1895	1895	Nasce Florbela	Nasce em Vila Viçosa Florbela Espanca.	book	0	D	244	M6 636	Os outros livros falam disto perto de um ano antes; confirmar a data. Data a rever: Florbela Espanca nasceu em dezembro de 1894.	auto
 hd4251	5	1895	1895	Congresso anticlerical	Os socialistas fazem um congresso anticlerical.	church	0	D	244			a confirmar
 hd4252	5	1895	1895	Os menores na construção	A idade mínima na construção civil passa a 12 anos.	factory	0	D	244			a confirmar
 hd4253	5	1895	1895	A Questão Social	Fortunato de Almeida publica A Questão Social.	book	0	D	244			a confirmar
@@ -3780,7 +3780,7 @@ hd4288	5	26 de julho de 1899	1899	A lei da fome	A lei dos cereais protege o trig
 hd4289	5	26 de julho de 1899	1899	Os círculos uninominais	Reforma eleitoral com círculos uninominais.	ballot	0	D	246			a confirmar
 hd4290	5	julho de 1899	1899	O Código das Falências	Entra em vigor o Código das Falências.	scroll	0	D	246	M5 180; OM2 18		auto
 hd4291	5	agosto de 1899	1899	A beneficência	Uma lei financia a beneficência pública.	church	0	D	246			a confirmar
-hd4292	5	setembro de 1899	1899	Nasce José Régio	Nasce o poeta José Régio.	book	0	D	246	DE 145	Os outros livros falam disto perto de dois anos depois; confirmar a data.	auto
+hd4292	5	setembro de 1899	1899	Nasce José Régio	Nasce o poeta José Régio.	book	0	D	246	DE 145	Os outros livros falam disto perto de dois anos depois; confirmar a data. Data a rever: José Régio nasceu em setembro de 1901.	auto
 hd4294	5	18 de novembro de 1899	1899	Congresso republicano	Congresso do Partido Republicano em Lisboa.	ballot	0	D	246			a confirmar
 hd4295	5	26 de novembro de 1899	1899	Republicanos no Porto	Os republicanos ganham no Porto.	ballot	0	D	246	M5 660; M6 233; HG 1949; CH12 3		auto
 hd4296	5	1899	1899	A crise monetária	Eurico de Seabra escreve sobre a crise monetária.	book	0	D	247			a confirmar
@@ -3827,7 +3827,7 @@ hd4346	5	20 de outubro de 1904	1904	Luciano de Castro	José Luciano de Castro fo
 hd4347	5	outubro de 1904	1904	Empréstimos operários	Os círculos operários podem obter empréstimos.	factory	0	D	253			a confirmar
 hd4348	5	16 de novembro de 1904	1904	D. Carlos em Inglaterra	Na visita do rei a Inglaterra é assinado um tratado.	scroll	0	D	253	M4 337; DE 154; FA1 31		auto
 hd4349	5	dezembro de 1904	1904	Seminário de Bragança	Os seminaristas de Bragança revoltam-se.	church	0	D	253	M6 270; M8 336; OM2 ~220		auto
-hd4351	5	1904	1904	Nasce Miguel Torga	Nasce Miguel Torga.	book	0	D	254	M2 296; M5 572; M6 378; OM2 ~234		auto
+hd4351	5	1904	1904	Nasce Miguel Torga	Nasce Miguel Torga.	book	0	D	254	M2 296; M5 572; M6 378; OM2 ~234	Data a rever: Miguel Torga nasceu em agosto de 1907.	auto
 hd4352	5	1 de maio de 1905	1905	A dissidência de Alpoim	José Maria de Alpoim sai do Partido Progressista.	ballot	0	D	254	M6 260; M8 336; OM2 78; RR 787		auto
 hd4353	5	12 de agosto de 1905	1905	Os mendigos de Lisboa	É regulamentada a polícia dos mendigos.	scroll	0	D	254	M2 549; OM2 32; HG 1914		auto
 hd4354	5	29 de agosto de 1905	1905	O ensino secundário	Nova reforma do ensino secundário.	book	0	D	254	M8 336; OM2 ~222; RR 812; HG 1910		auto
@@ -3845,7 +3845,7 @@ hd4364	5	1906	1906	Os Pobres	Raul Brandão publica Os Pobres.	book	0	D	255	M3 10
 hd4365	5	14 de fevereiro de 1907	1907	Liberdade de associação	É reconhecida a liberdade de associação.	scroll	0	D	255			a confirmar
 hd4366	5	março de 1907	1907	A greve académica	Estudantes de Coimbra fazem greve.	flame	0	D	255	M6 281; TG 279; FA6 502		auto
 hd4367	5	11 de abril de 1907	1907	João Franco contra a imprensa	João Franco ataca a imprensa da oposição.	paper	0	D	255	M6 1; OM2 112; RR 824; HG 1908		auto
-hd4370	5	1 de maio de 1907	1907	A Luta	Brito Camacho funda o jornal A Luta.	paper	0	D	255	M6 1; TG 281; FA6 547		auto
+hd4370	5	1 de maio de 1907	1907	A Luta	Brito Camacho funda o jornal A Luta.	paper	0	D	255	M6 1; TG 281; FA6 547	Data a rever: A Luta começou a sair em dezembro de 1906.	auto
 hd4371	5	23 de maio de 1907	1907	Coimbra fechada	O governo fecha as matrículas da universidade.	book	0	D	255	M3 360; M6 284; RR 791; HG 1914		auto
 hd4373	5	6 de junho de 1907	1907	A Câmara de Lisboa dissolvida	João Franco dissolve a Câmara Municipal de Lisboa.	ballot	0	D	256			a confirmar
 hd4376	5	1 de agosto de 1907	1907	Morre Hintze Ribeiro	Morre o chefe do Partido Regenerador.	ballot	0	D	256			a confirmar
@@ -4010,7 +4010,7 @@ hd4568	5	1913	1913	O Código Administrativo	Publica-se um código administrativo
 hd4569	5	4 de setembro de 1913	1913	D. Manuel casa	D. Manuel II casa no exílio.	crown	0	D	275			a confirmar
 hd4570	5	3 de outubro de 1913	1913	As escolas móveis	São criadas escolas móveis para as aldeias sem escola.	book	0	D	275			a confirmar
 hd4572	5	20 de outubro de 1913	1913	Azevedo Coutinho	Falha uma intentona monárquica.	flame	0	D	275	OM2 ~214; RR 823; DE 180	Os outros livros falam disto perto de um ano depois; confirmar a data.	auto
-hd4573	5	23 de outubro de 1913	1913	Nasce Hermínia Silva	Nasce a fadista Hermínia Silva.	book	0	D	275			a confirmar
+hd4573	5	23 de outubro de 1913	1913	Nasce Hermínia Silva	Nasce a fadista Hermínia Silva.	book	0	D	275		Data a rever: Hermínia Silva nasceu em outubro de 1907.	a confirmar
 hd4574	5	10 de novembro de 1913	1913	Nasce Cunhal	Nasce em Coimbra Álvaro Cunhal.	ballot	0	D	275			a confirmar
 hd4575	5	16 de novembro de 1913	1913	Eleições suplementares	Os democráticos vencem as eleições suplementares.	ballot	0	D	275			a confirmar
 hd4576	5	14 de dezembro de 1913	1913	A II Internacional	O Partido Socialista adere à Internacional Socialista.	ballot	0	D	275	HG 1916; 20A 140	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
@@ -4127,7 +4127,7 @@ hd4700	5	9 de março de 1918	1918	O Ministério da Agricultura	É criado o Minis
 hd4702	5	11 de março de 1918	1918	O sufrágio universal	É decretado o sufrágio universal masculino.	ballot	0	D	287			a confirmar
 hd4707	5	abril de 1918	1918	União Republicana	III Congresso da União Republicana.	ballot	0	D	287	DE 227		auto
 hd4708	5	8 de maio de 1918	1918	O depósito legal	A Biblioteca Nacional passa a receber todos os livros publicados.	book	0	D	287	FA2 496; FA3 275		auto
-hd4710	5	29 de junho de 1918	1918	Nasce Magalhães Godinho	Nasce o historiador Vitorino Magalhães Godinho.	book	0	D	288			a confirmar
+hd4710	5	29 de junho de 1918	1918	Nasce Magalhães Godinho	Nasce o historiador Vitorino Magalhães Godinho.	book	0	D	288		Data a rever: Vitorino Magalhães Godinho nasceu a 9 de junho de 1918.	a confirmar
 hd4712	5	12 de julho de 1918	1918	O ensino primário	O ensino primário é descentralizado.	book	0	D	288			a confirmar
 hd4713	5	14 de julho de 1918	1918	Um empréstimo	O governo é autorizado a contrair um empréstimo.	coin	0	D	288			a confirmar
 hd4714	5	18 de julho de 1918	1918	A Cruzada Nun'Álvares	Surge a organização de direita Cruzada Nun'Álvares.	crown	0	D	288	M6 610; M8 ~338; RR 870; FA2 43		auto
@@ -4211,14 +4211,14 @@ hd4810	5	março de 1923	1923	Bombas	Rebentam bombas em Lisboa durante uma greve.
 hd4811	5	15 de maio de 1923	1923	Uma subscrição	Autoriza-se uma subscrição pública.	coin	0	D	298			a confirmar
 hd4813	5	20 de junho de 1923	1923	Lucros para os operários	Projeto de participação dos operários nos lucros.	factory	0	D	299			a confirmar
 hd4814	5	17 de julho de 1923	1923	Mar Alto	A censura de uma peça de António Ferro provoca protesto.	book	0	D	299	M6 59; M8 ~338; OM2 ~216; RR 852		auto
-hd4815	5	26 de julho de 1923	1923	O cardeal-patriarca	D. António Mendes Belo é feito cardeal.	church	0	D	299			a confirmar
+hd4815	5	26 de julho de 1923	1923	O cardeal-patriarca	D. António Mendes Belo é feito cardeal.	church	0	D	299		Data a rever: D. António Mendes Belo foi feito cardeal em 1914.	a confirmar
 hd4817	5	10 de novembro de 1923	1923	Congresso comunista	I Congresso do PCP.	ballot	0	D	299			a confirmar
 hd4818	5	15 de novembro de 1923	1923	Afonso Costa recusa	Afonso Costa desiste de formar governo.	ballot	0	D	299	DE 115		auto
 hd4820	5	16 de dezembro de 1923	1923	Futebol	Portugal perde de novo com a Espanha.	flag	0	D	299			a confirmar
 hd4821	5	18 de dezembro de 1923	1923	Álvaro de Castro	Forma-se um governo de Álvaro de Castro.	ballot	0	D	299	M6 1; M8 ~338; OM2 250; DE 20		auto
 hd4822	5	1923	1923	Raul Brandão	Raul Brandão publica O Gebo e a Sombra e Os Pescadores.	book	0	D	299	M4 340; M5 ~7; M6 656; M7 131		auto
 hd4823	5	28 de janeiro de 1924	1924	Morre Teófilo Braga	Morre Teófilo Braga.	book	0	D	300	M3 392; OM2 369; DE 38		auto
-hd4824	5	10 de fevereiro de 1924	1924	Sacadura sai	Sacadura Cabral deixa a Marinha.	plane	0	D	300	OM2 ~235; DE 196		auto
+hd4824	5	10 de fevereiro de 1924	1924	Sacadura sai	Sacadura Cabral deixa a Marinha.	plane	0	D	300	OM2 ~235; DE 196	Data a rever: Sacadura Cabral desapareceu no mar do Norte em novembro de 1924.	auto
 hd4825	5	22 de fevereiro de 1924	1924	Manifestação	Grande manifestação em Lisboa.	flag	0	D	300			a confirmar
 hd4826	5	27 de fevereiro de 1924	1924	A psiquiatria	Reorganiza-se a cadeira de psiquiatria.	book	0	D	300	OM2 ~234		auto
 hd4827	5	fevereiro-março de 1924	1924	Banqueiros	Nomes da banca e do comércio envolvem-se em escândalos.	coin	0	D	300	M3 486; M5 654; M6 656; OM2 ~209		auto
