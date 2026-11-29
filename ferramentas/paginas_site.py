@@ -244,7 +244,7 @@ def caminhos(M, PORQUE):
             pth = raiz / ux_; pth.mkdir(parents=True, exist_ok=True)
             (pth / 'index.html').write_text(pagina('../../', f'O que ver entre {x} e {y}', d2, '\n'.join(c2), ux_, ld2, next((m['img'] for _, m in esc if m.get('img')), None)), encoding='utf-8')
             urls.append(ux_); lista.append((x, y, ux_, len(esc)))
-    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais. Vais por autoestrada? Vê as <a href="../estradas/">estradas, saída a saída</a>.</p>', '<ul>'] + \
+    corpo = ['<h2>Caminhos</h2>', '<p class="lead">O que ver entre duas terras, pela ordem em que o encontras. Escolhe a tua ida ou abre o mapa e escreve de onde partes e para onde vais. Vais por autoestrada? Vê as <a href="../estradas/">estradas, saída a saída</a>. Queres um dia inteiro? Vê os <a href="../roteiros/">roteiros de um dia</a>.</p>', '<ul>'] + \
             [f'<li><a href="../{u}">{e(x)} → {e(y)}</a> <span class="note">· {n} sítios</span></li>' for x, y, u, n in sorted(lista, key=lambda r: (norm(r[0]), norm(r[1])))] + ['</ul>']
     (raiz / 'caminhos').mkdir(exist_ok=True)
     (raiz / 'caminhos' / 'index.html').write_text(pagina('../', 'Caminhos', 'O que ver entre duas terras de Portugal: património classificado perto do caminho, pela ordem em que o encontras.', '\n'.join(corpo), 'caminhos/'), encoding='utf-8')
@@ -846,11 +846,15 @@ def main():
     urls += paginas_seo.gerar(raiz, M, pagina, e, slug, norm, curto, SITE)
     import paginas_zonas  # temas por zona e estações de comboio (24 nov 2026, blocos 10 e 11)
     urls += paginas_zonas.gerar(raiz, M, pagina, e, slug, norm, curto, SITE, PORQUE, CIDADES)
+    try:  # roteiros de um dia a partir dos guias de viagem (ferramentas/roteiros_guias_site.py, 28 nov 2026)
+        urls += (raiz / 'dados' / 'roteiros' / 'paginas.txt').read_text(encoding='utf-8').split()
+    except OSError:
+        pass
     try:  # «A tua rua», «As ruas de <concelho>», «A rua mais…» e as ruas com história (ferramentas/ruas_pais_site.py, 26 nov 2026)
         urls += (raiz / 'dados' / 'ruas' / 'paginas.txt').read_text(encoding='utf-8').split()
     except OSError:
         pass
-    urls = ['', 'sobre/',  'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/', 'neste-dia/'] + [x for x in ('estradas/', 'paragens/', 'zonas/', 'estacoes/') if x in urls] + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/', 'zonas/', 'estacoes/'})
+    urls = ['', 'sobre/',  'contacto/', 'contribuir/', 'privacidade/', 'terras/', 'caminhos/', 'series/', 'fim-de-semana/', 'neste-dia/', 'tradicoes/'] + [x for x in ('estradas/', 'paragens/', 'zonas/', 'estacoes/') if x in urls] + sorted(set(urls) - {'caminhos/', 'series/', 'estradas/', 'paragens/', 'zonas/', 'estacoes/'})
     (raiz / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
                                       ''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     print(f'Páginas: {len(lista)} terras, {sum(len(v) for v in MONT.por_conc.values()) if MONT.ok else 0} freguesias, {sum(1 for m in M if "url" in m)} locais; sitemap com {len(urls)} endereços.' + ('' if PUBLICO else ' (com noindex)'))

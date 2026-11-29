@@ -40,8 +40,8 @@ hd30	0	188	188	Comunidades cristãs	Já não há só cristãos isolados: surgem 
 0.22	0	Século III	254	Os primeiros cristãos	Uma carta de S. Cipriano mostra comunidades cristãs já com bispos na Hispânia. As primeiras notícias seguras do atual território português, os bispos de Ossónoba e de Évora, surgem por volta do ano 300, no Concílio de Elvira.	church	0			M1 284, 286	Data revista: a versão anterior dizia c. 185; o vol. I do Mattoso só dá notícias seguras a partir do século III.	
 hd32	0	288	288	As cinco províncias	Diocleciano reorganiza a Hispânia em cinco províncias, entre elas a Lusitânia e a Galécia.	map	0	D	10	M1 ~243; M8 61; HG Século IV		auto
 0.24	0	297	297	A Galécia	O Noroeste torna-se uma província à parte, onde Braga é um dos centros principais.	map	0	D	10	M1 ~243; HG Século IV; DE 131		
-hd36	0	297	297	Contra o priscilianismo	A Igreja começa a reprimir os seguidores de Prisciliano.	church	0	D	10			a confirmar
-hd37	0	297	297	O Concílio de Saragoça	O primeiro concílio de Saragoça condena o priscilianismo, caminho que levará à execução dos seus chefes.	church	0	D	10	M3 310; M7 574		auto
+hd36	0	297	297	Contra o priscilianismo	A Igreja começa a reprimir os seguidores de Prisciliano.	church	0	D	10		Data a rever: o I Concílio de Saragoça, contra os priscilianistas, é de 380.	a confirmar
+hd37	0	297	297	O Concílio de Saragoça	O primeiro concílio de Saragoça condena o priscilianismo, caminho que levará à execução dos seus chefes.	church	0	D	10	M3 310; M7 574	Data a rever: o I Concílio de Saragoça costuma ser datado de 380.	auto
 0.65	0	303–305	303	A perseguição de Diocleciano	O imperador Diocleciano manda perseguir os cristãos. Há mártires também na Península Ibérica.	flame	0	D	10	HG Século IV; DE 131		
 0.25	0	c. 380	380	Prisciliano	As ideias do bispo Prisciliano espalham-se pelo Noroeste e são perseguidas pela Igreja.	church	0		11	M1 ~287, 288, 289		
 0.26	0	409	409	Os povos germânicos	Suevos, Vândalos e Alanos atravessam os Pirenéus e espalham-se pela Península.	swords	1	D	10	M1 289, ~305; RR 1166; HG 409-411; FA1 ~78		
@@ -93,7 +93,7 @@ hd86	0	850	850	Ordonho I	O rei asturiano Ordonho I leva o reino até à Galiza e
 hd87	0	910	910	Afonso III das Astúrias	No reinado de Afonso III, a fronteira cristã chega ao Mondego e são repovoadas Portucale, Coimbra, Viseu e Lamego.	crown	0	D	14	M1 ~451; RR 36		auto
 hd90	0	910	910	A partilha de 910	Os filhos de Afonso III dividem o reino. Ordonho fica com a Galiza, apoiado pelos condes portucalenses.	crown	0	D	14	M1 536		auto
 hd91	0	913	913	Ordonho II em Évora	O rei Ordonho II faz uma expedição até Évora.	swords	0	D	14	M1 ~402; M8 63		auto
-hd92	0	916	916	Valdejunquera	Abd al-Rahman III responde e derrota Ordonho II em Valdejunquera.	swords	0	D	14	M1 ~422; M8 63		auto
+hd92	0	916	916	Valdejunquera	Abd al-Rahman III responde e derrota Ordonho II em Valdejunquera.	swords	0	D	14	M1 ~422; M8 63	Data a rever: Valdejunquera costuma ser datada de 920.	auto
 hd93	0	924	924	A liturgia moçárabe	Um legado do papa reconhece a liturgia visigótica conservada pelos moçárabes.	church	0	D	14			a confirmar
 0.46	0	929	929	O Califado de Córdova	Abd al-Rahman III proclama-se califa. O al-Andalus vive o seu apogeu.	arch	0			M1 418, 423, 536; RR 66, 1166; HG 711		
 0.47	0	950	950	Mumadona Dias	A condessa reparte as terras pelos filhos e funda em Guimarães um mosteiro e um castelo.	castle	0	D	14	M1 533, ~537		
@@ -108,7 +108,7 @@ hd104	0	982	982	Bermudo II	Os condes galegos escolhem Bermudo II, ungido rei em 
 0.48	0	987	987	Almançor em Coimbra	Almançor conquista Coimbra e a fronteira recua para o Douro.	flame	0		15	M1 ~503, ~539		
 hd105	0	987	987	Revolta vencida	Gonçalo Mendes revolta-se contra Bermudo II e é derrotado.	flame	0	D	15	M1 ~539; M8 296		auto
 0.49	0	997	997	Almançor	O chefe militar de Córdova faz razias no Norte cristão e saqueia Santiago de Compostela.	flame	1			M1 423, ~503; RR 67		
-hd106	0	999	999	Morre Mumadona	Por esta altura morre Mumadona Dias.	church	0	D	15	M1 ~537		auto
+hd106	0	999	999	Morre Mumadona	Por esta altura morre Mumadona Dias.	church	0	D	15	M1 ~537	Data a rever: Mumadona terá morrido por volta de 968.	auto
 0.50	0	1028	1028	O cerco de Viseu	Afonso V de Leão morre a cercar Viseu.	castle	0	D	15	M1 538, 541		
 0.63	0	1031	1031	As taifas	O califado de Córdova desaparece e o al-Andalus parte-se em pequenos reinos rivais. A oeste, o mais forte é a taifa de Badajoz.	map	0			OM1 56; RR 1166; DE 264		
 0.51	0	1035	1035	A batalha de César	Bermudo III derrota os muçulmanos em território hoje português.	swords	0	D	15			
@@ -491,7 +491,7 @@ hd564	1	1411	1411	O primeiro engenho de papel	É dada licença para um engenho d
 hd565	1	1412	1412	D. Duarte no governo	D. Duarte começa a governar ao lado do pai.	crown	0	D	58			a confirmar
 hd566	1	1412	1412	Granada	D. João I oferece-se para ajudar na conquista de Granada.	swords	0	D	58			a confirmar
 hd567	1	1412	1412	Falta pão	Uma crise de cereais traz carestia e fome.	bell	0	D	58			a confirmar
-hd568	1	1412	1412	O livro de D. Duarte	D. Duarte escreve o Livro da Ensinança de Bem Cavalgar Toda a Sela.	book	0	D	58			a confirmar
+hd568	1	1412	1412	O livro de D. Duarte	D. Duarte escreve o Livro da Ensinança de Bem Cavalgar Toda a Sela.	book	0	D	58		Data a rever: o Livro da Ensinança é geralmente datado dos anos 1430 e ficou inacabado em 1438.	a confirmar
 hd569	1	1413	1413	Espiões em Ceuta	O prior do Hospital passa por Ceuta e traz informações que animam o rei a atacar.	ship	0	D	58			a confirmar
 hd570	1	1414	1414	Proibido vender aos mouros	Fica proibido levar alimentos e outros bens para terras de mouros.	scroll	0	D	58			a confirmar
 hd571	1	1414	1414	Preparativos secretos	Os infantes preparam em segredo a expedição contra Ceuta.	ship	0	D	58			a confirmar
@@ -529,11 +529,11 @@ hd608	1	1422	1422	Sesmarias do infante	D. Henrique pode dar terras suas e da Ord
 hd609	1	1422	1422	O rol dos besteiros	É reformado o rol dos besteiros do conto, que mostra quantos moradores tinha cada terra.	scroll	0	D	60	M2 350; RR 1051; FA3 ~240		auto
 hd611	1	1424	1424	Grã-Canária	Uma frota de D. Henrique tenta, sem êxito, conquistar a Grã-Canária.	ship	0	D	60	M8 308; FA2 91; FA3 ~759		auto
 hd612	1	1424	1424	As Canárias e o papa	O papa reconhece direitos a Portugal sobre as ilhas das Canárias ainda não cristianizadas.	church	0	D	60	M8 308		auto
-hd613	1	1424	1424	As Sete Partidas	O infante D. Pedro parte numa longa viagem pela Europa, que dura quatro anos.	map	0	D	60			a confirmar
+hd613	1	1424	1424	As Sete Partidas	O infante D. Pedro parte numa longa viagem pela Europa, que dura quatro anos.	map	0	D	60		Data a rever: a partida do infante D. Pedro é geralmente datada de 1425.	a confirmar
 hd614	1	1424	1424	A carta de Pizzigano	Uma carta náutica italiana mostra as costas da Europa e de África e as ilhas atlânticas.	map	0	D	60			a confirmar
 hd616	1	1425	1425	Mais Canárias	Nova expedição às Canárias.	ship	0	D	60			a confirmar
 hd617	1	1425	1425	Povoar a Madeira	Começa o povoamento efetivo da Madeira e do Porto Santo.	ship	0	D	60			a confirmar
-hd618	1	1425	1425	A carta de Bruges	O infante D. Pedro escreve a D. Duarte uma carta com conselhos de governo.	paper	0	D	60			a confirmar
+hd618	1	1425	1425	A carta de Bruges	O infante D. Pedro escreve a D. Duarte uma carta com conselhos de governo.	paper	0	D	60		Data a rever: a Carta de Bruges é geralmente datada de 1426.	a confirmar
 hd619	1	1426	1426	O papa queixa-se	O papa estranha que os bispos não reajam às interferências do rei.	church	0	D	60			a confirmar
 hd620	1	1426	1426	Concílio de Braga	Reúne-se em Braga um concílio em defesa das liberdades da Igreja.	church	0	D	60			a confirmar
 hd621	1	1426	1426	Gonçalo Velho	Frei Gonçalo Velho navega pela costa africana.	ship	0	D	61	FA3 766		auto
@@ -576,7 +576,7 @@ hd659	1	1436	1436	Bula sobre Marrocos	O papa estimula a conquista de Marrocos e 
 hd660	1	1436	1436	Fome	Nova crise de cereais.	bell	0	D	62			a confirmar
 1.79	1	1437	1437	O desastre de Tânger	O ataque a Tânger falha e o infante D. Fernando fica refém, até morrer em Fez.	swords	1	D	62	M2 ~330, ~526; OM1 ~191, ~292; RR 215, 256; DE 319, 414		
 hd662	1	1437	1437	O Leal Conselheiro	D. Duarte escreve o Leal Conselheiro.	book	0	D	63			a confirmar
-1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0	D	63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62		
+1.80	1	1438	1438	A regência de D. Pedro	Com o rei criança, o infante D. Pedro governa o reino.	crown	0	D	63	M2 ~502, 513; M3 74; OM1 ~193, ~203; RR 220; DE 92, 414; FA2 62	Data a rever: D. Pedro foi entregue a regência pelas Cortes de Lisboa no fim de 1439.	
 hd663	1	1438	1438	D. Fernando em Fez	O infante D. Fernando, refém, é levado para Fez.	castle	0	D	63			a confirmar
 hd664	1	1438	1438	As Cortes de Leiria	As Cortes discutem o que fazer depois de Tânger: devolver Ceuta ou deixar o infante cativo.	ballot	0	D	63			a confirmar
 hd665	1	1438	1438	Morre D. Duarte	D. Duarte morre em Tomar, provavelmente de peste.	crown	0	D	63			a confirmar
@@ -625,7 +625,7 @@ hd713	1	1445	1445	Cabo dos Mastros	Álvaro Fernandes chega ao cabo dos Mastros.	
 hd714	1	1445	1445	Pelo Rio do Ouro	João Fernandes entra pelo Rio do Ouro à procura de notícias do Preste João.	map	0	D	66	FA2 78		auto
 hd716	1	1445	1445	Gonçalo de Sintra	Gonçalo de Sintra descobre uma angra onde morre a combater.	ship	0	D	66	FA3 766		auto
 hd717	1	1445	1445	Rendas para Ceuta	O papa dá rendas de outras igrejas à de Ceuta.	church	0	D	66	HG 1514		auto
-hd718	1	1445	1445	O rio Gâmbia	Vicente Dias leva Cadamosto e chega ao rio Gâmbia.	ship	0	D	66	FA2 79; FA3 214		auto
+hd718	1	1445	1445	O rio Gâmbia	Vicente Dias leva Cadamosto e chega ao rio Gâmbia.	ship	0	D	66	FA2 79; FA3 214	Data a rever: as viagens de Cadamosto à Gâmbia são de 1455–1456.	auto
 hd719	1	1445	1445	O pastel	D. Henrique recebe o monopólio vitalício do pastel, planta para tingir.	coin	0	D	66			a confirmar
 hd720	1	1445	1445	Tider	Uma expedição sai de Lagos contra a ilha de Tider.	swords	0	D	66	FA3 766		auto
 hd721	1	1445	1445	Governador de Ceuta	O conde de Arraiolos torna-se governador de Ceuta.	castle	0	D	66			a confirmar
@@ -714,9 +714,9 @@ hd831	1	1461	1461	Cabo de Santana	Pedro de Sintra chega ao cabo de Santana.	ship
 hd832	1	1461	1461	Santa Luzia e S. Nicolau	Diogo Afonso descobre mais ilhas de Cabo Verde.	map	0	D	72			a confirmar
 hd833	1	1462	1462	Povoar Santiago	Começa o povoamento da ilha de Santiago, com escravos trazidos da Guiné.	ship	0	D	72			a confirmar
 hd834	1	1462	1462	Santo Antão e S. Vicente	São descobertas as ilhas de Santo Antão e São Vicente.	map	0	D	72			a confirmar
-hd836	1	1462	1462	Nasce Albuquerque	Nasce Afonso de Albuquerque.	crown	0	D	72			a confirmar
+hd836	1	1462	1462	Nasce Albuquerque	Nasce Afonso de Albuquerque.	crown	0	D	72		Data a rever: o nascimento de Afonso de Albuquerque é muitas vezes datado de 1453.	a confirmar
 hd837	1	1463	1463	Crónica de D. Pedro de Meneses	Zurara escreve a crónica do primeiro capitão de Ceuta.	book	0	D	72			a confirmar
-hd839	1	1463	1463	A Navigazione	Cadamosto publica o relato das suas viagens.	book	0	D	72			a confirmar
+hd839	1	1463	1463	A Navigazione	Cadamosto publica o relato das suas viagens.	book	0	D	72		Data a rever: o relato de Cadamosto foi escrito por volta de 1463, mas só impresso em 1507.	a confirmar
 hd840	1	1463	1463	O trato de Arguim	A feitoria do comércio de Arguim passa de Lagos para Lisboa.	ship	0	D	72	M8 308; HG 1468		auto
 hd841	1	1463	1463	Nova expedição	D. Afonso V parte para Marrocos com o irmão.	ship	0	D	72			a confirmar
 hd842	1	1464	1464	Tânger outra vez	Falha nova tentativa de conquistar Tânger.	swords	0	D	72			a confirmar
@@ -747,7 +747,7 @@ hd869	1	1472	1472	Fome	Crise de cereais e fome.	bell	0	D	73			a confirmar
 hd870	1	1473	1473	As Desertas	O duque de Viseu recebe as Desertas e o Porto Santo.	map	0	D	73			a confirmar
 hd871	1	1473	1473	Fernão Gomes	É prolongado o arrendamento do comércio da Guiné a Fernão Gomes.	ship	0	D	73	OM1 ~306		auto
 hd872	1	1473	1473	Larache	O duque de Guimarães recebe Larache, no Norte de África.	castle	0	D	73			a confirmar
-hd874	1	1473	1473	O casamento de D. João	Acerta-se o casamento do príncipe D. João com D. Leonor.	crown	0	D	73	M8 310; OM1 ~306		auto
+hd874	1	1473	1473	O casamento de D. João	Acerta-se o casamento do príncipe D. João com D. Leonor.	crown	0	D	73	M8 310; OM1 ~306	Data a rever: o casamento do príncipe D. João com D. Leonor celebrou-se em 1471.	auto
 hd875	1	1473	1473	Moços no Estudo	O Estudo de Lisboa tem 41 moços pagos pelo rei.	book	0	D	73	M2 424; RR 1054; DE 353		auto
 hd876	1	1473	1473	O Gabão	Lopo Gonçalves descobre o rio Gabão e o cabo com o seu nome.	ship	0	D	73	OM1 ~306	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd877	1	1474	1474	Ilhas por achar	Fernão Teles recebe as ilhas que viesse a encontrar no oceano.	map	0	D	73	FA2 111		auto
@@ -799,7 +799,7 @@ hd933	2	1482	1482	O Pico	Josse van Huerter recebe a capitania do Pico.	map	0	D	7
 2.03	2	1483	1483	Diogo Cão no Congo	Diogo Cão chega à foz do rio Congo e ergue padrões de pedra na costa.	ship	1	D	78	M3 ~42; OM1 308; TG 26; DE 420; FA2 149, 150		
 2.04	2	1483	1483	O duque de Bragança	O duque de Bragança é executado em Évora por traição.	swords	0	D	78	M3 25, ~28; OM1 ~296; RR 150, 218; TG 25, 40; FA2 143		
 hd935	2	1483	1483	Almeirim	D. João II encontra-se em Almeirim com o duque de Bragança.	crown	0	D	78			a confirmar
-hd936	2	1483	1483	Novas descobertas	Fernão Dulmo, capitão da Terceira, é autorizado a procurar novas terras no Atlântico.	ship	0	D	78			a confirmar
+hd936	2	1483	1483	Novas descobertas	Fernão Dulmo, capitão da Terceira, é autorizado a procurar novas terras no Atlântico.	ship	0	D	78		Data a rever: a carta régia que autoriza Fernão Dulmo é geralmente datada de 1486.	a confirmar
 hd938	2	1483	1483	São Jorge	João Vaz Corte-Real recebe a capitania de São Jorge, nos Açores.	map	0	D	78	FA2 230		auto
 hd939	2	1483	1483	Bispo de Ceuta	Francisco Justo Baldino torna-se bispo de Ceuta.	church	0	D	78			a confirmar
 hd940	2	1483	1483	Almirante	Pêro de Albuquerque é feito almirante do reino.	ship	0	D	78			a confirmar
@@ -830,7 +830,7 @@ hd964	2	1487	1487	Fim do beneplácito	É abolido o beneplácito régio.	church	0
 hd965	2	1487	1487	Tombuctu	Dois portugueses chegam a Tombuctu, no interior de África.	map	0	D	78			a confirmar
 hd969	2	1487	1487	O açúcar e os couros	A coroa reserva o exclusivo da exportação do açúcar para o Levante.	coin	0	D	78	FA3 550		auto
 2.07	2	1488	1488	Boa Esperança	Bartolomeu Dias dobra o extremo sul de África e abre o caminho para o Índico.	ship	1	D	78	M3 44, ~336; OM1 ~309, ~314; RR 297, 1174; HG 1519; TG 26, 110; FA2 154		
-hd971	2	1488	1488	A carta de Andrea Bianco	Um mapa italiano regista as descobertas portuguesas.	map	0	D	78			a confirmar
+hd971	2	1488	1488	A carta de Andrea Bianco	Um mapa italiano regista as descobertas portuguesas.	map	0	D	78		Data a rever: a carta conhecida de Andrea Bianco é de 1448.	a confirmar
 hd973	2	1488	1488	Safim	D. João II renova o tratado de paz com Safim.	scroll	0	D	79			a confirmar
 hd974	2	1489	1489	O Tratado de Confissom	Imprime-se em Chaves o mais antigo livro em português.	book	0	D	79	M3 357; M8 310		auto
 hd975	2	1489	1489	A Graciosa	Começa a fortaleza da Graciosa, junto a Larache.	castle	0	D	79	M3 106; RR 298; TG 26; DE 228		auto
@@ -906,7 +906,7 @@ hd1052	2	1500	1500	Os estatutos da universidade	D. Manuel dá novos estatutos à
 hd1054	2	1501	1501	O Livro de Marinharia	André Pires escreve um livro de marinharia.	book	0	D	82			a confirmar
 hd1056	2	1501	1501	João da Nova	A terceira armada da Índia parte com João da Nova.	ship	0	D	82	CH5 616		auto
 hd1057	2	1501	1501	Ajuda a Veneza	D. Manuel manda uma frota ajudar Veneza contra os Turcos.	ship	0	D	82	M3 ~528; OM1 ~317; DE 45; FA2 231		auto
-hd1058	2	1501	1501	D. Manuel casa de novo	D. Manuel casa com a infanta D. Maria.	crown	0	D	82			a confirmar
+hd1058	2	1501	1501	D. Manuel casa de novo	D. Manuel casa com a infanta D. Maria.	crown	0	D	82		Data a rever: o casamento de D. Manuel com D. Maria celebrou-se em 1500.	a confirmar
 hd1061	2	1501	1501	O Brasil anunciado	D. Manuel comunica aos Reis Católicos a descoberta do Brasil.	paper	0	D	83	FA2 190		auto
 hd1062	2	1501	1501	Grão Vasco em Viseu	Vasco Fernandes pinta o retábulo da Sé de Viseu.	church	0	D	83			a confirmar
 2.13	2	1502	1502	Os Jerónimos	Começa a construção do mosteiro de Santa Maria de Belém, joia do manuelino.	church	1		83	M3 435; RR 293	Só dois dos livros consultados datam o início da obra.	
@@ -1008,7 +1008,7 @@ hd1163	2	1512	1512	Vélez	Portugal e Castela demarcam Vélez.	map	0	D	86	FA2 283
 hd1164	2	1512	1512	O Velho da Horta	Gil Vicente apresenta o Velho da Horta.	book	0	D	86	HG 1582; FA2 149		auto
 hd1165	2	1512	1512	Quíloa e Melinde	São extintas as feitorias de Quíloa e Melinde.	ship	0	D	86	OM1 ~340		auto
 hd1166	2	1512	1512	O Sião	António de Miranda de Azevedo leva uma embaixada ao Sião.	ship	0	D	86			a confirmar
-hd1167	2	1512	1512	Nasce o cardeal D. Henrique	Nasce em Évora o infante D. Henrique, futuro rei.	church	0	D	87			a confirmar
+hd1167	2	1512	1512	Nasce o cardeal D. Henrique	Nasce em Évora o infante D. Henrique, futuro rei.	church	0	D	87		Local a rever: o cardeal D. Henrique é geralmente dado como nascido em Lisboa, a 31 de janeiro de 1512.	a confirmar
 hd1168	2	1512	1512	Rui de Pina	Rui de Pina escreve a Crónica de D. Duarte.	book	0	D	87	HG 1867; DE 424		auto
 2.52	2	1513	1513	Azamor	Uma grande armada conquista Azamor, na costa atlântica de Marrocos.	castle	0	D	87	M3 48; OM1 ~302; RR 1175; DE 337; FA2 261		
 hd1170	2	1513	1513	O mar Vermelho	Albuquerque entra no mar Vermelho.	ship	0	D	87	OM1 ~320; HG 1502		auto
@@ -1031,11 +1031,11 @@ hd1188	2	1514	1514	Pesos e medidas	As medidas do reino são uniformizadas pelas 
 hd1189	2	1514	1514	Crónica de D. Afonso III	Rui de Pina escreve a crónica de D. Afonso III.	book	0	D	88			a confirmar
 hd1190	2	1514	1514	O Monomotapa	António Fernandes chega aos reinos do Monomotapa.	map	0	D	88	OM1 321		auto
 2.20	2	1515	1515	Ormuz e Belém	Albuquerque toma Ormuz; em Lisboa começa a Torre de Belém.	castle	0	D	88	M3 342, 525; OM1 282, ~326; RR 305, 1175; HG 1519; DE 424; FA2 272		
-hd1191	2	1515	1515	Na corte da Etiópia	A embaixada de D. Rodrigo de Lima chega à corte do negus.	crown	0	D	88			a confirmar
+hd1191	2	1515	1515	Na corte da Etiópia	A embaixada de D. Rodrigo de Lima chega à corte do negus.	crown	0	D	88		Data a rever: a embaixada de D. Rodrigo de Lima só chegou à corte da Etiópia em 1520.	a confirmar
 hd1193	2	1515	1515	Lopo Soares em Goa	Lopo Soares de Albergaria chega a Goa.	ship	0	D	88	RR 305; DE 114; FA2 276		auto
 hd1194	2	1515	1515	Morre Albuquerque	Afonso de Albuquerque morre à vista de Goa.	helmet	0	D	88			a confirmar
 hd1195	2	1515	1515	Lopo Soares governa	Lopo Soares assume o governo da Índia.	crown	0	D	88	RR 305; FA2 276		auto
-hd1196	2	1515	1515	Mofina Mendes	Gil Vicente apresenta Quem Tem Farelos? e o Auto da Mofina Mendes.	book	0	D	88	DE 267; FA3 234		auto
+hd1196	2	1515	1515	Mofina Mendes	Gil Vicente apresenta Quem Tem Farelos? e o Auto da Mofina Mendes.	book	0	D	88	DE 267; FA3 234	Data a rever: o Auto da Mofina Mendes é geralmente datado de 1534.	auto
 hd1198	2	1515	1515	Acenheiro	Cristóvão Rodrigues Acenheiro escreve uma crónica dos reis.	book	0	D	88	DE 424		auto
 hd1199	2	1515	1515	Sá de Miranda	Sá de Miranda escreve os seus primeiros versos.	book	0	D	88	DE 424		auto
 2.53	2	1516	1516	O Cancioneiro Geral	Garcia de Resende publica o Cancioneiro Geral, com centenas de poemas da corte do século XV.	book	0			M3 357; DE 172, 194; FA3 265		
@@ -1145,8 +1145,8 @@ hd1304	2	1534	1534	O mapa de Gaspar Viegas	Gaspar Viegas desenha a costa do Bras
 hd1305	2	1534	1534	As cartas de doação	São passadas as cartas de doação das primeiras capitanias.	scroll	0	D	92	M3 398; HG 1563; DE 220; FA2 332		auto
 hd1306	2	1534	1534	Garcia da Orta parte	Garcia da Orta parte para Goa como físico.	ship	0	D	92	M3 ~37; OM1 ~331; RR 1067; HG 1563		auto
 hd1307	2	1534	1534	Nasce Anchieta	Nasce nas Canárias o padre José de Anchieta.	church	0	D	92			a confirmar
-hd1308	2	1534	1534	Ilhéus	Vasco Fernandes Coutinho recebe a capitania de Ilhéus.	map	0	D	92			a confirmar
-hd1309	2	1534	1534	O bispado de São Salvador	O papa cria um bispado no Congo.	church	0	D	92			a confirmar
+hd1308	2	1534	1534	Ilhéus	Vasco Fernandes Coutinho recebe a capitania de Ilhéus.	map	0	D	92		A rever: a capitania de Vasco Fernandes Coutinho foi a do Espírito Santo; a de Ilhéus foi de Jorge de Figueiredo Correia.	a confirmar
+hd1309	2	1534	1534	O bispado de São Salvador	O papa cria um bispado no Congo.	church	0	D	92		Data a rever: a diocese de São Salvador do Congo é de 1596; em 1534 o Congo ficou na diocese de São Tomé.	a confirmar
 hd1310	2	1534	1534	Oratio pro Rostris	André de Resende pronuncia um discurso célebre na universidade.	book	0	D	92	M3 236; DE 164		auto
 hd1311	2	1535	1535	A fortaleza de Diu	O sultão do Guzerate deixa os portugueses construir uma fortaleza em Diu.	castle	0	D	92			a confirmar
 hd1312	2	1535	1535	Os colégios de Coimbra	Frei Brás de Barros funda dois colégios em Coimbra.	book	0	D	92	M3 386		auto
@@ -1173,10 +1173,10 @@ hd1332	2	1538	1538	Os capítulos das Cortes	Imprimem-se os capítulos das Cortes
 hd1334	2	1538	1538	Diogo de Gouveia	Diogo de Gouveia Júnior é reitor da Universidade de Paris.	book	0	D	93			a confirmar
 hd1335	2	1539	1539	O inquisidor-mor	O Santo Ofício começa a atuar em Lisboa; o cardeal D. Henrique é inquisidor-mor.	church	0	D	93			a confirmar
 hd1336	2	1539	1539	Corso na Guiné	Corsários franceses atacam na costa da Guiné.	ship	0	D	93			a confirmar
-hd1337	2	1539	1539	Nagasáqui	Fundação de uma feitoria em Nagasáqui, segundo o Em Datas.	ship	0	D	93			a confirmar
+hd1337	2	1539	1539	Nagasáqui	Fundação de uma feitoria em Nagasáqui, segundo o Em Datas.	ship	0	D	93		Data a rever: os portugueses chegaram ao Japão em 1543, e Nagasáqui abriu-se ao comércio português em 1571.	a confirmar
 hd1338	2	1539	1539	A Peregrinação começa	Fernão Mendes Pinto começa as suas viagens pelo Extremo Oriente.	ship	0	D	93	M3 418	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
 hd1339	2	1539	1539	A Casa dos Vinte e Quatro	É reformado o regimento da Casa dos Vinte e Quatro.	scroll	0	D	93	M3 310; FA3 209		auto
-hd1340	2	1539	1539	Morre Nuno da Cunha	D. Nuno da Cunha morre num naufrágio.	ship	0	D	93			a confirmar
+hd1340	2	1539	1539	Morre Nuno da Cunha	D. Nuno da Cunha morre num naufrágio.	ship	0	D	93		A rever: Nuno da Cunha morreu de doença na viagem de regresso e foi sepultado no mar, não num naufrágio.	a confirmar
 hd1341	2	1539	1539	Damião de Góis	Damião de Góis escreve sobre os feitos na Índia.	book	0	D	93	DE 110; M3 17		auto
 hd1342	2	1539	1539	Ascensão	A ilha de Ascensão recebe foral.	scroll	0	D	93			a confirmar
 hd1343	2	1539	1539	António Luís	António Luís publica uma obra de medicina.	book	0	D	93			a confirmar
@@ -1198,7 +1198,7 @@ hd1357	2	1541	1541	Cristóvão da Gama na Etiópia	Cristóvão da Gama leva sold
 hd1359	2	1541	1541	Inquisição no Porto	É criado o tribunal do Santo Ofício no Porto.	church	0	D	94			a confirmar
 hd1360	2	1541	1541	O mar Vermelho	Estêvão da Gama explora o litoral africano do mar Vermelho.	ship	0	D	94	M3 395; OM1 ~328; RR 1176		auto
 hd1361	2	1541	1541	Santa Cruz perdida	Os portugueses perdem Santa Cruz do cabo de Guer.	flag	0	D	94	M3 35; OM1 ~303; RR 314; HG 1541		auto
-hd1362	2	1541	1541	Miranda do Douro	É criado o bispado de Miranda do Douro.	church	0	D	94			a confirmar
+hd1362	2	1541	1541	Miranda do Douro	É criado o bispado de Miranda do Douro.	church	0	D	94		Data a rever: a bula que cria o bispado de Miranda é geralmente datada de 1545.	a confirmar
 hd1363	2	1541	1541	As igrejas de África	O papa autoriza demolir as igrejas das praças abandonadas em África.	church	0	D	94	FA2 340		auto
 hd1364	2	1541	1541	O roteiro do mar Roxo	D. João de Castro escreve o roteiro de Goa a Suez.	book	0	D	94	M3 395; OM1 ~328; FA2 352; CH9 632		auto
 hd1366	2	1542	1542	Francisco Xavier em Goa	S. Francisco Xavier chega a Goa.	church	0	D	94			a confirmar
@@ -1228,11 +1228,11 @@ hd1392	2	1544	1544	Entre Carlos V e Francisco I	Portugal participa numa convenç
 hd1393	2	1544	1544	O Paço das Escolas	A universidade recebe novos estatutos e junta as faculdades no Paço das Escolas.	book	0	D	94	M3 386		auto
 hd1394	2	1544	1544	Contra os mendigos	Novo alvará contra a mendicidade.	scroll	0	D	94			a confirmar
 hd1396	2	1545	1545	Damião de Góis regressa	Damião de Góis volta a Portugal e torna-se guarda-mor da Torre do Tombo.	book	0	D	94	M3 368		auto
-hd1397	2	1545	1545	S. Sebastião de Moçambique	Começa a fortaleza de S. Sebastião, na ilha de Moçambique.	castle	0	D	94			a confirmar
+hd1397	2	1545	1545	S. Sebastião de Moçambique	Começa a fortaleza de S. Sebastião, na ilha de Moçambique.	castle	0	D	94		Data a rever: a fortaleza de São Sebastião começou a ser construída em 1558.	a confirmar
 hd1398	2	1545	1545	Góis denunciado	Damião de Góis é denunciado à Inquisição.	church	0	D	94	M3 385		auto
 hd1399	2	1545	1545	D. João de Castro	D. João de Castro é nomeado governador da Índia.	crown	0	D	94			a confirmar
 hd1401	2	1545	1545	Meliapor	S. Francisco Xavier chega a Meliapor.	church	0	D	95	M8 ~314		auto
-hd1402	2	1545	1545	Duarte Coelho	Duarte Coelho instala-se em Pernambuco, a Nova Lusitânia.	map	0	D	95	M8 ~314		auto
+hd1402	2	1545	1545	Duarte Coelho	Duarte Coelho instala-se em Pernambuco, a Nova Lusitânia.	map	0	D	95	M8 ~314	Data a rever: Duarte Coelho chegou a Pernambuco em 1535.	auto
 hd1404	2	1545	1545	Xavier em Malaca	S. Francisco Xavier chega a Malaca.	church	0	D	95			a confirmar
 hd1405	2	1545	1545	O primeiro açúcar	Do Espírito Santo sai o primeiro açúcar brasileiro de que há notícia certa.	coin	0	D	95			a confirmar
 hd1407	2	1545	1545	O Tratado da Esfera	D. João de Castro escreve o Tratado da Esfera.	book	0	D	95			a confirmar
@@ -1258,7 +1258,7 @@ hd1429	2	1548	1548	Morre D. João de Castro	D. João de Castro morre em Goa.	cro
 hd1430	2	1548	1548	Garcia de Sá	Garcia de Sá governa a Índia.	crown	0	D	96			a confirmar
 hd1431	2	1548	1548	O governo-geral do Brasil	É assinado o regimento do governo-geral do Brasil.	scroll	0	D	96			a confirmar
 hd1432	2	1548	1548	Da Pintura Antiga	Francisco de Holanda escreve Da Pintura Antiga.	book	0	D	96			a confirmar
-hd1433	2	1548	1548	Morre André de Gouveia	Morre André de Gouveia e sucede-lhe Diogo de Gouveia no Colégio das Artes.	book	0	D	96	M3 390; FA3 564		auto
+hd1433	2	1548	1548	Morre André de Gouveia	Morre André de Gouveia e sucede-lhe Diogo de Gouveia no Colégio das Artes.	book	0	D	96	M3 390; FA3 564	A rever: o sucessor de André de Gouveia à frente do Colégio das Artes foi João da Costa.	auto
 hd1434	2	1548	1548	Diogo de Teive	Diogo de Teive escreve sobre o cerco de Diu.	book	0	D	96	M3 371; DE 272		auto
 2.31	2	1549	1549	Salvador da Baía	Tomé de Sousa funda a primeira capital do Brasil.	castle	0	D	96	M3 ~156, 472; OM1 ~492; DE 38, 132; FA2 337; FA3 221, 455		
 hd1435	2	1549	1549	Manuel da Nóbrega	O padre Manuel da Nóbrega escreve sobre as terras do Brasil.	book	0	D	96	M3 ~42; M4 ~32; DE 253		auto
@@ -1274,14 +1274,14 @@ hd1446	2	1549	1549	A missa da Baía	O padre Manuel da Nóbrega celebra missa no 
 hd1447	2	1549	1549	De Gloria	Jerónimo Osório publica De Gloria.	book	0	D	97	DE 64		auto
 2.58	2	1550	1550	Sai-se de Arzila	A coroa abandona Arzila, mais uma praça de Marrocos que custava muito a manter.	flag	0	D	97	M3 48; OM1 ~303; HG 1541		
 hd1448	2	1550	1550	Processos no Colégio	A Inquisição processa professores do Colégio das Artes.	church	0	D	97	M3 460; HG 1536		auto
-hd1449	2	1550	1550	A diocese da Baía	É criada a diocese da Baía.	church	0	D	97			a confirmar
+hd1449	2	1550	1550	A diocese da Baía	É criada a diocese da Baía.	church	0	D	97		Data a rever: a diocese da Baía é de 1551.	a confirmar
 hd1450	2	1550	1550	Primeiros contactos com Macau	Os portugueses têm os primeiros contactos com Macau.	ship	0	D	97	RR 1176		auto
 hd1451	2	1550	1550	A Suma Oriental	É divulgada a Suma Oriental de Tomé Pires.	book	0	D	97	OM1 ~289; HG 1563; DE 164		auto
 hd1452	2	1550	1550	De São Tomé para o Brasil	Muitos moradores de São Tomé emigram para o Brasil.	ship	0	D	97	OM1 ~384; HG 1541		auto
 hd1453	2	1550	1550	D. Afonso de Noronha	D. Afonso de Noronha é nomeado vice-rei.	crown	0	D	97			a confirmar
 hd1455	2	1550	1550	O rio S. Francisco	Falha uma expedição ao rio São Francisco.	ship	0	D	97			a confirmar
 hd1456	2	1550	1550	China e Portugal	Restabelecem-se as relações com a China.	scroll	0	D	97	M8 ~314		auto
-hd1457	2	1550	1550	Bernardim Ribeiro	São publicadas as obras de Bernardim Ribeiro.	book	0	D	97	M3 360; M8 ~314; OM1 ~281; DE 164		auto
+hd1457	2	1550	1550	Bernardim Ribeiro	São publicadas as obras de Bernardim Ribeiro.	book	0	D	97	M3 360; M8 ~314; OM1 ~281; DE 164	Data a rever: a Menina e Moça foi impressa em Ferrara em 1554.	auto
 hd1458	2	1550	1550	Sanchuão	É criada uma feitoria em Sanchuão, na China.	ship	0	D	97	M8 ~314; RR 1176		auto
 hd1459	2	1551	1551	Teive libertado	Diogo de Teive é libertado e volta a ensinar.	book	0	D	97	DE 272		auto
 hd1460	2	1551	1551	Santiago e Avis para a coroa	Os mestrados de Santiago e Avis passam para a coroa.	crown	0	D	97	M8 ~314; RR 318		auto
@@ -1326,7 +1326,7 @@ hd1500	2	1555	1555	Francisco Barreto	Francisco Barreto governa a Índia.	crown	0
 hd1501	2	1555	1555	Cabo Verde	Manuel de Andrade é nomeado ouvidor de Cabo Verde.	scroll	0	D	98			a confirmar
 hd1503	2	1555	1555	Teive entrega o Colégio	Diogo de Teive entrega o Colégio das Artes aos jesuítas.	book	0	D	98	M3 402; DE 272; FA3 640		auto
 hd1504	2	1556	1556	O cerco de Diu	Lopo de Sousa Coutinho publica a história do cerco de Diu.	book	0	D	98	DE 251; FA2 317		auto
-hd1505	2	1556	1556	As ossadas de Albuquerque	Chegam a Lisboa os restos de Afonso de Albuquerque.	ship	0	D	98			a confirmar
+hd1505	2	1556	1556	As ossadas de Albuquerque	Chegam a Lisboa os restos de Afonso de Albuquerque.	ship	0	D	98		Data a rever: os restos de Albuquerque chegaram a Lisboa em 1566.	a confirmar
 hd1506	2	1556	1556	O bispo Sardinha	O primeiro bispo do Brasil naufraga e é morto pelos índios caetés.	ship	0	D	98			a confirmar
 hd1507	2	1556	1556	Mem de Sá	Mem de Sá é nomeado governador-geral do Brasil.	crown	0	D	98			a confirmar
 2.32	2	1557	1557	Macau	Os portugueses começam a instalar-se em Macau, às portas da China.	ship	1	D	98	M3 46, ~156; OM1 ~327; RR 1176; DE ~71; FA3 458	O Em Datas regista o início da feitoria de Macau em 1555.	
@@ -1339,7 +1339,7 @@ hd1514	2	1557	1557	Morre António Galvão	Morre António Galvão, cronista e gov
 hd1515	2	1557	1557	Mem de Sá na Baía	Mem de Sá chega à Baía.	ship	0	D	99			a confirmar
 hd1516	2	1558	1558	Arcebispado de Goa	Goa passa a arcebispado.	church	0	D	99			a confirmar
 hd1518	2	1558	1558	D. Constantino de Bragança	D. Constantino de Bragança é nomeado vice-rei.	crown	0	D	99			a confirmar
-hd1519	2	1558	1558	A França Antártica	É tomado o forte francês da baía de Guanabara.	swords	0	D	99	RR 1176		auto
+hd1519	2	1558	1558	A França Antártica	É tomado o forte francês da baía de Guanabara.	swords	0	D	99	RR 1176	Data a rever: o forte de Coligny foi tomado por Mem de Sá em 1560.	auto
 hd1520	2	1558	1558	Revolta no Espírito Santo	Os índios revoltam-se na capitania do Espírito Santo.	flame	0	D	99			a confirmar
 hd1521	2	1558	1558	O foral de Piratininga	Piratininga recebe foral.	scroll	0	D	99			a confirmar
 hd1523	2	1558	1558	Fernão Mendes regressa	Fernão Mendes Pinto volta a Lisboa.	ship	0	D	99	FA2 352; OM1 323	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
@@ -1398,7 +1398,7 @@ hd1576	2	1565	1565	Mestre Afonso	Publica-se o itinerário de Mestre Afonso, de O
 hd1579	2	1565	1565	Galeote Pereira	Publica-se em Itália o relato de Galeote Pereira sobre a China.	book	0	D	101			a confirmar
 hd1580	2	1566	1566	A crónica de D. Manuel	Damião de Góis publica a Crónica de D. Manuel.	book	0	D	101	M3 369		auto
 hd1581	2	1566	1566	O Funchal saqueado	Corsários franceses atacam e saqueiam o Funchal.	flame	0	D	101			a confirmar
-hd1582	2	1566	1566	Pantaleão de Aveiro	Frei Pantaleão de Aveiro publica o Itinerário da Terra Santa.	book	0	D	101			a confirmar
+hd1582	2	1566	1566	Pantaleão de Aveiro	Frei Pantaleão de Aveiro publica o Itinerário da Terra Santa.	book	0	D	101		Data a rever: o Itinerário da Terra Santa foi publicado em 1593.	a confirmar
 hd1583	2	1566	1566	Albuquerque na Graça	Os restos de Afonso de Albuquerque passam para o convento da Graça, em Lisboa.	church	0	D	101	DE ~11		auto
 hd1584	2	1567	1567	A ofensiva final	Mem de Sá junta-se a Estácio de Sá para expulsar os franceses do Rio de Janeiro.	swords	0	D	102	DE 191		auto
 hd1585	2	1567	1567	Morre Estácio de Sá	Estácio de Sá morre de um ferimento em combate.	helmet	0	D	102	DE 191		auto
@@ -1414,7 +1414,7 @@ hd1595	2	1568	1568	Pão para estrangeiros	Fica proibido vender pão a estrangeir
 hd1596	2	1568	1568	O atlas de 1568	Fernão Vaz Dourado desenha um atlas que já mostra o Japão.	map	0	D	102			a confirmar
 hd1597	2	1568	1568	Diogo Homem	O atlas de Diogo Homem é impresso em Dresden.	map	0	D	102			a confirmar
 2.35	2	1569	1569	A peste grande	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0		103	M3 55, 214; DE 231; FA2 344; FA3 256, 620		
-hd1598	2	1569	1569	Nagasáqui	Nagasáqui abre-se ao comércio português.	ship	0	D	102	M8 ~314; RR 1177		auto
+hd1598	2	1569	1569	Nagasáqui	Nagasáqui abre-se ao comércio português.	ship	0	D	102	M8 ~314; RR 1177	Data a rever: Nagasáqui abriu-se ao comércio português em 1571.	auto
 hd1599	2	1569	1569	A Misericórdia de Macau	É fundada a Misericórdia de Macau.	church	0	D	102	M3 188; M8 ~314		auto
 hd1600	2	1569	1569	As leis avulsas	Compilam-se as leis avulsas posteriores às Ordenações.	scroll	0	D	102	M3 63; M4 266		auto
 hd1601	2	1569	1569	Cavalos e armas	Nova lei sobre a posse de cavalos e armas.	helmet	0	D	102			a confirmar
@@ -1469,7 +1469,7 @@ hd1652	2	1574	1574	A ortografia de Gândavo	Pêro de Magalhães de Gândavo publ
 hd1653	2	1574	1574	A Paraíba	Expedições tentam ocupar a Paraíba, no Brasil.	ship	0	D	104	M8 316		auto
 hd1654	2	1575	1575	A fortaleza de São Tomé	Fica pronta a fortaleza de São Sebastião, em São Tomé.	castle	0	D	104			a confirmar
 hd1656	2	1575	1575	Graus na Baía	O Colégio da Baía dá os primeiros graus académicos do Brasil.	book	0	D	104			a confirmar
-hd1657	2	1575	1575	A diocese de Macau	O papa cria a diocese de Macau, com jurisdição sobre a China e o Japão.	church	0	D	104	DE ~57; FA3 83		auto
+hd1657	2	1575	1575	A diocese de Macau	O papa cria a diocese de Macau, com jurisdição sobre a China e o Japão.	church	0	D	104	DE ~57; FA3 83	Data a rever: a bula que cria a diocese de Macau é de janeiro de 1576.	auto
 hd1658	2	1575	1575	Do Cabo às Correntes	Manuel de Mesquita Perestrelo escreve um roteiro da costa africana.	book	0	D	104			a confirmar
 hd1659	2	1575	1575	Por terra no Brasil	Sebastião Tourinho viaja por terra de Porto Seguro a Caravelas.	map	0	D	104			a confirmar
 hd1660	2	1575	1575	A tença de Camões	D. Sebastião renova a pequena tença de Camões.	book	0	D	104			a confirmar
@@ -1533,8 +1533,8 @@ hd1722	2	1582	1582	Sem alfândegas com Castela	São suspensas as alfândegas da 
 2.41	2	1583	1583	A Terceira	Cai a ilha Terceira, último reduto de D. António nos Açores.	ship	0	D	106	M3 ~58, 559; OM1 485, ~504; RR 380; DE 232; FA4 46		
 2.77	2	1583	1583	O cardeal-arquiduque	Filipe II regressa a Madrid e deixa o governo de Portugal ao sobrinho, o cardeal-arquiduque Alberto de Áustria.	crown	0	D	106	M3 72; OM1 ~390; RR 389; DE 432		
 hd1723	2	1583	1583	O herdeiro jurado	As Cortes de Lisboa juram o príncipe Filipe herdeiro de Portugal.	ballot	0	D	106			a confirmar
-hd1725	2	1583	1583	Drake no Brasil	O corsário Francis Drake ataca a costa do Brasil.	ship	0	D	106			a confirmar
-hd1726	2	1583	1583	Franciscanos no Japão	Os franciscanos começam a evangelizar o Japão.	church	0	D	106	HG 1540		auto
+hd1725	2	1583	1583	Drake no Brasil	O corsário Francis Drake ataca a costa do Brasil.	ship	0	D	106		A rever: em 1583 o ataque inglês ao Brasil foi de Edward Fenton; Drake não esteve no Brasil nesse ano.	a confirmar
+hd1726	2	1583	1583	Franciscanos no Japão	Os franciscanos começam a evangelizar o Japão.	church	0	D	106	HG 1540	Data a rever: os franciscanos chegaram ao Japão em 1593.	auto
 hd1728	2	1583	1583	Heitor Pinto desterrado	Frei Heitor Pinto é desterrado para Espanha por recusar o novo rei.	book	0	D	106			a confirmar
 hd1729	2	1584	1584	Mascate	Começa a fortaleza de Mascate.	castle	0	D	106			a confirmar
 hd1730	2	1585	1585	Sem comércio com a Holanda	É proibido o comércio com a Holanda.	ship	0	D	106			a confirmar
@@ -1542,7 +1542,7 @@ hd1731	2	1586	1586	Rutura com a Inglaterra	Cortam-se as relações e o comércio
 hd1732	2	1587	1587	Mombaça	Martim Afonso de Melo ocupa Ampaza e Mombaça.	swords	0	D	106	M8 316		auto
 hd1733	2	1587	1587	Drake em Sagres	Francis Drake ataca o Algarve e saqueia Sagres.	flame	0	D	106	M3 35; RR 1177		auto
 hd1734	2	1587	1587	Benguela	Os portugueses chegam a Benguela.	map	0	D	106			a confirmar
-hd1735	2	1587	1587	O falso D. Sebastião	Mateus Álvares, que se dizia D. Sebastião, é enforcado.	crown	0	D	106			a confirmar
+hd1735	2	1587	1587	O falso D. Sebastião	Mateus Álvares, que se dizia D. Sebastião, é enforcado.	crown	0	D	106		Data a rever: Mateus Álvares foi executado em 1585.	a confirmar
 hd1736	2	1587	1587	A Castro	É publicada a Castro, de António Ferreira.	book	0	D	106			a confirmar
 hd1737	2	1587	1587	O Brasil descrito	Gabriel Soares de Sousa escreve o Tratado Descritivo do Brasil.	book	0	D	106	M3 ~18		auto
 hd1738	2	1587	1587	Autos e comédias	Afonso Lopes reúne autos e comédias portuguesas.	book	0	D	106	DE 127		auto
@@ -1556,7 +1556,7 @@ hd1745	2	1589	1589	Arzila devolvida	Arzila é entregue ao sultão de Marrocos.	f
 hd1746	2	1589	1589	Amador Arrais	Frei Amador Arrais publica os Diálogos.	book	0	D	107	M3 405; DE 432		auto
 hd1747	2	1589	1589	As Saudades da Terra	Gaspar Frutuoso escreve as Saudades da Terra, sobre os arquipélagos.	book	0	D	107	M3 20	Os outros livros falam disto perto de dois anos depois; confirmar a data.	auto
 hd1748	2	1589	1589	Bartolomeu Filipe	Bartolomeu Filipe publica um tratado sobre os conselheiros dos príncipes.	book	0	D	107			a confirmar
-hd1749	2	1590	1590	O reino do Congo	Duarte Lopes e Pigafetta publicam a relação do Congo.	book	0	D	107			a confirmar
+hd1749	2	1590	1590	O reino do Congo	Duarte Lopes e Pigafetta publicam a relação do Congo.	book	0	D	107		Data a rever: a relação de Pigafetta foi publicada em Roma em 1591.	a confirmar
 hd1750	2	1590	1590	Fernão Cardim	Fernão Cardim descreve a missão jesuíta na Baía e noutras capitanias.	book	0	D	107			a confirmar
 hd1752	2	1591	1591	O Conselho da Fazenda	É criado o Conselho da Fazenda.	coin	0	D	107			a confirmar
 hd1753	2	1591	1591	Teatros em Lisboa	Constroem-se dois teatros em Lisboa.	palace	0	D	107			a confirmar
@@ -1582,7 +1582,7 @@ hd1773	2	1595	1595	O Regimento Náutico	João Baptista Lavanha publica o Regimen
 hd1774	2	1595	1595	O arquivo de Goa	Diogo do Couto organiza o arquivo de Goa.	book	0	D	108			a confirmar
 hd1775	2	1595	1595	A Mina atacada	Os holandeses tentam tomar a Mina.	ship	0	D	108			a confirmar
 hd1776	2	1595	1595	A diocese de Angola	É criada a diocese de Angola e Congo.	church	0	D	108			a confirmar
-hd1777	2	1595	1595	Faro incendiada	As tropas do conde de Essex saqueiam e incendeiam Faro.	flame	0	D	108	M3 221; FA4 77; CH5 36		auto
+hd1777	2	1595	1595	Faro incendiada	As tropas do conde de Essex saqueiam e incendeiam Faro.	flame	0	D	108	M3 221; FA4 77; CH5 36	Data a rever: o saque de Faro pelo conde de Essex foi em 1596.	auto
 hd1778	2	1595	1595	O Romanceiro	Francisco Rodrigues Lobo publica o Romanceiro.	book	0	D	108			a confirmar
 hd1779	2	1597	1597	Expulsos do Japão	Os franciscanos são expulsos do Japão.	church	0	D	108			a confirmar
 hd1780	2	1597	1597	O Potengi	Os franceses são derrotados no Rio Grande do Norte.	swords	0	D	108			a confirmar
@@ -1617,7 +1617,7 @@ hd1807	2	1604	1604	Macau resiste	Os holandeses tentam tomar Macau.	castle	0	D	10
 hd1808	2	1605	1605	Amboína	Os holandeses conquistam Amboína e instalam-se nas Molucas.	flag	0	D	109	M3 ~50; RR 1178		auto
 hd1809	2	1606	1606	Meliapor e a Serra Leoa	É criada a diocese de Meliapor e a capitania da Serra Leoa.	church	0	D	109	M3 46; M4 ~28; M8 316; OM1 ~472		auto
 hd1810	2	1607	1607	O Conselho de Portugal	É remodelado o Conselho de Portugal.	scroll	0	D	109	M3 23; M4 ~181; M8 316; OM1 465		auto
-hd1811	2	1607	1607	A Etiópia Oriental	Frei João dos Santos publica a Etiópia Oriental.	book	0	D	109			a confirmar
+hd1811	2	1607	1607	A Etiópia Oriental	Frei João dos Santos publica a Etiópia Oriental.	book	0	D	109		Data a rever: a Etiópia Oriental foi publicada em Évora em 1609.	a confirmar
 hd1812	2	1608	1608	Nascem Melo e Vieira	Nascem D. Francisco Manuel de Melo e o padre António Vieira.	book	0	D	110	M3 23; RR 341; DE 180; CH7 ~597		auto
 hd1813	2	1609	1609	Os holandeses em Ceilão	Os holandeses atacam Ceilão e abrem feitoria no Japão.	ship	0	D	110	M3 418; M4 ~32; M8 316; RR 1178		auto
 hd1814	2	1609	1609	A trégua dos Doze Anos	Espanha e Holanda fazem uma trégua de doze anos.	scroll	0	D	110	M3 9; M8 ~318; RR 395; DE 432		auto
@@ -1627,7 +1627,7 @@ hd1817	2	1611	1611	O dicionário	Agostinho Barbosa publica um dicionário portug
 hd1818	2	1611	1611	Por terra da Índia	Frei Gaspar de S. Bernardino descreve a viagem por terra.	book	0	D	110	FA2 249		auto
 hd1819	2	1612	1612	Novos estatutos	Os estatutos da universidade são reformados.	book	0	D	110			a confirmar
 hd1820	2	1612	1612	A diocese de Moçambique	É criada a diocese de Moçambique.	church	0	D	110			a confirmar
-hd1821	2	1612	1612	A Corte na Aldeia	Rodrigues Lobo publica uma relação das cortes.	book	0	D	110	HG 1614; CH7 ~597		auto
+hd1821	2	1612	1612	A Corte na Aldeia	Rodrigues Lobo publica uma relação das cortes.	book	0	D	110	HG 1614; CH7 ~597	Data a rever: a Corte na Aldeia foi publicada em 1619.	auto
 hd1822	2	1613	1613	O Pegu	Filipe de Brito perde o Pegu.	flag	0	D	110	RR 1178		auto
 hd1823	2	1613	1613	O segundo regimento	O Santo Ofício recebe novo regimento.	church	0	D	110	M3 160		auto
 hd1824	2	1613	1613	A crónica de D. João III	Francisco de Andrade publica a crónica de D. João III.	book	0	D	110			a confirmar
@@ -1725,7 +1725,7 @@ hd1950	3	1628	1628	Holandeses em Cabo Verde	Os holandeses ocupam e fortificam um
 hd1951	3	1628	1628	O açúcar do Brasil	O Brasil tem já 235 engenhos de açúcar.	coin	0	D	117			a confirmar
 hd1952	3	1628	1628	As missões do Paraná	Bandeirantes destroem as missões jesuítas do Paraná e escravizam os índios.	flame	0	D	117	OM1 ~482	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd1953	3	1628	1628	A primeira ópera	Cantores do séquito do duque de Saboia apresentam a primeira ópera em Portugal.	book	0	D	117			a confirmar
-hd1955	3	1628	1628	A Academia dos Singulares	É fundada a Academia dos Singulares.	book	0	D	117			a confirmar
+hd1955	3	1628	1628	A Academia dos Singulares	É fundada a Academia dos Singulares.	book	0	D	117		Data a rever: a Academia dos Singulares é geralmente datada de 1663.	a confirmar
 hd1956	3	1628	1628	A Companhia Oriental	Duarte Gomes Solis defende a Companhia da Índia.	book	0	D	117	M4 ~30		auto
 hd1957	3	1628	1628	Faria e Sousa	Manuel de Faria e Sousa publica um epítome das histórias portuguesas.	book	0	D	117	M4 33; RR 375		auto
 hd1958	3	1628	1628	Rimas Várias	António Álvares Soares publica Rimas Várias.	book	0	D	117			a confirmar
@@ -1823,7 +1823,7 @@ hd2068	3	1639	1639	Armada para Pernambuco	Junta-se uma armada para socorrer Pern
 hd2069	3	1639	1639	Macau sem Japão	O Japão corta de vez o comércio com Macau.	flag	0	D	123	M4 404; OM1 ~487		auto
 hd2070	3	1639	1639	Os Lusíadas comentados	Manuel de Faria e Sousa publica comentários aos Lusíadas.	book	0	D	123			a confirmar
 hd2071	3	1639	1639	Desacatos	Há desacatos em Coruche, Serpa e Moura.	flame	0	D	123			a confirmar
-hd2072	3	1639	1639	Fortalezas de Ceilão	Os holandeses tomam Batticaloa e Galle.	flag	0	D	123	M4 360; M8 ~318; RR 1179		auto
+hd2072	3	1639	1639	Fortalezas de Ceilão	Os holandeses tomam Batticaloa e Galle.	flag	0	D	123	M4 360; M8 ~318; RR 1179	Data a rever: Batticaloa caiu em 1638 e Galle em 1640.	auto
 hd2073	3	1639	1639	Batalha da Paraíba	Os holandeses afastam uma grande força hispano-portuguesa.	swords	0	D	123			a confirmar
 3.05	3	1640	1640	A Restauração	A 1 de dezembro, conjurados aclamam D. João IV rei de Portugal.	crown	1	D	123	M4 207, 266; OM1 ~372, ~377; RR 29, 340; HG 1541; DE 40, 48; TG 115, 116		
 3.45	3	1640	1640	A Catalunha revolta-se	Em junho, a Catalunha levanta-se contra Madrid. Com o exército espanhol ocupado, os conjurados de Lisboa veem a sua oportunidade.	flame	0	D	123	RR 418, 421; FA4 119, 139		
@@ -1955,9 +1955,9 @@ hd2214	3	1654	1654	As Notícias Recônditas	Circula uma crítica aos métodos da
 hd2215	3	1655	1655	Aliança com Luís XIV	D. João IV faz aliança com Luís XIV.	scroll	0	D	131			a confirmar
 hd2216	3	1655	1655	Embaixador não reconhecido	Em Roma, Sousa Coutinho não é reconhecido como embaixador.	church	0	D	131			a confirmar
 hd2217	3	1655	1655	As Notícias de Portugal	Publicam-se as Notícias de Portugal de Severim de Faria.	book	0	D	131	M3 590; M4 ~32		auto
-hd2218	3	1655	1655	As Obras Métricas	D. Francisco Manuel de Melo publica a sua poesia.	book	0	D	131			a confirmar
+hd2218	3	1655	1655	As Obras Métricas	D. Francisco Manuel de Melo publica a sua poesia.	book	0	D	131		Data a rever: as Obras Métricas foram publicadas em Lyon em 1665.	a confirmar
 3.10	3	1656	1656	D. Luísa de Gusmão	Morre D. João IV e a rainha governa como regente.	crown	0	D	131	M4 404, 408; OM1 446; RR 453, 1180; HG 1645; DE 29, 267; FA4 ~149, 201		
-hd2219	3	1656	1656	A Companhia de Cacheu	É fundada a Companhia de Cacheu e Rios, para o tráfico de escravos.	ship	0	D	131	M4 208; OM1 ~462; RR 420; DE 254		auto
+hd2219	3	1656	1656	A Companhia de Cacheu	É fundada a Companhia de Cacheu e Rios, para o tráfico de escravos.	ship	0	D	131	M4 208; OM1 ~462; RR 420; DE 254	Data a rever: a Companhia de Cacheu e Rios é geralmente datada de 1676.	auto
 hd2223	3	1656	1656	Blake no Tejo	A esquadra de Cromwell entra no Tejo a exigir a ratificação do tratado.	ship	0	D	131	RR 427		auto
 hd2224	3	1656	1656	A rainha Ginga	Faz-se a paz com a rainha Ginga, que se converte.	crown	0	D	131			a confirmar
 hd2225	3	1656	1656	A História Seráfica	Frei Manuel da Esperança publica a História Seráfica.	book	0	D	131	M2 302; CH5 525		auto
@@ -2036,7 +2036,7 @@ hd2306	3	1670	1670	A bula do reconhecimento	O papa reconhece a Restauração.	ch
 hd2307	3	1670	1670	O açúcar em crise	Chega ao auge a crise dos engenhos do Brasil.	coin	0	D	136	M8 8		auto
 hd2308	3	1670	1670	O conde D. Henrique	Duarte Ribeiro de Macedo escreve sobre a genealogia do conde D. Henrique.	book	0	D	136	FA1 133		auto
 hd2309	3	1670	1670	A Arte de Galanteria	D. Francisco de Portugal publica a Arte de Galanteria.	book	0	D	136			a confirmar
-hd2310	3	1670	1670	O Castrioto Lusitano	Frei Rafael de Jesus publica o Castrioto Lusitano.	book	0	D	136			a confirmar
+hd2310	3	1670	1670	O Castrioto Lusitano	Frei Rafael de Jesus publica o Castrioto Lusitano.	book	0	D	136		Data a rever: o Castrioto Lusitano é geralmente datado de 1679.	a confirmar
 hd2311	3	1671	1671	O Regimento das Mercês	É publicado o Regimento das Mercês.	scroll	0	D	136	M4 230; M8 8; OM1 ~522		auto
 hd2312	3	1671	1671	O Mato Grosso	Luís Castilho de Almeida percorre o Norte do Mato Grosso.	map	0	D	136	OM1 ~591		auto
 hd2313	3	1671	1671	Esmeraldas e prata	Fernão Dias Pais Leme é incitado a procurar esmeraldas e prata.	map	0	D	136	M8 8; OM1 ~591		auto
@@ -2079,7 +2079,7 @@ hd2350	3	1679	1679	Os Sermões	Começam a ser publicados os Sermões de Vieira.	
 3.48	3	1680	1680	A Colónia do Sacramento	Os portugueses fundam a Colónia do Sacramento, no rio da Prata, em frente a Buenos Aires. Será disputada com Espanha durante um século.	flag	0	D	137	OM1 ~598; RR 468, 1181; HG 1680; DE 196		
 hd2351	3	1680	1680	Cabo Verde e Cacheu	É criada a Companhia de Cabo Verde e Cacheu.	ship	0	D	137	M8 321; OM1 ~598		auto
 hd2352	3	1680	1680	O vinho do Porto	Cresce a exportação de vinho do Porto para a Inglaterra.	grapes	0	D	137	RR 1181		auto
-hd2353	3	1680	1680	Ajudá	Começa a fortaleza de São João Baptista de Ajudá.	castle	0	D	137	M5 292; OM1 ~630; CH6 112		auto
+hd2353	3	1680	1680	Ajudá	Começa a fortaleza de São João Baptista de Ajudá.	castle	0	D	137	M5 292; OM1 ~630; CH6 112	Data a rever: a fortaleza de São João Baptista de Ajudá é geralmente datada de 1721.	auto
 hd2355	3	1680	1680	Cantão	Obtém-se o monopólio do comércio com Cantão.	ship	0	D	137	M8 321	Os outros livros falam disto perto de um ano depois; confirmar a data.	auto
 hd2357	3	1680	1680	Morre Duarte Ribeiro de Macedo	Morre o diplomata e escritor.	book	0	D	137			a confirmar
 hd2358	3	1681	1681	Tratado provisório	Espanha devolve provisoriamente a Colónia do Sacramento.	scroll	0	D	138			a confirmar
@@ -2132,7 +2132,7 @@ hd2404	3	1693	1693	Santa Joana	O papa autoriza a veneração da princesa Santa J
 hd2405	3	1693	1693	Expansão económica	Começa um período de expansão económica.	coin	0	D	139			a confirmar
 hd2408	3	1693	1693	A Política Predicável	Publica-se a Política Predicável de Frei Manuel dos Anjos.	book	0	D	139	M4 123		auto
 hd2410	3	1694	1694	A Ponta da Mina	É fundada uma fortaleza e alfândega na Guiné.	castle	0	D	140	M8 ~322		auto
-hd2412	3	1694	1694	Mombaça cercada	Os árabes cercam Mombaça.	castle	0	D	140	OM1 ~637	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
+hd2412	3	1694	1694	Mombaça cercada	Os árabes cercam Mombaça.	castle	0	D	140	OM1 ~637	Os outros livros falam disto perto de um ano antes; confirmar a data. Data a rever: o grande cerco de Mombaça começou em 1696.	auto
 hd2413	3	1694	1694	Luz e Calor	O padre Manuel Bernardes publica Luz e Calor.	book	0	D	140			a confirmar
 hd2414	3	1697	1697	D. Luís da Cunha	D. Luís da Cunha parte para Londres como enviado.	ship	0	D	140			a confirmar
 hd2415	3	1697	1697	Morre o padre Vieira	Morre na Baía o padre António Vieira.	church	0	D	140	M4 389; M8 ~322; RR 473		auto
@@ -2238,7 +2238,7 @@ hd2535	3	1717	1717	O azeite	Volta a ser permitido exportar azeite.	grapes	0	D	14
 hd2536	3	1717	1717	Incêndio em Lisboa	Um grande incêndio destrói casas em Lisboa.	flame	0	D	146	OM1 ~533; DE ~443		auto
 hd2537	3	1717	1717	A futura Academia	Reúne-se pela primeira vez a futura Academia Real da História.	book	0	D	146	DE 174		auto
 hd2538	3	1717	1717	A História Insulana	O padre António Cordeiro publica a História Insulana.	book	0	D	146			a confirmar
-hd2539	3	1717	1717	A Arte de Navegar	Manuel Pimentel publica a Arte de Navegar.	book	0	D	146			a confirmar
+hd2539	3	1717	1717	A Arte de Navegar	Manuel Pimentel publica a Arte de Navegar.	book	0	D	146		Data a rever: a Arte de Navegar de Manuel Pimentel saiu em 1712.	a confirmar
 hd2540	3	1717	1717	A Biblioteca Joanina	Lança-se a primeira pedra da biblioteca da Universidade de Coimbra.	book	0	D	146	HG 1717		auto
 hd2541	3	1718	1718	A Gazeta Ocidental	Publica-se a Gazeta de Lisboa Ocidental.	paper	0	D	146			a confirmar
 hd2542	3	1718	1718	Índios escravizados	Uma carta régia permite escravizar índios antropófagos.	scroll	0	D	146			a confirmar
@@ -2248,7 +2248,7 @@ hd2546	3	1718	1718	Supico de Morais	Pedro Supico de Morais publica uma coleção
 hd2547	3	1718	1718	A História do Futuro	Publica-se a História do Futuro do padre Vieira.	book	0	D	147			a confirmar
 hd2549	3	1719	1719	O Grão-Pará	O papa cria o bispado do Grão-Pará.	church	0	D	147	M8 ~322		auto
 hd2550	3	1719	1719	Sismo	Um violento tremor de terra atinge o Algarve e Lisboa.	quake	0	D	147			a confirmar
-hd2553	3	1719	1719	A patente de Gusmão	Bartolomeu de Gusmão obtém patente para a sua aeronave.	plane	0	D	147			a confirmar
+hd2553	3	1719	1719	A patente de Gusmão	Bartolomeu de Gusmão obtém patente para a sua aeronave.	plane	0	D	147		Data a rever: o privilégio régio da Passarola é de 1709.	a confirmar
 hd2554	3	1719	1719	Touros em Odivelas	A corte assiste a uma tourada em Odivelas.	crown	0	D	147			a confirmar
 hd2555	3	1719	1719	O bacalhau	Chega ao Tejo uma frota da Nova Inglaterra com bacalhau.	ship	0	D	147			a confirmar
 hd2556	3	1719	1719	Os ciganos	Uma lei manda expulsar os ciganos.	scroll	0	D	147			a confirmar
@@ -2261,7 +2261,7 @@ hd2560	3	1720	1720	Fim da Companhia do Brasil	É extinta a Companhia Geral do Co
 hd2561	3	1720	1720	Santos aberto	O porto de Santos é declarado aberto.	ship	0	D	148			a confirmar
 hd2563	3	1720	1720	Ouro confiscado	Todo o ouro do Brasil não declarado passa a ser confiscado.	gold	0	D	148			a confirmar
 hd2564	3	1720	1720	Passaporte para o Brasil	Só se pode emigrar para o Brasil com passaporte.	ship	0	D	148			a confirmar
-hd2565	3	1720	1720	O dobrão	Começa a cunhar-se o dobrão de ouro.	coin	0	D	148			a confirmar
+hd2565	3	1720	1720	O dobrão	Começa a cunhar-se o dobrão de ouro.	coin	0	D	148		Data a rever: o dobrão de 20.000 réis foi cunhado em Minas a partir de 1724.	a confirmar
 hd2566	3	1720	1720	O quinto	Começa a cobrar-se o quinto sobre o ouro.	coin	0	D	148			a confirmar
 hd2567	3	1720	1720	O chapéu cardinalício	Alexandre de Gusmão vai a Roma pedir o chapéu de cardeal para o patriarca.	church	0	D	148			a confirmar
 hd2568	3	1720	1720	O açúcar sem direitos	A exportação de açúcar fica isenta de direitos.	coin	0	D	148			a confirmar
@@ -2351,10 +2351,10 @@ hd2660	3	1730	1730	A Inquisição aperta	Intensifica-se a perseguição aos cris
 hd2661	3	1730	1730	Os diamantes	É nomeado um superintendente para as minas de diamantes.	gold	0	D	151			a confirmar
 hd2662	3	1730	1730	Incêndio no Porto	Um grande incêndio destrói muitas casas no Porto.	flame	0	D	151			a confirmar
 hd2663	3	1730	1730	Memórias de D. João I	Publicam-se memórias do reinado de D. João I.	book	0	D	151			a confirmar
-hd2664	3	1730	1730	Crónica de D. Sebastião	O padre José Pereira Bayão publica a crónica de D. Sebastião.	book	0	D	151	M3 596; FA2 373		auto
+hd2664	3	1730	1730	Crónica de D. Sebastião	O padre José Pereira Bayão publica a crónica de D. Sebastião.	book	0	D	151	M3 596; FA2 373	Data a rever: Portugal Cuidadoso e Lastimado saiu em 1737.	auto
 hd2665	3	1730	1730	Estímulo Prático	Publica-se uma obra de Frei Manuel Bernardes.	book	0	D	151	HG 1717		auto
 hd2666	3	1730	1730	A América Portuguesa	Sebastião da Rocha Pita escreve a história da América Portuguesa.	book	0	D	151	M3 546; OM1 567; TG 164; FA2 373		auto
-hd2668	3	1730	1730	A capela de S. João Baptista	É encomendada em Itália a capela de S. João Baptista para São Roque.	church	0	D	152	M4 25; HG 1717; FA5 455; CH6 364		auto
+hd2668	3	1730	1730	A capela de S. João Baptista	É encomendada em Itália a capela de S. João Baptista para São Roque.	church	0	D	152	M4 25; HG 1717; FA5 455; CH6 364	Data a rever: a capela foi encomendada em 1742.	auto
 hd2669	3	1730	1730	A basílica de Mafra	É sagrada a basílica de Mafra.	church	0	D	152	HG 1717; FA4 286; CH6 360		auto
 3.24	3	1731	1731	As Águas Livres	Começa o aqueduto que vai trazer água a Lisboa.	bridge	1	D	153	DE 442; FA5 235	O Em Datas data o início da obra de agosto de 1732.	
 hd2670	3	1731	1731	Cheias no Tejo	Grandes cheias no Tejo.	flame	0	D	152			a confirmar
@@ -2391,7 +2391,7 @@ hd2704	3	1734	1734	Mazagão cercada	Mazagão é cercada durante quase um mês.	c
 hd2705	3	1734	1734	Sismo	Fortes abalos em Faro e Portimão.	quake	0	D	154			a confirmar
 hd2706	3	1734	1734	Sem Entrudo	É proibido o Entrudo.	scroll	0	D	154			a confirmar
 hd2707	3	1734	1734	Morre Bluteau	Morre o padre Rafael Bluteau.	book	0	D	154	M4 389; FA5 370		auto
-hd2708	3	1734	1734	A capitação	É imposta a capitação nas zonas do ouro.	coin	0	D	154			a confirmar
+hd2708	3	1734	1734	A capitação	É imposta a capitação nas zonas do ouro.	coin	0	D	154		Data a rever: a capitação foi aplicada a partir de 1735.	a confirmar
 hd2709	3	1734	1734	Vidros estrangeiros	São proibidos os vidros estrangeiros.	scroll	0	D	154	FA5 358		auto
 hd2710	3	1734	1734	Incêndio na Rua Nova	Um incêndio destrói casas na Rua Nova de Almada.	flame	0	D	154			a confirmar
 hd2711	3	1734	1734	Uma fábrica francesa	O francês Robert Godin abre uma fábrica.	factory	0	D	154	FA5 371		auto
@@ -2430,7 +2430,7 @@ hd2743	3	1736	1736	Os capitães-de-mar-e-guerra	É dado regimento aos capitães-
 hd2745	3	1736	1736	As coudelarias	Novas regras para as coudelarias.	scroll	0	D	155	M4 161		auto
 hd2746	3	1736	1736	Mazagão de novo	Mazagão volta a ser atacada.	castle	0	D	155			a confirmar
 hd2747	3	1736	1736	O tabaco estrangeiro	É proibido vender tabaco estrangeiro.	coin	0	D	155			a confirmar
-hd2748	3	1736	1736	O Rio Grande do Sul	É fundado o forte que marca o início do Rio Grande do Sul.	castle	0	D	155			a confirmar
+hd2748	3	1736	1736	O Rio Grande do Sul	É fundado o forte que marca o início do Rio Grande do Sul.	castle	0	D	155		Data a rever: o forte de Jesus-Maria-José foi fundado em 1737.	a confirmar
 hd2749	3	1736	1736	Mandarim em Macau	Os chineses impõem um mandarim em Macau.	flag	0	D	155			a confirmar
 hd2750	3	1736	1736	Minas em Portugal	Há um surto mineiro nas zonas de Coimbra e Aveiro.	factory	0	D	155			a confirmar
 hd2751	3	1736	1736	Contra Methuen	Alexandre de Gusmão denuncia os efeitos do Tratado de Methuen.	scroll	0	D	155			a confirmar
@@ -2447,7 +2447,7 @@ hd2762	3	1737	1737	As marés	Jacob de Castro Sarmento publica uma teoria das mar
 hd2763	3	1737	1737	Tratados vários	Publicam-se tratados do padre Bernardes.	book	0	D	155			a confirmar
 hd2764	3	1738	1738	Carvalho e Melo	Sebastião José de Carvalho e Melo torna-se familiar do Santo Ofício.	scroll	0	D	156			a confirmar
 hd2765	3	1738	1738	Caça aos mouros	Parte uma flotilha contra os navios mouros.	ship	0	D	156			a confirmar
-hd2766	3	1738	1738	A lotaria	A Misericórdia de Lisboa cria a lotaria.	coin	0	D	156			a confirmar
+hd2766	3	1738	1738	A lotaria	A Misericórdia de Lisboa cria a lotaria.	coin	0	D	156		Data a rever: a lotaria da Misericórdia de Lisboa é de 1783.	a confirmar
 hd2767	3	1738	1738	As Instruções de D. Luís da Cunha	D. Luís da Cunha analisa os males do reino.	book	0	D	156			a confirmar
 hd2768	3	1738	1738	O valor da moeda	O conde da Ericeira escreve sobre a moeda.	book	0	D	156			a confirmar
 hd2769	3	1738	1738	O Precipício de Faetonte	António José da Silva apresenta a sua última peça.	book	0	D	156			a confirmar
@@ -2494,7 +2494,7 @@ hd2812	3	1743	1743	O palácio do Rio	Fica pronto o Palácio dos Governadores no 
 hd2813	3	1743	1743	A matriz da Póvoa	Acaba a igreja matriz da Póvoa de Varzim.	church	0	D	157			a confirmar
 hd2814	3	1744	1744	A pauta de saída	É publicada uma pauta alfandegária de exportação.	coin	0	D	157			a confirmar
 hd2816	3	1744	1744	Maçons condenados	Num auto de fé são condenados 33 acusados de pertencer à maçonaria.	flame	0	D	157			a confirmar
-hd2817	3	1744	1744	O chafariz das Amoreiras	Começa a funcionar o chafariz das Amoreiras, ligado ao Aqueduto.	bridge	0	D	157	FA5 359; CH6 373		auto
+hd2817	3	1744	1744	O chafariz das Amoreiras	Começa a funcionar o chafariz das Amoreiras, ligado ao Aqueduto.	bridge	0	D	157	FA5 359; CH6 373	Data a rever: a água do Aqueduto chegou às Amoreiras em 1748.	auto
 hd2818	3	1744	1744	A esgrima	Manuel Martins Firme publica um tratado de esgrima.	book	0	D	157			a confirmar
 hd2820	3	1744	1744	Lógica racional	Azevedo Fortes publica uma lógica contra os dogmas escolásticos.	book	0	D	157	M4 374		auto
 hd2821	3	1745	1745	Incêndio na Ribeira	Um incêndio destrói casas na Ribeira das Naus.	flame	0	D	158			a confirmar
@@ -2587,7 +2587,7 @@ hd2915	3	1753	1753	Uma fábrica	Manuel Leitão de Oliveira recebe privilégios p
 hd2916	3	1753	1753	O fabrico do tabaco	Regras para o fabrico do tabaco.	coin	0	D	163			a confirmar
 hd2917	3	1753	1753	A pólvora do Estado	A pólvora passa a ser fabricada pela Fazenda real.	factory	0	D	163			a confirmar
 hd2918	3	1753	1753	Contra os barbarescos	Naus partem contra os corsários do Norte de África.	ship	0	D	163			a confirmar
-hd2919	3	1753	1753	Os diamantes do rei	Os diamantes do Brasil passam a ser monopólio régio.	gold	0	D	163			a confirmar
+hd2919	3	1753	1753	Os diamantes do rei	Os diamantes do Brasil passam a ser monopólio régio.	gold	0	D	163		Data a rever: o monopólio régio direto dos diamantes (Real Extração) é de 1771.	a confirmar
 hd2920	3	1753	1753	Os Contos do Reino	São extintos os executores dos Contos do Reino.	coin	0	D	163			a confirmar
 hd2921	3	1753	1753	Contra as sátiras	Proíbe-se escrever ou publicar sátiras e libelos.	scroll	0	D	163			a confirmar
 hd2922	3	1753	1753	Vendedores estrangeiros	Os estrangeiros não podem vender pelas ruas.	scroll	0	D	163			a confirmar
@@ -2650,10 +2650,10 @@ hd2981	3	1756	1756	Carvalho e Melo no Reino	Carvalho e Melo passa a secretário 
 hd2982	3	1756	1756	A fábrica de cal	Autoriza-se uma fábrica de cal em Lisboa.	factory	0	D	166			a confirmar
 hd2983	3	1756	1756	A pesca da baleia	É criada a Companhia de Pesca da Baleia.	ship	0	D	166	OM1 ~529		auto
 hd2984	3	1756	1756	O relatório da China	Pacheco de Sampaio relata a sua embaixada à China.	book	0	D	166			a confirmar
-hd2985	3	1756	1756	Santa Joana	É canonizada a princesa Joana.	church	0	D	166			a confirmar
+hd2985	3	1756	1756	Santa Joana	É canonizada a princesa Joana.	church	0	D	166		Data a rever: a princesa Joana foi beatificada em 1693 e não chegou a ser canonizada.	a confirmar
 hd2986	3	1756	1756	A Arcádia Lusitana	É fundada a Arcádia Lusitana.	book	0	D	166	OM1 ~556		auto
-hd2987	3	1756	1756	Cristão-velho e cristão-novo	Ribeiro Sanches escreve sobre a origem dessa distinção.	book	0	D	166	OM1 ~556; RR 499; HG 1756; DE 174		auto
-hd2989	3	1756	1756	A vida do infante	Francisco José Freire escreve a vida do Infante D. Henrique.	book	0	D	166	RR 499		auto
+hd2987	3	1756	1756	Cristão-velho e cristão-novo	Ribeiro Sanches escreve sobre a origem dessa distinção.	book	0	D	166	OM1 ~556; RR 499; HG 1756; DE 174	Data a rever: o escrito de Ribeiro Sanches é de 1748.	auto
+hd2989	3	1756	1756	A vida do infante	Francisco José Freire escreve a vida do Infante D. Henrique.	book	0	D	166	RR 499	Data a rever: a Vida do Infante D. Henrique de Freire saiu em 1758.	auto
 hd2990	3	1756	1756	O Planetário Lusitano	Eusébio da Veiga publica um almanaque astronómico.	book	0	D	166			a confirmar
 3.28	3	1757	1757	O motim do Porto	Taberneiros revoltam-se contra a companhia do Douro; a repressão é dura.	flame	0	D	166	OM1 ~529; RR 508; HG 1717; DE ~125, 168; FA4 317; CH6 510		
 hd2991	3	1757	1757	Os funcionários	Os funcionários podem deixar o serviço livremente.	scroll	0	D	166	OM1 ~629		auto
@@ -2700,7 +2700,7 @@ hd3036	3	1759	1759	Os Renascidos	É fundada na Baía a Academia Brasílica dos R
 hd3037	3	1759	1759	Morre António Caetano de Sousa	Morre o genealogista António Caetano de Sousa.	book	0	D	168	DE 250		auto
 hd3038	3	1759	1759	Mendonça Furtado	O irmão de Pombal assume um cargo central no governo.	scroll	0	D	168	M4 ~415; RR 1182; HG 1759-1773; DE 58		auto
 hd3039	3	1759	1759	Os professores régios	São nomeados os primeiros professores régios.	book	0	D	168			a confirmar
-hd3041	3	1759	1759	A Igreja da Memória	Lança-se a primeira pedra da Igreja da Memória, no local do atentado.	church	0	D	168	M4 375; TG 159; CH6 546; CH7 83		auto
+hd3041	3	1759	1759	A Igreja da Memória	Lança-se a primeira pedra da Igreja da Memória, no local do atentado.	church	0	D	168	M4 375; TG 159; CH6 546; CH7 83	Data a rever: a primeira pedra da Igreja da Memória foi lançada em 1760.	auto
 hd3042	3	1759	1759	A pastoral	O cardeal de Lisboa escreve sobre a expulsão dos jesuítas.	church	0	D	168	FA4 363		auto
 hd3043	3	1759	1759	A Companhia de Pernambuco	É criada a Companhia Geral de Pernambuco e Paraíba.	ship	0	D	168	OM1 ~598; TG 157		auto
 hd3044	3	1759	1759	Fim da Universidade de Évora	É extinta a Universidade de Évora, dos jesuítas.	book	0	D	168	OM1 ~560; RR 511; HG 1759-1773		auto
@@ -2808,7 +2808,7 @@ hd3150	3	1767	1767	Portugal Sacro e Profano	O padre Luís Cardoso publica um dic
 3.32	3	1768	1768	A Real Mesa Censória	O Estado passa a controlar a censura dos livros; nasce a Impressão Régia.	book	0	D	173	OM1 561; RR 1182; DE 103, 209; FA4 407, 421		
 hd3153	3	1768	1768	Contrabando queimado	Queimam-se em praça pública fazendas de contrabando.	flame	0	D	173			a confirmar
 hd3155	3	1768	1768	As casas puritanas	As famílias nobres que só casavam entre si são obrigadas a casar fora do grupo.	scroll	0	D	173			a confirmar
-hd3156	3	1768	1768	Díli	A capital de Timor passa para Díli.	castle	0	D	173	DE ~285	Os outros livros falam disto perto de um ano depois; confirmar a data.	auto
+hd3156	3	1768	1768	Díli	A capital de Timor passa para Díli.	castle	0	D	173	DE ~285	Os outros livros falam disto perto de um ano depois; confirmar a data. Data a rever: a capital de Timor passou para Díli em 1769.	auto
 hd3157	3	1768	1768	Bandarra proibido	Proíbe-se divulgar as profecias de Bandarra.	book	0	D	173			a confirmar
 hd3158	3	1768	1768	A Dedução Cronológica	Começa a publicar-se a Dedução Cronológica e Analítica, contra os jesuítas.	book	0	D	173	M4 124; RR 586; CH7 6		auto
 hd3159	3	1768	1768	2 400 000	A população é calculada em 2,4 milhões de habitantes.	scroll	0	D	174			a confirmar
@@ -2859,7 +2859,7 @@ hd3204	3	1770	1770	O comércio nobre	O comércio é declarado profissão nobre.	
 hd3205	3	1770	1770	Os jardins botânicos	Domingos Vandelli escreve sobre a utilidade dos jardins botânicos.	book	0	D	175	M4 69; OM1 ~600; RR 517; TG 155		auto
 hd3206	3	1770	1770	As Rimas de Xavier de Matos	João Xavier de Matos publica as Rimas.	book	0	D	175			a confirmar
 hd3207	3	1770	1770	O púlpito	Frei Manuel do Cenáculo publica memórias sobre a pregação.	book	0	D	175			a confirmar
-hd3209	3	1770	1770	A estátua equestre	Fundem-se as peças da estátua de D. José.	palace	0	D	175	CH7 609		auto
+hd3209	3	1770	1770	A estátua equestre	Fundem-se as peças da estátua de D. José.	palace	0	D	175	CH7 609	Data a rever: a estátua foi fundida em outubro de 1774.	auto
 hd3210	3	1771	1771	Os Açores província	Os Açores tornam-se província de Portugal.	map	0	D	175			a confirmar
 hd3211	3	1771	1771	Auto de fé em Goa	Há um auto de fé em Goa com 91 condenados.	flame	0	D	175			a confirmar
 hd3212	3	1771	1771	A feitoria dos linhos	É extinta a Feitoria dos Linhos.	factory	0	D	175			a confirmar
@@ -2912,7 +2912,7 @@ hd3262	3	1773	1773	Morre Cândido Lusitano	Morre o padre Francisco José Freire.
 hd3263	3	1773	1773	A lã de Cascais	Cria-se uma fábrica de tecidos de lã em Cascais.	factory	0	D	177			a confirmar
 hd3264	3	1773	1773	A propriedade agrícola	Uma lei defende a propriedade agrícola.	grapes	0	D	177			a confirmar
 hd3265	3	1773	1773	A Companhia extinta	O papa extingue a Companhia de Jesus em toda a cristandade.	church	0	D	177			a confirmar
-hd3266	3	1773	1773	Portimão, cidade	Portimão recebe o foro de cidade.	castle	0	D	177	FA5 37		auto
+hd3266	3	1773	1773	Portimão, cidade	Portimão recebe o foro de cidade.	castle	0	D	177	FA5 37	Data a rever: Portimão só foi elevada a cidade em 1924.	auto
 hd3267	3	1773	1773	O linho de Alcobaça	Cria-se uma fábrica de linho em Alcobaça.	factory	0	D	177			a confirmar
 hd3268	3	1773	1773	Os porcos de Lisboa	Proíbe-se que os porcos andem soltos nas ruas de Lisboa.	scroll	0	D	177			a confirmar
 hd3269	3	1773	1773	Mais professores	Aumenta o número de professores das escolas menores.	book	0	D	177			a confirmar
@@ -2945,7 +2945,7 @@ hd3296	3	1775	1775	A lã de Penafiel	Autoriza-se uma fábrica de lã em Penafiel
 hd3297	3	1775	1775	As linhas do Porto	Abre no Porto uma fábrica de linhas.	factory	0	D	178			a confirmar
 hd3298	3	1775	1775	A Praça da Figueira	Abre o mercado da Praça da Figueira.	coin	0	D	178			a confirmar
 hd3299	3	1775	1775	César	Teotónio Gomes de Carvalho escreve uma tragédia.	book	0	D	178			a confirmar
-hd3300	3	1776	1776	A Trafaria	Pina Manique reprime violentamente um motim na Trafaria.	flame	0	D	179	M4 ~62; M8 324; DE 110		auto
+hd3300	3	1776	1776	A Trafaria	Pina Manique reprime violentamente um motim na Trafaria.	flame	0	D	179	M4 ~62; M8 324; DE 110	Data a rever: o incêndio da Trafaria foi em janeiro de 1777.	auto
 hd3301	3	1776	1776	Camurças no Porto	Abre no Porto uma fábrica de camurças.	factory	0	D	179			a confirmar
 hd3302	3	1776	1776	Pratear metais	Licença para uma fábrica de pratear metais.	factory	0	D	179			a confirmar
 hd3303	3	1776	1776	O Rio Grande recuperado	O Rio Grande, no Sul do Brasil, é recuperado aos espanhóis.	flag	0	D	179			a confirmar
@@ -2975,7 +2975,7 @@ hd3327	3	1777	1777	O Sacramento entregue	A Colónia do Sacramento rende-se sem l
 hd3328	3	1777	1777	A Junta das Fábricas	É criada a junta que administra as fábricas do reino e as Águas Livres.	factory	0	D	180	M4 ~85; RR 585; HG ?; TG 165		auto
 hd3330	3	1777	1777	Seabra da Silva ilibado	O antigo secretário de Estado é ilibado.	scroll	0	D	180	M4 161; RR 586; DE 117; FA4 428		auto
 hd3331	3	1777	1777	As mercês	Novo regimento das mercês.	scroll	0	D	180	M3 55; M4 ~104; OM1 ~596; RR 515		auto
-hd3332	3	1778	1778	A Academia de Fortificação	É criada a Academia Real de Fortificação, Artilharia e Desenho.	castle	0	D	180			a confirmar
+hd3332	3	1778	1778	A Academia de Fortificação	É criada a Academia Real de Fortificação, Artilharia e Desenho.	castle	0	D	180		Data a rever: a Academia Real de Fortificação foi criada em 1790.	a confirmar
 hd3333	3	1778	1778	Fim da Companhia do Grão-Pará	É extinta a Companhia do Grão-Pará e Maranhão.	ship	0	D	180			a confirmar
 hd3334	3	1778	1778	O tratado do Pardo	Portugal e Espanha assinam um tratado de aliança e comércio.	scroll	0	D	180	M5 17; RR 1182; TG 122; FA4 447		auto
 hd3335	3	1778	1778	A Relação de Goa	Volta o tribunal da Relação de Goa.	scroll	0	D	180	OM1 ~642		auto
@@ -2994,10 +2994,10 @@ hd3346	3	1779	1779	Ano Bom	A ilha de Ano Bom é entregue à Espanha.	flag	0	D	18
 hd3347	3	1779	1779	A Academia da Marinha	É criada a Academia Real da Marinha.	ship	0	D	181			a confirmar
 hd3348	3	1779	1779	As escolas	Reforma das escolas menores.	book	0	D	181			a confirmar
 hd3349	3	1779	1779	O Senhor dos Passos	Grande procissão do Senhor dos Passos em Lisboa.	church	0	D	181	M5 666; OM1 ~562; DE 248		auto
-hd3350	3	1779	1779	Fim da Inquisição de Goa	É extinto o tribunal da Inquisição de Goa.	church	0	D	181			a confirmar
+hd3350	3	1779	1779	Fim da Inquisição de Goa	É extinto o tribunal da Inquisição de Goa.	church	0	D	181		Data a rever: a Inquisição de Goa foi extinta em 1774, restaurada em 1778 e abolida em 1812.	a confirmar
 hd3351	3	1779	1779	Desenho no Porto	Cria-se no Porto uma aula pública de desenho.	book	0	D	181	M4 420		auto
 hd3353	3	1779	1779	A Estrela	Lança-se a primeira pedra da Basílica da Estrela.	church	0	D	181			a confirmar
-hd3354	3	1779	1779	O Observatório de Coimbra	Fica pronto o Observatório Astronómico de Coimbra.	stars	0	D	181			a confirmar
+hd3354	3	1779	1779	O Observatório de Coimbra	Fica pronto o Observatório Astronómico de Coimbra.	stars	0	D	181		Data a rever: o Observatório de Coimbra só ficou pronto por volta de 1799.	a confirmar
 hd3355	3	1779	1779	La Galatea	Apresenta-se em Queluz a serenata La Galatea.	book	0	D	181	CH8 588		auto
 hd3356	3	1779	1779	Os estatutos da Academia	A Academia das Ciências recebe os primeiros estatutos.	book	0	D	181			a confirmar
 3.59	3	1780	1780	A Casa Pia	O intendente Pina Manique funda em Lisboa a Casa Pia, para recolher e educar crianças pobres e órfãs.	church	0	D	182	OM1 ~539; DE 110, 116; FA5 221		
@@ -3043,7 +3043,7 @@ hd3406	3	1784	1784	O Bom Jesus	Começa a igreja do Bom Jesus do Monte, em Braga.
 hd3407	3	1784	1784	Sousa Coutinho	D. Rodrigo de Sousa Coutinho escreve reflexões políticas.	book	0	D	183	M4 ~72; HG 1717; FA5 375		auto
 hd3408	3	1785	1785	Os casamentos ibéricos	D. João casa com D. Carlota Joaquina de Espanha.	crown	0	D	183	RR 587; CH7 617		auto
 hd3409	3	1785	1785	Sem fábricas no Brasil	Proíbem-se as manufaturas no Brasil.	scroll	0	D	183			a confirmar
-hd3410	3	1785	1785	Morre a Madre Paula	Morre a Madre Paula, amante de D. João V.	church	0	D	183			a confirmar
+hd3410	3	1785	1785	Morre a Madre Paula	Morre a Madre Paula, amante de D. João V.	church	0	D	183		Data a rever: a madre Paula morreu em 1768.	a confirmar
 hd3411	3	1785	1785	O Sul de Angola	Uma missão explora o Sul de Angola.	map	0	D	183			a confirmar
 hd3412	3	1785	1785	Desenho em Lisboa	Cria-se uma aula régia de desenho e arquitetura.	book	0	D	183	M5 628		auto
 hd3413	3	1785	1785	A moeda estrangeira	Proíbe-se a moeda estrangeira.	coin	0	D	183			a confirmar
@@ -3116,7 +3116,7 @@ hd3483	3	1792	1792	Morre Verney	Morre em Roma Luís António Verney.	book	0	D	18
 hd3484	3	1792	1792	Tomás António Gonzaga	O poeta é condenado ao degredo em Moçambique.	book	0	D	186	OM1 ~612; DE 287		auto
 hd3485	3	1792	1792	Morre Vicente de Sousa Coutinho	Morre o diplomata português em Paris.	scroll	0	D	186			a confirmar
 hd3486	3	1792	1792	Bolama	Um grupo de ingleses desembarca em Bolama.	ship	0	D	186	CH7 ~611		auto
-hd3487	3	1792	1792	D. Mafalda	O papa beatifica a infanta D. Mafalda.	church	0	D	186			a confirmar
+hd3487	3	1792	1792	D. Mafalda	O papa beatifica a infanta D. Mafalda.	church	0	D	186		Data a rever: o culto de D. Mafalda foi confirmado em 1793.	a confirmar
 hd3488	3	1792	1792	A Casa Pia do Porto	Começa a construção da Casa Pia do Porto.	church	0	D	186	DE 110		auto
 hd3489	3	1792	1792	A agricultura	Publica-se um discurso político sobre a agricultura.	book	0	D	186	M4 224; OM1 ~541		auto
 hd3490	3	1792	1792	A jurisprudência	Tomás António de Vilanova Portugal escreve sobre a história do direito.	book	0	D	186	M4 309; M5 ~88; OM1 ~541; RR 564		auto
@@ -3174,7 +3174,7 @@ hd3549	3	1797	1797	A Tranquilidade	É criada a companhia de seguros Tranquilidad
 hd3550	3	1797	1797	Bocage na Inquisição	Bocage passa para os cárceres da Inquisição.	book	0	D	188	HG 1867		auto
 hd3551	3	1797	1797	O papel selado	Volta o papel selado.	coin	0	D	188			a confirmar
 hd3552	3	1797	1797	Mais empréstimos	Novo empréstimo de 12 milhões.	coin	0	D	188			a confirmar
-hd3553	3	1797	1797	O Teatro de S. João	É inaugurado o Teatro de São João, no Porto.	book	0	D	188			a confirmar
+hd3553	3	1797	1797	O Teatro de S. João	É inaugurado o Teatro de São João, no Porto.	book	0	D	188		Data a rever: o Teatro de São João foi inaugurado em 1798.	a confirmar
 hd3554	3	1797	1797	Fim do Mercúrio	Termina o Mercúrio Histórico.	paper	0	D	188			a confirmar
 hd3555	3	1797	1797	Soldados ingleses	Chega a Lisboa um exército inglês de 6000 homens.	helmet	0	D	188			a confirmar
 hd3556	3	1797	1797	Revolução no Rio Grande	Descobre-se um plano revolucionário no Sul do Brasil.	flame	0	D	188			a confirmar
@@ -3224,14 +3224,14 @@ hd3599	3	1801	1801	Novo empréstimo	Novo empréstimo de 12 milhões.	coin	0	D	19
 hd3600	3	1801	1801	Acordos de 1801	Portugal assina acordos com Espanha e França.	scroll	0	D	191			a confirmar
 hd3602	3	1801	1801	O Conselho de Estado	O Conselho de Estado deixa de reunir.	scroll	0	D	191	M8 327		auto
 hd3603	3	1801	1801	A Inconfidência Pernambucana	Descobre-se uma conspiração em Pernambuco.	flame	0	D	191			a confirmar
-hd3604	3	1801	1801	Medicina em Goa	É fundada a Escola de Medicina e Cirurgia de Goa.	book	0	D	191	OM2 ~163		auto
+hd3604	3	1801	1801	Medicina em Goa	É fundada a Escola de Medicina e Cirurgia de Goa.	book	0	D	191	OM2 ~163	Data a rever: a Escola Médico-Cirúrgica de Goa é de 1842.	auto
 hd3605	3	1801	1801	Escolas	Pedem-se 200 escolas e abrem só 21.	book	0	D	191	CH8 ~573		auto
 hd3606	3	1801	1801	A Guarda Real da Polícia	É criada a Guarda Real da Polícia.	helmet	0	D	191	OM1 ~539; DE 116; FA5 225		auto
 hd3607	3	1801	1801	Lojas maçónicas	Há em Lisboa cinco lojas maçónicas.	scroll	0	D	191	DE 270		auto
 hd3608	3	1801	1801	Três milhões	Portugal tem quase três milhões de habitantes.	scroll	0	D	191			a confirmar
 hd3609	3	1801	1801	O recenseamento	Faz-se um recenseamento geral.	scroll	0	D	191	M8 327; RR 524; HG 1297; FA5 161		auto
 hd3610	3	1802	1802	Lannes	O embaixador francês, general Lannes, chega com grande aparato.	crown	0	D	191	M5 23; M8 327		auto
-hd3611	3	1802	1802	Pina Manique afastado	O intendente Pina Manique é afastado.	scroll	0	D	191	M8 327; HG 1834; FA5 221		auto
+hd3611	3	1802	1802	Pina Manique afastado	O intendente Pina Manique é afastado.	scroll	0	D	191	M8 327; HG 1834; FA5 221	Data a rever: Pina Manique foi afastado em 1803.	auto
 hd3612	3	1802	1802	A Marselhesa	Em Lisboa ouve-se a Marselhesa na noite de Santo António.	flag	0	D	191			a confirmar
 hd3613	3	1802	1802	O Grande Oriente Lusitano	É fundada a grande loja maçónica portuguesa.	scroll	0	D	191	M8 327; HG 1727		auto
 hd3614	3	1802	1802	As amoreiras	Mais privilégios para as amoreiras.	grapes	0	D	191			a confirmar
@@ -3335,7 +3335,7 @@ hd3752	4	1824	1824	Loulé assassinado	O marquês de Loulé, conselheiro do rei, 
 hd3756	4	1824	1824	Os forais	É revogada a lei dos forais.	scroll	0	D	205	M4 107; M5 326		auto
 hd3757	4	1824	1824	Nova revolta miguelista	Falha outra tentativa de revolta miguelista.	flame	0	D	205	M5 8; HG 1823		auto
 hd3758	4	1824	1824	A Vista Alegre	É fundada a fábrica da Vista Alegre, em Ílhavo.	factory	0	D	205	M5 356; M7 ~86; DE 113; FA5 357		auto
-hd3759	4	1824	1824	Camões	Garrett publica o poema Camões.	book	0	D	205			a confirmar
+hd3759	4	1824	1824	Camões	Garrett publica o poema Camões.	book	0	D	205		Data a rever: o poema Camões saiu em 1825.	a confirmar
 4.14	4	1825	1825	O Brasil reconhecido	Portugal reconhece a independência do Brasil.	scroll	0	D	205	OM1 ~359, ~606; OM2 91; RR 654, 839; HG 1755; DE 13, 95; TG 166		
 hd3762	4	1825	1825	As escolas de cirurgia	São fundadas as escolas régias de cirurgia de Lisboa e Porto.	book	0	D	206	M8 328		auto
 4.15	4	1826	1826	A Carta	D. Pedro IV outorga a Carta Constitucional, que durará quase até ao fim da monarquia.	scroll	1	D	206	M5 352, ~320; M6 112; OM2 36, 41; RR 655, 658; HG 1823; DE 40, 54		
@@ -3515,7 +3515,7 @@ hd3975	4	1861	1861	Os bens das freiras	Vendem-se os bens das freiras e das igrej
 hd3976	4	1861	1861	A Associação 1.º de Dezembro	Nasce em reação ao iberismo.	flag	0	D	221			a confirmar
 hd3978	4	1861	1861	Exposição no Porto	Nova exposição industrial no Porto.	factory	0	D	221	M8 ~335		auto
 hd3979	4	1861	1861	O Sul do Tejo	Abre a linha do Barreiro a Vendas Novas e a Setúbal.	train	0	D	221	CH12 176		auto
-hd3980	4	1861	1861	As Memórias do Cárcere	Camilo publica as Memórias do Cárcere.	book	0	D	221	M6 44; RR 728	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
+hd3980	4	1861	1861	As Memórias do Cárcere	Camilo publica as Memórias do Cárcere.	book	0	D	221	M6 44; RR 728	Os outros livros falam disto perto de um ano antes; confirmar a data. Data a rever: as Memórias do Cárcere saíram em 1862.	auto
 hd3981	4	1861	1861	Angoche	Os portugueses conquistam o sultanato de Angoche.	swords	0	D	221	M8 ~335		auto
 hd3982	4	1862	1862	D. Maria Pia	D. Luís casa com D. Maria Pia de Saboia.	crown	0	D	221			a confirmar
 hd3983	4	1862	1862	Sem congregações	As congregações religiosas são proibidas.	church	0	D	221			a confirmar
@@ -3738,10 +3738,10 @@ hd4238	5	1894	1894	A Crise	Teixeira Bastos escreve sobre a crise nacional.	book	
 5.43	5	1895	1895	Os painéis de S. Vicente	Joaquim de Vasconcelos identifica em S. Vicente de Fora os painéis do século XV atribuídos a Nuno Gonçalves.	church	0	D	244	M3 127; M6 233; OM2 33; FA6 433		
 hd4239	5	28 de março de 1895	1895	A lei eleitoral	Revoga-se a representação das minorias.	ballot	0	D	242	M8 336; TG 277	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
 hd4240	5	14 de agosto de 1895	1895	A reforma de Jaime Moniz	O ensino secundário é reformado por Jaime Moniz.	book	0	D	242	M5 702; M6 308; HG 1614; DE 73		auto
-hd4241	5	outubro de 1895	1895	Loubet em Lisboa	Visita Lisboa o presidente francês Émile Loubet.	crown	0	D	242			a confirmar
+hd4241	5	outubro de 1895	1895	Loubet em Lisboa	Visita Lisboa o presidente francês Émile Loubet.	crown	0	D	242		Data a rever: a visita de Loubet a Lisboa foi em 1905.	a confirmar
 hd4243	5	1895	1895	Congresso socialista em Tomar	O Partido Socialista reúne em Tomar.	ballot	0	D	243			a confirmar
 hd4244	5	17 de novembro de 1895	1895	Eleições sem oposição	Novas eleições sem as forças da oposição.	ballot	0	D	243	M6 222		auto
-hd4249	5	1895	1895	Nasce Florbela	Nasce em Vila Viçosa Florbela Espanca.	book	0	D	244	M6 636	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
+hd4249	5	1895	1895	Nasce Florbela	Nasce em Vila Viçosa Florbela Espanca.	book	0	D	244	M6 636	Os outros livros falam disto perto de um ano antes; confirmar a data. Data a rever: Florbela Espanca nasceu em dezembro de 1894.	auto
 hd4251	5	1895	1895	Congresso anticlerical	Os socialistas fazem um congresso anticlerical.	church	0	D	244			a confirmar
 hd4252	5	1895	1895	Os menores na construção	A idade mínima na construção civil passa a 12 anos.	factory	0	D	244			a confirmar
 hd4253	5	1895	1895	A Questão Social	Fortunato de Almeida publica A Questão Social.	book	0	D	244			a confirmar
@@ -3780,7 +3780,7 @@ hd4288	5	26 de julho de 1899	1899	A lei da fome	A lei dos cereais protege o trig
 hd4289	5	26 de julho de 1899	1899	Os círculos uninominais	Reforma eleitoral com círculos uninominais.	ballot	0	D	246			a confirmar
 hd4290	5	julho de 1899	1899	O Código das Falências	Entra em vigor o Código das Falências.	scroll	0	D	246	M5 180; OM2 18		auto
 hd4291	5	agosto de 1899	1899	A beneficência	Uma lei financia a beneficência pública.	church	0	D	246			a confirmar
-hd4292	5	setembro de 1899	1899	Nasce José Régio	Nasce o poeta José Régio.	book	0	D	246	DE 145	Os outros livros falam disto perto de dois anos depois; confirmar a data.	auto
+hd4292	5	setembro de 1899	1899	Nasce José Régio	Nasce o poeta José Régio.	book	0	D	246	DE 145	Os outros livros falam disto perto de dois anos depois; confirmar a data. Data a rever: José Régio nasceu em setembro de 1901.	auto
 hd4294	5	18 de novembro de 1899	1899	Congresso republicano	Congresso do Partido Republicano em Lisboa.	ballot	0	D	246			a confirmar
 hd4295	5	26 de novembro de 1899	1899	Republicanos no Porto	Os republicanos ganham no Porto.	ballot	0	D	246	M5 660; M6 233; HG 1949; CH12 3		auto
 hd4296	5	1899	1899	A crise monetária	Eurico de Seabra escreve sobre a crise monetária.	book	0	D	247			a confirmar
@@ -3827,7 +3827,7 @@ hd4346	5	20 de outubro de 1904	1904	Luciano de Castro	José Luciano de Castro fo
 hd4347	5	outubro de 1904	1904	Empréstimos operários	Os círculos operários podem obter empréstimos.	factory	0	D	253			a confirmar
 hd4348	5	16 de novembro de 1904	1904	D. Carlos em Inglaterra	Na visita do rei a Inglaterra é assinado um tratado.	scroll	0	D	253	M4 337; DE 154; FA1 31		auto
 hd4349	5	dezembro de 1904	1904	Seminário de Bragança	Os seminaristas de Bragança revoltam-se.	church	0	D	253	M6 270; M8 336; OM2 ~220		auto
-hd4351	5	1904	1904	Nasce Miguel Torga	Nasce Miguel Torga.	book	0	D	254	M2 296; M5 572; M6 378; OM2 ~234		auto
+hd4351	5	1904	1904	Nasce Miguel Torga	Nasce Miguel Torga.	book	0	D	254	M2 296; M5 572; M6 378; OM2 ~234	Data a rever: Miguel Torga nasceu em agosto de 1907.	auto
 hd4352	5	1 de maio de 1905	1905	A dissidência de Alpoim	José Maria de Alpoim sai do Partido Progressista.	ballot	0	D	254	M6 260; M8 336; OM2 78; RR 787		auto
 hd4353	5	12 de agosto de 1905	1905	Os mendigos de Lisboa	É regulamentada a polícia dos mendigos.	scroll	0	D	254	M2 549; OM2 32; HG 1914		auto
 hd4354	5	29 de agosto de 1905	1905	O ensino secundário	Nova reforma do ensino secundário.	book	0	D	254	M8 336; OM2 ~222; RR 812; HG 1910		auto
@@ -3845,7 +3845,7 @@ hd4364	5	1906	1906	Os Pobres	Raul Brandão publica Os Pobres.	book	0	D	255	M3 10
 hd4365	5	14 de fevereiro de 1907	1907	Liberdade de associação	É reconhecida a liberdade de associação.	scroll	0	D	255			a confirmar
 hd4366	5	março de 1907	1907	A greve académica	Estudantes de Coimbra fazem greve.	flame	0	D	255	M6 281; TG 279; FA6 502		auto
 hd4367	5	11 de abril de 1907	1907	João Franco contra a imprensa	João Franco ataca a imprensa da oposição.	paper	0	D	255	M6 1; OM2 112; RR 824; HG 1908		auto
-hd4370	5	1 de maio de 1907	1907	A Luta	Brito Camacho funda o jornal A Luta.	paper	0	D	255	M6 1; TG 281; FA6 547		auto
+hd4370	5	1 de maio de 1907	1907	A Luta	Brito Camacho funda o jornal A Luta.	paper	0	D	255	M6 1; TG 281; FA6 547	Data a rever: A Luta começou a sair em dezembro de 1906.	auto
 hd4371	5	23 de maio de 1907	1907	Coimbra fechada	O governo fecha as matrículas da universidade.	book	0	D	255	M3 360; M6 284; RR 791; HG 1914		auto
 hd4373	5	6 de junho de 1907	1907	A Câmara de Lisboa dissolvida	João Franco dissolve a Câmara Municipal de Lisboa.	ballot	0	D	256			a confirmar
 hd4376	5	1 de agosto de 1907	1907	Morre Hintze Ribeiro	Morre o chefe do Partido Regenerador.	ballot	0	D	256			a confirmar
@@ -4010,7 +4010,7 @@ hd4568	5	1913	1913	O Código Administrativo	Publica-se um código administrativo
 hd4569	5	4 de setembro de 1913	1913	D. Manuel casa	D. Manuel II casa no exílio.	crown	0	D	275			a confirmar
 hd4570	5	3 de outubro de 1913	1913	As escolas móveis	São criadas escolas móveis para as aldeias sem escola.	book	0	D	275			a confirmar
 hd4572	5	20 de outubro de 1913	1913	Azevedo Coutinho	Falha uma intentona monárquica.	flame	0	D	275	OM2 ~214; RR 823; DE 180	Os outros livros falam disto perto de um ano depois; confirmar a data.	auto
-hd4573	5	23 de outubro de 1913	1913	Nasce Hermínia Silva	Nasce a fadista Hermínia Silva.	book	0	D	275			a confirmar
+hd4573	5	23 de outubro de 1913	1913	Nasce Hermínia Silva	Nasce a fadista Hermínia Silva.	book	0	D	275		Data a rever: Hermínia Silva nasceu em outubro de 1907.	a confirmar
 hd4574	5	10 de novembro de 1913	1913	Nasce Cunhal	Nasce em Coimbra Álvaro Cunhal.	ballot	0	D	275			a confirmar
 hd4575	5	16 de novembro de 1913	1913	Eleições suplementares	Os democráticos vencem as eleições suplementares.	ballot	0	D	275			a confirmar
 hd4576	5	14 de dezembro de 1913	1913	A II Internacional	O Partido Socialista adere à Internacional Socialista.	ballot	0	D	275	HG 1916; 20A 140	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
@@ -4127,7 +4127,7 @@ hd4700	5	9 de março de 1918	1918	O Ministério da Agricultura	É criado o Minis
 hd4702	5	11 de março de 1918	1918	O sufrágio universal	É decretado o sufrágio universal masculino.	ballot	0	D	287			a confirmar
 hd4707	5	abril de 1918	1918	União Republicana	III Congresso da União Republicana.	ballot	0	D	287	DE 227		auto
 hd4708	5	8 de maio de 1918	1918	O depósito legal	A Biblioteca Nacional passa a receber todos os livros publicados.	book	0	D	287	FA2 496; FA3 275		auto
-hd4710	5	29 de junho de 1918	1918	Nasce Magalhães Godinho	Nasce o historiador Vitorino Magalhães Godinho.	book	0	D	288			a confirmar
+hd4710	5	29 de junho de 1918	1918	Nasce Magalhães Godinho	Nasce o historiador Vitorino Magalhães Godinho.	book	0	D	288		Data a rever: Vitorino Magalhães Godinho nasceu a 9 de junho de 1918.	a confirmar
 hd4712	5	12 de julho de 1918	1918	O ensino primário	O ensino primário é descentralizado.	book	0	D	288			a confirmar
 hd4713	5	14 de julho de 1918	1918	Um empréstimo	O governo é autorizado a contrair um empréstimo.	coin	0	D	288			a confirmar
 hd4714	5	18 de julho de 1918	1918	A Cruzada Nun'Álvares	Surge a organização de direita Cruzada Nun'Álvares.	crown	0	D	288	M6 610; M8 ~338; RR 870; FA2 43		auto
@@ -4211,14 +4211,14 @@ hd4810	5	março de 1923	1923	Bombas	Rebentam bombas em Lisboa durante uma greve.
 hd4811	5	15 de maio de 1923	1923	Uma subscrição	Autoriza-se uma subscrição pública.	coin	0	D	298			a confirmar
 hd4813	5	20 de junho de 1923	1923	Lucros para os operários	Projeto de participação dos operários nos lucros.	factory	0	D	299			a confirmar
 hd4814	5	17 de julho de 1923	1923	Mar Alto	A censura de uma peça de António Ferro provoca protesto.	book	0	D	299	M6 59; M8 ~338; OM2 ~216; RR 852		auto
-hd4815	5	26 de julho de 1923	1923	O cardeal-patriarca	D. António Mendes Belo é feito cardeal.	church	0	D	299			a confirmar
+hd4815	5	26 de julho de 1923	1923	O cardeal-patriarca	D. António Mendes Belo é feito cardeal.	church	0	D	299		Data a rever: D. António Mendes Belo foi feito cardeal em 1914.	a confirmar
 hd4817	5	10 de novembro de 1923	1923	Congresso comunista	I Congresso do PCP.	ballot	0	D	299			a confirmar
 hd4818	5	15 de novembro de 1923	1923	Afonso Costa recusa	Afonso Costa desiste de formar governo.	ballot	0	D	299	DE 115		auto
 hd4820	5	16 de dezembro de 1923	1923	Futebol	Portugal perde de novo com a Espanha.	flag	0	D	299			a confirmar
 hd4821	5	18 de dezembro de 1923	1923	Álvaro de Castro	Forma-se um governo de Álvaro de Castro.	ballot	0	D	299	M6 1; M8 ~338; OM2 250; DE 20		auto
 hd4822	5	1923	1923	Raul Brandão	Raul Brandão publica O Gebo e a Sombra e Os Pescadores.	book	0	D	299	M4 340; M5 ~7; M6 656; M7 131		auto
 hd4823	5	28 de janeiro de 1924	1924	Morre Teófilo Braga	Morre Teófilo Braga.	book	0	D	300	M3 392; OM2 369; DE 38		auto
-hd4824	5	10 de fevereiro de 1924	1924	Sacadura sai	Sacadura Cabral deixa a Marinha.	plane	0	D	300	OM2 ~235; DE 196		auto
+hd4824	5	10 de fevereiro de 1924	1924	Sacadura sai	Sacadura Cabral deixa a Marinha.	plane	0	D	300	OM2 ~235; DE 196	Data a rever: Sacadura Cabral desapareceu no mar do Norte em novembro de 1924.	auto
 hd4825	5	22 de fevereiro de 1924	1924	Manifestação	Grande manifestação em Lisboa.	flag	0	D	300			a confirmar
 hd4826	5	27 de fevereiro de 1924	1924	A psiquiatria	Reorganiza-se a cadeira de psiquiatria.	book	0	D	300	OM2 ~234		auto
 hd4827	5	fevereiro-março de 1924	1924	Banqueiros	Nomes da banca e do comércio envolvem-se em escândalos.	coin	0	D	300	M3 486; M5 654; M6 656; OM2 ~209		auto

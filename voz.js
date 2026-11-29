@@ -201,17 +201,110 @@
     return (g && vs.find(v => v.name === g)) || vs[0] || null;
   }
 
+  // ---------- na app Android do De Caminho (29 nov 2026) ----------
+  // A app (Capacitor) abre este mesmo site e junta o plugin «DeCaminho»: a voz do telemóvel lida pelo Android, que
+  // baixa a música (Spotify, rádio) em vez de a parar e continua com o ecrã bloqueado. No navegador nada disto existe.
+  let NAT;
+  function nat(){
+    if(NAT !== undefined) return NAT;
+    const C = typeof window !== 'undefined' ? window.Capacitor : null;
+    NAT = (C && C.isNativePlatform && C.isNativePlatform() && C.isPluginAvailable && C.isPluginAvailable('DeCaminho')) ? C.registerPlugin('DeCaminho') : null;
+    return NAT;
+  }
+  // DCApp: o que a Companhia usa na app (serviço em primeiro plano, aviso com o que está a contar, GPS com o ecrã bloqueado)
+  if(typeof window !== 'undefined' && !window.DCApp) Object.defineProperty(window, 'DCApp', { configurable: true, get(){
+    const n = nat(); if(!n) return null;
+    return { nativa: true,
+      acompanhar: (ligar, texto) => n.acompanhar({ ligar: !!ligar, texto: texto || '' }).catch(() => {}),
+      mostrar: texto => n.mostrar({ texto: String(texto || '').slice(0, 400) }).catch(() => {}),
+      aoPosicao: fn => n.addListener('posicao', fn),
+      aoParar: fn => n.addListener('parar', fn) };
+  } });
+
+  // Na app, todo o áudio do site (rádio do caminho, «Ouvir a história», histórias gravadas) passa pelo leitor do Android:
+  // dentro da app o leitor da página às vezes não toca, e o do Android baixa a música dos outros e segue com o ecrã bloqueado.
+  // Faz de «Audio» com o que o site usa: src, play(), pause(), paused, ended, currentTime, duration, loop e os eventos.
+  function audioNativo(n){
+    let atual = null;
+    const abs = v => { try{ return v ? new URL(v, location.href).href : ''; }catch(e){ return v || ''; } };
+    function NAudio(src){ this._src = abs(src); this.paused = true; this.ended = false; this.loop = false; this.volume = 1; this.muted = false;
+      this.preload = 'auto'; this._pos = 0; this._dur = NaN; this._g = 0; this._aberto = false; this._ev = {};
+      this.onplay = this.onpause = this.onended = this.onerror = this.ontimeupdate = this.onloadedmetadata = null; }
+    const P = NAudio.prototype;
+    Object.defineProperty(P, 'src', { get(){ return this._src; }, set(v){ this._parar(); this._src = abs(v); this._pos = 0; this.ended = false; } });
+    Object.defineProperty(P, 'currentTime', { get(){ return this._pos; }, set(v){ this._pos = +v || 0; if(this === atual && this._aberto) n.irPara({ seg: this._pos }).catch(() => {}); } });
+    Object.defineProperty(P, 'duration', { get(){ return this._dur; } });
+    P.setAttribute = function(k, v){ if(k === 'src') this.src = v; };
+    P.removeAttribute = function(k){ if(k === 'src'){ this._parar(); this._src = ''; } };
+    P.load = function(){};
+    P.canPlayType = function(){ return 'probably'; };
+    P.addEventListener = function(t, f){ (this._ev[t] = this._ev[t] || []).push(f); };
+    P.removeEventListener = function(t, f){ const l = this._ev[t]; if(l){ const i = l.indexOf(f); if(i >= 0) l.splice(i, 1); } };
+    P._emit = function(t){ const e = { type: t, target: this, currentTarget: this }; try{ if(this['on' + t]) this['on' + t](e); }catch(x){ setTimeout(() => { throw x; }); }
+      (this._ev[t] || []).slice().forEach(f => { try{ f(e); }catch(x){ setTimeout(() => { throw x; }); } }); };
+    P._relogio = function(){ clearInterval(this._t); this._t = setInterval(() => {
+      if(this !== atual || this.paused || !this._aberto){ clearInterval(this._t); return; }
+      n.estadoAudio().then(e => { if(this !== atual) return; this._pos = e.pos; if(e.dur && this._dur !== e.dur){ this._dur = e.dur; this._emit('loadedmetadata'); } this._emit('timeupdate'); }).catch(() => {}); }, 1000); };
+    P.play = function(){
+      if(!this._src) return Promise.reject(new Error('Sem ficheiro'));
+      if(this === atual && this._aberto){ if(this.paused){ this.paused = false; n.retomar().catch(() => {}); this._emit('play'); this._relogio(); } return Promise.resolve(); }
+      if(atual && atual !== this) atual._largar();
+      atual = this; const g = ++this._g, ini = this._pos; this.paused = false; this.ended = false; this._aberto = true;
+      n.tocar({ url: this._src }).then(r => {
+        if(g !== this._g) return;
+        this._aberto = false; if(atual === this) atual = null; clearInterval(this._t);
+        const e = r && r.estado;
+        if(e === 'fim' && this.loop && !this.paused){ this._pos = 0; this.play(); return; }
+        const tocava = !this.paused; this.paused = true;
+        if(e === 'erro') this._emit('error');
+        else if(e === 'fim'){ this.ended = true; this._pos = this._dur || this._pos; this._emit('pause'); this._emit('ended'); }
+        else if(tocava) this._emit('pause');   // outra voz tomou o lugar
+      }, () => { if(g !== this._g) return; this._aberto = false; this.paused = true; this._emit('error'); });
+      if(ini > 0) n.irPara({ seg: ini }).catch(() => {});
+      this._emit('play'); this._relogio();
+      return Promise.resolve();
+    };
+    P.pause = function(){ if(this.paused) return; this.paused = true; if(this === atual && this._aberto) n.pausar().catch(() => {}); this._emit('pause'); };
+    P._largar = function(){ this._g++; this._aberto = false; clearInterval(this._t); if(!this.paused){ this.paused = true; this._emit('pause'); } };
+    P._parar = function(){ const era = this === atual && this._aberto; this._largar(); if(era){ atual = null; n.calar().catch(() => {}); } };
+    window.Audio = NAudio;
+  }
+  // Na app, a posição pedida uma vez vem do Android (a da página pode nunca responder); se falhar, tenta a da página
+  function posicaoNativa(n){
+    const G = navigator.geolocation; if(!G) return;
+    const orig = G.getCurrentPosition.bind(G);
+    try{ G.getCurrentPosition = function(ok, ko, op){
+      n.ondeEstou({ espera: Math.min((op && op.timeout) || 10000, 15000) }).then(p => ok({ timestamp: p.t || Date.now(),
+        coords: { latitude: p.lat, longitude: p.lon, accuracy: p.precisao || 50, speed: p.vel != null ? p.vel : null, heading: p.rumo != null ? p.rumo : null, altitude: null, altitudeAccuracy: null } }),
+        () => orig(ok, ko, op));
+    }; }catch(e){}
+  }
+  if(typeof window !== 'undefined'){ const n0 = nat(); if(n0){ audioNativo(n0); posicaoNativa(n0); } }
+
   // ---------- falar ----------
   let geracao = 0, ativo = false;
   let AUD = null;
-  function calar(){ geracao++; ativo = false; if(S) S.cancel(); if(AUD){ try{ AUD.pause(); }catch(e){} AUD = null; } }
+  function calar(){ geracao++; ativo = false; if(S) S.cancel(); if(AUD){ try{ AUD.pause(); }catch(e){} AUD = null; } if(nat()) nat().calar().catch(() => {}); }
+  // na app: a voz gravada e a do telemóvel passam pelo Android (baixa a música, segue com o ecrã bloqueado)
+  function falarNativo(txt, op){
+    calar(); const g = geracao; ativo = true;
+    const fim = () => { if(g !== geracao) return; ativo = false; if(op.aoAcabar) op.aoAcabar(); };
+    const porVoz = () => { if(g !== geracao) return; const lista = frases(normalizar(txt));
+      if(!lista.length){ fim(); return; }
+      nat().falar({ frases: lista, rate: op.rate || 1 }).then(r => { if(!r || r.estado !== 'calado') fim(); }, fim); };
+    if(op.audio){ let url = op.audio; try{ url = new URL(op.audio, location.href).href; }catch(e){}
+      nat().tocar({ url }).then(r => { if(r && r.estado === 'erro') porVoz(); else if(!r || r.estado !== 'calado') fim(); }, porVoz); }
+    else porVoz();
+    return true;
+  }
   // voz fraca: o aparelho não tem nenhuma voz boa de Portugal (para o site sugerir instalar uma)
-  function fraca(){ const v = melhorVoz(); return !v || pontos(v) < 1300; }
+  function fraca(){ if(nat()) return false; const v = melhorVoz(); return !v || pontos(v) < 1300; }
   // true enquanto houver texto a ler (também nas pausas entre frases)
   function aFalar(){ return ativo || !!(S && S.speaking); }
   // falar(texto, {aoAcabar, rate}) — devolve false se o aparelho não tiver voz
   function falar(txt, op){
     op = op || {};
+    if(nat()) return falarNativo(txt, op);
     // voz gravada (ficheiro de áudio gerado com uma voz neural livre): se falhar, lê com a voz do aparelho
     if(op.audio && typeof Audio !== 'undefined'){
       calar(); const g = geracao, a = new Audio(op.audio); AUD = a; ativo = true;
@@ -249,7 +342,8 @@
   // desbloquear a voz no telemóvel (tem de ser dentro de um toque)
   function acordar(){ if(S) try{ S.speak(new SpeechSynthesisUtterance('')); }catch(e){} }
 
-  const Voz = { normalizar, frases, falar, calar, aFalar, fraca, acordar, vozes, melhorVoz, escolher, guardada, pontos, aoMudar: null, disponivel: !!S };
+  const Voz = { normalizar, frases, falar, calar, aFalar, fraca, acordar, vozes, melhorVoz, escolher, guardada, pontos, aoMudar: null, nativa: () => !!nat() };
+  Object.defineProperty(Voz, 'disponivel', { enumerable: true, get: () => !!S || !!nat() });
   if(typeof window !== 'undefined') window.Voz = Voz;
   if(typeof module !== 'undefined') module.exports = Voz;
 })();

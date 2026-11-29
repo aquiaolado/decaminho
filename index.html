@@ -810,12 +810,12 @@ img.velha1{max-width:100%;border-radius:8px;margin:.5rem 0}
 <script src="roteiro.js?v=da1b6cf5d0" defer></script>
 <script src="parati.js?v=831fb1bff5" defer></script>
 <script src="desvio.js"></script>
-<script src="voz.js?v=04d6c89665"></script>
+<script src="voz.js?v=533aa150e8"></script>
 <script src="visita.js?v=f7c1e99a34"></script>
 <script>
 // 14 nov 2026: as camadas que não são precisas para o primeiro ecrã (lendas, «Sabias que…», camada 2) chegam depois de a página
 // estar carregada, para o telemóvel mostrar o mapa e as sugestões mais cedo. As versões são atualizadas por ferramentas/versao_locais.py.
-const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=ea952d142b',genericas:'genericas.js?v=5c747dd070',ruas:'ruas.js?v=13f02a8edf',historias:'historias.js?v=1f30ddbcd7',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=0945bc6c6f',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=78df1c6c44',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=958f9b0ea2',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=e5a250456e',sabado:'sabado.js?v=32828dec79',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=e42c9dc766',datas:'datas.js?v=4337c49017',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053'};
+const DEPOIS={notas:'notas.js?v=89a7d0ebe2',lendas:'lendas.js?v=68ea653a98',extras:'extras.js?v=474a6ad397',genericas:'genericas.js?v=9b1312b711',ruas:'ruas.js?v=13f02a8edf',historias:'historias.js?v=bdbc21a6c4',artigos:'artigos.js?v=c1a6c15082',contos:'contos.js?v=644f65a266',pedagogicos:'pedagogicos.js?v=36cd607ea2',series:'series.js?v=fa26f6dd95',epocas:'epocas.js?v=1d4788b14b',palavras:'palavras.js?v=4ff9a55d23',produtos:'produtos.js?v=61a0982398',saber:'saber.js?v=e7f2316534',chao:'chao.js?v=a344bd898a',jogo:'jogo.js?v=d53bd24fd4',ler:'ler.js?v=12aafc3d86',mais:'mais.js?v=83ca421ce9',antes:'antes.js?v=0b57f18668',acesso:'acesso.js?v=c2c01cf7c0',companhia:'companhia.js?v=d2ceb64882',saidas:'saidas.js?v=896296d78c',sair:'sair.js?v=1738a88b81',hora:'hora.js?v=3cb354383e',carregar:'carregar.js?v=45bdfa3304',estilos:'estilos.js?v=f5b013f9bf',postal:'postal.js?v=b9f4f4c656',paragens:'paragens.js?v=30da020478',anos:'anos.js?v=1b13818998',meu:'meu.js?v=56e844b7b1',agora:'agora.js?v=cc268277eb',radio:'radio.js?v=5eb71020dc',sabado:'sabado.js?v=32828dec79',formas:'formas.js?v=b9c6494546',desenhos:'desenhos.js?v=4f733fd8c0',monumento:'monumento.js?v=dbe9404064',factos:'factos.js?v=8724f92b32',oficiais:'oficiais.js?v=6ae62393b2',datas:'datas.js?v=4337c49017',vidafe:'vidafe.js?v=3b0a4c387f',contexto:'contexto.js?v=c4b52ad053',paisagem:'paisagem.js?v=ab99d85207'};
 </script>
 <script>
 // camada 2 (extras.js, por regras): miradouros, cascatas, praias fluviais, árvores, museus, jardins, doces conventuais (OSM)
@@ -830,8 +830,8 @@ XA=EXTRAS.a?EXTRAS.a.map(([i,an])=>{ const x=XT[i]; let a=90,b=-90,c=180,d=-180;
 // esquema de «Ler um monumento» para os sítios da natureza e da camada 2 (18 nov 2026, pedido do Paulo)
 const XESQ={miradouro:['miradouro','Ler um miradouro'],praia:['praia','Ler uma praia'],praia_fluvial:['praia','Ler uma praia'],jardim:['jardim','Ler um jardim histórico'],arvore_notavel:['arvore','Ler uma árvore notável'],museu:['museu','Ler um museu']};
 const esqX=x=>XESQ[x.t]||(x.t==='geossitio'&&/gruta|algar|lapa/i.test(x.nome||'')?['gruta','Ler uma gruta']:x.t==='area_protegida'&&/serra/i.test(x.nome||'')?['serra','Ler uma serra']:/lagoa/i.test(x.nome||'')?['lagoa','Ler uma lagoa']:null);
-const XICO={sitio_camara:'📌',centro_interpretacao:'🔭',miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️',geossitio:'🪨',geoparque:'⛰️'};
-const XNOME={sitio_camara:'A câmara recomenda',centro_interpretacao:'Centro de interpretação',miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia',geossitio:'Património geológico',geoparque:'Geoparque'};
+const XICO={sitio_guia:'📖',sitio_botanico:'🌼',sitio_camara:'📌',centro_interpretacao:'🔭',miradouro:'👁️',cascata:'💧',praia_fluvial:'🏞️',arvore_notavel:'🌳',museu:'🏛️',jardim:'🌿',doce_conventual:'🥮',percurso:'🥾',area_protegida:'🦉',estrada_panoramica:'🛣️',praia:'🏖️',geossitio:'🪨',geoparque:'⛰️'};
+const XNOME={sitio_guia:'Recomendado nos guias',sitio_botanico:'Sítio de interesse botânico',sitio_camara:'A câmara recomenda',centro_interpretacao:'Centro de interpretação',miradouro:'Miradouro',cascata:'Cascata',praia_fluvial:'Praia fluvial',arvore_notavel:'Árvore notável',museu:'Museu',jardim:'Jardim',doce_conventual:'Doces conventuais',percurso:'Percurso pedestre',area_protegida:'Área protegida',estrada_panoramica:'Estrada panorâmica',praia:'Praia',geossitio:'Património geológico',geoparque:'Geoparque'};
 // Mapa limpo (18 nov 2026): o mapa principal mostra só o que se visita; o que é contexto (geologia de estudo, histórias à volta,
 // «Aqui ainda é…», ruas com história, saídas sem nada de valor) sai do mapa e fica na ficha, na voz ao passar e na camada
 // «Contexto», que se liga na legenda (fica neste aparelho, localStorage dc_ctx). Critério em docs/decaminho/mapa-limpo.md (asfeiras).
@@ -853,7 +853,7 @@ function ligarCtx(v){ CTX=!!v; try{ localStorage.setItem('dc_ctx',CTX?'1':'0'); 
   if(typeof map!=='undefined'&&map){ drawX(); drawRuas(); drawHist(); drawEpocas(); }
   document.dispatchEvent(new CustomEvent('dc-ctx')); }
 // de que zoom para cima aparece cada tipo no mapa
-const XZOOM={area_protegida:9,estrada_panoramica:11,percurso:12,praia:12,geossitio:11,geoparque:8};
+const XZOOM={sitio_botanico:9,area_protegida:9,estrada_panoramica:11,percurso:12,praia:12,geossitio:11,geoparque:8};
 function naArea(lat,lon,x){ const [a,c,b,d]=x.bb; if(lat<a||lat>b||lon<c||lon>d) return false; let n=0; for(const r of x.an){ let k=false; for(let i=0,j=r.length-1;i<r.length;j=i++){ const [y1,x1]=r[i],[y2,x2]=r[j]; if((y1>lat)!==(y2>lat)&&lon<(x2-x1)*(lat-y1)/(y2-y1)+x1) k=!k; } if(k) n++; } return n%2===1; }
 function xPerto(lat,lon,tipos,maxKm){ let best=null,bd=maxKm; for(const x of XT){ if(tipos&&!tipos.includes(x.t)) continue; if(Math.abs(x.lat-lat)>.02||Math.abs(x.lon-lon)>.025) continue; const d=dist(lat,lon,x.lat,x.lon); if(d<bd){bd=d;best=x;} } return best; }
 // tipos (typeOf) em que a base está mais fraca face ao índice remissivo: contam mais nas sugestões (1,0 a 1,3; escrito por ferramentas/locais_site.py)
@@ -1044,9 +1044,9 @@ function buildAll(){
   drawAll();
 }
 // o que se diz de cada sítio da camada 2: o nome, o que é (uma frase por tipo), o que sabemos dele e, na natureza, o chão que se pisa
-const XDIZ={sitio_camara:'Um sítio que a própria câmara recomenda a quem a visita.',centro_interpretacao:'Um centro de interpretação: ajuda a perceber a natureza à volta antes de a ir ver.',miradouro:'Um miradouro: vale a pena parar e olhar à volta.',cascata:'Uma cascata: a água cai da rocha, mais forte no inverno e na primavera.',praia_fluvial:'Uma praia fluvial, para um mergulho em água doce.',arvore_notavel:'Uma árvore notável, protegida pela idade, pelo tamanho ou pela história.',museu:'Um museu.',jardim:'Um jardim, para uma pausa à sombra.',doce_conventual:'Doces conventuais, feitos com as receitas antigas dos conventos.',percurso:'Um percurso pedestre marcado.',area_protegida:'Uma área protegida, pela natureza e pela paisagem.',estrada_panoramica:'Uma estrada com vista: vai devagar e aproveita.',praia:'Uma praia.',geossitio:'Património geológico: aqui as rochas contam a história da Terra.',geoparque:'Um geoparque: território onde as rochas e a paisagem contam a história da Terra.'};
+const XDIZ={sitio_guia:'Um sítio que os guias de viagem portugueses recomendam e que ainda não está na lista do património.',sitio_botanico:'Um sítio de interesse botânico: os botânicos escolheram-no pela flora rara que guarda. Vê na ficha a melhor época.',sitio_camara:'Um sítio que a própria câmara recomenda a quem a visita.',centro_interpretacao:'Um centro de interpretação: ajuda a perceber a natureza à volta antes de a ir ver.',miradouro:'Um miradouro: vale a pena parar e olhar à volta.',cascata:'Uma cascata: a água cai da rocha, mais forte no inverno e na primavera.',praia_fluvial:'Uma praia fluvial, para um mergulho em água doce.',arvore_notavel:'Uma árvore notável, protegida pela idade, pelo tamanho ou pela história.',museu:'Um museu.',jardim:'Um jardim, para uma pausa à sombra.',doce_conventual:'Doces conventuais, feitos com as receitas antigas dos conventos.',percurso:'Um percurso pedestre marcado.',area_protegida:'Uma área protegida, pela natureza e pela paisagem.',estrada_panoramica:'Uma estrada com vista: vai devagar e aproveita.',praia:'Uma praia.',geossitio:'Património geológico: aqui as rochas contam a história da Terra.',geoparque:'Um geoparque: território onde as rochas e a paisagem contam a história da Terra.'};
 function xTexto(x){
-  const nat=/geossitio|geoparque|cascata|miradouro|area_protegida|arvore|percurso/.test(x.t), g=nat&&typeof CHAO!=='undefined'&&chaoDe(x.lat,x.lon), c=g&&CHAO.g[g];
+  const nat=/geossitio|geoparque|cascata|miradouro|area_protegida|arvore|percurso|sitio_botanico/.test(x.t), g=nat&&typeof CHAO!=='undefined'&&chaoDe(x.lat,x.lon), c=g&&CHAO.g[g];
   const info=(x.info||'').replace(/\s·\s/g,', ').replace(/^da terra:/,'Da terra:').replace(/\blinear\b/,'só de ida').replace(/\bcircular\b/,'de volta ao início');
   return [(x.nome||XNOME[x.t]||'')+'.',XDIZ[x.t]||'',info?info+'.':'',c?'O chão que pisas: '+c[0].toLowerCase()+'. '+c[2]:''].filter(Boolean).join(' ');
 }
@@ -1159,6 +1159,37 @@ function roadAsk(list){
     pts.forEach((p,i)=>ROAD.res.set(p.lat+','+p.lon,vals[i]));
   }).catch(()=>{ ROAD.fail++; }).finally(()=>{ ROAD.pend=false; ROAD.wait=false; update(); });
 }
+// 28 nov 2026 (Paulo, Loures → Malveira pela estrada nacional: avisou da igreja de Loures já depois de passar e falou do mosteiro
+// de Odivelas, a quilómetros e para trás): de um sítio só se fala se estiver MESMO AO LADO, À FRENTE e A TEMPO. O alcance vem da
+// velocidade (o que se anda em 40 s: a pé e na cidade 250 m, numa nacional a 50 km/h ~550 m, na autoestrada até 2,5 km) e o sítio
+// tem de ficar à frente (até 70° do sentido da marcha) e colado à estrada (de lado, no máximo um quarto do alcance, nunca menos de 120 m).
+// A pé (menos de 7 km/h; para a intensidade, a pé é até 10 km/h) chega estar a 250 m, para qualquer lado. Serve para o aviso da estrada, a Companhia e «o que se vê da janela».
+let velKmh=null, velFix=null, avisoFala=false;
+function velDe(c){ const t=Date.now();
+  if(c.speed!=null&&!isNaN(c.speed)) velKmh=c.speed*3.6;
+  else if(velFix){ const dt=(t-velFix.t)/3600000; if(dt>0) velKmh=dist(velFix.lat,velFix.lon,c.latitude,c.longitude)/dt; }
+  velFix={lat:c.latitude,lon:c.longitude,t}; return velKmh; }
+function alcanceKm(v){ v=v==null?(velKmh||0):v; return Math.max(0.25,Math.min(2.5,v/3.6*40/1000)); }
+function aoLado(lat,lon,o,hd,v){ v=v==null?(velKmh||0):v; hd=hd===undefined?heading:hd;
+  const d=dist(lat,lon,o.lat,o.lon), A=alcanceKm(v); if(d>A) return null;
+  if(v<7||hd==null) return d<=0.25?{d,lado:d,frente:0,rel:0}:null;
+  const rel=((bearing(lat,lon,o.lat,o.lon)-hd)+540)%360-180, df=Math.abs(rel);
+  const lado=d*Math.sin(rad(Math.min(df,90))), frente=d*Math.cos(rad(df));
+  if(df>100) return null;                       // em andamento, o que já ficou para trás nunca se diz
+  if(d<=0.08) return {d,lado,frente,rel};
+  if(df>70||lado>Math.max(0.12,A*0.25)) return null;
+  return {d,lado,frente,rel}; }
+// o melhor sítio ao lado, para o aviso da estrada (filtros do utilizador respeitados; o mais importante, e entre iguais o mais perto)
+// 29 nov 2026 (Paulo: «muita informação toda de uma vez… ser uma coisa que surge e vai-se embora»): de carro, só os sítios que
+// valem a pena (interesse público para cima, ou com fotografia e artigo) e com um intervalo entre avisos; a pé, quase tudo e mais seguido.
+// Estrada e cidade de carro: 60 s entre avisos e importância 6; autoestrada: 120 s e importância 8; a pé: 15 s, tudo.
+let ultAviso=0;
+function aoLadoMelhor(){ if(!pos) return null; const A=alcanceKm(), v=velKmh||0, minS=v>=80?8:v>=10?6:0, gap=v>=80?120:v>=10?60:15;
+  if(Date.now()-ultAviso<gap*1000) return null;
+  let best=null, bv=-1;
+  for(const m of M){ if(Math.abs(m.lat-pos.lat)>A/90||Math.abs(m.lon-pos.lon)>A/70) continue; if(announced.has(m.nome+m.lat)||!filt(m)||scoreOf(m)<minS) continue;
+    const a=aoLado(pos.lat,pos.lon,m); if(!a) continue; const v=scoreOf(m)-a.d; if(v>bv){ bv=v; best={m,d:a.d,b:bearing(pos.lat,pos.lon,m.lat,m.lon),lado:a}; } }
+  return best; }
 function update(){
   if(!pos||ida) return;
   const r = +$('rad').value, ahead = $('frente').checked && heading!=null && !roadDest;
@@ -1218,7 +1249,10 @@ function render(list){
   document.querySelectorAll('#list .item').forEach(el=>{ el.onclick=e=>{ if(e&&e.target.closest('[data-ouvir]')) return; const x=list[+el.dataset.i];showHero(x);if(map) map.setView([x.m.lat,x.m.lon],14);window.scrollTo(0,0);document.querySelector('main').scrollTo(0,0);const h=document.querySelector('#hero .say');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}};
     el.onkeydown=e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); el.click(); } }; });
   // à espera da estrada: o aviso sai quando chegar (para não avisar de um e logo a seguir de outro)
-  if(!plan.on && !ROAD.wait && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
+  // em viagem com GPS e sem destino, o aviso é só do que está mesmo ao lado e à frente (aoLado, 28 nov 2026), não do primeiro da lista
+  // um aviso não corta outro a meio: espera que acabe (a Companhia, essa, cede logo o lugar)
+  if(watch!=null&&!roadDest){ const x=!plan.on&&!(avisoFala&&window.Voz&&Voz.aFalar())&&aoLadoMelhor(); if(x){ announced.add(x.m.nome+x.m.lat); ultAviso=Date.now(); alertUser(x); } }
+  else if(!plan.on && !ROAD.wait && !announced.has(t.m.nome+t.m.lat)){announced.add(t.m.nome+t.m.lat); alertUser(t);}
 }
 
 // lendas (lendas.js, gerado da base comum): as do próprio local e, à parte, as da terra (freguesia) sem monumento
@@ -1385,9 +1419,14 @@ function artigoCard(m){ const a=(typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m
 // CONTOS_MAIS as outras pela mesma chave; m._ci diz qual se está a mostrar («Outra história» passa à seguinte).
 // 20 nov 2026 (Paulo): onde não há história própria, textos «Para perceber» (pedagogicos.js): um ângulo do tipo atribuído
 // a cada local (vizinhos com ângulos diferentes) e, em «Outro», os ângulos gerais do mesmo tipo. Item: [título, texto, 0, fontes, id].
+// as obras militares das Linhas de Torres Vedras: «Obra n.º 73 (2.ª linha defensiva)», «obra militar nº 91» (SIPA)
+const linhasTorres=m=>!!m&&/forte|reduto|bateria|obra/i.test(m.tipo+' '+m.nome)&&/obra (militar )?n\.?\s?º|linha defensiva|linhas de torres/i.test((m.alt||'')+' '+m.nome);
 const pedagDe=m=>{ if(typeof PEDAG==='undefined'||!m) return []; const a=PEDAG.a[m.nome+'|'+m.conc]||(m.qid&&PEDAG.a[m.qid]); if(!a) return [];
   const B=PEDAG.b, t=Object.keys(PEDAG.t).find(k=>PEDAG.t[k].includes(a[0])), sit=s=>s.replace(/\{sitio\}/g,a[1]).replace(/\{concelho\}/g,m.conc||'');
-  const ids=[a[0]].concat(PEDAG.t[t].filter(i=>i!==a[0]&&!B[i][4]));
+  let ids=[a[0]].concat(PEDAG.t[t].filter(i=>i!==a[0]&&!B[i][4]));
+  // 28 nov 2026: os fortes das Linhas de Torres (1809–1811) contam primeiro as Invasões Francesas, e nunca os temas dos fortes da costa
+  if(t==='tipo-forte'&&linhasTorres(m)){ const fora=new Set(['frt-corsarios','frt-ilhas','frt-restauracao','frt-castelo']), fr=B.findIndex(x=>x[0]==='frt-franceses');
+    ids=ids.filter(i=>!fora.has(B[i][0])&&i!==fr); if(fr>=0) ids.unshift(fr); }
   return ids.map(i=>[B[i][1],sit(B[i][2]),0,B[i][3]?[B[i][3]]:[],B[i][0]]); };
 const contosDe=m=>{ const k=contoChave(m); if(!k) return pedagDe(m); return [CONTOS[k]].concat((typeof CONTOS_MAIS!=='undefined'&&CONTOS_MAIS[k])||[]); };
 const contoDe=m=>{ const L=contosDe(m); return L.length?L[Math.min(m._ci||0,L.length-1)]:null; };
@@ -1418,6 +1457,15 @@ function nesteDiaDe(m){ if(typeof DATAS==='undefined'||!m) return null; const d=
   const g=DATAS.f.find(x=>x[1]===k&&x[3].includes(ci)); return g?{ano:g[0],t:g[2],k:'f',terra:m.conc}:null; }
 function datasCard(m){ const l=datasDe(m).slice().sort((a,b)=>a[0]-b[0]); if(!l.length) return ''; const MS=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
   return `<div class="lenda fac"><div class="lk">Aconteceu aqui</div>${l.slice(0,6).map(f=>`<div><b>${f[1]?(+f[1].slice(3))+' '+MS[+f[1].slice(0,2)-1]+' ':''}${f[0]}</b> · ${esc(f[2])}</div>`).join('')}<div><a href="neste-dia/">Neste dia na história ›</a></div></div>`; }
+// 28 nov 2026: factos e estilos de arte (FACTOS_ARTE em factos.js), escritos por nós a partir dos livros de arte do Paulo
+const arteDe=m=>{ if(typeof FACTOS_ARTE==='undefined'||!m) return null; return (m.qid&&FACTOS_ARTE[m.qid+'|'+m.nome])||FACTOS_ARTE[m.nome+'|'+m.conc]||null; };
+function arteCard(m){ const a=arteDe(m); if(!a) return ''; const [f,e]=a; const fon=[...new Set(f.concat(e).map(x=>x[1].replace(/, (p|pp)\. .*$/,'')))];
+  return `<div class="gs"><b>Dos livros de arte</b>${f.map(x=>`<div>${esc(x[0])}</div>`).join('')}${e.length?`<div><i>Estilo:</i> ${esc([...new Set(e.map(x=>x[0]))].join('; '))}</div>`:''}<p class="fon">${esc(fon.join(' · '))}</p></div>`; }
+const arteVoz=m=>{ const a=arteDe(m); return a&&a[0].length?'Dos livros de arte: '+a[0].map(x=>x[0]).join(' '):''; };
+// 28 nov 2026: o que propõem as entidades oficiais de turismo (regiões, CIM, Rota do Românico…): só o nome e a ligação (oficiais.js)
+const oficiaisDe=m=>{ if(typeof OFICIAIS==='undefined'||!m) return []; return OFICIAIS.l[m.qid]||OFICIAIS.l[m.nome+'|'+m.conc]||[]; };
+function oficiaisCard(m){ const l=oficiaisDe(m); if(!l.length) return ''; const T=['','No percurso','Na rota','No roteiro'];
+  return `<div class="lenda fac"><div class="lk">Proposto pelos sites oficiais</div>${l.slice(0,4).map(x=>`<div>${T[x[1]]?T[x[1]]+' ':''}<a href="${esc(x[3])}" target="_blank" rel="noopener">${esc(x[2])}</a> · ${esc(OFICIAIS.e[x[0]][0])}</div>`).join('')}${l.length>4?`<p class="fon">E mais ${l.length-4}.</p>`:''}<p class="fon">Quem conhece o território: regiões de turismo, comunidades intermunicipais e redes oficiais.</p></div>`; }
 function factoCard(m){ const f=factoDe(m); return f?`<div class="lenda fac"><div class="lk">Em resumo</div><div>${esc(f)}</div></div>`:''; }
 function porqueCard(m){ const t=porqueDe(m); return t?`<div class="lenda pq"><div class="lk">Porquê parar</div><div>${esc(t)}</div></div>`:''; }
 // Notas genéricas (genericas.js, 15 nov 2026): «para que servia», estilo e época, santos, nome da terra, paisagem e ofícios,
@@ -1460,7 +1508,7 @@ function genCard(m){
   let h='';
   const t=(g.tipo||[])[0];
   if(t){ const [,,titulo,texto,sabias]=t.n; h+=`<div class="lenda gen"><div class="lk">Para que servia · ${esc(titulo)}</div><div>${esc(texto)}</div>${sabias?`<div class="gs"><b>Sabias que…</b> ${esc(sabias)}</div>`:''}</div>`; }
-  const mais=['estilo','santo','historia','toponimo','paisagem','mesa'].flatMap(f=>(g[f]||[]).map(x=>genItem(f,x)));
+  const mais=['estilo','santo','historia','toponimo','paisagem','casa','mesa'].flatMap(f=>(g[f]||[]).map(x=>genItem(f,x)));
   if(mais.length) h+=`<details class="lenda gen"><summary>Para perceber melhor (${mais.length})</summary>${mais.join('')}</details>`;
   const gl=g.glossario||[];
   if(gl.length) h+=`<details class="lenda gen glos"><summary>Palavras desta ficha (${gl.length})</summary><dl>${gl.map(x=>`<dt>${esc(x.n[2])}</dt><dd>${esc(x.n[3])}</dd>`).join('')}</dl></details>`;
@@ -1519,7 +1567,7 @@ function jaViste(m){ const k=rkey(m), it=[]; for(const id of (m._pal||[])){ cons
 // Lista recolhida no portátil e casada com a base (ferramentas/pc360_site.py, dados/pc360_site.json).
 const PC360={"Q599223":"https://visitasvirtuais.patrimoniocultural.gov.pt/PNM/","Q1127492":"https://visitasvirtuais.patrimoniocultural.gov.pt/ge/","Q1478288":"https://visitasvirtuais.patrimoniocultural.gov.pt/pna/","Q215003":"https://visitasvirtuais.patrimoniocultural.gov.pt/tb/","Q272781":"https://visitasvirtuais.patrimoniocultural.gov.pt/mj/","Q736692":"https://visitasvirtuais.patrimoniocultural.gov.pt/CC/","Q1601019":"https://visitasvirtuais.patrimoniocultural.gov.pt/pn/","Q9047155":"https://visitasvirtuais.patrimoniocultural.gov.pt/mnt/","Q66942037":"https://visitasvirtuais.patrimoniocultural.gov.pt/MSCV/","Q593147":"https://visitasvirtuais.patrimoniocultural.gov.pt/ma/","Q174779":"https://visitasvirtuais.patrimoniocultural.gov.pt/mb/","Q429318":"https://visitasvirtuais.patrimoniocultural.gov.pt/RRM/","Q2802496":"https://visitasvirtuais.patrimoniocultural.gov.pt/SASC/","Q432290":"https://visitasvirtuais.patrimoniocultural.gov.pt/slis/","Fortaleza de São Francisco / Museu Nacional Resistência e Liberdade|39.35341":"https://visitasvirtuais.patrimoniocultural.gov.pt/mnrl/","Q737441":"https://visitasvirtuais.patrimoniocultural.gov.pt/TRE","Q959075":"https://visitasvirtuais.patrimoniocultural.gov.pt/SPAN/","Q513902":"https://visitasvirtuais.patrimoniocultural.gov.pt/SBra/","Q212459":"https://visitasvirtuais.patrimoniocultural.gov.pt/mnaa/","Q1441255":"https://visitasvirtuais.patrimoniocultural.gov.pt/SPor/","Q5047773":"https://visitasvirtuais.patrimoniocultural.gov.pt/cmag/","Q516573":"https://visitasvirtuais.patrimoniocultural.gov.pt/FS/","Q6940614":"https://visitasvirtuais.patrimoniocultural.gov.pt/mntd/","Área Arqueológica do Freixo|41.16229":"https://visitasvirtuais.patrimoniocultural.gov.pt/EAT/","Q650037":"https://visitasvirtuais.patrimoniocultural.gov.pt/SEV/","Q10376079":"https://visitasvirtuais.patrimoniocultural.gov.pt/SLAM/","Q66942507":"https://visitasvirtuais.patrimoniocultural.gov.pt/RC/","Q25431528":"https://visitasvirtuais.patrimoniocultural.gov.pt/SATP/","Q17167645":"https://visitasvirtuais.patrimoniocultural.gov.pt/mas/","Q66813464":"https://visitasvirtuais.patrimoniocultural.gov.pt/MAB/","Q66815070":"https://visitasvirtuais.patrimoniocultural.gov.pt/SAM/","Q5770441":"https://visitasvirtuais.patrimoniocultural.gov.pt/CSL/","Q570733":"https://visitasvirtuais.patrimoniocultural.gov.pt/SV/","Q9088953":"https://visitasvirtuais.patrimoniocultural.gov.pt/PFU/","Q3752952":"https://visitasvirtuais.patrimoniocultural.gov.pt/SACC/","Q1601334":"https://visitasvirtuais.patrimoniocultural.gov.pt/CSPB/","Q6898370":"https://visitasvirtuais.patrimoniocultural.gov.pt/MSMP/","Q2043483":"https://visitasvirtuais.patrimoniocultural.gov.pt/TCE/","Q6292942":"https://visitasvirtuais.patrimoniocultural.gov.pt/mjm/","Q177952":"https://visitasvirtuais.patrimoniocultural.gov.pt/MSMS/","Q17125232":"https://visitasvirtuais.patrimoniocultural.gov.pt/ENSG/","Q213362":"https://visitasvirtuais.patrimoniocultural.gov.pt/CE/","Q1776148":"https://visitasvirtuais.patrimoniocultural.gov.pt/MSJT/","Q4917216":"https://visitasvirtuais.patrimoniocultural.gov.pt/MBIS/","Q8342859":"https://visitasvirtuais.patrimoniocultural.gov.pt/SPGR/","Domus Municipalis|41.803477":"https://visitasvirtuais.patrimoniocultural.gov.pt/dm/","Q10333771":"https://visitasvirtuais.patrimoniocultural.gov.pt/map/","Q5050437":"https://visitasvirtuais.patrimoniocultural.gov.pt/cva/","Q17117703":"https://visitasvirtuais.patrimoniocultural.gov.pt/CSBC/","Q5049741":"https://visitasvirtuais.patrimoniocultural.gov.pt/CA/","Q1949504":"https://visitasvirtuais.patrimoniocultural.gov.pt/MSSG/","Q5400032":"https://visitasvirtuais.patrimoniocultural.gov.pt/MSSVF/"};
 const pc360Card=m=>{ const u=(m.qid&&PC360[m.qid])||PC360[key(m)]; return u?`<div class="lenda"><div class="lk">Ver por dentro</div><div><a target="_blank" rel="noopener" href="${esc(u)}">🔭 Visita virtual em 360°</a>, do portal gratuito Património Cultural 360: para ver antes de ir, ou em casa.</div></div>`:''; };
-function fichaTextos(m){ const ja=new Set(), h=(window.SEGUE?SEGUE.promessa(m):'')+sublinha(porqueCard(m)+factoCard(m)+datasCard(m)+contoCard(m)+vidafeCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
+function fichaTextos(m){ const ja=new Set(), h=(window.SEGUE?SEGUE.promessa(m):'')+sublinha(porqueCard(m)+factoCard(m)+datasCard(m)+oficiaisCard(m)+contoCard(m)+arteCard(m)+vidafeCard(m)+epocaCard(m)+artigoCard(m)+genCard(m),ja); m._pal=[...ja];
   return (typeof JOGO!=='undefined'?JOGO.paraVer(m):'')+h+prodCard(m)+chaoCard(m)+geoCtxCard(m)+saberCard(m)+pc360Card(m)+(prepPal()?jaViste(m)+esqCard(m)+(window.Desenho?Desenho.card(m)+(Desenho.plantaCard?Desenho.plantaCard(m):''):'')+formasCard(m)+(typeof LER!=='undefined'?LER.linhaCard(m):'')+mvCard(m):'')+(window.DCQUERO?DCQUERO.botao(m):'')+(window.SEGUE?SEGUE.segue(m):''); }
 // palavras novas para a voz: as que ainda não conheces (no máximo 2), explicadas uma vez
 function palavrasVoz(m){ if(!prepPal()) return ''; if(!m._pal){ const ja=new Set(); sublinha(esc(porqueDe(m))+esc((typeof ARTIGOS!=='undefined'&&m.qid&&(ARTIGOS[m.qid+'|'+m.nome]||ARTIGOS[m.qid])||[''])[0]),ja); m._pal=[...ja]; }
@@ -1606,6 +1654,7 @@ async function historia(m,longa){
     const ge=(g.estilo||[])[0]; if(ge) out.push(frases(ge.n[3],2));
     const l=lendasDe(m).proprias[0]; if(l) out.push(contaSe(l.r));
     const n=notaDe(m); if(n){ const [terra,rei,ano,fg,orago]=n; if(rei) out.push('Sabias que '+terra+' recebeu foral de '+rei+' em '+ano+'?'); else if(orago) out.push('O padroeiro da freguesia era '+orago+'.'); }
+    const av=arteVoz(m); if(av) out.push(av);
     const pd=prodVoz(m); if(pd) out.push(pd);
   }
   if(longa) out.push(palavrasVoz(m));
@@ -1932,6 +1981,7 @@ if(document.readyState==='complete') setTimeout(carregarDepois,50); else addEven
 let toastT;
 function toast(msg){ $('toast').textContent=msg; $('toast').style.display='block'; clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
 function alertUser(x){
+  if(window.Companhia&&Companhia.passou) Companhia.passou(x.m);   // o enchimento da Companhia fala a seguir de um aspeto deste sítio
   const nm=nomeVis(x.m).replace('…','');
   const lp=lendasDe(x.m).proprias[0];
   const pq=frases(porqueDe(x.m),1);
@@ -1942,7 +1992,7 @@ function alertUser(x){
   clearTimeout(toastT); toastT=setTimeout(()=>$('toast').style.display='none',7000); }
   if(navigator.vibrate) navigator.vibrate([150,80,150]);
   if($('voz').checked && 'speechSynthesis' in window && watch!=null){
-    Voz.falar(msg);
+    avisoFala=true; Voz.falar(msg,{aoAcabar:()=>{ avisoFala=false; }});
   }
 }
 
@@ -1979,9 +2029,12 @@ $('go').onclick=async()=>{
   let first=true;
   conta('viagem');
   watch=navigator.geolocation.watchPosition(p=>{
-    const c=p.coords; startLabel='a tua localização';$('st').className='st on';$('st').textContent='GPS ativo'+(c.speed?(' · '+Math.round(c.speed*3.6)+' km/h'):'');
+    const c=p.coords; velDe(c); startLabel='a tua localização';$('st').className='st on';$('st').textContent='GPS ativo'+(c.speed?(' · '+Math.round(c.speed*3.6)+' km/h'):'');
     setPos(c.latitude,c.longitude,(c.speed>2&&c.heading!=null)?c.heading:null);
-    if(!epocasTick(c.latitude,c.longitude,c.speed) && !histTick(c.latitude,c.longitude,c.speed)) ruasTick(c.latitude,c.longitude,c.speed);
+    // 29 nov 2026: de carro, as zonas, as histórias à volta e as ruas também respeitam o intervalo entre avisos (60 s; 120 na autoestrada)
+    if(!((velKmh||0)>=10&&Date.now()-ultAviso<((velKmh||0)>=80?120000:60000))){ const nr=ruDitas.size;
+      if(epocasTick(c.latitude,c.longitude,c.speed) || histTick(c.latitude,c.longitude,c.speed)) ultAviso=Date.now();
+      else{ ruasTick(c.latitude,c.longitude,c.speed); if(ruDitas.size>nr) ultAviso=Date.now(); } }
     if(typeof MAIS!=='undefined') MAIS.janela(c.latitude,c.longitude,c.heading,c.speed);
     rasto(c.latitude,c.longitude);
     pareiTick(c.latitude,c.longitude,c.speed);
@@ -2748,7 +2801,7 @@ function naturezaNoCaminho(line){
   const areas=[];
   for(const x of XA){ const [y1,x1,y2,x2]=x.bb; if(y2<a||y1>b||x2<c||x1>d) continue;
     for(let i=0;i<P.length;i+=2){ if(naArea(P[i].lat,P[i].lon,x)){ areas.push({x,at:cum[i]}); break; } } }
-  const W={percurso:2,praia:3,estrada_panoramica:.4,geossitio:1.5}, pts={percurso:[],praia:[],estrada_panoramica:[],geossitio:[]};
+  const W={percurso:2,praia:3,estrada_panoramica:.4,geossitio:1.5,sitio_botanico:5}, pts={percurso:[],praia:[],estrada_panoramica:[],geossitio:[],sitio_botanico:[]};
   for(const x of XT){ const w=W[x.t]; if(!w) continue; if(x.t==='praia'&&!/bandeira azul/i.test(x.info)) continue;
     if(x.lat<a-.05||x.lat>b+.05||x.lon<c-.06||x.lon>d+.06) continue;
     let best=1e9, at=0; for(let i=0;i<P.length;i++){ const e=Math.hypot((x.lon-P[i].lon)*kx,(x.lat-P[i].lat)*ky); if(e<best){best=e;at=cum[i];} }
@@ -2756,7 +2809,7 @@ function naturezaNoCaminho(line){
   const pk=o=>o.d-(o.x.t==='geossitio'&&/nacional|Monumento natural/.test(o.x.info)?1:0);
   for(const k in pts){ const seen=new Set(); pts[k]=pts[k].sort((p,q)=>pk(p)-pk(q)).filter(o=>{ const n=norm(o.x.nome); if(seen.has(n)) return false; seen.add(n); return true; }).slice(0,k==='percurso'?6:5).sort((p,q)=>p.at-q.at); }
   areas.sort((p,q)=>p.at-q.at);
-  return (areas.length||pts.percurso.length||pts.praia.length||pts.estrada_panoramica.length||pts.geossitio.length)?{areas,...pts}:null;
+  return (areas.length||pts.percurso.length||pts.praia.length||pts.estrada_panoramica.length||pts.geossitio.length||pts.sitio_botanico.length)?{areas,...pts}:null;
 }
 // Doçaria e produtos da terra (produtos.js, 16 nov 2026; ferramentas/produtos_site.py a partir de comum/produtos_terra.json,
 // com selos confirmados no registo europeu, e de comum/lugares_produtos.json, OpenStreetMap ODbL): «Da terra» na ficha e na voz,
@@ -2883,6 +2936,7 @@ function natHtml(N,real){
   for(const o of N.percurso) h+=li(o,'percurso a '+km(o.d)+' do caminho'+(o.x.info?' · '+esc(o.x.info):''));
   for(const o of N.praia) h+=li(o,'praia com Bandeira Azul a '+km(o.d));
   if(XT[0]&&XT[0]._i==null) XT.forEach((x,i)=>x._i=i);
+  for(const o of N.sitio_botanico||[]) h+=li(o,'sítio botânico a '+km(o.d)+(o.x.info?' · '+esc(o.x.info.split(' · ')[0]):''));
   for(const o of N.geossitio||[]) h+=li(o,esc((o.x.info||'geossítio').split(' · ')[0]).toLowerCase()+' a '+km(o.d)+' do caminho').replace(/<\/li>$/,pedagXCard(o.x)+'</li>');
   return h+'</ul>';
 }

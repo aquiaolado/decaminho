@@ -18,6 +18,7 @@ ESTANTES = [
         ('Companhia de viagem', '#ir=gps', 'Uma coisa de cada vez pelo caminho, com silêncios pelo meio.'),
         ('Rádio do caminho', '#radio', 'As histórias gravadas, umas atrás das outras.'),
         ('O que ver entre A e B', 'caminhos/', 'Idas prontas entre as principais cidades.'),
+        ('Roteiros de um dia', 'roteiros/', 'Sítios que os guias de viagem juntam no mesmo dia, pela ordem certa.'),
         ('De comboio', 'estacoes/', 'O que ver a pé desde cada estação de comboio.'),
         ('Estradas, saída a saída', 'estradas/', 'O que vale a pena em cada saída das autoestradas.'),
         ('Caminhos a pé', 'caminhos-laicos/', 'Catorze caminhos com passaporte, carimbos e certificado.'),
@@ -32,6 +33,7 @@ ESTANTES = [
         ('O meu sábado', '#sabado', 'Quanto tempo tens e com quem vais: o dia fica pronto.'),
         ('Este fim de semana', 'fim-de-semana/', 'Feiras, mercados e festas por concelho.'),
         ('Calendário do caminho', 'calendario/', 'Os dias do património e as épocas, mês a mês.'),
+        ('Tradições do ano', 'tradicoes/', 'Do Entrudo ao Natal: o que se fazia em cada terra, quando, e onde ainda se faz.'),
     ]),
     ('terras', 'Terras', 'Quero ver uma terra.', [
         ('Terras', 'terras/', 'Os 308 concelhos e as 3 259 freguesias, cada um com a sua montra.'),
@@ -54,6 +56,7 @@ ESTANTES = [
     ]),
     ('natureza', 'Natureza e chão', 'Ar livre.', [
         ('Natureza e percursos', 'natureza/', 'Áreas protegidas, cascatas, árvores notáveis, miradouros, praias fluviais.'),
+        ('Paisagem e plantas', 'paisagem/', 'O que vês na paisagem em cada região, os habitats, as árvores autóctones e o que está em flor.'),
         ('A terra por baixo', 'terra/', 'Geossítios, grutas, fósseis, vulcões e o chão que pisas.'),
         ('Percursos pedestres', 'percurso/', 'Mais de mil trilhos com o traçado.'),
     ]),
