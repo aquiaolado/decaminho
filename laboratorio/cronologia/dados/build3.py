@@ -62,12 +62,25 @@ if os.path.exists('reinados.tsv'):
     if os.path.exists('reinados_img.tsv'):
         for r in csv.DictReader(open('reinados_img.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
             if os.path.exists('../img/rei_%s.jpg' % r['ano']): rimg[r['ano']] = ['img/rei_%s.jpg' % r['ano'], r['autor'], r['licenca'], r['commons'], r['legenda']]
-    REI = [(int(l.split('\t')[0]), rimg.get(l.split('\t')[0])) for l in open('reinados.tsv', encoding='utf-8') if l.strip()]
+    # várias imagens por reinado (reis_imagens.tsv, 30/11/2026): alternam de momento para momento, para não repetir sempre o mesmo retrato
+    RVAR = collections.defaultdict(list)
+    if os.path.exists('reis_imagens.tsv'):
+        for r in csv.DictReader(open('reis_imagens.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+            if r['thumb'].startswith('https://'): RVAR[r['ano']].append([r['thumb'], r['autor'], r['licenca'], r['commons'], r['legenda']])
+    REI = [(int(l.split('\t')[0]), ([rimg[l.split('\t')[0]]] if l.split('\t')[0] in rimg else []) + RVAR.get(l.split('\t')[0], [])) for l in open('reinados.tsv', encoding='utf-8') if l.strip()]
     REI.sort(key=lambda x: x[0])
-for r in rows:
+_ROT = collections.Counter()
+for r in sorted(rows, key=lambda r: int(r['ano'])):
     if r['id'] not in IM and REI and int(r['ano']) >= REI[0][0]:
         k = bisect.bisect_right([a for a, _ in REI], int(r['ano'])) - 1
-        if REI[k][1]: IM[r['id']] = REI[k][1]
+        if REI[k][1]: IM[r['id']] = REI[k][1][_ROT[k] % len(REI[k][1])]; _ROT[k] += 1
+# segunda imagem, lado a lado (imagens_par.tsv, 30/11/2026): quando o momento junta ou opõe duas pessoas
+IM2 = {}
+if os.path.exists('imagens_par.tsv'):
+    for r in csv.DictReader(open('imagens_par.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        if r['thumb1'].startswith('https://') and r['thumb2'].startswith('https://'):
+            IM[r['id']] = [r['thumb1'], r['autor1'], r['licenca1'], r['commons1'], '', r['nome1']]
+            IM2[r['id']] = [r['thumb2'], r['autor2'], r['licenca2'], r['commons2'], '', r['nome2']]
 # fichas desenvolvidas (fichas.tsv: id<TAB>texto, parágrafos separados por « ¶ »), escritas de raiz
 FX = {}
 if os.path.exists('fichas.tsv'):
@@ -79,7 +92,7 @@ for r in rows:
     pg = int(r['pag_em_datas']) if r['pag_em_datas'] else None
     ev.append([int(r['epoca']), r['data'], r['titulo'], r['texto'], r['desenho'], pg,
                int(r['ano']), int(r['essencial'] or 0), r['cronologias'],
-               r['livros'].replace('~', ''), r['nota'], {'auto': 1, 'a confirmar': 2}.get(r.get('estado') or '', 0)] + ([IM.get(r['id']), FX[r['id']]] if r['id'] in FX else [IM[r['id']]] if r['id'] in IM else []))
+               r['livros'].replace('~', ''), r['nota'], {'auto': 1, 'a confirmar': 2}.get(r.get('estado') or '', 0)] + ([IM.get(r['id']), FX.get(r['id']), IM2[r['id']]] if r['id'] in IM2 else [IM.get(r['id']), FX[r['id']]] if r['id'] in FX else [IM[r['id']]] if r['id'] in IM else []))
 ev.sort(key=lambda x: (x[6], x[0]))
 js = 'const ev=' + json.dumps(ev, ensure_ascii=False) + ';'
 p = '../index.html'
