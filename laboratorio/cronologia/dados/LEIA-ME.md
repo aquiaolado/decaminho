@@ -75,4 +75,4 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - Pedido do Paulo: além da súmula, cada momento tem em `fichas.tsv` um texto longo e explicativo (contexto, acontecimento, consequências), escrito de raiz. Essenciais e revistos: 350–500 palavras; secundários: 180–320, sem encher.
 - Cada texto foi escrito com os livros à frente e depois conferido com eles numa segunda passagem (datas, nomes, números); onde os livros divergem, o texto diz que há divergência e mantém a data da cronologia. As páginas confirmadas juntaram-se à coluna `livros`, agrupadas por livro.
 - Procura usada: texto dos livros copiado do PC do Paulo; páginas impressas tiradas das marcas do OCR (`~` quando deduzidas dos vizinhos). História Global sem páginas, não entra.
-- Feito por época: 0, 1 (30/11/2026).
+- Feito por época: 0, 1, 2 (30/11/2026; na Época 2 faltam 2 lotes por conferir).
