@@ -93,10 +93,22 @@ for r in rows:
     ev.append([int(r['epoca']), r['data'], r['titulo'], r['texto'], r['desenho'], pg,
                int(r['ano']), int(r['essencial'] or 0), r['cronologias'],
                r['livros'].replace('~', ''), r['nota'], {'auto': 1, 'a confirmar': 2}.get(r.get('estado') or '', 0)] + ([IM.get(r['id']), FX.get(r['id']), IM2[r['id']]] if r['id'] in IM2 else [IM.get(r['id']), FX[r['id']]] if r['id'] in FX else [IM[r['id']]] if r['id'] in IM else []))
-ev.sort(key=lambda x: (x[6], x[0]))
+order = sorted(range(len(ev)), key=lambda i: (ev[i][6], ev[i][0]))
+ev = [ev[i] for i in order]
+POS = {rows[i]['id']: n for n, i in enumerate(order)}   # id -> posição na lista ordenada
 js = 'const ev=' + json.dumps(ev, ensure_ascii=False) + ';'
+# séries temáticas (series.tsv, 30/11/2026): percursos guiados; os momentos vão como posições em ev
+SER = []
+if os.path.exists('series.tsv'):
+    for r in csv.DictReader(open('series.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        m = [x for x in r['momentos'].split()]
+        falta = [x for x in m if x not in POS]
+        assert not falta, ('série %s: ids que não existem' % r['id'], falta)
+        SER.append([r['id'], r['grupo'], r['titulo'], r['periodo'], r['intro'], r['fecho'], r['seguintes'].split(), sorted(POS[x] for x in m)])
+js += '\nconst SERIES=' + json.dumps(SER, ensure_ascii=False) + ';'
 p = '../index.html'
 h = io.open(p, encoding='utf-8').read()
+h = re.sub(r'^const SERIES=.*;\n', '', h, flags=re.M)
 h2, n = re.subn(r'^const ev=\[\[.*?\]\];$', lambda m: js, h, count=1, flags=re.M | re.S)
 assert n == 1
 io.open(p, 'w', encoding='utf-8', newline='\n').write(h2)
