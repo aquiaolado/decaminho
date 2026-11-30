@@ -1,138 +1,138 @@
 id	epoca	data	ano	titulo	texto	desenho	essencial	cronologias	pag_em_datas	livros	nota	estado
 0.01	0	c. 20 000 a.C.	-20000	As gravuras do Côa	Caçadores do Paleolítico gravam cavalos, auroques e cabras nas rochas ao ar livre do vale do Côa.	rock	1			HG 240 000-10 000 a.C.	As gravuras só foram reveladas em 1994, depois do vol. I do Mattoso; nos livros consultados aparecem na História Global.	
 0.02	0	c. 5000 a.C.	-5000	Os Almendres	Perto de Évora, comunidades neolíticas erguem um dos maiores conjuntos de menires da Europa.	menhir	1			DE ~190		
-0.03	0	Idade do Ferro	-800	Os castros	No Noroeste, as populações vivem em povoados fortificados no alto dos montes, como a Citânia de Briteiros.	castle	1			M1 ~197, 252, 278; DE 101; FA1 20		
-0.04	0	c. 800 a.C.	-800	Os Fenícios	Mercadores vindos do Mediterrâneo oriental instalam entrepostos na costa sul e trazem o ferro e a escrita.	ship	1			M1 30, ~79; HG Séculos IX-V a.C.; DE 266; FA1 29		
-0.05	0	237 a.C.	-237	Os Cartagineses	Derrotados por Roma na Sicília, os cartagineses de Amílcar Barca expandem-se pelo Sul da Península.	ship	0	D	9	M1 ~207, ~208		
-0.06	0	218 a.C.	-218	Chegam os Romanos	Em guerra com Cartago, Roma desembarca na Península Ibérica. A conquista vai durar dois séculos.	helmet	1	D	9	M1 209; DE 183; FA1 ~47		
-hd3	0	209 a.C.	-209	Cipião conquista Cartago Nova	Num ataque ousado, Públio Cornélio Cipião apodera-se de Cartago Nova, a grande base cartaginesa na Hispânia.	swords	0	D	9	M1 211; M8 ~375; HG 218-19 a.C.; FA1 ~47		auto
+0.03	0	Idade do Ferro	-800	Os castros	No Noroeste, as populações vivem em povoados fortificados no alto dos montes, como a Citânia de Briteiros.	castle	1			M1 ~197, ~198, ~213, 252, 254, 278, 286; DE 101; FA1 20		
+0.04	0	c. 800 a.C.	-800	Os Fenícios	Mercadores vindos do Mediterrâneo oriental instalam entrepostos na costa sul e trazem o ferro e a escrita.	ship	1			M1 30, ~79, 122, ~125, 129, 130; HG Séculos IX-V a.C.; DE 266; FA1 29		
+0.05	0	237 a.C.	-237	Os Cartagineses	Derrotados por Roma na Sicília, os cartagineses de Amílcar Barca expandem-se pelo Sul da Península.	ship	0	D	9	M1 124, 170, ~207, ~208, ~210, 211		
+0.06	0	218 a.C.	-218	Chegam os Romanos	Em guerra com Cartago, Roma desembarca na Península Ibérica. A conquista vai durar dois séculos.	helmet	1	D	9	M1 209, 211, 212, ~223, ~228; DE 183; FA1 ~47		
+hd3	0	209 a.C.	-209	Cipião conquista Cartago Nova	Num ataque ousado, Públio Cornélio Cipião apodera-se de Cartago Nova, a grande base cartaginesa na Hispânia.	swords	0	D	9	M1 ~208, 211, 260; M8 ~291, ~375; HG 218-19 a.C.; FA1 ~47		auto
 hd4	0	206 a.C.	-206	Gades entrega-se a Roma	Gades, a atual Cádis, faz um pacto com Roma, e acaba o domínio de Cartago na Península Ibérica.	ship	0	D	9	M1 211; M8 291		auto
-0.07	0	197 a.C.	-197	Duas Hispânias	Roma divide os territórios conquistados em Hispânia Citerior e Hispânia Ulterior.	map	0	D	9	M1 212; HG 218-19 a.C.		
-hd6	0	193 a.C.	-193	Primeira revolta dos Lusitanos	Os Lusitanos pegam em armas contra Roma e começam uma longa resistência ao domínio romano.	helmet	0	D	9			a confirmar
-0.08	0	155 a.C.	-155	A guerra lusitana	Começam as grandes revoltas dos Lusitanos contra o domínio romano.	swords	0	D	9	M1 212; HG 155-139 a.C.		
-0.09	0	150 a.C.	-150	A traição de Galba	O pretor Sérvio Galba promete terras aos Lusitanos e massacra-os quando se rendem.	flame	0	D	10	HG 155-139 a.C.; FA1 48	Fortunato de Almeida põe o início da campanha de Galba em 151 a.C.	
-0.10	0	147 a.C.	-147	Viriato chefe	Um pastor dos Montes Hermínios torna-se o chefe da resistência lusitana.	helmet	0	D	10	M1 214, 215; DE 183, 344; FA1 48		
-0.11	0	140 a.C.	-140	A trégua	Roma reconhece Viriato como «amigo do povo romano». A paz dura pouco.	scroll	0	D	10	M1 215; DE 344; FA1 49		
-0.12	0	139 a.C.	-139	Morte de Viriato	O chefe lusitano que resistiu anos a Roma é morto por companheiros comprados pelos romanos.	helmet	1	D	10	M1 217; HG 155-139 a.C.; DE 183, 344; FA1 49		
-0.13	0	138 a.C.	-138	O rio do esquecimento	Décimo Júnio Bruto leva as legiões ao Noroeste e obriga os soldados a atravessar o Lima, que temiam.	swords	1	D	10	M1 217; HG 218-19 a.C.		
-hd13	0	133 a.C.	-133	Queda de Numância	Cipião Emiliano toma e arrasa Numância, a cidade celtibera que resistia a Roma há anos.	flame	0	D	10			a confirmar
-0.14	0	80 a.C.	-80	Sertório	O general romano rebelde Sertório lidera os Lusitanos contra Roma durante quase dez anos.	helmet	0	D	10	M1 219; HG 80 a.C.; DE 183, 224; FA1 51		
-0.60	0	72 a.C.	-72	Morte de Sertório	Sertório é assassinado por um dos seus oficiais. Sem ele, a revolta que unira Lusitanos e romanos dissidentes desfaz-se depressa.	helmet	0			M1 ~220; DE 183, 224; FA1 52		
-0.15	0	61 a.C.	-61	Júlio César	César governa a Hispânia Ulterior e faz campanhas até ao Noroeste.	helmet	0	D	10	M1 ~223; HG 218-19 a.C.; FA1 52		
-hd16	0	56 a.C.	-56	Pompeu governa a Hispânia	No quadro do primeiro triunvirato, com César e Crasso, Pompeu fica com o governo das províncias hispânicas.	helmet	0	D	10			a confirmar
-hd17	0	45 a.C.	-45	Batalha de Munda	Júlio César vence os filhos de Pompeu em Munda, no Sul da Península, e fica sem rivais em Roma.	swords	0	D	10			a confirmar
-hd18	0	44 a.C.	-44	Sexto Pompeu deixa a Hispânia	Sexto Pompeu abandona as Hispânias e começa a pacificação duradoura do território.	scroll	0	D	10			a confirmar
-hd19	0	44 a.C.	-44	Assassínio de Júlio César	Júlio César morre em Roma, apunhalado por um grupo de senadores.	helmet	0	D	10			a confirmar
-hd20	0	29 a.C.	-29	Augusto e as guerras do Norte	Augusto reúne seis legiões na Península para conquistar as regiões do Norte que ainda não obedeciam a Roma.	helmet	0	D	10			a confirmar
-0.16	0	c. 27 a.C.	-27	Nasce a Lusitânia	Augusto organiza a província da Lusitânia, com capital em Mérida. Évora ganha o seu templo.	temple	1	D	10	M1 ~228, 236; HG Século I a.C.; DE 121; RR 76		
-hd21	0	27 a.C.	-27	Criação da Lusitânia e da Bética	A antiga província Ulterior é repartida em duas: a Bética, a sul, e a Lusitânia, a oeste.	map	0	D	10			a confirmar
-0.17	0	25 a.C.	-25	Mérida	Augusto funda Emerita Augusta, futura capital da Lusitânia.	temple	0	D	10	M1 237		
-0.18	0	19 a.C.	-19	Toda a Hispânia	Depois das guerras no Norte, Roma domina finalmente toda a Península.	map	0	D	10	M1 ~228; HG 218-19 a.C.; DE 183		
-hd25	0	19 a.C.	-19	Criação dos conventus jurídicos	As províncias da Hispânia passam a dividir-se em conventus, regiões com uma cidade onde se fazia justiça.	map	0	D	10			a confirmar
-hd24	0	13 a.C.	-13	Reorganização das províncias hispânicas	Roma volta a acertar os limites das províncias da Hispânia, e o Noroeste passa para a Tarraconense.	map	0	D	10			a confirmar
-hd26	0	9 a.C.	-9	Pacto de hospitalidade de Monte Murado	No castro de Monte Murado, o romano Décimo Júlio Cilo e um povo túrdulo selam um pacto de hospitalidade.	scroll	0	D	10		Facto a confirmar: a data do pacto deve ser verificada no documento original.	a confirmar
-0.19	0	Século I	50	Conímbriga	Conímbriga é uma cidade próspera, com fórum, termas e casas cobertas de mosaicos.	temple	0		376	M1 96; OM1 43; DE 334		
-hd27	0	68	68	Galba revolta-se contra Nero	Sérvio Sulpício Galba, governador da Tarraconense, revolta-se contra Nero com o apoio do governador da Lusitânia.	crown	0	D	10			a confirmar
-0.20	0	74	74	O direito latino	Vespasiano concede o direito latino às cidades da Hispânia.	scroll	0			M1 ~241, 278; DE 183		
-0.21	0	98	98	Um imperador hispânico	Trajano, nascido na Hispânia, torna-se imperador de Roma.	crown	0	D	10	M1 ~241		
-hd30	0	188	188	Primeiras comunidades cristãs hispânicas	No fim do século II, já há na Hispânia grupos cristãos organizados, e não apenas crentes dispersos.	church	0	D	10			a confirmar
-0.23	0	212	212	Todos cidadãos	O édito de Caracala dá a cidadania romana a todos os habitantes livres do Império.	scroll	1	D	10	M1 ~242, 279		
-0.22	0	Século III	254	Os primeiros cristãos	Uma carta de S. Cipriano mostra comunidades cristãs já com bispos na Hispânia. As primeiras notícias seguras do atual território português, os bispos de Ossónoba e de Évora, surgem por volta do ano 300, no Concílio de Elvira.	church	0			M1 284, 286	Data revista: a versão anterior dizia c. 185; o vol. I do Mattoso só dá notícias seguras a partir do século III.	
-hd32	0	288	288	Diocleciano divide a Hispânia	O imperador Diocleciano reorganiza a Hispânia em cinco províncias, entre elas a Lusitânia e a Galécia.	map	0	D	10	M1 ~243; M8 61; HG Século IV		auto
-0.24	0	297	297	A Galécia	O Noroeste torna-se uma província à parte, onde Braga é um dos centros principais.	map	0	D	10	M1 ~243; HG Século IV; DE 131		
-hd36	0	297	297	Igreja contra o priscilianismo	Os bispos hispânicos começam a perseguir os seguidores de Prisciliano, acusados de heresia.	church	0	D	10		Data a rever: o I Concílio de Saragoça, contra os priscilianistas, é de 380.	a confirmar
-hd37	0	297	297	Concílio de Saragoça contra Prisciliano	O I Concílio de Saragoça condena práticas dos priscilianistas e abre caminho à execução dos seus chefes.	church	0	D	10	M3 310; M7 574	Data a rever: o I Concílio de Saragoça costuma ser datado de 380.	auto
-0.65	0	303–305	303	A perseguição de Diocleciano	O imperador Diocleciano manda perseguir os cristãos. Há mártires também na Península Ibérica.	flame	0	D	10	HG Século IV; DE 131		
-0.25	0	c. 380	380	Prisciliano	As ideias do bispo Prisciliano espalham-se pelo Noroeste e são perseguidas pela Igreja.	church	0		11	M1 ~287, 288, 289		
-0.26	0	409	409	Os povos germânicos	Suevos, Vândalos e Alanos atravessam os Pirenéus e espalham-se pela Península.	swords	1	D	10	M1 289, ~305; RR 1166; HG 409-411; FA1 ~78		
-0.27	0	411	411	O reino dos Suevos	Os Suevos fixam-se no Noroeste e fazem de Braga a capital de um reino que dura mais de um século.	crown	1	D	10	M1 289, ~305; OM1 ~41; HG 409-411; DE 258; FA1 ~78		
-0.28	0	414	414	Paulo Orósio	Um clérigo de Braga viaja até Hipona para se encontrar com Santo Agostinho.	book	0	D	10	M1 289		
-hd42	0	415	415	Roma pede ajuda aos Visigodos	Perante os saques de Alanos e Vândalos Silingos, os Romanos recorrem aos Visigodos.	helmet	0	D	10	M1 ~305; M8 61; FA1 80		auto
-hd43	0	415	415	Baquiário renega o priscilianismo	O presbítero Baquiário, de Braga, escreve a obra «De fide» para provar que abandonou o priscilianismo.	book	0	D	10	M1 342; M8 61		auto
-hd44	0	419	419	Vândalos atacam os Suevos	Os Vândalos Asdingos atacam os Suevos na Galécia, mas estes aguentam com o apoio dos Romanos.	swords	0	D	10	M1 306; M8 61		auto
-hd45	0	420	420	Combate de Braga	Os Vândalos do rei Gunderico e os Suevos voltam a defrontar-se em Braga.	swords	0	D	10	M8 61		auto
-hd46	0	427	427	Idácio bispo de Chaves	Idácio, o cronista das invasões do século V, é ordenado bispo de Chaves.	book	0	D	10	M1 290; M8 61; DE 375		auto
-hd38	0	428	428	Leis de Teodósio II contra hereges	O imperador Teodósio II publica decretos contra os maniqueus, os priscilianistas e os donatistas.	scroll	0	D	10	M1 289; M8 61		auto
-hd47	0	428	428	Batalha de Mérida	Junto a Mérida, os Alanos vencem os Suevos e os Romanos.	swords	0	D	11	M1 289; M8 61; OM1 657	Facto a confirmar: Idácio atribui a vitória junto a Mérida, em 429, a Genserico, rei dos Vândalos e Alanos.	auto
-0.29	0	448	448	Um rei cristão	Requiário, rei dos Suevos, converte-se ao cristianismo.	church	1	D	11	M1 307, 308; DE 361		
-hd49	0	454	454	Hispano-romanos apelam a Teodorico II	As populações hispano-romanas pedem a Teodorico II, rei dos Visigodos, que trave os ataques dos Suevos.	scroll	0	D	11	M8 61		auto
-0.61	0	456	456	Braga saqueada	Os Visigodos de Teodorico II derrotam os Suevos, tomam Braga e matam o rei Requiário. O reino suevo sobrevive, mas dividido.	flame	0	D	11	M1 308; OM1 ~41; HG 409-411; FA1 81		
-0.30	0	467	467	Conímbriga abandonada	Os Suevos devastam Conímbriga e a população muda-se para a atual Coimbra.	flame	0	D	11	M1 310; HG 409-411	A História Global fala de uma primeira tomada em 465 e de novo ataque pouco depois.	
-hd53	0	468	468	Lisboa entregue aos Suevos	Lusídio, que governava Lisboa em nome de Roma, entrega a cidade aos Suevos.	castle	0	D	11	M8 63		auto
-hd54	0	470	470	Morte de Idácio de Chaves	Morre Idácio, bispo de Chaves e autor de uma crónica sobre o seu tempo.	book	0	D	11	M8 63; DE 374		auto
-hd55	0	470	470	Campanhas do rei Eurico	O rei visigodo Eurico lança campanhas e ocupa boa parte da Galiza, da Lusitânia e da Tarraconense.	crown	0	D	11	M1 6; M8 63; HG 1917		auto
-0.31	0	550	550	A conversão dos Suevos	O rei suevo Carrarico converte-se ao catolicismo; S. Martinho de Dume chega por esta altura.	church	0	D	11	M1 ~312, 313; OM1 ~42; DE 259; FA1 80		
-hd58	0	556	556	Carrarico cria a diocese de Dume	O rei suevo Carrarico funda a diocese de Dume, junto a Braga.	church	0	D	12			a confirmar
-hd59	0	556	556	Martinho de Dume eleito bispo	São Martinho de Dume é escolhido para bispo, junto da corte sueva.	church	0	D	12			a confirmar
-0.32	0	561	561	Concílio de Braga	O I Concílio de Braga confirma a conversão dos Suevos.	church	0	D	12	DE 361; FA1 80		
-hd61	0	570	570	Leovigildo começa as conquistas	Leovigildo, rei dos Visigodos, inicia as campanhas que lhe dão o domínio de quase toda a Hispânia.	crown	0	D	12	M1 6; M8 63		auto
-hd62	0	579	579	Morte de São Martinho de Dume	Morre São Martinho de Dume, o bispo que converteu os Suevos e organizou a Igreja do Noroeste.	church	0	D	12	M8 63		auto
-0.33	0	585	585	Os Visigodos	Leovigildo junta o reino suevo ao reino visigodo de Toledo.	crown	1	D	12	M1 314; RR 1166; HG 409-411; DE 345; FA1 79		
-0.34	0	589	589	Recaredo	O reino visigodo converte-se oficialmente ao catolicismo no III Concílio de Toledo.	church	0	D	12	M1 316, 318; RR 1166; HG 409-411; DE 345		
-hd65	0	624	624	Visigodos senhores de toda a Península	Ao conquistarem as últimas terras bizantinas, os Visigodos passam a dominar toda a Península Ibérica.	map	0	D	12	M8 63		auto
-hd66	0	633	633	IV Concílio de Toledo	Sob a direção de Isidoro de Sevilha, o IV Concílio de Toledo organiza a Igreja e a monarquia visigodas.	church	0	D	12	M1 318; HG 409-411		auto
-0.35	0	656	656	S. Frutuoso	O bispo de Dume é eleito bispo de Braga e espalha mosteiros pelo Noroeste.	church	0	D	12	M1 316, 319, 342	Os livros falam do apostolado de S. Frutuoso no século VII sem fixar o ano; 656 é a data tradicional da sua chegada a Braga.	
-hd68	0	675	675	III Concílio de Braga	Os bispos reunidos em Braga aprovam artigos sobre a fé e sobre a disciplina do clero.	church	0	D	12			a confirmar
-hd69	0	681	681	Toledo primaz das Espanhas	O XII Concílio de Toledo reconhece ao bispo de Toledo a primazia sobre a Igreja da Península.	church	0	D	12	M8 63		auto
-0.36	0	710	710	Rodrigo	É eleito Rodrigo, o último rei dos Visigodos.	crown	0	D	12	M1 ~320, ~321; FA1 82, 83		
+0.07	0	197 a.C.	-197	Duas Hispânias	Roma divide os territórios conquistados em Hispânia Citerior e Hispânia Ulterior.	map	0	D	9	M1 212, ~213, 260; HG 218-19 a.C.; DE 183		
+hd6	0	193 a.C.	-193	Primeira revolta dos Lusitanos	Os Lusitanos pegam em armas contra Roma e começam uma longa resistência ao domínio romano.	helmet	0	D	9	DE 183; M1 212, ~213, 217		a confirmar
+0.08	0	155 a.C.	-155	A guerra lusitana	Começam as grandes revoltas dos Lusitanos contra o domínio romano.	swords	0	D	9	M1 212, ~213, 214, 217; HG 155-139 a.C.; DE 183		
+0.09	0	150 a.C.	-150	A traição de Galba	O pretor Sérvio Galba promete terras aos Lusitanos e massacra-os quando se rendem.	flame	0	D	10	HG 155-139 a.C.; FA1 48; M1 212, ~213, 214	Fortunato de Almeida põe o início da campanha de Galba em 151 a.C.	
+0.10	0	147 a.C.	-147	Viriato chefe	Um pastor dos Montes Hermínios torna-se o chefe da resistência lusitana.	helmet	0	D	10	M1 214, 215, ~224; DE 183, 344; FA1 48		
+0.11	0	140 a.C.	-140	A trégua	Roma reconhece Viriato como «amigo do povo romano». A paz dura pouco.	scroll	0	D	10	M1 215, 216, 217; DE 344; FA1 49		
+0.12	0	139 a.C.	-139	Morte de Viriato	O chefe lusitano que resistiu anos a Roma é morto por companheiros comprados pelos romanos.	helmet	1	D	10	M1 214, 216, 217; HG 155-139 a.C.; DE 183, 344; FA1 49		
+0.13	0	138 a.C.	-138	O rio do esquecimento	Décimo Júnio Bruto leva as legiões ao Noroeste e obriga os soldados a atravessar o Lima, que temiam.	swords	1	D	10	M1 217, ~256; HG 218-19 a.C.		
+hd13	0	133 a.C.	-133	Queda de Numância	Cipião Emiliano toma e arrasa Numância, a cidade celtibera que resistia a Roma há anos.	flame	0	D	10	M1 216, ~229		a confirmar
+0.14	0	80 a.C.	-80	Sertório	O general romano rebelde Sertório lidera os Lusitanos contra Roma durante quase dez anos.	helmet	0	D	10	M1 219, ~220, ~223; HG 80 a.C.; DE 183, 224; FA1 51		
+0.60	0	72 a.C.	-72	Morte de Sertório	Sertório é assassinado por um dos seus oficiais. Sem ele, a revolta que unira Lusitanos e romanos dissidentes desfaz-se depressa.	helmet	0			M1 ~220, 221; DE 183, 224; FA1 52		
+0.15	0	61 a.C.	-61	Júlio César	César governa a Hispânia Ulterior e faz campanhas até ao Noroeste.	helmet	0	D	10	M1 ~223, ~224, ~231; HG 218-19 a.C.; FA1 52; DE 412		
+hd16	0	56 a.C.	-56	Pompeu governa a Hispânia	No quadro do primeiro triunvirato, com César e Crasso, Pompeu fica com o governo das províncias hispânicas.	helmet	0	D	10	M1 226		a confirmar
+hd17	0	45 a.C.	-45	Batalha de Munda	Júlio César vence os filhos de Pompeu em Munda, no Sul da Península, e fica sem rivais em Roma.	swords	0	D	10	M1 ~227, ~231		a confirmar
+hd18	0	44 a.C.	-44	Sexto Pompeu deixa a Hispânia	Sexto Pompeu abandona as Hispânias e começa a pacificação duradoura do território.	scroll	0	D	10	M1 ~227		a confirmar
+hd19	0	44 a.C.	-44	Assassínio de Júlio César	Júlio César morre em Roma, apunhalado por um grupo de senadores.	helmet	0	D	10	DE 412; M8 ~309		a confirmar
+hd20	0	29 a.C.	-29	Augusto e as guerras do Norte	Augusto reúne seis legiões na Península para conquistar as regiões do Norte que ainda não obedeciam a Roma.	helmet	0	D	10	M1 ~228, 237		a confirmar
+0.16	0	c. 27 a.C.	-27	Nasce a Lusitânia	Augusto organiza a província da Lusitânia, com capital em Mérida. Évora ganha o seu templo.	temple	1	D	10	M1 ~228, ~231, 233, 236, 237, 240, ~243; HG Século I a.C.; DE 121; RR 76		
+hd21	0	27 a.C.	-27	Criação da Lusitânia e da Bética	A antiga província Ulterior é repartida em duas: a Bética, a sul, e a Lusitânia, a oeste.	map	0	D	10	M1 236, 237		a confirmar
+0.17	0	25 a.C.	-25	Mérida	Augusto funda Emerita Augusta, futura capital da Lusitânia.	temple	0	D	10	M1 237, 240		
+0.18	0	19 a.C.	-19	Toda a Hispânia	Depois das guerras no Norte, Roma domina finalmente toda a Península.	map	0	D	10	M1 ~228, 239, 260; HG 218-19 a.C.; DE 183		
+hd25	0	19 a.C.	-19	Criação dos conventus jurídicos	As províncias da Hispânia passam a dividir-se em conventus, regiões com uma cidade onde se fazia justiça.	map	0	D	10	M1 239, 240; M8 ~293		a confirmar
+hd24	0	13 a.C.	-13	Reorganização das províncias hispânicas	Roma volta a acertar os limites das províncias da Hispânia, e o Noroeste passa para a Tarraconense.	map	0	D	10	M1 237, 239; M8 ~293		a confirmar
+hd26	0	9 a.C.	-9	Pacto de hospitalidade de Monte Murado	No castro de Monte Murado, o romano Décimo Júlio Cilo e um povo túrdulo selam um pacto de hospitalidade.	scroll	0	D	10	M1 ~179, ~246, ~247; M8 ~293	Facto a confirmar: a data do pacto deve ser verificada no documento original.	a confirmar
+0.19	0	Século I	50	Conímbriga	Conímbriga é uma cidade próspera, com fórum, termas e casas cobertas de mosaicos.	temple	0		376	M1 96, 238, 248, 249, 250, ~272; OM1 43; DE 334		
+hd27	0	68	68	Galba revolta-se contra Nero	Sérvio Sulpício Galba, governador da Tarraconense, revolta-se contra Nero com o apoio do governador da Lusitânia.	crown	0	D	10	M1 240; M8 ~293		a confirmar
+0.20	0	74	74	O direito latino	Vespasiano concede o direito latino às cidades da Hispânia.	scroll	0			M1 240, ~241, 278, 279; DE 183		
+0.21	0	98	98	Um imperador hispânico	Trajano, nascido na Hispânia, torna-se imperador de Roma.	crown	0	D	10	M1 ~241, ~256, 257, 279		
+hd30	0	188	188	Primeiras comunidades cristãs hispânicas	No fim do século II, já há na Hispânia grupos cristãos organizados, e não apenas crentes dispersos.	church	0	D	10	M1 284, 286		a confirmar
+0.23	0	212	212	Todos cidadãos	O édito de Caracala dá a cidadania romana a todos os habitantes livres do Império.	scroll	1	D	10	M1 ~241, ~242, 278, 279		
+0.22	0	Século III	254	Os primeiros cristãos	Uma carta de S. Cipriano mostra comunidades cristãs já com bispos na Hispânia. As primeiras notícias seguras do atual território português, os bispos de Ossónoba e de Évora, surgem por volta do ano 300, no Concílio de Elvira.	church	0			M1 284, ~285, 286	Data revista: a versão anterior dizia c. 185; o vol. I do Mattoso só dá notícias seguras a partir do século III.	
+hd32	0	288	288	Diocleciano divide a Hispânia	O imperador Diocleciano reorganiza a Hispânia em cinco províncias, entre elas a Lusitânia e a Galécia.	map	0	D	10	M1 ~243, 329, 330; M8 61, ~293; HG Século IV; DE 131		auto
+0.24	0	297	297	A Galécia	O Noroeste torna-se uma província à parte, onde Braga é um dos centros principais.	map	0	D	10	M1 239, ~243, 329; HG Século IV; DE 131; M2 545		
+hd36	0	297	297	Igreja contra o priscilianismo	Os bispos hispânicos começam a perseguir os seguidores de Prisciliano, acusados de heresia.	church	0	D	10	M1 ~287, 288, 289, ~291	Data a rever: o I Concílio de Saragoça, contra os priscilianistas, é de 380.	a confirmar
+hd37	0	297	297	Concílio de Saragoça contra Prisciliano	O I Concílio de Saragoça condena práticas dos priscilianistas e abre caminho à execução dos seus chefes.	church	0	D	10	M3 310; M7 574; M1 ~287, 288	Data a rever: o I Concílio de Saragoça costuma ser datado de 380.	auto
+0.65	0	303–305	303	A perseguição de Diocleciano	O imperador Diocleciano manda perseguir os cristãos. Há mártires também na Península Ibérica.	flame	0	D	10	HG Século IV; DE 131; M1 284, 286; M2 ~255		
+0.25	0	c. 380	380	Prisciliano	As ideias do bispo Prisciliano espalham-se pelo Noroeste e são perseguidas pela Igreja.	church	0		11	M1 ~287, 288, 289, 290		
+0.26	0	409	409	Os povos germânicos	Suevos, Vândalos e Alanos atravessam os Pirenéus e espalham-se pela Península.	swords	1	D	10	M1 289, 293, 302, ~305, 306; RR 1166; HG 409-411; FA1 ~78		
+0.27	0	411	411	O reino dos Suevos	Os Suevos fixam-se no Noroeste e fazem de Braga a capital de um reino que dura mais de um século.	crown	1	D	10	M1 289, ~305, 307, 308, 313, 340; OM1 ~41; HG 409-411; DE 258, 259; FA1 ~78		
+0.28	0	414	414	Paulo Orósio	Um clérigo de Braga viaja até Hipona para se encontrar com Santo Agostinho.	book	0	D	10	M1 289; DE 361		
+hd42	0	415	415	Roma pede ajuda aos Visigodos	Perante os saques de Alanos e Vândalos Silingos, os Romanos recorrem aos Visigodos.	helmet	0	D	10	M1 ~305, 306; M8 61, ~293; FA1 80		auto
+hd43	0	415	415	Baquiário renega o priscilianismo	O presbítero Baquiário, de Braga, escreve a obra «De fide» para provar que abandonou o priscilianismo.	book	0	D	10	M1 290, 342; M8 61, ~293		auto
+hd44	0	419	419	Vândalos atacam os Suevos	Os Vândalos Asdingos atacam os Suevos na Galécia, mas estes aguentam com o apoio dos Romanos.	swords	0	D	10	M1 306; M8 61, ~293		auto
+hd45	0	420	420	Combate de Braga	Os Vândalos do rei Gunderico e os Suevos voltam a defrontar-se em Braga.	swords	0	D	10	M8 61, ~293; M1 306		auto
+hd46	0	427	427	Idácio bispo de Chaves	Idácio, o cronista das invasões do século V, é ordenado bispo de Chaves.	book	0	D	10	M1 290, 306, 307, 309; M8 61; DE 374, 375		auto
+hd38	0	428	428	Leis de Teodósio II contra hereges	O imperador Teodósio II publica decretos contra os maniqueus, os priscilianistas e os donatistas.	scroll	0	D	10	M1 288, 289; M8 61, ~293		auto
+hd47	0	428	428	Batalha de Mérida	Junto a Mérida, os Alanos vencem os Suevos e os Romanos.	swords	0	D	11	M1 289, 306, 308; M8 61, ~293; OM1 657	Facto a confirmar: Idácio atribui a vitória junto a Mérida, em 429, a Genserico, rei dos Vândalos e Alanos.	auto
+0.29	0	448	448	Um rei cristão	Requiário, rei dos Suevos, converte-se ao cristianismo.	church	1	D	11	M1 307, 308, 309, 313; DE 259, 361		
+hd49	0	454	454	Hispano-romanos apelam a Teodorico II	As populações hispano-romanas pedem a Teodorico II, rei dos Visigodos, que trave os ataques dos Suevos.	scroll	0	D	11	M8 61; M1 307, 308, 309		auto
+0.61	0	456	456	Braga saqueada	Os Visigodos de Teodorico II derrotam os Suevos, tomam Braga e matam o rei Requiário. O reino suevo sobrevive, mas dividido.	flame	0	D	11	M1 307, 308, 309; OM1 ~41; HG 409-411; FA1 81; DE 259, 361		
+0.30	0	467	467	Conímbriga abandonada	Os Suevos devastam Conímbriga e a população muda-se para a atual Coimbra.	flame	0	D	11	M1 250, ~272, 309, 310, 330; HG 409-411	A História Global fala de uma primeira tomada em 465 e de novo ataque pouco depois.	
+hd53	0	468	468	Lisboa entregue aos Suevos	Lusídio, que governava Lisboa em nome de Roma, entrega a cidade aos Suevos.	castle	0	D	11	M8 63, ~467; M1 309, 310		auto
+hd54	0	470	470	Morte de Idácio de Chaves	Morre Idácio, bispo de Chaves e autor de uma crónica sobre o seu tempo.	book	0	D	11	M8 63, ~467; DE 374, 375; M1 306, 310		auto
+hd55	0	470	470	Campanhas do rei Eurico	O rei visigodo Eurico lança campanhas e ocupa boa parte da Galiza, da Lusitânia e da Tarraconense.	crown	0	D	11	M1 6, 310, ~311; M8 63, ~467; HG 1917		auto
+0.31	0	550	550	A conversão dos Suevos	O rei suevo Carrarico converte-se ao catolicismo; S. Martinho de Dume chega por esta altura.	church	0	D	11	M1 307, ~312, 313; OM1 ~42; DE 259; FA1 80		
+hd58	0	556	556	Carrarico cria a diocese de Dume	O rei suevo Carrarico funda a diocese de Dume, junto a Braga.	church	0	D	12	M1 ~312, 313; M8 ~467		a confirmar
+hd59	0	556	556	Martinho de Dume eleito bispo	São Martinho de Dume é escolhido para bispo, junto da corte sueva.	church	0	D	12	M1 313, 340; M8 ~467		a confirmar
+0.32	0	561	561	Concílio de Braga	O I Concílio de Braga confirma a conversão dos Suevos.	church	0	D	12	DE 131, 259, 361; FA1 80; M1 313		
+hd61	0	570	570	Leovigildo começa as conquistas	Leovigildo, rei dos Visigodos, inicia as campanhas que lhe dão o domínio de quase toda a Hispânia.	crown	0	D	12	M1 6, ~312, 314, 315, 316; M8 63, ~467		auto
+hd62	0	579	579	Morte de São Martinho de Dume	Morre São Martinho de Dume, o bispo que converteu os Suevos e organizou a Igreja do Noroeste.	church	0	D	12	M8 63; M1 290, ~312, 313, 340, 342		auto
+0.33	0	585	585	Os Visigodos	Leovigildo junta o reino suevo ao reino visigodo de Toledo.	crown	1	D	12	M1 314, 315, 316, 336; RR 1166; HG 409-411; DE 259, 345; FA1 79		
+0.34	0	589	589	Recaredo	O reino visigodo converte-se oficialmente ao catolicismo no III Concílio de Toledo.	church	0	D	12	M1 314-316, 316, 318; RR 1166; HG 409-411; DE 345		
+hd65	0	624	624	Visigodos senhores de toda a Península	Ao conquistarem as últimas terras bizantinas, os Visigodos passam a dominar toda a Península Ibérica.	map	0	D	12	M8 63; M1 316, 319		auto
+hd66	0	633	633	IV Concílio de Toledo	Sob a direção de Isidoro de Sevilha, o IV Concílio de Toledo organiza a Igreja e a monarquia visigodas.	church	0	D	12	M1 303, 316, 318, 319, ~327; HG 409-411		auto
+0.35	0	656	656	S. Frutuoso	O bispo de Dume é eleito bispo de Braga e espalha mosteiros pelo Noroeste.	church	0	D	12	M1 316, 319, ~320, ~327, 342, 352, 441, 462; DE 76	Os livros falam do apostolado de S. Frutuoso no século VII sem fixar o ano; 656 é a data tradicional da sua chegada a Braga.	
+hd68	0	675	675	III Concílio de Braga	Os bispos reunidos em Braga aprovam artigos sobre a fé e sobre a disciplina do clero.	church	0	D	12	M1 ~320, 341, 344; M8 ~467		a confirmar
+hd69	0	681	681	Toledo primaz das Espanhas	O XII Concílio de Toledo reconhece ao bispo de Toledo a primazia sobre a Igreja da Península.	church	0	D	12	M8 63; M1 ~337		auto
+0.36	0	710	710	Rodrigo	É eleito Rodrigo, o último rei dos Visigodos.	crown	0	D	12	M1 ~320, ~321, ~419, 442; FA1 82, 83; DE 149		
 0.37	0	711	711	Chegada dos muçulmanos	Exércitos vindos do Norte de África atravessam o estreito; o Sul torna-se o Gharb al-Andalus.	arch	1		13	M1 ~321, ~419; HG 711; DE 149; FA1 84		
 0.38	0	714	714	A conquista muçulmana	Em poucos anos, os exércitos de Muça e do filho ocupam quase toda a Península.	arch	0	D	12	M1 ~321, ~419		
-0.39	0	722	722	Covadonga	Nas montanhas das Astúrias, um pequeno grupo cristão resiste e nasce o reino asturiano.	swords	1	D	13	RR 36; DE 150	O Dicionário Enciclopédico põe o início do reino asturiano em 718; a batalha costuma datar-se de 722.	
-hd78	0	739	739	Campanhas de Afonso I das Astúrias	Afonso I das Astúrias lança ataques sobre a Galiza, o Alto Ebro e as terras do vale do Douro.	swords	0	D	13	M8 63		auto
-0.40	0	739–741	740	A revolta berbere	As guarnições berberes revoltam-se contra os chefes árabes. Muitas abandonam o Noroeste, que fica quase despovoado.	flame	0	D	13	M1 420, ~445	Data revista: o vol. I do Mattoso situa a revolta a partir de 739 e o seu esmagamento em 741.	
+0.39	0	722	722	Covadonga	Nas montanhas das Astúrias, um pequeno grupo cristão resiste e nasce o reino asturiano.	swords	1	D	13	RR 36; DE 150; M1 441, 442, ~476, ~531	O Dicionário Enciclopédico põe o início do reino asturiano em 718; a batalha costuma datar-se de 722.	
+hd78	0	739	739	Campanhas de Afonso I das Astúrias	Afonso I das Astúrias lança ataques sobre a Galiza, o Alto Ebro e as terras do vale do Douro.	swords	0	D	13	M8 63; M1 ~445, ~451, ~531		auto
+0.40	0	739–741	740	A revolta berbere	As guarnições berberes revoltam-se contra os chefes árabes. Muitas abandonam o Noroeste, que fica quase despovoado.	flame	0	D	13	M1 420, ~445, ~451, 454	Data revista: o vol. I do Mattoso situa a revolta a partir de 739 e o seu esmagamento em 741.	
 0.62	0	756	756	O emirado de Córdova	Único sobrevivente da família omíada, Abd al-Rahman I chega ao al-Andalus e faz de Córdova a capital de um emirado independente.	crown	0			M1 420; RR 65; HG 711		
-hd80	0	774	774	Reinado de Silo nas Astúrias	No tempo do rei Silo, os Asturianos enfrentam a resistência da Galiza ao seu domínio.	crown	0	D	13	M1 452		auto
+hd80	0	774	774	Reinado de Silo nas Astúrias	No tempo do rei Silo, os Asturianos enfrentam a resistência da Galiza ao seu domínio.	crown	0	D	13	M1 452, ~531		auto
 0.41	0	778	778	Roncesvales	Carlos Magno é derrotado nos Pirenéus.	swords	0	D	13	M1 ~532		
-0.42	0	798	798	Afonso II em Lisboa	O rei das Astúrias chega a Lisboa numa expedição.	swords	0	D	13	M1 420, 478		
-hd83	0	839	839	Afonso II chega a Viseu	O rei asturiano Afonso II conduz uma expedição militar até às terras de Viseu.	swords	0	D	14			a confirmar
-hd84	0	842	842	Reinado de Ramiro I das Astúrias	Ramiro I reina nas Astúrias e, segundo o livro, estende o reino até Navarra.	crown	0	D	14	M1 ~451; FA1 117	Facto a confirmar: a extensão do reino asturiano a Navarra no tempo de Ramiro I não é segura.	auto
-0.43	0	844	844	Os Normandos	Vikings atacam Lisboa, Beja e o Algarve.	ship	0	D	14	M1 ~532; FA1 109		
-hd86	0	850	850	Ordonho I repovoa Tui e Leão	Com Ordonho I, o reino das Astúrias estende-se até ao fim da Galiza e repovoa Tui, Astorga e Leão.	crown	0	D	14	M1 ~451; HG 844; FA1 117		auto
-0.44	0	868	868	Vímara Peres no Porto	A presúria de Portucale dá nome a um condado entre o Minho e o Douro.	castle	1	D	14	M1 460, 533; M2 303; RR 36; DE 122		
-0.45	0	878	878	Coimbra cristã	Hermenegildo Guterres toma Coimbra e alarga a fronteira até ao Mondego.	castle	1	D	14	M1 456, 460, ~470; OM1 44		
-hd87	0	910	910	Afonso III leva a fronteira ao Mondego	No reinado de Afonso III, os cristãos ocupam o ocidente da Península até ao Mondego e repovoam Portucale e Coimbra.	crown	0	D	14	M1 ~451; RR 36		auto
+0.42	0	798	798	Afonso II em Lisboa	O rei das Astúrias chega a Lisboa numa expedição.	swords	0	D	13	M1 420, 478, ~484, ~532		
+hd83	0	839	839	Afonso II chega a Viseu	O rei asturiano Afonso II conduz uma expedição militar até às terras de Viseu.	swords	0	D	14	M1 466, ~532; M8 ~467		a confirmar
+hd84	0	842	842	Reinado de Ramiro I das Astúrias	Ramiro I reina nas Astúrias e, segundo o livro, estende o reino até Navarra.	crown	0	D	14	M1 ~451, 452, ~532; FA1 117	Facto a confirmar: a extensão do reino asturiano a Navarra no tempo de Ramiro I não é segura.	auto
+0.43	0	844	844	Os Normandos	Vikings atacam Lisboa, Beja e o Algarve.	ship	0	D	14	M1 ~502, ~532, 540; FA1 109		
+hd86	0	850	850	Ordonho I repovoa Tui e Leão	Com Ordonho I, o reino das Astúrias estende-se até ao fim da Galiza e repovoa Tui, Astorga e Leão.	crown	0	D	14	M1 ~451, ~532; HG 844; FA1 117		auto
+0.44	0	868	868	Vímara Peres no Porto	A presúria de Portucale dá nome a um condado entre o Minho e o Douro.	castle	1	D	14	M1 453, 460, 466, ~470, 533; M2 303; RR 36; DE 122; OM1 44		
+0.45	0	878	878	Coimbra cristã	Hermenegildo Guterres toma Coimbra e alarga a fronteira até ao Mondego.	castle	1	D	14	M1 456, 460, ~470, 474, 533, 534; OM1 44		
+hd87	0	910	910	Afonso III leva a fronteira ao Mondego	No reinado de Afonso III, os cristãos ocupam o ocidente da Península até ao Mondego e repovoam Portucale e Coimbra.	crown	0	D	14	M1 ~451, 460, 466; RR 36		auto
 hd90	0	910	910	Partilha do reino de Afonso III	Os filhos de Afonso III repartem o reino entre si; Ordonho recebe a Galiza, com apoio dos condes de Portucale.	crown	0	D	14	M1 536		auto
-hd91	0	913	913	Ordonho II ataca Évora	Ordonho II, rei da Galiza, leva uma expedição militar até Évora.	swords	0	D	14	M1 ~402; M8 63		auto
-hd92	0	916	916	Derrota cristã em Valdejunquera	O emir Abd al-Rahman III contra-ataca e vence Ordonho II na batalha de Valdejunquera.	swords	0	D	14	M1 ~422; M8 63	Data a rever: Valdejunquera costuma ser datada de 920. Data a rever: a batalha de Valdejunquera costuma ser datada de 920, não 916.	auto
-hd93	0	924	924	Roma aceita a liturgia moçárabe	Um legado papal vem à Península e reconhece como ortodoxa a liturgia visigótica guardada pelos moçárabes.	church	0	D	14		Data a rever: o livro diz papa Leão X, mas em 924 o papa era João X.	a confirmar
+hd91	0	913	913	Ordonho II ataca Évora	Ordonho II, rei da Galiza, leva uma expedição militar até Évora.	swords	0	D	14	M1 ~402, ~422, 478; M8 63		auto
+hd92	0	916	916	Derrota cristã em Valdejunquera	O emir Abd al-Rahman III contra-ataca e vence Ordonho II na batalha de Valdejunquera.	swords	0	D	14	M1 ~422, 478, 536; M8 63	Data a rever: Valdejunquera costuma ser datada de 920. Data a rever: a batalha de Valdejunquera costuma ser datada de 920, não 916.	auto
+hd93	0	924	924	Roma aceita a liturgia moçárabe	Um legado papal vem à Península e reconhece como ortodoxa a liturgia visigótica guardada pelos moçárabes.	church	0	D	14	M1 408, 552; M2 26	Data a rever: o livro diz papa Leão X, mas em 924 o papa era João X.	a confirmar
 0.46	0	929	929	O Califado de Córdova	Abd al-Rahman III proclama-se califa. O al-Andalus vive o seu apogeu.	arch	0			M1 418, 423, 536; RR 66, 1166; HG 711		
-0.47	0	950	950	Mumadona Dias	A condessa reparte as terras pelos filhos e funda em Guimarães um mosteiro e um castelo.	castle	0	D	14	M1 533, ~537		
-hd96	0	950	950	Gonçalo Mendes chefia Portucale	Gonçalo Mendes passa a governar a Terra Portucalense.	crown	0	D	14	M1 ~470		auto
-hd97	0	953	953	Ataque muçulmano à Galiza	Tropas muçulmanas entram em força na Galiza numa grande incursão.	flame	0	D	14			a confirmar
-hd98	0	955	955	Ordonho III ataca Lisboa	Ordonho III, rei de Leão, lança uma investida contra Lisboa, então em poder muçulmano.	swords	0	D	14	M1 478; M8 63; OM1 44		auto
-hd99	0	959	959	Doação de Mumadona a Guimarães	Mumadona Dias entrega ao mosteiro de Guimarães vastas terras e uma coleção de livros.	church	0	D	14	M1 533; M8 63		auto
-hd100	0	961	961	Ataques normandos mais frequentes	Os normandos atacam cada vez mais o litoral do Noroeste peninsular.	ship	0	D	14	M8 296		auto
-hd101	0	962	962	Gonçalo Mendes contra Sancho I	O conde de Portucale, Gonçalo Mendes, levanta-se contra Sancho I, rei de Leão.	flame	0	D	14	M1 ~502; M8 296		auto
-hd102	0	966	966	Gonçalo Moniz contra Sancho I	Também o conde de Coimbra, Gonçalo Moniz, se levanta contra Sancho I de Leão.	flame	0	D	14	M1 ~538; M8 296		auto
-hd104	0	982	982	Bermudo II ungido em Compostela	Os condes da Galiza escolhem Bermudo II como rei, e ele é ungido em Santiago de Compostela.	crown	0	D	15	M8 296		auto
-0.48	0	987	987	Almançor em Coimbra	Almançor conquista Coimbra e a fronteira recua para o Douro.	flame	0		15	M1 ~503, ~539		
+0.47	0	950	950	Mumadona Dias	A condessa reparte as terras pelos filhos e funda em Guimarães um mosteiro e um castelo.	castle	0	D	14	M1 527, 533, 534, 536, ~537; OM1 47; DE 16		
+hd96	0	950	950	Gonçalo Mendes chefia Portucale	Gonçalo Mendes passa a governar a Terra Portucalense.	crown	0	D	14	M1 ~470, ~537, ~538		auto
+hd97	0	953	953	Ataque muçulmano à Galiza	Tropas muçulmanas entram em força na Galiza numa grande incursão.	flame	0	D	14	M1 478, ~484, 536, ~537; M8 ~467		a confirmar
+hd98	0	955	955	Ordonho III ataca Lisboa	Ordonho III, rei de Leão, lança uma investida contra Lisboa, então em poder muçulmano.	swords	0	D	14	M1 478, ~537; M8 63; OM1 44		auto
+hd99	0	959	959	Doação de Mumadona a Guimarães	Mumadona Dias entrega ao mosteiro de Guimarães vastas terras e uma coleção de livros.	church	0	D	14	M1 527, 533; M8 63; DE 16		auto
+hd100	0	961	961	Ataques normandos mais frequentes	Os normandos atacam cada vez mais o litoral do Noroeste peninsular.	ship	0	D	14	M8 296; M1 ~532, ~538; DE 16		auto
+hd101	0	962	962	Gonçalo Mendes contra Sancho I	O conde de Portucale, Gonçalo Mendes, levanta-se contra Sancho I, rei de Leão.	flame	0	D	14	M1 489, ~502, ~537; M8 296		auto
+hd102	0	966	966	Gonçalo Moniz contra Sancho I	Também o conde de Coimbra, Gonçalo Moniz, se levanta contra Sancho I de Leão.	flame	0	D	14	M1 ~470, ~538; M8 296		auto
+hd104	0	982	982	Bermudo II ungido em Compostela	Os condes da Galiza escolhem Bermudo II como rei, e ele é ungido em Santiago de Compostela.	crown	0	D	15	M8 296; M1 ~538, ~539		auto
+0.48	0	987	987	Almançor em Coimbra	Almançor conquista Coimbra e a fronteira recua para o Douro.	flame	0		15	M1 ~470, ~473, ~476, ~503, 534, ~539		
 hd105	0	987	987	Revolta de Gonçalo Mendes vencida	Gonçalo Mendes revolta-se contra Bermudo II, mas os rebeldes são derrotados.	flame	0	D	15	M1 ~539; M8 296		auto
-0.49	0	997	997	Almançor	O chefe militar de Córdova faz razias no Norte cristão e saqueia Santiago de Compostela.	flame	1			M1 423, ~503; RR 67		
-hd106	0	999	999	Morte de Mumadona Dias	As fontes dão notícia da morte de Mumadona Dias, fundadora do mosteiro de Guimarães.	church	0	D	15	M1 ~537	Data a rever: Mumadona terá morrido por volta de 968. Data a rever: Mumadona terá morrido por volta de 968, não em 999.	auto
-0.50	0	1028	1028	O cerco de Viseu	Afonso V de Leão morre a cercar Viseu.	castle	0	D	15	M1 538, 541		
-0.63	0	1031	1031	As taifas	O califado de Córdova desaparece e o al-Andalus parte-se em pequenos reinos rivais. A oeste, o mais forte é a taifa de Badajoz.	map	0			OM1 56; RR 1166; DE 264		
-0.51	0	1035	1035	A batalha de César	Bermudo III derrota os muçulmanos em território hoje português.	swords	0	D	15			
-0.66	0	1037	1037	Tamarón	Fernando, conde de Castela, vence e mata Bermudo III na batalha de Tamarón e torna-se rei de Leão.	swords	0	D	15	M1 541; DE 150		
+0.49	0	997	997	Almançor	O chefe militar de Córdova faz razias no Norte cristão e saqueia Santiago de Compostela.	flame	1			M1 423, ~503, ~539; RR 67		
+hd106	0	999	999	Morte de Mumadona Dias	As fontes dão notícia da morte de Mumadona Dias, fundadora do mosteiro de Guimarães.	church	0	D	15	M1 ~537; DE 16; OM1 47	Data a rever: Mumadona terá morrido por volta de 968. Data a rever: Mumadona terá morrido por volta de 968, não em 999.	auto
+0.50	0	1028	1028	O cerco de Viseu	Afonso V de Leão morre a cercar Viseu.	castle	0	D	15	M1 ~426, 538, 541		
+0.63	0	1031	1031	As taifas	O califado de Córdova desaparece e o al-Andalus parte-se em pequenos reinos rivais. A oeste, o mais forte é a taifa de Badajoz.	map	0			OM1 52, 55, 56; RR 1166; DE 264; M1 ~397, 424, ~426; M2 30		
+0.51	0	1035	1035	A batalha de César	Bermudo III derrota os muçulmanos em território hoje português.	swords	0	D	15	M1 ~503, 541		
+0.66	0	1037	1037	Tamarón	Fernando, conde de Castela, vence e mata Bermudo III na batalha de Tamarón e torna-se rei de Leão.	swords	0	D	15	M1 ~426, 541; DE 150		
 hd110	0	1044	1044	Sevilha toma Mértola	Os reis muçulmanos de Sevilha apoderam-se de Mértola, junto ao Guadiana.	castle	0	D	15	M1 ~425; RR 67	Facto a confirmar: o livro diz Abássidas, mas deve tratar-se dos Abádidas de Sevilha.	auto
-0.52	0	1057	1057	Lamego e Viseu	Fernando Magno conquista Lamego e, no ano seguinte, Viseu.	castle	0	D	15	M1 ~426; OM1 44; FA1 119		
-hd112	0	1063	1063	Alexandre II e a cruzada hispânica	O papa Alexandre II chama os cristãos à guerra contra os muçulmanos na Península; reúne-se um concílio em Compostela.	church	0	D	15			a confirmar
+0.52	0	1057	1057	Lamego e Viseu	Fernando Magno conquista Lamego e, no ano seguinte, Viseu.	castle	0	D	15	M1 ~426, 541; OM1 44; FA1 119		
+hd112	0	1063	1063	Alexandre II e a cruzada hispânica	O papa Alexandre II chama os cristãos à guerra contra os muçulmanos na Península; reúne-se um concílio em Compostela.	church	0	D	15	M1 408, 550		a confirmar
 0.53	0	1064	1064	Coimbra de vez	Fernando Magno, rei de Leão e Castela, reconquista Coimbra definitivamente.	castle	1	D	15	M1 409, ~426, 545; OM1 44, 51; RR 38, 1166; DE 224, 265; FA1 119, 126		
-0.67	0	1064	1064	Sisnando em Coimbra	Fernando Magno entrega o governo de Coimbra ao moçárabe Sisnando, que conhecia bem o mundo muçulmano.	castle	0	D	15	M1 ~426; RR 1166; CH1 3		
-0.64	0	1065	1065	A partilha de Fernando Magno	Morre Fernando Magno e os reinos são divididos pelos filhos. Garcia recebe a Galiza, com as terras de Portucale e de Coimbra.	crown	0	D	16	M2 26; OM1 47; RR 37, 38; TG 10; FA1 119		
-0.54	0	1070	1070	A Sé de Braga	É restaurada a diocese de Braga.	church	0	D	16	M1 545; M2 ~50; OM1 44		
-hd116	0	1070	1070	Mosteiros do Minho adotam Cluny	Muitos mosteiros de Entre Douro e Minho passam a seguir os costumes da abadia de Cluny.	church	0	D	16			a confirmar
-0.55	0	1071	1071	Pedroso	O conde de Portucale, Nuno Mendes, morre na batalha de Pedroso contra o rei da Galiza.	swords	0	D	16	M1 ~560; RR 38, 1166		
-hd118	0	1073	1073	Afonso VI junta as coroas	Afonso VI passa a reinar ao mesmo tempo em Leão, Castela, Galiza e Portucale.	crown	0	D	16			a confirmar
-0.68	0	1080	1080	O Concílio de Burgos	A Igreja da Península abandona oficialmente o rito moçárabe e adota a liturgia romana.	church	0	D	16	M1 409; RR 41; DE 224		
-0.56	0	1085	1085	Toledo	Afonso VI conquista Toledo, a antiga capital visigoda.	castle	0	D	16	M1 ~426, 545; RR 38, 67; DE 15, 224; FA1 120		
-0.57	0	1086	1086	Zalaca	Os almorávidas, vindos de Marrocos, derrotam Afonso VI.	swords	0	D	16	M1 ~426, ~560; RR 40, 68; DE 138; FA1 120, 127		
-hd122	0	1087	1087	Raimundo de Borgonha chega à Península	O conde D. Raimundo vem pela primeira vez à Península e fica noivo de D. Urraca, filha de Afonso VI.	crown	0	D	16	M8 296; OM1 61; RR 1166		auto
-hd123	0	1089	1089	Sagração da Sé de Braga	D. Bernardo, arcebispo de Toledo e primaz da Península, consagra a nova catedral de Braga.	church	0	D	16	M1 ~554; M2 26; M8 296		auto
-0.69	0	1090–1091	1090	Raimundo e Urraca	Raimundo de Borgonha casa com Urraca, filha de Afonso VI, e recebe o governo da Galiza, com Portucale e Coimbra.	crown	0	D	16	M2 26; OM1 61; RR 45; HG 1128; DE 308		
-hd125	0	1091	1091	Morte de Sesnando e bispo deposto	O bispo D. Pedro de Braga é afastado por ter sido feito metropolita por um antipapa; morre Sesnando, governador de Coimbra.	church	0	D	16			a confirmar
-hd126	0	1092	1092	Crescónio impõe o rito romano	Com a chegada do bispo Crescónio a Coimbra, a liturgia romana vence o antigo rito moçárabe.	church	0	D	16	M1 552; M2 29; M8 296; HG 1128		auto
-0.58	0	1093	1093	Santarém e Lisboa	O rei de Badajoz entrega Santarém e Lisboa a Afonso VI.	castle	0	D	16	M1 ~562; M2 30, 34; OM1 61; RR 38, 45; FA1 121, 127; CH1 4		
-0.59	0	1094	1094	Os almorávidas em Lisboa	Depois de vencerem a taifa de Badajoz, os almorávidas tiram Lisboa ao conde Raimundo, que a recebera pouco antes.	arch	0	D	16	RR 45; OM1 55; DE 138; FA1 128; CH1 4	Data revista (antes 1095): Rui Ramos, Oliveira Marques e o Dicionário Enciclopédico dão 1094; Fortunato de Almeida e Pinheiro Chagas dão 1095. O Em Datas também dá 1095.	
+0.67	0	1064	1064	Sisnando em Coimbra	Fernando Magno entrega o governo de Coimbra ao moçárabe Sisnando, que conhecia bem o mundo muçulmano.	castle	0	D	15	M1 ~426; RR 1166; CH1 3; M2 26, 29; OM1 51; DE 84, 224		
+0.64	0	1065	1065	A partilha de Fernando Magno	Morre Fernando Magno e os reinos são divididos pelos filhos. Garcia recebe a Galiza, com as terras de Portucale e de Coimbra.	crown	0	D	16	M2 26, 30; OM1 47; RR 37, 38; TG 10, 11; FA1 119		
+0.54	0	1070	1070	A Sé de Braga	É restaurada a diocese de Braga.	church	0	D	16	M1 545; M2 26, ~40, ~50; OM1 44, 68-69		
+hd116	0	1070	1070	Mosteiros do Minho adotam Cluny	Muitos mosteiros de Entre Douro e Minho passam a seguir os costumes da abadia de Cluny.	church	0	D	16	M1 545, 551; M2 ~40; OM1 68-69		a confirmar
+0.55	0	1071	1071	Pedroso	O conde de Portucale, Nuno Mendes, morre na batalha de Pedroso contra o rei da Galiza.	swords	0	D	16	M1 533, ~537, 541, ~560; RR 38, 1166; M2 30		
+hd118	0	1073	1073	Afonso VI junta as coroas	Afonso VI passa a reinar ao mesmo tempo em Leão, Castela, Galiza e Portucale.	crown	0	D	16	M1 552		a confirmar
+0.68	0	1080	1080	O Concílio de Burgos	A Igreja da Península abandona oficialmente o rito moçárabe e adota a liturgia romana.	church	0	D	16	M1 409, 552; RR 41; DE 224; M2 26, 28, 29		
+0.56	0	1085	1085	Toledo	Afonso VI conquista Toledo, a antiga capital visigoda.	castle	0	D	16	M1 ~375, ~426, 545, 552; RR 38, 67; DE 15, 224; FA1 120		
+0.57	0	1086	1086	Zalaca	Os almorávidas, vindos de Marrocos, derrotam Afonso VI.	swords	0	D	16	M1 ~426, 551, ~560; RR 40, 68; DE 138; FA1 120, 127; M2 24; OM1 55		
+hd122	0	1087	1087	Raimundo de Borgonha chega à Península	O conde D. Raimundo vem pela primeira vez à Península e fica noivo de D. Urraca, filha de Afonso VI.	crown	0	D	16	M8 296; OM1 61, 61-62; RR 1166; M2 24		auto
+hd123	0	1089	1089	Sagração da Sé de Braga	D. Bernardo, arcebispo de Toledo e primaz da Península, consagra a nova catedral de Braga.	church	0	D	16	M1 ~554; M2 26, 38; M8 296		auto
+0.69	0	1090–1091	1090	Raimundo e Urraca	Raimundo de Borgonha casa com Urraca, filha de Afonso VI, e recebe o governo da Galiza, com Portucale e Coimbra.	crown	0	D	16	M2 24, ~25, 26, 29, 31, ~32, 35, 43; OM1 51, 61, 61-62; RR 45; HG 1128; DE 224, 308		
+hd125	0	1091	1091	Morte de Sesnando e bispo deposto	O bispo D. Pedro de Braga é afastado por ter sido feito metropolita por um antipapa; morre Sesnando, governador de Coimbra.	church	0	D	16	M2 26, 29, 42; M1 545; OM1 68-69		a confirmar
+hd126	0	1092	1092	Crescónio impõe o rito romano	Com a chegada do bispo Crescónio a Coimbra, a liturgia romana vence o antigo rito moçárabe.	church	0	D	16	M1 552; M2 29, 42; M8 296; HG 1128; DE 224		auto
+0.58	0	1093	1093	Santarém e Lisboa	O rei de Badajoz entrega Santarém e Lisboa a Afonso VI.	castle	0	D	16	M1 ~426, ~562; M2 28, 30, 34, 35, 76; OM1 55, 61, 61-62; RR 38, 45; FA1 121, 127; CH1 4		
+0.59	0	1094	1094	Os almorávidas em Lisboa	Depois de vencerem a taifa de Badajoz, os almorávidas tiram Lisboa ao conde Raimundo, que a recebera pouco antes.	arch	0	D	16	RR 45; OM1 55; DE 138; FA1 128; CH1 4; M1 ~426; M2 30, 31, ~32, 35	Data revista (antes 1095): Rui Ramos, Oliveira Marques e o Dicionário Enciclopédico dão 1094; Fortunato de Almeida e Pinheiro Chagas dão 1095. O Em Datas também dá 1095.	
 1.01	1	1096	1096	O Condado Portucalense	D. Henrique de Borgonha casa com D. Teresa e recebe o governo do condado.	shield	1	D	16	M2 35, 38; RR 45, 1167		
 hd130	1	1096	1096	Geraldo de Moissac, arcebispo de Braga	Em Santarém, o primaz de Toledo consagra o monge Geraldo de Moissac como arcebispo de Braga.	church	0	D	16	M2 ~40; RR 42; HG 1089		auto
 hd131	1	1099	1099	Maurício Burdino, bispo de Coimbra	O clérigo francês Maurício Burdino sucede a Crescónio à frente da diocese de Coimbra.	church	0	D	17	M2 ~40; M8 296; RR 42		auto
