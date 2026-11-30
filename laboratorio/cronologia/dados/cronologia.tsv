@@ -1383,9 +1383,9 @@ hd1560	2	1563	1563	Tratado de António Galvão	É publicado o tratado de Antóni
 hd1563	2	1563	1563	«Imagem da Vida Cristã»	Frei Heitor Pinto dá à estampa a «Imagem da Vida Cristã».	book	0	D	101	M3 358, 360, 360-361, 405; DE 112, 113		auto
 2.75	2	1564	1564	Os decretos de Trento	Os decretos do Concílio de Trento passam a ser lei do reino. Portugal é dos primeiros a aceitá-los sem reservas.	church	0	D	101	M3 ~158, 162, 182-183, 405, 416-417, 484-485; M8 ~314; OM1 ~388, ~389; RR 1176; DE 40, ~75; FA2 383; TG 74		
 hd1564	2	1564	1564	Morte do conde de Redondo	Morre D. Francisco Coutinho, conde de Redondo e 8.º vice-rei da Índia.	crown	0	D	101	DE ~63, 143; M3 346-347		a confirmar
-hd1565	2	1564	1564	João de Mendonça governador	João de Mendonça assume o governo da Índia, o 13.º com o título de governador.	crown	0	D	101	DE 382		a confirmar
+hd1565	2	1564	1564	João de Mendonça governador	João de Mendonça assume o governo da Índia, o 13.º com o título de governador.	crown	0	D	101	DE 44, 382		a confirmar
 hd1566	2	1564	1564	Lourenço Pires de Távora em Tânger	Lourenço Pires de Távora sai de Lisboa para reforçar Tânger e fica como governador da praça.	castle	0	D	101	DE 267, 268, 269; M3 108-109, 535; OM1 ~499		auto
-hd1567	2	1564	1564	Morte de Martim Afonso de Sousa	Martim Afonso de Sousa, que governou a Índia e explorou o Brasil, morre em Lisboa.	crown	0	D	101	DE ~63, 252; M3 48-49, 346-347, 351, 392-393, 398-399		a confirmar
+hd1567	2	1564	1564	Morte de Martim Afonso de Sousa	Martim Afonso de Sousa, que governou a Índia e explorou o Brasil, morre em Lisboa.	crown	0	D	101	DE ~63, 252; M3 48-49, 280-281, 346-347, 351, 392-393, 398-399		a confirmar
 hd1568	2	1564	1564	D. Antão de Noronha vice-rei	D. Antão de Noronha é escolhido para 9.º vice-rei do Estado da Índia.	crown	0	D	101	DE 44		a confirmar
 hd1569	2	1564	1564	Regimento do Terreiro do Trigo	O Terreiro do Trigo de Lisboa passa a reger-se por um novo regimento.	grapes	0	D	101	M8 ~313, ~314; FA3 467; M3 55, 57, 255, 256-257, 330-331		auto
 hd1570	2	1564	1564	Povoamento da Guanabara	Os portugueses começam a fixar-se na região da baía de Guanabara, no Brasil.	map	0	D	101	OM1 ~482; DE 191, 192; M3 539; RR 1176		a confirmar
@@ -1410,22 +1410,22 @@ hd1590	2	1567	1567	Libro de Algebra de Pedro Nunes	Pedro Nunes publica o seu tra
 2.61	2	1568	1568	D. Sebastião governa	Aos catorze anos, D. Sebastião assume o governo e afasta a avó e o tio-avô, que tinham sido regentes.	crown	0	D	102	M3 70, 144, 544-545; RR 356, 357, 359, 361, 362; TG 114; FA2 386; DE 267		
 hd1593	2	1568	1568	Luís de Ataíde, vice-rei da Índia	D. Luís de Ataíde, conde de Atouguia, torna-se o décimo vice-rei da Índia.	crown	0	D	102	M3 68-69, ~110, 113, 544-545, 546-547; FA3 436		auto
 hd1594	2	1568	1568	Protesto português em Londres	O embaixador português em Londres reclama contra as viagens inglesas às terras de Portugal.	scroll	0	D	102	FA2 386; M3 35; OM1 ~504		auto
-hd1595	2	1568	1568	Proibida venda de pão a estrangeiros	Um alvará impede que se venda pão a estrangeiros.	grapes	0	D	102	M3 251, 330-331		a confirmar
-hd1596	2	1568	1568	Atlas de Fernão Vaz Dourado	O cartógrafo Fernão Vaz Dourado faz um atlas onde já surgem o Japão e a costa do Labrador.	map	0	D	102	M3 ~42, 44-45, 344-345; DE 284		a confirmar
-hd1597	2	1568	1568	Atlas Universal de Diogo Homem	O Atlas Universal do cartógrafo Diogo Homem fica associado à cidade de Dresden.	map	0	D	102		Facto a confirmar: o livro diz que o atlas foi impresso em Dresden, mas os atlas de Diogo Homem são manuscritos.	a confirmar
+hd1595	2	1568	1568	Proibida venda de pão a estrangeiros	Um alvará impede que se venda pão a estrangeiros.	grapes	0	D	102	M3 251, 317, 330-331		a confirmar
+hd1596	2	1568	1568	Atlas de Fernão Vaz Dourado	O cartógrafo Fernão Vaz Dourado faz um atlas onde já surgem o Japão e a costa do Labrador.	map	0	D	102	M3 ~42, 44-45, 344-345; DE 284; RR 1177		a confirmar
+hd1597	2	1568	1568	Atlas Universal de Diogo Homem	O Atlas Universal do cartógrafo Diogo Homem fica associado à cidade de Dresden.	map	0	D	102	DE 424, 428	Facto a confirmar: o livro diz que o atlas foi impresso em Dresden, mas os atlas de Diogo Homem são manuscritos.	a confirmar
 2.35	2	1569	1569	A peste grande	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0		103	M3 55, 214, 214-215, 219, 224-225, 320-321; DE 231; FA2 344; FA3 256, 620		
 hd1598	2	1569	1569	Nagasáqui aberta aos portugueses	O porto japonês de Nagasáqui abre-se ao comércio dos portugueses.	ship	0	D	102	M8 ~314; RR 1177; DE 26; M3 346-347	Data a rever: Nagasáqui abriu-se ao comércio português em 1571. Data a rever: a primeira nau portuguesa chegou a Nagasáqui em 1571.	auto
 hd1599	2	1569	1569	Misericórdia de Macau fundada	É fundada em Macau a Santa Casa da Misericórdia.	church	0	D	102	M3 46-47, 184, 188; M8 ~314		auto
 hd1600	2	1569	1569	Leis Extravagantes de Nunes de Leão	Reúne-se numa compilação a legislação publicada depois das Ordenações Manuelinas.	scroll	0	D	102	M3 ~28, ~33, 48-49, 57, 63; M4 266; OM1 ~402		auto
 hd1601	2	1569	1569	Lei sobre cavalos e armas	Nova legislação regula quem deve ter cavalos e armas no reino.	helmet	0	D	102	M3 ~42, 108-109, ~110, 122		a confirmar
 hd1602	2	1569	1569	Luís de Ataíde toma Onor	O vice-rei Luís de Ataíde lança uma forte expedição contra Onor, na costa do Canará, e ocupa a cidade.	swords	0	D	103	FA3 436; DE 44		auto
-hd1603	2	1569	1569	Missão de António Fogaça a Londres	D. António Fogaça segue para Londres para reclamar contra o comércio inglês nas terras portuguesas.	scroll	0	D	103	TG 113; M3 35		a confirmar
+hd1603	2	1569	1569	Missão de António Fogaça a Londres	D. António Fogaça segue para Londres para reclamar contra o comércio inglês nas terras portuguesas.	scroll	0	D	103	TG 112, 113; M3 35		a confirmar
 hd1604	2	1569	1569	Tratado da China de Gaspar da Cruz	Frei Gaspar da Cruz publica o seu tratado sobre a China, um dos primeiros livros europeus dedicados a esse país.	book	0	D	103	M3 ~33; DE 120		auto
 hd1605	2	1569	1569	Gabriel Rebelo descreve as Molucas	Gabriel Rebelo escreve uma informação sobre as ilhas Molucas, destinada ao vice-rei D. Constantino de Bragança.	book	0	D	103	OM1 ~452; M3 46-47, 344-345		a confirmar
-hd1606	2	1569	1569	Auto das Regateiras, do Chiado	António Ribeiro, o Chiado, dá a conhecer o seu «Auto das Regateiras».	book	0	D	103	DE 127, 270		a confirmar
+hd1606	2	1569	1569	Auto das Regateiras, do Chiado	António Ribeiro, o Chiado, dá a conhecer o seu «Auto das Regateiras».	book	0	D	103	DE 127, 270; M3 318-319		a confirmar
 hd1608	2	1570	1570	Fim do monopólio régio do Oriente	A coroa abre o comércio com o Oriente aos particulares, mas guarda a prata e o cobre.	coin	0	D	103	RR 393, 1177; OM1 ~352, ~464; M3 344-345, ~348		a confirmar
 hd1609	2	1570	1570	Cerco de Goa repelido	O vice-rei Luís de Ataíde consegue, com grande esforço, rechaçar um ataque contra Goa.	castle	0	D	103	M3 46-47, ~110, 113; OM1 ~452		a confirmar
-hd1610	2	1570	1570	Criação da diocese de Elvas	Nasce a diocese de Elvas e saem leis contra o luxo e contra os vadios.	scroll	0	D	103	M3 40-41, ~156, 490-491; RR 1176		a confirmar
+hd1610	2	1570	1570	Criação da diocese de Elvas	Nasce a diocese de Elvas e saem leis contra o luxo e contra os vadios.	scroll	0	D	103	M3 40-41, ~156, 482-483, 490-491; RR 1176		a confirmar
 hd1611	2	1570	1570	Francisco de Gouveia vai ao Congo	Francisco de Gouveia parte com um forte contingente armado para socorrer o rei do Congo.	swords	0	D	103	OM1 ~509, 510		a confirmar
 hd1612	2	1570	1570	Luís de Vasconcelos para o Brasil	D. Luís Fernandes de Vasconcelos é escolhido para governar o Brasil no lugar de Mem de Sá.	crown	0	D	103	M3 ~18; FA2 391; RR 393		auto
 hd1613	2	1570	1570	Isenção para engenhos de açúcar	A coroa isenta de tributos os engenhos de açúcar que se construírem nos dez anos seguintes.	coin	0	D	103	FA5 131; M3 351		auto
@@ -1478,48 +1478,48 @@ hd1661	2	1576	1576	Encontro de Guadalupe	D. Sebastião encontra Filipe II em Gua
 hd1663	2	1576	1576	Celeiros comuns de Évora	São criados em Évora celeiros comuns para guardar cereal.	grapes	0	D	104	M3 219, 252-253, 255, 256-257, 260-261		a confirmar
 hd1664	2	1576	1576	Drenagem do Tejo	Fazem-se trabalhos para drenar terras junto ao rio Tejo.	bridge	0	D	104			a confirmar
 hd1665	2	1576	1576	Corsários atacam Santa Maria	Corsários franceses e de La Rochelle assaltam a ilha de Santa Maria, nos Açores.	flame	0	D	104	RR 1177; M3 31, 35		auto
-hd1666	2	1576	1576	Monopólio régio do sal	A coroa passa a ter o exclusivo da venda do sal.	coin	0	D	104			a confirmar
+hd1666	2	1576	1576	Monopólio régio do sal	A coroa passa a ter o exclusivo da venda do sal.	coin	0	D	104	OM1 ~423; M3 ~288		a confirmar
 hd1667	2	1576	1576	Bispo de Macau confirmado	D. Diogo Nunes de Figueiredo é confirmado como bispo de Macau.	church	0	D	104	M3 ~156, 256; DE ~71		auto
-hd1669	2	1576	1576	População do Brasil em 1576	Calcula-se que o Brasil tenha 57 mil habitantes, contando os escravos.	scroll	0	D	105			a confirmar
+hd1669	2	1576	1576	População do Brasil em 1576	Calcula-se que o Brasil tenha 57 mil habitantes, contando os escravos.	scroll	0	D	105	M3 48-49, 351		a confirmar
 hd1670	2	1576	1576	História da Província de Santa Cruz	Pero de Magalhães de Gândavo publica a primeira história do Brasil impressa.	book	0	D	105	M3 48, 48-49, 184, 351, 363, 474-475; FA3 493; FA5 155		auto
 hd1671	2	1576	1576	Ortografia de Duarte Nunes de Leão	O jurista Duarte Nunes de Leão dá à estampa um livro de regras para escrever o português.	book	0	D	105	M3 20, 57, 256, 360-361, 594-595; OM1 ~402; RR 1176		auto
-hd1672	2	1577	1577	D. Sebastião reocupa Arzila	O rei D. Sebastião volta a pôr guarnição portuguesa em Arzila, no Norte de África.	castle	0	D	105			a confirmar
+hd1672	2	1577	1577	D. Sebastião reocupa Arzila	O rei D. Sebastião volta a pôr guarnição portuguesa em Arzila, no Norte de África.	castle	0	D	105	OM1 ~292, ~303, ~423, ~499; M3 544-545, 546-547		a confirmar
 hd1673	2	1577	1577	Diogo Lourenço da Veiga governa o Brasil	D. Diogo Lourenço da Veiga é nomeado governador-geral e o Brasil volta a ter um único governo.	crown	0	D	105	FA3 437; OM1 484-485, ~494		auto
-hd1674	2	1577	1577	Cristãos-novos podem ir para as colónias	Um alvará de D. Sebastião levanta a proibição que impedia os cristãos-novos de partir para as colónias.	scroll	0	D	105			a confirmar
+hd1674	2	1577	1577	Cristãos-novos podem ir para as colónias	Um alvará de D. Sebastião levanta a proibição que impedia os cristãos-novos de partir para as colónias.	scroll	0	D	105	M3 39, 478-479, 544-545; OM1 ~423		a confirmar
 hd1675	2	1577	1577	Luís de Ataíde de novo vice-rei	D. Luís de Ataíde, conde de Atouguia, recebe pela segunda vez o cargo de vice-rei da Índia.	crown	0	D	105	M3 48-49, 68-69, ~110, 113, 544, 544-545, 546-547; FA3 437; DE 44; RR 1177		auto
-hd1677	2	1577	1577	Salvador Correia de Sá no Rio de Janeiro	Uma provisão régia confia a Salvador Correia de Sá o comando do Rio de Janeiro, sob o governador-geral.	crown	0	D	105			a confirmar
-hd1679	2	1577	1577	Miguel de Moura enviado a Filipe II	D. Sebastião escolhe Miguel de Moura para comunicar a Filipe II o seu plano de partir para África.	scroll	0	D	105			a confirmar
+hd1677	2	1577	1577	Salvador Correia de Sá no Rio de Janeiro	Uma provisão régia confia a Salvador Correia de Sá o comando do Rio de Janeiro, sob o governador-geral.	crown	0	D	105	DE 195		a confirmar
+hd1679	2	1577	1577	Miguel de Moura enviado a Filipe II	D. Sebastião escolhe Miguel de Moura para comunicar a Filipe II o seu plano de partir para África.	scroll	0	D	105	OM1 ~423; M3 ~115, 492-493, 544-545, 549, ~568; DE 12; RR 1178		a confirmar
 hd1680	2	1577	1577	Bispado do Algarve muda para Faro	A sede da diocese do Algarve sai de Silves e instala-se em Faro, como previa uma bula de 1540.	church	0	D	105	M3 39, ~246, 255; M8 316; M2 ~136, 351		auto
-hd1681	2	1577	1577	Peste nos arredores do Porto	Um forte surto de peste atinge a região à volta do Porto.	bell	0	D	105			a confirmar
+hd1681	2	1577	1577	Peste nos arredores do Porto	Um forte surto de peste atinge a região à volta do Porto.	bell	0	D	105	M3 ~50, 219, 327		a confirmar
 2.38	2	1578	1578	Alcácer Quibir	D. Sebastião desaparece na batalha em Marrocos; o reino fica sem herdeiro direto.	swords	1	D	105	M3 458, 458-459, 546, 546-547, 549; RR 346, 356, 369, 371, 1177; DE ~11, 327; TG 114; FA2 425; FA3 768; OM1 ~423		
 2.62	2	1578	1578	O cardeal-rei	Depois de Alcácer Quibir, o tio-avô de D. Sebastião, o idoso cardeal D. Henrique, sobe ao trono.	crown	0	D	105	OM1 ~392; RR 357, 368, 370, 371, 377, 378, 1177; TG 114; FA2 445		
 hd1682	2	1578	1578	Cardeal D. Henrique contra a expedição	O cardeal D. Henrique condena a jornada de África e não aceita governar o reino na ausência do rei.	church	0	D	105	M8 316; RR 370; M3 405, 478-479, 544-545, 546-547		auto
-hd1683	2	1578	1578	Governadores regem o reino	Na ausência de D. Sebastião, um grupo de governadores toma posse para dirigir o reino.	crown	0	D	105			a confirmar
-hd1684	2	1578	1578	Destruição da fortaleza de Acra	Populações locais arrasam a fortaleza portuguesa de Acra, na Costa da Mina.	flame	0	D	105			a confirmar
+hd1683	2	1578	1578	Governadores regem o reino	Na ausência de D. Sebastião, um grupo de governadores toma posse para dirigir o reino.	crown	0	D	105	OM1 ~423, 648; M3 ~561		a confirmar
+hd1684	2	1578	1578	Destruição da fortaleza de Acra	Populações locais arrasam a fortaleza portuguesa de Acra, na Costa da Mina.	flame	0	D	105	RR 1179; OM1 ~507		a confirmar
 hd1685	2	1578	1578	Duarte Lopes parte para África	O mercador Duarte Lopes inicia a viagem que o leva ao Congo e às notícias dos grandes lagos africanos.	map	0	D	105		Facto a confirmar: Duarte Lopes esteve no Congo; não é certo que tenha visitado os lagos, que parece conhecer por ouvir dizer.	a confirmar
 hd1686	2	1578	1578	Bula para a jornada de África	O papa Gregório XIII publica uma bula de apoio à expedição de D. Sebastião.	church	0	D	105	HG 1582; DE 64; FA2 416; M3 ~42, 527, 544-545, 546-547		auto
 hd1687	2	1578	1578	Junta de nobres no Paço de Santos	No Paço de Santos, em Lisboa, D. Sebastião reúne os nobres e anuncia-lhes os planos para Marrocos.	crown	0	D	105			a confirmar
-hd1688	2	1578	1578	Embaixada do duque de Medinaceli	Filipe II manda a Portugal o duque de Medinaceli para convencer D. Sebastião a desistir de Marrocos.	scroll	0	D	105			a confirmar
+hd1688	2	1578	1578	Embaixada do duque de Medinaceli	Filipe II manda a Portugal o duque de Medinaceli para convencer D. Sebastião a desistir de Marrocos.	scroll	0	D	105	OM1 ~423; M3 ~564		a confirmar
 hd1691	2	1578	1578	Cardeal-rei pede dispensa ao papa	Pede-se a Roma que liberte D. Henrique das ordens sacras, para o rei poder casar e dar herdeiro ao reino.	church	0	D	105	M3 546-547, 549; RR 371, 387; HG 1582		auto
 hd1692	2	1578	1578	Cardeal-rei anula leis de D. Sebastião	O novo rei, D. Henrique, revoga várias leis que tinham sido publicadas no tempo de D. Sebastião.	scroll	0	D	105	M3 546, 546-547, 549; RR 370, 1177		auto
-hd1693	2	1578	1578	De vera sapientia de Osório	Jerónimo Osório publica cinco livros sobre a verdadeira sabedoria.	book	0	D	105			a confirmar
-hd1694	2	1579	1579	Morte de Tomé de Sousa	Morre Tomé de Sousa, que foi o primeiro governador-geral do Brasil.	crown	0	D	105			a confirmar
-hd1695	2	1579	1579	Lei contra a mendicidade	Uma nova lei procura combater a mendicidade no reino.	scroll	0	D	106			a confirmar
-hd1696	2	1579	1579	Embaixada de Francisco da Costa a Marrocos	D. Francisco da Costa chega a Marrocos para negociar a libertação de centenas de fidalgos presos em Alcácer Quibir.	scroll	0	D	106			a confirmar
+hd1693	2	1578	1578	De vera sapientia de Osório	Jerónimo Osório publica cinco livros sobre a verdadeira sabedoria.	book	0	D	105	DE ~63, 64		a confirmar
+hd1694	2	1579	1579	Morte de Tomé de Sousa	Morre Tomé de Sousa, que foi o primeiro governador-geral do Brasil.	crown	0	D	105	DE 38, 253; OM1 ~492; M3 539		a confirmar
+hd1695	2	1579	1579	Lei contra a mendicidade	Uma nova lei procura combater a mendicidade no reino.	scroll	0	D	106	OM1 ~156		a confirmar
+hd1696	2	1579	1579	Embaixada de Francisco da Costa a Marrocos	D. Francisco da Costa chega a Marrocos para negociar a libertação de centenas de fidalgos presos em Alcácer Quibir.	scroll	0	D	106	M3 549		a confirmar
 hd1697	2	1579	1579	Proteção dos sobreiros para os navios	Uma nova provisão régia alarga a zona de sobreiros reservada à construção naval de Lisboa.	ship	0	D	106	FA3 433; M3 ~246, 278-279, 307		auto
 2.39	2	1580	1580	Monarquia dual	Filipe II de Espanha torna-se rei de Portugal; jura nas Cortes de Tomar respeitar a autonomia do reino.	crown	1	D	106	M3 ~50, ~58, ~76, ~110, ~563; RR 370, 371, 380, 382, 383, 385, 413; HG 1580; DE 165; TG 149; FA2 406, 454; OM1 ~426		
 2.40	2	1580	1580	Alcântara	O duque de Alba derrota D. António, prior do Crato. Nesse ano morre Camões.	swords	0	D	106	M3 ~58, ~110, 219; OM1 ~427, ~437; RR 374, 379, 380, 391, 1177; HG 1580; DE ~125; FA4 13, 39		
 2.63	2	1580	1580	Morre o cardeal-rei	D. Henrique morre em janeiro sem escolher sucessor. Filipe II, D. António e a duquesa de Bragança disputam a coroa.	crown	0	D	106	RR 370, 377, 378, 1177; HG 1580; DE 165; FA2 ~430		
 2.76	2	1580	1580	D. António aclamado	Em junho, D. António, prior do Crato, é aclamado rei em Santarém, contra Filipe II.	crown	0	D	106	M3 ~76, 559, ~561, ~563; RR 377, 379, 380, 1177; HG 1580; OM1 ~426		
 hd1698	2	1580	1580	Cortes de Almeirim e Santarém	Reúnem-se Cortes em Almeirim e Santarém para tratar da sucessão do cardeal-rei D. Henrique.	ballot	0	D	106	M3 ~76, ~110, 546-547, 549, 557, 559, ~561, ~563; M8 316; RR 371, 374, 377, 1177		auto
-hd1703	2	1580	1580	Filipe II entra em Portugal	O rei Filipe II de Espanha atravessa a fronteira e entra em Portugal.	crown	0	D	106			a confirmar
-hd1704	2	1580	1580	Crise do açúcar em São Tomé	A produção de açúcar na ilha de São Tomé entra em crise.	coin	0	D	106			a confirmar
+hd1703	2	1580	1580	Filipe II entra em Portugal	O rei Filipe II de Espanha atravessa a fronteira e entra em Portugal.	crown	0	D	106	M3 ~50, 102, ~561, ~563, ~564; OM1 ~427		a confirmar
+hd1704	2	1580	1580	Crise do açúcar em São Tomé	A produção de açúcar na ilha de São Tomé entra em crise.	coin	0	D	106	M3 210-211		a confirmar
 hd1705	2	1580	1580	Paulo Dias de Novais em Macunde	O capitão Paulo Dias de Novais fixa-se em Macunde, no avanço português pelo interior de Angola.	map	0	D	106	M4 107; DE 47, 48; OM1 510		auto
-hd1706	2	1580	1580	Nagasáqui doada aos jesuítas	O senhor cristão de Ōmura entrega o porto de Nagasáqui à Companhia de Jesus.	church	0	D	106			a confirmar
-hd1707	2	1580	1580	Fernão Mendes Pinto termina a Peregrinação	Fernão Mendes Pinto acaba de redigir a «Peregrinação», relato das suas aventuras no Oriente.	book	0	D	106			a confirmar
-hd1709	2	1581	1581	Filipe I entra em Lisboa	Filipe I de Portugal, também rei de Espanha, faz a sua entrada em Lisboa.	crown	0	D	106			a confirmar
+hd1706	2	1580	1580	Nagasáqui doada aos jesuítas	O senhor cristão de Ōmura entrega o porto de Nagasáqui à Companhia de Jesus.	church	0	D	106	RR 1177; DE 26		a confirmar
+hd1707	2	1580	1580	Fernão Mendes Pinto termina a Peregrinação	Fernão Mendes Pinto acaba de redigir a «Peregrinação», relato das suas aventuras no Oriente.	book	0	D	106	M3 418, 420-421		a confirmar
+hd1709	2	1581	1581	Filipe I entra em Lisboa	Filipe I de Portugal, também rei de Espanha, faz a sua entrada em Lisboa.	crown	0	D	106	M3 ~50, 72-73; OM1 ~427, 648		a confirmar
 hd1711	2	1581	1581	Batalha da baía da Salga	Na ilha Terceira, os defensores de D. António rechaçam um desembarque da armada espanhola na baía da Salga.	swords	0	D	106	M3 ~563; RR 380		auto
-hd1712	2	1581	1581	Obras para ligar Lisboa e Madrid pelo Tejo	Arrancam os trabalhos para tornar o Tejo navegável e unir por água Lisboa e a corte de Madrid.	bridge	0	D	106			a confirmar
+hd1712	2	1581	1581	Obras para ligar Lisboa e Madrid pelo Tejo	Arrancam os trabalhos para tornar o Tejo navegável e unir por água Lisboa e a corte de Madrid.	bridge	0	D	106	M3 324-325		a confirmar
 hd1713	2	1581	1581	Isagoge Philosophica de Pedro da Fonseca	O jesuíta Pedro da Fonseca publica a «Isagoge Philosophica», manual de introdução à filosofia.	book	0	D	106	M3 407, 408-409; OM1 ~408	Data a rever: a primeira edição da «Isagoge Philosophica» é geralmente datada de 1591.	a confirmar
 hd1714	2	1581	1581	Açores contra Filipe II	Os Açores, com a Terceira à frente, rebelam-se contra o domínio espanhol.	flag	0	D	106	M8 316; RR 380, 1177; M3 ~563; OM1 ~427, ~504		auto
 hd1715	2	1582	1582	Derrota da armada de Strozzi	Junto a São Miguel, a armada espanhola destrói a frota luso-francesa de Filippo Strozzi, que apoiava D. António.	ship	0	D	106	M3 ~563; M8 316; RR 380		auto
