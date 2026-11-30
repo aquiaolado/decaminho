@@ -70,3 +70,9 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - O `build3.py` acrescenta a linha `const SERIES=…;` a seguir a `const ev=…;`, com os momentos como posições na lista ordenada, e pára se um id não existir.
 - Na página: botão «Séries ▾» (menu agrupado), barra da série por baixo do cabeçalho (momento n de N, pontos clicáveis, Introdução, Sair), linha do tempo só com os momentos da série (os outros ficam como pontos esbatidos), viagem só pela série, cartão de fecho com duas séries a seguir. Cada ficha mostra as séries a que o momento pertence. Esc ou mexer nos filtros sai da série.
 - 28 séries, 12 a 25 momentos cada. «Emigração», que estava na proposta, foi trocada por «A oposição à ditadura»: a cronologia ainda tem poucos momentos sobre emigração.
+
+### Textos longos nas fichas (30/11/2026)
+- Pedido do Paulo: além da súmula, cada momento tem em `fichas.tsv` um texto longo e explicativo (contexto, acontecimento, consequências), escrito de raiz. Essenciais e revistos: 350–500 palavras; secundários: 180–320, sem encher.
+- Cada texto foi escrito com os livros à frente e depois conferido com eles numa segunda passagem (datas, nomes, números); onde os livros divergem, o texto diz que há divergência e mantém a data da cronologia. As páginas confirmadas juntaram-se à coluna `livros`, agrupadas por livro.
+- Procura usada: texto dos livros copiado do PC do Paulo; páginas impressas tiradas das marcas do OCR (`~` quando deduzidas dos vizinhos). História Global sem páginas, não entra.
+- Feito por época: 0, 1 (30/11/2026).
