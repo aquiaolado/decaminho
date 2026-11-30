@@ -106,9 +106,19 @@ if os.path.exists('series.tsv'):
         assert not falta, ('série %s: ids que não existem' % r['id'], falta)
         SER.append([r['id'], r['grupo'], r['titulo'], r['periodo'], r['intro'], r['fecho'], r['seguintes'].split(), sorted(POS[x] for x in m)])
 js += '\nconst SERIES=' + json.dumps(SER, ensure_ascii=False) + ';'
+# Europa e mundo (europa.tsv, 30/11/2026): faixa por baixo da linha do tempo e bloco «Entretanto, lá fora» na ficha
+EU = []
+if os.path.exists('europa.tsv'):
+    for r in csv.DictReader(open('europa.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        lk = r['liga'].split()
+        falta = [x for x in lk if x not in POS]
+        assert not falta, ('europa %s: ids portugueses que não existem' % r['id'], falta)
+        EU.append([int(r['ano']), r['data'], r['titulo'], r['texto'], r['regiao'], [POS[x] for x in lk], r['nota_liga'], r['comparar'], r['livros'].replace('~', ''), {'auto': 1, 'a confirmar': 2}.get(r['estado'] or '', 0)])
+    EU.sort(key=lambda x: x[0])
+js += '\nconst EU=' + json.dumps(EU, ensure_ascii=False) + ';'
 p = '../index.html'
 h = io.open(p, encoding='utf-8').read()
-h = re.sub(r'^const SERIES=.*;\n', '', h, flags=re.M)
+h = re.sub(r'^const (SERIES|EU)=.*;\n', '', h, flags=re.M)
 h2, n = re.subn(r'^const ev=\[\[.*?\]\];$', lambda m: js, h, count=1, flags=re.M | re.S)
 assert n == 1
 io.open(p, 'w', encoding='utf-8', newline='\n').write(h2)
