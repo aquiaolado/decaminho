@@ -7,7 +7,7 @@ const NOMES={visita:'Visitas à entrada',viagem:'GPS da estrada ligado',passeio:
   selo:'Selos ganhos',partilha:'Partilhas',ouvir:'«Ouvir»',rua:'Ruas com história ouvidas',epoca:'Épocas abertas',palavra:'Palavras abertas',santos:'Santos',percurso:'«Fazer este percurso»',
   conto:'Histórias abertas',vidafe:'«Como se vivia» e «Fé»','seg-perto':'Daqui segue: perto','seg-combina':'Daqui segue: combina','seg-continua':'Daqui segue: continua','seg-falta':'Daqui segue: o que te falta',
   'chega-f':'Chegadas por «Fui ali»','chega-r':'Chegadas por roteiro','chega-s':'Chegadas por selo','chega-c':'Chegadas por postal','chega-q':'Chegadas por autocolante QR','chega-k':'Chegadas pelo kit',
-  escola:'Visitas de estudo montadas',fuiali:'Cartões «Fui ali»',instalar:'Instalações como app'};
+  escola:'Visitas de estudo montadas',fuiali:'Cartões «Fui ali»',instalar:'Instalações como app','regresso-1':'Aparelhos na 1.ª semana','regresso-2':'Aparelhos na 2.ª a 4.ª semana','regresso-5':'Aparelhos na 5.ª semana ou mais'};
 // indicadores da secção 8: [título, pergunta, acontecimentos somados]
 const IND=[
   ['Paragens descobertas','O site faz parar?',['paragem','percurso','selo']],
@@ -17,6 +17,7 @@ const IND=[
   ['Instalações como app','Querem ficar com ele?',['instalar']],
   ['Percursos planeados','Usam para planear?',['ida','passeio','viagem','escola']],
   ['Ouvir','Ouvem as histórias?',['ouvir','rua','conto']],
+  ['Regresso semanal','Voltam ao site?',['regresso-1','regresso-2','regresso-5']],
   ['Visitas à entrada','Quantas vezes abrem o site?',['visita']]
 ];
 const segunda=d=>{ const x=new Date(d+'T12:00:00Z'), w=(x.getUTCDay()+6)%7; x.setUTCDate(x.getUTCDate()-w); return x.toISOString().slice(0,10); };

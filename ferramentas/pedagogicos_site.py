@@ -142,7 +142,7 @@ def main():
             t = next((u for u in por_tipo if u not in (t, 'tipo-monte') and any(x.search(nn) for x in regra_nome.get(u, ()))), t)
         fam = None
         if not t:  # sem nota «tipo»: família pelo nome e pelo tipo dos dados
-            t = fam = familia(norm(m['tipo']), nn)
+            t = fam = familia(norm(m['tipo']), nn, norm(m['classif']))
         if not t or t not in por_tipo:
             sem_tipo += 1; continue
         m['t'], m['fam'] = t, fam
