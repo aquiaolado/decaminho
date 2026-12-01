@@ -5,7 +5,7 @@ eu0.03	c. 2500 a.C.	-2500	Stonehenge	Em Inglaterra levantam-se as grandes pedras
 eu0.04	c. 1750 a.C.	-1750	O código de Hamurabi	Na Babilónia, o rei Hamurabi manda gravar em pedra um conjunto de leis.	M				Hamurabi		a confirmar
 eu0.05	814 a.C.	-814	Fundação de Cartago	Colonos fenícios de Tiro fundam Cartago, no norte de África.	M	0.04	São os mesmos navegadores fenícios que comerciam na costa portuguesa e fundam feitorias no Algarve e no Tejo.		Cartago;fenícios		a confirmar
 eu0.06	776 a.C.	-776	Os primeiros Jogos Olímpicos	Em Olímpia, na Grécia, realizam-se os primeiros jogos de que há registo.	E				Olímpia;olímpicos		a confirmar
-eu0.07	753 a.C.	-753	A fundação de Roma	Segundo a tradição, Rómulo funda Roma nas margens do Tibre.	E				Rómulo;fundação de Roma		a confirmar
+eu0.07	753 a.C.	-753	A fundação de Roma	Segundo a tradição, Rómulo funda Roma nas margens do Tibre.	E				Rómulo;fundação de Roma	PL 209 (pág. do PDF)	auto
 eu0.08	c. 600 a.C.	-600	Massália	Gregos vindos de Foceia fundam Massália, a atual Marselha.	E				Massália;Marselha		a confirmar
 eu0.09	551 a.C.	-551	Confúcio	Nasce na China Confúcio, cujo ensinamento vai moldar a sociedade chinesa durante dois mil anos.	M				Confúcio		a confirmar
 eu0.10	509 a.C.	-509	A república romana	Os romanos expulsam o último rei e passam a governar-se por magistrados eleitos.	E				república romana		a confirmar
@@ -15,326 +15,326 @@ eu0.13	447 a.C.	-447	O Pártenon	Atenas, no tempo de Péricles, começa a constr
 eu0.14	431 a.C.	-431	A Guerra do Peloponeso	Atenas e Esparta entram numa guerra de quase trinta anos que arruína o mundo grego.	E				Peloponeso		a confirmar
 eu0.15	399 a.C.	-399	A morte de Sócrates	Condenado por um tribunal de Atenas, o filósofo Sócrates bebe a cicuta.	E				Sócrates		a confirmar
 eu0.16	334 a.C.	-334	Alexandre na Ásia	Alexandre da Macedónia atravessa para a Ásia e, em dez anos, conquista o Império Persa até à Índia.	M				Alexandre		a confirmar
-eu0.17	264 a.C.	-264	A Primeira Guerra Púnica	Roma e Cartago disputam a Sicília numa guerra de mais de vinte anos.	E	0.05	Derrotada, Cartago procura compensação na Península Ibérica: em 237 a.C. Amílcar Barca desembarca em Cádis.		Púnica;Cartago		a confirmar
+eu0.17	264 a.C.	-264	A Primeira Guerra Púnica	Roma e Cartago disputam a Sicília numa guerra de mais de vinte anos.	E	0.05	Derrotada, Cartago procura compensação na Península Ibérica: em 237 a.C. Amílcar Barca desembarca em Cádis.		Púnica;Cartago	M1 210; DE 393	
 eu0.18	221 a.C.	-221	A China unificada	O rei de Qin conquista os reinos rivais e torna-se o primeiro imperador da China.	M				Qin		a confirmar
-eu0.19	218 a.C.	-218	Aníbal atravessa os Alpes	O general cartaginês leva o seu exército, com elefantes, da Hispânia até Itália.	E	0.06	É esta guerra que traz os romanos à Península Ibérica, para cortar a Aníbal a sua base.		Aníbal		a confirmar
-eu0.20	202 a.C.	-202	Zama	Cipião derrota Aníbal no norte de África e Roma vence a Segunda Guerra Púnica.	M				Zama;Cipião		a confirmar
-eu0.21	146 a.C.	-146	Cartago e Corinto destruídas	No mesmo ano, Roma arrasa Cartago e Corinto e fica senhora do Mediterrâneo.	E	0.10	Roma está ainda a braços com a guerra lusitana, chefiada por Viriato desde 147 a.C.		Cartago;Corinto		a confirmar
+eu0.19	218 a.C.	-218	Aníbal atravessa os Alpes	O general cartaginês leva o seu exército, com elefantes, da Hispânia até Itália.	E	0.06	É esta guerra que traz os romanos à Península Ibérica, para cortar a Aníbal a sua base.		Aníbal	M1 212	auto
+eu0.20	202 a.C.	-202	Zama	Cipião derrota Aníbal no norte de África e Roma vence a Segunda Guerra Púnica.	M				Zama;Cipião	DTV1 83 (pág. do PDF); DE 186	
+eu0.21	146 a.C.	-146	Cartago e Corinto destruídas	No mesmo ano, Roma arrasa Cartago e Corinto e fica senhora do Mediterrâneo.	E	0.10	Roma está ainda a braços com a guerra lusitana, chefiada por Viriato desde 147 a.C.		Cartago;Corinto	M1 220	auto
 eu0.22	133 a.C.	-133	Numância	Depois de longo cerco, os romanos destroem Numância, na Meseta, último grande foco de resistência celtibera.	E	0.12		Numância e Viriato são as duas grandes resistências da Hispânia a Roma: uma cidade cercada até à fome, um chefe que fazia a guerra em movimento.	Numância		a confirmar
 eu0.23	73 a.C.	-73	Espártaco	Um gladiador trácio chefia em Itália a maior revolta de escravos contra Roma.	E				Espártaco		a confirmar
-eu0.24	49 a.C.	-49	César atravessa o Rubicão	Júlio César entra em Itália com as suas legiões e começa a guerra civil.	E	0.15	Doze anos antes, César governara a Hispânia Ulterior e fizera campanha na Lusitânia.		Rubicão;César		a confirmar
-eu0.25	44 a.C.	-44	O assassínio de César	Júlio César é morto no Senado, nos idos de março.	E				idos de março;César		a confirmar
-eu0.26	27 a.C.	-27	Augusto	Octaviano recebe o título de Augusto e torna-se o primeiro imperador romano.	E	0.16	Na reorganização das províncias feita por Augusto nasce a Lusitânia.		Augusto		a confirmar
-eu0.27	c. 4 a.C.	-4	Nasce Jesus	Na Judeia nasce Jesus de Nazaré, numa data que os historiadores situam entre 6 e 4 a.C.	M				Jesus		a confirmar
-eu0.28	64	64	O incêndio de Roma	Um grande incêndio destrói boa parte de Roma; Nero culpa os cristãos e persegue-os.	E				Nero		a confirmar
-eu0.29	79	79	Pompeia	A erupção do Vesúvio soterra Pompeia e Herculano.	E				Pompeia;Vesúvio		a confirmar
-eu0.30	117	117	O império no máximo	Com Trajano, o Império Romano atinge a maior extensão, da Escócia à Mesopotâmia.	E	0.21	Trajano nasceu em Itálica, na Bética: é o primeiro imperador nascido fora de Itália.		Trajano		a confirmar
-eu0.31	122	122	A muralha de Adriano	O imperador Adriano manda construir uma muralha a fechar o norte da Britânia.	E				Adriano		a confirmar
-eu0.32	220	220	O fim dos Han	A dinastia Han desfaz-se e a China divide-se durante quase quatro séculos.	M				Han		a confirmar
-eu0.33	313	313	O Édito de Milão	Constantino e Licínio dão aos cristãos liberdade de culto em todo o império.	E				Milão;Constantino		a confirmar
-eu0.34	330	330	Constantinopla	Constantino faz da antiga Bizâncio a nova capital do império.	E				Constantinopla;Bizâncio		a confirmar
-eu0.35	380	380	O cristianismo oficial	Pelo édito de Tessalónica, Teodósio faz do cristianismo a religião do Estado romano.	E	0.25	Prisciliano, bispo de Ávila com muitos seguidores na Galécia, será executado em Tréveris em 385, o primeiro herege morto pelo poder civil.		Teodósio		a confirmar
-eu0.36	395	395	O império dividido	Com a morte de Teodósio, o império reparte-se de vez entre Ocidente e Oriente.	E				Teodósio;Arcádio		a confirmar
-eu0.37	410	410	O saque de Roma	Os visigodos de Alarico saqueiam Roma, que não era tomada por estrangeiros havia oito séculos.	E	0.26	Um ano antes, suevos, vândalos e alanos tinham atravessado os Pirenéus.		Alarico		a confirmar
-eu0.38	451	451	Os Campos Cataláunicos	Romanos e visigodos travam os hunos de Átila na Gália.	E				Átila;hunos		a confirmar
-eu0.39	476	476	O fim do Império do Ocidente	O último imperador do Ocidente, Rómulo Augústulo, é deposto por Odoacro.	E				Odoacro;Augústulo		a confirmar
-eu0.40	c. 496	496	O batismo de Clóvis	O rei dos francos converte-se ao catolicismo, com o seu povo.	E				Clóvis		a confirmar
-eu0.41	529	529	Montecassino	Bento de Núrsia funda o mosteiro de Montecassino, origem da ordem beneditina.	E	0.35	A regra beneditina chega à Península; no século VII, S. Frutuoso escreve regras próprias para os seus mosteiros.		Bento;Montecassino		a confirmar
-eu0.42	537	537	Santa Sofia	Em Constantinopla é consagrada a basílica de Santa Sofia, mandada erguer por Justiniano.	E				Santa Sofia;Justiniano		a confirmar
-eu0.43	622	622	A Hégira	Maomé deixa Meca e instala-se em Medina; o ano marca o início do calendário muçulmano.	M				Hégira;Maomé		a confirmar
-eu0.44	661	661	Os Omíadas	O califado passa para a família omíada, com capital em Damasco.	M	0.37	São os exércitos omíadas que, cinquenta anos depois, atravessam o estreito de Gibraltar.		Omíadas;Damasco		a confirmar
-eu0.45	732	732	Poitiers	Carlos Martel trava um exército muçulmano entre Poitiers e Tours.	E	0.39	Dez anos antes, nas Astúrias, Pelágio vencera em Covadonga.		Poitiers;Martel		a confirmar
-eu0.46	762	762	Bagdade	O califa abássida Al-Mansur funda Bagdade, que se torna a maior cidade do mundo islâmico.	M				Bagdade;abássida		a confirmar
-eu0.47	800	800	Carlos Magno imperador	No Natal, o papa coroa em Roma o rei dos francos como imperador do Ocidente.	E				Carlos Magno		a confirmar
-eu0.48	c. 820	820	O túmulo de Santiago	Na Galiza é dado como encontrado o túmulo do apóstolo Tiago; Compostela torna-se grande destino de peregrinos.	E				Santiago;Compostela		a confirmar
-eu0.49	843	843	O Tratado de Verdun	Os netos de Carlos Magno repartem o império em três reinos.	E				Verdun		a confirmar
-eu0.50	910	910	Cluny	É fundada na Borgonha a abadia de Cluny, que vai reformar a vida monástica do Ocidente.	E	0.68	A influência de Cluny está por trás da troca do rito moçárabe pelo romano, decidida no Concílio de Burgos.		Cluny		a confirmar
-eu0.51	960	960	A dinastia Song	Começa na China a dinastia Song, tempo de imprensa, bússola e grandes cidades.	M				Song		a confirmar
-eu0.52	962	962	O Sacro Império	Otão I é coroado imperador em Roma, dando origem ao Sacro Império Romano-Germânico.	E				Otão		a confirmar
-eu0.53	987	987	Hugo Capeto	Hugo Capeto é eleito rei de França; a sua família reinará durante oito séculos.	E				Capeto		a confirmar
-eu0.54	988	988	O batismo da Rússia	Vladimir, príncipe de Kiev, converte-se ao cristianismo ortodoxo.	E				Vladimir;Kiev		a confirmar
-eu0.55	c. 1000	1000	Os vikings na América	Leif Eriksson chega à costa da América do Norte, onde os vikings fundam um povoado efémero.	M				Leif;Vinland		a confirmar
-eu0.56	1054	1054	O Cisma do Oriente	As Igrejas de Roma e de Constantinopla separam-se, excomungando-se uma à outra.	E				Cisma;Oriente		a confirmar
-eu0.57	1066	1066	Hastings	Guilherme, duque da Normandia, conquista a Inglaterra.	E				Hastings;Guilherme		a confirmar
-eu0.58	1071	1071	Manziquerta	Os turcos seljúcidas derrotam o exército bizantino e entram na Anatólia.	M				Manziquerta;seljúcidas		a confirmar
-eu0.59	1077	1077	Canossa	O imperador Henrique IV humilha-se perante o papa Gregório VII para lhe ser levantada a excomunhão.	E				Canossa;Gregório VII		a confirmar
-eu0.60	1095	1095	O apelo à Cruzada	No Concílio de Clermont, o papa Urbano II chama os cristãos a libertar Jerusalém.	E	1.01	Raimundo e Henrique de Borgonha, que recebem a Galiza e o Condado Portucalense, vêm do mesmo meio de cavaleiros e monges que alimenta as Cruzadas.		Clermont;Urbano		a confirmar
-eu1.01	1096	1096	Partem os cruzados	Cavaleiros de França, da Flandres e de Itália partem na Primeira Cruzada.	E				cruzada		a confirmar
-eu1.02	1098	1098	Cister	Roberto de Molesme funda o mosteiro de Cîteaux, origem da ordem de Cister.	E	1.10	Alcobaça é fundada como filha de Claraval, a abadia de S. Bernardo, o grande nome de Cister.		Cister;Cîteaux;Claraval		a confirmar
-eu1.03	1099	1099	Jerusalém cruzada	Os cruzados tomam Jerusalém e fundam reinos cristãos no Oriente.	M				Jerusalém		a confirmar
-eu1.04	c. 1120	1120	Os Templários	Em Jerusalém, um grupo de cavaleiros forma a Ordem do Templo para proteger os peregrinos.	M	hd215	Poucos anos depois, a ordem já tem casas no Condado Portucalense e recebe Soure.		Templários;Templo		a confirmar
-eu1.05	1122	1122	A Concordata de Worms	Papa e imperador fazem a paz sobre a nomeação dos bispos.	E				Worms		a confirmar
-eu1.06	1130	1130	O reino da Sicília	Rogério II, de uma família normanda, é coroado rei da Sicília.	E				Rogério;Sicília		a confirmar
-eu1.07	1137	1137	Aragão e Catalunha	O casamento de Petronila de Aragão com o conde de Barcelona une os dois Estados.	E				Aragão;Barcelona		a confirmar
-eu1.08	1144	1144	O primeiro gótico	É consagrado o coro da abadia de Saint-Denis, perto de Paris, considerado o início do gótico.	E				Saint-Denis;gótico		a confirmar
-eu1.09	1147	1147	A Segunda Cruzada	Os reis de França e da Alemanha partem para o Oriente, onde a cruzada fracassa.	E	1.09	Uma frota de cruzados ingleses, flamengos e alemães, a caminho da Terra Santa, ajuda D. Afonso Henriques a tomar Lisboa.		cruzada;cruzados		a confirmar
-eu1.10	1154	1154	Os Plantagenetas	Henrique II torna-se rei de Inglaterra e senhor de metade da França.	E				Plantageneta;Henrique II		a confirmar
-eu1.11	1163	1163	Notre-Dame de Paris	Começa a construção da catedral de Notre-Dame de Paris.	E				Notre-Dame		a confirmar
-eu1.12	1170	1170	Thomas Becket	O arcebispo de Cantuária é assassinado na sua catedral por cavaleiros do rei.	E				Becket;Cantuária		a confirmar
-eu1.13	1187	1187	Saladino em Jerusalém	O sultão Saladino derrota os cruzados em Hattin e retoma Jerusalém.	M				Saladino		a confirmar
-eu1.14	1189	1189	A Terceira Cruzada	Ricardo Coração de Leão, Filipe Augusto e Frederico Barba-Ruiva partem para retomar Jerusalém.	E	1.18	Cruzados do norte da Europa, a caminho do Oriente, ajudam D. Sancho I a tomar Silves.		cruzada;Ricardo		a confirmar
-eu1.15	1192	1192	O primeiro xogum	No Japão, Minamoto no Yoritomo recebe o título de xogum e o poder passa para os guerreiros.	M				xogum;Minamoto		a confirmar
-eu1.16	1198	1198	Inocêncio III	Começa o pontificado de Inocêncio III, o papa mais poderoso da Idade Média.	E	hd302	Inocêncio III intervém repetidamente em Portugal, nas disputas de D. Sancho I e de D. Afonso II com os bispos.		Inocêncio III		a confirmar
-eu1.17	1204	1204	Constantinopla saqueada	A Quarta Cruzada desvia-se e saqueia a capital cristã do Oriente.	E				Quarta Cruzada;Constantinopla		a confirmar
-eu1.18	1206	1206	Gengis Cã	Temudjin é proclamado Gengis Cã, senhor de todos os mongóis.	M				Gengis		a confirmar
-eu1.19	1209	1209	Francisco de Assis	O papa aprova a regra de vida de Francisco de Assis e dos seus companheiros.	E	1.26	O cónego Fernando, de Lisboa, torna-se franciscano em 1220 e fica conhecido como Santo António.		Francisco de Assis;franciscanos		a confirmar
-eu1.20	1209	1209	A cruzada albigense	Barões do norte de França partem contra os cátaros do Languedoc.	E				albigense;cátaros		a confirmar
-eu1.21	1215	1215	A Magna Carta	Os barões ingleses obrigam o rei João a aceitar limites ao seu poder.	E	1.20		Quatro anos antes da Magna Carta, D. Afonso II fazia aprovar nas Cortes de Coimbra as primeiras leis gerais do reino: em Portugal foi o rei, e não os barões, quem tomou a iniciativa.	Magna Carta		a confirmar
-eu1.22	1236	1236	Córdova castelhana	Fernando III de Castela conquista Córdova, a antiga capital do califado.	E	1.33	Castela avança no vale do Guadalquivir ao mesmo tempo que Portugal desce o Guadiana.		Córdova;Fernando III		a confirmar
-eu1.23	1241	1241	Os mongóis na Europa	Exércitos mongóis devastam a Polónia e a Hungria e retiram-se de repente.	E				mongóis;Hungria		a confirmar
-eu1.24	1248	1248	Sevilha castelhana	Fernando III toma Sevilha.	E	1.38	No ano seguinte, D. Afonso III conclui a conquista do Algarve.		Sevilha		a confirmar
-eu1.25	1258	1258	Bagdade destruída	Os mongóis tomam Bagdade e matam o último califa abássida.	M				Bagdade;mongóis		a confirmar
-eu1.26	1265	1265	O Parlamento de Montfort	Em Inglaterra, Simon de Montfort chama ao Parlamento representantes das cidades.	E	1.40		Os procuradores dos concelhos entram nas Cortes portuguesas em 1254, em Leiria, onze anos antes de os burgueses serem chamados ao Parlamento inglês.	Montfort;Parlamento		a confirmar
-eu1.27	1271	1271	Marco Polo	O veneziano Marco Polo parte para a China, onde vive mais de quinze anos.	M				Marco Polo		a confirmar
-eu1.28	1274	1274	Tomás de Aquino	Morre Tomás de Aquino, deixando por acabar a Suma Teológica.	E				Aquino		a confirmar
-eu1.29	1282	1282	As Vésperas Sicilianas	Os sicilianos revoltam-se contra os franceses e a ilha passa para Aragão.	E				Vésperas		a confirmar
-eu1.30	1291	1291	A queda de Acre	Cai a última praça dos cruzados na Terra Santa.	M				Acre		a confirmar
-eu1.31	1291	1291	A Confederação Suíça	Três cantões alpinos juram defender-se em conjunto contra os Habsburgos.	E				cantões;suíços		a confirmar
-eu1.32	1299	1299	Osman	Na Anatólia, o chefe turco Osman funda o principado que dará o Império Otomano.	M				Osman;otomano		a confirmar
-eu1.33	1302	1302	Os Estados Gerais	Filipe IV de França reúne pela primeira vez os três estados do reino.	E				Estados Gerais;Filipe IV		a confirmar
-eu1.34	1307	1307	Os Templários presos	Filipe IV manda prender todos os Templários de França, acusados de heresia.	E	hd434	Em Portugal, D. Dinis protege os bens do Templo e consegue que passem para uma ordem nova.		Templários;Filipe IV		a confirmar
-eu1.35	1309	1309	O papa em Avinhão	O papado instala-se em Avinhão, onde fica quase setenta anos.	E				Avinhão		a confirmar
-eu1.36	1312	1312	O fim do Templo	No Concílio de Vienne, o papa extingue a Ordem do Templo.	E	1.56	Em 1319 o papa autoriza D. Dinis a criar a Ordem de Cristo com os bens templários portugueses.		Templo;Vienne		a confirmar
-eu1.37	1321	1321	Dante	Morre em Ravena Dante Alighieri, que acabara a Divina Comédia.	E				Dante		a confirmar
-eu1.38	1325	1325	Tenochtitlan	Os mexicas fundam Tenochtitlan num lago do vale do México.	M				Tenochtitlan		a confirmar
-eu1.39	1337	1337	A Guerra dos Cem Anos	Começa a longa guerra entre Inglaterra e França pela coroa francesa.	E	1.68 1.69	Castela está do lado francês e Portugal do inglês: Aljubarrota é também um episódio desta guerra.		Cem Anos		a confirmar
-eu1.40	1346	1346	Crécy	Os arqueiros ingleses desbaratam a cavalaria francesa em Crécy.	E				Crécy		a confirmar
-eu1.41	1347	1347	A Peste Negra chega	Navios genoveses vindos do mar Negro trazem a peste para a Sicília; em quatro anos, alastra a toda a Europa.	E	1.60	A epidemia chega a Portugal no outono de 1348.		peste		a confirmar
-eu1.42	1358	1358	A Jacquerie	Os camponeses do norte de França revoltam-se e são esmagados.	E				Jacquerie		a confirmar
-eu1.43	1368	1368	A dinastia Ming	Os mongóis são expulsos da China e começa a dinastia Ming.	M				Ming		a confirmar
-eu1.44	1378	1378	O Grande Cisma	Dois papas, um em Roma e outro em Avinhão, disputam a Igreja.	E	1.63	D. Fernando muda de obediência entre Roma e Avinhão conforme as alianças do momento.		Cisma		a confirmar
-eu1.45	1381	1381	A revolta dos camponeses ingleses	Camponeses de Kent e Essex marcham sobre Londres contra os impostos.	E	hd537		Depois da peste, revoltas de camponeses e de gente miúda atravessam a Europa: os Ciompi em Florença, os camponeses ingleses, e em Portugal os levantamentos de 1383–1384.	camponeses		a confirmar
-eu1.46	1386	1386	Sempach	Os cantões suíços derrotam a cavalaria dos Habsburgos.	E	1.68		Em Aljubarrota e em Sempach, gente a pé, bem posta no terreno, vence a cavalaria pesada: a mesma mudança na arte da guerra, em dois cantos da Europa.	Sempach		a confirmar
-eu1.47	1389	1389	Kosovo	Os otomanos derrotam os sérvios na batalha do Campo dos Melros.	E				Kosovo		a confirmar
-eu1.48	1396	1396	Nicópolis	Os otomanos esmagam uma cruzada franco-húngara no Danúbio.	E				Nicópolis		a confirmar
-eu1.49	1402	1402	Ancara	Tamerlão derrota e prende o sultão otomano Bajazeto.	M				Tamerlão;Ancara		a confirmar
+eu0.24	49 a.C.	-49	César atravessa o Rubicão	Júlio César entra em Itália com as suas legiões e começa a guerra civil.	E	0.15	Doze anos antes, César governara a Hispânia Ulterior e fizera campanha na Lusitânia.		Rubicão;César	M1 230	auto
+eu0.25	44 a.C.	-44	O assassínio de César	Júlio César é morto no Senado, nos idos de março.	E				idos de março;César	DTV1 92 (pág. do PDF); PL 249 (pág. do PDF); M1 230	
+eu0.26	27 a.C.	-27	Augusto	Octaviano recebe o título de Augusto e torna-se o primeiro imperador romano.	E	0.16	Na reorganização das províncias feita por Augusto nasce a Lusitânia.		Augusto	DTV1 7 (pág. do PDF); PL 250 (pág. do PDF); M1 232	
+eu0.27	c. 4 a.C.	-4	Nasce Jesus	Na Judeia nasce Jesus de Nazaré, numa data que os historiadores situam entre 6 e 4 a.C.	M				Jesus	PL 328 (pág. do PDF)	auto
+eu0.28	64	64	O incêndio de Roma	Um grande incêndio destrói boa parte de Roma; Nero culpa os cristãos e persegue-os.	E				Nero	HC1 20; HC2 0003; DTV1 99 (pág. do PDF)	
+eu0.29	79	79	Pompeia	A erupção do Vesúvio soterra Pompeia e Herculano.	E				Pompeia;Vesúvio	HC1 59; DTV1 89 (pág. do PDF); PL 263 (pág. do PDF)	
+eu0.30	117	117	O império no máximo	Com Trajano, o Império Romano atinge a maior extensão, da Escócia à Mesopotâmia.	E	0.21	Trajano nasceu em Itálica, na Bética: é o primeiro imperador nascido fora de Itália.		Trajano	HC1 68; DTV1 7 (pág. do PDF); DTV2 327 (pág. do PDF)	
+eu0.31	122	122	A muralha de Adriano	O imperador Adriano manda construir uma muralha a fechar o norte da Britânia.	E				Adriano	HC1 69; DTV1 7 (pág. do PDF); DTV2 82 (pág. do PDF)	
+eu0.32	220	220	O fim dos Han	A dinastia Han desfaz-se e a China divide-se durante quase quatro séculos.	M				Han	HC1 18; HC2 0184; DTV1 6 (pág. do PDF)	
+eu0.33	313	313	O Édito de Milão	Constantino e Licínio dão aos cristãos liberdade de culto em todo o império.	E				Milão;Constantino	HC1 63; DTV1 104 (pág. do PDF); DTV2 315 (pág. do PDF)	
+eu0.34	330	330	Constantinopla	Constantino faz da antiga Bizâncio a nova capital do império.	E				Constantinopla;Bizâncio	HC1 70; DTV1 7 (pág. do PDF); PL 276 (pág. do PDF)	
+eu0.35	380	380	O cristianismo oficial	Pelo édito de Tessalónica, Teodósio faz do cristianismo a religião do Estado romano.	E	0.25	Prisciliano, bispo de Ávila com muitos seguidores na Galécia, será executado em Tréveris em 385, o primeiro herege morto pelo poder civil.		Teodósio	HC1 63; DTV1 105 (pág. do PDF); PL 280 (pág. do PDF)	
+eu0.36	395	395	O império dividido	Com a morte de Teodósio, o império reparte-se de vez entre Ocidente e Oriente.	E				Teodósio;Arcádio	HC1 71; DTV1 105 (pág. do PDF); PL 276 (pág. do PDF)	
+eu0.37	410	410	O saque de Roma	Os visigodos de Alarico saqueiam Roma, que não era tomada por estrangeiros havia oito séculos.	E	0.26	Um ano antes, suevos, vândalos e alanos tinham atravessado os Pirenéus.		Alarico	DTV1 117 (pág. do PDF); PL 281 (pág. do PDF); M8 19	
+eu0.38	451	451	Os Campos Cataláunicos	Romanos e visigodos travam os hunos de Átila na Gália.	E				Átila;hunos	HC1 52; DTV1 114 (pág. do PDF); PL 282 (pág. do PDF)	
+eu0.39	476	476	O fim do Império do Ocidente	O último imperador do Ocidente, Rómulo Augústulo, é deposto por Odoacro.	E				Odoacro;Augústulo	HC1 71; DTV1 105 (pág. do PDF); PL 275 (pág. do PDF)	
+eu0.40	c. 496	496	O batismo de Clóvis	O rei dos francos converte-se ao catolicismo, com o seu povo.	E				Clóvis	DTV1 122 (pág. do PDF); PL 275 (pág. do PDF)	
+eu0.41	529	529	Montecassino	Bento de Núrsia funda o mosteiro de Montecassino, origem da ordem beneditina.	E	0.35	A regra beneditina chega à Península; no século VII, S. Frutuoso escreve regras próprias para os seus mosteiros.		Bento;Montecassino	DTV1 143 (pág. do PDF); PL 353 (pág. do PDF); M1 532	
+eu0.42	537	537	Santa Sofia	Em Constantinopla é consagrada a basílica de Santa Sofia, mandada erguer por Justiniano.	E				Santa Sofia;Justiniano	HC1 2; DTV1 119 (pág. do PDF); PL 337 (pág. do PDF)	
+eu0.43	622	622	A Hégira	Maomé deixa Meca e instala-se em Medina; o ano marca o início do calendário muçulmano.	M				Hégira;Maomé	HC1 81; DTV1 137 (pág. do PDF); PL 1088 (pág. do PDF)	
+eu0.44	661	661	Os Omíadas	O califado passa para a família omíada, com capital em Damasco.	M	0.37	São os exércitos omíadas que, cinquenta anos depois, atravessam o estreito de Gibraltar.		Omíadas;Damasco	HC1 81; DTV1 137 (pág. do PDF); PL 1090 (pág. do PDF)	
+eu0.45	732	732	Poitiers	Carlos Martel trava um exército muçulmano entre Poitiers e Tours.	E	0.39	Dez anos antes, nas Astúrias, Pelágio vencera em Covadonga.		Poitiers;Martel	HC1 82; DTV1 123 (pág. do PDF); PL 360 (pág. do PDF)	
+eu0.46	762	762	Bagdade	O califa abássida Al-Mansur funda Bagdade, que se torna a maior cidade do mundo islâmico.	M				Bagdade;abássida	DTV1 114 (pág. do PDF); PL 1091 (pág. do PDF); M1 424	
+eu0.47	800	800	Carlos Magno imperador	No Natal, o papa coroa em Roma o rei dos francos como imperador do Ocidente.	E				Carlos Magno	HC1 13; DTV1 124 (pág. do PDF); PL 360 (pág. do PDF)	
+eu0.48	c. 820	820	O túmulo de Santiago	Na Galiza é dado como encontrado o túmulo do apóstolo Tiago; Compostela torna-se grande destino de peregrinos.	E				Santiago;Compostela	PL 1663 (pág. do PDF); M2 266; M3 103	
+eu0.49	843	843	O Tratado de Verdun	Os netos de Carlos Magno repartem o império em três reinos.	E				Verdun	DTV1 126 (pág. do PDF); PL 361 (pág. do PDF)	
+eu0.50	910	910	Cluny	É fundada na Borgonha a abadia de Cluny, que vai reformar a vida monástica do Ocidente.	E	0.68	A influência de Cluny está por trás da troca do rito moçárabe pelo romano, decidida no Concílio de Burgos.		Cluny	HC1 66; DTV1 143 (pág. do PDF); PL 447 (pág. do PDF)	
+eu0.51	960	960	A dinastia Song	Começa na China a dinastia Song, tempo de imprensa, bússola e grandes cidades.	M				Song	HC1 76; PL 1043 (pág. do PDF)	
+eu0.52	962	962	O Sacro Império	Otão I é coroado imperador em Roma, dando origem ao Sacro Império Romano-Germânico.	E				Otão	HC1 66; DTV1 121 (pág. do PDF); PL 387 (pág. do PDF)	
+eu0.53	987	987	Hugo Capeto	Hugo Capeto é eleito rei de França; a sua família reinará durante oito séculos.	E				Capeto	DTV1 160 (pág. do PDF); PL 375 (pág. do PDF)	
+eu0.54	988	988	O batismo da Rússia	Vladimir, príncipe de Kiev, converte-se ao cristianismo ortodoxo.	E				Vladimir;Kiev	HC1 79; DTV1 113 (pág. do PDF)	
+eu0.55	c. 1000	1000	Os vikings na América	Leif Eriksson chega à costa da América do Norte, onde os vikings fundam um povoado efémero.	M				Leif;Vinland	DTV1 133 (pág. do PDF); PL 37 (pág. do PDF)	
+eu0.56	1054	1054	O Cisma do Oriente	As Igrejas de Roma e de Constantinopla separam-se, excomungando-se uma à outra.	E				Cisma;Oriente	HC1 13; DTV1 149 (pág. do PDF); PL 449 (pág. do PDF)	
+eu0.57	1066	1066	Hastings	Guilherme, duque da Normandia, conquista a Inglaterra.	E				Hastings;Guilherme	HC1 86; DTV1 131 (pág. do PDF); PL 392 (pág. do PDF)	
+eu0.58	1071	1071	Manziquerta	Os turcos seljúcidas derrotam o exército bizantino e entram na Anatólia.	M				Manziquerta;seljúcidas	DTV1 153 (pág. do PDF); PL 450 (pág. do PDF)	
+eu0.59	1077	1077	Canossa	O imperador Henrique IV humilha-se perante o papa Gregório VII para lhe ser levantada a excomunhão.	E				Canossa;Gregório VII	HC1 86; DTV1 149 (pág. do PDF); PL 433 (pág. do PDF)	
+eu0.60	1095	1095	O apelo à Cruzada	No Concílio de Clermont, o papa Urbano II chama os cristãos a libertar Jerusalém.	E	1.01	Raimundo e Henrique de Borgonha, que recebem a Galiza e o Condado Portucalense, vêm do mesmo meio de cavaleiros e monges que alimenta as Cruzadas.		Clermont;Urbano	HC1 87; DTV1 150 (pág. do PDF); PL 441 (pág. do PDF)	
+eu1.01	1096	1096	Partem os cruzados	Cavaleiros de França, da Flandres e de Itália partem na Primeira Cruzada.	E				cruzada	HC1 87; DTV1 152 (pág. do PDF); PL 416 (pág. do PDF)	
+eu1.02	1098	1098	Cister	Roberto de Molesme funda o mosteiro de Cîteaux, origem da ordem de Cister.	E	1.10	Alcobaça é fundada como filha de Claraval, a abadia de S. Bernardo, o grande nome de Cister.		Cister;Cîteaux;Claraval	HC1 87; DTV1 143 (pág. do PDF); PL 436 (pág. do PDF)	
+eu1.03	1099	1099	Jerusalém cruzada	Os cruzados tomam Jerusalém e fundam reinos cristãos no Oriente.	M				Jerusalém	HC1 87; DTV1 152 (pág. do PDF); PL 459 (pág. do PDF)	
+eu1.04	c. 1120	1120	Os Templários	Em Jerusalém, um grupo de cavaleiros forma a Ordem do Templo para proteger os peregrinos.	M	hd215	Poucos anos depois, a ordem já tem casas no Condado Portucalense e recebe Soure.		Templários;Templo	HC1 89; DTV1 155 (pág. do PDF); PL 461 (pág. do PDF)	
+eu1.05	1122	1122	A Concordata de Worms	Papa e imperador fazem a paz sobre a nomeação dos bispos.	E				Worms	HC1 86; DTV1 150 (pág. do PDF); PL 416 (pág. do PDF)	
+eu1.06	1130	1130	O reino da Sicília	Rogério II, de uma família normanda, é coroado rei da Sicília.	E				Rogério;Sicília	HC1 107; DTV1 133 (pág. do PDF); PL 437 (pág. do PDF)	
+eu1.07	1137	1137	Aragão e Catalunha	O casamento de Petronila de Aragão com o conde de Barcelona une os dois Estados.	E				Aragão;Barcelona	DTV1 160 (pág. do PDF); PL 438 (pág. do PDF); M2 24	
+eu1.08	1144	1144	O primeiro gótico	É consagrado o coro da abadia de Saint-Denis, perto de Paris, considerado o início do gótico.	E				Saint-Denis;gótico	HC1 87; DTV1 158 (pág. do PDF); PL 527 (pág. do PDF)	
+eu1.09	1147	1147	A Segunda Cruzada	Os reis de França e da Alemanha partem para o Oriente, onde a cruzada fracassa.	E	1.09	Uma frota de cruzados ingleses, flamengos e alemães, a caminho da Terra Santa, ajuda D. Afonso Henriques a tomar Lisboa.		cruzada;cruzados	HC1 87; DTV1 151 (pág. do PDF); PL 416 (pág. do PDF)	
+eu1.10	1154	1154	Os Plantagenetas	Henrique II torna-se rei de Inglaterra e senhor de metade da França.	E				Plantageneta;Henrique II	HC1 104; DTV1 161 (pág. do PDF); PL 439 (pág. do PDF)	
+eu1.11	1163	1163	Notre-Dame de Paris	Começa a construção da catedral de Notre-Dame de Paris.	E				Notre-Dame	HC1 105; PL 480 (pág. do PDF)	
+eu1.12	1170	1170	Thomas Becket	O arcebispo de Cantuária é assassinado na sua catedral por cavaleiros do rei.	E				Becket;Cantuária	HC1 104; DTV1 163 (pág. do PDF); PL 439 (pág. do PDF)	
+eu1.13	1187	1187	Saladino em Jerusalém	O sultão Saladino derrota os cruzados em Hattin e retoma Jerusalém.	M				Saladino	HC1 108; DTV1 139 (pág. do PDF); PL 460 (pág. do PDF)	
+eu1.14	1189	1189	A Terceira Cruzada	Ricardo Coração de Leão, Filipe Augusto e Frederico Barba-Ruiva partem para retomar Jerusalém.	E	1.18	Cruzados do norte da Europa, a caminho do Oriente, ajudam D. Sancho I a tomar Silves.		cruzada;Ricardo	HC1 102; DTV1 8 (pág. do PDF); PL 417 (pág. do PDF)	
+eu1.15	1192	1192	O primeiro xogum	No Japão, Minamoto no Yoritomo recebe o título de xogum e o poder passa para os guerreiros.	M				xogum;Minamoto	HC1 110; DTV1 179 (pág. do PDF); PL 1062 (pág. do PDF)	
+eu1.16	1198	1198	Inocêncio III	Começa o pontificado de Inocêncio III, o papa mais poderoso da Idade Média.	E	hd302	Inocêncio III intervém repetidamente em Portugal, nas disputas de D. Sancho I e de D. Afonso II com os bispos.		Inocêncio III	DTV1 151 (pág. do PDF); PL 442 (pág. do PDF); M2 93	
+eu1.17	1204	1204	Constantinopla saqueada	A Quarta Cruzada desvia-se e saqueia a capital cristã do Oriente.	E				Quarta Cruzada;Constantinopla	HC1 87; DTV1 135 (pág. do PDF); PL 410 (pág. do PDF)	
+eu1.18	1206	1206	Gengis Cã	Temudjin é proclamado Gengis Cã, senhor de todos os mongóis.	M				Gengis	HC1 110; DTV1 181 (pág. do PDF); PL 507 (pág. do PDF)	
+eu1.19	1209	1209	Francisco de Assis	O papa aprova a regra de vida de Francisco de Assis e dos seus companheiros.	E	1.26	O cónego Fernando, de Lisboa, torna-se franciscano em 1220 e fica conhecido como Santo António.		Francisco de Assis;franciscanos	HC1 114; DTV1 183 (pág. do PDF); PL 455 (pág. do PDF)	
+eu1.20	1209	1209	A cruzada albigense	Barões do norte de França partem contra os cátaros do Languedoc.	E				albigense;cátaros	HC1 114; DTV1 151 (pág. do PDF); PL 454 (pág. do PDF)	
+eu1.21	1215	1215	A Magna Carta	Os barões ingleses obrigam o rei João a aceitar limites ao seu poder.	E	1.20		Quatro anos antes da Magna Carta, D. Afonso II fazia aprovar nas Cortes de Coimbra as primeiras leis gerais do reino: em Portugal foi o rei, e não os barões, quem tomou a iniciativa.	Magna Carta	DTV1 163 (pág. do PDF); DTV2 50 (pág. do PDF); PL 493 (pág. do PDF)	
+eu1.22	1236	1236	Córdova castelhana	Fernando III de Castela conquista Córdova, a antiga capital do califado.	E	1.33	Castela avança no vale do Guadalquivir ao mesmo tempo que Portugal desce o Guadiana.		Córdova;Fernando III	HC1 118; DTV1 188 (pág. do PDF); PL 482 (pág. do PDF)	
+eu1.23	1241	1241	Os mongóis na Europa	Exércitos mongóis devastam a Polónia e a Hungria e retiram-se de repente.	E				mongóis;Hungria	HC1 79; DTV1 168 (pág. do PDF); PL 444 (pág. do PDF)	
+eu1.24	1248	1248	Sevilha castelhana	Fernando III toma Sevilha.	E	1.38	No ano seguinte, D. Afonso III conclui a conquista do Algarve.		Sevilha	HC1 120; DTV1 156 (pág. do PDF); M2 78	
+eu1.25	1258	1258	Bagdade destruída	Os mongóis tomam Bagdade e matam o último califa abássida.	M				Bagdade;mongóis	HC1 4; DTV1 114 (pág. do PDF); PL 461 (pág. do PDF)	
+eu1.26	1265	1265	O Parlamento de Montfort	Em Inglaterra, Simon de Montfort chama ao Parlamento representantes das cidades.	E	1.40		Os procuradores dos concelhos entram nas Cortes portuguesas em 1254, em Leiria, onze anos antes de os burgueses serem chamados ao Parlamento inglês.	Montfort;Parlamento	HC1 4; DTV1 163 (pág. do PDF); PL 469 (pág. do PDF)	
+eu1.27	1271	1271	Marco Polo	O veneziano Marco Polo parte para a China, onde vive mais de quinze anos.	M				Marco Polo	PL 563 (pág. do PDF)	auto
+eu1.28	1274	1274	Tomás de Aquino	Morre Tomás de Aquino, deixando por acabar a Suma Teológica.	E				Aquino	PL 418 (pág. do PDF); M7 166; DE 406	
+eu1.29	1282	1282	As Vésperas Sicilianas	Os sicilianos revoltam-se contra os franceses e a ilha passa para Aragão.	E				Vésperas	HC1 125; DTV1 175 (pág. do PDF); PL 457 (pág. do PDF)	
+eu1.30	1291	1291	A queda de Acre	Cai a última praça dos cruzados na Terra Santa.	M				Acre	HC1 8; DTV1 153 (pág. do PDF); M2 162	
+eu1.31	1291	1291	A Confederação Suíça	Três cantões alpinos juram defender-se em conjunto contra os Habsburgos.	E				cantões;suíços	HC1 126; DTV1 194 (pág. do PDF); PL 14 (pág. do PDF)	
+eu1.32	1299	1299	Osman	Na Anatólia, o chefe turco Osman funda o principado que dará o Império Otomano.	M				Osman;otomano	DTV1 8 (pág. do PDF); PL 518 (pág. do PDF)	
+eu1.33	1302	1302	Os Estados Gerais	Filipe IV de França reúne pela primeira vez os três estados do reino.	E				Estados Gerais;Filipe IV	HC1 125; PL 486 (pág. do PDF); M2 157	
+eu1.34	1307	1307	Os Templários presos	Filipe IV manda prender todos os Templários de França, acusados de heresia.	E	hd434	Em Portugal, D. Dinis protege os bens do Templo e consegue que passem para uma ordem nova.		Templários;Filipe IV	HC1 8; DTV1 193 (pág. do PDF); PL 537 (pág. do PDF)	
+eu1.35	1309	1309	O papa em Avinhão	O papado instala-se em Avinhão, onde fica quase setenta anos.	E				Avinhão	HC1 8; DTV1 182 (pág. do PDF); PL 422 (pág. do PDF)	
+eu1.36	1312	1312	O fim do Templo	No Concílio de Vienne, o papa extingue a Ordem do Templo.	E	1.56	Em 1319 o papa autoriza D. Dinis a criar a Ordem de Cristo com os bens templários portugueses.		Templo;Vienne	HC1 8; DTV1 155 (pág. do PDF); PL 461 (pág. do PDF)	
+eu1.37	1321	1321	Dante	Morre em Ravena Dante Alighieri, que acabara a Divina Comédia.	E				Dante	HC1 85; DTV1 186 (pág. do PDF); PL 528 (pág. do PDF)	
+eu1.38	1325	1325	Tenochtitlan	Os mexicas fundam Tenochtitlan num lago do vale do México.	M				Tenochtitlan	DTV1 225 (pág. do PDF); PL 1183 (pág. do PDF)	
+eu1.39	1337	1337	A Guerra dos Cem Anos	Começa a longa guerra entre Inglaterra e França pela coroa francesa.	E	1.68 1.69	Castela está do lado francês e Portugal do inglês: Aljubarrota é também um episódio desta guerra.		Cem Anos	HC1 139; PL 525 (pág. do PDF); M2 489	
+eu1.40	1346	1346	Crécy	Os arqueiros ingleses desbaratam a cavalaria francesa em Crécy.	E				Crécy	HC1 141; DTV1 193 (pág. do PDF); PL 540 (pág. do PDF)	
+eu1.41	1347	1347	A Peste Negra chega	Navios genoveses vindos do mar Negro trazem a peste para a Sicília; em quatro anos, alastra a toda a Europa.	E	1.60	A epidemia chega a Portugal no outono de 1348.		peste	HC1 142; DTV1 156 (pág. do PDF); PL 417 (pág. do PDF)	
+eu1.42	1358	1358	A Jacquerie	Os camponeses do norte de França revoltam-se e são esmagados.	E				Jacquerie	DTV1 193 (pág. do PDF); PL 522 (pág. do PDF)	
+eu1.43	1368	1368	A dinastia Ming	Os mongóis são expulsos da China e começa a dinastia Ming.	M				Ming	HC1 146; DTV1 211 (pág. do PDF); PL 1044 (pág. do PDF)	
+eu1.44	1378	1378	O Grande Cisma	Dois papas, um em Roma e outro em Avinhão, disputam a Igreja.	E	1.63	D. Fernando muda de obediência entre Roma e Avinhão conforme as alianças do momento.		Cisma	HC1 150; DTV1 182 (pág. do PDF); PL 278 (pág. do PDF)	
+eu1.45	1381	1381	A revolta dos camponeses ingleses	Camponeses de Kent e Essex marcham sobre Londres contra os impostos.	E	hd537		Depois da peste, revoltas de camponeses e de gente miúda atravessam a Europa: os Ciompi em Florença, os camponeses ingleses, e em Portugal os levantamentos de 1383–1384.	camponeses	DTV1 195 (pág. do PDF); PL 522 (pág. do PDF)	
+eu1.46	1386	1386	Sempach	Os cantões suíços derrotam a cavalaria dos Habsburgos.	E	1.68		Em Aljubarrota e em Sempach, gente a pé, bem posta no terreno, vence a cavalaria pesada: a mesma mudança na arte da guerra, em dois cantos da Europa.	Sempach	DTV1 195 (pág. do PDF); PL 536 (pág. do PDF)	
+eu1.47	1389	1389	Kosovo	Os otomanos derrotam os sérvios na batalha do Campo dos Melros.	E				Kosovo	HC1 155; PL 614 (pág. do PDF)	
+eu1.48	1396	1396	Nicópolis	Os otomanos esmagam uma cruzada franco-húngara no Danúbio.	E				Nicópolis	DTV1 203 (pág. do PDF); PL 524 (pág. do PDF)	
+eu1.49	1402	1402	Ancara	Tamerlão derrota e prende o sultão otomano Bajazeto.	M				Tamerlão;Ancara	HC1 149; DTV1 181 (pág. do PDF); PL 612 (pág. do PDF)	
 eu1.50	1405	1405	As viagens de Zheng He	O almirante chinês Zheng He parte na primeira de sete grandes expedições, que chegarão à costa oriental de África.	M	1.78		Quando as caravelas portuguesas passam o Bojador, em 1434, a China acaba de desistir das viagens de Zheng He, que tinham chegado à costa oriental de África com navios muito maiores.	Zheng He		a confirmar
-eu1.51	1415	1415	Azincourt	Henrique V de Inglaterra derrota os franceses em Azincourt.	E	1.73	Henrique V é primo direito dos infantes de Avis, filhos de Filipa de Lencastre; Azincourt é dois meses depois de Ceuta.		Azincourt		a confirmar
-eu1.52	1415	1415	Jan Hus	O reformador checo Jan Hus é queimado em Constança.	E				Hus		a confirmar
-eu1.53	1417	1417	O fim do Cisma	O Concílio de Constança elege Martinho V e a Igreja volta a ter um só papa.	E				Constança;Martinho V		a confirmar
-eu1.54	1429	1429	Joana d'Arc	Joana d'Arc liberta Orleães e leva Carlos VII a ser coroado em Reims.	E				Joana;Orleães		a confirmar
-eu1.55	1434	1434	Os Médicis	Cosme de Médicis torna-se senhor de Florença.	E				Médicis		a confirmar
-eu1.56	1453	1453	Constantinopla otomana	O sultão Maomé II conquista Constantinopla; acaba o Império Bizantino.	E				Constantinopla		a confirmar
-eu1.57	1453	1453	Fim dos Cem Anos	A batalha de Castillon põe fim à guerra; os ingleses só guardam Calais.	E				Castillon;Cem Anos		a confirmar
-eu1.58	c. 1455	1455	A Bíblia de Gutenberg	Em Mainz, Gutenberg imprime a Bíblia com caracteres móveis.	E	2.06	O primeiro livro impresso em Portugal sai em 1487, em Faro, em hebraico.		Gutenberg		a confirmar
-eu1.59	1455	1455	A Guerra das Rosas	Começa em Inglaterra a guerra entre as casas de Lancaster e York.	E				Rosas;Lancaster		a confirmar
-eu1.60	1469	1469	Isabel e Fernando	O casamento de Isabel de Castela com Fernando de Aragão prepara a união de Espanha.	E	1.89	D. Afonso V disputa o trono de Castela a Isabel, em nome da sobrinha Joana, e é vencido em Toro.		Isabel;Fernando de Aragão		a confirmar
-eu1.61	1478	1478	A Inquisição espanhola	O papa autoriza os Reis Católicos a criar um tribunal da Inquisição.	E	2.27	Portugal só terá Inquisição em 1536, depois de anos de pedidos de D. João III.		Inquisição		a confirmar
-eu2.01	1485	1485	Os Tudor	Henrique Tudor vence em Bosworth e torna-se rei de Inglaterra.	E				Tudor;Bosworth		a confirmar
-eu2.02	1492	1492	Granada	Os Reis Católicos conquistam Granada, o último reino muçulmano da Península.	E				Granada		a confirmar
-eu2.03	1492	1492	Colombo nas Antilhas	Ao serviço de Castela, Cristóvão Colombo chega às ilhas das Caraíbas.	M	hd997 2.09	No regresso, Colombo para em Lisboa e é recebido por D. João II; a disputa leva a Tordesilhas.		Colombo		a confirmar
-eu2.04	1494	1494	As Guerras de Itália	Carlos VIII de França invade Itália; começam décadas de guerra pela península.	E				Carlos VIII		a confirmar
-eu2.05	1497	1497	Caboto	Ao serviço de Inglaterra, João Caboto chega à Terra Nova.	M	2.48	Em 1500, Gaspar Corte-Real chega às mesmas paragens ao serviço de Portugal.		Caboto;Terra Nova		a confirmar
-eu2.06	1498	1498	A Última Ceia	Leonardo da Vinci acaba em Milão a pintura da Última Ceia.	E				Leonardo		a confirmar
-eu2.07	1506	1506	A nova São Pedro	Lança-se em Roma a primeira pedra da nova basílica de São Pedro.	E				São Pedro		a confirmar
-eu2.08	1507	1507	O nome América	Um mapa de Waldseemüller dá ao Novo Mundo o nome de América, em honra de Américo Vespúcio.	E	2.12	Vespúcio tinha navegado na costa do Brasil numa armada portuguesa, em 1501–1502.		Waldseemüller;Vespúcio		a confirmar
-eu2.09	1508	1508	A Capela Sistina	Miguel Ângelo começa a pintar o teto da Capela Sistina.	E				Sistina;Miguel Ângelo		a confirmar
-eu2.10	1513	1513	O Príncipe	Nicolau Maquiavel escreve O Príncipe.	E				Maquiavel		a confirmar
-eu2.11	1516	1516	A Utopia	Tomás Morus publica a Utopia.	E				Utopia;Morus		a confirmar
-eu2.12	1517	1517	Lutero	Martinho Lutero divulga em Wittenberg as suas 95 teses contra as indulgências.	E				Lutero		a confirmar
-eu2.13	1517	1517	Os otomanos no Egito	O sultão Selim I conquista o Egito aos mamelucos.	M	2.55	Os otomanos herdam a guerra dos mamelucos contra os portugueses no Índico e cercam Diu em 1538.		mamelucos;Selim		a confirmar
-eu2.14	1519	1519	Carlos V	Carlos de Habsburgo, rei de Espanha, é eleito imperador.	E				Carlos V		a confirmar
-eu2.15	1521	1521	A queda de Tenochtitlan	Hernán Cortés conquista a capital asteca.	M				Cortés;astecas		a confirmar
-eu2.16	1522	1522	A primeira volta ao mundo	O navio Victoria, comandado por Elcano, regressa a Espanha depois de dar a volta ao mundo.	M	2.22	A viagem tinha sido comandada pelo português Fernão de Magalhães, morto nas Filipinas em 1521.		Elcano;Magalhães		a confirmar
-eu2.17	1526	1526	Mohács	Os otomanos de Solimão derrotam a Hungria.	E				Mohács;Solimão		a confirmar
-eu2.18	1526	1526	O Império Mogol	Babur vence em Panipat e funda o Império Mogol, no norte da Índia.	M				Babur;Mogol		a confirmar
-eu2.19	1527	1527	O saque de Roma	Tropas de Carlos V saqueiam Roma.	E				saque		a confirmar
-eu2.20	1529	1529	Viena cercada	O exército otomano cerca Viena e retira.	E				Viena		a confirmar
-eu2.21	1532	1532	Pizarro no Peru	Francisco Pizarro captura o imperador inca Atahualpa em Cajamarca.	M				Pizarro;Atahualpa		a confirmar
-eu2.22	1534	1534	A Igreja de Inglaterra	Henrique VIII rompe com Roma e torna-se chefe da Igreja inglesa.	E				Henrique VIII		a confirmar
-eu2.23	1534	1534	A Companhia de Jesus	Inácio de Loiola e seis companheiros fazem votos em Montmartre.	E	2.29	Entre os primeiros companheiros está o português Simão Rodrigues; Portugal é o primeiro reino a chamar os jesuítas.		Loiola;jesuítas		a confirmar
-eu2.24	1536	1536	Calvino	João Calvino publica a Instituição da Religião Cristã.	E				Calvino		a confirmar
-eu2.25	1543	1543	Copérnico	Sai o livro em que Copérnico põe o Sol no centro do mundo.	E				Copérnico		a confirmar
-eu2.26	1545	1545	O Concílio de Trento	Abre o concílio que vai reformar a Igreja católica.	E	2.75	Portugal é dos primeiros reinos a aceitar os decretos de Trento, em 1564.		Trento		a confirmar
-eu2.27	1545	1545	Potosí	Descobre-se a montanha de prata de Potosí, nos Andes.	M				Potosí		a confirmar
-eu2.28	1555	1555	A Paz de Augsburgo	Cada príncipe alemão passa a escolher a religião dos seus súbditos.	E				Augsburgo		a confirmar
-eu2.29	1556	1556	Filipe II	Carlos V abdica; o filho Filipe II herda Espanha, a Itália espanhola e os Países Baixos.	E	2.39	Filipe II é neto de D. Manuel I e será rei de Portugal em 1580.		Filipe II		a confirmar
-eu2.30	1558	1558	Isabel I	Isabel I sobe ao trono de Inglaterra.	E				Isabel I		a confirmar
-eu2.31	1562	1562	As guerras de religião	Começam em França as guerras entre católicos e protestantes.	E				huguenotes		a confirmar
-eu2.32	1568	1568	A revolta dos Países Baixos	As províncias do norte revoltam-se contra Filipe II.	E	2.66	As Províncias Unidas tornam-se as grandes rivais de Portugal no Oriente e no Brasil.		Países Baixos		a confirmar
-eu2.33	1571	1571	Lepanto	Uma armada cristã derrota a frota otomana no golfo de Lepanto.	E				Lepanto		a confirmar
-eu2.34	1572	1572	A noite de São Bartolomeu	Milhares de protestantes são mortos em Paris e noutras cidades francesas.	E				Bartolomeu		a confirmar
-eu2.35	1580	1580	Os Ensaios	Montaigne publica os primeiros livros dos Ensaios.	E				Montaigne		a confirmar
-eu2.36	1582	1582	O calendário gregoriano	O papa Gregório XIII reforma o calendário: salta-se de 4 para 15 de outubro.	E	2.39	Portugal, já sob Filipe II, adota-o logo nesse mês.		gregoriano		a confirmar
-eu2.37	1598	1598	O Édito de Nantes	Henrique IV dá liberdade de culto aos protestantes franceses.	E				Nantes		a confirmar
-eu2.38	1600	1600	Sekigahara	A vitória de Tokugawa Ieyasu unifica o Japão.	M	2.30	O xogunato Tokugawa vai expulsar os portugueses do Japão em 1639.		Tokugawa;Sekigahara		a confirmar
-eu2.39	1600	1600	A Companhia Inglesa das Índias	Comerciantes de Londres recebem o exclusivo do comércio com o Oriente.	E	2.66	Ingleses e holandeses começam a disputar aos portugueses o comércio da Ásia.		Companhia das Índias		a confirmar
-eu2.40	1602	1602	A Companhia Holandesa	Nasce a VOC, que vai tirar aos portugueses grande parte do Oriente.	E	2.66 3.63			VOC;Companhia		a confirmar
-eu2.41	1605	1605	D. Quixote	Cervantes publica a primeira parte do D. Quixote.	E				Quixote;Cervantes		a confirmar
-eu2.42	1607	1607	Jamestown	Os ingleses fundam na Virgínia a sua primeira colónia permanente na América.	M				Jamestown		a confirmar
-eu2.43	1609	1609	Galileu e o telescópio	Galileu aponta um telescópio ao céu e vê as luas de Júpiter.	E				Galileu		a confirmar
-eu2.44	1609	1609	A expulsão dos mouriscos	Filipe III expulsa de Espanha os descendentes dos muçulmanos.	E				mouriscos		a confirmar
-eu2.45	1616	1616	Shakespeare e Cervantes	Morrem, com dias de diferença, Shakespeare e Cervantes.	E				Shakespeare		a confirmar
-eu2.46	1618	1618	A Guerra dos Trinta Anos	A defenestração de Praga abre uma guerra que devasta a Europa Central.	E				Trinta Anos		a confirmar
-eu3.01	1620	1620	O Mayflower	Puritanos ingleses desembarcam na América do Norte e fundam Plymouth.	M				Mayflower		a confirmar
-eu3.02	1624	1624	Richelieu	O cardeal Richelieu torna-se primeiro-ministro de Luís XIII.	E				Richelieu		a confirmar
-eu3.03	1632	1632	O Taj Mahal	O imperador mogol Shah Jahan manda erguer o Taj Mahal em memória da mulher.	M				Taj Mahal		a confirmar
-eu3.04	1633	1633	Galileu condenado	A Inquisição romana obriga Galileu a renegar o movimento da Terra.	E				Galileu		a confirmar
-eu3.05	1637	1637	O Discurso do Método	Descartes publica o Discurso do Método.	E				Descartes		a confirmar
-eu3.06	1639	1639	O Japão fecha-se	O xogunato proíbe a entrada de portugueses; só holandeses e chineses podem comerciar, em Nagasáqui.	M	2.30	Acaba quase um século de presença portuguesa no Japão.		Japão;Nagasáqui		a confirmar
-eu3.07	1642	1642	A guerra civil inglesa	O rei Carlos I e o Parlamento entram em guerra.	E				Carlos I;Parlamento		a confirmar
-eu3.08	1644	1644	A dinastia Qing	Os manchus tomam Pequim e começa a última dinastia imperial chinesa.	M				manchus;Qing		a confirmar
-eu3.09	1648	1648	A Paz de Vestefália	Acaba a Guerra dos Trinta Anos; Espanha reconhece a independência das Províncias Unidas.	E	3.08	Nesse mesmo ano, uma armada saída do Rio de Janeiro retoma Luanda aos holandeses.		Vestefália		a confirmar
-eu3.10	1649	1649	Carlos I executado	O rei de Inglaterra é decapitado e Cromwell governa uma república.	E	3.12		Em 1640 Portugal recupera um rei próprio; em 1649 os ingleses executam o seu e só voltam à monarquia em 1660. É o rei restaurado, Carlos II, que casa com Catarina de Bragança em 1662.	Cromwell		a confirmar
-eu3.11	1652	1652	O Cabo	A Companhia Holandesa funda uma escala no cabo da Boa Esperança, origem da Cidade do Cabo.	M				Cabo;Van Riebeeck		a confirmar
-eu3.12	1659	1659	A Paz dos Pirenéus	França e Espanha fazem a paz.	E	3.11 3.13	Livre da guerra com França, Espanha vira as suas forças contra Portugal; seguem-se Elvas, o Ameixial e Montes Claros.		Pirenéus		a confirmar
-eu3.13	1661	1661	Luís XIV governa	Com a morte de Mazarino, Luís XIV passa a governar sozinho.	E				Luís XIV		a confirmar
-eu3.14	1666	1666	O incêndio de Londres	Um incêndio destrói o centro de Londres durante quatro dias.	E	3.26		Londres reconstrói-se depois de 1666 sem plano de conjunto; Lisboa, depois de 1755, ganha uma Baixa desenhada de uma só vez, com regras de construção contra os sismos.	Londres;incêndio		a confirmar
-eu3.15	1682	1682	Versalhes	Luís XIV instala a corte no palácio de Versalhes.	E	3.21	Mafra, começada em 1717, é a resposta de D. João V aos palácios dos grandes reis da Europa.		Versalhes		a confirmar
-eu3.16	1683	1683	Viena salva	Os otomanos cercam Viena pela última vez e são derrotados.	E				Viena		a confirmar
-eu3.17	1685	1685	A revogação de Nantes	Luís XIV proíbe o protestantismo em França; milhares de huguenotes fogem.	E				Nantes;huguenotes		a confirmar
-eu3.18	1687	1687	Os Principia	Isaac Newton publica as leis do movimento e da gravitação.	E				Newton		a confirmar
-eu3.19	1688	1688	A Revolução Gloriosa	Jaime II é afastado e Guilherme de Orange e Maria aceitam a Declaração de Direitos.	E				Revolução Gloriosa		a confirmar
-eu3.20	1701	1701	A Guerra da Sucessão de Espanha	Morre sem filhos Carlos II e a Europa entra em guerra pela coroa espanhola.	E	3.18 3.68	Portugal entra na guerra ao lado de Inglaterra; daí nascem o Tratado de Methuen e a entrada dos portugueses em Madrid em 1706.		Sucessão de Espanha		a confirmar
-eu3.21	1703	1703	São Petersburgo	Pedro, o Grande, funda a nova capital da Rússia.	E				Petersburgo		a confirmar
-eu3.22	1707	1707	A Grã-Bretanha	Inglaterra e Escócia unem-se num só reino.	E				Escócia		a confirmar
-eu3.23	1715	1715	Morre Luís XIV	Morre o Rei-Sol depois de setenta e dois anos de reinado.	E				Luís XIV		a confirmar
-eu3.24	1740	1740	Frederico II	Frederico II torna-se rei da Prússia e invade a Silésia.	E				Frederico II;Prússia		a confirmar
-eu3.25	1748	1748	O Espírito das Leis	Montesquieu defende a separação dos poderes.	E				Montesquieu		a confirmar
-eu3.26	1751	1751	A Enciclopédia	Diderot e d'Alembert começam a publicar a Enciclopédia.	E				Enciclopédia		a confirmar
-eu3.27	1756	1756	A Guerra dos Sete Anos	Começa uma guerra entre as grandes potências, na Europa, na América e na Índia.	E	3.31	Em 1762 Espanha e França invadem Portugal, aliado da Inglaterra: é a Guerra Fantástica.		Sete Anos		a confirmar
-eu3.28	1757	1757	Plassey	A vitória de Clive em Plassey abre a Índia ao domínio britânico.	M				Plassey;Clive		a confirmar
-eu3.29	1759	1759	Cândido	Voltaire publica Cândido, que leva o herói a Lisboa no dia do terramoto.	E	3.26	O terramoto de 1755 abala a ideia de que tudo corre pelo melhor no melhor dos mundos.		Voltaire;Cândido		a confirmar
-eu3.30	1762	1762	O Contrato Social	Rousseau publica O Contrato Social.	E				Rousseau		a confirmar
-eu3.31	1762	1762	Catarina, a Grande	Catarina II torna-se imperatriz da Rússia.	E				Catarina II		a confirmar
-eu3.32	1769	1769	A máquina de Watt	James Watt patenteia uma máquina a vapor mais eficaz.	E				Watt		a confirmar
-eu3.33	1770	1770	Cook na Austrália	James Cook chega à costa oriental da Austrália.	M				Cook		a confirmar
-eu3.34	1773	1773	A Companhia de Jesus extinta	O papa Clemente XIV suprime a ordem dos jesuítas.	E	3.29	Portugal tinha sido o primeiro a expulsá-los, em 1759, seguido da França e de Espanha.		jesuítas;Clemente XIV		a confirmar
-eu3.35	1776	1776	A independência americana	As treze colónias inglesas declaram-se independentes.	M				independência		a confirmar
-eu3.36	1776	1776	A Riqueza das Nações	Adam Smith publica a sua obra sobre a economia.	E				Adam Smith		a confirmar
-eu3.37	1781	1781	A Crítica da Razão Pura	Kant publica a sua grande obra de filosofia.	E				Kant		a confirmar
-eu3.38	1783	1783	O balão	Os irmãos Montgolfier fazem subir um balão de ar quente.	E				Montgolfier		a confirmar
-eu3.39	1789	1789	A Revolução Francesa	A tomada da Bastilha abre uma revolução que derruba o Antigo Regime em França.	E	4.09	As ideias de 1789, chegadas pelos livros e pelos exércitos, estão na origem da revolução do Porto de 1820.		Revolução Francesa;Bastilha		a confirmar
-eu3.40	1791	1791	A revolta de São Domingos	Os escravos da colónia francesa revoltam-se; nascerá o Haiti.	M				Haiti;São Domingos		a confirmar
-eu3.41	1793	1793	O Terror	Luís XVI é guilhotinado; a França entra em guerra com metade da Europa.	E	3.39	Portugal manda uma divisão combater a França ao lado de Espanha, no Rossilhão.		Luís XVI;guilhotina		a confirmar
-eu3.42	1795	1795	O fim da Polónia	A terceira partilha faz desaparecer a Polónia do mapa.	E				Polónia		a confirmar
-eu3.43	1799	1799	Napoleão no poder	O general Bonaparte toma o poder em França com o golpe do 18 de Brumário.	E				Brumário;Bonaparte		a confirmar
-eu3.44	1804	1804	Napoleão imperador	Napoleão coroa-se imperador dos franceses.	E				Napoleão		a confirmar
-eu3.45	1805	1805	Trafalgar e Austerlitz	Nelson destrói a frota franco-espanhola; Napoleão vence russos e austríacos.	E				Trafalgar;Austerlitz		a confirmar
-eu3.46	1806	1806	O fim do Sacro Império	Francisco II renuncia ao título; acaba o Sacro Império Romano-Germânico.	E				Sacro Império		a confirmar
-eu4.01	1808	1808	O Dois de Maio	Madrid revolta-se contra as tropas francesas; começa a guerra de independência espanhola.	E	4.01	Portugal levanta-se também nesse verão, e os ingleses desembarcam em agosto.		Dois de Maio;Madrid		a confirmar
-eu4.02	1810	1810	As independências da América espanhola	Caracas, Buenos Aires, Bogotá e Santiago criam juntas próprias; em quinze anos a América espanhola torna-se independente.	M	4.11	O Brasil separa-se de Portugal em 1822 sem uma guerra longa e mantendo a monarquia.		independência;juntas		a confirmar
-eu4.03	1812	1812	A Constituição de Cádis	As Cortes espanholas, cercadas em Cádis, aprovam uma constituição liberal.	E	4.11	A Constituição portuguesa de 1822 segue de perto o modelo de Cádis.		Cádis		a confirmar
-eu4.04	1812	1812	Napoleão na Rússia	A Grande Armée chega a Moscovo e é destruída na retirada.	E				Moscovo;Grande Armée		a confirmar
-eu4.05	1815	1815	Waterloo e Viena	Napoleão é vencido em Waterloo; o Congresso de Viena redesenha a Europa.	E	hd3701 4.06	Em Viena, Portugal aceita limitar o tráfico de escravos; o Brasil é elevado a reino nesse ano.		Waterloo;Congresso de Viena		a confirmar
-eu4.06	1821	1821	A independência grega	Os gregos revoltam-se contra o domínio otomano.	E				grega		a confirmar
-eu4.07	1823	1823	A Doutrina Monroe	Os Estados Unidos avisam a Europa para não intervir nas Américas.	M				Monroe		a confirmar
-eu4.08	1825	1825	O primeiro comboio	Abre em Inglaterra a linha Stockton–Darlington, a primeira com locomotivas a vapor.	E	4.27		Portugal tem o seu primeiro comboio em 1856, trinta e um anos depois da Inglaterra e oito depois de Espanha.	Stockton;caminho de ferro		a confirmar
-eu4.09	1830	1830	As revoluções de 1830	Paris derruba Carlos X; a Bélgica separa-se da Holanda.	E				1830;Bélgica		a confirmar
-eu4.10	1833	1833	A abolição britânica	A Grã-Bretanha abole a escravatura nas suas colónias.	E	4.33		A Grã-Bretanha acaba com a escravatura em 1833; Portugal proíbe o tráfico em 1836, mas só liberta os últimos escravos em 1869.	escravatura		a confirmar
-eu4.11	1837	1837	A rainha Vitória	Vitória sobe ao trono britânico, que ocupará durante sessenta e três anos.	E				Vitória		a confirmar
+eu1.51	1415	1415	Azincourt	Henrique V de Inglaterra derrota os franceses em Azincourt.	E	1.73	Henrique V é primo direito dos infantes de Avis, filhos de Filipa de Lencastre; Azincourt é dois meses depois de Ceuta.		Azincourt	HC1 7; DTV1 193 (pág. do PDF); PL 575 (pág. do PDF)	
+eu1.52	1415	1415	Jan Hus	O reformador checo Jan Hus é queimado em Constança.	E				Hus	HC1 4; DTV1 183 (pág. do PDF); PL 521 (pág. do PDF)	
+eu1.53	1417	1417	O fim do Cisma	O Concílio de Constança elege Martinho V e a Igreja volta a ter um só papa.	E				Constança;Martinho V	HC1 7; DTV1 182 (pág. do PDF); PL 531 (pág. do PDF)	
+eu1.54	1429	1429	Joana d'Arc	Joana d'Arc liberta Orleães e leva Carlos VII a ser coroado em Reims.	E				Joana;Orleães	HC1 287; DTV1 192 (pág. do PDF); PL 560 (pág. do PDF)	
+eu1.55	1434	1434	Os Médicis	Cosme de Médicis torna-se senhor de Florença.	E				Médicis	HC1 7; DTV1 183 (pág. do PDF); PL 561 (pág. do PDF)	
+eu1.56	1453	1453	Constantinopla otomana	O sultão Maomé II conquista Constantinopla; acaba o Império Bizantino.	E				Constantinopla	HC1 159; DTV1 207 (pág. do PDF); PL 275 (pág. do PDF)	
+eu1.57	1453	1453	Fim dos Cem Anos	A batalha de Castillon põe fim à guerra; os ingleses só guardam Calais.	E				Castillon;Cem Anos	HC1 139; DTV1 190 (pág. do PDF); PL 525 (pág. do PDF)	
+eu1.58	c. 1455	1455	A Bíblia de Gutenberg	Em Mainz, Gutenberg imprime a Bíblia com caracteres móveis.	E	2.06	O primeiro livro impresso em Portugal sai em 1487, em Faro, em hebraico.		Gutenberg	DTV1 223 (pág. do PDF); PL 530 (pág. do PDF)	
+eu1.59	1455	1455	A Guerra das Rosas	Começa em Inglaterra a guerra entre as casas de Lancaster e York.	E				Rosas;Lancaster	HC1 292; DTV1 190 (pág. do PDF); PL 578 (pág. do PDF)	
+eu1.60	1469	1469	Isabel e Fernando	O casamento de Isabel de Castela com Fernando de Aragão prepara a união de Espanha.	E	1.89	D. Afonso V disputa o trono de Castela a Isabel, em nome da sobrinha Joana, e é vencido em Toro.		Isabel;Fernando de Aragão	HC1 226; DTV1 189 (pág. do PDF); PL 562 (pág. do PDF)	
+eu1.61	1478	1478	A Inquisição espanhola	O papa autoriza os Reis Católicos a criar um tribunal da Inquisição.	E	2.27	Portugal só terá Inquisição em 1536, depois de anos de pedidos de D. João III.		Inquisição	HC1 296; DTV1 189 (pág. do PDF); PL 586 (pág. do PDF)	
+eu2.01	1485	1485	Os Tudor	Henrique Tudor vence em Bosworth e torna-se rei de Inglaterra.	E				Tudor;Bosworth	HC1 292; DTV1 190 (pág. do PDF); PL 590 (pág. do PDF)	
+eu2.02	1492	1492	Granada	Os Reis Católicos conquistam Granada, o último reino muçulmano da Península.	E				Granada	HC1 118; DTV1 156 (pág. do PDF); PL 482 (pág. do PDF)	
+eu2.03	1492	1492	Colombo nas Antilhas	Ao serviço de Castela, Cristóvão Colombo chega às ilhas das Caraíbas.	M	hd997 2.09	No regresso, Colombo para em Lisboa e é recebido por D. João II; a disputa leva a Tordesilhas.		Colombo	HC1 160; DTV1 226 (pág. do PDF); PL 586 (pág. do PDF)	
+eu2.04	1494	1494	As Guerras de Itália	Carlos VIII de França invade Itália; começam décadas de guerra pela península.	E				Carlos VIII	HC1 298; DTV1 221 (pág. do PDF); PL 563 (pág. do PDF)	
+eu2.05	1497	1497	Caboto	Ao serviço de Inglaterra, João Caboto chega à Terra Nova.	M	2.48	Em 1500, Gaspar Corte-Real chega às mesmas paragens ao serviço de Portugal.		Caboto;Terra Nova	HC1 170; DTV1 227 (pág. do PDF); PL 639 (pág. do PDF)	
+eu2.06	1498	1498	A Última Ceia	Leonardo da Vinci acaba em Milão a pintura da Última Ceia.	E				Leonardo	HC1 224; DTV1 214 (pág. do PDF); PL 563 (pág. do PDF)	
+eu2.07	1506	1506	A nova São Pedro	Lança-se em Roma a primeira pedra da nova basílica de São Pedro.	E				São Pedro	HC1 2; PL 563 (pág. do PDF); DE 68	
+eu2.08	1507	1507	O nome América	Um mapa de Waldseemüller dá ao Novo Mundo o nome de América, em honra de Américo Vespúcio.	E	2.12	Vespúcio tinha navegado na costa do Brasil numa armada portuguesa, em 1501–1502.		Waldseemüller;Vespúcio	HC1 173; DTV1 227 (pág. do PDF); PL 637 (pág. do PDF)	
+eu2.09	1508	1508	A Capela Sistina	Miguel Ângelo começa a pintar o teto da Capela Sistina.	E				Sistina;Miguel Ângelo	HC1 238; DTV1 215 (pág. do PDF); PL 563 (pág. do PDF)	
+eu2.10	1513	1513	O Príncipe	Nicolau Maquiavel escreve O Príncipe.	E				Maquiavel	HC1 227; DTV1 219 (pág. do PDF); PL 563 (pág. do PDF)	
+eu2.11	1516	1516	A Utopia	Tomás Morus publica a Utopia.	E				Utopia;Morus	HC1 220; DTV1 214 (pág. do PDF); PL 20 (pág. do PDF)	
+eu2.12	1517	1517	Lutero	Martinho Lutero divulga em Wittenberg as suas 95 teses contra as indulgências.	E				Lutero	HC1 231; DTV1 8 (pág. do PDF); PL 623 (pág. do PDF)	
+eu2.13	1517	1517	Os otomanos no Egito	O sultão Selim I conquista o Egito aos mamelucos.	M	2.55	Os otomanos herdam a guerra dos mamelucos contra os portugueses no Índico e cercam Diu em 1538.		mamelucos;Selim	HC1 302; PL 622 (pág. do PDF)	
+eu2.14	1519	1519	Carlos V	Carlos de Habsburgo, rei de Espanha, é eleito imperador.	E				Carlos V	HC1 18; DTV1 8 (pág. do PDF); PL 548 (pág. do PDF)	
+eu2.15	1521	1521	A queda de Tenochtitlan	Hernán Cortés conquista a capital asteca.	M				Cortés;astecas	HC1 172; DTV1 224 (pág. do PDF); PL 723 (pág. do PDF)	
+eu2.16	1522	1522	A primeira volta ao mundo	O navio Victoria, comandado por Elcano, regressa a Espanha depois de dar a volta ao mundo.	M	2.22	A viagem tinha sido comandada pelo português Fernão de Magalhães, morto nas Filipinas em 1521.		Elcano;Magalhães	HC1 180; DTV1 226 (pág. do PDF); PL 639 (pág. do PDF)	
+eu2.17	1526	1526	Mohács	Os otomanos de Solimão derrotam a Hungria.	E				Mohács;Solimão	HC1 277; DTV1 210 (pág. do PDF); PL 606 (pág. do PDF)	
+eu2.18	1526	1526	O Império Mogol	Babur vence em Panipat e funda o Império Mogol, no norte da Índia.	M				Babur;Mogol	HC1 305; DTV1 230 (pág. do PDF); PL 1041 (pág. do PDF)	
+eu2.19	1527	1527	O saque de Roma	Tropas de Carlos V saqueiam Roma.	E				saque	HC1 246; M3 20; M8 5	
+eu2.20	1529	1529	Viena cercada	O exército otomano cerca Viena e retira.	E				Viena	HC1 306; DTV1 210 (pág. do PDF); PL 645 (pág. do PDF)	
+eu2.21	1532	1532	Pizarro no Peru	Francisco Pizarro captura o imperador inca Atahualpa em Cajamarca.	M				Pizarro;Atahualpa	HC1 184; DTV1 225 (pág. do PDF); PL 1188 (pág. do PDF)	
+eu2.22	1534	1534	A Igreja de Inglaterra	Henrique VIII rompe com Roma e torna-se chefe da Igreja inglesa.	E				Henrique VIII	HC1 230; DTV1 214 (pág. do PDF); PL 632 (pág. do PDF)	
+eu2.23	1534	1534	A Companhia de Jesus	Inácio de Loiola e seis companheiros fazem votos em Montmartre.	E	2.29	Entre os primeiros companheiros está o português Simão Rodrigues; Portugal é o primeiro reino a chamar os jesuítas.		Loiola;jesuítas	HC1 185; DTV1 228 (pág. do PDF); PL 631 (pág. do PDF)	
+eu2.24	1536	1536	Calvino	João Calvino publica a Instituição da Religião Cristã.	E				Calvino	HC1 258; DTV1 233 (pág. do PDF); PL 631 (pág. do PDF)	
+eu2.25	1543	1543	Copérnico	Sai o livro em que Copérnico põe o Sol no centro do mundo.	E				Copérnico	HC1 277; DTV1 223 (pág. do PDF); PL 635 (pág. do PDF)	
+eu2.26	1545	1545	O Concílio de Trento	Abre o concílio que vai reformar a Igreja católica.	E	2.75	Portugal é dos primeiros reinos a aceitar os decretos de Trento, em 1564.		Trento	HC1 246; DTV1 237 (pág. do PDF); PL 555 (pág. do PDF)	
+eu2.27	1545	1545	Potosí	Descobre-se a montanha de prata de Potosí, nos Andes.	M				Potosí	HC1 186; DTV1 279 (pág. do PDF); PL 1216 (pág. do PDF)	
+eu2.28	1555	1555	A Paz de Augsburgo	Cada príncipe alemão passa a escolher a religião dos seus súbditos.	E				Augsburgo	DTV1 237 (pág. do PDF); PL 24 (pág. do PDF); M3 50	
+eu2.29	1556	1556	Filipe II	Carlos V abdica; o filho Filipe II herda Espanha, a Itália espanhola e os Países Baixos.	E	2.39	Filipe II é neto de D. Manuel I e será rei de Portugal em 1580.		Filipe II	HC1 278; DTV1 245 (pág. do PDF); PL 648 (pág. do PDF)	
+eu2.30	1558	1558	Isabel I	Isabel I sobe ao trono de Inglaterra.	E				Isabel I	DTV1 240 (pág. do PDF); PL 648 (pág. do PDF)	
+eu2.31	1562	1562	As guerras de religião	Começam em França as guerras entre católicos e protestantes.	E				huguenotes	DTV1 1 (pág. do PDF); PL 649 (pág. do PDF)	
+eu2.32	1568	1568	A revolta dos Países Baixos	As províncias do norte revoltam-se contra Filipe II.	E	2.66	As Províncias Unidas tornam-se as grandes rivais de Portugal no Oriente e no Brasil.		Países Baixos	HC1 255; DTV1 215 (pág. do PDF); PL 640 (pág. do PDF)	
+eu2.33	1571	1571	Lepanto	Uma armada cristã derrota a frota otomana no golfo de Lepanto.	E				Lepanto	HC1 315; DTV1 211 (pág. do PDF); PL 483 (pág. do PDF)	
+eu2.34	1572	1572	A noite de São Bartolomeu	Milhares de protestantes são mortos em Paris e noutras cidades francesas.	E				Bartolomeu	HC1 244; DTV1 249 (pág. do PDF); PL 649 (pág. do PDF)	
+eu2.35	1580	1580	Os Ensaios	Montaigne publica os primeiros livros dos Ensaios.	E				Montaigne	HC1 261; DE 433	
+eu2.36	1582	1582	O calendário gregoriano	O papa Gregório XIII reforma o calendário: salta-se de 4 para 15 de outubro.	E	2.39	Portugal, já sob Filipe II, adota-o logo nesse mês.		gregoriano	HC1 318; PL 721 (pág. do PDF); M8 41	
+eu2.37	1598	1598	O Édito de Nantes	Henrique IV dá liberdade de culto aos protestantes franceses.	E				Nantes	HC1 246; DTV1 1 (pág. do PDF); PL 650 (pág. do PDF)	
+eu2.38	1600	1600	Sekigahara	A vitória de Tokugawa Ieyasu unifica o Japão.	M	2.30	O xogunato Tokugawa vai expulsar os portugueses do Japão em 1639.		Tokugawa;Sekigahara	DTV1 229 (pág. do PDF); PL 1064 (pág. do PDF)	
+eu2.39	1600	1600	A Companhia Inglesa das Índias	Comerciantes de Londres recebem o exclusivo do comércio com o Oriente.	E	2.66	Ingleses e holandeses começam a disputar aos portugueses o comércio da Ásia.		Companhia das Índias	HC2 0017; M4 352; M8 40	
+eu2.40	1602	1602	A Companhia Holandesa	Nasce a VOC, que vai tirar aos portugueses grande parte do Oriente.	E	2.66 3.63			VOC;Companhia	HC1 4; HC2 0071; DTV1 191 (pág. do PDF)	
+eu2.41	1605	1605	D. Quixote	Cervantes publica a primeira parte do D. Quixote.	E				Quixote;Cervantes	HC1 4; PL 634 (pág. do PDF); M3 184	
+eu2.42	1607	1607	Jamestown	Os ingleses fundam na Virgínia a sua primeira colónia permanente na América.	M				Jamestown	HC1 193; DTV1 279 (pág. do PDF); PL 1192 (pág. do PDF)	
+eu2.43	1609	1609	Galileu e o telescópio	Galileu aponta um telescópio ao céu e vê as luas de Júpiter.	E				Galileu	HC1 265; DTV1 281 (pág. do PDF); PL 635 (pág. do PDF)	
+eu2.44	1609	1609	A expulsão dos mouriscos	Filipe III expulsa de Espanha os descendentes dos muçulmanos.	E				mouriscos	HC1 325; DTV1 245 (pág. do PDF); PL 724 (pág. do PDF)	
+eu2.45	1616	1616	Shakespeare e Cervantes	Morrem, com dias de diferença, Shakespeare e Cervantes.	E				Shakespeare	HC1 7; DTV1 214 (pág. do PDF); PL 634 (pág. do PDF)	
+eu2.46	1618	1618	A Guerra dos Trinta Anos	A defenestração de Praga abre uma guerra que devasta a Europa Central.	E				Trinta Anos	HC1 326; DTV1 8 (pág. do PDF); PL 671 (pág. do PDF)	
+eu3.01	1620	1620	O Mayflower	Puritanos ingleses desembarcam na América do Norte e fundam Plymouth.	M				Mayflower	HC1 194; DTV1 279 (pág. do PDF); PL 707 (pág. do PDF)	
+eu3.02	1624	1624	Richelieu	O cardeal Richelieu torna-se primeiro-ministro de Luís XIII.	E				Richelieu	HC1 277; DTV1 257 (pág. do PDF); PL 651 (pág. do PDF)	
+eu3.03	1632	1632	O Taj Mahal	O imperador mogol Shah Jahan manda erguer o Taj Mahal em memória da mulher.	M				Taj Mahal	DTV1 231 (pág. do PDF)	auto
+eu3.04	1633	1633	Galileu condenado	A Inquisição romana obriga Galileu a renegar o movimento da Terra.	E				Galileu	HC1 277; DTV1 258 (pág. do PDF); PL 635 (pág. do PDF)	
+eu3.05	1637	1637	O Discurso do Método	Descartes publica o Discurso do Método.	E				Descartes	HC1 332; DTV1 281 (pág. do PDF); PL 698 (pág. do PDF)	
+eu3.06	1639	1639	O Japão fecha-se	O xogunato proíbe a entrada de portugueses; só holandeses e chineses podem comerciar, em Nagasáqui.	M	2.30	Acaba quase um século de presença portuguesa no Japão.		Japão;Nagasáqui	HC1 7; DTV1 8 (pág. do PDF); PL 1059 (pág. do PDF)	
+eu3.07	1642	1642	A guerra civil inglesa	O rei Carlos I e o Parlamento entram em guerra.	E				Carlos I;Parlamento	HC1 336; DTV1 261 (pág. do PDF); PL 693 (pág. do PDF)	
+eu3.08	1644	1644	A dinastia Qing	Os manchus tomam Pequim e começa a última dinastia imperial chinesa.	M				manchus;Qing	HC1 7; DTV1 276 (pág. do PDF); PL 1041 (pág. do PDF)	
+eu3.09	1648	1648	A Paz de Vestefália	Acaba a Guerra dos Trinta Anos; Espanha reconhece a independência das Províncias Unidas.	E	3.08	Nesse mesmo ano, uma armada saída do Rio de Janeiro retoma Luanda aos holandeses.		Vestefália	HC1 339; DTV1 255 (pág. do PDF); DTV2 30 (pág. do PDF)	
+eu3.10	1649	1649	Carlos I executado	O rei de Inglaterra é decapitado e Cromwell governa uma república.	E	3.12		Em 1640 Portugal recupera um rei próprio; em 1649 os ingleses executam o seu e só voltam à monarquia em 1660. É o rei restaurado, Carlos II, que casa com Catarina de Bragança em 1662.	Cromwell	HC1 8; DTV1 268 (pág. do PDF); PL 653 (pág. do PDF)	
+eu3.11	1652	1652	O Cabo	A Companhia Holandesa funda uma escala no cabo da Boa Esperança, origem da Cidade do Cabo.	M				Cabo;Van Riebeeck	HC1 8; DTV1 275 (pág. do PDF); PL 654 (pág. do PDF)	
+eu3.12	1659	1659	A Paz dos Pirenéus	França e Espanha fazem a paz.	E	3.11 3.13	Livre da guerra com França, Espanha vira as suas forças contra Portugal; seguem-se Elvas, o Ameixial e Montes Claros.		Pirenéus	HC1 343; DTV1 245 (pág. do PDF); PL 654 (pág. do PDF)	
+eu3.13	1661	1661	Luís XIV governa	Com a morte de Mazarino, Luís XIV passa a governar sozinho.	E				Luís XIV	HC1 280; DTV1 261 (pág. do PDF); PL 654 (pág. do PDF)	
+eu3.14	1666	1666	O incêndio de Londres	Um incêndio destrói o centro de Londres durante quatro dias.	E	3.26		Londres reconstrói-se depois de 1666 sem plano de conjunto; Lisboa, depois de 1755, ganha uma Baixa desenhada de uma só vez, com regras de construção contra os sismos.	Londres;incêndio	HC1 209; DTV1 248 (pág. do PDF); PL 722 (pág. do PDF)	
+eu3.15	1682	1682	Versalhes	Luís XIV instala a corte no palácio de Versalhes.	E	3.21	Mafra, começada em 1717, é a resposta de D. João V aos palácios dos grandes reis da Europa.		Versalhes	DTV1 263 (pág. do PDF); PL 697 (pág. do PDF)	
+eu3.16	1683	1683	Viena salva	Os otomanos cercam Viena pela última vez e são derrotados.	E				Viena	HC1 351; DTV1 210 (pág. do PDF); PL 655 (pág. do PDF)	
+eu3.17	1685	1685	A revogação de Nantes	Luís XIV proíbe o protestantismo em França; milhares de huguenotes fogem.	E				Nantes;huguenotes	HC1 353; DTV1 1 (pág. do PDF); PL 655 (pág. do PDF)	
+eu3.18	1687	1687	Os Principia	Isaac Newton publica as leis do movimento e da gravitação.	E				Newton	HC1 1; DTV1 258 (pág. do PDF); PL 635 (pág. do PDF)	
+eu3.19	1688	1688	A Revolução Gloriosa	Jaime II é afastado e Guilherme de Orange e Maria aceitam a Declaração de Direitos.	E				Revolução Gloriosa	DTV1 271 (pág. do PDF); PL 654 (pág. do PDF)	
+eu3.20	1701	1701	A Guerra da Sucessão de Espanha	Morre sem filhos Carlos II e a Europa entra em guerra pela coroa espanhola.	E	3.18 3.68	Portugal entra na guerra ao lado de Inglaterra; daí nascem o Tratado de Methuen e a entrada dos portugueses em Madrid em 1706.		Sucessão de Espanha	HC1 356; DTV1 270 (pág. do PDF); PL 714 (pág. do PDF)	
+eu3.21	1703	1703	São Petersburgo	Pedro, o Grande, funda a nova capital da Rússia.	E				Petersburgo	DTV1 273 (pág. do PDF); PL 657 (pág. do PDF); DE 338	
+eu3.22	1707	1707	A Grã-Bretanha	Inglaterra e Escócia unem-se num só reino.	E				Escócia	HC1 359; DTV1 271 (pág. do PDF); DTV2 45 (pág. do PDF)	
+eu3.23	1715	1715	Morre Luís XIV	Morre o Rei-Sol depois de setenta e dois anos de reinado.	E				Luís XIV	HC1 16; DTV1 261 (pág. do PDF); PL 655 (pág. do PDF)	
+eu3.24	1740	1740	Frederico II	Frederico II torna-se rei da Prússia e invade a Silésia.	E				Frederico II;Prússia	HC1 280; HC2 0065; DTV1 237 (pág. do PDF)	
+eu3.25	1748	1748	O Espírito das Leis	Montesquieu defende a separação dos poderes.	E				Montesquieu	HC1 277; DTV2 13 (pág. do PDF); DE 445	
+eu3.26	1751	1751	A Enciclopédia	Diderot e d'Alembert começam a publicar a Enciclopédia.	E				Enciclopédia	HC1 4; DTV1 259 (pág. do PDF); DE 25	
+eu3.27	1756	1756	A Guerra dos Sete Anos	Começa uma guerra entre as grandes potências, na Europa, na América e na Índia.	E	3.31	Em 1762 Espanha e França invadem Portugal, aliado da Inglaterra: é a Guerra Fantástica.		Sete Anos	HC1 4; DTV1 8 (pág. do PDF); PL 657 (pág. do PDF)	
+eu3.28	1757	1757	Plassey	A vitória de Clive em Plassey abre a Índia ao domínio britânico.	M				Plassey;Clive	HC1 206; DTV1 285 (pág. do PDF); DTV2 91 (pág. do PDF)	
+eu3.29	1759	1759	Cândido	Voltaire publica Cândido, que leva o herói a Lisboa no dia do terramoto.	E	3.26	O terramoto de 1755 abala a ideia de que tudo corre pelo melhor no melhor dos mundos.		Voltaire;Cândido	HC1 12; DTV1 259 (pág. do PDF); PL 702 (pág. do PDF)	
+eu3.30	1762	1762	O Contrato Social	Rousseau publica O Contrato Social.	E				Rousseau	HC1 4; DTV1 259 (pág. do PDF); DTV2 13 (pág. do PDF)	
+eu3.31	1762	1762	Catarina, a Grande	Catarina II torna-se imperatriz da Rússia.	E				Catarina II	HC1 4; DTV1 285 (pág. do PDF); PL 717 (pág. do PDF)	
+eu3.32	1769	1769	A máquina de Watt	James Watt patenteia uma máquina a vapor mais eficaz.	E				Watt	DTV2 25 (pág. do PDF); PL 744 (pág. do PDF); DE 179	
+eu3.33	1770	1770	Cook na Austrália	James Cook chega à costa oriental da Austrália.	M				Cook	HC1 207; DTV1 281 (pág. do PDF); PL 1246 (pág. do PDF)	
+eu3.34	1773	1773	A Companhia de Jesus extinta	O papa Clemente XIV suprime a ordem dos jesuítas.	E	3.29	Portugal tinha sido o primeiro a expulsá-los, em 1759, seguido da França e de Espanha.		jesuítas;Clemente XIV	HC1 207; DTV1 281 (pág. do PDF); PL 721 (pág. do PDF)	
+eu3.35	1776	1776	A independência americana	As treze colónias inglesas declaram-se independentes.	M				independência	HC1 39; M3 172; M4 98	
+eu3.36	1776	1776	A Riqueza das Nações	Adam Smith publica a sua obra sobre a economia.	E				Adam Smith	DTV2 13 (pág. do PDF); DE 39	
+eu3.37	1781	1781	A Crítica da Razão Pura	Kant publica a sua grande obra de filosofia.	E				Kant	HC1 39; HC2 0063; DTV1 259 (pág. do PDF)	
+eu3.38	1783	1783	O balão	Os irmãos Montgolfier fazem subir um balão de ar quente.	E				Montgolfier	HC1 277; DTV1 281 (pág. do PDF)	
+eu3.39	1789	1789	A Revolução Francesa	A tomada da Bastilha abre uma revolução que derruba o Antigo Regime em França.	E	4.09	As ideias de 1789, chegadas pelos livros e pelos exércitos, estão na origem da revolução do Porto de 1820.		Revolução Francesa;Bastilha	HC1 269; HC2 0048; DTV2 21 (pág. do PDF)	
+eu3.40	1791	1791	A revolta de São Domingos	Os escravos da colónia francesa revoltam-se; nascerá o Haiti.	M				Haiti;São Domingos	DTV2 27 (pág. do PDF); PL 701 (pág. do PDF); TG 174	
+eu3.41	1793	1793	O Terror	Luís XVI é guilhotinado; a França entra em guerra com metade da Europa.	E	3.39	Portugal manda uma divisão combater a França ao lado de Espanha, no Rossilhão.		Luís XVI;guilhotina	HC2 0055; DTV1 262 (pág. do PDF); DTV2 21 (pág. do PDF)	
+eu3.42	1795	1795	O fim da Polónia	A terceira partilha faz desaparecer a Polónia do mapa.	E				Polónia	HC1 4; HC2 0042; DTV1 8 (pág. do PDF)	
+eu3.43	1799	1799	Napoleão no poder	O general Bonaparte toma o poder em França com o golpe do 18 de Brumário.	E				Brumário;Bonaparte	HC2 0058; DTV2 25 (pág. do PDF); PL 722 (pág. do PDF)	
+eu3.44	1804	1804	Napoleão imperador	Napoleão coroa-se imperador dos franceses.	E				Napoleão	HC2 0034; DTV2 17 (pág. do PDF); PL 15 (pág. do PDF)	
+eu3.45	1805	1805	Trafalgar e Austerlitz	Nelson destrói a frota franco-espanhola; Napoleão vence russos e austríacos.	E				Trafalgar;Austerlitz	HC2 0059; DTV2 27 (pág. do PDF); PL 753 (pág. do PDF)	
+eu3.46	1806	1806	O fim do Sacro Império	Francisco II renuncia ao título; acaba o Sacro Império Romano-Germânico.	E				Sacro Império	HC2 0059; PL 689 (pág. do PDF)	
+eu4.01	1808	1808	O Dois de Maio	Madrid revolta-se contra as tropas francesas; começa a guerra de independência espanhola.	E	4.01	Portugal levanta-se também nesse verão, e os ingleses desembarcam em agosto.		Dois de Maio;Madrid	DTV2 37 (pág. do PDF); PL 1219 (pág. do PDF); M4 415	
+eu4.02	1810	1810	As independências da América espanhola	Caracas, Buenos Aires, Bogotá e Santiago criam juntas próprias; em quinze anos a América espanhola torna-se independente.	M	4.11	O Brasil separa-se de Portugal em 1822 sem uma guerra longa e mantendo a monarquia.		independência;juntas	HC1 7; HC2 0059; DTV2 55 (pág. do PDF)	
+eu4.03	1812	1812	A Constituição de Cádis	As Cortes espanholas, cercadas em Cádis, aprovam uma constituição liberal.	E	4.11	A Constituição portuguesa de 1822 segue de perto o modelo de Cádis.		Cádis	HC2 0050; DTV2 37 (pág. do PDF); PL 753 (pág. do PDF)	
+eu4.04	1812	1812	Napoleão na Rússia	A Grande Armée chega a Moscovo e é destruída na retirada.	E				Moscovo;Grande Armée	DTV1 289 (pág. do PDF); DTV2 36 (pág. do PDF); PL 753 (pág. do PDF)	
+eu4.05	1815	1815	Waterloo e Viena	Napoleão é vencido em Waterloo; o Congresso de Viena redesenha a Europa.	E	hd3701 4.06	Em Viena, Portugal aceita limitar o tráfico de escravos; o Brasil é elevado a reino nesse ano.		Waterloo;Congresso de Viena	HC2 0022; DTV1 287 (pág. do PDF); DTV2 35 (pág. do PDF)	
+eu4.06	1821	1821	A independência grega	Os gregos revoltam-se contra o domínio otomano.	E				grega	HC2 0048; DTV2 49 (pág. do PDF); M3 68	
+eu4.07	1823	1823	A Doutrina Monroe	Os Estados Unidos avisam a Europa para não intervir nas Américas.	M				Monroe	HC2 0049; DTV2 55 (pág. do PDF); PL 1202 (pág. do PDF)	
+eu4.08	1825	1825	O primeiro comboio	Abre em Inglaterra a linha Stockton–Darlington, a primeira com locomotivas a vapor.	E	4.27		Portugal tem o seu primeiro comboio em 1856, trinta e um anos depois da Inglaterra e oito depois de Espanha.	Stockton;caminho de ferro	DTV2 45 (pág. do PDF); PL 770 (pág. do PDF)	
+eu4.09	1830	1830	As revoluções de 1830	Paris derruba Carlos X; a Bélgica separa-se da Holanda.	E				1830;Bélgica	HC2 0013; DTV1 262 (pág. do PDF); DTV2 9 (pág. do PDF)	
+eu4.10	1833	1833	A abolição britânica	A Grã-Bretanha abole a escravatura nas suas colónias.	E	4.33		A Grã-Bretanha acaba com a escravatura em 1833; Portugal proíbe o tráfico em 1836, mas só liberta os últimos escravos em 1869.	escravatura	HC2 0037; DTV2 50 (pág. do PDF); PL 824 (pág. do PDF)	
+eu4.11	1837	1837	A rainha Vitória	Vitória sobe ao trono britânico, que ocupará durante sessenta e três anos.	E				Vitória	HC2 0027; DTV2 50 (pág. do PDF); PL 813 (pág. do PDF)	
 eu4.12	1839	1839	A fotografia	Em Paris é apresentado o daguerreótipo.	E				daguerreótipo		a confirmar
-eu4.13	1839	1839	A Guerra do Ópio	A Grã-Bretanha ataca a China para impor o comércio do ópio; Hong Kong passa a britânico.	M	8.06	Macau, português desde o século XVI, fica ao lado de uma Hong Kong britânica.		Ópio;Hong Kong		a confirmar
-eu4.14	1845	1845	A fome na Irlanda	A doença da batata provoca uma fome que mata um milhão de irlandeses e faz emigrar outros tantos.	E				Irlanda;batata		a confirmar
-eu4.15	1848	1848	A Primavera dos Povos	Revoluções em Paris, Viena, Berlim e Milão; Marx e Engels publicam o Manifesto Comunista.	E				1848;Manifesto		a confirmar
-eu4.16	1851	1851	A Grande Exposição	Londres mostra ao mundo a indústria no Palácio de Cristal.	E	4.25	É o ano da Regeneração, que aposta nas obras públicas e na indústria.		Exposição;Palácio de Cristal		a confirmar
-eu4.17	1853	1853	A Guerra da Crimeia	França e Grã-Bretanha combatem a Rússia ao lado dos otomanos.	E				Crimeia		a confirmar
-eu4.18	1859	1859	A Origem das Espécies	Darwin publica a teoria da evolução.	E				Darwin		a confirmar
-eu4.19	1861	1861	A Itália unida	Vítor Manuel II é proclamado rei de Itália.	E	4.52	D. Luís casa no ano seguinte com Maria Pia de Saboia, filha do novo rei de Itália.		Itália;Vítor Manuel		a confirmar
-eu4.20	1861	1861	O fim da servidão russa	O czar Alexandre II liberta os servos.	E				servos;Alexandre II		a confirmar
-eu4.21	1861	1861	A Guerra da Secessão	Os estados do sul dos Estados Unidos separam-se; a guerra acaba em 1865 com a abolição da escravatura.	M				Secessão		a confirmar
-eu4.22	1867	1867	O Capital	Karl Marx publica o primeiro volume de O Capital.	E				Marx		a confirmar
-eu4.23	1868	1868	A Restauração Meiji	O Japão abre-se e começa a modernizar-se à europeia.	M				Meiji		a confirmar
-eu4.24	1869	1869	O canal de Suez	Abre o canal que liga o Mediterrâneo ao mar Vermelho.	M				Suez		a confirmar
-eu4.25	1871	1871	A Alemanha unida e a Comuna	Depois de vencer a França, a Prússia proclama o Império Alemão; Paris revolta-se na Comuna.	E	4.34	As Conferências do Casino são proibidas em junho de 1871, poucas semanas depois do fim da Comuna, que assustara os governos.		Comuna;Império Alemão		a confirmar
-eu4.26	1876	1876	O telefone	Alexander Graham Bell patenteia o telefone.	M				telefone;Bell		a confirmar
-eu4.27	1879	1879	A lâmpada	Edison apresenta uma lâmpada elétrica duradoura.	M				Edison		a confirmar
-eu4.28	1886	1886	O automóvel	Karl Benz patenteia um veículo com motor a gasolina.	E				Benz		a confirmar
-eu4.29	1888	1888	A abolição no Brasil	A Lei Áurea acaba com a escravatura no Brasil, o último país das Américas a fazê-lo.	M	4.33			Lei Áurea;abolição		a confirmar
-eu4.30	1889	1889	A república no Brasil	O imperador D. Pedro II é deposto e o Brasil torna-se república.	M	5.01	O exemplo brasileiro anima os republicanos portugueses, que se revoltam no Porto em 1891.		república;Pedro II		a confirmar
-eu4.31	1889	1889	A torre Eiffel	Paris ergue a torre de ferro para a Exposição Universal.	E				Eiffel		a confirmar
-eu5.01	1890	1890	Bismarck afastado	O jovem Guilherme II demite Bismarck e começa uma política mundial agressiva.	E				Bismarck		a confirmar
-eu5.02	1891	1891	A Rerum Novarum	O papa Leão XIII publica a primeira encíclica sobre a questão operária.	E				Rerum Novarum		a confirmar
-eu5.03	1894	1894	O caso Dreyfus	Um oficial judeu é condenado injustamente por traição; o caso divide a França.	E				Dreyfus		a confirmar
-eu5.04	1895	1895	O cinema	Os irmãos Lumière fazem em Paris a primeira sessão pública de cinema.	E				Lumière		a confirmar
-eu5.05	1896	1896	Os Jogos Olímpicos modernos	Atenas recebe os primeiros Jogos da era moderna.	E				Olímpicos		a confirmar
-eu5.06	1898	1898	O desastre espanhol	Espanha perde Cuba, Porto Rico e as Filipinas para os Estados Unidos.	M	4.40		O Ultimato de 1890 em Portugal e o «desastre» de 1898 em Espanha abalam os dois países ibéricos da mesma maneira: a perda de prestígio colonial alimenta a crítica ao regime.	Cuba;1898		a confirmar
-eu5.07	1899	1899	A Guerra dos Bóeres	A Grã-Bretanha entra em guerra com as repúblicas bóeres da África do Sul.	M	5.05	Para fechar Lourenço Marques aos bóeres, Londres renova em segredo a aliança com Portugal.		bóeres;Transvaal		a confirmar
-eu5.08	1903	1903	O primeiro voo	Os irmãos Wright fazem voar um avião com motor.	M				Wright		a confirmar
-eu5.09	1904	1904	A Entente Cordiale	França e Grã-Bretanha resolvem as suas disputas coloniais.	E				Entente		a confirmar
-eu5.10	1905	1905	A revolução russa de 1905	Depois do Domingo Sangrento, o czar é forçado a aceitar um parlamento.	E				Domingo Sangrento		a confirmar
-eu5.11	1905	1905	A relatividade	Albert Einstein publica a teoria da relatividade restrita.	E				Einstein		a confirmar
-eu5.12	1911	1911	A república chinesa	A revolução de outubro leva à queda do último imperador; a república é proclamada a 1 de janeiro de 1912.	M	5.11		A China proclama a república um ano e três meses depois de Portugal: são duas das primeiras repúblicas do século XX fora das Américas.	China;Sun Yat-sen		a confirmar
-eu5.13	1912	1912	As Guerras Balcânicas	Os Estados balcânicos expulsam os otomanos de quase toda a Europa.	E				Balcânicas		a confirmar
-eu5.14	1914	1914	Sarajevo e a Grande Guerra	O assassínio do herdeiro austríaco desencadeia a guerra entre as grandes potências.	E	5.37 5.44	A guerra chega logo a Angola e a Moçambique, onde os alemães atacam as fronteiras.		Sarajevo;Grande Guerra		a confirmar
-eu5.15	1915	1915	O genocídio arménio	O governo otomano deporta e mata centenas de milhares de arménios.	M				arménios		a confirmar
-eu5.16	1916	1916	Verdun e o Somme	As maiores batalhas da guerra fazem mais de um milhão de baixas.	E	5.20	Portugal entra na guerra em março de 1916, quando a Alemanha lhe declara guerra.		Verdun;Somme		a confirmar
-eu5.17	1917	1917	A Revolução Russa	Os bolcheviques de Lenine tomam o poder em novembro.	E				bolcheviques;Lenine		a confirmar
-eu5.18	1918	1918	O armistício e a pneumónica	A guerra acaba a 11 de novembro; a gripe espanhola mata dezenas de milhões em todo o mundo.	E	5.23	A epidemia mata em Portugal dezenas de milhares de pessoas, no ano de La Lys.		armistício;pneumónica		a confirmar
-eu5.19	1919	1919	O Tratado de Versalhes	Os vencedores impõem a paz à Alemanha.	E	5.40			Versalhes		a confirmar
-eu5.20	1920	1920	A Sociedade das Nações	Começa a funcionar em Genebra a primeira organização internacional para manter a paz.	E				Sociedade das Nações		a confirmar
-eu5.21	1922	1922	A marcha sobre Roma	Mussolini é chamado a governar a Itália.	E	5.34		Quatro anos depois da marcha sobre Roma, um golpe militar acaba em Portugal com a República parlamentar; Espanha tinha caído em ditadura militar em 1923.	Mussolini		a confirmar
-eu5.22	1922	1922	A União Soviética	Nasce a URSS.	E				URSS		a confirmar
-eu5.23	1923	1923	A Turquia de Atatürk	Mustafa Kemal proclama a república turca.	M				Atatürk		a confirmar
-eu5.24	1923	1923	Primo de Rivera	O general Primo de Rivera instaura uma ditadura em Espanha, com o acordo do rei.	E				Primo de Rivera		a confirmar
-eu6.01	1927	1927	Lindbergh	Charles Lindbergh atravessa sozinho o Atlântico de avião.	M	5.29	Cinco anos antes, Gago Coutinho e Sacadura Cabral tinham atravessado o Atlântico Sul.		Lindbergh		a confirmar
-eu6.02	1929	1929	O crash de Wall Street	A queda da bolsa de Nova Iorque abre a Grande Depressão.	M	6.04			Wall Street;Depressão		a confirmar
-eu6.03	1931	1931	A república em Espanha	Afonso XIII parte para o exílio e Espanha torna-se república.	E				Afonso XIII;república espanhola		a confirmar
-eu6.04	1933	1933	Hitler no poder	Hitler é nomeado chanceler e instala em poucos meses uma ditadura.	E	6.09	É o ano da Constituição do Estado Novo.		Hitler		a confirmar
-eu6.05	1936	1936	A Frente Popular	Em França, a esquerda unida chega ao governo.	E				Frente Popular		a confirmar
-eu6.06	1938	1938	Munique	França e Grã-Bretanha deixam Hitler tomar os Sudetas.	E				Munique		a confirmar
-eu6.07	1939	1939	A Segunda Guerra Mundial	A Alemanha invade a Polónia.	E	6.15	Salazar declara logo a neutralidade portuguesa.		Polónia;Segunda Guerra		a confirmar
-eu6.08	1940	1940	A queda de França	Em seis semanas a Alemanha derrota a França; milhares de refugiados fogem para Lisboa.	E	6.16	A Exposição do Mundo Português abre em junho de 1940, nos dias do armistício francês.		França;refugiados		a confirmar
-eu6.09	1941	1941	Pearl Harbor	O Japão ataca a frota americana e os Estados Unidos entram na guerra.	M	6.18	Em dezembro de 1941, tropas australianas e holandesas desembarcam em Timor; os japoneses ocupam-no em 1942.		Pearl Harbor		a confirmar
-eu6.10	1942	1942	Estalinegrado	Começa a batalha que vai virar a guerra a leste.	E				Estalinegrado		a confirmar
-eu6.11	1944	1944	O Dia D	Os Aliados desembarcam na Normandia.	E				Normandia		a confirmar
-eu6.12	1945	1945	O fim da guerra	A Alemanha rende-se em maio; depois de Hiroxima e Nagasáqui, o Japão rende-se em agosto. Nasce a ONU.	M	6.22	Com a vitória das democracias, a oposição portuguesa organiza-se no MUD.		Hiroxima;ONU		a confirmar
-eu6.13	1947	1947	O Plano Marshall	Os Estados Unidos oferecem ajuda à reconstrução da Europa.	E	6.24	Portugal recusa-a primeiro e acaba por aceitá-la em 1949, no ano em que entra na NATO.		Marshall		a confirmar
-eu6.14	1947	1947	A independência da Índia	A Índia e o Paquistão tornam-se independentes.	M	6.29 6.39	A Índia reclama Goa, Damão e Diu; Salazar recusa negociar.		Índia;Nehru		a confirmar
-eu6.15	1948	1948	Israel	É proclamado o Estado de Israel.	M				Israel		a confirmar
-eu6.16	1949	1949	A China comunista	Mao Tsé-Tung proclama a República Popular da China.	M				Mao		a confirmar
-eu6.17	1950	1950	A Guerra da Coreia	A Coreia do Norte invade o Sul.	M				Coreia		a confirmar
-eu6.18	1951	1951	A CECA	Seis países criam a Comunidade Europeia do Carvão e do Aço.	E				CECA		a confirmar
-eu6.19	1953	1953	Morre Estaline	Morre Estaline; três anos depois, Khruschov denuncia os seus crimes.	E				Estaline		a confirmar
-eu6.20	1955	1955	Bandung	Países asiáticos e africanos reúnem-se e condenam o colonialismo.	M	6.30	É o ano em que Portugal entra na ONU, onde a sua política colonial vai ser condenada.		Bandung		a confirmar
-eu6.21	1956	1956	Budapeste e Suez	Os tanques soviéticos esmagam a revolta húngara; França e Grã-Bretanha falham no Suez.	E				Hungria;Suez		a confirmar
-eu6.22	1957	1957	O Tratado de Roma	Seis países fundam a Comunidade Económica Europeia.	E	6.37 7.23	Portugal escolhe primeiro a EFTA, em 1960, e só entra na CEE em 1986.		Tratado de Roma;CEE		a confirmar
-eu6.23	1957	1957	O Sputnik	A União Soviética põe em órbita o primeiro satélite artificial.	M				Sputnik		a confirmar
-eu6.24	1958	1958	De Gaulle	O general De Gaulle volta ao poder e funda a V República.	E				De Gaulle		a confirmar
-eu6.25	1959	1959	A revolução cubana	Fidel Castro toma o poder em Havana.	M				Cuba;Castro		a confirmar
-eu6.26	1960	1960	O Ano de África	Dezassete países africanos tornam-se independentes, entre eles o Congo belga.	M	6.39	Portugal recusa seguir o mesmo caminho; em 1961 começa a guerra em Angola.		Congo;independências		a confirmar
-eu6.27	1961	1961	O Muro de Berlim	A Alemanha de Leste fecha Berlim Ocidental com um muro.	E				Berlim		a confirmar
-eu6.28	1961	1961	Gagarin	Iuri Gagarin é o primeiro homem no espaço.	M				Gagarin		a confirmar
-eu6.29	1962	1962	A independência da Argélia	Depois de oito anos de guerra, a França aceita a independência argelina.	M	6.43		A França sai da Argélia em 1962, depois de oito anos de guerra; Portugal recusa negociar e a sua guerra em África dura até 1974.	Argélia		a confirmar
-eu6.30	1962	1962	A crise dos mísseis	Estados Unidos e União Soviética estão à beira da guerra nuclear por causa de Cuba.	M				mísseis		a confirmar
-eu6.31	1962	1962	O Concílio Vaticano II	Abre o concílio que vai mudar a Igreja católica.	E	6.64	O Concílio dá voz aos católicos portugueses que se opõem à guerra colonial.		Vaticano II		a confirmar
-eu6.32	1963	1963	Kennedy assassinado	O presidente americano é morto em Dallas.	M				Kennedy		a confirmar
-eu6.33	1965	1965	O Vietname	Os Estados Unidos mandam tropas de combate para o Vietname.	M				Vietname		a confirmar
-eu6.34	1967	1967	Os coronéis gregos	Um golpe militar instala uma ditadura na Grécia.	E				Grécia;coronéis		a confirmar
-eu6.35	1968	1968	Maio de 68 e Praga	Estudantes e operários param a França; os tanques soviéticos acabam com a Primavera de Praga.	E	6.48	É o ano em que Marcelo Caetano substitui Salazar.		Maio de 68;Praga		a confirmar
-eu6.36	1969	1969	O Homem na Lua	Neil Armstrong e Buzz Aldrin pisam a Lua.	M				Lua;Apollo		a confirmar
-eu6.37	1973	1973	O choque do petróleo	Os países árabes cortam o petróleo ao Ocidente; acaba o crescimento do pós-guerra.	M				petróleo		a confirmar
-eu6.38	1973	1973	O golpe no Chile	Os militares de Pinochet derrubam o governo de Allende.	M				Pinochet;Allende		a confirmar
-eu6.39	1973	1973	A CEE alarga-se	Reino Unido, Irlanda e Dinamarca entram na CEE.	E	6.60	Portugal tinha assinado em 1972 um acordo comercial com a Comunidade.		CEE		a confirmar
-eu7.01	1974	1974	A queda dos coronéis	Depois do desastre de Chipre, a junta militar grega entrega o poder aos civis.	E	7.01		Portugal, Grécia e Espanha saem das ditaduras em menos de dois anos e por caminhos muito diferentes: um golpe militar seguido de revolução, a queda de uma junta depois de uma derrota, a morte do ditador e uma transição negociada.	Grécia;Chipre		a confirmar
-eu7.02	1975	1975	Morre Franco	Morre o general Franco; Juan Carlos é proclamado rei.	E	7.08	Cinco dias depois, o 25 de Novembro fecha o período revolucionário em Portugal.		Franco;Juan Carlos		a confirmar
-eu7.03	1975	1975	A Acta de Helsínquia	Os países da Europa, os Estados Unidos e o Canadá aceitam as fronteiras e prometem respeitar os direitos humanos.	E				Helsínquia		a confirmar
-eu7.04	1975	1975	O fim da guerra do Vietname	Saigão cai nas mãos do Vietname do Norte.	M				Saigão		a confirmar
-eu7.05	1977	1977	As eleições em Espanha	Os espanhóis votam livremente pela primeira vez desde 1936.	E	7.15	No mesmo ano, Portugal pede a adesão à CEE, em março; Espanha fá-lo em julho.		Espanha;eleições		a confirmar
-eu7.06	1978	1978	João Paulo II	O polaco Karol Wojtyła é eleito papa.	E				João Paulo II		a confirmar
-eu7.07	1979	1979	A revolução iraniana	O xá foge e Khomeini instaura uma república islâmica.	M				Khomeini;Irão		a confirmar
-eu7.08	1979	1979	Margaret Thatcher	Margaret Thatcher chega a primeira-ministra britânica.	E				Thatcher		a confirmar
-eu7.09	1980	1980	O Solidariedade	Os operários de Gdańsk criam um sindicato livre na Polónia comunista.	E				Solidariedade;Gdańsk		a confirmar
-eu7.10	1981	1981	A Grécia na CEE	A Grécia torna-se o décimo membro das Comunidades.	E	7.23			Grécia;CEE		a confirmar
-eu7.11	1981	1981	O 23-F	Um golpe militar falha em Madrid; o rei defende a democracia.	E				golpe;Tejero		a confirmar
+eu4.13	1839	1839	A Guerra do Ópio	A Grã-Bretanha ataca a China para impor o comércio do ópio; Hong Kong passa a britânico.	M	8.06	Macau, português desde o século XVI, fica ao lado de uma Hong Kong britânica.		Ópio;Hong Kong	HC2 0041; DTV2 93 (pág. do PDF); PL 826 (pág. do PDF)	
+eu4.14	1845	1845	A fome na Irlanda	A doença da batata provoca uma fome que mata um milhão de irlandeses e faz emigrar outros tantos.	E				Irlanda;batata	HC2 0002; DTV2 43 (pág. do PDF); PL 745 (pág. do PDF)	
+eu4.15	1848	1848	A Primavera dos Povos	Revoluções em Paris, Viena, Berlim e Milão; Marx e Engels publicam o Manifesto Comunista.	E				1848;Manifesto	HC2 0004; DTV1 28 (pág. do PDF); DTV2 9 (pág. do PDF)	
+eu4.16	1851	1851	A Grande Exposição	Londres mostra ao mundo a indústria no Palácio de Cristal.	E	4.25	É o ano da Regeneração, que aposta nas obras públicas e na indústria.		Exposição;Palácio de Cristal	HC2 0034; DTV2 73 (pág. do PDF); PL 798 (pág. do PDF)	
+eu4.17	1853	1853	A Guerra da Crimeia	França e Grã-Bretanha combatem a Rússia ao lado dos otomanos.	E				Crimeia	HC2 0033; DTV2 70 (pág. do PDF); PL 756 (pág. do PDF)	
+eu4.18	1859	1859	A Origem das Espécies	Darwin publica a teoria da evolução.	E				Darwin	HC2 0031; DTV2 65 (pág. do PDF); PL 1247 (pág. do PDF)	
+eu4.19	1861	1861	A Itália unida	Vítor Manuel II é proclamado rei de Itália.	E	4.52	D. Luís casa no ano seguinte com Maria Pia de Saboia, filha do novo rei de Itália.		Itália;Vítor Manuel	HC1 233; HC2 0017; DTV1 215 (pág. do PDF)	
+eu4.20	1861	1861	O fim da servidão russa	O czar Alexandre II liberta os servos.	E				servos;Alexandre II	HC2 0030; DTV2 53 (pág. do PDF); PL 830 (pág. do PDF)	
+eu4.21	1861	1861	A Guerra da Secessão	Os estados do sul dos Estados Unidos separam-se; a guerra acaba em 1865 com a abolição da escravatura.	M				Secessão	HC2 0030; DTV2 95 (pág. do PDF); PL 1224 (pág. do PDF)	
+eu4.22	1867	1867	O Capital	Karl Marx publica o primeiro volume de O Capital.	E				Marx	HC2 0015; DTV2 49 (pág. do PDF); PL 745 (pág. do PDF)	
+eu4.23	1868	1868	A Restauração Meiji	O Japão abre-se e começa a modernizar-se à europeia.	M				Meiji	HC2 0001; DTV2 117 (pág. do PDF); PL 1065 (pág. do PDF)	
+eu4.24	1869	1869	O canal de Suez	Abre o canal que liga o Mediterrâneo ao mar Vermelho.	M				Suez	HC2 0002; DTV2 73 (pág. do PDF); M5 47	
+eu4.25	1871	1871	A Alemanha unida e a Comuna	Depois de vencer a França, a Prússia proclama o Império Alemão; Paris revolta-se na Comuna.	E	4.34	As Conferências do Casino são proibidas em junho de 1871, poucas semanas depois do fim da Comuna, que assustara os governos.		Comuna;Império Alemão	HC2 0019; DTV1 265 (pág. do PDF); DTV2 9 (pág. do PDF)	
+eu4.26	1876	1876	O telefone	Alexander Graham Bell patenteia o telefone.	M				telefone;Bell	HC2 0015; DTV2 67 (pág. do PDF); PL 744 (pág. do PDF)	
+eu4.27	1879	1879	A lâmpada	Edison apresenta uma lâmpada elétrica duradoura.	M				Edison	HC2 0195; DTV2 67 (pág. do PDF); PL 744 (pág. do PDF)	
+eu4.28	1886	1886	O automóvel	Karl Benz patenteia um veículo com motor a gasolina.	E				Benz	DTV2 67 (pág. do PDF); PL 744 (pág. do PDF); M6 154	
+eu4.29	1888	1888	A abolição no Brasil	A Lei Áurea acaba com a escravatura no Brasil, o último país das Américas a fazê-lo.	M	4.33			Lei Áurea;abolição	HC2 0001; DTV2 65 (pág. do PDF); PL 743 (pág. do PDF)	
+eu4.30	1889	1889	A república no Brasil	O imperador D. Pedro II é deposto e o Brasil torna-se república.	M	5.01	O exemplo brasileiro anima os republicanos portugueses, que se revoltam no Porto em 1891.		república;Pedro II	HC2 0001; DTV2 87 (pág. do PDF); M3 20	
+eu4.31	1889	1889	A torre Eiffel	Paris ergue a torre de ferro para a Exposição Universal.	E				Eiffel	HC2 0147; DTV2 107 (pág. do PDF); M6 132	
+eu5.01	1890	1890	Bismarck afastado	O jovem Guilherme II demite Bismarck e começa uma política mundial agressiva.	E				Bismarck	HC2 0007; DTV2 77 (pág. do PDF); PL 15 (pág. do PDF)	
+eu5.02	1891	1891	A Rerum Novarum	O papa Leão XIII publica a primeira encíclica sobre a questão operária.	E				Rerum Novarum	HC2 0185; DTV2 68 (pág. do PDF); PL 844 (pág. do PDF)	
+eu5.03	1894	1894	O caso Dreyfus	Um oficial judeu é condenado injustamente por traição; o caso divide a França.	E				Dreyfus	HC2 0194; DTV2 65 (pág. do PDF); PL 820 (pág. do PDF)	
+eu5.04	1895	1895	O cinema	Os irmãos Lumière fazem em Paris a primeira sessão pública de cinema.	E				Lumière	HC2 0078; DTV2 67 (pág. do PDF)	
+eu5.05	1896	1896	Os Jogos Olímpicos modernos	Atenas recebe os primeiros Jogos da era moderna.	E				Olímpicos	HC2 0182; PL 968 (pág. do PDF)	
+eu5.06	1898	1898	O desastre espanhol	Espanha perde Cuba, Porto Rico e as Filipinas para os Estados Unidos.	M	4.40		O Ultimato de 1890 em Portugal e o «desastre» de 1898 em Espanha abalam os dois países ibéricos da mesma maneira: a perda de prestígio colonial alimenta a crítica ao regime.	Cuba;1898	HC2 0025; DTV2 67 (pág. do PDF); PL 486 (pág. do PDF)	
+eu5.07	1899	1899	A Guerra dos Bóeres	A Grã-Bretanha entra em guerra com as repúblicas bóeres da África do Sul.	M	5.05	Para fechar Lourenço Marques aos bóeres, Londres renova em segredo a aliança com Portugal.		bóeres;Transvaal	HC2 0021; DTV2 84 (pág. do PDF); PL 759 (pág. do PDF)	
+eu5.08	1903	1903	O primeiro voo	Os irmãos Wright fazem voar um avião com motor.	M				Wright	HC2 0186; DTV2 67 (pág. do PDF); PL 744 (pág. do PDF)	
+eu5.09	1904	1904	A Entente Cordiale	França e Grã-Bretanha resolvem as suas disputas coloniais.	E				Entente	HC2 0021; DTV2 85 (pág. do PDF); PL 761 (pág. do PDF)	
+eu5.10	1905	1905	A revolução russa de 1905	Depois do Domingo Sangrento, o czar é forçado a aceitar um parlamento.	E				Domingo Sangrento	DTV2 113 (pág. do PDF); PL 1651 (pág. do PDF)	
+eu5.11	1905	1905	A relatividade	Albert Einstein publica a teoria da relatividade restrita.	E				Einstein	DTV2 67 (pág. do PDF)	auto
+eu5.12	1911	1911	A república chinesa	A revolução de outubro leva à queda do último imperador; a república é proclamada a 1 de janeiro de 1912.	M	5.11		A China proclama a república um ano e três meses depois de Portugal: são duas das primeiras repúblicas do século XX fora das Américas.	China;Sun Yat-sen	HC1 195; HC2 0014; DTV1 276 (pág. do PDF)	
+eu5.13	1912	1912	As Guerras Balcânicas	Os Estados balcânicos expulsam os otomanos de quase toda a Europa.	E				Balcânicas	HC2 0021; DTV2 9 (pág. do PDF); PL 761 (pág. do PDF)	
+eu5.14	1914	1914	Sarajevo e a Grande Guerra	O assassínio do herdeiro austríaco desencadeia a guerra entre as grandes potências.	E	5.37 5.44	A guerra chega logo a Angola e a Moçambique, onde os alemães atacam as fronteiras.		Sarajevo;Grande Guerra	HC2 0021; DTV1 267 (pág. do PDF); DTV2 9 (pág. do PDF)	
+eu5.15	1915	1915	O genocídio arménio	O governo otomano deporta e mata centenas de milhares de arménios.	M				arménios	HC2 0164; PL 1108 (pág. do PDF)	
+eu5.16	1916	1916	Verdun e o Somme	As maiores batalhas da guerra fazem mais de um milhão de baixas.	E	5.20	Portugal entra na guerra em março de 1916, quando a Alemanha lhe declara guerra.		Verdun;Somme	HC2 0160; DTV2 124 (pág. do PDF); PL 834 (pág. do PDF)	
+eu5.17	1917	1917	A Revolução Russa	Os bolcheviques de Lenine tomam o poder em novembro.	E				bolcheviques;Lenine	HC2 0145; DTV2 103 (pág. do PDF); PL 835 (pág. do PDF)	
+eu5.18	1918	1918	O armistício e a pneumónica	A guerra acaba a 11 de novembro; a gripe espanhola mata dezenas de milhões em todo o mundo.	E	5.23	A epidemia mata em Portugal dezenas de milhares de pessoas, no ano de La Lys.		armistício;pneumónica	HC2 0158; DTV1 211 (pág. do PDF); DTV2 61 (pág. do PDF)	
+eu5.19	1919	1919	O Tratado de Versalhes	Os vencedores impõem a paz à Alemanha.	E	5.40			Versalhes	HC2 0019; DTV2 73 (pág. do PDF); PL 877 (pág. do PDF)	
+eu5.20	1920	1920	A Sociedade das Nações	Começa a funcionar em Genebra a primeira organização internacional para manter a paz.	E				Sociedade das Nações	HC2 0147; DTV2 10 (pág. do PDF); PL 877 (pág. do PDF)	
+eu5.21	1922	1922	A marcha sobre Roma	Mussolini é chamado a governar a Itália.	E	5.34		Quatro anos depois da marcha sobre Roma, um golpe militar acaba em Portugal com a República parlamentar; Espanha tinha caído em ditadura militar em 1923.	Mussolini	HC2 0137; DTV2 141 (pág. do PDF); PL 883 (pág. do PDF)	
+eu5.22	1922	1922	A União Soviética	Nasce a URSS.	E				URSS	HC2 0078; DTV2 10 (pág. do PDF); PL 877 (pág. do PDF)	
+eu5.23	1923	1923	A Turquia de Atatürk	Mustafa Kemal proclama a república turca.	M				Atatürk	DTV2 89 (pág. do PDF); PL 881 (pág. do PDF); M6 343	
+eu5.24	1923	1923	Primo de Rivera	O general Primo de Rivera instaura uma ditadura em Espanha, com o acordo do rei.	E				Primo de Rivera	HC2 0136; DTV2 141 (pág. do PDF); PL 1003 (pág. do PDF)	
+eu6.01	1927	1927	Lindbergh	Charles Lindbergh atravessa sozinho o Atlântico de avião.	M	5.29	Cinco anos antes, Gago Coutinho e Sacadura Cabral tinham atravessado o Atlântico Sul.		Lindbergh	HC2 0140	auto
+eu6.02	1929	1929	O crash de Wall Street	A queda da bolsa de Nova Iorque abre a Grande Depressão.	M	6.04			Wall Street;Depressão	HC2 0085; DTV2 10 (pág. do PDF); PL 15 (pág. do PDF)	
+eu6.03	1931	1931	A república em Espanha	Afonso XIII parte para o exílio e Espanha torna-se república.	E				Afonso XIII;república espanhola	HC2 0015; M7 79; OM2 243	
+eu6.04	1933	1933	Hitler no poder	Hitler é nomeado chanceler e instala em poucos meses uma ditadura.	E	6.09	É o ano da Constituição do Estado Novo.		Hitler	HC2 0110; DTV2 141 (pág. do PDF); PL 15 (pág. do PDF)	
+eu6.05	1936	1936	A Frente Popular	Em França, a esquerda unida chega ao governo.	E				Frente Popular	HC2 0084; DTV2 143 (pág. do PDF); PL 891 (pág. do PDF)	
+eu6.06	1938	1938	Munique	França e Grã-Bretanha deixam Hitler tomar os Sudetas.	E				Munique	HC2 0117; DTV2 133 (pág. do PDF); PL 23 (pág. do PDF)	
+eu6.07	1939	1939	A Segunda Guerra Mundial	A Alemanha invade a Polónia.	E	6.15	Salazar declara logo a neutralidade portuguesa.		Polónia;Segunda Guerra	HC2 0100; DTV2 9 (pág. do PDF); PL 14 (pág. do PDF)	
+eu6.08	1940	1940	A queda de França	Em seis semanas a Alemanha derrota a França; milhares de refugiados fogem para Lisboa.	E	6.16	A Exposição do Mundo Português abre em junho de 1940, nos dias do armistício francês.		França;refugiados	HC2 0002; DTV2 9 (pág. do PDF); PL 23 (pág. do PDF)	
+eu6.09	1941	1941	Pearl Harbor	O Japão ataca a frota americana e os Estados Unidos entram na guerra.	M	6.18	Em dezembro de 1941, tropas australianas e holandesas desembarcam em Timor; os japoneses ocupam-no em 1942.		Pearl Harbor	DTV2 189 (pág. do PDF); PL 912 (pág. do PDF)	
+eu6.10	1942	1942	Estalinegrado	Começa a batalha que vai virar a guerra a leste.	E				Estalinegrado	HC2 0106; DTV2 203 (pág. do PDF); PL 914 (pág. do PDF)	
+eu6.11	1944	1944	O Dia D	Os Aliados desembarcam na Normandia.	E				Normandia	HC2 0101; PL 928 (pág. do PDF); M7 8	
+eu6.12	1945	1945	O fim da guerra	A Alemanha rende-se em maio; depois de Hiroxima e Nagasáqui, o Japão rende-se em agosto. Nasce a ONU.	M	6.22	Com a vitória das democracias, a oposição portuguesa organiza-se no MUD.		Hiroxima;ONU	HC2 0077; DTV1 29 (pág. do PDF); DTV2 10 (pág. do PDF)	
+eu6.13	1947	1947	O Plano Marshall	Os Estados Unidos oferecem ajuda à reconstrução da Europa.	E	6.24	Portugal recusa-a primeiro e acaba por aceitá-la em 1949, no ano em que entra na NATO.		Marshall	DTV2 209 (pág. do PDF); PL 1074 (pág. do PDF); M7 153	
+eu6.14	1947	1947	A independência da Índia	A Índia e o Paquistão tornam-se independentes.	M	6.29 6.39	A Índia reclama Goa, Damão e Diu; Salazar recusa negociar.		Índia;Nehru	HC1 195; HC2 0126; DTV1 224 (pág. do PDF)	
+eu6.15	1948	1948	Israel	É proclamado o Estado de Israel.	M				Israel	DTV1 41 (pág. do PDF); DTV2 10 (pág. do PDF); PL 1258 (pág. do PDF)	
+eu6.16	1949	1949	A China comunista	Mao Tsé-Tung proclama a República Popular da China.	M				Mao	HC2 0085; DTV2 229 (pág. do PDF); PL 1352 (pág. do PDF)	
+eu6.17	1950	1950	A Guerra da Coreia	A Coreia do Norte invade o Sul.	M				Coreia	HC2 0203; DTV2 10 (pág. do PDF); PL 1258 (pág. do PDF)	
+eu6.18	1951	1951	A CECA	Seis países criam a Comunidade Europeia do Carvão e do Aço.	E				CECA	DTV2 247 (pág. do PDF); PL 1287 (pág. do PDF); M5 345	
+eu6.19	1953	1953	Morre Estaline	Morre Estaline; três anos depois, Khruschov denuncia os seus crimes.	E				Estaline	HC2 0077; DTV2 191 (pág. do PDF); PL 839 (pág. do PDF)	
+eu6.20	1955	1955	Bandung	Países asiáticos e africanos reúnem-se e condenam o colonialismo.	M	6.30	É o ano em que Portugal entra na ONU, onde a sua política colonial vai ser condenada.		Bandung	HC2 0083; DTV2 171 (pág. do PDF); PL 1258 (pág. do PDF)	
+eu6.21	1956	1956	Budapeste e Suez	Os tanques soviéticos esmagam a revolta húngara; França e Grã-Bretanha falham no Suez.	E				Hungria;Suez	HC2 0077; DTV2 141 (pág. do PDF); PL 914 (pág. do PDF)	
+eu6.22	1957	1957	O Tratado de Roma	Seis países fundam a Comunidade Económica Europeia.	E	6.37 7.23	Portugal escolhe primeiro a EFTA, em 1960, e só entra na CEE em 1986.		Tratado de Roma;CEE	HC2 0084; DTV2 151 (pág. do PDF); PL 950 (pág. do PDF)	
+eu6.23	1957	1957	O Sputnik	A União Soviética põe em órbita o primeiro satélite artificial.	M				Sputnik	HC2 0074; DTV2 275 (pág. do PDF); PL 1273 (pág. do PDF)	
+eu6.24	1958	1958	De Gaulle	O general De Gaulle volta ao poder e funda a V República.	E				De Gaulle	DTV2 221 (pág. do PDF); PL 984 (pág. do PDF); M7 229	
+eu6.25	1959	1959	A revolução cubana	Fidel Castro toma o poder em Havana.	M				Cuba;Castro	HC2 0108; DTV2 230 (pág. do PDF); PL 320 (pág. do PDF)	
+eu6.26	1960	1960	O Ano de África	Dezassete países africanos tornam-se independentes, entre eles o Congo belga.	M	6.39	Portugal recusa seguir o mesmo caminho; em 1961 começa a guerra em Angola.		Congo;independências	DTV2 220 (pág. do PDF); PL 1154 (pág. do PDF); M3 81	
+eu6.27	1961	1961	O Muro de Berlim	A Alemanha de Leste fecha Berlim Ocidental com um muro.	E				Berlim	DTV2 153 (pág. do PDF); PL 26 (pág. do PDF); M1 301	
+eu6.28	1961	1961	Gagarin	Iuri Gagarin é o primeiro homem no espaço.	M				Gagarin	DTV2 275 (pág. do PDF); PL 1306 (pág. do PDF)	
+eu6.29	1962	1962	A independência da Argélia	Depois de oito anos de guerra, a França aceita a independência argelina.	M	6.43		A França sai da Argélia em 1962, depois de oito anos de guerra; Portugal recusa negociar e a sua guerra em África dura até 1974.	Argélia	HC2 0200; DTV2 223 (pág. do PDF); PL 1120 (pág. do PDF)	
+eu6.30	1962	1962	A crise dos mísseis	Estados Unidos e União Soviética estão à beira da guerra nuclear por causa de Cuba.	M				mísseis	HC2 0084; DTV2 241 (pág. do PDF); PL 1272 (pág. do PDF)	
+eu6.31	1962	1962	O Concílio Vaticano II	Abre o concílio que vai mudar a Igreja católica.	E	6.64	O Concílio dá voz aos católicos portugueses que se opõem à guerra colonial.		Vaticano II	DTV2 276 (pág. do PDF); PL 555 (pág. do PDF); RR 980	
+eu6.32	1963	1963	Kennedy assassinado	O presidente americano é morto em Dallas.	M				Kennedy	DTV2 221 (pág. do PDF); PL 1259 (pág. do PDF); M6 209	
+eu6.33	1965	1965	O Vietname	Os Estados Unidos mandam tropas de combate para o Vietname.	M				Vietname	HC2 0107; DTV2 223 (pág. do PDF); PL 1073 (pág. do PDF)	
+eu6.34	1967	1967	Os coronéis gregos	Um golpe militar instala uma ditadura na Grécia.	E				Grécia;coronéis	HC2 0107; DTV2 229 (pág. do PDF); PL 138 (pág. do PDF)	
+eu6.35	1968	1968	Maio de 68 e Praga	Estudantes e operários param a França; os tanques soviéticos acabam com a Primavera de Praga.	E	6.48	É o ano em que Marcelo Caetano substitui Salazar.		Maio de 68;Praga	HC2 0071; DTV2 282 (pág. do PDF); PL 938 (pág. do PDF)	
+eu6.36	1969	1969	O Homem na Lua	Neil Armstrong e Buzz Aldrin pisam a Lua.	M				Lua;Apollo	HC2 0083; DTV2 193 (pág. do PDF); PL 1072 (pág. do PDF)	
+eu6.37	1973	1973	O choque do petróleo	Os países árabes cortam o petróleo ao Ocidente; acaba o crescimento do pós-guerra.	M				petróleo	DTV2 289 (pág. do PDF); PL 1263 (pág. do PDF); M1 58	
+eu6.38	1973	1973	O golpe no Chile	Os militares de Pinochet derrubam o governo de Allende.	M				Pinochet;Allende	DTV2 279 (pág. do PDF); PL 1307 (pág. do PDF); M8 129	
+eu6.39	1973	1973	A CEE alarga-se	Reino Unido, Irlanda e Dinamarca entram na CEE.	E	6.60	Portugal tinha assinado em 1972 um acordo comercial com a Comunidade.		CEE	HC2 0084; DTV2 192 (pág. do PDF); PL 1284 (pág. do PDF)	
+eu7.01	1974	1974	A queda dos coronéis	Depois do desastre de Chipre, a junta militar grega entrega o poder aos civis.	E	7.01		Portugal, Grécia e Espanha saem das ditaduras em menos de dois anos e por caminhos muito diferentes: um golpe militar seguido de revolução, a queda de uma junta depois de uma derrota, a morte do ditador e uma transição negociada.	Grécia;Chipre	DTV1 7 (pág. do PDF); DTV2 243 (pág. do PDF); PL 123 (pág. do PDF)	
+eu7.02	1975	1975	Morre Franco	Morre o general Franco; Juan Carlos é proclamado rei.	E	7.08	Cinco dias depois, o 25 de Novembro fecha o período revolucionário em Portugal.		Franco;Juan Carlos	HC2 0141; DTV2 163 (pág. do PDF); PL 26 (pág. do PDF)	
+eu7.03	1975	1975	A Acta de Helsínquia	Os países da Europa, os Estados Unidos e o Canadá aceitam as fronteiras e prometem respeitar os direitos humanos.	E				Helsínquia	PL 1272 (pág. do PDF); RR 1019	
+eu7.04	1975	1975	O fim da guerra do Vietname	Saigão cai nas mãos do Vietname do Norte.	M				Saigão	DTV2 290 (pág. do PDF); PL 1453 (pág. do PDF)	
+eu7.05	1977	1977	As eleições em Espanha	Os espanhóis votam livremente pela primeira vez desde 1936.	E	7.15	No mesmo ano, Portugal pede a adesão à CEE, em março; Espanha fá-lo em julho.		Espanha;eleições	HC1 271; HC2 0110; PL 26 (pág. do PDF)	
+eu7.06	1978	1978	João Paulo II	O polaco Karol Wojtyła é eleito papa.	E				João Paulo II	PL 1376 (pág. do PDF); M8 23	
+eu7.07	1979	1979	A revolução iraniana	O xá foge e Khomeini instaura uma república islâmica.	M				Khomeini;Irão	HC2 0165; DTV2 230 (pág. do PDF); PL 925 (pág. do PDF)	
+eu7.08	1979	1979	Margaret Thatcher	Margaret Thatcher chega a primeira-ministra britânica.	E				Thatcher	PL 1343 (pág. do PDF)	auto
+eu7.09	1980	1980	O Solidariedade	Os operários de Gdańsk criam um sindicato livre na Polónia comunista.	E				Solidariedade;Gdańsk	PL 1422 (pág. do PDF); M1 401; M2 369	
+eu7.10	1981	1981	A Grécia na CEE	A Grécia torna-se o décimo membro das Comunidades.	E	7.23			Grécia;CEE	HC2 0141; DTV2 230 (pág. do PDF); PL 24 (pág. do PDF)	
+eu7.11	1981	1981	O 23-F	Um golpe militar falha em Madrid; o rei defende a democracia.	E				golpe;Tejero	HC2 0142; M3 198; M5 85	
 eu7.12	1985	1985	Gorbachev	Mikhail Gorbachev chega ao poder na União Soviética.	E				Gorbachev		a confirmar
-eu7.13	1986	1986	Chernobil	Explode um reator da central nuclear de Chernobil, na Ucrânia soviética.	E				Chernobil		a confirmar
-eu7.14	1986	1986	O Ato Único Europeu	Os doze decidem criar um mercado interno sem fronteiras.	E	7.23	É assinado semanas depois da entrada de Portugal e de Espanha.		Ato Único		a confirmar
-eu7.15	1989	1989	A queda do Muro	O Muro de Berlim abre-se a 9 de novembro e os regimes comunistas caem um a um.	E				Muro;Berlim		a confirmar
-eu7.16	1990	1990	A Alemanha reunificada	A RDA junta-se à República Federal.	E				reunificação		a confirmar
-eu7.17	1991	1991	O fim da URSS	A União Soviética desfaz-se em quinze Estados.	E				URSS		a confirmar
-eu7.18	1991	1991	A guerra na Jugoslávia	A Eslovénia e a Croácia declaram a independência e começam as guerras jugoslavas.	E				Jugoslávia		a confirmar
-eu7.19	1992	1992	Barcelona e Sevilha	Espanha recebe os Jogos Olímpicos de Barcelona e a Exposição Universal de Sevilha.	E	8.03	Lisboa terá a sua exposição mundial seis anos depois.		Barcelona;Sevilha		a confirmar
+eu7.13	1986	1986	Chernobil	Explode um reator da central nuclear de Chernobil, na Ucrânia soviética.	E				Chernobil	HC2 0075; PL 1408 (pág. do PDF); 20A 28	
+eu7.14	1986	1986	O Ato Único Europeu	Os doze decidem criar um mercado interno sem fronteiras.	E	7.23	É assinado semanas depois da entrada de Portugal e de Espanha.		Ato Único	M7 237	auto
+eu7.15	1989	1989	A queda do Muro	O Muro de Berlim abre-se a 9 de novembro e os regimes comunistas caem um a um.	E				Muro;Berlim	HC2 0087; M1 299; M2 303	
+eu7.16	1990	1990	A Alemanha reunificada	A RDA junta-se à República Federal.	E				reunificação	HC2 0091; RR 1059; 20A 223	
+eu7.17	1991	1991	O fim da URSS	A União Soviética desfaz-se em quinze Estados.	E				URSS	HC2 0074; PL 1451 (pág. do PDF); M7 12	
+eu7.18	1991	1991	A guerra na Jugoslávia	A Eslovénia e a Croácia declaram a independência e começam as guerras jugoslavas.	E				Jugoslávia	HC2 0091; PL 1451 (pág. do PDF); M7 292	
+eu7.19	1992	1992	Barcelona e Sevilha	Espanha recebe os Jogos Olímpicos de Barcelona e a Exposição Universal de Sevilha.	E	8.03	Lisboa terá a sua exposição mundial seis anos depois.		Barcelona;Sevilha	M1 79; M2 300; M3 19	
 eu7.20	1994	1994	Mandela presidente	A África do Sul vota sem distinção de raça; Nelson Mandela é eleito.	M				Mandela		a confirmar
-eu7.21	1994	1994	O túnel da Mancha	Abre o túnel ferroviário entre França e Inglaterra.	E				Mancha		a confirmar
-eu8.01	1995	1995	Schengen	Abrem-se as fronteiras entre sete países, Portugal incluído.	E				Schengen		a confirmar
+eu7.21	1994	1994	O túnel da Mancha	Abre o túnel ferroviário entre França e Inglaterra.	E				Mancha	RR 559	auto
+eu8.01	1995	1995	Schengen	Abrem-se as fronteiras entre sete países, Portugal incluído.	E				Schengen	20A 57	auto
 eu8.02	1995	1995	Srebrenica	Forças sérvias da Bósnia matam mais de oito mil homens e rapazes muçulmanos.	E				Srebrenica		a confirmar
 eu8.03	1997	1997	Hong Kong chinesa	A Grã-Bretanha devolve Hong Kong à China.	M	8.06	Dois anos depois, Portugal entrega Macau, com a mesma fórmula de «um país, dois sistemas».		Hong Kong		a confirmar
-eu8.04	1999	1999	O euro nasce	Onze países, Portugal incluído, adotam o euro nas contas; as notas e moedas chegam em 2002.	E	8.09			euro		a confirmar
-eu8.05	2001	2001	O 11 de Setembro	Atentados destroem as torres gémeas de Nova Iorque.	M				Nova Iorque;atentados		a confirmar
-eu8.06	2003	2003	A guerra do Iraque	Os Estados Unidos e aliados invadem o Iraque.	M				Iraque;Açores		a confirmar
-eu8.07	2004	2004	O alargamento a leste	Dez países, na maioria do antigo bloco soviético, entram na União Europeia.	E				alargamento		a confirmar
-eu8.08	2008	2008	A crise financeira	A falência do banco Lehman Brothers abre a maior crise económica desde 1929.	M	8.14			Lehman;crise		a confirmar
+eu8.04	1999	1999	O euro nasce	Onze países, Portugal incluído, adotam o euro nas contas; as notas e moedas chegam em 2002.	E	8.09			euro	HC1 30; HC2 0140; DTV1 35 (pág. do PDF)	
+eu8.05	2001	2001	O 11 de Setembro	Atentados destroem as torres gémeas de Nova Iorque.	M				Nova Iorque;atentados	PL 1193 (pág. do PDF); M6 245; 20A 166	
+eu8.06	2003	2003	A guerra do Iraque	Os Estados Unidos e aliados invadem o Iraque.	M				Iraque;Açores	M8 28; RR 599	
+eu8.07	2004	2004	O alargamento a leste	Dez países, na maioria do antigo bloco soviético, entram na União Europeia.	E				alargamento	M7 25; RR 1059	
+eu8.08	2008	2008	A crise financeira	A falência do banco Lehman Brothers abre a maior crise económica desde 1929.	M	8.14			Lehman;crise	M7 219; M8 128; RR 118	
 eu8.09	2010	2010	A crise do euro	A Grécia e a Irlanda pedem ajuda externa.	E	8.14		A Grécia e a Irlanda pedem ajuda em 2010; Portugal em 2011. Os três vivem anos de austeridade sob vigilância da troika.	Grécia;resgate		a confirmar
 eu8.10	2011	2011	A Primavera Árabe	Revoltas derrubam os ditadores da Tunísia, do Egito e da Líbia.	M				Primavera Árabe		a confirmar
 eu8.11	2014	2014	A Crimeia	A Rússia anexa a Crimeia, que pertencia à Ucrânia.	E				Crimeia		a confirmar
