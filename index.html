@@ -1700,11 +1700,11 @@ let SER=null;
 function prepSeries(){
   if(SER||typeof SERIES==='undefined') return SER;
   const byK=new Map(); for(const m of M) byK.set(rkey(m),m);
-  const S=SERIES.s.map(([id,fam,tit,txt,sab,ordem,mem,um,varios,osm])=>{ const ms=[];
+  const S=SERIES.s.map(([id,fam,tit,txt,sab,ordem,mem,um,varios,osm,lig])=>{ const ms=[];
     for(const x of mem){ const k=Array.isArray(x)?x[0]:x, m=byK.get(k); if(m) ms.push({m,ex:Array.isArray(x)?x[1]:null}); }
     // do campo: os que só estão no OpenStreetMap (moinhos, espigueiros, eiras…), sem ficha
     const os=(osm||[]).map(([lat,lon,nome])=>({lat,lon,nome:nome||(um?um[0].toUpperCase()+um.slice(1):'')}));
-    return {id,fam,tit,txt,sab,ordem,ms,um,varios,os}; }).filter(s=>s.ms.length||s.os.length);
+    return {id,fam,tit,txt,sab,ordem,ms,um,varios,os,lig}; }).filter(s=>s.ms.length||s.os.length);
   const de=new Map(); S.forEach(s=>s.ms.forEach((o,i)=>{ if(!de.has(o.m)) de.set(o.m,[]); de.get(o.m).push({s,i,ex:o.ex}); }));
   const V=SERIES.v.map(([nome,conc,lat,lon,tem,p])=>{ const v={nome,conc,lat,lon,tem,p};
     for(const c of ['pelourinho','camara','matriz','misericordia','castelo']) v[c]=(p[c]||[]).map(k=>byK.get(k)).filter(Boolean);
@@ -1732,7 +1732,7 @@ function seriesCard(m){
   if(v) h+=`<div class="lenda ser">${kitHtml(v)}</div>`;
   if(l.length) h+=`<div class="lenda ser"><div class="lk">Faz parte ${l.length>1?'das séries':'da série'}</div><ul class="serl">${l.map(o=>{ const n=o.s.ms.length, vs=vistos(o.s.ms.map(x=>x.m));
       return `<li><b>${o.s.fam==='igrejas'?esc(SERIES.f.igrejas)+': ':''}${esc(o.s.tit)}</b>${typeof o.ex==='string'?' ('+esc(o.ex)+')':''} · ${o.s.ordem==='caminho'&&o.ex!=null?'ao km '+o.ex+' do caminho, que tem '+n+' sítios':n+' no país'+(o.s.ordem==='norte-sul'?', este é o n.º '+(o.i+1)+' de norte para sul':'')}${vs?' · já viste '+vs:''} · <a href="series/${o.s.id}/">ver a série</a></li>`; }).join('')}</ul>
-    <details><summary>${esc(l[0].s.tit)}: porquê uma série?</summary><div>${esc(l[0].s.txt)}</div>${l[0].s.sab?`<div class="gs"><b>Sabias que…</b> ${esc(l[0].s.sab)}</div>`:''}</details></div>`;
+    <details><summary>${esc(l[0].s.tit)}: porquê uma série?</summary><div>${esc(l[0].s.txt)}</div>${l[0].s.sab?`<div class="gs"><b>Sabias que…</b> ${esc(l[0].s.sab)}</div>`:''}${l[0].s.lig?`<div class="gs">Proposto por ${esc(l[0].s.lig[1])}: <a href="${esc(l[0].s.lig[0])}" target="_blank" rel="noopener nofollow">ver no site oficial</a></div>`:''}</details></div>`;
   return h;
 }
 // um sítio do campo que só está no OpenStreetMap: mostra-o no mapa

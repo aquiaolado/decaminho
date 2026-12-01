@@ -67,7 +67,7 @@ def main():
             extra = m.get('km', m.get('ano', m.get('nota')))  # nota: porque está na série (Igrejas fora do comum, 19 nov 2026)
             mem.append([c, extra] if extra is not None else c)
         ser.append([x['id'].replace('serie-', ''), x['familia'], x['titulo'], x['texto'], x.get('sabias') or '', x['ordem'], mem,
-                    x.get('um', ''), x.get('varios', ''), osm])
+                    x.get('um', ''), x.get('varios', ''), osm] + ([x['ligacao']] if x.get('ligacao') else []))
     vil = []
     for v in S['vilas']:
         p, q = v['pecas'], {}

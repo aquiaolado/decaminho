@@ -276,6 +276,7 @@ def series_paginas(M, PORQUE):
         return best or 'Sem concelho'
     for sid, fam, tit, txt, sab, ordem, mem, um, varios, *resto in S['s']:
         osm = resto[0] if resto else []
+        lig_of = resto[1] if len(resto) > 1 else None
         ms = []
         for x in mem:
             k, ex = (x[0], x[1]) if isinstance(x, list) else (x, None)
@@ -287,6 +288,7 @@ def series_paginas(M, PORQUE):
         desc = f'{tit}: {tot} {varios if tot != 1 else um} em Portugal, ' + ('pela ordem do caminho.' if ordem == 'caminho' else 'pela ordem dos acontecimentos.' if ordem == 'data' else 'de norte para sul.') + ' ' + txt[:160].rsplit(' ', 1)[0] + '…'
         corpo = [f'<h2>{e(tit)}</h2>', f'<p class="lead">{e(txt)}</p>']
         if sab: corpo.append(f'<div class="card"><p><b>Sabias que…</b> {e(sab)}</p></div>')
+        if lig_of: corpo.append(f'<p>Proposto por {e(lig_of[1])}: <a href="{e(lig_of[0])}" rel="noopener nofollow">ver a rota no site oficial</a>.</p>')
         if ms: corpo.append(f'<p>{len(ms)} {e(varios if len(ms) != 1 else um)} no inventário do património, ' + ('pela ordem do caminho (km aproximado desde o início).' if ordem == 'caminho' else 'pela ordem dos acontecimentos.' if ordem == 'data' else 'de norte para sul.')
                      + ' Vais de um sítio a outro? No mapa, a <a href="../../#mapa">caderneta da ida</a> diz quantos tens pelo caminho.</p>')
         corpo.append('<ol>')
