@@ -487,7 +487,7 @@ function contaPasseio(a,salt){ try{ if(location.protocol!=='https:'||!P||localSt
   if(!(navigator.sendBeacon&&navigator.sendBeacon(u))) fetch(u,{method:'POST',keepalive:true}); }catch(x){} }
 function rota(){ const h=decodeURIComponent(location.hash.slice(1));
   if(seguir!=null||ENSAIO) parar();
-  if(/^(osm-r\d+|tdp-gr-\d+)$/.test(h)) abrir(h);
+  if(/^(osm-r\d+|tdp-gr-\d+|ac-[a-z0-9]+)$/.test(h)) abrir(h);
   else if(/^pe-[a-z0-9-]+$/.test(h)) abrirPasseio(h.slice(3));
   else { $('vficha').hidden=true; $('vlista').hidden=false; document.title=(h==='cidade'?'Passeios a pé na cidade':'Percursos pedestres')+' · De Caminho'; if(map){ map.remove(); map=null; } mudarTipo(h==='cidade'?'pe':'tr'); } }
 window.addEventListener('hashchange',rota); rota();
