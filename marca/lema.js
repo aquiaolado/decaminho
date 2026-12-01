@@ -69,3 +69,21 @@
     history.replaceState(history.state, '', location.pathname + (q === '?' ? '' : q) + location.hash);
   } catch (e) {}
 })();
+
+// Contagem semanal de regresso (1 dez 2026, aprovada pelo Paulo): uma vez por semana, um só número sem identificador:
+// «regresso-1» (1.ª semana em que este aparelho aparece), «regresso-2» (2.ª a 4.ª) ou «regresso-5» (5.ª ou mais). A lista das semanas
+// fica só no aparelho (dc_semanas) e nunca é enviada. Desliga-se com «Não contar as minhas visitas» (Privacidade).
+(function () {
+  try {
+    var me = document.currentScript && document.currentScript.src;
+    if (!me || location.protocol !== 'https:' || localStorage.getItem('dc_nao_contar') === '1') return;
+    var d = new Date(), t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7));
+    var sem = t.getUTCFullYear() + 'W' + Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 864e5 + 1) / 7);
+    var l = []; try { l = JSON.parse(localStorage.getItem('dc_semanas') || '[]'); } catch (e) {}
+    if (!Array.isArray(l) || l.indexOf(sem) >= 0) return;
+    l.push(sem); localStorage.setItem('dc_semanas', JSON.stringify(l.slice(-60)));
+    var u = me.replace(/marca\/lema\.js(\?.*)?$/, 'contar.php?e=regresso-' + (l.length >= 5 ? '5' : l.length >= 2 ? '2' : '1'));
+    if (!(navigator.sendBeacon && navigator.sendBeacon(u))) fetch(u, { method: 'POST', keepalive: true });
+  } catch (e) {}
+})();

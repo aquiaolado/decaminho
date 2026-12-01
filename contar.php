@@ -11,7 +11,7 @@
 // Os totais ficam em contagem/AAAA-MM-DD.json (pasta fechada ao público pelo .htaccess dela).
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
-$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos', 'percurso', 'conto', 'vidafe', 'seg-perto', 'seg-combina', 'seg-continua', 'seg-falta', 'chega-f', 'chega-r', 'chega-s', 'chega-c', 'chega-q', 'chega-k', 'escola', 'fuiali', 'instalar'];  // percurso: «Fazer este percurso» (18 nov 2026)
+$PERMITIDOS = ['visita', 'viagem', 'passeio', 'ida', 'paragem', 'selo', 'partilha', 'ouvir', 'rua', 'epoca', 'palavra', 'santos', 'percurso', 'conto', 'vidafe', 'seg-perto', 'seg-combina', 'seg-continua', 'seg-falta', 'chega-f', 'chega-r', 'chega-s', 'chega-c', 'chega-q', 'chega-k', 'escola', 'fuiali', 'instalar', 'regresso-1', 'regresso-2', 'regresso-5'];  // regresso-*: contagem semanal de regresso (1 dez 2026): 1.ª semana / 2–4 / 5+  // percurso: «Fazer este percurso» (18 nov 2026)
 $PASTA = __DIR__ . '/contagem';
 
 // passeios e percursos feitos (18 nov 2026, pedido do Paulo: «sedimentar» os passeios pelo uso). Só totais, nunca a pessoa:
