@@ -97,6 +97,10 @@ order = sorted(range(len(ev)), key=lambda i: (ev[i][6], ev[i][0]))
 ev = [ev[i] for i in order]
 POS = {rows[i]['id']: n for n, i in enumerate(order)}   # id -> posição na lista ordenada
 js = 'const ev=' + json.dumps(ev, ensure_ascii=False) + ';'
+# domínios (1/12/2026, dominios.py): um algarismo por momento, na ordem de ev
+from dominios import dominio
+_DR = {r['id']: dominio(r['titulo'], r['texto'], r['desenho'], r['id']) for r in rows}
+js += '\nconst DOM="' + ''.join(str(_DR[rows[i]['id']]) for i in order) + '";'
 # séries temáticas (series.tsv, 30/11/2026): percursos guiados; os momentos vão como posições em ev
 SER = []
 if os.path.exists('series.tsv'):
@@ -116,9 +120,10 @@ if os.path.exists('europa.tsv'):
         EU.append([int(r['ano']), r['data'], r['titulo'], r['texto'], r['regiao'], [POS[x] for x in lk], r['nota_liga'], r['comparar'], r['livros'].replace('~', ''), {'auto': 1, 'a confirmar': 2}.get(r['estado'] or '', 0)])
     EU.sort(key=lambda x: x[0])
 js += '\nconst EU=' + json.dumps(EU, ensure_ascii=False) + ';'
+js += '\nconst DOMEU="' + ''.join(str(dominio(u[2], u[3])) for u in EU) + '";'
 p = '../index.html'
 h = io.open(p, encoding='utf-8').read()
-h = re.sub(r'^const (SERIES|EU)=.*;\n', '', h, flags=re.M)
+h = re.sub(r'^const (SERIES|EU|DOM|DOMEU)=.*;\n', '', h, flags=re.M)
 h2, n = re.subn(r'^const ev=\[\[.*?\]\];$', lambda m: js, h, count=1, flags=re.M | re.S)
 assert n == 1
 io.open(p, 'w', encoding='utf-8', newline='\n').write(h2)
