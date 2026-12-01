@@ -15,6 +15,12 @@ arte, n = {}, {}
 fa = pathlib.Path(sys.argv[1]).with_name('factos_arte.json')
 if fa.exists():
     A = json.load(open(fa, encoding='utf-8'))['lugares']
+    # 1 dez 2026: factos do guia de jardins e geomonumentos de Lisboa (sem Q: chave «nome|concelho»)
+    fg = fa.with_name('factos_guia_lisboa.json')
+    if fg.exists():
+        A += [dict(a, q=a.get('q', '')) for a in json.load(open(fg, encoding='utf-8'))['lugares']]
+        # o nome do Jardim da Estrela na lista principal vem da Wikidata
+        A += [dict(a, q='Q10306236', nome='Jardim Guerra Junqueiro, também designado Jardim da Estrela') for a in A if a['nome'] == 'Jardim da Estrela']
     for a in A: n[a['q']] = n.get(a['q'], 0) + 1
     for a in A:
         k = a['q'] + '|' + a['nome'] if a['q'] else a['nome'] + '|' + a['concelho']

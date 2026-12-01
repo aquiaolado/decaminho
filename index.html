@@ -1076,7 +1076,7 @@ function drawX(){
     const mk=L.marker([x.lat,x.lon],{icon:L.divIcon({className:'xi'+(x.t==='area_protegida'?' xa':''),html:'<span>'+XICO[x.t]+'</span>',iconSize:[22,22]}),keyboard:false,title:XNOME[x.t]+': '+(x.nome||'')})
       .bindTooltip(esc(tip),{direction:'top',offset:[0,-8]});
     const perc=x.t==='percurso'&&/^percurso\/#/.test(x.url);
-    mk.bindPopup(()=>'<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+(esqX(x)?'<br><a href="ler/#'+esqX(x)[0]+'">📐 '+esc(esqX(x)[1])+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':'')+pedagXCard(x),{maxWidth:300,maxHeight:340});
+    mk.bindPopup(()=>'<b>'+esc(x.nome||XNOME[x.t])+'</b><br>'+esc(XNOME[x.t])+(x.info?' · '+esc(x.info):'')+(perc?'<br><a href="'+esc(x.url)+'" style="display:inline-block;margin-top:6px;font-weight:600">🥾 Abrir o percurso: traçado, o que há pelo caminho e «Fazer este percurso»</a>':x.url?'<br><a target="_blank" rel="noopener" href="'+esc(x.url)+'">Saber mais</a>':'')+(esqX(x)?'<br><a href="ler/#'+esqX(x)[0]+'">📐 '+esc(esqX(x)[1])+'</a>':'')+('speechSynthesis' in window?'<br><button type="button" class="ouvir" data-ouvir-x="'+x._i+'">▶ Ouvir</button>':'')+guiaXHtml(x)+pedagXCard(x),{maxWidth:300,maxHeight:340});
     if(perc) mk.on('popupopen',()=>tracoPercurso(x.url.split('#')[1])).on('popupclose',()=>tracoPercurso(null));
     mk.addTo(xLayer); }
 }
@@ -1459,9 +1459,12 @@ function datasCard(m){ const l=datasDe(m).slice().sort((a,b)=>a[0]-b[0]); if(!l.
   return `<div class="lenda fac"><div class="lk">Aconteceu aqui</div>${l.slice(0,6).map(f=>`<div><b>${f[1]?(+f[1].slice(3))+' '+MS[+f[1].slice(0,2)-1]+' ':''}${f[0]}</b> · ${esc(f[2])}</div>`).join('')}<div><a href="neste-dia/">Neste dia na história ›</a></div></div>`; }
 // 28 nov 2026: factos e estilos de arte (FACTOS_ARTE em factos.js), escritos por nós a partir dos livros de arte do Paulo
 const arteDe=m=>{ if(typeof FACTOS_ARTE==='undefined'||!m) return null; return (m.qid&&FACTOS_ARTE[m.qid+'|'+m.nome])||FACTOS_ARTE[m.nome+'|'+m.conc]||null; };
+// 1 dez 2026: factos do guia de jardins e geomonumentos de Lisboa nos lugares da camada 2 (chave «nome|Lisboa»)
+const guiaX=x=>{ if(typeof FACTOS_ARTE==='undefined'||!x||!x.nome) return null; const a=FACTOS_ARTE[x.nome+'|Lisboa']; return a&&a[0].length&&a[0][0][1].startsWith('Guia dos Parques')?a[0]:null; };
+const guiaXHtml=x=>{ const g=guiaX(x); return g?'<br><small>'+g.map(f=>esc(f[0])).join(' ')+' <i>(Guia dos Parques, Jardins e Geomonumentos de Lisboa)</i></small>':''; };
 function arteCard(m){ const a=arteDe(m); if(!a) return ''; const [f,e]=a; const fon=[...new Set(f.concat(e).map(x=>x[1].replace(/, (p|pp)\. .*$/,'')))];
-  return `<div class="gs"><b>Dos livros de arte</b>${f.map(x=>`<div>${esc(x[0])}</div>`).join('')}${e.length?`<div><i>Estilo:</i> ${esc([...new Set(e.map(x=>x[0]))].join('; '))}</div>`:''}<p class="fon">${esc(fon.join(' · '))}</p></div>`; }
-const arteVoz=m=>{ const a=arteDe(m); return a&&a[0].length?'Dos livros de arte: '+a[0].map(x=>x[0]).join(' '):''; };
+  return `<div class="gs"><b>${fon.every(x=>x.startsWith('Guia dos Parques'))?'Do guia dos parques e jardins de Lisboa':'Dos livros de arte'}</b>${f.map(x=>`<div>${esc(x[0])}</div>`).join('')}${e.length?`<div><i>Estilo:</i> ${esc([...new Set(e.map(x=>x[0]))].join('; '))}</div>`:''}<p class="fon">${esc(fon.join(' · '))}</p></div>`; }
+const arteVoz=m=>{ const a=arteDe(m); return a&&a[0].length?(a[0].every(x=>x[1].startsWith('Guia dos Parques'))?'Do guia dos parques e jardins de Lisboa: ':'Dos livros de arte: ')+a[0].map(x=>x[0]).join(' '):''; };
 // 28 nov 2026: o que propõem as entidades oficiais de turismo (regiões, CIM, Rota do Românico…): só o nome e a ligação (oficiais.js)
 const oficiaisDe=m=>{ if(typeof OFICIAIS==='undefined'||!m) return []; return OFICIAIS.l[m.qid]||OFICIAIS.l[m.nome+'|'+m.conc]||[]; };
 function oficiaisCard(m){ const l=oficiaisDe(m); if(!l.length) return ''; const T=['','No percurso','Na rota','No roteiro'];
@@ -2855,7 +2858,7 @@ function geoCtxCard(m){
   for(const x of XT){ if(!x.ctx||Math.abs(x.lat-m.lat)>.015||Math.abs(x.lon-m.lon)>.02) continue; const d=dist(m.lat,m.lon,x.lat,x.lon); if(d<=1.5) l.push({x,d}); }
   if(!l.length) return ''; l.sort((a,b)=>a.d-b.d);
   return `<details class="lenda gen"><summary class="lk">🪨 A terra por baixo, aqui perto</summary>`+l.slice(0,2).map(o=>{ const t=(o.x.info||'').split(' · ').slice(1).join(', ');
-    return `<div class="gi"><div><b>${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)}</b> · a ${km(o.d)}${t?'<br><small>Geossítio: '+esc(t)+'</small>':''}</div></div>`; }).join('')+
+    return `<div class="gi"><div><b>${o.x.url?`<a target="_blank" rel="noopener" href="${esc(o.x.url)}">${esc(o.x.nome)}</a>`:esc(o.x.nome)}</b> · a ${km(o.d)}${t?'<br><small>Geossítio: '+esc(t)+'</small>':''}${guiaXHtml(o.x)}</div></div>`; }).join('')+
     `<div class="lf">Sítios de estudo da geologia: contam a história do chão, mesmo quando não há muito para ver de perto.</div></details>`;
 }
 function chaoCard(m){
