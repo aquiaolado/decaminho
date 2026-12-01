@@ -1,0 +1,38 @@
+codigo,nome,concelho,distancia,duracao,dificuldade,inicio_fim,altitude,estado_visitmadeira,url
+PR1,Vereda do Areeiro,Porto Santo,"6,1 km (VO)",3h00,Médio,Miradouro do Pico do Areeiro / Pico Ruivo,1857 m / 1491 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr1-vereda-do-areeiro/
+PR1.1,Vereda da Ilha,Santana,,,,,,Aberto,
+PR1.2,Vereda do Pico Ruivo,Santana,,,,,,Aberto,
+PR1.3,Vereda da Encumeada,Ribeira Brava,,,,,,Encerrado,
+PR2,Vereda do Urzal,Porto Santo,"10,6 km",4h30,Médio,Curral das Freiras / Lombo do Urzal,1450 m / 519 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-2-vereda-do-urzal/
+PR3,Vereda do Burro,Funchal,"7,2 km",2h40,Fácil,Pico do Areeiro / Ribeira das Cales - Receção Parque Ecológico do Funchal,1805 m / 1130 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-3-vereda-do-burro/
+PR3.1,Caminho Real do Monte,Funchal,,,,,,Encerrado,
+PR4,Levada do Barreiro,Funchal,"5,2 km",2h10,Fácil,Poço da Neve / Casa do Barreiro,1650 m / 975 m,Condicionado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-4-levada-do-barreiro/
+PR5,Vereda das Funduras,Machico,"8,7 km",3h00,Médio,Miradouro da Portela / Maroços,624 m / 186 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-5-vereda-das-funduras/
+PR6,Levada das 25 Fontes,Calheta,"4,3 km (8,6 km ida e volta)",3h00,Médio,Rabaçal (ER105) / 25 Fontes,1288 m / 964 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-6-levada-das-25-fontes/
+PR6.1,Levada do Risco,Calheta,,,,,,Aberto,
+PR6.2,Levada do Alecrim,Calheta,,,,,,Aberto,
+PR6.3,Vereda da Lagoa do Vento,Calheta,,,,,,Aberto,
+PR6.4,Levada Velha do Rabaçal,Calheta,,,,,,Aberto,
+PR6.5,Vereda do Pico Fernandes,Calheta,,,,,,Aberto,
+PR6.6,Vereda do Túnel do Cavalo,Calheta,,,,,,Aberto,
+PR6.8,Levada do Paul II - Um caminho para todos,Calheta,,,,,,Aberto,
+PR7,Levada do Moinho,Porto Moniz,"10,5 km",3h30,Médio,Ribeira da Cruz (E.R. 101)/ Junqueira (Tornadouro),940 m/ 504 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-7-levada-do-moinho/
+PR8,Vereda da Ponta de São Lourenço,Machico,4 km (4 km regresso),2h30,Médio,Baía d’Abra / Casa do Sardinha,126 m / 23 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-8-vereda-da-ponta-de-sao-lourenco/
+PR9,Levada do Caldeirão Verde,Santana,"8,7 km (17,4 km ida e volta)",6h30,Médio,Parque Florestal das Queimadas / Caldeirão do Inferno,1020 m / 872 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-9-levada-do-caldeirao-verde/
+PR9.1,Levada do Caldeirão Verde - um caminho para todos,Santana,,,,,,Aberto,
+PR10,Levada do Furado,Machico,11 Km,5 h,Médio,E.R. 303 (Ribeiro Frio) / E.R. 102 (Portela),,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-10-levada-do-furado/
+PR11,Vereda dos Balcões,Santana,"1,5 km (3 km ida e volta)",1h30,Fácil,E.R. 103 (Ribeiro Frio) / Balcões,880 m / 870 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-11-vereda-dos-balcoes/
+PR12,Caminho Real da Encumeada,,"12,5 km",5 h,Médio,Miradouro da Boca da Corrida / E.R. 228 (Encumeada),1323 m / 830 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-12-caminho-real-da-encumeada/
+PR13,Vereda do Fanal,Porto Moniz,"10,8 Km",4 h,Médio,E.R. 209 Assobiadores / E.R. 209 Fanal,1420 m / 1130 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-13-vereda-do-fanal/
+PR13.1,Vereda da Palha Carga,Porto Moniz,,,,,,Aberto,
+PR14,Levada dos Cedros,Porto Moniz,"7,2 Km",3 horas,Médio,E.R 209 (Fanal) / E.R 209 (Curral Falso),1090 m / 840 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-14-levada-dos-cedros/
+PR15,Vereda da Ribeira da Janela,Porto Moniz,"2,7 km",1h30,Médio,E.R. 209 (Curral Falso) / Ribeira da Janela,820 m / 400 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-15-vereda-da-ribeira-da-janela/
+PR16,Levada Fajã do Rodrigues,São Vicente,"3,9 km (7,8 km ida e volta)",3h30,Médio,Ginjas / Ribeira do Inferno,630 m / 600 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-16-levada-faja-do-rodrigues/
+PR17,Caminho do Pináculo e Folhadal,,15 km,6h30,Difícil,Lombo do Mouro / Encumeada,1490 m / 970 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-17-caminho-do-pinaculo-e-folhadal/
+PR18,Levada do Rei,Santana,"5,3 km (10,6 km ida e volta)",3h30,Médio,ETAR de São Jorge / Ribeiro Bonito,573 m / 535 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-18-levada-do-rei/
+PR19,Caminho Real do Paul do Mar,Calheta,"1,8 km",1h20,Médio,Prazeres / Paul do Mar,550 m / 16 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-19-caminho-real-do-paul-do-mar/
+PR20,Vereda do Jardim do Mar,Calheta,"1,9 km",1h30,Fácil,Prazeres / Jardim do Mar (Largo da Igreja),530 m / 35 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-20-vereda-do-jardim-do-mar/
+PR21,Caminho do Norte,São Vicente,"3,2 km",1h30,Médio,Encumeada / Ribeira Grande,1000 m / 320 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-21-caminho-do-norte/
+PR22,Vereda do Chão dos Louros,São Vicente,"1,9 km",45 minutos,Fácil,Chão dos Louros / Chão dos Louros,890 m / 830 m,Aberto,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-22-vereda-do-chao-dos-louros/
+PR27,Glaciar de Planalto,Calheta,4.6km,1h30,,Bica da Cana / ER105,1588 m / 1457 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-27-glaciar-de-planalto/
+PR28,Levada da Rocha Vermelha,Calheta,10.8 km,4h00,,Fanal (ER209) / Casa dos Guardas de Canal (Lombo da Atouguia),1297 m / 837 m,Encerrado,https://www.visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/atividades/caminhadas/pr-28-levada-da-rocha-vermelha/

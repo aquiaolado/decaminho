@@ -1,0 +1,8 @@
+{"type": "FeatureCollection",
+ "bbox": [ -31.12106462, 39.67200389, -31.0983872, 39.70836208],
+ "features": [
+  {"geometry":{"coordinates":[-31.098411,39.708009],"type":"Point"},"id":"PI_cor.1","properties":{"codigo":"PRC02COR","concelho":"4901","coord_x":"31° 5' 54,281\" W","coord_y":"39° 42' 28,832\" N","data_implementacao":"2018-11-01T00:00:00.000","descricao":"Caldeirão","estado_de_conservacao":null,"etapa":"N/A","fonte":"DRT","freguesia":"490101","id":1,"id_point":"PI_PRC02COR_1","ilha":"49","nome":"PRC02COR","objectid":1,"responsavel_implementacao":"NAATN-TER","situacao":"ABE","tema":"PI","utilizador":"TP"},"type":"Feature"}
+ ,{"geometry":{"coordinates":[-31.098388,39.707969],"type":"Point"},"id":"PI_cor.2","properties":{"codigo":"PR01COR","concelho":"4901","coord_x":"31° 5' 54,198\" W","coord_y":"39° 42' 28,688\" N","data_implementacao":"2018-11-01T00:00:00.000","descricao":"Caldeirão- Vila do Corvo","estado_de_conservacao":null,"etapa":"N/A","fonte":"DRT","freguesia":"490101","id":2,"id_point":"PI_PR01COR_2","ilha":"49","nome":"PR01COR","objectid":2,"responsavel_implementacao":"NAATN-TER","situacao":"ABE","tema":"PI","utilizador":"TP"},"type":"Feature"}
+ ,{"geometry":{"coordinates":[-31.121065,39.672357],"type":"Point"},"id":"PI_cor.3","properties":{"codigo":"PR01COR","concelho":"4901","coord_x":"31° 7' 15,833\" W","coord_y":"39° 40' 20,485\" N","data_implementacao":"2018-11-01T00:00:00.000","descricao":"Vila do Corvo - Caldeirão","estado_de_conservacao":null,"etapa":"N/A","fonte":"DRT","freguesia":"490101","id":3,"id_point":"PI_PR01COR_4","ilha":"49","nome":"PR01COR","objectid":4,"responsavel_implementacao":"NAATN-TER","situacao":"ABE","tema":"PI","utilizador":"TP"},"type":"Feature"}
+ ]
+}
