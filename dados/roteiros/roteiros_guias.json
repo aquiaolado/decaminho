@@ -8806,6 +8806,3293 @@
      "t": "património cultural"
     }
    ]
+  },
+  {
+   "id": "oficial-rota-do-barroco-barroco-litoral",
+   "titulo": "Rota do Barroco: Barroco Litoral",
+   "desc": "7 paragens, cerca de 68 km de carro, de Igreja de Santiago a Castelo de Santiago do Cacém. Inspirado na rota «Rota do Barroco: Barroco Litoral» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 68.2,
+   "regiao": "Alentejo",
+   "concelhos": [
+    "Alcácer do Sal",
+    "Grândola",
+    "Santiago do Cacém"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Rota do Barroco: Barroco Litoral»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-do-barroco/barroco-litoral/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Igreja de Santiago",
+     "la": 38.37184,
+     "lo": -8.50786,
+     "c": "Alcácer do Sal",
+     "k": "b",
+     "id": "pat-Q66815024",
+     "q": "Q66815024",
+     "s": "2152",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Solar dos Salemas",
+     "la": 38.37104,
+     "lo": -8.5115,
+     "c": "Alcácer do Sal",
+     "k": "b",
+     "id": "pat-dgpc-71317",
+     "cl": "Interesse municipal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Lagoa de Melides",
+     "la": 38.13444,
+     "lo": -8.78278,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q35724477",
+     "q": "Q35724477",
+     "cl": "Sem protecção legal",
+     "t": "serra"
+    },
+    {
+     "n": "Ermida, Casa de Romeiros e Fonte de Nossa Senhora da Graça",
+     "la": 38.04357,
+     "lo": -8.74345,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q66815076-ermida-casa-de-romeiros-e-fonte-de-nossa",
+     "q": "Q66815076",
+     "s": "446",
+     "cl": "Monumento de interesse público",
+     "t": "conjunto urbano"
+    },
+    {
+     "n": "Quinta dos Olhos Bolidos",
+     "la": 38.03804,
+     "lo": -8.72061,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-santiago-do-cacem-quinta-dos-olhos-bolidos",
+     "cl": "Monumento de interesse público"
+    },
+    {
+     "n": "Quinta dos Olhos Bolidos",
+     "la": 38.0391,
+     "lo": -8.70527,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q74474560",
+     "q": "Q74474560",
+     "s": "34604",
+     "cl": "Monumento de interesse público",
+     "t": "quinta"
+    },
+    {
+     "n": "Castelo de Santiago do Cacém",
+     "la": 38.0143,
+     "lo": -8.69842,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q5049824",
+     "q": "Q5049824",
+     "s": "3428",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-do-barroco-heranca-barroca",
+   "titulo": "Rota do Barroco: Herança Barroca",
+   "desc": "8 paragens, cerca de 180 km de carro, de Igreja Paroquial de Santo Aleixo a Igreja Paroquial de Barrancos. Inspirado na rota «Rota do Barroco: Herança Barroca» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 180.1,
+   "regiao": "Lisboa e Tejo",
+   "concelhos": [
+    "Montemor-o-Novo",
+    "Moura",
+    "Barrancos"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Rota do Barroco: Herança Barroca»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-do-barroco/heranca-barroca/",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Igreja Paroquial de Santo Aleixo",
+     "la": 38.66989,
+     "lo": -8.30363,
+     "c": "Montemor-o-Novo",
+     "k": "b",
+     "id": "pat-Q66813748",
+     "q": "Q66813748",
+     "s": "4458",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Moura",
+     "la": 38.14389,
+     "lo": -7.45097,
+     "c": "Moura",
+     "k": "b",
+     "id": "pat-Q74473976-castelo-de-moura",
+     "q": "Q74473976",
+     "s": "993",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Fonte das Três Bicas",
+     "la": 38.14379,
+     "lo": -7.44991,
+     "c": "Moura",
+     "k": "b",
+     "id": "pat-Q73302743",
+     "q": "Q73302743",
+     "s": "14454",
+     "cl": "Incluído em sítio classificado",
+     "t": "fonte"
+    },
+    {
+     "n": "Igreja de São Pedro",
+     "la": 38.14135,
+     "lo": -7.44976,
+     "c": "Moura",
+     "k": "b",
+     "id": "pat-moura-igreja-de-sao-pedro",
+     "cl": "Imóvel de interesse público"
+    },
+    {
+     "n": "Igreja de São Pedro",
+     "la": 38.13763,
+     "lo": -7.45082,
+     "c": "Moura",
+     "k": "b",
+     "id": "pat-Q66813138",
+     "q": "Q66813138",
+     "s": "548",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja"
+    },
+    {
+     "n": "Castelo de Noudar",
+     "la": 38.17809,
+     "lo": -7.06316,
+     "c": "Barrancos",
+     "k": "b",
+     "id": "pat-Q4993721",
+     "q": "Q4993721",
+     "s": "898",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja Paroquial de Barrancos",
+     "la": 38.17798,
+     "lo": -7.06291,
+     "c": "Barrancos",
+     "k": "b",
+     "id": "pat-Q112125550",
+     "q": "Q112125550",
+     "s": "21939",
+     "cl": "Incluído em sítio classificado",
+     "t": "igreja"
+    },
+    {
+     "n": "Igreja Paroquial de Barrancos",
+     "la": 38.1294,
+     "lo": -6.97587,
+     "c": "Barrancos",
+     "k": "b",
+     "id": "pat-Q115801590",
+     "q": "Q115801590",
+     "s": "11502",
+     "cl": "Sem protecção legal",
+     "t": "igreja"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-do-megalitismo-megalitismo-litoral",
+   "titulo": "Rota do Megalitismo: Megalitismo Litoral",
+   "desc": "6 paragens, cerca de 80 km de carro, de Barragem romana do Pego da Moura a Lagoa de Santo André. Inspirado na rota «Rota do Megalitismo: Megalitismo Litoral» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 80.1,
+   "regiao": "Alentejo",
+   "concelhos": [
+    "Grândola",
+    "Santiago do Cacém"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Rota do Megalitismo: Megalitismo Litoral»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-do-megalitismo/megalitismo-litoral/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Barragem romana do Pego da Moura",
+     "la": 38.15499,
+     "lo": -8.57831,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q10347931",
+     "q": "Q10347931",
+     "s": "4662",
+     "cl": "Imóvel de interesse público",
+     "t": "ruínas romanas"
+    },
+    {
+     "n": "Monumento megalítico da Pata do Cavalo",
+     "la": 38.08726,
+     "lo": -8.482,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q1621468-monumento-megalitico-da-pata-do-cavalo",
+     "q": "Q1621468",
+     "s": "3441",
+     "cl": "Imóvel de interesse público",
+     "t": "anta"
+    },
+    {
+     "n": "Minas do Lousal",
+     "la": 38.03472,
+     "lo": -8.42556,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q1872316",
+     "q": "Q1872316",
+     "s": "25040",
+     "cl": "Sem protecção legal",
+     "t": "museu mineiro"
+    },
+    {
+     "n": "Castelo de Santiago do Cacém",
+     "la": 38.0143,
+     "lo": -8.69842,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q5049824",
+     "q": "Q5049824",
+     "s": "3428",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Dólmen da Pedra Branca",
+     "la": 38.11285,
+     "lo": -8.72416,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q56294914",
+     "q": "Q56294914",
+     "s": "3416",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Lagoa de Santo André",
+     "la": 38.08385,
+     "lo": -8.80234,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q63378423",
+     "q": "Q63378423",
+     "cl": "Sem protecção legal",
+     "t": "serra"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-do-megalitismo-serra-e-planalto",
+   "titulo": "Rota do Megalitismo: Serra e Planalto",
+   "desc": "4 paragens, cerca de 23 km de carro, de Anta da Tapada dos Matos a Anta da Vila de Nisa. Inspirado na rota «Rota do Megalitismo: Serra e Planalto» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 22.9,
+   "regiao": "Lisboa e Tejo",
+   "concelhos": [
+    "Castelo de Vide",
+    "Nisa"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Rota do Megalitismo: Serra e Planalto»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-do-megalitismo/serra-e-o-planalto/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Anta da Tapada dos Matos",
+     "la": 39.51312,
+     "lo": -7.53323,
+     "c": "Castelo de Vide",
+     "k": "b",
+     "id": "pat-Q55903638",
+     "q": "Q55903638",
+     "s": "3237",
+     "cl": "Sítio de interesse público",
+     "t": "anta"
+    },
+    {
+     "n": "Anta dos Currais do Galhordas",
+     "la": 39.47158,
+     "lo": -7.55227,
+     "c": "Castelo de Vide",
+     "k": "b",
+     "id": "pat-Q98831988",
+     "q": "Q98831988",
+     "s": "35891",
+     "cl": "Sítio de interesse municipal",
+     "t": "anta"
+    },
+    {
+     "n": "Anta dos Currais do Galhordas",
+     "la": 39.46134,
+     "lo": -7.54446,
+     "c": "Castelo de Vide",
+     "k": "b",
+     "id": "pat-castelo-de-vide-anta-dos-currais-do-galhordas",
+     "cl": "Sítio de interesse municipal"
+    },
+    {
+     "n": "Anta da Vila de Nisa",
+     "la": 39.44808,
+     "lo": -7.6762,
+     "c": "Nisa",
+     "k": "b",
+     "id": "pat-Q66814620-anta-da-vila-de-nisa",
+     "q": "Q66814620",
+     "s": "3229",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-do-megalitismo-planicies-alentejanas",
+   "titulo": "Rota do Megalitismo: Planícies Alentejanas",
+   "desc": "4 paragens, cerca de 176 km de carro, de Menir de Mac Abraão a Castro da Cola. Inspirado na rota «Rota do Megalitismo: Planícies Alentejanas» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 176.3,
+   "regiao": "Alentejo",
+   "concelhos": [
+    "Vidigueira",
+    "Moura",
+    "Ourique"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Rota do Megalitismo: Planícies Alentejanas»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-do-megalitismo/planicies-alentejanas/",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Menir de Mac Abraão",
+     "la": 38.21845,
+     "lo": -7.87417,
+     "c": "Vidigueira",
+     "k": "b",
+     "id": "pat-Q10328700",
+     "q": "Q10328700",
+     "s": "992",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Fonte das Três Bicas",
+     "la": 38.14379,
+     "lo": -7.44991,
+     "c": "Moura",
+     "k": "b",
+     "id": "pat-Q73302743",
+     "q": "Q73302743",
+     "s": "14454",
+     "cl": "Incluído em sítio classificado",
+     "t": "fonte"
+    },
+    {
+     "n": "Tholos da Nora Velha",
+     "la": 37.57647,
+     "lo": -8.2949,
+     "c": "Ourique",
+     "k": "b",
+     "id": "pat-Q96377591",
+     "q": "Q96377591",
+     "s": "34690",
+     "cl": "Em vias de classificação (com despacho de abertura)",
+     "t": "tholos"
+    },
+    {
+     "n": "Castro da Cola",
+     "la": 37.57921,
+     "lo": -8.30056,
+     "c": "Ourique",
+     "k": "b",
+     "id": "pat-Q3752952",
+     "q": "Q3752952",
+     "s": "6438",
+     "cl": "Monumento nacional",
+     "t": "castro"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-de-fortes-e-fortificacoes-castelos-e-fortes",
+   "titulo": "Rota de Fortes e Fortificações: Castelos e Fortes",
+   "desc": "5 paragens, cerca de 81 km de carro, de Castelo de Alcácer do Sal a Castelo de Sines. Inspirado na rota «Rota de Fortes e Fortificações: Castelos e Fortes» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 80.7,
+   "regiao": "Alentejo",
+   "concelhos": [
+    "Alcácer do Sal",
+    "Grândola",
+    "Santiago do Cacém",
+    "Sines"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Rota de Fortes e Fortificações: Castelos e Fortes»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-de-fortes-fortificacoes/castelos-e-fortes/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Castelo de Alcácer do Sal",
+     "la": 38.37298,
+     "lo": -8.51379,
+     "c": "Alcácer do Sal",
+     "k": "b",
+     "id": "pat-Q5049734",
+     "q": "Q5049734",
+     "s": "3440",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de Santiago",
+     "la": 38.37184,
+     "lo": -8.50786,
+     "c": "Alcácer do Sal",
+     "k": "b",
+     "id": "pat-Q66815024",
+     "q": "Q66815024",
+     "s": "2152",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Dólmen da Pedra Branca",
+     "la": 38.11285,
+     "lo": -8.72416,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q56294914",
+     "q": "Q56294914",
+     "s": "3416",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Santiago do Cacém",
+     "la": 38.0143,
+     "lo": -8.69842,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q5049824",
+     "q": "Q5049824",
+     "s": "3428",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Sines",
+     "la": 37.95517,
+     "lo": -8.86654,
+     "c": "Sines",
+     "k": "b",
+     "id": "pat-Q5049829",
+     "q": "Q5049829",
+     "s": "3451",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-avieiros-e-bateiras",
+   "titulo": "Avieiros e Bateiras",
+   "desc": "4 paragens, cerca de 90 km de carro, de Castelo de Alcácer do Sal a Lagoa de Santo André. Inspirado na rota «Avieiros e Bateiras» de Turismo do Alentejo e Ribatejo.",
+   "modo": "carro",
+   "km": 90.0,
+   "regiao": "Alentejo",
+   "concelhos": [
+    "Alcácer do Sal",
+    "Grândola",
+    "Santiago do Cacém"
+   ],
+   "guias": [
+    "Turismo do Alentejo e Ribatejo: «Avieiros e Bateiras»"
+   ],
+   "url": "https://www.visitalentejo.pt/pt/o-alentejo/cultura/rotas-culturais/rota-da-cultura-avieira/avieiros-e-bateiras/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Castelo de Alcácer do Sal",
+     "la": 38.37298,
+     "lo": -8.51379,
+     "c": "Alcácer do Sal",
+     "k": "b",
+     "id": "pat-Q5049734",
+     "q": "Q5049734",
+     "s": "3440",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Solar dos Salemas",
+     "la": 38.37104,
+     "lo": -8.5115,
+     "c": "Alcácer do Sal",
+     "k": "b",
+     "id": "pat-dgpc-71317",
+     "cl": "Interesse municipal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Monumento megalítico do Lousal",
+     "la": 38.04342,
+     "lo": -8.43885,
+     "c": "Grândola",
+     "k": "b",
+     "id": "pat-Q10332171-monumento-megalitico-do-lousal",
+     "q": "Q10332171",
+     "s": "3414",
+     "cl": "Imóvel de interesse público",
+     "t": "tholos"
+    },
+    {
+     "n": "Lagoa de Santo André",
+     "la": 38.08385,
+     "lo": -8.80234,
+     "c": "Santiago do Cacém",
+     "k": "b",
+     "id": "pat-Q63378423",
+     "q": "Q63378423",
+     "cl": "Sem protecção legal",
+     "t": "serra"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-dos-jardins",
+   "titulo": "Rota dos Jardins",
+   "desc": "8 paragens, cerca de 473 km de carro, de Casa da Ínsua a Colégio de São Bento. Inspirado na rota «Rota dos Jardins» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 472.5,
+   "regiao": "Centro",
+   "concelhos": [
+    "Penalva do Castelo",
+    "Viseu",
+    "Nelas",
+    "Mealhada",
+    "Belmonte",
+    "Castelo Branco",
+    "Alcobaça"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Rota dos Jardins»"
+   ],
+   "url": "https://www.centerofportugal.com/pt/tour/rota-dos-jardins",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Casa da Ínsua",
+     "la": 40.67636,
+     "lo": -7.70638,
+     "c": "Penalva do Castelo",
+     "k": "b",
+     "id": "pat-Q40195517",
+     "q": "Q40195517",
+     "s": "5005",
+     "cl": "Imóvel de interesse público",
+     "t": "solar"
+    },
+    {
+     "n": "Casa do Miradouro",
+     "la": 40.66057,
+     "lo": -7.91069,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-Q73770942",
+     "q": "Q73770942",
+     "s": "7056",
+     "cl": "Incluído em sítio classificado",
+     "t": "casa"
+    },
+    {
+     "n": "Parque Aquilino Ribeiro",
+     "la": 40.65568,
+     "lo": -7.91548,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-Q10345421",
+     "q": "Q10345421",
+     "s": "23881",
+     "cl": "Sem protecção legal",
+     "t": "parque urbano"
+    },
+    {
+     "n": "Casa das Fidalgas",
+     "la": 40.56988,
+     "lo": -7.89232,
+     "c": "Nelas",
+     "k": "b",
+     "id": "pat-Q66815524",
+     "q": "Q66815524",
+     "s": "3710",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Mata Nacional do Buçaco",
+     "la": 40.37708,
+     "lo": -8.36533,
+     "c": "Mealhada",
+     "k": "b",
+     "id": "pat-Q10327237",
+     "q": "Q10327237",
+     "s": "7004",
+     "cl": "Património mundial provisório",
+     "t": "património cultural"
+    },
+    {
+     "n": "Casa dos Condes",
+     "la": 40.35853,
+     "lo": -7.35098,
+     "c": "Belmonte",
+     "k": "b",
+     "id": "pat-Q76951292",
+     "q": "Q76951292",
+     "s": "2456",
+     "cl": "Em vias de classificação",
+     "t": "casa"
+    },
+    {
+     "n": "Jardim do Paço Episcopal de Castelo Branco",
+     "la": 39.82791,
+     "lo": -7.49418,
+     "c": "Castelo Branco",
+     "k": "b",
+     "id": "pat-Q1862815",
+     "q": "Q1862815",
+     "s": "10282",
+     "cl": "Monumento nacional",
+     "t": "jardim"
+    },
+    {
+     "n": "Colégio de São Bento",
+     "la": 39.51343,
+     "lo": -9.13454,
+     "c": "Alcobaça",
+     "k": "b",
+     "id": "pat-Q114561637",
+     "q": "Q114561637",
+     "s": "17553",
+     "cl": "Sem protecção legal",
+     "t": "junta de freguesia"
+    }
+   ]
+  },
+  {
+   "id": "oficial-caminho-de-santiago-nascente",
+   "titulo": "Caminho de Santiago Nascente",
+   "desc": "9 paragens, cerca de 166 km de carro, de Pelourinho de Forno Telheiro a Portas de Ródão. Inspirado na rota «Caminho de Santiago Nascente» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 165.8,
+   "regiao": "Centro",
+   "concelhos": [
+    "Celorico da Beira",
+    "Guarda",
+    "Belmonte",
+    "Fundão",
+    "Castelo Branco",
+    "Vila Velha de Ródão"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Caminho de Santiago Nascente»"
+   ],
+   "url": "https://turismodocentro.pt/artigo/caminho-nascente/",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Pelourinho de Forno Telheiro",
+     "la": 40.6744,
+     "lo": -7.39859,
+     "c": "Celorico da Beira",
+     "k": "b",
+     "id": "pat-Q10348110",
+     "q": "Q10348110",
+     "s": "1392",
+     "cl": "Imóvel de interesse público",
+     "t": "pelourinho"
+    },
+    {
+     "n": "Igreja de São Vicente",
+     "la": 40.54003,
+     "lo": -7.26831,
+     "c": "Guarda",
+     "k": "b",
+     "id": "pat-Q66813991-igreja-de-sao-vicente",
+     "q": "Q66813991",
+     "s": "9376",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Belmonte",
+     "la": 40.35937,
+     "lo": -7.34801,
+     "c": "Belmonte",
+     "k": "b",
+     "id": "pat-Q5049758",
+     "q": "Q5049758",
+     "s": "2543",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Capela do Calvário",
+     "la": 40.29657,
+     "lo": -7.36302,
+     "c": "Belmonte",
+     "k": "b",
+     "id": "pat-belmonte-capela-do-calvario",
+     "cl": "Em vias de classificação (homologado como imóvel de interesse público)"
+    },
+    {
+     "n": "Casa da Torre",
+     "la": 40.29647,
+     "lo": -7.36283,
+     "c": "Belmonte",
+     "k": "b",
+     "id": "pat-belmonte-casa-da-torre",
+     "cl": "Em vias de classificação (homologado como imóvel de interesse público)"
+    },
+    {
+     "n": "Capela do Espírito Santo",
+     "la": 40.13461,
+     "lo": -7.49884,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q66693463",
+     "q": "Q66693463",
+     "s": "9250",
+     "cl": "Monumento de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Capela do Calvário",
+     "la": 40.13457,
+     "lo": -7.49926,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q95749653",
+     "q": "Q95749653",
+     "s": "20629",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    },
+    {
+     "n": "Capela do Espírito Santo",
+     "la": 39.82235,
+     "lo": -7.49494,
+     "c": "Castelo Branco",
+     "k": "b",
+     "id": "pat-Q66813552",
+     "q": "Q66813552",
+     "s": "2539",
+     "cl": "Interesse municipal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Portas de Ródão",
+     "la": 39.64778,
+     "lo": -7.68139,
+     "c": "Vila Velha de Ródão",
+     "k": "b",
+     "id": "pat-Q10332132",
+     "q": "Q10332132",
+     "s": "27748",
+     "cl": "Monumento natural",
+     "t": "monumento natural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-dos-templarios-no-medio-tejo",
+   "titulo": "Rota dos Templários no Médio Tejo",
+   "desc": "9 paragens, cerca de 126 km de carro, de Castelo da Sertã a Fortaleza de Abrantes. Inspirado na rota «Rota dos Templários no Médio Tejo» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 126.2,
+   "regiao": "Lisboa e Tejo",
+   "concelhos": [
+    "Sertã",
+    "Ferreira do Zêzere",
+    "Tomar",
+    "Vila Nova da Barquinha",
+    "Torres Novas",
+    "Abrantes"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Rota dos Templários no Médio Tejo»"
+   ],
+   "url": "https://turismodocentro.pt/artigo/rota-dos-templarios-no-medio-tejo/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Castelo da Sertã",
+     "la": 39.80656,
+     "lo": -8.09946,
+     "c": "Sertã",
+     "k": "b",
+     "id": "pat-Q17390099",
+     "q": "Q17390099",
+     "s": "6746",
+     "cl": "Sem protecção legal",
+     "t": "castelo"
+    },
+    {
+     "n": "Torre de Dornes",
+     "la": 39.77146,
+     "lo": -8.2694,
+     "c": "Ferreira do Zêzere",
+     "k": "b",
+     "id": "pat-Q10383740",
+     "q": "Q10383740",
+     "s": "3361",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Tomar",
+     "la": 39.6034,
+     "lo": -8.4177,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q2970821",
+     "q": "Q2970821",
+     "s": "3390",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Convento de Cristo",
+     "la": 39.60367,
+     "lo": -8.41936,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q736692",
+     "q": "Q736692",
+     "s": "4718",
+     "cl": "Monumento nacional / património mundial",
+     "t": "convento"
+    },
+    {
+     "n": "Castelo de Almourol",
+     "la": 39.46192,
+     "lo": -8.38388,
+     "c": "Vila Nova da Barquinha",
+     "k": "b",
+     "id": "pat-Q2599326",
+     "q": "Q2599326",
+     "s": "3404",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Torres Novas",
+     "la": 39.4799,
+     "lo": -8.54059,
+     "c": "Torres Novas",
+     "k": "b",
+     "id": "pat-Q5049837",
+     "q": "Q5049837",
+     "s": "1987",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de São Vicente",
+     "la": 39.46454,
+     "lo": -8.19791,
+     "c": "Abrantes",
+     "k": "b",
+     "id": "pat-Q25446953",
+     "q": "Q25446953",
+     "s": "1986",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de Santa Maria do Castelo",
+     "la": 39.46481,
+     "lo": -8.19501,
+     "c": "Abrantes",
+     "k": "b",
+     "id": "pat-Q39713705",
+     "q": "Q39713705",
+     "s": "3365",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Fortaleza de Abrantes",
+     "la": 39.4644,
+     "lo": -8.19477,
+     "c": "Abrantes",
+     "k": "b",
+     "id": "pat-Q3695846",
+     "q": "Q3695846",
+     "s": "3381",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-dos-castelos-e-fortalezas-do-oeste",
+   "titulo": "Rota dos Castelos e Fortalezas do Oeste",
+   "desc": "4 paragens, cerca de 72 km de carro, de Forte da praia da Consolação a Castelo de Alenquer. Inspirado na rota «Rota dos Castelos e Fortalezas do Oeste» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 72.1,
+   "regiao": "Lisboa e Tejo",
+   "concelhos": [
+    "Peniche",
+    "Torres Vedras",
+    "Alenquer"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Rota dos Castelos e Fortalezas do Oeste»"
+   ],
+   "url": "https://turismodocentro.pt/roteiro/rota-dos-castelos-e-fortalezas-do-oeste/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Forte da praia da Consolação",
+     "la": 39.32449,
+     "lo": -9.36121,
+     "c": "Peniche",
+     "k": "b",
+     "id": "pat-Q10283741",
+     "q": "Q10283741",
+     "s": "3297",
+     "cl": "Monumento nacional",
+     "t": "forte"
+    },
+    {
+     "n": "Castelo de Torres Vedras",
+     "la": 39.0946,
+     "lo": -9.26133,
+     "c": "Torres Vedras",
+     "k": "b",
+     "id": "pat-Q5049838",
+     "q": "Q5049838",
+     "s": "6348",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Vila Verde dos Francos",
+     "la": 39.15703,
+     "lo": -9.122,
+     "c": "Alenquer",
+     "k": "b",
+     "id": "pat-Q5049844",
+     "q": "Q5049844",
+     "s": "6263",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Alenquer",
+     "la": 39.05808,
+     "lo": -9.00706,
+     "c": "Alenquer",
+     "k": "b",
+     "id": "pat-Q5049738",
+     "q": "Q5049738",
+     "s": "6265",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-roteiro-a-pe-por-viseu",
+   "titulo": "Roteiro a pé por Viseu",
+   "desc": "4 paragens a pé, cerca de 1,4 km, de Casa do Miradouro a Parque Aquilino Ribeiro. Inspirado no roteiro «Roteiro a pé por Viseu» de Turismo Centro de Portugal.",
+   "modo": "pe",
+   "km": 1.4,
+   "regiao": "Centro",
+   "concelhos": [
+    "Viseu"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Roteiro a pé por Viseu»"
+   ],
+   "url": "https://www.centerofportugal.com/pt/artigo/roteiro-a-pe-por-viseu",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Casa do Miradouro",
+     "la": 40.66057,
+     "lo": -7.91069,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-Q73770942",
+     "q": "Q73770942",
+     "s": "7056",
+     "cl": "Incluído em sítio classificado",
+     "t": "casa"
+    },
+    {
+     "n": "Solar dos Peixotos",
+     "la": 40.65622,
+     "lo": -7.91189,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-Q66815645",
+     "q": "Q66815645",
+     "s": "4284",
+     "cl": "Interesse municipal",
+     "t": "solar"
+    },
+    {
+     "n": "Fonte de Santa Cristina",
+     "la": 40.65478,
+     "lo": -7.91078,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-viseu-fonte-de-santa-cristina",
+     "cl": "Sem protecção legal",
+     "t": "fonte"
+    },
+    {
+     "n": "Parque Aquilino Ribeiro",
+     "la": 40.65568,
+     "lo": -7.91548,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-Q10345421",
+     "q": "Q10345421",
+     "s": "23881",
+     "cl": "Sem protecção legal",
+     "t": "parque urbano"
+    }
+   ]
+  },
+  {
+   "id": "oficial-roteiro-da-universidade-de-coimbra",
+   "titulo": "Roteiro da Universidade de Coimbra",
+   "desc": "5 paragens, cerca de 128 km de carro, de Rua da Sofia a Colégio de São Bento. Inspirado no roteiro «Roteiro da Universidade de Coimbra» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 128.3,
+   "regiao": "Centro",
+   "concelhos": [
+    "Coimbra",
+    "Alcobaça"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Roteiro da Universidade de Coimbra»"
+   ],
+   "url": "https://www.centerofportugal.com/pt/tour/roteiro-da-universidade-de-coimbra-patrimonio-mundial-da-unesco",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Rua da Sofia",
+     "la": 40.2137,
+     "lo": -8.43082,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q40215441-rua-da-sofia-402137-84308",
+     "q": "Q40215441",
+     "s": "5909",
+     "cl": "Imóvel de interesse público",
+     "t": "rua"
+    },
+    {
+     "n": "Rua da Sofia",
+     "la": 40.21247,
+     "lo": -8.42982,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q40215441-rua-da-sofia-402125-84298",
+     "q": "Q40215441",
+     "s": "5909",
+     "cl": "Monumento nacional / património mundial",
+     "t": "rua"
+    },
+    {
+     "n": "Paço das Escolas",
+     "la": 40.20748,
+     "lo": -8.4262,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q66942404",
+     "q": "Q66942404",
+     "s": "2716",
+     "cl": "Monumento nacional",
+     "t": "palácio"
+    },
+    {
+     "n": "Universidade de Coimbra - Alta e Sofia",
+     "la": 40.20728,
+     "lo": -8.4236,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q15229957-universidade-de-coimbra-alta-e-sofia",
+     "q": "Q15229957",
+     "s": "5908",
+     "cl": "Monumento nacional / património mundial",
+     "t": "centro histórico"
+    },
+    {
+     "n": "Colégio de São Bento",
+     "la": 39.51343,
+     "lo": -9.13454,
+     "c": "Alcobaça",
+     "k": "b",
+     "id": "pat-Q114561637",
+     "q": "Q114561637",
+     "s": "17553",
+     "cl": "Sem protecção legal",
+     "t": "junta de freguesia"
+    }
+   ]
+  },
+  {
+   "id": "oficial-casas-museu-de-escritores-no-centro",
+   "titulo": "Casas-museu de escritores no Centro",
+   "desc": "5 paragens, cerca de 98 km de carro, de Casa-Museu Miguel Torga a Casa Museu Afonso Lopes Vieira. Inspirado no roteiro «Casas-museu de escritores no Centro» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 97.6,
+   "regiao": "Centro",
+   "concelhos": [
+    "Coimbra",
+    "Condeixa-a-Nova",
+    "Marinha Grande"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Casas-museu de escritores no Centro»"
+   ],
+   "url": "https://turismodocentro.pt/artigo/8-casas-museu-de-escritores-para-descobrir-no-centro-de-portugal/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Casa-Museu Miguel Torga",
+     "la": 40.21539,
+     "lo": -8.4071,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q89292282",
+     "q": "Q89292282",
+     "s": "35308",
+     "cl": "Monumento de interesse público",
+     "t": "casa-museu"
+    },
+    {
+     "n": "Casa do Arco",
+     "la": 40.20983,
+     "lo": -8.42745,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q66942212",
+     "q": "Q66942212",
+     "s": "23470",
+     "cl": "Incluído em sítio classificado",
+     "t": "casa"
+    },
+    {
+     "n": "Casa Museu Fernando Namora",
+     "la": 40.11268,
+     "lo": -8.49973,
+     "c": "Condeixa-a-Nova",
+     "k": "b",
+     "id": "pat-Q66943038",
+     "q": "Q66943038",
+     "s": "4798",
+     "cl": "Em vias de classificação para monumento de interesse municipal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Ruínas de Conímbriga",
+     "la": 40.09856,
+     "lo": -8.49577,
+     "c": "Condeixa-a-Nova",
+     "k": "b",
+     "id": "pat-Q66942507",
+     "q": "Q66942507",
+     "s": "2710",
+     "cl": "Monumento nacional",
+     "t": "sítio arqueológico romano"
+    },
+    {
+     "n": "Casa Museu Afonso Lopes Vieira",
+     "la": 39.75638,
+     "lo": -9.03206,
+     "c": "Marinha Grande",
+     "k": "b",
+     "id": "pat-Q76952442",
+     "q": "Q76952442",
+     "s": "17060",
+     "cl": "Sem protecção legal",
+     "t": "casa-museu"
+    }
+   ]
+  },
+  {
+   "id": "oficial-altares-marianos-do-centro",
+   "titulo": "Altares marianos do Centro",
+   "desc": "6 paragens, cerca de 271 km de carro, de Senhora do Castelo a Sé de Aveiro. Inspirado no roteiro «Altares marianos do Centro» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 271.1,
+   "regiao": "Centro",
+   "concelhos": [
+    "Vouzela",
+    "Viseu",
+    "Sátão",
+    "Guarda",
+    "Covilhã",
+    "Aveiro"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Altares marianos do Centro»"
+   ],
+   "url": "https://turismodocentro.pt/artigo/os-melhores-sitios-do-centro-de-portugal-paradescobrir-altares-marianos/",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Senhora do Castelo",
+     "la": 40.72053,
+     "lo": -8.09506,
+     "c": "Vouzela",
+     "k": "b",
+     "id": "pat-Q102257989",
+     "q": "Q102257989",
+     "cl": "Em vias de classificação para sítio de interesse municipal",
+     "t": "povoamento arqueológico"
+    },
+    {
+     "n": "Sé de Viseu",
+     "la": 40.65975,
+     "lo": -7.91088,
+     "c": "Viseu",
+     "k": "b",
+     "id": "pat-Q570733",
+     "q": "Q570733",
+     "s": "5790",
+     "cl": "Monumento nacional",
+     "t": "catedral católica"
+    },
+    {
+     "n": "Santuário de Nossa Senhora da Esperança",
+     "la": 40.70626,
+     "lo": -7.73885,
+     "c": "Sátão",
+     "k": "b",
+     "id": "pat-Q66815581",
+     "q": "Q66815581",
+     "s": "4226",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Sé da Guarda",
+     "la": 40.53841,
+     "lo": -7.26943,
+     "c": "Guarda",
+     "k": "b",
+     "id": "pat-Q3487144",
+     "q": "Q3487144",
+     "s": "4717",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Nossa Senhora da Boa Estrela (Covão do Boi)",
+     "la": 40.323,
+     "lo": -7.6021,
+     "c": "Covilhã",
+     "k": "b",
+     "id": "pat-S-boa-estrela",
+     "cl": "Sem protecção legal",
+     "t": "escultura"
+    },
+    {
+     "n": "Sé de Aveiro",
+     "la": 40.63972,
+     "lo": -8.65028,
+     "c": "Aveiro",
+     "k": "b",
+     "id": "pat-Q3663664",
+     "q": "Q3663664",
+     "s": "238",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-do-luso-a-coimbra",
+   "titulo": "Do Luso a Coimbra",
+   "desc": "8 paragens a pé, cerca de 2,8 km, de Rua da Sofia a Portugal dos Pequenitos. Inspirado no roteiro «Do Luso a Coimbra» de Turismo Centro de Portugal.",
+   "modo": "pe",
+   "km": 2.8,
+   "regiao": "Centro",
+   "concelhos": [
+    "Coimbra"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Do Luso a Coimbra»"
+   ],
+   "url": "https://turismodocentro.pt/roteiro/road-trip-regiao-de-coimbra/do-luso-a-coimbra/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Rua da Sofia",
+     "la": 40.2137,
+     "lo": -8.43082,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q40215441-rua-da-sofia-402137-84308",
+     "q": "Q40215441",
+     "s": "5909",
+     "cl": "Imóvel de interesse público",
+     "t": "rua"
+    },
+    {
+     "n": "Rua da Sofia",
+     "la": 40.21247,
+     "lo": -8.42982,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q40215441-rua-da-sofia-402125-84298",
+     "q": "Q40215441",
+     "s": "5909",
+     "cl": "Monumento nacional / património mundial",
+     "t": "rua"
+    },
+    {
+     "n": "Colégio das Artes",
+     "la": 40.2122,
+     "lo": -8.42882,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q66942654",
+     "q": "Q66942654",
+     "s": "22863",
+     "cl": "Incluído em sítio classificado",
+     "t": "museu"
+    },
+    {
+     "n": "Torre de Anto",
+     "la": 40.20993,
+     "lo": -8.42834,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q5840855",
+     "q": "Q5840855",
+     "s": "2632",
+     "cl": "Monumento nacional",
+     "t": "torre"
+    },
+    {
+     "n": "Colégio das Artes",
+     "la": 40.20948,
+     "lo": -8.42327,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q10357812",
+     "q": "Q10357812",
+     "s": "10058",
+     "cl": "Incluído em sítio classificado",
+     "t": "edifício escolar"
+    },
+    {
+     "n": "Universidade de Coimbra - Alta e Sofia",
+     "la": 40.20728,
+     "lo": -8.4236,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q15229957-universidade-de-coimbra-alta-e-sofia",
+     "q": "Q15229957",
+     "s": "5908",
+     "cl": "Monumento nacional / património mundial",
+     "t": "centro histórico"
+    },
+    {
+     "n": "Mosteiro de Santa Clara-a-Velha",
+     "la": 40.20254,
+     "lo": -8.4333,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q66942037",
+     "q": "Q66942037",
+     "s": "2807",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Portugal dos Pequenitos",
+     "la": 40.2023,
+     "lo": -8.4344,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q2669590",
+     "q": "Q2669590",
+     "s": "27217",
+     "cl": "Sem protecção legal",
+     "t": "parque temático"
+    }
+   ]
+  },
+  {
+   "id": "oficial-roteiros-urbanos-no-medio-tejo",
+   "titulo": "Roteiros urbanos no Médio Tejo",
+   "desc": "11 paragens, cerca de 348 km de carro, de Torre de menagem a Capela de Santa Iría. Inspirado no roteiro «Roteiros urbanos no Médio Tejo» de Turismo Centro de Portugal.",
+   "modo": "carro",
+   "km": 347.9,
+   "regiao": "Centro",
+   "concelhos": [
+    "Almeida",
+    "Abrantes",
+    "Vila Nova da Barquinha",
+    "Tomar",
+    "Óbidos"
+   ],
+   "guias": [
+    "Turismo Centro de Portugal: «Roteiros urbanos no Médio Tejo»"
+   ],
+   "url": "https://turismodocentro.pt/artigo/roteiros-urbanos-no-medio-tejo/",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Torre de menagem",
+     "la": 40.6005,
+     "lo": -6.92344,
+     "c": "Almeida",
+     "k": "b",
+     "id": "pat-almeida-torre-de-menagem",
+     "cl": "Sem protecção legal",
+     "t": "torre"
+    },
+    {
+     "n": "Igreja de Santa Maria do Castelo",
+     "la": 39.46481,
+     "lo": -8.19501,
+     "c": "Abrantes",
+     "k": "b",
+     "id": "pat-Q39713705",
+     "q": "Q39713705",
+     "s": "3365",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Fortaleza de Abrantes",
+     "la": 39.4644,
+     "lo": -8.19477,
+     "c": "Abrantes",
+     "k": "b",
+     "id": "pat-Q3695846",
+     "q": "Q3695846",
+     "s": "3381",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Edifício da Assembleia de Abrantes",
+     "la": 39.46118,
+     "lo": -8.19889,
+     "c": "Abrantes",
+     "k": "b",
+     "id": "pat-Q96909225",
+     "q": "Q96909225",
+     "s": "24995",
+     "cl": "Monumento de interesse municipal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Almourol",
+     "la": 39.46192,
+     "lo": -8.38388,
+     "c": "Vila Nova da Barquinha",
+     "k": "b",
+     "id": "pat-Q2599326",
+     "q": "Q2599326",
+     "s": "3404",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Casa dos Cubos",
+     "la": 39.6024,
+     "lo": -8.41142,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q121704161",
+     "q": "Q121704161",
+     "s": "36112",
+     "cl": "Incluído em sítio classificado",
+     "t": "celeiro"
+    },
+    {
+     "n": "Igreja de São João Baptista",
+     "la": 39.60371,
+     "lo": -8.41446,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q5994256",
+     "q": "Q5994256",
+     "s": "6538",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Tomar",
+     "la": 39.6034,
+     "lo": -8.4177,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q2970821",
+     "q": "Q2970821",
+     "s": "3390",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Convento de Cristo",
+     "la": 39.60367,
+     "lo": -8.41936,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q736692",
+     "q": "Q736692",
+     "s": "4718",
+     "cl": "Monumento nacional / património mundial",
+     "t": "convento"
+    },
+    {
+     "n": "Ermida de Nossa Senhora da Conceição",
+     "la": 39.60584,
+     "lo": -8.41682,
+     "c": "Tomar",
+     "k": "b",
+     "id": "pat-Q5741868",
+     "q": "Q5741868",
+     "s": "3354",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Capela de Santa Iría",
+     "la": 39.35338,
+     "lo": -9.15405,
+     "c": "Óbidos",
+     "k": "b",
+     "id": "pat-Q121484516",
+     "q": "Q121484516",
+     "s": "1558",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-das-catedrais",
+   "titulo": "Rota das Catedrais",
+   "desc": "6 paragens, cerca de 331 km de carro, de Catedral de Bragança a Igreja matriz de Viana do Castelo. Inspirado na rota «Rota das Catedrais» de Turismo do Porto e Norte.",
+   "modo": "carro",
+   "km": 331.5,
+   "regiao": "Norte",
+   "concelhos": [
+    "Bragança",
+    "Vila Real",
+    "Lamego",
+    "Porto",
+    "Viana do Castelo"
+   ],
+   "guias": [
+    "Turismo do Porto e Norte: «Rota das Catedrais»"
+   ],
+   "url": "http://www.visitportoandnorth.travel/rotas-e-caminhos/rota-das-catedrais",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Catedral de Bragança",
+     "la": 41.80573,
+     "lo": -6.76254,
+     "c": "Bragança",
+     "k": "b",
+     "id": "pat-Q16538455",
+     "q": "Q16538455",
+     "s": "26192",
+     "cl": "Sem protecção legal",
+     "t": "catedral"
+    },
+    {
+     "n": "Igreja de Santa Maria",
+     "la": 41.8036,
+     "lo": -6.74923,
+     "c": "Bragança",
+     "k": "b",
+     "id": "pat-Q68650999",
+     "q": "Q68650999",
+     "s": "19684",
+     "cl": "Incluído em sítio classificado",
+     "t": "igreja"
+    },
+    {
+     "n": "Igreja de São Domingos",
+     "la": 41.29635,
+     "lo": -7.74651,
+     "c": "Vila Real",
+     "k": "b",
+     "id": "pat-dgpc-74846",
+     "cl": "Monumento nacional",
+     "t": "pelourinho"
+    },
+    {
+     "n": "Sé de Lamego",
+     "la": 41.09662,
+     "lo": -7.80655,
+     "c": "Lamego",
+     "k": "b",
+     "id": "pat-Q10376079",
+     "q": "Q10376079",
+     "s": "6431",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Sé do Porto",
+     "la": 41.14271,
+     "lo": -8.61123,
+     "c": "Porto",
+     "k": "b",
+     "id": "pat-Q1441255",
+     "q": "Q1441255",
+     "s": "1086",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja matriz de Viana do Castelo",
+     "la": 41.69338,
+     "lo": -8.82702,
+     "c": "Viana do Castelo",
+     "k": "b",
+     "id": "pat-Q16538451",
+     "q": "Q16538451",
+     "s": "4129",
+     "cl": "Imóvel de interesse público",
+     "t": "catedral católica"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-dos-castelos-do-norte",
+   "titulo": "Rota dos Castelos do Norte",
+   "desc": "7 paragens, cerca de 291 km de carro, de Paço da Giela a Castelo de Bragança. Inspirado na rota «Rota dos Castelos do Norte» de Turismo do Porto e Norte.",
+   "modo": "carro",
+   "km": 290.6,
+   "regiao": "Norte",
+   "concelhos": [
+    "Arcos de Valdevez",
+    "Guimarães",
+    "Celorico de Basto",
+    "Lamego",
+    "Bragança"
+   ],
+   "guias": [
+    "Turismo do Porto e Norte: «Rota dos Castelos do Norte»"
+   ],
+   "url": "http://www.visitportoandnorth.travel/rotas-e-caminhos/rota-castelos-norte",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Paço da Giela",
+     "la": 41.8497,
+     "lo": -8.40817,
+     "c": "Arcos de Valdevez",
+     "k": "b",
+     "id": "pat-Q10347010",
+     "q": "Q10347010",
+     "s": "3605",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Guimarães",
+     "la": 41.44773,
+     "lo": -8.29033,
+     "c": "Guimarães",
+     "k": "b",
+     "id": "pat-Q2658498",
+     "q": "Q2658498",
+     "s": "1060",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Castelo de Arnóia",
+     "la": 41.36356,
+     "lo": -8.05186,
+     "c": "Celorico de Basto",
+     "k": "b",
+     "id": "pat-Q5049748",
+     "q": "Q5049748",
+     "s": "1899",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Torre de Menagem do castelo",
+     "la": 41.09546,
+     "lo": -7.80657,
+     "c": "Lamego",
+     "k": "b",
+     "id": "pat-lamego-torre-de-menagem-do-castelo",
+     "cl": "Sem protecção legal",
+     "t": "torre"
+    },
+    {
+     "n": "Porta do Sol",
+     "la": 41.81481,
+     "lo": -6.76305,
+     "c": "Bragança",
+     "k": "b",
+     "id": "pat-braganca-porta-do-sol",
+     "cl": "Sem protecção legal",
+     "t": "monumento"
+    },
+    {
+     "n": "Torre da Princesa",
+     "la": 41.80453,
+     "lo": -6.74918,
+     "c": "Bragança",
+     "k": "b",
+     "id": "pat-braganca-torre-da-princesa",
+     "cl": "Sem protecção legal",
+     "t": "torre"
+    },
+    {
+     "n": "Castelo de Bragança",
+     "la": 41.80359,
+     "lo": -6.74943,
+     "c": "Bragança",
+     "k": "b",
+     "id": "pat-Q5049762",
+     "q": "Q5049762",
+     "s": "5158",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-da-arquitetura",
+   "titulo": "Rota da Arquitetura",
+   "desc": "4 paragens, cerca de 15 km de carro, de Casa de Chá da Boa Nova a Mercado do Bolhão. Inspirado na rota «Rota da Arquitetura» de Turismo do Porto e Norte.",
+   "modo": "carro",
+   "km": 14.6,
+   "regiao": "Norte",
+   "concelhos": [
+    "Matosinhos",
+    "Porto"
+   ],
+   "guias": [
+    "Turismo do Porto e Norte: «Rota da Arquitetura»"
+   ],
+   "url": "http://www.visitportoandnorth.travel/rotas-e-caminhos/rota-da-arquitetura",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Casa de Chá da Boa Nova",
+     "la": 41.20298,
+     "lo": -8.71484,
+     "c": "Matosinhos",
+     "k": "b",
+     "id": "pat-Q9698266",
+     "q": "Q9698266",
+     "s": "20302",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Casa de Serralves",
+     "la": 41.15949,
+     "lo": -8.65637,
+     "c": "Porto",
+     "k": "b",
+     "id": "pat-Q2940773",
+     "q": "Q2940773",
+     "s": "6713",
+     "cl": "Monumento nacional",
+     "t": "mansão"
+    },
+    {
+     "n": "Casa da Música",
+     "la": 41.15889,
+     "lo": -8.63071,
+     "c": "Porto",
+     "k": "b",
+     "id": "pat-Q917274",
+     "q": "Q917274",
+     "s": "21031",
+     "cl": "Sem protecção legal",
+     "t": "teatro"
+    },
+    {
+     "n": "Mercado do Bolhão",
+     "la": 41.14935,
+     "lo": -8.60711,
+     "c": "Porto",
+     "k": "b",
+     "id": "pat-Q10328805",
+     "q": "Q10328805",
+     "s": "5473",
+     "cl": "Monumento de interesse público",
+     "t": "mercado"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-do-romanico",
+   "titulo": "Rota do Românico",
+   "desc": "14 paragens, cerca de 129 km de carro, de Santuário de Nossa Senhora Aparecida a Mosteiro de Santo Tirso. Inspirado na rota «Rota do Românico» de Turismo do Porto e Norte.",
+   "modo": "carro",
+   "km": 128.8,
+   "regiao": "Norte",
+   "concelhos": [
+    "Barcelos",
+    "Braga",
+    "Felgueiras",
+    "Lousada",
+    "Penafiel",
+    "Santo Tirso"
+   ],
+   "guias": [
+    "Turismo do Porto e Norte: «Rota do Românico»"
+   ],
+   "url": "http://www.visitportoandnorth.travel/rotas-e-caminhos/rota-do-romanico",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Santuário de Nossa Senhora Aparecida",
+     "la": 41.64184,
+     "lo": -8.6438,
+     "c": "Barcelos",
+     "k": "b",
+     "id": "pat-barcelos-santuario-de-nossa-senhora-aparecida",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    },
+    {
+     "n": "Entre Douro e Minho",
+     "la": 41.60483,
+     "lo": -8.39834,
+     "c": "Braga",
+     "k": "b",
+     "id": "pat-Q2538548",
+     "q": "Q2538548",
+     "s": "30534",
+     "cl": "Sem protecção legal",
+     "t": "antiga província portuguesa"
+    },
+    {
+     "n": "Mosteiro de Pombeiro",
+     "la": 41.382,
+     "lo": -8.22546,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q6898370",
+     "q": "Q6898370",
+     "s": "4864",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Santuário de Santa Quitéria",
+     "la": 41.37366,
+     "lo": -8.19443,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-felgueiras-santuario-de-santa-quiteria",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    },
+    {
+     "n": "Villa romana de Sendim",
+     "la": 41.386,
+     "lo": -8.18351,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-felgueiras-villa-romana-de-sendim",
+     "cl": "Imóvel de interesse público"
+    },
+    {
+     "n": "Villa romana de Sendim",
+     "la": 41.34938,
+     "lo": -8.24509,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q10391493",
+     "q": "Q10391493",
+     "s": "4855",
+     "cl": "Imóvel de interesse público",
+     "t": "villa romana"
+    },
+    {
+     "n": "Igreja de São Vicente de Sousa",
+     "la": 41.34379,
+     "lo": -8.24841,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q5994314",
+     "q": "Q5994314",
+     "s": "4857",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de Santa Maria de Airães",
+     "la": 41.31483,
+     "lo": -8.19854,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q5994174",
+     "q": "Q5994174",
+     "s": "4859",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de São Mamede de Vila Verde",
+     "la": 41.30481,
+     "lo": -8.18184,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q74474305",
+     "q": "Q74474305",
+     "s": "15651",
+     "cl": "Monumento de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Torre de Vilar",
+     "la": 41.28775,
+     "lo": -8.20862,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q5940955",
+     "q": "Q5940955",
+     "s": "4878",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Ponte de Vilela",
+     "la": 41.26905,
+     "lo": -8.24818,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q9064455",
+     "q": "Q9064455",
+     "s": "4876",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de São Lourenço de Pias",
+     "la": 41.26975,
+     "lo": -8.26191,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q28679742",
+     "q": "Q28679742",
+     "s": "27914",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Ponte de Espindo",
+     "la": 41.24346,
+     "lo": -8.27374,
+     "c": "Penafiel",
+     "k": "b",
+     "id": "pat-Q431794",
+     "q": "Q431794",
+     "s": "3891",
+     "cl": "Sem protecção legal",
+     "t": "ponte rodoviária"
+    },
+    {
+     "n": "Mosteiro de Santo Tirso",
+     "la": 41.34472,
+     "lo": -8.47178,
+     "c": "Santo Tirso",
+     "k": "b",
+     "id": "pat-Q10332633",
+     "q": "Q10332633",
+     "s": "5145",
+     "cl": "Monumento nacional",
+     "t": "antigo mosteiro"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rota-dos-geoparques-do-norte",
+   "titulo": "Rota dos Geoparques do Norte",
+   "desc": "7 paragens, cerca de 45 km de carro, de Albufeira do Azibo a Monte de Morais. Inspirado na rota «Rota dos Geoparques do Norte» de Turismo do Porto e Norte.",
+   "modo": "carro",
+   "km": 45.2,
+   "regiao": "Norte",
+   "concelhos": [
+    "Macedo de Cavaleiros",
+    "Bragança"
+   ],
+   "guias": [
+    "Turismo do Porto e Norte: «Rota dos Geoparques do Norte»"
+   ],
+   "url": "http://www.visitportoandnorth.travel/rotas-e-caminhos/rota-dos-geoparques",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Albufeira do Azibo",
+     "la": 41.58993,
+     "lo": -6.91268,
+     "c": "Macedo de Cavaleiros",
+     "k": "b",
+     "id": "pat-macedo-de-cavaleiros-albufeira-do-azibo",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Fraga da Pegada",
+     "la": 41.57552,
+     "lo": -6.90113,
+     "c": "Macedo de Cavaleiros",
+     "k": "b",
+     "id": "pat-Q96213720",
+     "q": "Q96213720",
+     "cl": "Sem protecção legal",
+     "t": "arte rupestre"
+    },
+    {
+     "n": "Terronha de Pinhovelo",
+     "la": 41.54321,
+     "lo": -6.98853,
+     "c": "Macedo de Cavaleiros",
+     "k": "b",
+     "id": "pat-Q74317057",
+     "q": "Q74317057",
+     "s": "18952",
+     "cl": "Sítio de interesse público",
+     "t": "castro"
+    },
+    {
+     "n": "Pelourinho de Pinhovelo",
+     "la": 41.54113,
+     "lo": -6.993,
+     "c": "Macedo de Cavaleiros",
+     "k": "b",
+     "id": "pat-Q10348170",
+     "q": "Q10348170",
+     "s": "821",
+     "cl": "Imóvel de interesse público",
+     "t": "pelourinho"
+    },
+    {
+     "n": "Fraga dos Corvos",
+     "la": 41.49378,
+     "lo": -6.94519,
+     "c": "Macedo de Cavaleiros",
+     "k": "b",
+     "id": "pat-Q96213719",
+     "q": "Q96213719",
+     "cl": "Sem protecção legal",
+     "t": "sítio arqueológico"
+    },
+    {
+     "n": "Convento de Balsamão",
+     "la": 41.47417,
+     "lo": -6.85635,
+     "c": "Macedo de Cavaleiros",
+     "k": "b",
+     "id": "pat-Q9871038",
+     "q": "Q9871038",
+     "s": "20091",
+     "cl": "Sem protecção legal",
+     "t": "convento"
+    },
+    {
+     "n": "Monte de Morais",
+     "la": 41.51794,
+     "lo": -6.75088,
+     "c": "Bragança",
+     "k": "b",
+     "id": "pat-braganca-monte-de-morais",
+     "cl": "Sem protecção legal",
+     "t": "casa"
+    }
+   ]
+  },
+  {
+   "id": "oficial-rede-de-mosteiros-do-norte",
+   "titulo": "Rede de Mosteiros do Norte",
+   "desc": "10 paragens, cerca de 149 km de carro, de Necrópole de Mondim a Capela do Senhor da Pedra. Inspirado na rota «Rede de Mosteiros do Norte» de Turismo do Porto e Norte.",
+   "modo": "carro",
+   "km": 149.4,
+   "regiao": "Norte",
+   "concelhos": [
+    "Ponte de Lima",
+    "Barcelos",
+    "Braga",
+    "Felgueiras",
+    "Vila Nova de Gaia"
+   ],
+   "guias": [
+    "Turismo do Porto e Norte: «Rede de Mosteiros do Norte»"
+   ],
+   "url": "http://www.visitportoandnorth.travel/rotas-e-caminhos/rede-de-mosteiros",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Necrópole de Mondim",
+     "la": 41.6352,
+     "lo": -8.59531,
+     "c": "Ponte de Lima",
+     "k": "b",
+     "id": "pat-ponte-de-lima-necropole-de-mondim",
+     "cl": "Sem protecção legal",
+     "t": "sítio arqueológico"
+    },
+    {
+     "n": "Passeio dos Assentos",
+     "la": 41.52941,
+     "lo": -8.619,
+     "c": "Barcelos",
+     "k": "b",
+     "id": "pat-barcelos-passeio-dos-assentos",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Pelourinho de Barcelos",
+     "la": 41.52875,
+     "lo": -8.62265,
+     "c": "Barcelos",
+     "k": "b",
+     "id": "pat-Q17390242",
+     "q": "Q17390242",
+     "s": "221",
+     "cl": "Imóvel de interesse público",
+     "t": "pelourinho"
+    },
+    {
+     "n": "Cruzeiro do Galo",
+     "la": 41.52491,
+     "lo": -8.61897,
+     "c": "Barcelos",
+     "k": "b",
+     "id": "pat-barcelos-cruzeiro-do-galo",
+     "cl": "Sem protecção legal",
+     "t": "cruzeiro"
+    },
+    {
+     "n": "Mosteiro de São Martinho de Tibães",
+     "la": 41.55524,
+     "lo": -8.47637,
+     "c": "Braga",
+     "k": "b",
+     "id": "pat-Q3267185",
+     "q": "Q3267185",
+     "s": "1151",
+     "cl": "Monumento nacional",
+     "t": "antigo mosteiro"
+    },
+    {
+     "n": "Villa romana de Sendim",
+     "la": 41.34938,
+     "lo": -8.24509,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q10391493",
+     "q": "Q10391493",
+     "s": "4855",
+     "cl": "Imóvel de interesse público",
+     "t": "villa romana"
+    },
+    {
+     "n": "Santuário de Santa Quitéria",
+     "la": 41.37366,
+     "lo": -8.19443,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-felgueiras-santuario-de-santa-quiteria",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    },
+    {
+     "n": "Villa romana de Sendim",
+     "la": 41.386,
+     "lo": -8.18351,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-felgueiras-villa-romana-de-sendim",
+     "cl": "Imóvel de interesse público"
+    },
+    {
+     "n": "Casa-Museu Teixeira Lopes",
+     "la": 41.12837,
+     "lo": -8.6114,
+     "c": "Vila Nova de Gaia",
+     "k": "b",
+     "id": "pat-Q9698022",
+     "q": "Q9698022",
+     "s": "24024",
+     "cl": "Sem protecção legal",
+     "t": "casa-museu"
+    },
+    {
+     "n": "Capela do Senhor da Pedra",
+     "la": 41.06879,
+     "lo": -8.65868,
+     "c": "Vila Nova de Gaia",
+     "k": "b",
+     "id": "pat-Q9696115",
+     "q": "Q9696115",
+     "s": "19938",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    }
+   ]
+  },
+  {
+   "id": "oficial-igrejas-do-funchal",
+   "titulo": "Igrejas do Funchal",
+   "desc": "8 paragens, cerca de 11 km de carro, de Igreja de Santo António a Igreja do Socorro. Inspirado no roteiro «Igrejas do Funchal» de Turismo da Madeira.",
+   "modo": "carro",
+   "km": 10.8,
+   "regiao": "Madeira",
+   "concelhos": [
+    "Funchal"
+   ],
+   "guias": [
+    "Turismo da Madeira: «Igrejas do Funchal»"
+   ],
+   "url": "https://www.visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/explorar-a-cidade/igrejas-no-funchal/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Igreja de Santo António",
+     "la": 32.66352,
+     "lo": -16.93907,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q67188507",
+     "q": "Q67188507",
+     "s": "8404",
+     "cl": "Em vias de classificação",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Capela de Nossa Senhora da Ajuda",
+     "la": 32.63771,
+     "lo": -16.9397,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q66815994",
+     "q": "Q66815994",
+     "s": "8054",
+     "cl": "Imóvel de interesse municipal",
+     "t": "capela"
+    },
+    {
+     "n": "Capela de Santa Catarina",
+     "la": 32.6458,
+     "lo": -16.91331,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q66816023",
+     "q": "Q66816023",
+     "s": "2381",
+     "cl": "Imóvel de interesse público",
+     "t": "capela"
+    },
+    {
+     "n": "Igreja de São Pedro",
+     "la": 32.6498,
+     "lo": -16.91195,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q66816004",
+     "q": "Q66816004",
+     "s": "4158",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Sé do Funchal",
+     "la": 32.64817,
+     "lo": -16.90825,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q1004331",
+     "q": "Q1004331",
+     "s": "5015",
+     "cl": "Monumento nacional",
+     "t": "catedral"
+    },
+    {
+     "n": "Igreja de Santa Luzia",
+     "la": 32.65436,
+     "lo": -16.90868,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q66815978",
+     "q": "Q66815978",
+     "s": "464",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja"
+    },
+    {
+     "n": "Capela do Corpo Santo",
+     "la": 32.64755,
+     "lo": -16.8999,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q62018400",
+     "q": "Q62018400",
+     "s": "5152",
+     "cl": "Imóvel de interesse público",
+     "t": "capela"
+    },
+    {
+     "n": "Igreja do Socorro",
+     "la": 32.64714,
+     "lo": -16.89773,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q66815984",
+     "q": "Q66815984",
+     "s": "5154",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja paroquial"
+    }
+   ]
+  },
+  {
+   "id": "oficial-museus-do-funchal",
+   "titulo": "Museus do Funchal",
+   "desc": "6 paragens a pé, cerca de 1,4 km, de Museu Quinta das Cruzes a Palácio de São Lourenço. Inspirado no roteiro «Museus do Funchal» de Turismo da Madeira.",
+   "modo": "pe",
+   "km": 1.4,
+   "regiao": "Madeira",
+   "concelhos": [
+    "Funchal"
+   ],
+   "guias": [
+    "Turismo da Madeira: «Museus do Funchal»"
+   ],
+   "url": "https://www.visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/explorar-a-cidade/museus-no-funchal/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Museu Quinta das Cruzes",
+     "la": 32.65105,
+     "lo": -16.9139,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q20059117",
+     "q": "Q20059117",
+     "s": "4134",
+     "cl": "Imóvel de interesse público",
+     "t": "museu"
+    },
+    {
+     "n": "Casa-Museu Frederico de Freitas",
+     "la": 32.65017,
+     "lo": -16.91258,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q54823828",
+     "q": "Q54823828",
+     "s": "9601",
+     "cl": "Em vias de classificação como imóvel de 1.º grau",
+     "t": "museu"
+    },
+    {
+     "n": "Museu de Fotografia da Madeira",
+     "la": 32.64892,
+     "lo": -16.91031,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q1954374",
+     "q": "Q1954374",
+     "s": "8074",
+     "cl": "Imóvel de interesse público",
+     "t": "museu"
+    },
+    {
+     "n": "Museu de Arte Sacra do Funchal",
+     "la": 32.64937,
+     "lo": -16.90853,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q6033898",
+     "q": "Q6033898",
+     "cl": "Monumento nacional",
+     "t": "museu de arte sacra"
+    },
+    {
+     "n": "Museu A Cidade do Açúcar",
+     "la": 32.64806,
+     "lo": -16.90694,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q10338552",
+     "q": "Q10338552",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Palácio de São Lourenço",
+     "la": 32.6472,
+     "lo": -16.9102,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q3510219",
+     "q": "Q3510219",
+     "s": "5014",
+     "cl": "Monumento nacional",
+     "t": "palácio"
+    }
+   ]
+  },
+  {
+   "id": "oficial-monumentos-do-funchal",
+   "titulo": "Monumentos do Funchal",
+   "desc": "8 paragens, cerca de 93 km de carro, de Forte de São José a Fortaleza de São João Baptista do Pico. Inspirado no roteiro «Monumentos do Funchal» de Turismo da Madeira.",
+   "modo": "carro",
+   "km": 93.2,
+   "regiao": "Madeira",
+   "concelhos": [
+    "Porto Santo",
+    "Funchal"
+   ],
+   "guias": [
+    "Turismo da Madeira: «Monumentos do Funchal»"
+   ],
+   "url": "https://www.visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/explorar-a-cidade/monumentos-e-arquitetura/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Forte de São José",
+     "la": 33.05865,
+     "lo": -16.33681,
+     "c": "Porto Santo",
+     "k": "b",
+     "id": "pat-Q10284006",
+     "q": "Q10284006",
+     "cl": "Em vias de classificação para imóvel de interesse público",
+     "t": "forte"
+    },
+    {
+     "n": "Fortaleza de São Tiago",
+     "la": 32.64671,
+     "lo": -16.89856,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q3510244",
+     "q": "Q3510244",
+     "s": "2379",
+     "cl": "Imóvel de interesse público",
+     "t": "forte"
+    },
+    {
+     "n": "Mercado dos Lavradores",
+     "la": 32.64866,
+     "lo": -16.90381,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q2063403",
+     "q": "Q2063403",
+     "s": "4138",
+     "cl": "Imóvel de interesse público",
+     "t": "feira livre"
+    },
+    {
+     "n": "Sé do Funchal",
+     "la": 32.64817,
+     "lo": -16.90825,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q1004331",
+     "q": "Q1004331",
+     "s": "5015",
+     "cl": "Monumento nacional",
+     "t": "catedral"
+    },
+    {
+     "n": "Igreja de São João Evangelista",
+     "la": 32.64987,
+     "lo": -16.90902,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q10300764",
+     "q": "Q10300764",
+     "s": "5012",
+     "cl": "Monumento nacional",
+     "t": "igreja"
+    },
+    {
+     "n": "Teatro Municipal Baltazar Dias",
+     "la": 32.64701,
+     "lo": -16.91143,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q10378871",
+     "q": "Q10378871",
+     "s": "453",
+     "cl": "Imóvel de interesse público",
+     "t": "teatro"
+    },
+    {
+     "n": "Convento de Santa Clara",
+     "la": 32.65053,
+     "lo": -16.9131,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q12029520",
+     "q": "Q12029520",
+     "s": "5013",
+     "cl": "Monumento nacional",
+     "t": "mosteiro"
+    },
+    {
+     "n": "Fortaleza de São João Baptista do Pico",
+     "la": 32.65085,
+     "lo": -16.91638,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q10283643",
+     "q": "Q10283643",
+     "s": "2380",
+     "cl": "Imóvel de interesse público",
+     "t": "fortaleza"
+    }
+   ]
+  },
+  {
+   "id": "oficial-o-que-visitar-em-camara-de-lobos",
+   "titulo": "O que visitar em Câmara de Lobos",
+   "desc": "8 paragens, cerca de 21 km de carro, de Igreja de Nossa Senhora do Livramento a Capela de Nossa Senhora da Conceição. Inspirado no roteiro «O que visitar em Câmara de Lobos» de Turismo da Madeira.",
+   "modo": "carro",
+   "km": 20.8,
+   "regiao": "Madeira",
+   "concelhos": [
+    "Câmara de Lobos",
+    "Funchal"
+   ],
+   "guias": [
+    "Turismo da Madeira: «O que visitar em Câmara de Lobos»"
+   ],
+   "url": "https://www.visitmadeira.com/pt/onde-ir/madeira/pontos-de-interesse-em-camara-de-lobos/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Igreja de Nossa Senhora do Livramento",
+     "la": 32.72028,
+     "lo": -16.96598,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-Q108332407",
+     "q": "Q108332407",
+     "s": "36026",
+     "cl": "Sem protecção legal",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Miradouro da Eira do Serrado",
+     "la": 32.71035,
+     "lo": -16.96576,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-Q107580298",
+     "q": "Q107580298",
+     "cl": "Sem protecção legal",
+     "t": "miradouro"
+    },
+    {
+     "n": "Miradouro da Boca dos Namorados",
+     "la": 32.68989,
+     "lo": -16.97807,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-camara-de-lobos-miradouro-da-boca-dos-namorados",
+     "cl": "Sem protecção legal",
+     "t": "miradouro"
+    },
+    {
+     "n": "Quinta do Jardim da Serra",
+     "la": 32.69295,
+     "lo": -16.9958,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-Q109591568",
+     "q": "Q109591568",
+     "s": "8347",
+     "cl": "Sem protecção legal",
+     "t": "hotel"
+    },
+    {
+     "n": "Igreja de Nossa Senhora da Graça",
+     "la": 32.67125,
+     "lo": -16.98003,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-Q30939784",
+     "q": "Q30939784",
+     "s": "8332",
+     "cl": "Sem protecção legal",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Convento de São Bernardino",
+     "la": 32.65378,
+     "lo": -16.97562,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-Q63895143",
+     "q": "Q63895143",
+     "s": "8046",
+     "cl": "Imóvel de interesse municipal",
+     "t": "mosteiro"
+    },
+    {
+     "n": "Capela de Nossa Senhora da Conceição",
+     "la": 32.64815,
+     "lo": -16.97522,
+     "c": "Câmara de Lobos",
+     "k": "b",
+     "id": "pat-Q56073063",
+     "q": "Q56073063",
+     "s": "8047",
+     "cl": "Imóvel de interesse municipal",
+     "t": "capela"
+    },
+    {
+     "n": "Capela de Nossa Senhora da Conceição",
+     "la": 32.66324,
+     "lo": -16.92216,
+     "c": "Funchal",
+     "k": "b",
+     "id": "pat-Q98934744",
+     "q": "Q98934744",
+     "cl": "Em vias de classificação para imóvel de interesse municipal",
+     "t": "capela"
+    }
+   ]
+  },
+  {
+   "id": "oficial-o-que-visitar-em-machico",
+   "titulo": "O que visitar em Machico",
+   "desc": "6 paragens, cerca de 12 km de carro, de Igreja de Nossa Senhora de Guadalupe a Capela de São Roque. Inspirado no roteiro «O que visitar em Machico» de Turismo da Madeira.",
+   "modo": "carro",
+   "km": 11.5,
+   "regiao": "Madeira",
+   "concelhos": [
+    "Machico"
+   ],
+   "guias": [
+    "Turismo da Madeira: «O que visitar em Machico»"
+   ],
+   "url": "https://www.visitmadeira.com/pt/onde-ir/madeira/pontos-de-interesse-em-machico/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Igreja de Nossa Senhora de Guadalupe",
+     "la": 32.77205,
+     "lo": -16.82811,
+     "c": "Machico",
+     "k": "b",
+     "id": "pat-Q68117838",
+     "q": "Q68117838",
+     "s": "15805",
+     "cl": "Em vias de classificação para imóvel de interesse municipal",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Solar de São Cristovão",
+     "la": 32.72953,
+     "lo": -16.7849,
+     "c": "Machico",
+     "k": "b",
+     "id": "pat-Q66816043",
+     "q": "Q66816043",
+     "cl": "Imóvel de interesse municipal",
+     "t": "solar"
+    },
+    {
+     "n": "Aqueduto de Machico",
+     "la": 32.72073,
+     "lo": -16.76846,
+     "c": "Machico",
+     "k": "b",
+     "id": "pat-Q9626814",
+     "q": "Q9626814",
+     "cl": "Imóvel de interesse municipal",
+     "t": "aqueduto"
+    },
+    {
+     "n": "Igreja Matriz de Machico",
+     "la": 32.71884,
+     "lo": -16.76598,
+     "c": "Machico",
+     "k": "b",
+     "id": "pat-Q10300035",
+     "q": "Q10300035",
+     "s": "6208",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Forte de Nossa Senhora do Amparo",
+     "la": 32.71752,
+     "lo": -16.76489,
+     "c": "Machico",
+     "k": "b",
+     "id": "pat-Q10283862",
+     "q": "Q10283862",
+     "s": "6592",
+     "cl": "Imóvel de interesse público",
+     "t": "forte"
+    },
+    {
+     "n": "Capela de São Roque",
+     "la": 32.71431,
+     "lo": -16.76443,
+     "c": "Machico",
+     "k": "b",
+     "id": "pat-Q9695992",
+     "q": "Q9695992",
+     "s": "6207",
+     "cl": "Imóvel de interesse público",
+     "t": "capela"
+    }
+   ]
+  },
+  {
+   "id": "oficial-o-que-visitar-na-calheta-madeira",
+   "titulo": "O que visitar na Calheta (Madeira)",
+   "desc": "6 paragens, cerca de 20 km de carro, de Farol da Ponta do Pargo a Capela de Nossa Senhora do Loreto. Inspirado no roteiro «O que visitar na Calheta (Madeira)» de Turismo da Madeira.",
+   "modo": "carro",
+   "km": 19.9,
+   "regiao": "Madeira",
+   "concelhos": [
+    "Calheta (Madeira)"
+   ],
+   "guias": [
+    "Turismo da Madeira: «O que visitar na Calheta (Madeira)»"
+   ],
+   "url": "https://www.visitmadeira.com/pt/onde-ir/madeira/pontos-de-interesse-na-calheta/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Farol da Ponta do Pargo",
+     "la": 32.81389,
+     "lo": -17.26308,
+     "c": "Calheta (Madeira)",
+     "k": "b",
+     "id": "pat-Q10280133",
+     "q": "Q10280133",
+     "s": "6990",
+     "cl": "Imóvel de interesse municipal",
+     "t": "farol"
+    },
+    {
+     "n": "Igreja de São Pedro",
+     "la": 32.81124,
+     "lo": -17.24767,
+     "c": "Calheta (Madeira)",
+     "k": "b",
+     "id": "pat-Q56072975",
+     "q": "Q56072975",
+     "s": "9644",
+     "cl": "Imóvel de interesse municipal",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Capela dos Reis Magos",
+     "la": 32.73459,
+     "lo": -17.18332,
+     "c": "Calheta (Madeira)",
+     "k": "b",
+     "id": "pat-Q54822652",
+     "q": "Q54822652",
+     "s": "2384",
+     "cl": "Imóvel de interesse público",
+     "t": "capela"
+    },
+    {
+     "n": "Casa das Mudas",
+     "la": 32.72354,
+     "lo": -17.18053,
+     "c": "Calheta (Madeira)",
+     "k": "b",
+     "id": "pat-Q56072118",
+     "q": "Q56072118",
+     "s": "8042",
+     "cl": "Imóvel de interesse municipal",
+     "t": "biblioteca"
+    },
+    {
+     "n": "Igreja do Espírito Santo",
+     "la": 32.7231,
+     "lo": -17.17702,
+     "c": "Calheta (Madeira)",
+     "k": "b",
+     "id": "pat-Q56071352",
+     "q": "Q56071352",
+     "s": "8040",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja paroquial"
+    },
+    {
+     "n": "Capela de Nossa Senhora do Loreto",
+     "la": 32.71943,
+     "lo": -17.15789,
+     "c": "Calheta (Madeira)",
+     "k": "b",
+     "id": "pat-Q56065897",
+     "q": "Q56065897",
+     "s": "2383",
+     "cl": "Imóvel de interesse público",
+     "t": "capela"
+    }
+   ]
+  },
+  {
+   "id": "oficial-caminhos-do-romanico-cr1",
+   "titulo": "Caminhos do Românico CR1",
+   "desc": "4 paragens, cerca de 74 km de carro, de Santuário de Nossa Senhora Aparecida a Torre de Vilar. Inspirado no roteiro «Caminhos do Românico CR1» de Rota do Românico.",
+   "modo": "carro",
+   "km": 73.7,
+   "regiao": "Norte",
+   "concelhos": [
+    "Barcelos",
+    "Lousada"
+   ],
+   "guias": [
+    "Rota do Românico: «Caminhos do Românico CR1»"
+   ],
+   "url": "https://www.rotadoromanico.com/pt/experiencias/o-que-ver-e-fazer/caminhos-do-romanico-cr1/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Santuário de Nossa Senhora Aparecida",
+     "la": 41.64184,
+     "lo": -8.6438,
+     "c": "Barcelos",
+     "k": "b",
+     "id": "pat-barcelos-santuario-de-nossa-senhora-aparecida",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    },
+    {
+     "n": "Igreja de Aveleda",
+     "la": 41.27948,
+     "lo": -8.25275,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q10300930",
+     "q": "Q10300930",
+     "s": "4877",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Ponte de Vilela",
+     "la": 41.26905,
+     "lo": -8.24818,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q9064455",
+     "q": "Q9064455",
+     "s": "4876",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Torre de Vilar",
+     "la": 41.28775,
+     "lo": -8.20862,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q5940955",
+     "q": "Q5940955",
+     "s": "4878",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-caminhos-do-romanico-cr2",
+   "titulo": "Caminhos do Românico CR2",
+   "desc": "4 paragens a pé, cerca de 6,1 km, de Igreja de Aveleda a Ponte de Espindo. Inspirado no roteiro «Caminhos do Românico CR2» de Rota do Românico.",
+   "modo": "pe",
+   "km": 6.1,
+   "regiao": "Norte",
+   "concelhos": [
+    "Lousada",
+    "Penafiel"
+   ],
+   "guias": [
+    "Rota do Românico: «Caminhos do Românico CR2»"
+   ],
+   "url": "https://www.rotadoromanico.com/pt/experiencias/o-que-ver-e-fazer/caminhos-do-romanico-cr2/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Igreja de Aveleda",
+     "la": 41.27948,
+     "lo": -8.25275,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q10300930",
+     "q": "Q10300930",
+     "s": "4877",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Ponte de Vilela",
+     "la": 41.26905,
+     "lo": -8.24818,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q9064455",
+     "q": "Q9064455",
+     "s": "4876",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Casa Grande de Vilela",
+     "la": 41.26638,
+     "lo": -8.24763,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q115562939",
+     "q": "Q115562939",
+     "s": "36389",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Ponte de Espindo",
+     "la": 41.24346,
+     "lo": -8.27374,
+     "c": "Penafiel",
+     "k": "b",
+     "id": "pat-Q431794",
+     "q": "Q431794",
+     "s": "3891",
+     "cl": "Sem protecção legal",
+     "t": "ponte rodoviária"
+    }
+   ]
+  },
+  {
+   "id": "oficial-romanico-uma-viagem-pela-historia-5-dias",
+   "titulo": "Românico: uma viagem pela história (5 dias)",
+   "desc": "8 paragens, cerca de 401 km de carro, de Igreja de São João a Igreja de São Cristóvão. Inspirado no roteiro «Românico: uma viagem pela história (5 dias)» de Rota do Românico.",
+   "modo": "carro",
+   "km": 401.4,
+   "regiao": "Norte",
+   "concelhos": [
+    "Guimarães",
+    "Felgueiras",
+    "Lousada",
+    "Penafiel",
+    "Celorico de Basto",
+    "Covilhã",
+    "Portalegre"
+   ],
+   "guias": [
+    "Rota do Românico: «Românico: uma viagem pela história (5 dias)»"
+   ],
+   "url": "https://www.rotadoromanico.com/pt/experiencias/programas-turisticos/uma-viagem-pela-historia/",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Igreja de São João",
+     "la": 41.45454,
+     "lo": -8.36556,
+     "c": "Guimarães",
+     "k": "b",
+     "id": "pat-Q76957732",
+     "q": "Q76957732",
+     "s": "30935",
+     "cl": "Sem protecção legal",
+     "t": "igreja"
+    },
+    {
+     "n": "Igreja de São Vicente de Sousa",
+     "la": 41.34379,
+     "lo": -8.24841,
+     "c": "Felgueiras",
+     "k": "b",
+     "id": "pat-Q5994314",
+     "q": "Q5994314",
+     "s": "4857",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Torre de Vilar",
+     "la": 41.28775,
+     "lo": -8.20862,
+     "c": "Lousada",
+     "k": "b",
+     "id": "pat-Q5940955",
+     "q": "Q5940955",
+     "s": "4878",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Museu Municipal de Penafiel",
+     "la": 41.20668,
+     "lo": -8.28267,
+     "c": "Penafiel",
+     "k": "b",
+     "id": "pat-Q10333571",
+     "q": "Q10333571",
+     "cl": "Sem protecção legal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Memorial da Ermida",
+     "la": 41.16957,
+     "lo": -8.33008,
+     "c": "Penafiel",
+     "k": "b",
+     "id": "pat-Q10328552",
+     "q": "Q10328552",
+     "s": "5314",
+     "cl": "Monumento nacional",
+     "t": "monumento comemorativo"
+    },
+    {
+     "n": "Castelo de Arnóia",
+     "la": 41.36356,
+     "lo": -8.05186,
+     "c": "Celorico de Basto",
+     "k": "b",
+     "id": "pat-Q5049748",
+     "q": "Q5049748",
+     "s": "1899",
+     "cl": "Monumento nacional",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de Santa Maria Maior",
+     "la": 40.28033,
+     "lo": -7.50577,
+     "c": "Covilhã",
+     "k": "b",
+     "id": "pat-Q65007255",
+     "q": "Q65007255",
+     "s": "9326",
+     "cl": "Incluído em sítio classificado",
+     "t": "igreja"
+    },
+    {
+     "n": "Igreja de São Cristóvão",
+     "la": 39.29091,
+     "lo": -7.42642,
+     "c": "Portalegre",
+     "k": "b",
+     "id": "pat-Q99590970",
+     "q": "Q99590970",
+     "s": "2048",
+     "cl": "Em vias de classificação para monumento de interesse municipal",
+     "t": "património cultural"
+    }
+   ]
+  },
+  {
+   "id": "oficial-cultura-em-rede-fundao",
+   "titulo": "Cultura em Rede: Fundão",
+   "desc": "6 paragens a pé, cerca de 8,7 km, de Casa dos Maias a Aldeia de Castelo Novo. Inspirado no roteiro «Cultura em Rede: Fundão» de CIM Beiras e Serra da Estrela.",
+   "modo": "pe",
+   "km": 8.7,
+   "regiao": "Centro",
+   "concelhos": [
+    "Fundão"
+   ],
+   "guias": [
+    "CIM Beiras e Serra da Estrela: «Cultura em Rede: Fundão»"
+   ],
+   "url": "https://cimbse.pt/cultura-em-rede-2019/programa-turistico-cultura-em-rede-2019-sabugal-2/",
+   "longo": false,
+   "paragens": [
+    {
+     "n": "Casa dos Maias",
+     "la": 40.1373,
+     "lo": -7.50043,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q95749610",
+     "q": "Q95749610",
+     "s": "17567",
+     "cl": "Monumento de interesse municipal",
+     "t": "património cultural"
+    },
+    {
+     "n": "Capela de São Francisco",
+     "la": 40.1356,
+     "lo": -7.50063,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q66812726",
+     "q": "Q66812726",
+     "s": "9251",
+     "cl": "Monumento de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Chafariz das Oito Bicas",
+     "la": 40.13572,
+     "lo": -7.5022,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-fundao-chafariz-das-oito-bicas",
+     "cl": "Sem protecção legal",
+     "t": "fonte"
+    },
+    {
+     "n": "Capela do Calvário",
+     "la": 40.13457,
+     "lo": -7.49926,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q95749653",
+     "q": "Q95749653",
+     "s": "20629",
+     "cl": "Sem protecção legal",
+     "t": "capela"
+    },
+    {
+     "n": "Capela do Espírito Santo",
+     "la": 40.13461,
+     "lo": -7.49884,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q66693463",
+     "q": "Q66693463",
+     "s": "9250",
+     "cl": "Monumento de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Aldeia de Castelo Novo",
+     "la": 40.07747,
+     "lo": -7.49582,
+     "c": "Fundão",
+     "k": "b",
+     "id": "pat-Q136094472",
+     "q": "Q136094472",
+     "cl": "Conjunto de interesse público",
+     "t": "antiga vila de Portugal"
+    }
+   ]
+  },
+  {
+   "id": "oficial-caminhos-da-fe",
+   "titulo": "Caminhos da Fé",
+   "desc": "4 paragens, cerca de 1648 km de carro, de Igreja da Graça a Igreja de São Lourenço. Inspirado no roteiro «Caminhos da Fé» de Turismo de Portugal.",
+   "modo": "carro",
+   "km": 1648.2,
+   "regiao": "Centro",
+   "concelhos": [
+    "Coimbra",
+    "Santarém",
+    "Almodôvar",
+    "Santa Cruz"
+   ],
+   "guias": [
+    "Turismo de Portugal: «Caminhos da Fé»"
+   ],
+   "url": "https://business.turismodeportugal.pt/pt/Conhecer/programas-iniciativas/Paginas/caminhos-fe.aspx",
+   "longo": true,
+   "paragens": [
+    {
+     "n": "Igreja da Graça",
+     "la": 40.21343,
+     "lo": -8.43069,
+     "c": "Coimbra",
+     "k": "b",
+     "id": "pat-Q66942136",
+     "q": "Q66942136",
+     "s": "2714",
+     "cl": "Monumento nacional",
+     "t": "antiga escola"
+    },
+    {
+     "n": "Igreja de Santa Cruz",
+     "la": 39.23699,
+     "lo": -8.67633,
+     "c": "Santarém",
+     "k": "b",
+     "id": "pat-Q10300621",
+     "q": "Q10300621",
+     "s": "3394",
+     "cl": "Imóvel de interesse público",
+     "t": "igreja"
+    },
+    {
+     "n": "Igreja de Santa Cruz",
+     "la": 37.43609,
+     "lo": -7.9178,
+     "c": "Almodôvar",
+     "k": "b",
+     "id": "pat-Q66813095",
+     "q": "Q66813095",
+     "s": "311",
+     "cl": "Imóvel de interesse público",
+     "t": "património cultural"
+    },
+    {
+     "n": "Igreja de São Lourenço",
+     "la": 32.68101,
+     "lo": -16.8466,
+     "c": "Santa Cruz",
+     "k": "b",
+     "id": "pat-Q66816075",
+     "q": "Q66816075",
+     "s": "8044",
+     "cl": "Imóvel de interesse municipal",
+     "t": "igreja"
+    }
+   ]
   }
  ]
 }

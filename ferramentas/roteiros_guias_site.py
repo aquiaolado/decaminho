@@ -78,7 +78,7 @@ def main():
             corpo.append(f'<li><b>{ln}</b><br><span class="note">{e(" · ".join(info))}</span>' + (f'<br>{e(txt)}' if txt else '') + seg + '</li>')
         corpo.append('</ol>')
         corpo.append('<p class="note">A ordem é nossa: começa numa ponta e segue para a mais próxima, para não andares para trás. '
-                     'Confirma horários antes de ir. Paragens citadas em: ' + e('; '.join(r['guias'])) + '. Percurso e textos do De Caminho.</p>')
+                     'Confirma horários antes de ir. Paragens citadas em: ' + e('; '.join(r['guias'])) + '. Percurso e textos do De Caminho.' + (f' <a href="{e(r["url"])}" rel="noopener nofollow">Ver no site oficial</a>.' if r.get('url') else '') + '</p>')
         corpo.append('<p>' + ' · '.join(f'<a href="../../terras/{slug(c)}/">O que ver em {e(c)}</a>' for c in r['concelhos'][:3]) + ' · <a href="../">Outros roteiros</a></p>')
         ld = {'@context': 'https://schema.org', '@type': 'TouristTrip', 'name': r['titulo'], 'description': r['desc'], 'url': SITE + u,
               'itinerary': {'@type': 'ItemList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'item': {'@type': 'TouristAttraction', 'name': p['n'],
