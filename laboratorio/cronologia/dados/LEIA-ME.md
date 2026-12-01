@@ -75,8 +75,8 @@ Página escondida para trabalho: não está ligada no site, leva `noindex, nofol
 - Pedido do Paulo: além da súmula, cada momento tem em `fichas.tsv` um texto longo e explicativo (contexto, acontecimento, consequências), escrito de raiz. Essenciais e revistos: 350–500 palavras; secundários: 180–320, sem encher.
 - Cada texto foi escrito com os livros à frente e depois conferido com eles numa segunda passagem (datas, nomes, números); onde os livros divergem, o texto diz que há divergência e mantém a data da cronologia. As páginas confirmadas juntaram-se à coluna `livros`, agrupadas por livro.
 - Procura usada: texto dos livros copiado do PC do Paulo; páginas impressas tiradas das marcas do OCR (`~` quando deduzidas dos vizinhos). História Global sem páginas, não entra.
-- Feito por época: 0, 1, 2 (30/11/2026).
-- Feito por época: 0, 1, 2 (30/11/2026).
+- Feito por época: 0, 1, 2 (30/11/2026); época 3 em parte (644 textos, 1/12/2026).
+- Feito por época: 0, 1, 2 (30/11/2026); época 3 em parte (644 textos, 1/12/2026).
 
 ### Europa e mundo (30/11/2026)
 - `europa.tsv`: o que se passava lá fora ao mesmo tempo (sincronia). Colunas: `id` (`euÉPOCA.NN`; momentos novos levam um número novo, sem renumerar), `data`, `ano`, `titulo`, `texto` (escritos de raiz), `regiao` (E = Europa, M = resto do mundo), `liga` (ids de momentos portugueses diretamente ligados), `nota_liga` (frase «Liga-se»), `comparar` (nota «Para comparar», mostrada na ficha do momento ligado), `chaves` (palavras para a procura nos livros, separadas por `;`), `livros`, `estado`.
