@@ -23,3 +23,6 @@ Exemplo:
 - Acrescenta (append) ao fim de pl.tsv; não reescrevas linhas já existentes.
 - No fim: `git -C C:/Users/aquia/Desktop/Sites/_wt-pl add laboratorio/cronologia/dados/hc/pl.tsv`, commit «Cronologia: Ploetz págs. X–Y (pl.tsv, +N linhas)» com a linha final `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`, e `git push -u origin claude/pl-extracao` (repete até 4 vezes se falhar a rede).
 - Resposta final ao coordenador: só uma linha «págs X–Y: +N linhas, commit ok/falhou».
+
+## Estado
+- Partes de 50 ficheiros, uma de cada vez (subagente Sonnet). Feito: ficheiros 0027–0476 (3313 linhas). Próxima: 0477–0526. Fim do texto: 1647 (a partir de 1648 é índice).
