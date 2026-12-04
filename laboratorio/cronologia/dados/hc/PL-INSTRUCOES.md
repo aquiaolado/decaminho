@@ -25,4 +25,4 @@ Exemplo:
 - Resposta final ao coordenador: só uma linha «págs X–Y: +N linhas, commit ok/falhou».
 
 ## Estado
-- Partes de 50 ficheiros, uma de cada vez (subagente Sonnet). Feito: ficheiros 0027–0826 (6455 linhas). Próxima: 0827–0876. Fim do texto: 1647 (a partir de 1648 é índice).
+- Partes de 50 ficheiros, uma de cada vez (subagente Sonnet). Feito: ficheiros 0027–0876 (7113 linhas). Próxima: 0877–0926. Fim do texto: 1647 (a partir de 1648 é índice).
