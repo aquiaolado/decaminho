@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cronologia · Mosaico</title>
+<style>
+/* Layout: cartão central grande; à esquerda o antes (Mundo, Europa), à direita o depois (Europa, Mundo); uma linha fina em baixo. Breu: negro neutro, sem cor. */
+:root{--bg:#0b0b0b;--fg:#ececea;--mut:#8f8f8b;--line:#262625;--card:#131312;--cardhi:#1a1a19;--hi:#ececea;--ff:'Inter Tight','Inter',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#efefed;--fg:#151515;--mut:#6a6a66;--line:#d2d2ce;--card:#fafaf9;--cardhi:#fff;--hi:#151515;color-scheme:light}}
+:root[data-theme="light"]{--bg:#efefed;--fg:#151515;--mut:#6a6a66;--line:#d2d2ce;--card:#fafaf9;--cardhi:#fff;--hi:#151515;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--fb);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px}
+.top{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
+.top h1{font:600 1rem var(--ff);margin:0;letter-spacing:.02em}
+.top span{color:var(--mut);font-size:.8rem}
+.top .sp{flex:1}
+button{font:inherit;font-size:.8rem;background:none;color:var(--fg);border:1px solid var(--line);padding:5px 10px;cursor:pointer}
+button:hover,button[aria-pressed=true]{border-color:var(--hi)}
+button:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.mos{display:grid;grid-template-columns:1fr 1fr 2.1fr 1fr 1fr;gap:10px;height:min(72vh,640px);min-height:420px}
+.col{overflow:auto;display:flex;flex-direction:column;gap:8px;min-width:0;scrollbar-width:none}
+.col::-webkit-scrollbar{display:none}
+.col h2{font:500 .68rem var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:0;position:sticky;top:0;background:var(--bg);padding-bottom:4px;z-index:1}
+.c{background:var(--card);border:1px solid var(--line);padding:9px 10px;cursor:pointer;text-align:left;min-width:0;display:block;width:100%;color:inherit}
+.c:hover{background:var(--cardhi);border-color:var(--mut)}
+.c b{display:block;font:600 .84rem/1.25 var(--ff);margin:2px 0 3px;text-wrap:balance}
+.c p{margin:0;font-size:.74rem;line-height:1.4;color:var(--mut)}
+.d{font-size:.68rem;color:var(--mut);display:flex;justify-content:space-between;gap:6px;font-variant-numeric:tabular-nums}
+.liga{color:var(--fg)}
+.c.fade{opacity:calc(var(--o,1))}
+.mid{display:flex;flex-direction:column;gap:10px;min-width:0;overflow:auto;scrollbar-width:none}
+.big{background:var(--cardhi);border:1px solid var(--hi);padding:20px 22px;animation:in .35s ease both}
+@keyframes in{from{opacity:0;filter:blur(8px)}to{opacity:1;filter:none}}
+.big .d{font-size:.85rem}
+.big h2{font:600 clamp(1.5rem,3vw,2.3rem)/1.1 var(--ff);margin:6px 0 10px;text-wrap:balance}
+.big p{margin:0;font-size:1rem;line-height:1.55;max-width:60ch}
+.imgs{display:flex;gap:8px;margin-top:14px}.imgs figure{margin:0;flex:1;min-width:0}.imgs img{width:100%;height:clamp(130px,24vh,230px);object-fit:cover;display:block;background:var(--line);filter:grayscale(.15)}.imgs figcaption{font-size:.62rem;color:var(--mut);margin-top:3px;overflow-wrap:anywhere}.imgs a{color:inherit}.th{width:100%;height:56px;object-fit:cover;display:block;margin-bottom:6px;background:var(--line)}.conf{font-size:.64rem;color:var(--mut);border:1px solid var(--line);padding:0 4px;margin-left:6px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.same{display:flex;flex-wrap:wrap;gap:6px}
+.same .c{width:auto;padding:5px 8px}
+.strip{position:relative;height:46px;margin-top:12px;border-top:1px solid var(--line);cursor:pointer;touch-action:none;user-select:none}
+.strip canvas{width:100%;height:100%;display:block}
+.lab{display:flex;justify-content:space-between;font-size:.68rem;color:var(--mut);margin-top:2px}
+.hint{font-size:.72rem;color:var(--mut);margin-top:6px}
+@media(max-width:900px){.mos{grid-template-columns:1fr 1fr;height:auto}.mid{grid-column:1/3;grid-row:1}.col{max-height:360px}}
+@media(prefers-reduced-motion:reduce){.big{animation:none}}
+</style></head><body>
+<div class="top"><h1>Cronologia · Mosaico</h1><a href="../" style="font-size:.8rem;color:var(--mut)">← cronologia completa</a><span id="info">A carregar dados…</span><span class="sp"></span>
+<span>Janela</span><button data-w="15">±15</button><button data-w="30" aria-pressed="true">±30</button><button data-w="80">±80</button>
+<button id="rnd">Ao acaso</button></div>
+<div class="mos" id="mos"></div>
+<div class="strip" id="strip"><canvas id="cv"></canvas></div>
+<div class="lab"><span id="l0"></span><span id="l1"></span></div>
+<div class="hint">Setas ← → passam ao momento anterior ou seguinte de Portugal. Clique ou arraste na linha para saltar. Clique num cartão para o pôr ao centro (se for de Portugal). Imagens da Wikimedia Commons, com autor e licença por baixo.</div>
+<script>
+let P=[],E=[],cur=0,W=30,ESS=false;
+const $=s=>document.querySelector(s);
+const fmt=a=>a<0?(-a)+' a.C.':a;
+const imgs=m=>{const a=[m[5],m[6]].filter(Boolean);return a.length?`<div class="imgs">${a.map(i=>`<figure><img loading="lazy" referrerpolicy="no-referrer" src="${i[0]}" alt=""><figcaption>${esc(i[1]||'')} · ${esc(i[2]||'')} · <a href="${i[3]}" target="_blank" rel="noopener">Commons</a></figcaption></figure>`).join('')}</div>`:''};
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+fetch('dados.json').then(r=>r.json()).then(d=>{P=d.p;E=d.e;$('#info').textContent=P.length+' momentos de Portugal · '+E.length+' da Europa e do mundo';
+ cur=P.findIndex(x=>x[0]>=1143);if(cur<0)cur=0;strip();render();});
+function lowerBound(arr,y){let a=0,b=arr.length;while(a<b){const m=(a+b)>>1;if(arr[m][0]<y)a=m+1;else b=m}return a}
+function card(x,y,kind){const dist=x[0]-y,ds=dist===0?'mesmo ano':(dist<0?'há ':'daqui a ')+Math.abs(dist)+' a.';
+ return `<div class="c" ${kind==='p'?`data-p="${x.i}"`:(x[5]&&x[5].length?`data-p="${x[5][0]}"`:'')}>${kind==='p'&&x[5]?`<img class="th" loading="lazy" referrerpolicy="no-referrer" src="${x[5][0]}" alt="">`:''}<div class="d"><span>${esc(x[1])}</span><span>${ds}</span></div><b>${esc(x[2])}${kind!=='p'&&x[6]===2?'<span class="conf">a confirmar</span>':''}</b><p>${esc(x[3])}</p>${kind!=='p'&&x[5]&&x[5].length?'<div class="d liga">● liga-se a Portugal · ver</div>':''}</div>`}
+function side(list,y,before,region,max){
+ const f=list.filter(x=>x[4]===region);return f.slice(0,max)}
+function render(){
+ const m=P[cur],y=m[0];
+ const lo=lowerBound(E,y-W),hi=lowerBound(E,y+W+1),win=E.slice(lo,hi);
+ const bef=win.filter(x=>x[0]<y).reverse(),aft=win.filter(x=>x[0]>y),same=win.filter(x=>x[0]===y);
+ const col=(t,l,r)=>{const f=l.filter(x=>x[4]===r);const sh=f.slice(0,14);return `<div class="col"><h2>${t} · ${f.length}</h2>${sh.map(x=>card(x,y)).join('')}${f.length>14?`<div class="d">+${f.length-14} mais na janela</div>`:''}</div>`};
+ const pi=[];for(let k=cur-1;k>=0&&P[k][0]>=y-W&&pi.length<3;k--)pi.push(k);
+ const pa=[];for(let k=cur+1;k<P.length&&P[k][0]<=y+W&&pa.length<3;k++)pa.push(k);
+ const pc=k=>{const x=P[k];x.i=k;return card(x,y,'p')};
+ const mid=`<div class="mid"><div class="big"><div class="d"><span>${esc(m[1])} · Portugal</span><span>${cur+1} de ${P.length}</span></div><h2>${esc(m[2])}</h2><p>${esc(m[3])}</p>${imgs(m)}</div>
+ ${same.length?`<div><div class="d" style="margin-bottom:4px">No mesmo ano lá fora</div><div class="same">${same.map(x=>`<div class="c"><div class="d"><span>${x[4]==='E'?'Europa':'Mundo'}</span></div><b>${esc(x[2])}</b></div>`).join('')}</div></div>`:''}
+ <div class="pn"><div class="col" style="gap:6px"><h2>Portugal antes</h2>${pi.map(pc).join('')||'<div class="d">—</div>'}</div><div class="col" style="gap:6px"><h2>Portugal depois</h2>${pa.map(pc).join('')||'<div class="d">—</div>'}</div></div></div>`;
+ $('#mos').innerHTML=col('Mundo antes',bef,'M')+col('Europa antes',bef,'E')+mid+col('Europa depois',aft,'E')+col('Mundo depois',aft,'M');
+ document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>{cur=+e.dataset.p;render();draw()});
+ draw();
+}
+document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{W=+b.dataset.w;document.querySelectorAll('[data-w]').forEach(o=>o.setAttribute('aria-pressed',o===b));render()});
+$('#rnd').onclick=()=>{cur=Math.floor(Math.random()*P.length);render()};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&cur<P.length-1){cur++;render()}if(e.key==='ArrowLeft'&&cur>0){cur--;render()}});
+/* linha fina: posição = ordem dos momentos de Portugal (distribuição uniforme), traço mais alto nos essenciais; rótulos de século */
+let cv,ctx;
+function strip(){cv=$('#cv');ctx=cv.getContext('2d');$('#l0').textContent=fmt(P[0][0]);$('#l1').textContent=fmt(P[P.length-1][0]);
+ const go=e=>{const r=cv.getBoundingClientRect();const f=Math.min(.9999,Math.max(0,(e.clientX-r.left)/r.width));cur=Math.floor(f*P.length);render()};
+ let down=false;cv.addEventListener('pointerdown',e=>{down=true;cv.setPointerCapture(e.pointerId);go(e)});cv.addEventListener('pointermove',e=>{if(down)go(e)});cv.addEventListener('pointerup',()=>down=false);
+ addEventListener('resize',draw)}
+function draw(){if(!ctx)return;const r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;cv.width=r.width*dpr;cv.height=r.height*dpr;ctx.scale(dpr,dpr);
+ const fg=getComputedStyle(document.body).color,mut=getComputedStyle(document.documentElement).getPropertyValue('--mut');
+ const n=P.length,w=r.width,h=r.height;ctx.clearRect(0,0,w,h);
+ const B=Math.floor(w/2),cnt=new Array(B).fill(0),ess=new Array(B).fill(0);
+ P.forEach((x,i)=>{const b=Math.min(B-1,Math.floor(i/n*B));cnt[b]++;if(x[4])ess[b]++});
+ const mx=Math.max(...cnt);ctx.fillStyle=mut;ctx.globalAlpha=.55;
+ for(let b=0;b<B;b++){const hh=4+cnt[b]/mx*(h-14);ctx.fillRect(b*2,h-hh,1,hh)}
+ ctx.globalAlpha=1;ctx.fillStyle=fg;for(let b=0;b<B;b++)if(ess[b])ctx.fillRect(b*2,0,1,5);
+ const x=(cur+.5)/n*w;ctx.fillRect(x-1,0,2,h);}
+</script>
+</body></html>
