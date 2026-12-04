@@ -31,7 +31,7 @@ button:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .big .d{font-size:.85rem}
 .big h2{font:600 clamp(1.5rem,3vw,2.3rem)/1.1 var(--ff);margin:6px 0 10px;text-wrap:balance}
 .big p{margin:0;font-size:1rem;line-height:1.55;max-width:60ch}
-.imgs{display:flex;gap:8px;margin-top:14px}.imgs figure{margin:0;flex:1;min-width:0}.imgs img{width:100%;height:clamp(130px,24vh,230px);object-fit:cover;display:block;background:var(--line);filter:grayscale(.15)}.imgs figcaption{font-size:.62rem;color:var(--mut);margin-top:3px;overflow-wrap:anywhere}.imgs a{color:inherit}.th{width:100%;height:56px;object-fit:cover;display:block;margin-bottom:6px;background:var(--line)}.conf{font-size:.64rem;color:var(--mut);border:1px solid var(--line);padding:0 4px;margin-left:6px}
+.imgs{display:flex;gap:8px;margin-top:14px}.imgs figure{margin:0;flex:1;min-width:0}.imgs img{width:100%;height:clamp(100px,17vh,170px);object-fit:cover;display:block;background:var(--line);filter:grayscale(.15)}.imgs figcaption{font-size:.62rem;color:var(--mut);margin-top:3px;overflow-wrap:anywhere}.imgs a{color:inherit}.th{width:100%;height:56px;object-fit:cover;display:block;margin-bottom:6px;background:var(--line)}.conf{font-size:.64rem;color:var(--mut);border:1px solid var(--line);padding:0 4px;margin-left:6px}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .same{display:flex;flex-wrap:wrap;gap:6px}
 .same .c{width:auto;padding:5px 8px}
@@ -41,6 +41,10 @@ button:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .hint{font-size:.72rem;color:var(--mut);margin-top:6px}
 @media(max-width:900px){.mos{grid-template-columns:1fr 1fr;height:auto}.mid{grid-column:1/3;grid-row:1}.col{max-height:360px}}
 @media(prefers-reduced-motion:reduce){.big{animation:none}}
+.nav{display:flex;gap:6px;align-items:center}.nav button{padding:2px 9px;font-size:1.05rem;line-height:1.2}
+.fx{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.fx p{margin:0 0 .8em;font-size:.95rem;line-height:1.6;max-width:68ch}.fx .src{font-size:.72rem;color:var(--mut)}
+.ab{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.ab .d{font-size:.7rem}
+.big.open{flex:none}
 </style></head><body>
 <div class="top"><h1>Cronologia · Mosaico</h1><a href="../" style="font-size:.8rem;color:var(--mut)">← cronologia completa</a><span id="info">A carregar dados…</span><span class="sp"></span>
 <span>Janela</span><button data-w="15">±15</button><button data-w="30" aria-pressed="true">±30</button><button data-w="80">±80</button>
@@ -48,18 +52,20 @@ button:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 <div class="mos" id="mos"></div>
 <div class="strip" id="strip"><canvas id="cv"></canvas></div>
 <div class="lab"><span id="l0"></span><span id="l1"></span></div>
-<div class="hint">Setas ← → passam ao momento anterior ou seguinte de Portugal. Clique ou arraste na linha para saltar. Clique num cartão para o pôr ao centro (se for de Portugal). Imagens da Wikimedia Commons, com autor e licença por baixo.</div>
+<div class="hint">Setas ← → passam ao momento anterior ou seguinte de Portugal. Clique ou arraste na linha para saltar. Clique num cartão para o pôr ao centro (nos da Europa e do mundo ligados a Portugal, salta para esse momento). Enter abre e fecha a ficha. Imagens da Wikimedia Commons, com autor e licença por baixo.</div>
 <script>
-let P=[],E=[],cur=0,W=30,ESS=false;
+let P=[],E=[],cur=0,W=30,OPEN=false;const FC={};
 const $=s=>document.querySelector(s);
 const fmt=a=>a<0?(-a)+' a.C.':a;
 const imgs=m=>{const a=[m[5],m[6]].filter(Boolean);return a.length?`<div class="imgs">${a.map(i=>`<figure><img loading="lazy" referrerpolicy="no-referrer" src="${i[0]}" alt=""><figcaption>${esc(i[1]||'')} · ${esc(i[2]||'')} · <a href="${i[3]}" target="_blank" rel="noopener">Commons</a></figcaption></figure>`).join('')}</div>`:''};
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 fetch('dados.json').then(r=>r.json()).then(d=>{P=d.p;E=d.e;$('#info').textContent=P.length+' momentos de Portugal · '+E.length+' da Europa e do mundo';
  cur=P.findIndex(x=>x[0]>=1143);if(cur<0)cur=0;strip();render();});
+function ficha(i,cb){const k=Math.floor(i/150);if(FC[k]){cb(FC[k][i-k*150]);return}
+ fetch('fichas/'+k+'.json').then(r=>r.json()).then(d=>{FC[k]=d;cb(d[i-k*150])}).catch(()=>cb(null))}
 function lowerBound(arr,y){let a=0,b=arr.length;while(a<b){const m=(a+b)>>1;if(arr[m][0]<y)a=m+1;else b=m}return a}
 function card(x,y,kind){const dist=x[0]-y,ds=dist===0?'mesmo ano':(dist<0?'há ':'daqui a ')+Math.abs(dist)+' a.';
- return `<div class="c" ${kind==='p'?`data-p="${x.i}"`:(x[5]&&x[5].length?`data-p="${x[5][0]}"`:'')}>${kind==='p'&&x[5]?`<img class="th" loading="lazy" referrerpolicy="no-referrer" src="${x[5][0]}" alt="">`:''}<div class="d"><span>${esc(x[1])}</span><span>${ds}</span></div><b>${esc(x[2])}${kind!=='p'&&x[6]===2?'<span class="conf">a confirmar</span>':''}</b><p>${esc(x[3])}</p>${kind!=='p'&&x[5]&&x[5].length?'<div class="d liga">● liga-se a Portugal · ver</div>':''}</div>`}
+ return `<div class="c" ${kind==='p'?`data-p="${x.i}"`:(x[5]&&x[5].length?`data-p="${x[5][0]}"`:'')}>${kind==='p'&&x[5]?`<img class="th" loading="lazy" referrerpolicy="no-referrer" src="${x[5][0]}" alt="">`:(kind!=='p'&&x[7]?`<img class="th" loading="lazy" referrerpolicy="no-referrer" src="${x[7][0]}" alt="" title="${esc((x[7][1]||'')+' · '+(x[7][2]||''))}">`:'')}<div class="d"><span>${esc(x[1])}</span><span>${ds}</span></div><b>${esc(x[2])}${kind!=='p'&&x[6]===2?'<span class="conf">a confirmar</span>':''}</b><p>${esc(x[3])}</p>${kind!=='p'&&x[5]&&x[5].length?'<div class="d liga">● liga-se a Portugal · ver</div>':''}</div>`}
 function side(list,y,before,region,max){
  const f=list.filter(x=>x[4]===region);return f.slice(0,max)}
 function render(){
@@ -70,16 +76,21 @@ function render(){
  const pi=[];for(let k=cur-1;k>=0&&P[k][0]>=y-W&&pi.length<3;k--)pi.push(k);
  const pa=[];for(let k=cur+1;k<P.length&&P[k][0]<=y+W&&pa.length<3;k++)pa.push(k);
  const pc=k=>{const x=P[k];x.i=k;return card(x,y,'p')};
- const mid=`<div class="mid"><div class="big"><div class="d"><span>${esc(m[1])} · Portugal</span><span>${cur+1} de ${P.length}</span></div><h2>${esc(m[2])}</h2><p>${esc(m[3])}</p>${imgs(m)}</div>
- ${same.length?`<div><div class="d" style="margin-bottom:4px">No mesmo ano lá fora</div><div class="same">${same.map(x=>`<div class="c"><div class="d"><span>${x[4]==='E'?'Europa':'Mundo'}</span></div><b>${esc(x[2])}</b></div>`).join('')}</div></div>`:''}
- <div class="pn"><div class="col" style="gap:6px"><h2>Portugal antes</h2>${pi.map(pc).join('')||'<div class="d">—</div>'}</div><div class="col" style="gap:6px"><h2>Portugal depois</h2>${pa.map(pc).join('')||'<div class="d">—</div>'}</div></div></div>`;
+ const prev=cur>0?P[cur-1]:null,next=cur<P.length-1?P[cur+1]:null;
+ const mid=`<div class="mid"><div class="big${OPEN?' open':''}"><div class="d"><span>${esc(m[1])} · Portugal</span><span class="nav"><button id="bp" title="${prev?esc(prev[1]+' · '+prev[2]):''}" aria-label="Momento anterior"${prev?'':' disabled'}>‹</button><span>${cur+1} de ${P.length}</span><button id="bn" title="${next?esc(next[1]+' · '+next[2]):''}" aria-label="Momento seguinte"${next?'':' disabled'}>›</button></span></div><h2>${esc(m[2])}</h2><p>${esc(m[3])}</p>${imgs(m)}
+ <div class="ab"><button id="bf" aria-expanded="${OPEN}">${OPEN?'Fechar ficha ▴':'Abrir ficha ▾'}</button></div><div id="fx"></div></div>
+ <div class="pn"><div class="col" style="gap:6px"><h2>Portugal antes</h2>${pi.map(pc).join('')||'<div class="d">—</div>'}</div><div class="col" style="gap:6px"><h2>A seguir em Portugal</h2>${pa.map(pc).join('')||'<div class="d">—</div>'}</div></div>
+ ${same.length?`<div><div class="d" style="margin-bottom:4px">No mesmo ano lá fora</div><div class="same">${same.map(x=>`<div class="c"><div class="d"><span>${x[4]==='E'?'Europa':'Mundo'}</span></div><b>${esc(x[2])}</b></div>`).join('')}</div></div>`:''}</div>`;
  $('#mos').innerHTML=col('Mundo antes',bef,'M')+col('Europa antes',bef,'E')+mid+col('Europa depois',aft,'E')+col('Mundo depois',aft,'M');
- document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>{cur=+e.dataset.p;render();draw()});
+ document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>{cur=+e.dataset.p;render()});
+ $('#bp').onclick=()=>{if(cur>0){cur--;render()}};$('#bn').onclick=()=>{if(cur<P.length-1){cur++;render()}};
+ $('#bf').onclick=()=>{OPEN=!OPEN;render()};
+ if(OPEN){const at=cur;ficha(cur,f=>{if(at!==cur||!f)return;const el=$('#fx');if(!el)return;el.innerHTML='<div class="fx">'+(f[0].length?f[0].map(t=>'<p>'+esc(t)+'</p>').join(''):'<p class="mut">Esta ficha ainda não tem texto desenvolvido.</p>')+(f[1]?'<div class="src">Fontes: '+esc(f[1])+'</div>':'')+(f[2]?'<div class="src">Nota: '+esc(f[2])+'</div>':'')+'</div>'})}
  draw();
 }
 document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{W=+b.dataset.w;document.querySelectorAll('[data-w]').forEach(o=>o.setAttribute('aria-pressed',o===b));render()});
 $('#rnd').onclick=()=>{cur=Math.floor(Math.random()*P.length);render()};
-addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&cur<P.length-1){cur++;render()}if(e.key==='ArrowLeft'&&cur>0){cur--;render()}});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&cur<P.length-1){cur++;render()}if(e.key==='ArrowLeft'&&cur>0){cur--;render()}if(e.key==='Enter'&&document.activeElement===document.body){OPEN=!OPEN;render()}});
 /* linha fina: posição = ordem dos momentos de Portugal (distribuição uniforme), traço mais alto nos essenciais; rótulos de século */
 let cv,ctx;
 function strip(){cv=$('#cv');ctx=cv.getContext('2d');$('#l0').textContent=fmt(P[0][0]);$('#l1').textContent=fmt(P[P.length-1][0]);
