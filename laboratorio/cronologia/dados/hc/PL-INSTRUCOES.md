@@ -25,4 +25,4 @@ Exemplo:
 - Resposta final ao coordenador: só uma linha «págs X–Y: +N linhas, commit ok/falhou».
 
 ## Estado
-- Partes de 50 ficheiros, uma de cada vez (subagente Sonnet). Feito: ficheiros 0027–1576 (17339 linhas). Próxima: 1577–1626. Fim do texto: 1647 (a partir de 1648 é índice).
+- Extração concluída: ficheiros 0027–1647 processados (a partir de 1648 é índice). Total de pl.tsv: 18180 linhas.
