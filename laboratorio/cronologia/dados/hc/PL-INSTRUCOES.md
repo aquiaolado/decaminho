@@ -16,6 +16,7 @@ Exemplo:
 `1285	Paz de Kalmar	A Hansa obrigou a Noruega, na Paz de Kalmar, a confirmar os seus privilégios, passando a dominar o comércio norueguês.	E	548	Hansa; Noruega; comércio	`
 
 ## Regras
+- Lê TODAS as páginas por inteiro (não filtres com grep): o objetivo é extrair todas as entradas.
 - Uma linha por entrada datada (ano/intervalo na margem ou data explícita no texto). Não inventes factos; usa só o que a página diz.
 - Ignora listas de governantes (tabelas «Herrscher»), bibliografia, índice, quadros sem eventos e a pré-história geológica sem datas em anos.
 - Sem TABs nem quebras de linha dentro dos campos. UTF-8.
