@@ -2649,129 +2649,129 @@ hd2980	3	1756	1756	Queda de Diogo de Mendonça Corte-Real	Diogo de Mendonça Cor
 hd2981	3	1756	1756	Carvalho e Melo nos Negócios do Reino	Carvalho e Melo deixa os Estrangeiros e a Guerra e assume a Secretaria dos Negócios do Reino.	scroll	0	D	166	M4 ~417, 418; RR 505, 1182; HG 1756; FA4 304		auto
 hd2982	3	1756	1756	Fábrica de cal de Guilherme Stephen	Um alvará autoriza Guilherme Stephen a montar uma fábrica de cal em Lisboa.	factory	0	D	166	DE 257-258; RR 567		a confirmar
 hd2983	3	1756	1756	Companhia de Pesca da Baleia	É criada uma companhia dedicada à pesca da baleia.	ship	0	D	166	OM1 ~529, ~626, ~639; M4 100; RR 563		auto
-hd2984	3	1756	1756	Relatório da embaixada à China	Francisco de Assis Pacheco de Sampaio escreve o relato da sua missão diplomática à China.	book	0	D	166			a confirmar
-hd2985	3	1756	1756	Princesa Joana venerada como santa	O livro regista a canonização da princesa Joana, filha de D. Afonso V.	church	0	D	166		Data a rever: a princesa Joana foi beatificada em 1693 e não chegou a ser canonizada. Facto a confirmar: a princesa Joana foi beatificada em 1693 e nunca canonizada; não se percebe o que aconteceu em 1756.	a confirmar
+hd2984	3	1756	1756	Relatório da embaixada à China	Francisco de Assis Pacheco de Sampaio escreve o relato da sua missão diplomática à China.	book	0	D	166	OM1 ~644, ~645		a confirmar
+hd2985	3	1756	1756	Princesa Joana venerada como santa	O livro regista a canonização da princesa Joana, filha de D. Afonso V.	church	0	D	166	M2 491, 546	Data a rever: a princesa Joana foi beatificada em 1693 e não chegou a ser canonizada. Facto a confirmar: a princesa Joana foi beatificada em 1693 e nunca canonizada; não se percebe o que aconteceu em 1756.	a confirmar
 hd2986	3	1756	1756	Fundação da Arcádia Lusitana	Um grupo de poetas funda em Lisboa a Arcádia Lusitana.	book	0	D	166	OM1 ~556; DE 136, 270; M4 371, 414; RR 588		auto
 hd2987	3	1756	1756	Ribeiro Sanches e os cristãos-novos	António Ribeiro Sanches escreve sobre a origem da distinção entre cristãos-velhos e cristãos-novos e sobre saúde pública.	book	0	D	166	OM1 ~553, ~556; RR 499; HG 1756; DE 174, 178, 440; M4 377, 378	Data a rever: o escrito de Ribeiro Sanches é de 1748. Data a rever: o escrito sobre cristãos-velhos e cristãos-novos é de 1748; o Tratado é de 1756.	auto
 hd2989	3	1756	1756	Vida do Infante D. Henrique	Francisco José Freire escreve uma biografia do Infante D. Henrique.	book	0	D	166	RR 499; DE 58, 323; M4 383	Data a rever: a Vida do Infante D. Henrique de Freire saiu em 1758.	auto
-hd2990	3	1756	1756	Planetário Lusitano de Eusébio da Veiga	O jesuíta Eusébio da Veiga publica o «Planetário Lusitano» com dados astronómicos para 1757.	book	0	D	166			a confirmar
+hd2990	3	1756	1756	Planetário Lusitano de Eusébio da Veiga	O jesuíta Eusébio da Veiga publica o «Planetário Lusitano» com dados astronómicos para 1757.	book	0	D	166	M3 411		a confirmar
 3.28	3	1757	1757	O motim do Porto	Taberneiros revoltam-se contra a companhia do Douro; a repressão é dura.	flame	0	D	166	OM1 ~529; RR 508; HG 1717; DE ~125, 168; FA4 317; CH6 510; M4 100		
 hd2991	3	1757	1757	Funcionários nas companhias privilegiadas	Um alvará permite aos funcionários do Estado participar livremente nos negócios das companhias privilegiadas.	scroll	0	D	166	OM1 ~629; M4 100; RR 500, 563		auto
 hd2992	3	1757	1757	Fábrica de pólvora vai para Barcarena	A fábrica de pólvora de Alcântara muda-se para Barcarena.	factory	0	D	166			a confirmar
 hd2993	3	1757	1757	Fim das tesourarias de Lisboa	As várias tesourarias de Lisboa são extintas e os seus depósitos passam ao Depósito Público.	coin	0	D	166	M4 155, 212; HG 1755		auto
-hd2994	3	1757	1757	Fábrica régia de cal	Um decreto cria em Lisboa uma fábrica de cal pertencente ao rei.	factory	0	D	166			a confirmar
-hd2995	3	1757	1757	Privilégios para o bicho-da-seda	Uma lei concede vantagens a quem crie bichos-da-seda no reino.	grapes	0	D	166	RR 566-567		a confirmar
-hd2997	3	1757	1757	Seda nacional com indicação de origem	As peças de seda feitas no reino passam a ter de indicar a sua origem.	factory	0	D	166	TG 156; RR 567		a confirmar
+hd2994	3	1757	1757	Fábrica régia de cal	Um decreto cria em Lisboa uma fábrica de cal pertencente ao rei.	factory	0	D	166	DE 257, 258		a confirmar
+hd2995	3	1757	1757	Privilégios para o bicho-da-seda	Uma lei concede vantagens a quem crie bichos-da-seda no reino.	grapes	0	D	166	RR 566-567; M1 44		a confirmar
+hd2997	3	1757	1757	Seda nacional com indicação de origem	As peças de seda feitas no reino passam a ter de indicar a sua origem.	factory	0	D	166	TG 156; RR 567; OM1 ~522		a confirmar
 hd2998	3	1757	1757	Anulados os depósitos em particulares	São declarados nulos os depósitos de bens entregues à guarda de particulares.	coin	0	D	166			a confirmar
-hd2999	3	1757	1757	Mais fábricas de materiais de construção	Para acelerar a reconstrução, um alvará manda criar mais fornos e fábricas de materiais como cal, telha e tijolo.	factory	0	D	166			a confirmar
+hd2999	3	1757	1757	Mais fábricas de materiais de construção	Para acelerar a reconstrução, um alvará manda criar mais fornos e fábricas de materiais como cal, telha e tijolo.	factory	0	D	166	RR 505, 518; OM1 ~564; DE 257		a confirmar
 hd3000	3	1757	1757	Primeira sessão da Arcádia Lusitana	Os poetas da Arcádia Lusitana reúnem-se pela primeira vez em sessão.	book	0	D	166	OM1 ~556; DE 136	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd3001	3	1757	1757	Estatutos da Real Fábrica das Sedas	Um alvará confirma os estatutos da Real Fábrica das Sedas, no Rato, em Lisboa.	factory	0	D	167	RR 566, 567; TG 156, 157; DE ~125; CH7 598; M4 229		auto
-hd3002	3	1757	1757	Torre do Tombo muda para São Bento	O arquivo da Torre do Tombo começa a sair do castelo de São Jorge para o mosteiro de São Bento.	book	0	D	167			a confirmar
-hd3003	3	1757	1757	Qualidade do vinho do Douro	Um alvará estabelece regras para garantir a qualidade do vinho produzido no Douro.	grapes	0	D	167			a confirmar
-hd3005	3	1757	1757	Seda do reino livre de direitos	A seda fabricada em Portugal fica isenta de direitos, mas deve ser selada.	factory	0	D	167	TG 156; RR 567		a confirmar
-hd3006	3	1757	1757	Alvará sobre a enfiteuse	Um alvará muda as regras dos aforamentos e dos arrendamentos longos.	scroll	0	D	167			a confirmar
-hd3007	3	1757	1757	Medidas duras contra o contrabando	Um alvará aplica castigos severos a quem pratique contrabando.	ship	0	D	167			a confirmar
-hd3008	3	1757	1757	Estatutos dos mercadores de retalho	Os mercadores de retalho recebem estatutos próprios.	coin	0	D	167	RR 567		a confirmar
+hd3002	3	1757	1757	Torre do Tombo muda para São Bento	O arquivo da Torre do Tombo começa a sair do castelo de São Jorge para o mosteiro de São Bento.	book	0	D	167	M2 ~372; DE 241, 376; OM2 55-56		a confirmar
+hd3003	3	1757	1757	Qualidade do vinho do Douro	Um alvará estabelece regras para garantir a qualidade do vinho produzido no Douro.	grapes	0	D	167	RR 507, 518; OM1 ~529		a confirmar
+hd3005	3	1757	1757	Seda do reino livre de direitos	A seda fabricada em Portugal fica isenta de direitos, mas deve ser selada.	factory	0	D	167	TG 156; RR 566-567, 567		a confirmar
+hd3006	3	1757	1757	Alvará sobre a enfiteuse	Um alvará muda as regras dos aforamentos e dos arrendamentos longos.	scroll	0	D	167	RR 531, 534		a confirmar
+hd3007	3	1757	1757	Medidas duras contra o contrabando	Um alvará aplica castigos severos a quem pratique contrabando.	ship	0	D	167	RR 563		a confirmar
+hd3008	3	1757	1757	Estatutos dos mercadores de retalho	Os mercadores de retalho recebem estatutos próprios.	coin	0	D	167	RR 500, 563, 567		a confirmar
 3.53	3	1758	1758	O atentado contra D. José	Na noite de 3 de setembro, a carruagem do rei é atingida a tiro. Pombal acusa os Távoras e os jesuítas.	flame	0	D	167	RR 509, 510, 1182; HG 1759-1773; DE 30, 269; M4 309		
-hd3009	3	1758	1758	Comércio livre com Angola	Um alvará declara livre o comércio com Angola.	coin	0	D	167			a confirmar
-hd3010	3	1758	1758	Taxas sobre o tráfico de escravos	Um alvará fixa o imposto devido por cada escravo, segundo a sua altura.	scroll	0	D	167			a confirmar
+hd3009	3	1758	1758	Comércio livre com Angola	Um alvará declara livre o comércio com Angola.	coin	0	D	167	OM1 ~632-633		a confirmar
+hd3010	3	1758	1758	Taxas sobre o tráfico de escravos	Um alvará fixa o imposto devido por cada escravo, segundo a sua altura.	scroll	0	D	167	OM1 ~632-633		a confirmar
 hd3011	3	1758	1758	Seis faróis na costa	Determina-se a construção de seis faróis no litoral do reino.	ship	0	D	167	HG 1759-1773; DE 296		auto
-hd3014	3	1758	1758	Proibida a sola estrangeira	Um decreto proíbe a sola e os couros curtidos feitos fora do reino.	scroll	0	D	167			a confirmar
-hd3015	3	1758	1758	Jesuítas dados como culpados	Em Lisboa, consideram-se provadas as acusações que Pombal lança contra a Companhia de Jesus.	church	0	D	168	RR 499; OM1 ~604		a confirmar
-hd3016	3	1758	1758	Liberdade dos índios do Brasil	Um alvará de D. José declara que todos os índios do Brasil são livres.	scroll	0	D	168	RR 500		a confirmar
-hd3017	3	1758	1758	Lei da reconstrução de Lisboa	Um alvará fixa as regras para reedificar Lisboa depois do terramoto.	map	0	D	168	OM1 ~564		a confirmar
+hd3014	3	1758	1758	Proibida a sola estrangeira	Um decreto proíbe a sola e os couros curtidos feitos fora do reino.	scroll	0	D	167	RR 563, 567; TG 156		a confirmar
+hd3015	3	1758	1758	Jesuítas dados como culpados	Em Lisboa, consideram-se provadas as acusações que Pombal lança contra a Companhia de Jesus.	church	0	D	168	RR 499, 500, 508-509; OM1 ~573, ~603-606, ~604		a confirmar
+hd3016	3	1758	1758	Liberdade dos índios do Brasil	Um alvará de D. José declara que todos os índios do Brasil são livres.	scroll	0	D	168	RR 500, 578-579; OM1 ~603, ~606		a confirmar
+hd3017	3	1758	1758	Lei da reconstrução de Lisboa	Um alvará fixa as regras para reedificar Lisboa depois do terramoto.	map	0	D	168	OM1 ~564; RR 504-505		a confirmar
 hd3018	3	1758	1758	Regulamento da Casa de Seguros	A Casa de Seguros de Lisboa recebe um regulamento novo.	coin	0	D	168	DE 206, 207, 219		auto
 hd3019	3	1758	1758	Empregados da Companhia do Grão-Pará	Quem trabalha a salário para a companhia pombalina do Grão-Pará fica impedido de negociar.	scroll	0	D	168	HG 1759-1773; RR 500; OM1 ~629; M4 100		auto
 hd3020	3	1758	1758	Morte de D. Maria Bárbara	Morre D. Maria Bárbara de Bragança, filha de D. João V e rainha de Espanha.	crown	0	D	168	FA4 290; M4 413; RR 490, 500, 513		auto
-hd3022	3	1758	1758	Alvará sobre os quintos do ouro	Um alvará trata dos direitos do quinto cobrado sobre o ouro.	coin	0	D	168			a confirmar
-hd3024	3	1758	1758	Buscas às casas dos jesuítas	Depois do atentado contra D. José, as autoridades começam a revistar as casas da Companhia de Jesus.	church	0	D	168			a confirmar
-hd3025	3	1758	1758	Segunda fase do Palácio de Queluz	O infante D. Pedro dá novo impulso às obras do palácio de Queluz.	palace	0	D	168	DE 94, 133, 442		a confirmar
+hd3022	3	1758	1758	Alvará sobre os quintos do ouro	Um alvará trata dos direitos do quinto cobrado sobre o ouro.	coin	0	D	168	RR 498-499; OM1 ~593; TG 156-157		a confirmar
+hd3024	3	1758	1758	Buscas às casas dos jesuítas	Depois do atentado contra D. José, as autoridades começam a revistar as casas da Companhia de Jesus.	church	0	D	168	RR 506, 509-510, 512; DE 269; OM1 ~573		a confirmar
+hd3025	3	1758	1758	Segunda fase do Palácio de Queluz	O infante D. Pedro dá novo impulso às obras do palácio de Queluz.	palace	0	D	168	DE 94, 133, 134, 442; M4 368; OM1 ~564		a confirmar
 3.29	3	1759	1759	Távoras e Jesuítas	Depois do atentado contra D. José, os Távoras são executados e os jesuítas expulsos.	swords	1	D	168	OM1 ~543, ~560; RR 505, 509, 510, 511, 512, 1182; HG 1759-1773; DE 58; FA4 358, 366; FA5 425, 443		
 hd3026	3	1759	1759	Prisão do padre Malagrida	Vários jesuítas são presos, incluindo o padre Gabriel Malagrida.	church	0	D	168	FA4 358; RR 505, 506, 512; DE 54; M4 224		auto
-hd3028	3	1759	1759	Sequestro dos bens dos jesuítas	É ordenado o sequestro de todos os bens da Companhia de Jesus.	coin	0	D	168	OM1 ~573; DE 444; RR 512		a confirmar
-hd3029	3	1759	1759	Real Fábrica de Chapéus de Tomar	Nasce em Tomar a Real Fábrica de Chapéus.	factory	0	D	168			a confirmar
-hd3030	3	1759	1759	Aveiro elevada a cidade	A vila de Aveiro passa à categoria de cidade.	castle	0	D	168	OM1 ~573		a confirmar
-hd3031	3	1759	1759	Criação da Aula do Comércio	Com a Aula do Comércio, aprovada em abril, começa a reforma pombalina do ensino.	book	0	D	168	DE 119, 444		a confirmar
-hd3032	3	1759	1759	Ensino secundário do Estado	Um alvará cria o ensino secundário público e acaba com as escolas que seguiam o método dos jesuítas.	book	0	D	168	DE 119; TG 158		a confirmar
+hd3028	3	1759	1759	Sequestro dos bens dos jesuítas	É ordenado o sequestro de todos os bens da Companhia de Jesus.	coin	0	D	168	OM1 ~543, ~573, ~606; DE 7, 444; RR 509, 510, 511, 512		a confirmar
+hd3029	3	1759	1759	Real Fábrica de Chapéus de Tomar	Nasce em Tomar a Real Fábrica de Chapéus.	factory	0	D	168	M4 84, 85; RR 567; OM1 ~522; DE 119, 139		a confirmar
+hd3030	3	1759	1759	Aveiro elevada a cidade	A vila de Aveiro passa à categoria de cidade.	castle	0	D	168	OM1 ~573; M4 191, 318; DE 269; RR 509, 510		a confirmar
+hd3031	3	1759	1759	Criação da Aula do Comércio	Com a Aula do Comércio, aprovada em abril, começa a reforma pombalina do ensino.	book	0	D	168	DE 119, 444; M4 85, 379; RR 567		a confirmar
+hd3032	3	1759	1759	Ensino secundário do Estado	Um alvará cria o ensino secundário público e acaba com as escolas que seguiam o método dos jesuítas.	book	0	D	168	DE 119; TG 158; M3 407; M4 379, 380, 382; OM1 ~560		a confirmar
 hd3033	3	1759	1759	Proibida a gramática de Manuel Álvares	Um alvará proíbe de imediato a célebre gramática latina do jesuíta Manuel Álvares.	book	0	D	168	M3 360-361, 407; M4 383		auto
-hd3034	3	1759	1759	Jesuítas impedidos de pregar	Os jesuítas perdem a autorização para confessar e pregar.	church	0	D	168	DE 444		a confirmar
+hd3034	3	1759	1759	Jesuítas impedidos de pregar	Os jesuítas perdem a autorização para confessar e pregar.	church	0	D	168	DE 7, 444; RR 505, 506, 508, 509, 511		a confirmar
 hd3035	3	1759	1759	Carvalho e Melo, conde de Oeiras	D. José dá a Sebastião José de Carvalho e Melo o título de conde de Oeiras.	crown	0	D	168	M4 ~415, 417, 418; OM1 ~553, ~571; RR 1182; HG 1759-1773; DE 117		auto
 hd3036	3	1759	1759	Academia dos Renascidos na Baía	Em São Salvador da Baía surge a Academia Brasílica dos Renascidos, que dura poucos meses.	book	0	D	168	M3 407; M4 375, 414; HG 1717; CH8 590; DE 196; OM1 ~556		auto
 hd3037	3	1759	1759	Morte de António Caetano de Sousa	Morre o genealogista D. António Caetano de Sousa, historiador da Casa Real.	book	0	D	168	DE 250; OM1 ~556; M4 300		auto
 hd3038	3	1759	1759	Mendonça Furtado no governo	Francisco Xavier de Mendonça Furtado, irmão de Pombal, é nomeado secretário de Estado adjunto.	scroll	0	D	168	M4 160, ~415, 417, 418; RR 500, 1182; HG 1759-1773; DE 58		auto
-hd3039	3	1759	1759	Primeiros professores régios	Uma resolução régia nomeia os primeiros professores pagos pela coroa.	book	0	D	168	DE 119; TG 158		a confirmar
+hd3039	3	1759	1759	Primeiros professores régios	Uma resolução régia nomeia os primeiros professores pagos pela coroa.	book	0	D	168	DE 119; TG 158; M4 380, 381, 382; OM1 ~560		a confirmar
 hd3041	3	1759	1759	Primeira pedra da Igreja da Memória	Começa a construção da Igreja da Memória, em Lisboa, no local do atentado contra D. José.	church	0	D	168	M4 375; TG 159; CH6 546; CH7 83; DE 30; RR 509	Data a rever: a primeira pedra da Igreja da Memória foi lançada em 1760. Data a rever: a primeira pedra da Igreja da Memória foi lançada em 1760, no segundo aniversário do atentado.	auto
 hd3042	3	1759	1759	Pastoral do cardeal de Lisboa	O cardeal de Lisboa publica uma pastoral sobre o fim da Companhia de Jesus.	church	0	D	168	FA4 363; RR 511, 512; OM1 ~574		auto
 hd3043	3	1759	1759	Companhia de Pernambuco e Paraíba	Pombal cria uma companhia de comércio com monopólio em Pernambuco e na Paraíba.	ship	0	D	168	OM1 ~598, ~599; TG 156, 157; M4 100; RR 563		auto
 hd3044	3	1759	1759	Fim da Universidade de Évora	Com a expulsão dos jesuítas, fecha a Universidade de Évora.	book	0	D	168	OM1 ~405, ~421, ~560; RR 511; HG 1759-1773; M3 412		auto
 hd3045	3	1759	1759	Poema «A Conquista de Goa»	Francisco de Pina e Melo publica um poema épico sobre a tomada de Goa por Afonso de Albuquerque.	book	0	D	168	M4 121; DE 323		auto
-hd3046	3	1759	1759	Cartilha para ensinar meninos	Sai uma breve instrução para ensinar às crianças a doutrina, a leitura e a escrita.	book	0	D	168	DE 119		a confirmar
+hd3046	3	1759	1759	Cartilha para ensinar meninos	Sai uma breve instrução para ensinar às crianças a doutrina, a leitura e a escrita.	book	0	D	168	DE 119; M4 379, 381, 382; OM1 ~560		a confirmar
 hd3047	3	1759	1759	Ribeiro Sanches e a educação	António Nunes Ribeiro Sanches publica as «Cartas sobre a Educação da Mocidade».	book	0	D	168	M4 377, 378, 378-379; DE 174, 178		auto
 hd3048	3	1759	1759	Reconstrução do Rossio	Fica demarcada a Praça do Rossio, em Lisboa, com regras para a sua reconstrução.	map	0	D	168	HG 1759-1773; DE 207, 308; RR 505		auto
 3.54	3	1760	1760	Corte com Roma	O núncio é expulso de Lisboa e Portugal corta relações com a Santa Sé, que só serão retomadas dez anos depois.	church	0	D	168	OM1 ~574; RR 512, 516; DE 103; FA4 375		
 3.72	3	1760	1760	A Intendência da Polícia	Pombal cria a Intendência-Geral da Polícia da Corte e do Reino, que vigia a ordem pública e os suspeitos.	scroll	0	D	168	M4 ~42, 156, 157, 158, 166, 418, 422; M8 324; TG 157; DE 110, 311; OM1 ~539		
-hd3049	3	1760	1760	Taxas sobre escravos de Angola	Um alvará fixa os direitos e o frete cobrados por cada escravo embarcado em Angola.	scroll	0	D	168			a confirmar
-hd3050	3	1760	1760	Casamento de D. Maria e D. Pedro	A princesa herdeira D. Maria casa com o tio, o infante D. Pedro.	crown	0	D	168	DE 94, 133		a confirmar
+hd3049	3	1760	1760	Taxas sobre escravos de Angola	Um alvará fixa os direitos e o frete cobrados por cada escravo embarcado em Angola.	scroll	0	D	168	OM1 ~632; RR 441, 575; M4 90		a confirmar
+hd3050	3	1760	1760	Casamento de D. Maria e D. Pedro	A princesa herdeira D. Maria casa com o tio, o infante D. Pedro.	crown	0	D	168	DE 94, 133; RR 511, 512; M4 368		a confirmar
 hd3055	3	1760	1760	Fecha a Academia de Portugal em Roma	A Academia de Portugal em Roma encerra as portas.	book	0	D	169	TG 142; RR 512; OM1 ~574; DE 30, ~221		auto
-hd3056	3	1760	1760	Morre Eugénio dos Santos	Morre o arquiteto Eugénio dos Santos, um dos autores da Lisboa pombalina.	palace	0	D	169	OM1 ~564		a confirmar
-hd3057	3	1760	1760	Isenção para peles e couros	Os couros e as peles trabalhados em Portugal deixam de pagar impostos.	factory	0	D	169			a confirmar
-hd3058	3	1760	1760	Regimento dos executores da Fazenda	Os juízes executores e oficiais da Fazenda real recebem regimento.	coin	0	D	169			a confirmar
-hd3059	3	1760	1760	Paz com o rei de Sunda	O vice-rei da Índia assina a paz com o rei de Sunda, vizinho de Goa.	scroll	0	D	169			a confirmar
+hd3056	3	1760	1760	Morre Eugénio dos Santos	Morre o arquiteto Eugénio dos Santos, um dos autores da Lisboa pombalina.	palace	0	D	169	OM1 ~564; DE 30, 207, 283, 308; RR 504, 505		a confirmar
+hd3057	3	1760	1760	Isenção para peles e couros	Os couros e as peles trabalhados em Portugal deixam de pagar impostos.	factory	0	D	169	DE 196; OM2 12; RR 512; OM1 ~571		a confirmar
+hd3058	3	1760	1760	Regimento dos executores da Fazenda	Os juízes executores e oficiais da Fazenda real recebem regimento.	coin	0	D	169	RR 570; TG 157		a confirmar
+hd3059	3	1760	1760	Paz com o rei de Sunda	O vice-rei da Índia assina a paz com o rei de Sunda, vizinho de Goa.	scroll	0	D	169	OM1 ~641; RR 487		a confirmar
 hd3060	3	1760	1760	Ofícios nas ruas da Baixa	Cada ofício recebe a sua rua na Baixa de Lisboa em reconstrução.	map	0	D	169	M4 ~49; OM1 ~531; RR 505, 571; DE 206, 207		auto
 hd3061	3	1760	1760	Aguardente da Companhia do Douro	A Companhia dos Vinhos do Alto Douro recebe autorização para montar fábricas de aguardente.	grapes	0	D	169	M4 ~100; OM1 ~529; RR 507-508, 564		auto
-hd3062	3	1760	1760	Chegada provável da batata	A batata terá sido introduzida em Portugal por esta altura.	grapes	0	D	169	M4 ~74		a confirmar
+hd3062	3	1760	1760	Chegada provável da batata	A batata terá sido introduzida em Portugal por esta altura.	grapes	0	D	169	M4 ~74; OM1 ~520; OM2 7-8; RR 706, 1182; DE 110		a confirmar
 hd3063	3	1760	1760	História universal de Baptista de Castro	O padre João Baptista de Castro publica a «História Universal Antiga e Moderna».	book	0	D	169	FA4 309; M4 25, 39, 262	Os outros livros falam disto perto de dois anos antes; confirmar a data. Data a rever: outras fontes situam esta obra cerca de dois anos antes.	auto
-hd3064	3	1760	1760	«Arte de Dançar à Francesa»	José Tomás Cabreira traduz do francês uma arte de dançar.	book	0	D	169			a confirmar
+hd3064	3	1760	1760	«Arte de Dançar à Francesa»	José Tomás Cabreira traduz do francês uma arte de dançar.	book	0	D	169	DE 119; OM1 ~557		a confirmar
 3.30	3	1761	1761	Sem escravos no reino	É proibido trazer escravos para Portugal continental. No império, a escravatura continua.	scroll	1	D	170	OM1 ~548; RR 529; FA5 152; CH7 251		
 3.55	3	1761	1761	O Colégio dos Nobres	Pombal funda em Lisboa o Real Colégio dos Nobres, para educar os filhos da nobreza nas ciências e nas línguas.	book	0	D	170	M4 ~370, 377, 380; RR 570, 1182; DE 119; OM1 ~560		
-hd3065	3	1761	1761	Apoio a picheleiros e latoeiros	Um alvará incentiva a criação de oficinas de estanho e de latão.	factory	0	D	170			a confirmar
-hd3066	3	1761	1761	Tratado do Pardo	Portugal e Espanha anulam o Tratado de Madrid sobre as fronteiras americanas.	scroll	0	D	170			a confirmar
-hd3068	3	1761	1761	Cristãos da Índia igualados	Um alvará dá aos cristãos naturais da Índia os mesmos direitos dos nascidos no reino.	scroll	0	D	170			a confirmar
-hd3069	3	1761	1761	Total liberdade dos índios	Novo alvará reafirma que os índios do Brasil são plenamente livres.	scroll	0	D	170			a confirmar
+hd3065	3	1761	1761	Apoio a picheleiros e latoeiros	Um alvará incentiva a criação de oficinas de estanho e de latão.	factory	0	D	170	M2 417; M3 482-483; RR 566, 567, 568		a confirmar
+hd3066	3	1761	1761	Tratado do Pardo	Portugal e Espanha anulam o Tratado de Madrid sobre as fronteiras americanas.	scroll	0	D	170	RR 499, 500; OM1 610; DE 196, 207		a confirmar
+hd3068	3	1761	1761	Cristãos da Índia igualados	Um alvará dá aos cristãos naturais da Índia os mesmos direitos dos nascidos no reino.	scroll	0	D	170	OM1 ~459-460; RR 1182		a confirmar
+hd3069	3	1761	1761	Total liberdade dos índios	Novo alvará reafirma que os índios do Brasil são plenamente livres.	scroll	0	D	170	RR 500, 578, 1182; OM1 ~603		a confirmar
 hd3070	3	1761	1761	Fim do monopólio das corporações	As corporações de ofícios deixam de ter o exclusivo do fabrico e da venda dos seus produtos.	coin	0	D	170	OM1 ~585; RR 508, 678, 1182; DE 145, 211; FA5 350; M3 312-313		auto
-hd3071	3	1761	1761	Café livre de direitos	Um decreto de D. José dispensa o café do pagamento de direitos alfandegários.	grapes	0	D	170			a confirmar
+hd3071	3	1761	1761	Café livre de direitos	Um decreto de D. José dispensa o café do pagamento de direitos alfandegários.	grapes	0	D	170	RR 512, 565, 576; OM1 ~557		a confirmar
 hd3072	3	1761	1761	Cana proibida no Maranhão	A coroa proíbe o cultivo da cana-de-açúcar na região do Maranhão, no Brasil.	grapes	0	D	170	OM1 ~548, ~595-596, ~598; RR 500, 564, 1182		auto
-hd3073	3	1761	1761	Capitania de São José do Piauí	A coroa organiza no Brasil a capitania de São José do Piauí, com governo próprio.	map	0	D	170	TG 159; RR 512	Data a rever: a capitania é geralmente datada de 1758-1759; em junho de 1761 a vila da Mocha foi elevada a cidade de Oeiras, sua capital.	a confirmar
+hd3073	3	1761	1761	Capitania de São José do Piauí	A coroa organiza no Brasil a capitania de São José do Piauí, com governo próprio.	map	0	D	170	TG 159; RR 512; OM1 349, ~571, ~586; DE 117	Data a rever: a capitania é geralmente datada de 1758-1759; em junho de 1761 a vila da Mocha foi elevada a cidade de Oeiras, sua capital.	a confirmar
 hd3076	3	1761	1761	Execução do padre Malagrida	O jesuíta Gabriel Malagrida é executado num auto de fé no Rossio, junto com dezenas de condenados.	flame	0	D	170	RR 505-506, 512; DE 54; FA4 392; CH7 83; M4 224		auto
 hd3077	3	1761	1761	Edital pela pureza dos vinhos	Um edital toma medidas para garantir que os vinhos exportados não são adulterados.	grapes	0	D	170	HG 1756; RR 507-508; M4 105		auto
 hd3078	3	1761	1761	Alfândega criada em Luanda	Um edital funda em Luanda uma alfândega para cobrar os direitos devidos à coroa.	coin	0	D	170	M4 90, 234; HG 1756; OM1 ~636		auto
-hd3079	3	1761	1761	Escala obrigatória em Angola	Os navios que regressam da Índia ficam obrigados a parar em Angola.	ship	0	D	170			a confirmar
-hd3080	3	1761	1761	Lei contra ofícios hereditários	Uma lei procura impedir que os filhos herdem automaticamente os cargos públicos dos pais.	scroll	0	D	170			a confirmar
-hd3081	3	1761	1761	Bens jesuítas para a coroa	Uma lei entrega à coroa os bens não religiosos que pertenciam aos jesuítas.	coin	0	D	170			a confirmar
+hd3079	3	1761	1761	Escala obrigatória em Angola	Os navios que regressam da Índia ficam obrigados a parar em Angola.	ship	0	D	170	M4 90, 209; RR 579		a confirmar
+hd3080	3	1761	1761	Lei contra ofícios hereditários	Uma lei procura impedir que os filhos herdem automaticamente os cargos públicos dos pais.	scroll	0	D	170	M4 167-169		a confirmar
+hd3081	3	1761	1761	Bens jesuítas para a coroa	Uma lei entrega à coroa os bens não religiosos que pertenciam aos jesuítas.	coin	0	D	170	RR 499-500, 505, 510-511, 570; OM1 ~391		a confirmar
 hd3082	3	1761	1761	Criação do Erário Régio	Pombal reforma as finanças públicas e junta todas as receitas e despesas no Erário Régio.	coin	0	D	170	RR 570; TG 158; CH7 131; M4 155-156, 182, 189		auto
 hd3083	3	1761	1761	Aula de Retórica em Coimbra	A Universidade de Coimbra passa a ter uma aula de Retórica.	book	0	D	170	OM1 ~560; M4 377, 378-379		auto
-hd3084	3	1761	1761	Sai a «Gazeta Literária»	Começa a publicar-se a «Gazeta Literária», periódico que dá notícia dos livros saídos na Europa.	paper	0	D	170			a confirmar
+hd3084	3	1761	1761	Sai a «Gazeta Literária»	Começa a publicar-se a «Gazeta Literária», periódico que dá notícia dos livros saídos na Europa.	paper	0	D	170	OM1 ~553, ~560; DE 323		a confirmar
 hd3085	3	1761	1761	Antologia «Postilhão de Apolo»	Publica-se o «Postilhão de Apolo», coletânea de poemas dos séculos XVII e XVIII.	book	0	D	170	OM1 ~556, ~557; DE 368		auto
 hd3086	3	1761	1761	Gertrudes Margarida em defesa das mulheres	Gertrudes Margarida de Jesus publica uma carta que defende as mulheres.	book	0	D	170	HG 1759-1773; TG 122; CH6 1; CH7 136; M4 378		auto
 3.31	3	1762	1762	A Guerra Fantástica	Espanha invade Portugal; o conde de Lippe reorganiza o exército.	swords	0	D	170	RR 514, 515, 1182; HG 1727; FA4 399, 400; FA5 289; CH7 22, 32; OM1 ~574; M4 177, 181, 193		
-hd3087	3	1762	1762	Limite às carruagens de Lisboa	Um alvará proíbe em Lisboa as carruagens puxadas por mais de dois animais.	scroll	0	D	170			a confirmar
-hd3088	3	1762	1762	Pressão de Espanha e França	Madrid e Paris exigem que Portugal se junte ao Pacto de Família contra a Grã-Bretanha.	scroll	0	D	170	OM1 ~574; RR 514		a confirmar
-hd3089	3	1762	1762	Reforço dos regimentos	Perante a ameaça de guerra, decretos mandam aumentar os efetivos da infantaria, cavalaria e outras armas.	helmet	0	D	170	OM1 ~574		a confirmar
-hd3090	3	1762	1762	Início da guerra com Espanha	Portugal, Espanha e França cortam relações e entram em guerra.	swords	0	D	170	OM1 ~574; DE 153		a confirmar
-hd3092	3	1762	1762	Regresso da décima	Para pagar a «Guerra Fantástica», volta a cobrar-se a décima, que obriga também o clero.	coin	0	D	170			a confirmar
+hd3087	3	1762	1762	Limite às carruagens de Lisboa	Um alvará proíbe em Lisboa as carruagens puxadas por mais de dois animais.	scroll	0	D	170	DE 126, 297		a confirmar
+hd3088	3	1762	1762	Pressão de Espanha e França	Madrid e Paris exigem que Portugal se junte ao Pacto de Família contra a Grã-Bretanha.	scroll	0	D	170	OM1 ~574; RR 513-514, 514; DE 153		a confirmar
+hd3089	3	1762	1762	Reforço dos regimentos	Perante a ameaça de guerra, decretos mandam aumentar os efetivos da infantaria, cavalaria e outras armas.	helmet	0	D	170	OM1 ~574; RR 514-515; M4 180-181; DE 153		a confirmar
+hd3090	3	1762	1762	Início da guerra com Espanha	Portugal, Espanha e França cortam relações e entram em guerra.	swords	0	D	170	OM1 ~574; DE 153; RR 514-515; M4 180		a confirmar
+hd3092	3	1762	1762	Regresso da décima	Para pagar a «Guerra Fantástica», volta a cobrar-se a décima, que obriga também o clero.	coin	0	D	170	M4 178, 193, 211; RR 534, 571		a confirmar
 hd3094	3	1762	1762	Queda da Colónia do Sacramento	Cercada pelos espanhóis de Pedro de Cevallos, a Colónia do Sacramento rende-se no fim de outubro.	flag	0	D	170	DE 196, 196-197; RR 514, 515, 1182; OM1 610		auto
 hd3095	3	1762	1762	Armistício com Espanha	Os exércitos português e espanhol suspendem os combates da «Guerra Fantástica».	scroll	0	D	170	RR 514-515, 515; FA5 289; CH7 50		auto
 hd3096	3	1762	1762	Suspensão da «Gazeta de Lisboa»	A «Gazeta de Lisboa» deixa de se publicar durante quinze anos.	paper	0	D	170	M4 ~193; CH7 31; OM1 ~558; DE 444		auto
-hd3097	3	1762	1762	Frei Sebastião e a pregação	Frei Sebastião de Santo António publica uma obra sobre a eloquência dos sermões.	book	0	D	170			a confirmar
-hd3098	3	1762	1762	Lima Bezerra e a história da cirurgia	Manuel Gomes de Lima Bezerra publica uma obra sobre a história da cirurgia moderna.	book	0	D	171			a confirmar
-hd3099	3	1762	1762	Primeiro teatro lírico do Porto	O Porto inaugura o seu primeiro teatro de ópera.	book	0	D	171			a confirmar
+hd3097	3	1762	1762	Frei Sebastião e a pregação	Frei Sebastião de Santo António publica uma obra sobre a eloquência dos sermões.	book	0	D	170	RR 505; OM1 ~553, ~560; M3 407		a confirmar
+hd3098	3	1762	1762	Lima Bezerra e a história da cirurgia	Manuel Gomes de Lima Bezerra publica uma obra sobre a história da cirurgia moderna.	book	0	D	171	M4 136, 388; OM1 ~553		a confirmar
+hd3099	3	1762	1762	Primeiro teatro lírico do Porto	O Porto inaugura o seu primeiro teatro de ópera.	book	0	D	171	DE 21; RR 498, 502		a confirmar
 3.56	3	1763	1763	A paz de Paris	Acaba a Guerra dos Sete Anos. Espanha devolve as terras ocupadas em Portugal e no Brasil.	scroll	0	D	171	OM1 ~574, ~575, 610; RR 515, 1182; FA4 403		
-hd3100	3	1763	1763	Rio de Janeiro, capital do Brasil	O Brasil torna-se vice-reino e a capital passa da Baía para o Rio de Janeiro.	map	0	D	171	RR 576; TG 159; OM1 ~585		a confirmar
+hd3100	3	1763	1763	Rio de Janeiro, capital do Brasil	O Brasil torna-se vice-reino e a capital passa da Baía para o Rio de Janeiro.	map	0	D	171	RR 576, 1182; TG 159; OM1 ~585, ~589		a confirmar
 hd3102	3	1763	1763	Morte de Carlos Mardel	Morre em Lisboa o arquiteto Carlos Mardel, nascido na Hungria.	palace	0	D	171	HG 1727; CH7 602; OM1 ~564		auto
-hd3103	3	1763	1763	Demolição das barracas do terramoto	Um edital manda deitar abaixo as barracas de madeira e pano erguidas em Lisboa após o terramoto.	map	0	D	171			a confirmar
+hd3103	3	1763	1763	Demolição das barracas do terramoto	Um edital manda deitar abaixo as barracas de madeira e pano erguidas em Lisboa após o terramoto.	map	0	D	171	RR 502, 504-505		a confirmar
 hd3104	3	1763	1763	Nasce o «Hebdomadário Lisbonense»	Começa a sair em Lisboa o «Hebdomadário Lisbonense», folha semanal de notícias e curiosidades.	paper	0	D	171	M4 138; DE 444		auto
-hd3105	3	1763	1763	Ponte de Amarante destruída	A velha ponte de Amarante, sobre o Tâmega, é destruída.	bridge	0	D	171			a confirmar
+hd3105	3	1763	1763	Ponte de Amarante destruída	A velha ponte de Amarante, sobre o Tâmega, é destruída.	bridge	0	D	171	M2 169; DE 27, 364, 442		a confirmar
 hd3106	3	1763	1763	Clérigos concluídos no Porto	Terminam as obras da Igreja dos Clérigos, no Porto, obra de Nicolau Nasoni.	church	0	D	171	CH5 629; DE 27, 364-365		auto
-hd3107	3	1763	1763	Início de grave crise económica	Portugal entra numa forte crise económica que dura até 1770.	coin	0	D	171	TG 155		a confirmar
-hd3108	3	1763	1763	538 casas religiosas no reino	Mesmo sem os jesuítas, contam-se 538 conventos e mosteiros, 407 de homens e 131 de mulheres.	church	0	D	171			a confirmar
+hd3107	3	1763	1763	Início de grave crise económica	Portugal entra numa forte crise económica que dura até 1770.	coin	0	D	171	TG 155, 157; RR 563, 567, 570; OM1 ~522, ~592		a confirmar
+hd3108	3	1763	1763	538 casas religiosas no reino	Mesmo sem os jesuítas, contam-se 538 conventos e mosteiros, 407 de homens e 131 de mulheres.	church	0	D	171	M3 162; OM1 ~389, ~543, ~560		a confirmar
 hd3109	3	1763	1763	Obras de Ribeiro Sanches	Ribeiro Sanches publica em Paris um método para estudar medicina e escreve sobre a América portuguesa.	book	0	D	171	M4 ~370, 378; OM1 ~553; RR 598; HG 1502; DE 174		auto
 hd3110	3	1764	1764	Arsenal Real do Exército criado	É fundado o Arsenal Real do Exército, para fabricar e guardar armamento.	helmet	0	D	171	CH7 ~611; RR 514-515; M4 177, 181; DE 120	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
-hd3111	3	1764	1764	Incêndio na Alfândega de Lisboa	Um grande incêndio destrói parte da Alfândega de Lisboa.	flame	0	D	172			a confirmar
-hd3112	3	1764	1764	Fábrica de cutelaria em Lisboa	No esforço de promover a indústria, abre em Lisboa uma fábrica de cutelaria.	factory	0	D	172			a confirmar
-hd3113	3	1764	1764	Obras na praça de Almeida	Começam novas obras de fortificação na praça de Almeida, junto à fronteira.	castle	0	D	172			a confirmar
-hd3114	3	1764	1764	Leis contra o contrabando	A coroa publica novas medidas para combater o contrabando.	ship	0	D	172	TG 155-156		a confirmar
-hd3115	3	1764	1764	Novas fábricas de pentes e lacre	Surgem fábricas de pentes, objetos de marfim, caixas de papelão, verniz e lacre.	factory	0	D	172			a confirmar
-hd3116	3	1764	1764	Fábrica de grude de Locatelli	João Baptista Locatelli recebe autorização para fabricar grude em Lisboa.	factory	0	D	172			a confirmar
+hd3111	3	1764	1764	Incêndio na Alfândega de Lisboa	Um grande incêndio destrói parte da Alfândega de Lisboa.	flame	0	D	172	RR 502, 570		a confirmar
+hd3112	3	1764	1764	Fábrica de cutelaria em Lisboa	No esforço de promover a indústria, abre em Lisboa uma fábrica de cutelaria.	factory	0	D	172	OM1 ~522; RR 567		a confirmar
+hd3113	3	1764	1764	Obras na praça de Almeida	Começam novas obras de fortificação na praça de Almeida, junto à fronteira.	castle	0	D	172	RR 514; OM1 ~574; TG 121		a confirmar
+hd3114	3	1764	1764	Leis contra o contrabando	A coroa publica novas medidas para combater o contrabando.	ship	0	D	172	TG 155-156, 155-157; RR 563; OM1 ~592		a confirmar
+hd3115	3	1764	1764	Novas fábricas de pentes e lacre	Surgem fábricas de pentes, objetos de marfim, caixas de papelão, verniz e lacre.	factory	0	D	172	OM1 ~522, ~592; RR 567		a confirmar
+hd3116	3	1764	1764	Fábrica de grude de Locatelli	João Baptista Locatelli recebe autorização para fabricar grude em Lisboa.	factory	0	D	172	OM1 ~522; RR 567		a confirmar
 hd3117	3	1764	1764	«Diário Universal de Medicina»	Lisboa ganha um periódico de medicina, cirurgia e farmácia, o «Diário Universal de Medicina».	paper	0	D	172			a confirmar
 hd3118	3	1764	1764	Fim da Arcádia Lusitana	A Arcádia Lusitana, academia de poetas fundada em 1756, extingue-se.	book	0	D	172	OM1 ~556; DE 136; RR 588	Data a rever: a Arcádia entrou em declínio por estes anos, mas outras fontes situam a sua extinção mais tarde, por volta de 1774.	a confirmar
 hd3119	3	1765	1765	Sismo em Lisboa	A terra treme em Lisboa no primeiro dia do ano; em setembro volta a sentir-se um abalo fraco.	quake	0	D	172			a confirmar
