@@ -3278,145 +3278,145 @@ hd3679	4	1808	1808	Revolta do Porto contra os franceses	O Porto levanta-se contr
 hd3680	4	1808	1808	Wellesley desembarca no Mondego	Um exército inglês de cerca de 13 500 homens, chefiado por Arthur Wellesley, desembarca em Lavos.	ship	0	D	197	M5 36; OM1 ~580; RR 619; DE 98		auto
 hd3684	4	1808	1808	Criado o Banco do Brasil	D. João cria no Rio de Janeiro o Banco do Brasil para apoiar as finanças do Estado.	coin	0	D	198			a confirmar
 4.03	4	1809	1809	A ponte das barcas	Na segunda invasão francesa, centenas morrem no Porto ao fugir pela ponte das barcas.	flame	1	D	198	M5 38; OM1 ~581; RR 609, 1183; DE 286, 350		
-hd3686	4	1809	1809	Prisões de maçons em Lisboa	Várias figuras ligadas à maçonaria são presas e afastadas de Lisboa, suspeitas de simpatia pelos franceses.	flame	0	D	198	M5 ~17; HG 1727		auto
-hd3687	4	1809	1809	Ocupação da Guiana Francesa	Tropas luso-brasileiras ocupam a Guiana Francesa, com a capital Caiena.	flag	0	D	198	OM1 ~609; FA4 513; DE 452		auto
+hd3686	4	1809	1809	Prisões de maçons em Lisboa	Várias figuras ligadas à maçonaria são presas e afastadas de Lisboa, suspeitas de simpatia pelos franceses.	flame	0	D	198	M5 ~17, 41; HG 1727; OM1 ~579; DE 238		auto
+hd3687	4	1809	1809	Ocupação da Guiana Francesa	Tropas luso-brasileiras ocupam a Guiana Francesa, com a capital Caiena.	flag	0	D	198	OM1 ~609; FA4 513; DE 452; RR 612		auto
 hd3688	4	1809	1809	«Diário Lisbonense», primeiro diário	Começa a publicar-se o «Diário Lisbonense», o primeiro jornal português que sai todos os dias.	paper	0	D	198			a confirmar
 4.04	4	1810	1810	As Linhas de Torres	A terceira invasão para diante das fortificações que defendem Lisboa.	castle	1	D	198	OM1 ~581; RR 609, 1183; DE ~275, 350; CH8 28, 69		
 4.41	4	1810	1810	O Buçaco	Na serra do Buçaco, o exército anglo-português trava o avanço de Massena, que contorna a posição e segue para Lisboa.	swords	0	D	198	OM1 ~581; RR 609, 1183; DE 350		
 4.58	4	1810	1810	Os tratados com a Inglaterra	No Rio de Janeiro, D. João assina tratados que dão grandes vantagens aos produtos ingleses no Brasil e em Portugal.	scroll	0	D	198	M5 288; OM2 19; RR 1183; DE 131; FA4 499		
-hd3693	4	1810	1810	A Setembrizada de 1810	Cerca de cinquenta pessoas acusadas de colaborar com os franceses e de ideias liberais são presas e exiladas.	flame	0	D	198	M8 327; HG 1727; DE 139		auto
+hd3693	4	1810	1810	A Setembrizada de 1810	Cerca de cinquenta pessoas acusadas de colaborar com os franceses e de ideias liberais são presas e exiladas.	flame	0	D	198	M8 327; HG 1727; DE 139, 315; M5 41		auto
 4.05	4	1811	1811	Massena retira	O exército francês, esfomeado, deixa Portugal de vez.	swords	0		199	M5 38; OM1 ~581; RR 610, 1183; DE 350; CH8 77, 63		
-hd3696	4	1811	1811	Pombeiros chegam a Tete	Pedro João Baptista chega a Tete, em Moçambique, rematando viagens de exploração vindas de Angola.	map	0	D	198	M8 327	Os outros livros falam disto perto de um ano depois; confirmar a data. Facto a confirmar: o livro chama Anastácio Francisco ao companheiro, que outras fontes dão como Amaro José; outras obras situam a chegada cerca de um ano depois.	auto
+hd3696	4	1811	1811	Pombeiros chegam a Tete	Pedro João Baptista chega a Tete, em Moçambique, rematando viagens de exploração vindas de Angola.	map	0	D	198	M8 327; OM1 ~636; OM2 118	Os outros livros falam disto perto de um ano depois; confirmar a data. Facto a confirmar: o livro chama Anastácio Francisco ao companheiro, que outras fontes dão como Amaro José; outras obras situam a chegada cerca de um ano depois.	auto
 hd3697	4	1812	1812	Instituição Vacínica criada	Médicos da Academia das Ciências fundam a Instituição Vacínica, para espalhar a vacina contra a varíola.	church	0	D	198	M8 327		auto
-hd3698	4	1814	1814	Tratado de Paris e a Guiana	O Tratado de Paris obriga Portugal a restituir à França a Guiana, ocupada durante a guerra.	flag	0	D	198	M8 327; HG 1822		auto
+hd3698	4	1814	1814	Tratado de Paris e a Guiana	O Tratado de Paris obriga Portugal a restituir à França a Guiana, ocupada durante a guerra.	flag	0	D	198	M8 327; HG 1822; RR 612		auto
 4.06	4	1815	1815	Reino Unido	Portugal, Brasil e Algarves formam um só reino, com capital no Rio de Janeiro.	crown	1	D	199	RR 612, 1183; HG 1822		
-hd3699	4	1815	1815	Portugal no Congresso de Viena	Portugal participa no Congresso de Viena, que redesenha a Europa depois de Napoleão.	scroll	0	D	199	M5 162; M6 566; OM1 ~617; RR 1183		auto
-hd3700	4	1815	1815	Beresford reforma o exército	O marechal inglês Beresford tenta remodelar o exército português, o que agrava o descontentamento contra os britânicos.	helmet	0	D	199	M5 ~50		auto
+hd3699	4	1815	1815	Portugal no Congresso de Viena	Portugal participa no Congresso de Viena, que redesenha a Europa depois de Napoleão.	scroll	0	D	199	M5 162; M6 566; OM1 ~617; RR 612, 1183; DE 78, 332		auto
+hd3700	4	1815	1815	Beresford reforma o exército	O marechal inglês Beresford tenta remodelar o exército português, o que agrava o descontentamento contra os britânicos.	helmet	0	D	199	M5 ~50; RR 611, 619; OM2 85-86		auto
 hd3701	4	1815	1815	Tráfico de escravos no Congresso de Viena	No Congresso de Viena, Portugal aceita limitar o comércio de escravos às regiões a sul do equador.	scroll	0	D	199			a confirmar
 4.07	4	1816	1816	D. João VI	Morre D. Maria I no Rio de Janeiro e D. João é aclamado rei.	crown	0	D	200	OM1 ~582, ~617; RR 601, 1183; HG 1727; DE 94; FA5 102; FA6 70		
 4.08	4	1817	1817	Gomes Freire	O general liberal é executado por conspirar contra o domínio inglês.	flame	1	D	200	M5 ~314, 256; OM1 ~553; RR 618; HG 1727; DE 238, 452; TG 207, 265		
 hd3706	4	1817	1817	Primeira máquina a vapor industrial	Faz-se a primeira tentativa de usar uma máquina a vapor numa indústria portuguesa.	train	0	D	200			a confirmar
-hd3707	4	1817	1817	Revolução Pernambucana de 1817	No Recife, brasileiros liderados por Domingos José Martins revoltam-se contra o domínio português.	flame	0	D	200	M5 256; CH8 158		auto
+hd3707	4	1817	1817	Revolução Pernambucana de 1817	No Recife, brasileiros liderados por Domingos José Martins revoltam-se contra o domínio português.	flame	0	D	200	M5 54, 256; CH8 158; RR 646, 1183; TG 206; DE 282		auto
 4.42	4	1818	1818	O Sinédrio	No Porto, Manuel Fernandes Tomás e outros fundam uma sociedade secreta que vai preparar a revolução liberal.	paper	0	D	200	M5 54; OM2 61; RR 622; DE 220		
 hd3708	4	1818	1818	Aclamação de D. João VI no Rio	D. João VI é aclamado rei numa cerimónia solene no Rio de Janeiro.	crown	0	D	200			a confirmar
 hd3710	4	1818	1818	Alvará contra as sociedades secretas	Os governadores do reino, com o acordo de D. João VI, proíbem as sociedades secretas em Portugal.	scroll	0	D	200			a confirmar
 hd3712	4	1819	1819	«Lucrécia» de Garrett em cena	Sobe à cena «Lucrécia», tragédia de juventude de Almeida Garrett.	book	0	D	200			a confirmar
 4.09	4	1820	1820	Revolução no Porto	Uma revolta liberal exige Cortes e uma constituição.	flag	1	D	200	M5 381, 326; OM1 ~514, ~528; OM2 32, 33; RR 593, 626; HG 1727; DE 13, 34		
 4.59	4	1820	1820	Beresford barrado	Quando volta do Brasil, o marechal Beresford, que mandava no exército português, é proibido de desembarcar em Lisboa.	helmet	0	D	200	M5 54; OM2 85; HG 1822; DE 126; FA6 17		
-hd3717	4	1820	1820	A Martinhada	No dia de São Martinho, uma estranha aliança de conservadores e radicais tenta tomar o poder saído da revolução.	flame	0	D	201	M5 228; DE 231		auto
-hd3718	4	1820	1820	Preparação das Cortes Constituintes	O governo revolucionário restabelece a ordem, define as regras das eleições e esboça uma constituição moderada.	ballot	0	D	201	M5 228; DE 235		auto
-hd3720	4	1820	1820	Nova Junta Provisional	Os revolucionários do Porto e de Lisboa unem-se numa só Junta Provisional, que prepara eleições.	crown	0	D	201	M5 54; OM1 ~497; RR 621; HG 1727	Data a rever: a fusão das juntas do Porto e de Lisboa deu-se no início de outubro de 1820; dezembro é o mês das eleições.	auto
+hd3717	4	1820	1820	A Martinhada	No dia de São Martinho, uma estranha aliança de conservadores e radicais tenta tomar o poder saído da revolução.	flame	0	D	201	M5 60, 228, 228-229; DE 231, 235, 343; RR 635		auto
+hd3718	4	1820	1820	Preparação das Cortes Constituintes	O governo revolucionário restabelece a ordem, define as regras das eleições e esboça uma constituição moderada.	ballot	0	D	201	M5 60, 62, 228; DE 235; RR 628-629; OM2 85-86		auto
+hd3720	4	1820	1820	Nova Junta Provisional	Os revolucionários do Porto e de Lisboa unem-se numa só Junta Provisional, que prepara eleições.	crown	0	D	201	M5 54, 59; OM1 ~497; RR 621, 623; HG 1727; OM2 85-86	Data a rever: a fusão das juntas do Porto e de Lisboa deu-se no início de outubro de 1820; dezembro é o mês das eleições.	auto
 hd3721	4	1820	1820	Máquina a vapor na indústria	A energia do vapor começa a mover a indústria portuguesa, depois de já ser usada no Brasil.	factory	0	D	201			a confirmar
 4.10	4	1821	1821	O rei regressa	D. João VI volta do Brasil e jura as bases da Constituição.	ship	1	D	201	M5 224, 214; OM1 621; OM2 86; RR 638, 1184; HG 1822; DE 13, 94		
 4.60	4	1821	1821	As Cortes Constituintes	Em janeiro reúnem-se em Lisboa as Cortes eleitas para fazer a primeira constituição. Acabam com a Inquisição nesse ano.	ballot	0	D	201	M5 224; RR 630; DE 79; FA5 103		
-hd3724	4	1821	1821	Abolição dos direitos banais	As Cortes liberais acabam com parte dos direitos banais, encargos herdados do regime senhorial.	scroll	0	D	201	M5 ~339		auto
+hd3724	4	1821	1821	Abolição dos direitos banais	As Cortes liberais acabam com parte dos direitos banais, encargos herdados do regime senhorial.	scroll	0	D	201	M5 318, 326-327, ~339; TG 197, 199, 202; DE 454		auto
 hd3726	4	1821	1821	Extinção da Inquisição	As Cortes liberais acabam com o Tribunal do Santo Ofício, a Inquisição portuguesa.	church	0	D	202			a confirmar
 hd3727	4	1821	1821	Fundação do Banco de Lisboa	Nasce o Banco de Lisboa, a primeira instituição bancária do país.	coin	0	D	202			a confirmar
 hd3728	4	1821	1821	Início da desamortização liberal	Um decreto abre o processo de nacionalização e venda dos bens da coroa e de várias corporações.	coin	0	D	202			a confirmar
-hd3730	4	1821	1821	Liberdade de imprensa decretada	Termina a censura prévia e as Cortes aprovam regras para a liberdade de imprensa, segundo proposta de Soares Franco.	paper	0	D	202	CH8 ~573; DE 454		auto
+hd3730	4	1821	1821	Liberdade de imprensa decretada	Termina a censura prévia e as Cortes aprovam regras para a liberdade de imprensa, segundo proposta de Soares Franco.	paper	0	D	202	CH8 ~573; DE 454; OM2 52; RR 615, 629		auto
 hd3731	4	1821	1821	Primeiros barcos a vapor no Tejo	A navegação a vapor começa no rio Tejo, anunciando uma nova época nos transportes.	ship	0	D	202			a confirmar
-hd3732	4	1821	1821	Província Cisplatina no Reino Unido	A Banda Oriental, atual Uruguai, é integrada na monarquia luso-brasileira com o nome de Província Cisplatina.	map	0	D	202	HG 1822		auto
-hd3733	4	1821	1821	Garrett publica «O Retrato de Vénus»	Almeida Garrett, ainda jovem, dá a público o poema «O Retrato de Vénus».	book	0	D	202	CH7 615; CH8 592; CH9 639; DE 454		auto
+hd3732	4	1821	1821	Província Cisplatina no Reino Unido	A Banda Oriental, atual Uruguai, é integrada na monarquia luso-brasileira com o nome de Província Cisplatina.	map	0	D	202	HG 1822; OM1 610; RR 613, 1183; TG 206; DE 196		auto
+hd3733	4	1821	1821	Garrett publica «O Retrato de Vénus»	Almeida Garrett, ainda jovem, dá a público o poema «O Retrato de Vénus».	book	0	D	202	CH7 615; CH8 592; CH9 639; DE 454; RR 616, 636; OM2 54		auto
 4.11	4	1822	1822	A primeira Constituição	Portugal ganha a sua primeira constituição; o Brasil declara a independência.	scroll	1	D	202	M5 286, 284; M6 26; OM1 ~622, ~635; OM2 26, 36; RR 629, 638; HG 1822		
 hd3734	4	1822	1822	Lei dos forais de 1822	Um decreto alivia os camponeses, cortando para metade as rações e reduzindo os laudémios nas terras de foral.	scroll	0	D	202			a confirmar
-hd3738	4	1822	1822	D. João VI jura a Constituição	O rei jura a Constituição de 1822, mas a rainha D. Carlota Joaquina recusa fazê-lo.	crown	0	D	203	HG 1823; TG 266; FA6 55; CH8 220; DE 454		auto
+hd3738	4	1822	1822	D. João VI jura a Constituição	O rei jura a Constituição de 1822, mas a rainha D. Carlota Joaquina recusa fazê-lo.	crown	0	D	203	HG 1823; TG 265, 266; FA6 55; CH8 220; DE 454; M5 66-67; RR 629, 642; OM2 87		auto
 hd3739	4	1822	1822	D. Pedro I, imperador do Brasil	D. Pedro, filho de D. João VI, é aclamado imperador do Brasil com o nome de D. Pedro I.	crown	0	D	203			a confirmar
 hd3740	4	1822	1822	Conspiração da Rua Formosa	Em Lisboa são presos absolutistas que preparavam, numa tipografia da Rua Formosa, um golpe contra o regime liberal.	flame	0	D	203			a confirmar
-hd3741	4	1822	1822	Sociedade Promotora da Indústria Nacional	Capitalistas, comerciantes, industriais e intelectuais fundam uma sociedade para defender a indústria portuguesa.	factory	0	D	203	DE 87; CH12 26		auto
+hd3741	4	1822	1822	Sociedade Promotora da Indústria Nacional	Capitalistas, comerciantes, industriais e intelectuais fundam uma sociedade para defender a indústria portuguesa.	factory	0	D	203	DE 87, 315; CH12 26; M5 356-357; TG 236		auto
 4.12	4	1823	1823	A Vilafrancada	Um golpe absolutista, chefiado por D. Miguel, suspende a Constituição.	swords	1	D	204	M5 78; RR 1184; HG 1727; DE 79, 126; TG 266		
-hd3742	4	1823	1823	Revolta do conde de Amarante	O conde de Amarante chefia no Norte uma revolta absolutista contra o governo liberal, mas é vencido.	flame	0	D	204	M5 290; OM2 6; RR 648; HG 1823		auto
-hd3743	4	1823	1823	Fim das portagens	Um decreto liberal acaba com quase todas as portagens do reino, mesmo as que estavam nas mãos de particulares.	coin	0	D	204	FA6 45; CH9 30		auto
+hd3742	4	1823	1823	Revolta do conde de Amarante	O conde de Amarante chefia no Norte uma revolta absolutista contra o governo liberal, mas é vencido.	flame	0	D	204	M5 66-67, 290; OM2 6; RR 648, 657, 1184; HG 1823		auto
+hd3743	4	1823	1823	Fim das portagens	Um decreto liberal acaba com quase todas as portagens do reino, mesmo as que estavam nas mãos de particulares.	coin	0	D	204	FA6 45; CH9 30; M5 318; DE 88; OM2 4-5, 18		auto
 hd3745	4	1823	1823	Junta de Palmela para nova lei fundamental	Uma junta de 14 membros, chefiada pelo marquês de Palmela, recebe o encargo de redigir uma nova lei fundamental.	scroll	0	D	204			a confirmar
-hd3747	4	1823	1823	Cortes suspendem-se após a Vilafrancada	Depois da Vilafrancada, as Cortes interrompem os trabalhos, não sem um protesto de dezenas de deputados.	ballot	0	D	204	M4 157; M5 78; HG 1727; DE 79		auto
-hd3749	4	1823	1823	Conjura de D. Miguel e Carlota Joaquina	D. Miguel e D. Carlota Joaquina tramam prender D. João VI em Vila Viçosa e entregar o trono ao infante.	flame	0	D	204	OM2 87; RR 653; HG 1823; FA6 62		auto
+hd3747	4	1823	1823	Cortes suspendem-se após a Vilafrancada	Depois da Vilafrancada, as Cortes interrompem os trabalhos, não sem um protesto de dezenas de deputados.	ballot	0	D	204	M4 157; M5 66-67, 78; HG 1727; DE 79; RR 649-650		auto
+hd3749	4	1823	1823	Conjura de D. Miguel e Carlota Joaquina	D. Miguel e D. Carlota Joaquina tramam prender D. João VI em Vila Viçosa e entregar o trono ao infante.	flame	0	D	204	OM2 87, 87-88; RR 653; HG 1823; FA6 62; M5 70-71		auto
 4.13	4	1824	1824	A Abrilada	Nova tentativa de D. Miguel; o rei manda-o para o exílio.	swords	0	D	204	M5 230; OM2 88; RR 1184; HG 1823; DE 220, 282; TG 266		
-hd3750	4	1824	1824	Regresso às leis tradicionais	D. João VI declara de novo em vigor as antigas leis do reino, pondo fim à Constituição de 1822.	scroll	0	D	204	M4 338; TG 147; DE 113	Data a rever: a carta de lei que repôs as leis tradicionais é geralmente datada de 4 de junho de 1824, não de 4 de janeiro.	auto
-hd3752	4	1824	1824	Assassinato do marquês de Loulé	O marquês de Loulé, confidente de D. João VI, é assassinado em Salvaterra de Magos.	flame	0	D	204	M5 8; RR 654; FA6 63; CH7 629		auto
-hd3756	4	1824	1824	Revogada a Lei dos Forais	O governo anula a Lei dos Forais de 1822, devolvendo rendimentos aos antigos senhores das terras.	scroll	0	D	205	M4 107; M5 326		auto
-hd3757	4	1824	1824	Nova conspiração miguelista em Lisboa	Partidários de D. Miguel tentam em Lisboa uma revolta militar contra os ministros de D. João VI.	flame	0	D	205	M5 8; HG 1823		auto
-hd3758	4	1824	1824	Fundação da Vista Alegre	José Ferreira Pinto Basto funda em Ílhavo a fábrica da Vista Alegre, primeiro de vidro e depois de porcelana.	factory	0	D	205	M5 356; M7 ~86; DE 113; FA5 357		auto
+hd3750	4	1824	1824	Regresso às leis tradicionais	D. João VI declara de novo em vigor as antigas leis do reino, pondo fim à Constituição de 1822.	scroll	0	D	204	M4 338; TG 147; DE 113; M5 68-69, 152-153; OM2 88	Data a rever: a carta de lei que repôs as leis tradicionais é geralmente datada de 4 de junho de 1824, não de 4 de janeiro.	auto
+hd3752	4	1824	1824	Assassinato do marquês de Loulé	O marquês de Loulé, confidente de D. João VI, é assassinado em Salvaterra de Magos.	flame	0	D	204	M5 8; RR 653, 654; FA6 63; CH7 629		auto
+hd3756	4	1824	1824	Revogada a Lei dos Forais	O governo anula a Lei dos Forais de 1822, devolvendo rendimentos aos antigos senhores das terras.	scroll	0	D	205	M4 107; M5 326; RR 1184		auto
+hd3757	4	1824	1824	Nova conspiração miguelista em Lisboa	Partidários de D. Miguel tentam em Lisboa uma revolta militar contra os ministros de D. João VI.	flame	0	D	205	M5 8; HG 1823; RR 653		auto
+hd3758	4	1824	1824	Fundação da Vista Alegre	José Ferreira Pinto Basto funda em Ílhavo a fábrica da Vista Alegre, primeiro de vidro e depois de porcelana.	factory	0	D	205	M5 356; M7 ~21, ~86; DE 113, 121; FA5 357		auto
 hd3759	4	1824	1824	Garrett publica «Camões»	Almeida Garrett, exilado, publica o poema «Camões», dedicado à vida do autor de «Os Lusíadas».	book	0	D	205		Data a rever: o poema Camões saiu em 1825. Data a rever: o poema «Camões» saiu em 1825, não em 1824.	a confirmar
 4.14	4	1825	1825	O Brasil reconhecido	Portugal reconhece a independência do Brasil.	scroll	0	D	205	OM1 ~359, ~606; OM2 91; RR 654, 839; HG 1755; DE 13, 95; TG 166		
-hd3762	4	1825	1825	Escolas Régias de Cirurgia	Lisboa e Porto recebem Escolas Régias de Cirurgia, para melhorar a formação dos cirurgiões.	book	0	D	206	M8 328		auto
+hd3762	4	1825	1825	Escolas Régias de Cirurgia	Lisboa e Porto recebem Escolas Régias de Cirurgia, para melhorar a formação dos cirurgiões.	book	0	D	206	M8 328; DE 454; OM2 52		auto
 4.15	4	1826	1826	A Carta	D. Pedro IV outorga a Carta Constitucional, que durará quase até ao fim da monarquia.	scroll	1	D	206	M5 352, ~320; M6 112; OM2 36, 41; RR 655, 658; HG 1823; DE 40, 54		
 4.43	4	1826	1826	Morre D. João VI	Com a morte do rei, a coroa cabe a D. Pedro, imperador do Brasil, que a vai entregar à filha, D. Maria da Glória.	crown	0	D	206	M5 230; OM2 64, 88; RR 655; HG 1823		
-hd3763	4	1826	1826	Isabel Maria nomeada regente	Pouco antes de morrer, D. João VI entrega a regência do reino à filha, a infanta D. Isabel Maria.	crown	0	D	206	M5 ~74; HG 1823; FA6 70		auto
-hd3768	4	1826	1826	Plano absolutista de união ibérica	Absolutistas portugueses e espanhóis unem-se contra o liberalismo e planeiam juntar os dois reinos.	scroll	0	D	206	M5 ~74; RR 672; HG 1823; FA6 70		auto
-hd3769	4	1826	1826	Conspiração da polícia em Lisboa	Membros da polícia conspiram para afastar a regente D. Isabel Maria e entregar o poder à rainha D. Carlota Joaquina.	flame	0	D	206	M5 ~74; CH10 259; CH12 539		auto
+hd3763	4	1826	1826	Isabel Maria nomeada regente	Pouco antes de morrer, D. João VI entrega a regência do reino à filha, a infanta D. Isabel Maria.	crown	0	D	206	M5 ~74; HG 1823; FA6 70; RR 658		auto
+hd3768	4	1826	1826	Plano absolutista de união ibérica	Absolutistas portugueses e espanhóis unem-se contra o liberalismo e planeiam juntar os dois reinos.	scroll	0	D	206	M5 ~74; RR 653, 657, 672; HG 1823; FA6 70		auto
+hd3769	4	1826	1826	Conspiração da polícia em Lisboa	Membros da polícia conspiram para afastar a regente D. Isabel Maria e entregar o poder à rainha D. Carlota Joaquina.	flame	0	D	206	M5 ~74; CH10 259; CH12 539; RR 657, 658		auto
 hd3770	4	1826	1826	Plano liberal de Gibraltar	Liberais portugueses e espanhóis exilados em Gibraltar sonham unir Portugal, Espanha e Brasil sob D. Pedro.	scroll	0	D	206			a confirmar
 hd3772	4	1826	1826	Abertura das câmaras da Carta	Reúnem-se pela primeira vez as câmaras previstas na Carta Constitucional, com discurso da regente D. Isabel Maria.	ballot	0	D	206			a confirmar
 hd3775	4	1826	1826	Garrett publica «D. Branca»	No exílio, Almeida Garrett dá a público o poema «D. Branca».	book	0	D	207			a confirmar
-hd3777	4	1827	1827	Demissão de Saldanha e Archotadas	O afastamento de Saldanha do Ministério da Guerra provoca manifestações noturnas de apoio em Lisboa, as Archotadas.	flame	0	D	207	CH7 629; CH8 312		auto
+hd3777	4	1827	1827	Demissão de Saldanha e Archotadas	O afastamento de Saldanha do Ministério da Guerra provoca manifestações noturnas de apoio em Lisboa, as Archotadas.	flame	0	D	207	CH7 629; CH8 312; RR 657; DE 200		auto
 4.16	4	1828	1828	D. Miguel	D. Miguel é aclamado rei absoluto. Começa a perseguição aos liberais.	crown	1	D	207	M5 381, 230; OM2 36, 89; RR 660, 661; HG 1727; DE 13, 84; TG 268		
 hd3779	4	1828	1828	D. Miguel dissolve a Câmara dos Deputados	D. Miguel fecha a Câmara dos Deputados e prepara a reunião das antigas Cortes dos três estados.	ballot	0	D	207			a confirmar
 hd3780	4	1828	1828	Lentes de Coimbra assassinados	Estudantes liberais matam perto de Condeixa lentes de Coimbra que iam a Lisboa saudar D. Miguel.	flame	0	D	207			a confirmar
-hd3782	4	1828	1828	Diplomatas europeus deixam Lisboa	Os principais representantes diplomáticos europeus abandonam Portugal em protesto contra o governo de D. Miguel.	scroll	0	D	208	HG 1823; DE 126		auto
-hd3783	4	1828	1828	Revolta liberal e Junta do Porto	Contra o domínio de D. Miguel rebentam revoltas liberais em várias regiões, e no Porto forma-se uma junta revolucionária.	flame	0	D	208	RR 1184; DE 154		auto
+hd3782	4	1828	1828	Diplomatas europeus deixam Lisboa	Os principais representantes diplomáticos europeus abandonam Portugal em protesto contra o governo de D. Miguel.	scroll	0	D	208	HG 1823; DE 126; RR 664		auto
+hd3783	4	1828	1828	Revolta liberal e Junta do Porto	Contra o domínio de D. Miguel rebentam revoltas liberais em várias regiões, e no Porto forma-se uma junta revolucionária.	flame	0	D	208	RR 1184; DE 126, 154		auto
 hd3784	4	1828	1828	A Belfastada	Chefes liberais chegam ao Porto no navio Belfast, mas desentendem-se com a Junta e voltam a Inglaterra.	ship	0	D	208	M5 ~88; HG 1823; DE 200; CH8 357		auto
-hd3785	4	1828	1828	Cortes aclamam D. Miguel rei	Reunidas à maneira antiga, as Cortes do clero, da nobreza e do povo proclamam D. Miguel rei absoluto.	ballot	0	D	208	M3 74; M5 184; CH12 72		auto
+hd3785	4	1828	1828	Cortes aclamam D. Miguel rei	Reunidas à maneira antiga, as Cortes do clero, da nobreza e do povo proclamam D. Miguel rei absoluto.	ballot	0	D	208	M3 74; M5 184; CH12 72; OM2 89-90; RR 660-661, 664, 1184		auto
 hd3786	4	1828	1828	Liberais exilados divididos	No exílio, os liberais separam-se em dois grupos rivais, os palmelistas e os saldanhistas.	scroll	0	D	208			a confirmar
 hd3787	4	1828	1828	Garrett publica «Adozinda»	Almeida Garrett publica «Adozinda», poema baseado na tradição popular.	book	0	D	208			a confirmar
 4.17	4	1829	1829	A Terceira liberal	Os liberais vencem na Praia da Vitória e fazem da Terceira a sua base.	ship	0	D	208	M5 260; OM2 91; RR 1184; DE 200, ~333; FA5 47; FA6 146, 147		
 hd3788	4	1829	1829	Terror miguelista contra os liberais	O governo de D. Miguel persegue com dureza os liberais que ficaram no país, com prisões e execuções.	flame	0	D	208			a confirmar
-hd3789	4	1829	1829	Revolta do Brigadeiro Moreira	A Brigada da Marinha revolta-se em Lisboa para afastar D. Miguel e confiar a regência a D. Isabel Maria.	flame	0	D	208	CH12 ~591		auto
+hd3789	4	1829	1829	Revolta do Brigadeiro Moreira	A Brigada da Marinha revolta-se em Lisboa para afastar D. Miguel e confiar a regência a D. Isabel Maria.	flame	0	D	208	CH12 ~591; RR 620, 622, 661, 1159		auto
 hd3791	4	1829	1829	Garrett publica Da Educação	No exílio, Almeida Garrett dá à estampa a «Lírica de João Mínimo» e o ensaio «Da Educação».	book	0	D	208			a confirmar
-hd3792	4	1830	1830	Regência liberal na Terceira	Forma-se na ilha Terceira um Conselho de Regência liberal, nomeado por D. Pedro e chefiado por Palmela.	crown	0	D	208	M8 328		auto
+hd3792	4	1830	1830	Regência liberal na Terceira	Forma-se na ilha Terceira um Conselho de Regência liberal, nomeado por D. Pedro e chefiado por Palmela.	crown	0	D	208	M8 328; OM2 91; RR 1184		auto
 hd3793	4	1830	1830	Escola de Veterinária de Lisboa	Nasce em Lisboa a primeira escola de veterinária do país.	book	0	D	208	M5 647; RR 670		auto
 4.44	4	1831	1831	D. Pedro deixa o Brasil	D. Pedro abdica do trono brasileiro e parte para a Europa, decidido a recuperar Portugal para a filha.	ship	0	D	208	M5 258; OM2 91; RR 665, 1184; FA6 153		
 hd3794	4	1831	1831	Revolta de Infantaria 4	Em pleno terror miguelista, o Regimento de Infantaria 4 revolta-se em Lisboa a favor dos liberais.	flame	0	D	208	M8 328; RR 664; CH11 629		auto
 hd3796	4	1831	1831	Monteiro e Gamitto no Cazembe	Os oficiais Correia Monteiro e Gamitto viajam de Tete, em Moçambique, até ao reino do Cazembe.	map	0	D	208	M5 304; M8 328; OM2 ~118		auto
 4.18	4	1832	1832	O Mindelo	O exército liberal de D. Pedro desembarca perto do Porto, que vai resistir a um longo cerco.	ship	1	D	208	M5 90, ~88; M6 ~76; OM2 92; RR 666, 677; DE 78, 178; FA6 159		
 hd3797	4	1832	1832	D. Pedro assume a regência	Depois de abdicar do trono brasileiro, D. Pedro vem para a Europa e torna-se regente em nome da filha, D. Maria II.	crown	0	D	208			a confirmar
-hd3799	4	1832	1832	Exército liberal entra no Porto	D. Pedro e as tropas liberais entram no Porto, onde a população os recebe com desconfiança.	flag	0	D	208	OM2 23; RR 700; HG 1867; CH12 101		auto
-hd3800	4	1832	1832	Leis de Mouzinho da Silveira	O ministro Mouzinho da Silveira acaba com os pequenos morgados, os dízimos e os foros e reorganiza o Estado.	scroll	0	D	208	M4 241; M5 382; OM2 6; RR 627		auto
-hd3802	4	1832	1832	Mouzinho da Silveira sai do governo	O governo liberal é remodelado e Mouzinho da Silveira, o grande reformador, perde o lugar.	scroll	0	D	209	M4 241; M5 382; OM2 6; RR 627		auto
+hd3799	4	1832	1832	Exército liberal entra no Porto	D. Pedro e as tropas liberais entram no Porto, onde a população os recebe com desconfiança.	flag	0	D	208	OM2 23, 92; RR 666, 700; HG 1867; CH12 101		auto
+hd3800	4	1832	1832	Leis de Mouzinho da Silveira	O ministro Mouzinho da Silveira acaba com os pequenos morgados, os dízimos e os foros e reorganiza o Estado.	scroll	0	D	208	M4 241; M5 382; OM2 6; RR 627, 678, 1184; DE 13-14; TG 267		auto
+hd3802	4	1832	1832	Mouzinho da Silveira sai do governo	O governo liberal é remodelado e Mouzinho da Silveira, o grande reformador, perde o lugar.	scroll	0	D	209	M4 241; M5 382; OM2 6; RR 627; DE 13-14, 232		auto
 hd3803	4	1832	1832	Cerco do Porto	As tropas miguelistas cercam o Porto, defendido pelos liberais de D. Pedro, num cerco que dura cerca de um ano.	castle	0	D	209			a confirmar
 4.19	4	1833	1833	Lisboa liberal	Depois da vitória naval do cabo de S. Vicente, os liberais entram em Lisboa.	ship	0	D	210	M5 318, 174; M6 77; OM1 ~514; OM2 33, 94; RR 598, 667; HG 1834		
-hd3808	4	1833	1833	D. Pedro chega a Lisboa	O regente D. Pedro e o seu governo desembarcam em Lisboa, já nas mãos dos liberais.	crown	0	D	210	M8 328; OM2 93; RR 709; DE 230		auto
+hd3808	4	1833	1833	D. Pedro chega a Lisboa	O regente D. Pedro e o seu governo desembarcam em Lisboa, já nas mãos dos liberais.	crown	0	D	210	M8 328; OM2 93, 93-94; RR 668, 709; DE 230		auto
 hd3809	4	1833	1833	D. Miguel instala-se em Santarém	D. Miguel fixa o quartel-general em Santarém, de onde pretende preparar a reconquista de Lisboa.	castle	0	D	210			a confirmar
-hd3810	4	1833	1833	Código Comercial de Ferreira Borges	É aprovado o primeiro Código Comercial português, redigido pelo jurista José Ferreira Borges.	scroll	0	D	210	M5 394; OM2 18; RR 672		auto
-hd3811	4	1833	1833	Nasce o Supremo Tribunal de Justiça	São extintos os velhos tribunais da Casa da Suplicação e do Desembargo do Paço e instala-se o Supremo Tribunal de Justiça.	scroll	0	D	210	M4 146; M5 174; RR 387, 598; FA6 176; OM1 ~399		auto
-hd3812	4	1833	1833	Epidemia de cólera de 1833	A cólera alastra a quase todo o país e causa cerca de 40 mil mortos.	bell	0	D	210	M5 12; RR 667; CH9 354		auto
+hd3810	4	1833	1833	Código Comercial de Ferreira Borges	É aprovado o primeiro Código Comercial português, redigido pelo jurista José Ferreira Borges.	scroll	0	D	210	M5 394; OM2 18; RR 620, 622, 672, 1184		auto
+hd3811	4	1833	1833	Nasce o Supremo Tribunal de Justiça	São extintos os velhos tribunais da Casa da Suplicação e do Desembargo do Paço e instala-se o Supremo Tribunal de Justiça.	scroll	0	D	210	M4 146; M5 174, 174-175; RR 387, 598; FA6 176; OM1 ~399; DE 299		auto
+hd3812	4	1833	1833	Epidemia de cólera de 1833	A cólera alastra a quase todo o país e causa cerca de 40 mil mortos.	bell	0	D	210	M5 12, 432-433; RR 667, 728; CH9 354		auto
 4.20	4	1834	1834	Évora-Monte	Fim da guerra civil. As ordens religiosas são extintas e os seus bens vendidos.	church	1	D	210	M5 341, ~339; OM2 94, ~140; RR 560, 679; HG 1823; DE 58, 85; TG 268		
 4.45	4	1834	1834	A Asseiceira	A última grande batalha da guerra civil, perto de Tomar, dá a vitória aos liberais. Dias depois, D. Miguel rende-se.	swords	0	D	210	OM2 94; RR 669, 1184; FA6 176		
 4.46	4	1834	1834	Morre D. Pedro IV	Poucos meses depois da vitória, D. Pedro morre no palácio de Queluz, onde nascera. D. Maria II reina sozinha.	crown	0	D	210	RR 682; FA6 185; CH12 418		
-hd3813	4	1834	1834	Saldanha toma Leiria	Saldanha conquista Leiria e Torres Novas e vence os miguelistas em Pernes.	swords	0	D	210	M8 18; FA6 176; CH8 539; CH10 148; RR 669		auto
-hd3814	4	1834	1834	Batalha de Almoster	No Ribatejo, as tropas liberais derrotam os miguelistas na Batalha de Almoster.	swords	0	D	210	M5 253; M8 18; OM2 93-94, 94; RR 669; DE 126		auto
-hd3815	4	1834	1834	Liberais conquistam o Norte e as Beiras	Os liberais tomam o Minho, Trás-os-Montes e as Beiras, onde muitas terras os recebem sem resistência.	flag	0	D	210	M5 66; HG 1823; RR 669, 672		auto
-hd3816	4	1834	1834	Tratado da Quádrupla Aliança	Portugal, Espanha, França e Inglaterra assinam a Quádrupla Aliança para acabar com as guerras civis da Península.	scroll	0	D	210	RR 669; HG 1823; DE 157		auto
-hd3817	4	1834	1834	Fim da Casa dos Vinte e Quatro	Os liberais extinguem a Casa dos Vinte e Quatro, que representava os mesteirais na câmara de Lisboa.	scroll	0	D	210	M5 318; OM2 ~81; RR 678; HG 1727		auto
+hd3813	4	1834	1834	Saldanha toma Leiria	Saldanha conquista Leiria e Torres Novas e vence os miguelistas em Pernes.	swords	0	D	210	M8 18; FA6 176; CH8 539; CH10 148; RR 669; M5 92-93, 253; OM2 93-94		auto
+hd3814	4	1834	1834	Batalha de Almoster	No Ribatejo, as tropas liberais derrotam os miguelistas na Batalha de Almoster.	swords	0	D	210	M5 92-93, 94-95, 253; M8 18; OM2 93-94, 94; RR 669; DE 126		auto
+hd3815	4	1834	1834	Liberais conquistam o Norte e as Beiras	Os liberais tomam o Minho, Trás-os-Montes e as Beiras, onde muitas terras os recebem sem resistência.	flag	0	D	210	M5 66, 92-94; HG 1823; RR 667, 669, 672		auto
+hd3816	4	1834	1834	Tratado da Quádrupla Aliança	Portugal, Espanha, França e Inglaterra assinam a Quádrupla Aliança para acabar com as guerras civis da Península.	scroll	0	D	210	RR 669; HG 1823; DE 157; M5 92-93; OM2 95-96		auto
+hd3817	4	1834	1834	Fim da Casa dos Vinte e Quatro	Os liberais extinguem a Casa dos Vinte e Quatro, que representava os mesteirais na câmara de Lisboa.	scroll	0	D	210	M5 318, 318-319; OM2 ~81; RR 463, 678; HG 1727; DE 98		auto
 hd3824	4	1834	1834	Eleições para as Cortes de 1834	D. Pedro manda realizar eleições para as Cortes, com voto indireto e reservado a homens com rendimentos.	ballot	0	D	211			a confirmar
-hd3825	4	1834	1834	Cortes abrem em São Bento	As Cortes reabrem solenemente no antigo convento de São Bento da Saúde, em Lisboa, adaptado a parlamento.	ballot	0	D	211	M5 186; FA6 247; CH5 614; CH6 616		auto
+hd3825	4	1834	1834	Cortes abrem em São Bento	As Cortes reabrem solenemente no antigo convento de São Bento da Saúde, em Lisboa, adaptado a parlamento.	ballot	0	D	211	M5 96, 186; FA6 247; CH5 614; CH6 616; OM2 95-96; RR 785		auto
 hd3827	4	1834	1834	Lei da Liberdade de Imprensa	É publicada uma nova lei que garante a liberdade de imprensa no regime liberal.	paper	0	D	211			a confirmar
 hd3828	4	1834	1834	Governo do duque de Palmela	D. Maria II escolhe o duque de Palmela para chefiar um novo ministério.	ballot	0	D	211			a confirmar
-hd3829	4	1834	1834	Casas de Asilo da Infância Desvalida	Abre o primeiro asilo para crianças pobres da nova associação chamada Casas de Asilo da Infância Desvalida.	church	0	D	211	M5 620; DE 7		auto
-hd3830	4	1834	1834	Código Comercial de Ferreira Borges	Começa a vigorar o Código Comercial preparado por José Ferreira Borges.	scroll	0	D	211	M5 702; M8 18; RR 1184; CH9 514; OM2 18; DE 207		auto
+hd3829	4	1834	1834	Casas de Asilo da Infância Desvalida	Abre o primeiro asilo para crianças pobres da nova associação chamada Casas de Asilo da Infância Desvalida.	church	0	D	211	M5 506-507, 620; DE 7		auto
+hd3830	4	1834	1834	Código Comercial de Ferreira Borges	Começa a vigorar o Código Comercial preparado por José Ferreira Borges.	scroll	0	D	211	M5 180-181, 318-319, 702; M8 18; RR 1184; CH9 514; OM2 18, 85-86; DE 207, 239		auto
 hd3831	4	1834	1834	Nascem as associações comerciais	Com a vitória liberal, os comerciantes criam associações próprias em várias cidades do país.	coin	0	D	211			a confirmar
-hd3833	4	1834	1834	Crise das finanças públicas	Endividado pela guerra civil, o Estado liberal enfrenta uma situação financeira gravíssima.	coin	0	D	211	M8 18		auto
+hd3833	4	1834	1834	Crise das finanças públicas	Endividado pela guerra civil, o Estado liberal enfrenta uma situação financeira gravíssima.	coin	0	D	211	M8 18; M5 347-348, 383-384		auto
 hd3835	4	1835	1835	D. Maria II casa com Leuchtenberg	A rainha D. Maria II casa com o príncipe Augusto de Leuchtenberg, que morre poucas semanas depois.	crown	0	D	212			a confirmar
 hd3836	4	1835	1835	Venda dos bens nacionais	Uma carta de lei manda leiloar os bens nacionais, sobretudo os das ordens religiosas extintas.	coin	0	D	212			a confirmar
-hd3837	4	1835	1835	Portugal dividido em distritos	Uma reforma administrativa divide o continente em dezassete distritos e as ilhas adjacentes em três.	map	0	D	212	M5 702; OM2 28		auto
+hd3837	4	1835	1835	Portugal dividido em distritos	Uma reforma administrativa divide o continente em dezassete distritos e as ilhas adjacentes em três.	map	0	D	212	M5 172-174, 702; OM2 27-28, 28		auto
 hd3838	4	1835	1835	Lei dos cemitérios públicos	Uma lei manda construir cemitérios e regulamenta os funerais, contra o costume de enterrar nas igrejas.	church	0	D	212			a confirmar
-hd3839	4	1835	1835	Conselho de Instrução falhado	O governo tenta criar em Lisboa um Conselho Superior de Instrução Pública, mas Coimbra trava a reforma.	book	0	D	212	M5 ~614		auto
-hd3840	4	1835	1835	Banco Comercial do Porto	Funda-se no Porto o Banco Comercial do Porto, num tempo de abertura da economia.	coin	0	D	212	M5 318		auto
+hd3839	4	1835	1835	Conselho de Instrução falhado	O governo tenta criar em Lisboa um Conselho Superior de Instrução Pública, mas Coimbra trava a reforma.	book	0	D	212	M5 613-614, ~614		auto
+hd3840	4	1835	1835	Banco Comercial do Porto	Funda-se no Porto o Banco Comercial do Porto, num tempo de abertura da economia.	coin	0	D	212	M5 318; OM2 20		auto
 hd3841	4	1835	1835	Sociedade Farmacêutica Lusitana	Os farmacêuticos portugueses criam a Sociedade Farmacêutica Lusitana.	church	0	D	212	M5 665; FA6 258		auto
 hd3842	4	1835	1835	Código Farmacêutico Lusitano	Sai o Código Farmacêutico Lusitano, de Agostinho Albano da Silveira Pinto, que substitui a velha farmacopeia.	book	0	D	212	M5 665; DE 296		auto
 4.21	4	1836	1836	Fim do tráfico	O governo setembrista de Sá da Bandeira proíbe o tráfico de escravos nas colónias.	scroll	1	D	213	M5 298, 297; M6 30; OM2 ~137; RR 688, 1185; DE 194; FA6 362, 374		
 4.22	4	1836	1836	A Revolução de Setembro	Passos Manuel cria os liceus e as academias de belas-artes.	book	0	D	212	M5 385, 344; OM2 48, 49; RR 684, 685; DE 14, 80; TG 269; FA6 199, 200		
-hd3843	4	1836	1836	Casamento com D. Fernando II	D. Maria II casa com o príncipe alemão Fernando de Saxe-Coburgo-Gotha, futuro rei D. Fernando II.	crown	0	D	212	M5 96; OM2 95, 95-96; RR 688; CH8 543		auto
+hd3843	4	1836	1836	Casamento com D. Fernando II	D. Maria II casa com o príncipe alemão Fernando de Saxe-Coburgo-Gotha, futuro rei D. Fernando II.	crown	0	D	212	M5 96, ~151; OM2 95, 95-96; RR 688; CH8 543		auto
 hd3844	4	1836	1836	Parlamento dissolvido em 1836	Perante a instabilidade política, a rainha dissolve o Parlamento, convoca Cortes extraordinárias e marca eleições.	ballot	0	D	212			a confirmar
 hd3849	4	1836	1836	Guerrilha do Remexido no Algarve	Guerrilhas miguelistas espalham o terror no Algarve, sobretudo a do célebre Remexido.	flame	0	D	213	FA6 223; RR 699; DE 160		auto
 hd3852	4	1836	1836	Reforma do ensino de Passos Manuel	O governo setembrista faz a primeira grande reforma geral do ensino em Portugal.	book	0	D	213			a confirmar
-hd3854	4	1836	1836	Escolas Médico-Cirúrgicas de Lisboa e Porto	Lisboa e Porto passam a ter Escolas Médico-Cirúrgicas, que formam médicos fora de Coimbra.	book	0	D	213	M5 666		auto
-hd3855	4	1836	1836	Escolas de Farmácia	Abrem escolas de farmácia em Coimbra, Lisboa e Porto.	book	0	D	213	M5 624; OM2 50; RR 689		auto
+hd3854	4	1836	1836	Escolas Médico-Cirúrgicas de Lisboa e Porto	Lisboa e Porto passam a ter Escolas Médico-Cirúrgicas, que formam médicos fora de Coimbra.	book	0	D	213	M5 663, 666; OM2 52		auto
+hd3855	4	1836	1836	Escolas de Farmácia	Abrem escolas de farmácia em Coimbra, Lisboa e Porto.	book	0	D	213	M5 624, 665; OM2 50; RR 689		auto
 hd3858	4	1836	1836	Herculano publica A Voz do Profeta	Alexandre Herculano lança «A Voz do Profeta», texto em prosa poética contra a revolução setembrista.	book	0	D	213			a confirmar
 4.47	4	1837	1837	A revolta dos marechais	Os marechais Saldanha e Terceira levantam-se para repor a Carta, mas são derrotados pelo governo setembrista.	flame	0	D	214	OM2 97; RR 1185; DE 282		
 hd3862	4	1837	1837	Atentado contra D. Fernando	Fracassa uma tentativa de atentado contra D. Fernando, marido da rainha D. Maria II.	flame	0	D	214			a confirmar
 hd3863	4	1837	1837	Conjura das Marmotas	Antigos oficiais de D. Miguel reúnem-se perto de Loures para tentar repô-lo no trono, mas são presos.	flame	0	D	214	FA6 270		auto
 hd3866	4	1837	1837	Nascimento de D. Pedro V	Nasce o filho de D. Maria II e D. Fernando, herdeiro do trono e futuro rei D. Pedro V.	crown	0	D	214			a confirmar
 hd3867	4	1837	1837	Nova reforma judiciária	O governo reorganiza mais uma vez os tribunais e a justiça.	scroll	0	D	214			a confirmar
-hd3868	4	1837	1837	Escola e Academia Politécnicas	Lisboa ganha a Escola Politécnica e o Porto a Academia Politécnica, novas escolas superiores de ciências.	book	0	D	214	M5 318		auto
-hd3869	4	1837	1837	Herculano e «O Panorama»	Começa a sair em Lisboa «O Panorama», revista redigida por Alexandre Herculano.	paper	0	D	214	M5 ~694; RR 704; DE ~75; FA1 137		auto
+hd3868	4	1837	1837	Escola e Academia Politécnicas	Lisboa ganha a Escola Politécnica e o Porto a Academia Politécnica, novas escolas superiores de ciências.	book	0	D	214	M5 318; OM2 50-51		auto
+hd3869	4	1837	1837	Herculano e «O Panorama»	Começa a sair em Lisboa «O Panorama», revista redigida por Alexandre Herculano.	paper	0	D	214	M5 690, ~694; RR 704; DE ~75; FA1 137		auto
 4.48	4	1838	1838	A Constituição de 1838	Uma nova constituição tenta conciliar a de 1822 com a Carta. Durará só até 1842.	scroll	0	D	214	M5 266; OM2 64, 67; RR 692, 1185; DE 54		
 hd3870	4	1838	1838	Revolta do Arsenal	Setembristas radicais revoltam-se no Arsenal da Marinha, em Lisboa, exigindo um governo só de setembristas.	flame	0	D	214	M8 18; OM2 ~146; RR 692; CH8 547; DE 223		auto
 hd3872	4	1838	1838	Lei eleitoral de 1838	Uma nova lei eleitoral divide o país em 27 círculos para eleger 142 deputados.	ballot	0	D	214			a confirmar
