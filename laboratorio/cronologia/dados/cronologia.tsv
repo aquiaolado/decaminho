@@ -2772,113 +2772,113 @@ hd3113	3	1764	1764	Obras na praça de Almeida	Começam novas obras de fortifica�
 hd3114	3	1764	1764	Leis contra o contrabando	A coroa publica novas medidas para combater o contrabando.	ship	0	D	172	TG 155-156, 155-157; RR 563; OM1 ~592		a confirmar
 hd3115	3	1764	1764	Novas fábricas de pentes e lacre	Surgem fábricas de pentes, objetos de marfim, caixas de papelão, verniz e lacre.	factory	0	D	172	OM1 ~522, ~592; RR 567		a confirmar
 hd3116	3	1764	1764	Fábrica de grude de Locatelli	João Baptista Locatelli recebe autorização para fabricar grude em Lisboa.	factory	0	D	172	OM1 ~522; RR 567		a confirmar
-hd3117	3	1764	1764	«Diário Universal de Medicina»	Lisboa ganha um periódico de medicina, cirurgia e farmácia, o «Diário Universal de Medicina».	paper	0	D	172			a confirmar
-hd3118	3	1764	1764	Fim da Arcádia Lusitana	A Arcádia Lusitana, academia de poetas fundada em 1756, extingue-se.	book	0	D	172	OM1 ~556; DE 136; RR 588	Data a rever: a Arcádia entrou em declínio por estes anos, mas outras fontes situam a sua extinção mais tarde, por volta de 1774.	a confirmar
-hd3119	3	1765	1765	Sismo em Lisboa	A terra treme em Lisboa no primeiro dia do ano; em setembro volta a sentir-se um abalo fraco.	quake	0	D	172			a confirmar
-hd3120	3	1765	1765	Criação do Terreiro Público	Um alvará manda executar o plano do Terreiro Público, para abastecer Lisboa de cereais.	grapes	0	D	172	TG 194		a confirmar
-hd3121	3	1765	1765	Fábricas de relógios criadas	O governo pombalino cria fábricas de relógios.	factory	0	D	172			a confirmar
-hd3122	3	1765	1765	Beneplácito régio contra o papa	Uma lei recupera o beneplácito régio para travar um breve papal favorável aos jesuítas.	church	0	D	172			a confirmar
+hd3117	3	1764	1764	«Diário Universal de Medicina»	Lisboa ganha um periódico de medicina, cirurgia e farmácia, o «Diário Universal de Medicina».	paper	0	D	172	OM1 558; M4 136, 193		a confirmar
+hd3118	3	1764	1764	Fim da Arcádia Lusitana	A Arcádia Lusitana, academia de poetas fundada em 1756, extingue-se.	book	0	D	172	OM1 ~556, 558; DE 26, 27, 136, 270; RR 588	Data a rever: a Arcádia entrou em declínio por estes anos, mas outras fontes situam a sua extinção mais tarde, por volta de 1774.	a confirmar
+hd3119	3	1765	1765	Sismo em Lisboa	A terra treme em Lisboa no primeiro dia do ano; em setembro volta a sentir-se um abalo fraco.	quake	0	D	172	OM1 570-571; RR 502, 505		a confirmar
+hd3120	3	1765	1765	Criação do Terreiro Público	Um alvará manda executar o plano do Terreiro Público, para abastecer Lisboa de cereais.	grapes	0	D	172	TG 194; M4 77, 166, 229, 284; M3 255; DE 314		a confirmar
+hd3121	3	1765	1765	Fábricas de relógios criadas	O governo pombalino cria fábricas de relógios.	factory	0	D	172	M4 85; M2 ~384; M3 240-241		a confirmar
+hd3122	3	1765	1765	Beneplácito régio contra o papa	Uma lei recupera o beneplácito régio para travar um breve papal favorável aos jesuítas.	church	0	D	172	OM1 178-179; M4 38, 124, 264; RR 516		a confirmar
 hd3123	3	1765	1765	Regimento das Lezírias e Pauis	Publica-se um regimento para as lezírias e pauis, as terras alagadiças junto aos rios.	grapes	0	D	172	FA5 334; M4 190, 229; OM2 10-11		auto
-hd3124	3	1765	1765	Fim das frotas do Brasil	Um alvará acaba com as frotas para o Rio de Janeiro e a Baía e liberta o comércio colonial.	ship	0	D	172			a confirmar
+hd3124	3	1765	1765	Fim das frotas do Brasil	Um alvará acaba com as frotas para o Rio de Janeiro e a Baía e liberta o comércio colonial.	ship	0	D	172	DE 195; OM1 378; RR 443, 480, 563; M4 100; TG 155		a confirmar
 hd3125	3	1765	1765	Vinhas arrancadas no Tejo e Mondego	O governo ordena que se arranquem as vinhas dos campos do Tejo, do Mondego e do Vouga.	grapes	0	D	172	M8 324; FA5 334; RR 507-508; M4 77		auto
-hd3126	3	1765	1765	Fábricas de serralharia	O governo cria fábricas de serralharia.	factory	0	D	172			a confirmar
-hd3127	3	1765	1765	Fim do monopólio do sabão	Um decreto acaba com o monopólio do sabão e prepara a gestão das saboarias pelo Estado.	coin	0	D	172			a confirmar
+hd3126	3	1765	1765	Fábricas de serralharia	O governo cria fábricas de serralharia.	factory	0	D	172	M4 85, 88, 89		a confirmar
+hd3127	3	1765	1765	Fim do monopólio do sabão	Um decreto acaba com o monopólio do sabão e prepara a gestão das saboarias pelo Estado.	coin	0	D	172	DE 195, 264; M2 ~460; M4 335		a confirmar
 hd3129	3	1765	1765	Cadeia da Relação do Porto	Arranca no Porto a obra do edifício que vai reunir a cadeia e o Tribunal da Relação.	castle	0	D	172	CH8 577; DE 279		auto
-hd3130	3	1765	1765	Real Colégio de São Paulo concluído	Termina a construção do Real Colégio de São Paulo, em Coimbra.	book	0	D	172			a confirmar
-hd3131	3	1765	1765	Seminário Maior de Coimbra	Fica terminada a parte central do Seminário Maior de Coimbra.	church	0	D	172			a confirmar
-hd3132	3	1766	1766	Arranque de vinhas	Mandam-se arrancar vinhas para dar lugar ao cultivo de cereais.	grapes	0	D	172			a confirmar
+hd3130	3	1765	1765	Real Colégio de São Paulo concluído	Termina a construção do Real Colégio de São Paulo, em Coimbra.	book	0	D	172	DE ~317; M3 386; OM1 ~560		a confirmar
+hd3131	3	1765	1765	Seminário Maior de Coimbra	Fica terminada a parte central do Seminário Maior de Coimbra.	church	0	D	172	M4 261; DE 217		a confirmar
+hd3132	3	1766	1766	Arranque de vinhas	Mandam-se arrancar vinhas para dar lugar ao cultivo de cereais.	grapes	0	D	172	M4 77, 100		a confirmar
 hd3133	3	1766	1766	Abre o Colégio dos Nobres	É inaugurado em Lisboa o Real Colégio dos Nobres, escola para os filhos da nobreza.	book	0	D	172	M4 370, 379, 380; RR 1182; DE 174		auto
-hd3134	3	1766	1766	Lei limita o direito de testar	Uma carta de lei restringe a liberdade de testar para proteger os herdeiros legítimos.	scroll	0	D	172			a confirmar
+hd3134	3	1766	1766	Lei limita o direito de testar	Uma carta de lei restringe a liberdade de testar para proteger os herdeiros legítimos.	scroll	0	D	172	M4 81, 185, 419		a confirmar
 hd3135	3	1766	1766	Regras para aforar baldios	Um alvará regula o aforamento dos baldios e entrega às câmaras os terrenos comuns.	scroll	0	D	172	M4 70, 285-286, 379; CH7 633		auto
-hd3136	3	1766	1766	Ourives proibidos no Brasil	Uma carta régia proíbe no Brasil os ourives e o fabrico de fios de ouro e de tecidos.	gold	0	D	172	OM1 ~596		a confirmar
-hd3137	3	1766	1766	Capitania-geral dos Açores	Um decreto extingue as capitanias dos Açores e entrega as ilhas a um único capitão-general.	map	0	D	172	RR 583; OM1 ~626		a confirmar
-hd3138	3	1766	1766	Fábrica de folhetas de Thymme	Augusto Ludovico Thymme é autorizado a fabricar em Lisboa folhetas para cravar diamantes.	factory	0	D	172			a confirmar
-hd3139	3	1766	1766	Confirmação das doações da coroa	Um alvará define como os donatários devem pedir a confirmação dos bens recebidos da coroa.	scroll	0	D	172			a confirmar
+hd3136	3	1766	1766	Ourives proibidos no Brasil	Uma carta régia proíbe no Brasil os ourives e o fabrico de fios de ouro e de tecidos.	gold	0	D	172	OM1 ~596; M4 85, 197; RR 488-489, 571		a confirmar
+hd3137	3	1766	1766	Capitania-geral dos Açores	Um decreto extingue as capitanias dos Açores e entrega as ilhas a um único capitão-general.	map	0	D	172	RR 583; OM1 ~501, ~626; M8 ~178		a confirmar
+hd3138	3	1766	1766	Fábrica de folhetas de Thymme	Augusto Ludovico Thymme é autorizado a fabricar em Lisboa folhetas para cravar diamantes.	factory	0	D	172	OM1 ~592; RR 571; M4 85		a confirmar
+hd3139	3	1766	1766	Confirmação das doações da coroa	Um alvará define como os donatários devem pedir a confirmação dos bens recebidos da coroa.	scroll	0	D	172	DE 130; M4 302, 311, 315, 347, 419, 422		a confirmar
 hd3140	3	1766	1766	Saboarias passam para a coroa	Todas as saboarias do reino ficam a pertencer à coroa; o conde de Castelo Melhor é compensado.	coin	0	D	173	DE 195; M4 335		auto
 hd3141	3	1766	1766	«Tentativa Teológica» de Pereira de Figueiredo	O padre António Pereira de Figueiredo publica uma obra que defende os poderes dos bispos.	book	0	D	173	HG 1759-1773; DE 103; FA4 309; RR 516		auto
-hd3142	3	1766	1766	Ribeiro Sanches e a Rússia	Ribeiro Sanches escreve, em francês, um texto sobre o comércio com a Rússia.	book	0	D	173	DE 178		a confirmar
+hd3142	3	1766	1766	Ribeiro Sanches e a Rússia	Ribeiro Sanches escreve, em francês, um texto sobre o comércio com a Rússia.	book	0	D	173	DE 178, 178-179; OM1 ~553; M4 28		a confirmar
 hd3143	3	1766	1766	Aleijadinho e São Francisco de Assis	O Aleijadinho traça a igreja de São Francisco de Assis, em Ouro Preto.	church	0	D	173	M4 261; FA5 394; OM1 ~615		auto
-hd3144	3	1767	1767	Algodão do Brasil para Inglaterra	O algodão brasileiro começa a ser vendido para Inglaterra.	factory	0	D	173	RR 1182		a confirmar
-hd3145	3	1767	1767	Plantio obrigatório de mandioca no Brasil	Uma provisão régia volta a obrigar as fazendas do Brasil a plantar mandioca.	grapes	0	D	173			a confirmar
-hd3146	3	1767	1767	Privilégios à fábrica de chapéus	Um alvará dá aos diretores da Real Fábrica de Chapéus de Pombal facilidades na compra de matérias-primas.	factory	0	D	173			a confirmar
-hd3147	3	1767	1767	Regras para os aguadeiros de Lisboa	O governo toma medidas sobre o serviço dos aguadeiros de Lisboa.	bridge	0	D	173			a confirmar
-hd3148	3	1767	1767	Breve «A quo die»	O papa Clemente XIII emite o breve «A quo die» para reatar relações com Portugal.	church	0	D	173	RR 512; OM1 ~574		a confirmar
-hd3149	3	1767	1767	Tratado de ortografia de Monte Carmelo	Frei Luís do Monte Carmelo publica um tratado sobre a escrita do português.	book	0	D	173			a confirmar
+hd3144	3	1767	1767	Algodão do Brasil para Inglaterra	O algodão brasileiro começa a ser vendido para Inglaterra.	factory	0	D	173	RR 564, 576, 1182; OM1 ~595-596, ~598; M4 86, 100, 101		a confirmar
+hd3145	3	1767	1767	Plantio obrigatório de mandioca no Brasil	Uma provisão régia volta a obrigar as fazendas do Brasil a plantar mandioca.	grapes	0	D	173	OM1 491-492, ~595; M4 90		a confirmar
+hd3146	3	1767	1767	Privilégios à fábrica de chapéus	Um alvará dá aos diretores da Real Fábrica de Chapéus de Pombal facilidades na compra de matérias-primas.	factory	0	D	173	M4 84, 85; DE 126, 139		a confirmar
+hd3147	3	1767	1767	Regras para os aguadeiros de Lisboa	O governo toma medidas sobre o serviço dos aguadeiros de Lisboa.	bridge	0	D	173	DE 442; OM1 563; M4 156, 158		a confirmar
+hd3148	3	1767	1767	Breve «A quo die»	O papa Clemente XIII emite o breve «A quo die» para reatar relações com Portugal.	church	0	D	173	RR 512, 516; OM1 572-573, ~574		a confirmar
+hd3149	3	1767	1767	Tratado de ortografia de Monte Carmelo	Frei Luís do Monte Carmelo publica um tratado sobre a escrita do português.	book	0	D	173	M3 360-361; DE 323; TG 158; RR 1182		a confirmar
 hd3150	3	1767	1767	«Portugal Sacro e Profano»	Sai «Portugal Sacro e Profano», uma lista alfabética das freguesias do reino.	book	0	D	173	M4 40, ~62; HG 1536; FA4 378		auto
 3.32	3	1768	1768	A Real Mesa Censória	O Estado passa a controlar a censura dos livros; nasce a Impressão Régia.	book	0	D	173	OM1 561; RR 1182; DE 103, 209; FA4 407, 421; M4 194, 227, 263, 371, 375, 380		
-hd3153	3	1768	1768	Contrabando queimado em Lisboa	Por ordem da Junta do Comércio, queimam-se em público grandes quantidades de contrabando.	flame	0	D	173	DE 110		a confirmar
+hd3153	3	1768	1768	Contrabando queimado em Lisboa	Por ordem da Junta do Comércio, queimam-se em público grandes quantidades de contrabando.	flame	0	D	173	DE 110; RR 563, 567		a confirmar
 hd3155	3	1768	1768	Fim das «casas puritanas»	Um decreto obriga os herdeiros das chamadas «casas puritanas» a casar fora do seu grupo.	scroll	0	D	173	RR 466; TG 131		a confirmar
 hd3156	3	1768	1768	Díli, capital de Timor	A sede do governo português em Timor passa de Lifau para Díli.	castle	0	D	173	DE 284, ~285; OM1 ~645-646	Os outros livros falam disto perto de um ano depois; confirmar a data. Data a rever: a capital de Timor passou para Díli em 1769. Data a rever: a mudança para Díli é geralmente datada de 1769.	auto
-hd3157	3	1768	1768	Trovas do Bandarra proibidas	Fica proibido publicar e divulgar as profecias do Bandarra.	book	0	D	173			a confirmar
+hd3157	3	1768	1768	Trovas do Bandarra proibidas	Fica proibido publicar e divulgar as profecias do Bandarra.	book	0	D	173	DE 217; M4 397; RR 1182		a confirmar
 hd3158	3	1768	1768	«Dedução Cronológica e Analítica»	Começa a sair a «Dedução Cronológica e Analítica», de José Seabra da Silva, contra os jesuítas.	book	0	D	173	M4 124, 138, 411, 419; RR 586; CH7 6	Data a rever: os primeiros volumes da obra costumam ser datados de 1767.	auto
-hd3159	3	1768	1768	População de 2,4 milhões	A população portuguesa é estimada em cerca de 2,4 milhões de pessoas.	scroll	0	D	174			a confirmar
+hd3159	3	1768	1768	População de 2,4 milhões	A população portuguesa é estimada em cerca de 2,4 milhões de pessoas.	scroll	0	D	174	M4 45, 47; OM1 ~370; RR 530		a confirmar
 3.57	3	1769	1769	Adeus a Mazagão	A coroa abandona Mazagão, a última praça portuguesa em Marrocos. Os moradores são levados para a Amazónia.	flag	0	D	174	OM1 ~303, 625, ~626; RR 305, 581, 1182		
-hd3160	3	1769	1769	Fábrica real de chapéus em Pombal	Um decreto funda em Pombal uma fábrica real de chapéus finos.	factory	0	D	174	DE 139		a confirmar
-hd3163	3	1769	1769	Fábrica de papel na Lousã	É autorizada na Lousã uma fábrica de papel de escrever.	paper	0	D	174			a confirmar
+hd3160	3	1769	1769	Fábrica real de chapéus em Pombal	Um decreto funda em Pombal uma fábrica real de chapéus finos.	factory	0	D	174	DE 126, 139; OM1 ~522; M4 89; RR 1182		a confirmar
+hd3163	3	1769	1769	Fábrica de papel na Lousã	É autorizada na Lousã uma fábrica de papel de escrever.	paper	0	D	174	RR 517; M7 ~30		a confirmar
 hd3164	3	1769	1769	Junta das Confirmações criada	Um alvará cria a Junta das Confirmações e sujeita os ofícios a confirmação do rei.	scroll	0	D	174	M4 128, 138, 168-169; OM1 ~552; RR 520; DE 119		auto
 hd3165	3	1769	1769	Lei sobre prazos da Igreja	Um alvará trava a acumulação dos prazos enfitêuticos nas mãos das igrejas.	scroll	0	D	174			a confirmar
 hd3166	3	1769	1769	Inquisição torna-se tribunal régio	Um alvará declara a Inquisição tribunal régio, sob a autoridade do rei.	church	0	D	174	OM1 ~543-545, ~544		auto
-hd3167	3	1769	1769	Fábrica de louça fina em Lisboa	Um alvará funda em Lisboa uma fábrica de louça fina.	factory	0	D	174			a confirmar
+hd3167	3	1769	1769	Fábrica de louça fina em Lisboa	Um alvará funda em Lisboa uma fábrica de louça fina.	factory	0	D	174	OM1 ~522; RR 567; DE 315		a confirmar
 hd3168	3	1769	1769	Stephens e o vidro da Marinha Grande	Guilherme Stephens recebe um subsídio régio para a Real Fábrica de Vidros da Marinha Grande.	factory	0	D	174	DE 257, 258; M4 88		auto
-hd3169	3	1769	1769	Proteção das salinas de Tavira	Um alvará protege os sapais e as marinhas de sal de Tavira.	grapes	0	D	174			a confirmar
+hd3169	3	1769	1769	Proteção das salinas de Tavira	Um alvará protege os sapais e as marinhas de sal de Tavira.	grapes	0	D	174	M3 291; DE 308		a confirmar
 hd3170	3	1769	1769	Lei da Boa Razão	A Lei da Boa Razão dá primazia à lei do rei e reduz o peso do direito romano e canónico.	scroll	0	D	174	M4 128, 168, 175, 224, 419; OM1 ~552; RR 520; DE 119	Data a rever: a Lei da Boa Razão é de 18 de agosto de 1769, não de 18 de julho.	auto
-hd3171	3	1769	1769	Fábrica de cartas de jogar	Um alvará funda em Lisboa uma fábrica de cartas de jogar pertencente ao rei.	factory	0	D	174			a confirmar
-hd3172	3	1769	1769	Fábrica de linho em Abrantes	Francisco de Castro é autorizado a produzir panos de linho numa fábrica em Abrantes.	factory	0	D	174			a confirmar
+hd3171	3	1769	1769	Fábrica de cartas de jogar	Um alvará funda em Lisboa uma fábrica de cartas de jogar pertencente ao rei.	factory	0	D	174	RR 567		a confirmar
+hd3172	3	1769	1769	Fábrica de linho em Abrantes	Francisco de Castro é autorizado a produzir panos de linho numa fábrica em Abrantes.	factory	0	D	174	DE 139; M4 89; RR 567		a confirmar
 hd3173	3	1769	1769	Fábrica de chapéus de Elvas	É fundada em Elvas uma fábrica de chapéus.	factory	0	D	174	OM1 ~522; DE 139; M4 84-85, 88		auto
-hd3174	3	1769	1769	Tréguas com Marrocos	Portugal e Marrocos acordam uma trégua, depois do abandono de Mazagão.	scroll	0	D	174	RR 581, 1182		a confirmar
-hd3175	3	1769	1769	Renovação dos prazos regulada	Uma carta de lei reconhece o direito de renovação dos prazos pela chamada equidade bartolina.	scroll	0	D	174			a confirmar
-hd3176	3	1769	1769	Primeiro cônsul russo em Lisboa	A Rússia nomeia o seu primeiro cônsul-geral em Lisboa.	scroll	0	D	174			a confirmar
+hd3174	3	1769	1769	Tréguas com Marrocos	Portugal e Marrocos acordam uma trégua, depois do abandono de Mazagão.	scroll	0	D	174	RR 581, 582, 1175, 1182; OM1 ~303, ~499, 625, ~626		a confirmar
+hd3175	3	1769	1769	Renovação dos prazos regulada	Uma carta de lei reconhece o direito de renovação dos prazos pela chamada equidade bartolina.	scroll	0	D	174	M2 ~364; M4 315, 319; RR 520; OM1 ~552		a confirmar
+hd3176	3	1769	1769	Primeiro cônsul russo em Lisboa	A Rússia nomeia o seu primeiro cônsul-geral em Lisboa.	scroll	0	D	174	RR 1182; M4 103		a confirmar
 hd3177	3	1769	1769	Sebastião José, marquês de Pombal	O conde de Oeiras, ministro de D. José, é feito marquês de Pombal.	crown	0	D	174	RR 500, 516, 1182; DE 117; CH7 601; M4 160	Data a rever: o livro indica 16 de outubro, mas o título costuma ser datado de 16 de setembro de 1769.	auto
-hd3178	3	1769	1769	Penas para atravessadores de vinho	Um decreto pune quem compra vinho em grande quantidade para o revender mais caro.	grapes	0	D	174	M3 317; RR 507		a confirmar
-hd3179	3	1769	1769	Fim das devassas a concubinatos	Um alvará proíbe as investigações judiciais sobre casos de concubinato.	scroll	0	D	174	M1 ~517		a confirmar
-hd3180	3	1769	1769	D. José agredido em Vila Viçosa	Em Vila Viçosa, um homem perturbado ataca D. José à paulada.	flame	0	D	174			a confirmar
-hd3181	3	1769	1769	Nova Igreja dos Mártires	Arrancam em Lisboa as obras da nova Igreja dos Mártires, desenhada por Reinaldo Manuel dos Santos.	church	0	D	174			a confirmar
+hd3178	3	1769	1769	Penas para atravessadores de vinho	Um decreto pune quem compra vinho em grande quantidade para o revender mais caro.	grapes	0	D	174	M3 317; RR 507, 508		a confirmar
+hd3179	3	1769	1769	Fim das devassas a concubinatos	Um alvará proíbe as investigações judiciais sobre casos de concubinato.	scroll	0	D	174	M1 ~517; M2 221; M3 ~580; M4 158, 220; RR 520		a confirmar
+hd3180	3	1769	1769	D. José agredido em Vila Viçosa	Em Vila Viçosa, um homem perturbado ataca D. José à paulada.	flame	0	D	174	RR 509, 585; DE 338		a confirmar
+hd3181	3	1769	1769	Nova Igreja dos Mártires	Arrancam em Lisboa as obras da nova Igreja dos Mártires, desenhada por Reinaldo Manuel dos Santos.	church	0	D	174	DE 307, 308		a confirmar
 hd3182	3	1769	1769	«Demonstração Teológica» de Pereira de Figueiredo	O padre António Pereira de Figueiredo publica a «Demonstração Teológica».	book	0	D	174	DE 103; M4 124, 264; RR 516		auto
 hd3183	3	1769	1769	Instrução sobre amoreiras e seda	Publica-se uma instrução sobre a cultura das amoreiras e a criação do bicho-da-seda.	book	0	D	174	OM1 ~522; M4 77, 85, 389; RR 567; M1 44	Facto a confirmar: o livro atribui a obra a Rafael Bluteau, que morreu em 1734.	auto
 hd3184	3	1770	1770	Melo e Castro na Marinha e Ultramar	Martinho de Melo e Castro passa a dirigir a Secretaria de Estado da Marinha e Ultramar.	ship	0	D	174	M4 160, 161, ~417, 420; OM1 567; FA4 432; RR 500		auto
 hd3185	3	1770	1770	Casa da Rainha no Erário Régio	A administração da Casa da Rainha passa para o Erário Régio.	crown	0	D	174	OM1 536; M4 155-156; M3 91		auto
 hd3186	3	1770	1770	Refinaria de açúcar no Porto	É licenciada no Porto uma refinaria de açúcar, pertencente a João Batalha Freire.	factory	0	D	174	M4 10, 85-86; RR 567; HG 1703; M3 308		auto
-hd3187	3	1770	1770	Fábrica de camurças no Trancão	É autorizada uma fábrica de camurça, pelicas e pergaminhos junto ao Trancão.	factory	0	D	174			a confirmar
-hd3188	3	1770	1770	Núncio Conti chega a Lisboa	Portugal e a Santa Sé retomam relações diplomáticas com a chegada a Lisboa do núncio Inocêncio Conti.	church	0	D	174	RR 512		a confirmar
-hd3189	3	1770	1770	Supressão dos cónegos regrantes	Um breve de Clemente XIV extingue em Portugal os mosteiros dos cónegos regrantes de Santo Agostinho.	church	0	D	174			a confirmar
-hd3190	3	1770	1770	Morte de Reis Quita	Morre em Lisboa o poeta bucólico Domingos dos Reis Quita.	book	0	D	174	DE 270; RR 588		a confirmar
+hd3187	3	1770	1770	Fábrica de camurças no Trancão	É autorizada uma fábrica de camurça, pelicas e pergaminhos junto ao Trancão.	factory	0	D	174	DE 294; RR 567, 585		a confirmar
+hd3188	3	1770	1770	Núncio Conti chega a Lisboa	Portugal e a Santa Sé retomam relações diplomáticas com a chegada a Lisboa do núncio Inocêncio Conti.	church	0	D	174	RR 512, 516; OM1 ~574		a confirmar
+hd3189	3	1770	1770	Supressão dos cónegos regrantes	Um breve de Clemente XIV extingue em Portugal os mosteiros dos cónegos regrantes de Santo Agostinho.	church	0	D	174	M2 68, ~83, 85; M3 274-275; OM1 118-119, ~543; RR 54, 494; DE 40		a confirmar
+hd3190	3	1770	1770	Morte de Reis Quita	Morre em Lisboa o poeta bucólico Domingos dos Reis Quita.	book	0	D	174	DE 136, 270; RR 588		a confirmar
 hd3191	3	1770	1770	Reforma das leis do morgadio	Duas leis pombalinas reformam o morgadio e reforçam os direitos de herança de todos os filhos.	scroll	0	D	174	M4 81, 138, 250, 252; DE 339		auto
-hd3192	3	1770	1770	Clemente XIV cria novas dioceses	O papa Clemente XIV cria várias novas dioceses em Portugal.	church	0	D	174	OM1 ~537		a confirmar
+hd3192	3	1770	1770	Clemente XIV cria novas dioceses	O papa Clemente XIV cria várias novas dioceses em Portugal.	church	0	D	174	OM1 ~537; M4 40; RR 512, 516		a confirmar
 hd3193	3	1770	1770	Pinhel elevada a cidade	A vila de Pinhel recebe o estatuto de cidade.	castle	0	D	174	M4 10, 40; OM1 ~537; FA5 37; OM2 40; M3 39; DE 242		auto
-hd3194	3	1770	1770	Comerciantes inscritos na Junta do Comércio	Uma carta de lei obriga todos os comerciantes de Lisboa a registar-se na Junta do Comércio.	coin	0	D	174			a confirmar
+hd3194	3	1770	1770	Comerciantes inscritos na Junta do Comércio	Uma carta de lei obriga todos os comerciantes de Lisboa a registar-se na Junta do Comércio.	coin	0	D	174	RR 567; M4 85; OM1 ~541		a confirmar
 hd3195	3	1770	1770	Real Mesa Censória proíbe obras	Um edital da Real Mesa Censória proíbe a circulação de um grande número de livros.	book	0	D	174	M4 263, 375, 379, 380; RR 1182; DE 103, 209; FA4 434; OM1 561		auto
 hd3196	3	1770	1770	Fábrica régia de pentes de marfim	É fundada em Lisboa uma fábrica régia que produz pentes de marfim.	factory	0	D	175	HG 1822; M4 85-86; DE 294		auto
-hd3197	3	1770	1770	Cargos públicos como comissão do rei	Uma lei declara que os cargos públicos são apenas uma comissão precária dada pelo rei.	scroll	0	D	175			a confirmar
-hd3198	3	1770	1770	Proibida a louça estrangeira	O governo proíbe a importação de louça estrangeira, exceto a da Índia em navios portugueses.	scroll	0	D	175			a confirmar
-hd3199	3	1770	1770	Fim da herança de cargos públicos	Um alvará impede que os cargos públicos passem de pais para filhos por herança.	scroll	0	D	175			a confirmar
+hd3197	3	1770	1770	Cargos públicos como comissão do rei	Uma lei declara que os cargos públicos são apenas uma comissão precária dada pelo rei.	scroll	0	D	175	M4 168-169		a confirmar
+hd3198	3	1770	1770	Proibida a louça estrangeira	O governo proíbe a importação de louça estrangeira, exceto a da Índia em navios portugueses.	scroll	0	D	175	M4 84-85; DE 120		a confirmar
+hd3199	3	1770	1770	Fim da herança de cargos públicos	Um alvará impede que os cargos públicos passem de pais para filhos por herança.	scroll	0	D	175	M4 168-169		a confirmar
 hd3200	3	1770	1770	Maçons descobertos na Madeira	O governador do Funchal informa Lisboa da existência de um grupo de maçons na Madeira.	scroll	0	D	175			a confirmar
-hd3201	3	1770	1770	Proibidos chapéus estrangeiros	A coroa proíbe a entrada de chapéus feitos no estrangeiro.	scroll	0	D	175			a confirmar
+hd3201	3	1770	1770	Proibidos chapéus estrangeiros	A coroa proíbe a entrada de chapéus feitos no estrangeiro.	scroll	0	D	175	M4 85, 88-89; DE 139; OM1 ~522		a confirmar
 hd3202	3	1770	1770	Junta de Providência Literária	É criada a Junta de Providência Literária, que vai preparar a reforma da universidade.	book	0	D	175	M4 355, 379, 383-384, 386; DE 132; FA5 430; OM1 560-561		auto
 hd3203	3	1770	1770	Real Fábrica das Sedas e amoreiras	A Real Fábrica das Sedas recebe a missão de promover o plantio de amoreiras.	grapes	0	D	175	FA5 368; OM1 ~524; RR 567; M4 85; TG 156	Os outros livros falam disto perto de dois anos depois; confirmar a data. Data a rever: outras fontes situam esta medida cerca de dois anos depois.	auto
 hd3204	3	1770	1770	Comércio declarado profissão nobre	A lei reconhece o comércio como atividade nobre, necessária e útil ao reino.	coin	0	D	175	M8 324; RR 567, 1182; OM1 ~541; M4 85, 379; DE 119		auto
 hd3205	3	1770	1770	Vandelli e os jardins botânicos	Domingos Vandelli escreve sobre a utilidade dos jardins botânicos.	book	0	D	175	M4 39, 69, 387; OM1 561, ~600; RR 517; TG 155; DE 315		auto
-hd3206	3	1770	1770	«Rimas» de Xavier de Matos	O poeta João Xavier de Matos publica a sua coletânea «Rimas».	book	0	D	175			a confirmar
-hd3207	3	1770	1770	Cenáculo e a pregação	Frei Manuel do Cenáculo publica as «Memórias Históricas do Ministério do Púlpito».	book	0	D	175	DE 18; OM1 ~537		a confirmar
+hd3206	3	1770	1770	«Rimas» de Xavier de Matos	O poeta João Xavier de Matos publica a sua coletânea «Rimas».	book	0	D	175	OM1 ~556		a confirmar
+hd3207	3	1770	1770	Cenáculo e a pregação	Frei Manuel do Cenáculo publica as «Memórias Históricas do Ministério do Púlpito».	book	0	D	175	DE 18, 76; OM1 ~537; M4 384		a confirmar
 hd3209	3	1770	1770	Estátua equestre de D. José	Começam os trabalhos da estátua equestre de D. José I, destinada ao Terreiro do Paço.	palace	0	D	175	CH7 609; RR 516, 584; OM1 ~564; DE 120, 308	Data a rever: a estátua foi fundida em outubro de 1774. Data a rever: a estátua foi fundida em outubro de 1774 e inaugurada em 1775; em 1770 terá começado apenas o trabalho.	auto
-hd3210	3	1771	1771	Açores passam a província	Um alvará faz dos Açores uma província de Portugal.	map	0	D	175	RR 583; OM1 ~626		a confirmar
-hd3211	3	1771	1771	Auto de fé em Goa	A Inquisição de Goa realiza um auto de fé em que são sentenciadas 91 pessoas.	flame	0	D	175	RR 582		a confirmar
-hd3212	3	1771	1771	Extinção da Feitoria dos Linhos	É extinta a Feitoria dos Linhos, que controlava o comércio desta fibra.	factory	0	D	175			a confirmar
-hd3213	3	1771	1771	Prisão de Correia Garção	O poeta Pedro António Correia Garção é encarcerado na cadeia do Limoeiro, em Lisboa.	book	0	D	175	OM1 ~558; DE 270		a confirmar
-hd3214	3	1771	1771	Bula da Cruzada restabelecida	Clemente XIV volta a conceder a Portugal a bula da Cruzada.	church	0	D	175			a confirmar
-hd3215	3	1771	1771	Criação da Cordoaria Nacional	Nasce em Lisboa a Cordoaria Nacional, destinada a fazer cordame para a armada.	ship	0	D	175	OM1 ~529		a confirmar
+hd3210	3	1771	1771	Açores passam a província	Um alvará faz dos Açores uma província de Portugal.	map	0	D	175	RR 583; OM1 ~504, ~626		a confirmar
+hd3211	3	1771	1771	Auto de fé em Goa	A Inquisição de Goa realiza um auto de fé em que são sentenciadas 91 pessoas.	flame	0	D	175	RR 333, 582; OM1 ~474, ~643; M4 259		a confirmar
+hd3212	3	1771	1771	Extinção da Feitoria dos Linhos	É extinta a Feitoria dos Linhos, que controlava o comércio desta fibra.	factory	0	D	175	OM1 82; M4 86, 88-89		a confirmar
+hd3213	3	1771	1771	Prisão de Correia Garção	O poeta Pedro António Correia Garção é encarcerado na cadeia do Limoeiro, em Lisboa.	book	0	D	175	OM1 ~558; DE 270, 444; RR 584		a confirmar
+hd3214	3	1771	1771	Bula da Cruzada restabelecida	Clemente XIV volta a conceder a Portugal a bula da Cruzada.	church	0	D	175	M4 162, 172, 184, 190; OM1 573; RR 516		a confirmar
+hd3215	3	1771	1771	Criação da Cordoaria Nacional	Nasce em Lisboa a Cordoaria Nacional, destinada a fazer cordame para a armada.	ship	0	D	175	OM1 528, ~529; M3 301, 302; M4 85; M6 335		a confirmar
 hd3216	3	1771	1771	Ensino sob a Real Mesa Censória	A direção do ensino passa para a Real Mesa Censória.	book	0	D	175	M4 379, 380; RR 1182; DE 209; FA4 434; OM1 560-561	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
-hd3217	3	1771	1771	Inspeção-Geral dos Diamantes	A coroa cria em Lisboa a Inspeção-Geral dos Diamantes e reserva para si a sua exploração.	gold	0	D	175			a confirmar
+hd3217	3	1771	1771	Inspeção-Geral dos Diamantes	A coroa cria em Lisboa a Inspeção-Geral dos Diamantes e reserva para si a sua exploração.	gold	0	D	175	M4 235; RR 489, 571; OM1 ~592		a confirmar
 hd3218	3	1771	1771	Regulamento dos teatros	O governo de Pombal aprova um regulamento para os teatros.	book	0	D	175	CH7 137; DE 241, 287; RR 588; OM1 561		auto
 hd3219	3	1771	1771	Parecer da Junta sobre a universidade	A Junta de Providência Literária entrega ao rei o seu parecer sobre os estudos no reino.	book	0	D	175	OM1 536, 561; DE 103, 323; M4 384		auto
-hd3220	3	1771	1771	Carruagem de Pombal apedrejada	A carruagem do marquês de Pombal é atacada à pedrada à saída do paço.	flame	0	D	175			a confirmar
-hd3221	3	1771	1771	Fábrica de chapéus finos no Porto	Um alvará permite abrir no Porto uma fábrica de chapéus finos.	factory	0	D	175			a confirmar
-hd3222	3	1771	1771	Censura proíbe 72 obras	Novo edital da censura proíbe 72 livros em latim e em português.	book	0	D	176	OM1 561		a confirmar
-hd3223	3	1771	1771	Superintendência dos Contrabandos	É criada a Superintendência dos Contrabandos para combater o comércio ilegal.	ship	0	D	176			a confirmar
+hd3220	3	1771	1771	Carruagem de Pombal apedrejada	A carruagem do marquês de Pombal é atacada à pedrada à saída do paço.	flame	0	D	175	RR 511, 584, 585; M4 303; OM1 ~529		a confirmar
+hd3221	3	1771	1771	Fábrica de chapéus finos no Porto	Um alvará permite abrir no Porto uma fábrica de chapéus finos.	factory	0	D	175	M4 84, 85, 88		a confirmar
+hd3222	3	1771	1771	Censura proíbe 72 obras	Novo edital da censura proíbe 72 livros em latim e em português.	book	0	D	176	OM1 561, ~562; M4 375, 379, 380		a confirmar
+hd3223	3	1771	1771	Superintendência dos Contrabandos	É criada a Superintendência dos Contrabandos para combater o comércio ilegal.	ship	0	D	176	M4 100, 165; DE 110		a confirmar
 hd3224	3	1771	1771	Castelo Branco elevada a cidade	Castelo Branco passa a cidade e a Figueira da Foz é elevada a vila.	castle	0	D	176	OM1 ~537; OM2 40; M4 39; DE 296		auto
 hd3225	3	1771	1771	Real Fábrica de Lanifícios de Portalegre	Arrancam as obras da Real Fábrica de Lanifícios de Portalegre.	factory	0	D	176	M8 324; M4 85, 88; RR 566-567; DE 314		auto
-hd3226	3	1771	1771	Chapéus nacionais sem impostos	Os chapéus feitos no reino e nos domínios ficam livres de direitos.	factory	0	D	176			a confirmar
-hd3227	3	1771	1771	Leis sobre libertação de escravos	São publicadas novas leis sobre a libertação de escravos negros.	scroll	0	D	176			a confirmar
-hd3228	3	1771	1771	«O Hissope» de Cruz e Silva	António Dinis da Cruz e Silva escreve o poema satírico «O Hissope».	book	0	D	176	M4 ~371		a confirmar
+hd3226	3	1771	1771	Chapéus nacionais sem impostos	Os chapéus feitos no reino e nos domínios ficam livres de direitos.	factory	0	D	176	M4 85, 88, 89		a confirmar
+hd3227	3	1771	1771	Leis sobre libertação de escravos	São publicadas novas leis sobre a libertação de escravos negros.	scroll	0	D	176	RR 529; OM1 ~548		a confirmar
+hd3228	3	1771	1771	«O Hissope» de Cruz e Silva	António Dinis da Cruz e Silva escreve o poema satírico «O Hissope».	book	0	D	176	M4 ~371; OM1 558; DE 27, 136		a confirmar
 hd3229	3	1771	1771	Gramática de Reis Lobato nas escolas	A gramática de António José dos Reis Lobato é adotada oficialmente para ensinar a ler e a escrever.	book	0	D	176		Data a rever: a adoção oficial costuma ser datada do alvará de 30 de setembro de 1770.	a confirmar
 hd3230	3	1771	1771	Abolição de pequenos vínculos	Medidas de Pombal acabam com cerca de 15 mil vínculos de baixo rendimento.	scroll	0	D	176			a confirmar
 3.33	3	1772	1772	A reforma da universidade	Pombal renova Coimbra: entram as ciências, a matemática e a experiência.	book	1	D	176	M4 391; M5 640, 665; OM1 ~560, 561, ~566; RR 483, 517, 520; DE 42, 118, 442; FA5 410, 434		
