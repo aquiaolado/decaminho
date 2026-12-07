@@ -2541,113 +2541,113 @@ hd2866	3	1749	1749	Morre D. Luís da Cunha	O diplomata D. Luís da Cunha morre e
 hd2867	3	1749	1749	Plenos poderes a Vila Nova da Cerveira	O visconde de Vila Nova da Cerveira recebe autorização para negociar os limites do Brasil com Espanha.	scroll	0	D	160	RR 490, 491, 497, 498, 500, 1181; OM1 610		auto
 hd2868	3	1749	1749	Criada a capitania de Goiás	Surge a capitania de Goiás, no Brasil, com sede em Vila Boa.	map	0	D	160	M8 ~322; RR 1181; OM1 ~585, ~592	Data a rever: a capitania foi criada em 1748 e o primeiro governador tomou posse em 1749.	auto
 hd2869	3	1749	1749	História da Inquisição de Frei Pedro Monteiro	Frei Pedro Monteiro lança a primeira parte de uma história da Inquisição portuguesa.	book	0	D	160	OM1 ~289, ~303, ~544; RR 333, 471, 1182		a confirmar
-hd2870	3	1749	1749	Primeiro jornal do Porto	Sai o «Zodíaco Lusitano», o primeiro periódico publicado no Porto.	paper	0	D	160			a confirmar
-hd2871	3	1749	1749	Pareceres de Vaz de Carvalho e Almeida e Carvalho	Dois magistrados propõem medidas para a economia: um aposta na agricultura, outro no protecionismo.	book	0	D	161			a confirmar
+hd2870	3	1749	1749	Primeiro jornal do Porto	Sai o «Zodíaco Lusitano», o primeiro periódico publicado no Porto.	paper	0	D	160	RR 472; OM1 ~526, ~558, ~564; DE 364		a confirmar
+hd2871	3	1749	1749	Pareceres de Vaz de Carvalho e Almeida e Carvalho	Dois magistrados propõem medidas para a economia: um aposta na agricultura, outro no protecionismo.	book	0	D	161	OM1 ~526; RR 468		a confirmar
 hd2872	3	1749	1749	Discurso de Nicolau Xavier da Silva	O desembargador Nicolau Xavier da Silva escreve em defesa das leis contra o luxo.	book	0	D	161	FA5 360; M4 84, 412; RR 468		auto
 hd2873	3	1749	1749	«Aula da Nobreza Lusitana»	Damião António de Lemos Faria e Castro publica um manual para a formação dos nobres.	book	0	D	161	M4 122, 138, 139, 185, 232		auto
 hd2874	3	1749	1749	Índice Geral de Caetano de Sousa	António Caetano de Sousa conclui a sua grande obra genealógica com um índice geral.	book	0	D	161	DE 76, 250		auto
 3.25	3	1750	1750	Tratado de Madrid	Novas fronteiras na América do Sul. D. José sobe ao trono e chama Sebastião José de Carvalho e Melo.	map	1	D	161	M5 696; OM1 519, ~541, ~591, ~604, 610; RR 460, 466, 491, 499, 500, 501; HG 1680; DE 58, 196; TG 119		
-hd2876	3	1750	1750	Guerra Guaranítica nos Sete Povos	Os índios guaranis dos Sete Povos das Missões opõem-se à aplicação do Tratado de Madrid.	swords	0	D	162	RR 499-500, 511		a confirmar
+hd2876	3	1750	1750	Guerra Guaranítica nos Sete Povos	Os índios guaranis dos Sete Povos das Missões opõem-se à aplicação do Tratado de Madrid.	swords	0	D	162	RR 491, 499-500, 511		a confirmar
 hd2877	3	1750	1750	Morte de Azevedo Coutinho	Morre o diplomata e secretário de Estado Marco António de Azevedo Coutinho.	scroll	0	D	162	CH8 592; M4 160, 161, 416, 417; RR 496		auto
-hd2880	3	1750	1750	Pesca da baleia em Santa Catarina	É assinado o contrato da caça à baleia na ilha de Santa Catarina, no Brasil.	ship	0	D	162			a confirmar
-hd2881	3	1750	1750	Ludovice, arquiteto-mor do reino	João Frederico Ludovice recebe o cargo de arquiteto-mor do reino.	palace	0	D	162	DE ~68, 168; OM1 ~562		a confirmar
-hd2882	3	1750	1750	D. José protetor da Universidade	O novo rei, D. José, jura como protetor da Universidade de Coimbra.	book	0	D	162	RR 520		a confirmar
+hd2880	3	1750	1750	Pesca da baleia em Santa Catarina	É assinado o contrato da caça à baleia na ilha de Santa Catarina, no Brasil.	ship	0	D	162	DE 136		a confirmar
+hd2881	3	1750	1750	Ludovice, arquiteto-mor do reino	João Frederico Ludovice recebe o cargo de arquiteto-mor do reino.	palace	0	D	162	DE ~68, 168, 440; OM1 ~562, ~562-563		a confirmar
+hd2882	3	1750	1750	D. José protetor da Universidade	O novo rei, D. José, jura como protetor da Universidade de Coimbra.	book	0	D	162	RR 517, 520; DE 147, 281; OM1 ~560-561		a confirmar
 hd2883	3	1750	1750	Regresso do quinto em Minas Gerais	Um alvará repõe o imposto do quinto sobre o ouro, acabando com a capitação em Minas Gerais.	coin	0	D	162	HG 1717; RR 489, 499; OM1 ~593		auto
 hd2884	3	1750	1750	Incêndio no Hospital de Todos-os-Santos	Um incêndio devora o Hospital Real de Todos-os-Santos, no Rossio de Lisboa.	flame	0	D	162	FA5 408; CH5 628; CH6 463; M3 184; RR 328, 502, 1174; M4 153		auto
-hd2885	3	1750	1750	Primeiros sinais de crise no ouro	A mineração de ouro no Brasil dá os primeiros sinais de declínio.	gold	0	D	162	RR 489		a confirmar
+hd2885	3	1750	1750	Primeiros sinais de crise no ouro	A mineração de ouro no Brasil dá os primeiros sinais de declínio.	gold	0	D	162	RR 489, 563; OM1 ~526, ~529, ~592, ~593-594		a confirmar
 hd2886	3	1750	1750	Real Fábrica das Sedas	Parada, a fábrica de sedas fundada por Robert Godin passa para o controlo do Estado.	factory	0	D	162	HG 1509; DE 267; FA5 373; RR 566-567; M4 85, 229		auto
-hd2887	3	1750	1750	Parecer de Alexandre de Gusmão	Alexandre de Gusmão comenta um projeto de alteração da pragmática de 1749 e defende o protecionismo.	scroll	0	D	162	RR 499		a confirmar
-hd2888	3	1751	1751	Menos impostos sobre açúcar e tabaco	Um decreto alivia as taxas sobre o açúcar e o tabaco que entram no reino e premeia quem os reexporte.	coin	0	D	162			a confirmar
-hd2889	3	1751	1751	Cobrança do quinto do ouro	São dadas instruções sobre a forma de cobrar o quinto do ouro do Brasil.	gold	0	D	162	RR 489, 499		a confirmar
+hd2887	3	1750	1750	Parecer de Alexandre de Gusmão	Alexandre de Gusmão comenta um projeto de alteração da pragmática de 1749 e defende o protecionismo.	scroll	0	D	162	RR 483-484, 491, 499; DE 10, 440		a confirmar
+hd2888	3	1751	1751	Menos impostos sobre açúcar e tabaco	Um decreto alivia as taxas sobre o açúcar e o tabaco que entram no reino e premeia quem os reexporte.	coin	0	D	162	RR 570; OM1 ~594-595, ~630		a confirmar
+hd2889	3	1751	1751	Cobrança do quinto do ouro	São dadas instruções sobre a forma de cobrar o quinto do ouro do Brasil.	gold	0	D	162	RR 489, 499; OM1 ~593-594, ~612		a confirmar
 hd2890	3	1751	1751	Moedas provinciais no Brasil	Ordena-se que as Casas da Moeda do Brasil cunhem moedas provinciais de ouro, prata e cobre.	coin	0	D	162	CH6 8; OM1 ~593		auto
-hd2891	3	1751	1751	Lei contra os cornos nas portas	Uma lei pune quem pendura cornos à porta de maridos enganados.	scroll	0	D	162			a confirmar
-hd2892	3	1751	1751	Regimentos do tabaco e do açúcar	Novos regimentos regulam a saída do tabaco e do açúcar do Brasil.	scroll	0	D	162			a confirmar
-hd2893	3	1751	1751	Pragmática contra panos estrangeiros	Uma pragmática limita o luxo e proíbe sobretudo os tecidos vindos do estrangeiro.	scroll	0	D	162			a confirmar
+hd2891	3	1751	1751	Lei contra os cornos nas portas	Uma lei pune quem pendura cornos à porta de maridos enganados.	scroll	0	D	162	M2 ~402; M5 490		a confirmar
+hd2892	3	1751	1751	Regimentos do tabaco e do açúcar	Novos regimentos regulam a saída do tabaco e do açúcar do Brasil.	scroll	0	D	162	TG 155; OM1 ~588-589		a confirmar
+hd2893	3	1751	1751	Pragmática contra panos estrangeiros	Uma pragmática limita o luxo e proíbe sobretudo os tecidos vindos do estrangeiro.	scroll	0	D	162	RR 468; OM1 ~526		a confirmar
 hd2894	3	1751	1751	Junta dos Depósitos Públicos	É criada em Lisboa a Junta de Administração dos Depósitos Públicos.	coin	0	D	162	M8 ~322; OM1 ~497; M4 155		auto
-hd2895	3	1751	1751	Regimento do monteiro-mor	A coroa publica as regras de funcionamento do cargo de monteiro-mor.	scroll	0	D	162			a confirmar
-hd2896	3	1751	1751	Primeira refinaria de açúcar em Lisboa	Henrique Smith obtém licença para abrir em Lisboa a primeira fábrica de refinação de açúcar.	factory	0	D	162			a confirmar
-hd2897	3	1751	1751	Incêndio no Paço Real	Um fogo atinge o Palácio Real, junto ao Tejo, em Lisboa.	flame	0	D	162	DE 18		a confirmar
-hd2898	3	1751	1751	Proibido vender escravos a colónias estrangeiras	Um alvará impede que escravos do Brasil sejam levados para territórios coloniais de outros países.	scroll	0	D	162			a confirmar
-hd2899	3	1751	1751	Relação do Rio de Janeiro criada	A coroa cria um tribunal da Relação no Rio de Janeiro, o segundo tribunal superior do Brasil.	scroll	0	D	162	RR 387, 576		a confirmar
+hd2895	3	1751	1751	Regimento do monteiro-mor	A coroa publica as regras de funcionamento do cargo de monteiro-mor.	scroll	0	D	162	RR 422, 470; M2 ~271, 388; OM1 ~370		a confirmar
+hd2896	3	1751	1751	Primeira refinaria de açúcar em Lisboa	Henrique Smith obtém licença para abrir em Lisboa a primeira fábrica de refinação de açúcar.	factory	0	D	162	M3 307; OM1 ~522; RR 393		a confirmar
+hd2897	3	1751	1751	Incêndio no Paço Real	Um fogo atinge o Palácio Real, junto ao Tejo, em Lisboa.	flame	0	D	162	DE 18, 207, 241, 364; M3 57, 430, 462-463, 465; RR 293		a confirmar
+hd2898	3	1751	1751	Proibido vender escravos a colónias estrangeiras	Um alvará impede que escravos do Brasil sejam levados para territórios coloniais de outros países.	scroll	0	D	162	RR 393, 400, 488, 490; M3 ~568		a confirmar
+hd2899	3	1751	1751	Relação do Rio de Janeiro criada	A coroa cria um tribunal da Relação no Rio de Janeiro, o segundo tribunal superior do Brasil.	scroll	0	D	162	RR 387, 576; TG 159; M3 82-83		a confirmar
 hd2900	3	1751	1751	Capela de São João Baptista inaugurada	Abre na igreja de São Roque, em Lisboa, a capela de São João Baptista, encomendada em Roma por D. João V.	church	0	D	162	M3 ~154; DE 30, 168		auto
 hd2901	3	1751	1751	Verney publica «De Re Logica»	Luís António Verney dá à estampa um tratado de lógica escrito em latim.	book	0	D	162	DE 323, 442; FA2 452; M4 378, 391		auto
 hd2902	3	1751	1751	Amusement Périodique do Cavaleiro de Oliveira	Francisco Xavier de Oliveira, o Cavaleiro de Oliveira, publica no estrangeiro o periódico «Amusement Périodique».	book	0	D	162	CH6 330; DE 54; M4 28-29, 326; OM1 ~553		auto
 hd2904	3	1752	1752	Moçambique separa-se do Estado da Índia	Moçambique passa a ser uma capitania-geral própria, deixando de depender do governo de Goa.	map	0	D	162	RR 582, 1182; OM1 ~639		auto
-hd2905	3	1752	1752	Vistoria sanitária dos alimentos	Um aviso régio manda que oficiais de saúde inspecionem os géneros alimentares postos à venda.	church	0	D	162			a confirmar
-hd2906	3	1752	1752	Português obrigatório nas missões do Brasil	Uma lei volta a exigir que os missionários ensinem a língua portuguesa aos índios do Brasil.	book	0	D	162			a confirmar
+hd2905	3	1752	1752	Vistoria sanitária dos alimentos	Um aviso régio manda que oficiais de saúde inspecionem os géneros alimentares postos à venda.	church	0	D	162	RR 544; OM1 102; M2 470; M3 55, 224-225, 314		a confirmar
+hd2906	3	1752	1752	Português obrigatório nas missões do Brasil	Uma lei volta a exigir que os missionários ensinem a língua portuguesa aos índios do Brasil.	book	0	D	162	RR 500, 578-579		a confirmar
 hd2907	3	1752	1752	Nova pauta das alfândegas	Uma pauta fixa os direitos a pagar nos portos secos, molhados e vedados.	coin	0	D	162	HG 1717; M4 192		auto
-hd2908	3	1752	1752	Privilégios a quem plante amoreiras	A coroa dá vantagens a quem cultive amoreiras, base da criação do bicho-da-seda.	grapes	0	D	162			a confirmar
-hd2909	3	1752	1752	Reflexões sobre a Vaidade dos Homens	Matias Aires publica «Reflexões sobre a Vaidade dos Homens», obra marcante da prosa portuguesa setecentista.	book	0	D	162	DE 367		a confirmar
+hd2908	3	1752	1752	Privilégios a quem plante amoreiras	A coroa dá vantagens a quem cultive amoreiras, base da criação do bicho-da-seda.	grapes	0	D	162	TG 26, 156; RR 566, 567; OM1 ~524; M1 44		a confirmar
+hd2909	3	1752	1752	Reflexões sobre a Vaidade dos Homens	Matias Aires publica «Reflexões sobre a Vaidade dos Homens», obra marcante da prosa portuguesa setecentista.	book	0	D	162	DE 323, 367; OM1 ~553		a confirmar
 hd2910	3	1752	1752	Gramática latina de Pereira de Figueiredo	O padre António Pereira de Figueiredo publica um novo método para ensinar latim.	book	0	D	162	FA4 295; FA5 426; DE 103; M4 264, 382, 389; RR 502	Os outros livros falam disto perto de dois anos antes; confirmar a data.	auto
-hd2911	3	1753	1753	Regimento do preço do tabaco	Um regimento fixa os preços a que o tabaco é vendido no reino.	coin	0	D	162	DE ~53, 213		a confirmar
+hd2911	3	1753	1753	Regimento do preço do tabaco	Um regimento fixa os preços a que o tabaco é vendido no reino.	coin	0	D	162	DE ~53, 213, 263		a confirmar
 hd2912	3	1753	1753	Companhia do Comércio Oriental	Nasce uma companhia para o comércio com o Oriente, em regime de monopólio.	ship	0	D	163	DE ~53		auto
 hd2913	3	1753	1753	Embaixada portuguesa entra em Pequim	A missão diplomática de Francisco de Assis Pacheco de Sampaio faz a sua entrada solene na capital chinesa.	crown	0	D	163	HG 1717; CH7 602		auto
-hd2914	3	1753	1753	Liberdade para procurar minas	Um alvará autoriza a procura de quaisquer minas na América portuguesa.	gold	0	D	163			a confirmar
-hd2915	3	1753	1753	Refinaria de açúcar em Lisboa	Manuel Leitão de Oliveira obtém privilégios régios para montar uma refinaria de açúcar em Lisboa.	factory	0	D	163			a confirmar
-hd2916	3	1753	1753	Regras para o fabrico do tabaco	Um decreto procura garantir a boa qualidade do tabaco fabricado.	coin	0	D	163			a confirmar
+hd2914	3	1753	1753	Liberdade para procurar minas	Um alvará autoriza a procura de quaisquer minas na América portuguesa.	gold	0	D	163	OM1 ~592, ~593; RR 489, 499		a confirmar
+hd2915	3	1753	1753	Refinaria de açúcar em Lisboa	Manuel Leitão de Oliveira obtém privilégios régios para montar uma refinaria de açúcar em Lisboa.	factory	0	D	163	OM1 ~520, ~593		a confirmar
+hd2916	3	1753	1753	Regras para o fabrico do tabaco	Um decreto procura garantir a boa qualidade do tabaco fabricado.	coin	0	D	163	DE ~53, 263; RR 571		a confirmar
 hd2917	3	1753	1753	Pólvora fabricada pela Fazenda real	Um decreto entrega à Fazenda real o fabrico da pólvora no reino.	factory	0	D	163			a confirmar
-hd2918	3	1753	1753	Naus contra os corsários barbarescos	Navios de guerra saem do Tejo para perseguir os corsários do Norte de África.	ship	0	D	163			a confirmar
-hd2919	3	1753	1753	Monopólio régio dos diamantes	Um alvará reserva à coroa o negócio dos diamantes extraídos no Brasil.	gold	0	D	163		Data a rever: o monopólio régio direto dos diamantes (Real Extração) é de 1771.	a confirmar
-hd2920	3	1753	1753	Extintos os executores dos Contos	A coroa extingue os executores dos Contos do Reino, ligados à cobrança das dívidas à Fazenda.	coin	0	D	163			a confirmar
-hd2921	3	1753	1753	Alvará contra sátiras e libelos	Um alvará proíbe escrever ou divulgar sátiras e libelos difamatórios.	scroll	0	D	163	DE 103, 209		a confirmar
-hd2922	3	1753	1753	Estrangeiros proibidos de vender nas ruas	A venda ambulante pelas ruas fica vedada aos estrangeiros.	scroll	0	D	163			a confirmar
-hd2923	3	1753	1753	Morte de Alexandre de Gusmão	Morre Alexandre de Gusmão, diplomata e grande mentor da política externa de D. João V.	scroll	0	D	163	OM1 ~552, 610		a confirmar
-hd2924	3	1753	1753	Ilha do Príncipe passa para a coroa	A coroa compra ao donatário a ilha do Príncipe, que fica nos bens reais.	map	0	D	163	OM1 ~506		a confirmar
-hd2925	3	1753	1753	Capitania de Bissau restabelecida	Portugal volta a criar a capitania de Bissau, na Guiné.	map	0	D	163	OM1 ~629		a confirmar
-hd2926	3	1753	1753	Debate sobre a Imaculada Conceição	Discute-se em Portugal se a Imaculada Conceição de Maria pode ser definida como dogma.	church	0	D	163			a confirmar
+hd2918	3	1753	1753	Naus contra os corsários barbarescos	Navios de guerra saem do Tejo para perseguir os corsários do Norte de África.	ship	0	D	163	RR 581, 582		a confirmar
+hd2919	3	1753	1753	Monopólio régio dos diamantes	Um alvará reserva à coroa o negócio dos diamantes extraídos no Brasil.	gold	0	D	163	RR 489, 571; OM1 ~592	Data a rever: o monopólio régio direto dos diamantes (Real Extração) é de 1771.	a confirmar
+hd2920	3	1753	1753	Extintos os executores dos Contos	A coroa extingue os executores dos Contos do Reino, ligados à cobrança das dívidas à Fazenda.	coin	0	D	163	RR 570		a confirmar
+hd2921	3	1753	1753	Alvará contra sátiras e libelos	Um alvará proíbe escrever ou divulgar sátiras e libelos difamatórios.	scroll	0	D	163	DE 103, 209; OM1 561, ~562		a confirmar
+hd2922	3	1753	1753	Estrangeiros proibidos de vender nas ruas	A venda ambulante pelas ruas fica vedada aos estrangeiros.	scroll	0	D	163	RR 500, 563, 567		a confirmar
+hd2923	3	1753	1753	Morte de Alexandre de Gusmão	Morre Alexandre de Gusmão, diplomata e grande mentor da política externa de D. João V.	scroll	0	D	163	OM1 ~552, 610; RR 484, 491, 497, 499		a confirmar
+hd2924	3	1753	1753	Ilha do Príncipe passa para a coroa	A coroa compra ao donatário a ilha do Príncipe, que fica nos bens reais.	map	0	D	163	OM1 ~506, ~630; DE 210; OM2 139, 156, 158		a confirmar
+hd2925	3	1753	1753	Capitania de Bissau restabelecida	Portugal volta a criar a capitania de Bissau, na Guiné.	map	0	D	163	OM1 ~628, ~629; OM2 148		a confirmar
+hd2926	3	1753	1753	Debate sobre a Imaculada Conceição	Discute-se em Portugal se a Imaculada Conceição de Maria pode ser definida como dogma.	church	0	D	163	M2 431		a confirmar
 hd2927	3	1753	1753	«Catecismo Histórico» de Mesquita e Quadros	O padre José de Mesquita e Quadros publica um «Catecismo Histórico».	book	0	D	163	HG 1717; M4 263, 382		auto
-hd2928	3	1753	1753	Obra de Marinho de Azevedo sobre Lisboa	Sai a «Fundação, Antiguidade e Grandeza da Mui Insigne Cidade de Lisboa», de Luís Marinho de Azevedo.	book	0	D	164		Data a rever: a primeira edição é de 1652; em 1753 trata-se de uma reedição.	a confirmar
-hd2929	3	1753	1753	Labirinto de Amor de Cláudio Manuel da Costa	O poeta mineiro Cláudio Manuel da Costa publica «Labirinto de Amor».	book	0	D	164	DE 287		a confirmar
+hd2928	3	1753	1753	Obra de Marinho de Azevedo sobre Lisboa	Sai a «Fundação, Antiguidade e Grandeza da Mui Insigne Cidade de Lisboa», de Luís Marinho de Azevedo.	book	0	D	164	RR 27, 502	Data a rever: a primeira edição é de 1652; em 1753 trata-se de uma reedição.	a confirmar
+hd2929	3	1753	1753	Labirinto de Amor de Cláudio Manuel da Costa	O poeta mineiro Cláudio Manuel da Costa publica «Labirinto de Amor».	book	0	D	164	DE 287, 448; OM1 ~612, ~614		a confirmar
 hd2930	3	1753	1753	Escola de Escultura de Mafra	A Escola de Escultura de Mafra começa a ganhar relevo, sob a direção do italiano Alessandro Giusti.	church	0	D	164	HG 1717		auto
-hd2931	3	1754	1754	Cadeira de Controvérsias em Coimbra	Um decreto institui na Universidade de Coimbra uma cadeira dedicada às Controvérsias religiosas.	book	0	D	164	RR 517		a confirmar
-hd2932	3	1754	1754	Trinitários resgatam cativos em Argel	Frades da Ordem da Santíssima Trindade partem para Argel para libertar cativos.	church	0	D	164			a confirmar
-hd2933	3	1754	1754	Coleção das leis para o Brasil	Uma provisão manda juntar todas as leis e ordens enviadas para o Brasil.	scroll	0	D	164			a confirmar
-hd2934	3	1754	1754	Jogo das cartas autorizado	Uma resolução permite jogar às cartas e impede devassas às casas de jogo.	scroll	0	D	164			a confirmar
+hd2931	3	1754	1754	Cadeira de Controvérsias em Coimbra	Um decreto institui na Universidade de Coimbra uma cadeira dedicada às Controvérsias religiosas.	book	0	D	164	RR 517; OM1 ~403		a confirmar
+hd2932	3	1754	1754	Trinitários resgatam cativos em Argel	Frades da Ordem da Santíssima Trindade partem para Argel para libertar cativos.	church	0	D	164	M3 535, 549; RR 371		a confirmar
+hd2933	3	1754	1754	Coleção das leis para o Brasil	Uma provisão manda juntar todas as leis e ordens enviadas para o Brasil.	scroll	0	D	164	TG 159; RR 497		a confirmar
+hd2934	3	1754	1754	Jogo das cartas autorizado	Uma resolução permite jogar às cartas e impede devassas às casas de jogo.	scroll	0	D	164	DE 54; RR 498		a confirmar
 hd2935	3	1754	1754	Ópera L'Eroe Cinese na corte	O teatro da corte apresenta a ópera «L'Eroe Cinese», com libreto de Pietro Metastasio.	book	0	D	164	RR 498, 502; DE 21		a confirmar
 hd2936	3	1754	1754	Proibida a venda de pólvora em casas	Uma lei impede que se venda pólvora em casas particulares.	scroll	0	D	164			a confirmar
-hd2937	3	1754	1754	Morte da rainha D. Maria Ana	Morre a rainha D. Maria Ana de Áustria, mãe de D. José e viúva de D. João V.	crown	0	D	164	RR 478, 496		a confirmar
-hd2938	3	1754	1754	Alvará sobre os morgados	Um alvará trata das regras de posse dos morgados.	scroll	0	D	164			a confirmar
-hd2939	3	1754	1754	Regimento do Conselho da Fazenda	O Conselho da Fazenda recebe um novo regimento.	coin	0	D	164	RR 570, 1182		a confirmar
-hd2940	3	1754	1754	«O Bom Gosto Refinado» de Félix José da Costa	Félix José da Costa publica uma obra sobre o bom gosto, o recreio e a utilidade.	book	0	D	164			a confirmar
+hd2937	3	1754	1754	Morte da rainha D. Maria Ana	Morre a rainha D. Maria Ana de Áustria, mãe de D. José e viúva de D. João V.	crown	0	D	164	RR 478, 485, 496, 497; TG 117; DE 94		a confirmar
+hd2938	3	1754	1754	Alvará sobre os morgados	Um alvará trata das regras de posse dos morgados.	scroll	0	D	164	RR 144, 534, 535, 677, 681; OM1 ~541		a confirmar
+hd2939	3	1754	1754	Regimento do Conselho da Fazenda	O Conselho da Fazenda recebe um novo regimento.	coin	0	D	164	RR 387, 489, 570, 1179, 1182; OM1 ~402; DE 117, 432		a confirmar
+hd2940	3	1754	1754	«O Bom Gosto Refinado» de Félix José da Costa	Félix José da Costa publica uma obra sobre o bom gosto, o recreio e a utilidade.	book	0	D	164	DE 58, 323; OM1 ~553		a confirmar
 hd2941	3	1754	1754	Começa a Torre dos Clérigos	Arranca no Porto a construção da Torre dos Clérigos, obra de Nasoni.	church	0	D	164	HG 1717; DE 27, 364-365, 442		auto
 3.26	3	1755	1755	O Terramoto	A 1 de novembro, um sismo, um maremoto e incêndios destroem grande parte de Lisboa.	quake	1	D	164	M4 ~227; OM1 ~514, ~564; RR 501, 502, 503; HG 1755; DE 21, ~53; FA4 310		
 3.52	3	1755	1755	A companhia do Grão-Pará	Pombal cria a Companhia do Grão-Pará e Maranhão, com o monopólio do comércio da Amazónia.	ship	0	D	164	OM1 ~529, ~629; RR 500, 563, 567; TG 157; FA4 335; M4 100, 105; DE ~53		
 hd2942	3	1755	1755	Comércio franco em Moçambique	Um decreto abre o comércio de Moçambique, até ali muito restrito.	coin	0	D	164	OM1 634, ~639; HG 1759-1773; RR 582		auto
-hd2943	3	1755	1755	Novas regras para as frotas do Brasil	Um alvará procura pôr ordem na partida, no regresso e na carga das frotas do Brasil.	ship	0	D	164			a confirmar
+hd2943	3	1755	1755	Novas regras para as frotas do Brasil	Um alvará procura pôr ordem na partida, no regresso e na carga das frotas do Brasil.	ship	0	D	164	DE 195; RR 441, 489, 500, 567; TG 155		a confirmar
 hd2944	3	1755	1755	Incêndio na Rua do Príncipe	Um fogo arrasa a Rua do Príncipe, perto do Terreiro do Paço, em Lisboa.	flame	0	D	164	RR 502, 503; HG 1755; DE ~53; CH5 624		auto
-hd2945	3	1755	1755	Novas igrejas no Brasil	É criado um grande número de igrejas no Brasil.	church	0	D	164			a confirmar
-hd2946	3	1755	1755	Capitania do Rio Negro	É criada na Amazónia a capitania do Rio Negro.	map	0	D	164	RR 500; OM1 ~585-586		a confirmar
-hd2947	3	1755	1755	Casamentos com índias sem desonra	Um alvará declara que casar com uma índia não traz qualquer infâmia.	scroll	0	D	164			a confirmar
+hd2945	3	1755	1755	Novas igrejas no Brasil	É criado um grande número de igrejas no Brasil.	church	0	D	164	RR 325; OM1 ~586, ~589		a confirmar
+hd2946	3	1755	1755	Capitania do Rio Negro	É criada na Amazónia a capitania do Rio Negro.	map	0	D	164	RR 497, 498, 500; OM1 ~585-586, ~585, ~586		a confirmar
+hd2947	3	1755	1755	Casamentos com índias sem desonra	Um alvará declara que casar com uma índia não traz qualquer infâmia.	scroll	0	D	164	RR 500, 578; OM1 ~604, ~606		a confirmar
 hd2948	3	1755	1755	Ordem Terceira da Trindade no Porto	É fundada no Porto a Ordem Terceira da Santíssima Trindade.	church	0	D	164	M2 ~372; RR 500; FA4 335; CH8 593		auto
 hd2951	3	1755	1755	Junta do Comércio restabelecida	Carvalho e Melo extingue a Mesa do Bem Comum e repõe a Junta do Comércio.	coin	0	D	164	RR 500, 567; DE ~53		auto
 hd2954	3	1755	1755	Os mortos do terramoto	Carvalho e Melo consulta o cardeal-patriarca sobre o que fazer aos corpos espalhados pelas ruas de Lisboa.	church	0	D	164	TG 141; RR 502, 504		auto
-hd2955	3	1755	1755	Donativo de 4% após o terramoto	Os mercadores ficam obrigados a pagar mais 4% sobre os direitos de importação.	coin	0	D	164	RR 501		a confirmar
-hd2956	3	1755	1755	Processo dos furtos após o terramoto	Um decreto define como devem ser julgados os furtos cometidos depois do terramoto.	scroll	0	D	164			a confirmar
-hd2957	3	1755	1755	Decreto contra os vadios	Um decreto pune os vadios e ociosos.	scroll	0	D	164			a confirmar
-hd2958	3	1755	1755	Forcas altas para os ladrões	Um aviso manda erguer forcas bem altas para os condenados por roubo, deixando-os expostos.	flame	0	D	164	RR 504		a confirmar
-hd2959	3	1755	1755	Casa dos Vinte e Quatro convocada	Uma portaria chama a Casa dos Vinte e Quatro para que os mesteres ajudem nas obras urgentes.	factory	0	D	164	OM1 ~259; DE 98		a confirmar
-hd2960	3	1755	1755	Novo tremor de terra em Lisboa	Uma semana após o terramoto, a terra volta a tremer em Lisboa.	quake	0	D	164	RR 506		a confirmar
-hd2961	3	1755	1755	Preces públicas pelos sismos	Depois de novos abalos, ordenam-se preces públicas em todo o reino.	church	0	D	164	RR 506		a confirmar
+hd2955	3	1755	1755	Donativo de 4% após o terramoto	Os mercadores ficam obrigados a pagar mais 4% sobre os direitos de importação.	coin	0	D	164	RR 501, 502, 503, 570, 571; DE ~53, 117		a confirmar
+hd2956	3	1755	1755	Processo dos furtos após o terramoto	Um decreto define como devem ser julgados os furtos cometidos depois do terramoto.	scroll	0	D	164	RR 502, 503, 504		a confirmar
+hd2957	3	1755	1755	Decreto contra os vadios	Um decreto pune os vadios e ociosos.	scroll	0	D	164	RR 502, 503, 512		a confirmar
+hd2958	3	1755	1755	Forcas altas para os ladrões	Um aviso manda erguer forcas bem altas para os condenados por roubo, deixando-os expostos.	flame	0	D	164	RR 503, 504, 508		a confirmar
+hd2959	3	1755	1755	Casa dos Vinte e Quatro convocada	Uma portaria chama a Casa dos Vinte e Quatro para que os mesteres ajudem nas obras urgentes.	factory	0	D	164	OM1 ~259; DE 98; RR 460, 463, 508		a confirmar
+hd2960	3	1755	1755	Novo tremor de terra em Lisboa	Uma semana após o terramoto, a terra volta a tremer em Lisboa.	quake	0	D	164	RR 503, 505, 506; DE 54		a confirmar
+hd2961	3	1755	1755	Preces públicas pelos sismos	Depois de novos abalos, ordenam-se preces públicas em todo o reino.	church	0	D	164	RR 503, 505-506, 506, 512		a confirmar
 hd2962	3	1755	1755	Reconstrução da Ribeira das Naus	Um alvará manda reconstruir o estaleiro da Ribeira das Naus, em Lisboa.	ship	0	D	164	DE 283; M3 296		auto
-hd2963	3	1755	1755	Tombo da Lisboa arruinada	Um decreto manda medir e registar praças, ruas e edifícios da zona destruída de Lisboa.	map	0	D	164	RR 503		a confirmar
-hd2964	3	1755	1755	Preços e salários congelados	Um aviso proíbe subir os preços dos materiais e os salários dos artífices nas obras de Lisboa.	coin	0	D	164			a confirmar
-hd2965	3	1755	1755	Busca aos navios do Tejo	Ordena-se a inspeção de todas as embarcações fundeadas no Tejo à procura de bens roubados.	ship	0	D	164	RR 503		a confirmar
-hd2967	3	1755	1755	Carta de Luís XV a D. José	O rei de França escreve a D. José a manifestar o seu pesar pelo terramoto.	paper	0	D	165	RR 502		a confirmar
+hd2963	3	1755	1755	Tombo da Lisboa arruinada	Um decreto manda medir e registar praças, ruas e edifícios da zona destruída de Lisboa.	map	0	D	164	RR 502, 503, 504-505; DE 207, 308; OM1 ~564		a confirmar
+hd2964	3	1755	1755	Preços e salários congelados	Um aviso proíbe subir os preços dos materiais e os salários dos artífices nas obras de Lisboa.	coin	0	D	164	RR 502-504		a confirmar
+hd2965	3	1755	1755	Busca aos navios do Tejo	Ordena-se a inspeção de todas as embarcações fundeadas no Tejo à procura de bens roubados.	ship	0	D	164	RR 502-504, 503		a confirmar
+hd2967	3	1755	1755	Carta de Luís XV a D. José	O rei de França escreve a D. José a manifestar o seu pesar pelo terramoto.	paper	0	D	165	RR 502, 502-503; DE 241		a confirmar
 hd2968	3	1755	1755	Primeiro plano de Manuel da Maia	O engenheiro-mor Manuel da Maia entrega a sua primeira proposta para reconstruir Lisboa.	map	0	D	165	DE 30, 207; RR 504-505; OM1 ~564		auto
 hd2969	3	1755	1755	Colonização da foz do Amazonas	A coroa estimula o povoamento da região da foz do Amazonas.	map	0	D	165	M8 324; RR 500, 1182; M4 100; OM1 ~629		auto
 hd2970	3	1755	1755	Casa do Risco de Lisboa	A Casa do Risco toma o lugar da Aula do Paço da Ribeira na formação de arquitetos.	palace	0	D	165	HG 1755; DE 207, 307, 308; OM1 ~564		auto
 hd2971	3	1755	1755	Cartas Filológicas de Pina e Melo	Francisco de Pina e Melo publica as «Cartas Filológicas».	book	0	D	165	HG 1867; DE 323		auto
-hd2972	3	1755	1755	Palácio Castelo Melhor, hoje Palácio Foz	Constrói-se em Lisboa o palácio dos marqueses de Castelo Melhor, atual Palácio Foz.	palace	0	D	165	DE 94		a confirmar
+hd2972	3	1755	1755	Palácio Castelo Melhor, hoje Palácio Foz	Constrói-se em Lisboa o palácio dos marqueses de Castelo Melhor, atual Palácio Foz.	palace	0	D	165	DE 94; RR 502		a confirmar
 hd2973	3	1755	1755	Capela da Lapa abre no Porto	A capela da Lapa, no Porto, começa a receber o culto.	church	0	D	165	M4 294; DE 168, ~177, 308		auto
 3.27	3	1756	1756	O Douro demarcado	Nasce a Companhia dos Vinhos do Alto Douro e a primeira região demarcada do mundo.	grapes	1	D	165	OM1 ~529; HG 1756; CH6 502; RR 507, 508, 563; M1 36		
 hd2974	3	1756	1756	Derrota dos guaranis	Tropas portuguesas e espanholas vencem os índios que resistiam à demarcação do Tratado de Madrid.	swords	0	D	165	RR 499-500; OM1 ~604		a confirmar
-hd2975	3	1756	1756	Ciganos nas obras de Lisboa	Um aviso obriga os ciganos a trabalhar nas obras públicas da capital.	factory	0	D	165			a confirmar
+hd2975	3	1756	1756	Ciganos nas obras de Lisboa	Um aviso obriga os ciganos a trabalhar nas obras públicas da capital.	factory	0	D	165	OM1 238, ~633		a confirmar
 hd2976	3	1756	1756	Salários rurais travados	Um decreto impede os trabalhadores do campo de exigir salário maior do que o do ano anterior.	coin	0	D	165	FA5 326; M4 285		auto
-hd2977	3	1756	1756	Morte do conde de Alva na Índia	Os portugueses sofrem derrotas na Índia e o vice-rei D. Luís de Mascarenhas morre em combate em Pondá.	swords	0	D	165	OM1 ~640		a confirmar
-hd2979	3	1756	1756	Conjura contra Carvalho e Melo	Um decreto condena os envolvidos numa conspiração contra o ministro Carvalho e Melo.	flame	0	D	166	RR 501		a confirmar
+hd2977	3	1756	1756	Morte do conde de Alva na Índia	Os portugueses sofrem derrotas na Índia e o vice-rei D. Luís de Mascarenhas morre em combate em Pondá.	swords	0	D	165	OM1 ~640, ~641; RR 582		a confirmar
+hd2979	3	1756	1756	Conjura contra Carvalho e Melo	Um decreto condena os envolvidos numa conspiração contra o ministro Carvalho e Melo.	flame	0	D	166	RR 497, 501, 504-506, 1182		a confirmar
 hd2980	3	1756	1756	Queda de Diogo de Mendonça Corte-Real	Diogo de Mendonça Corte-Real, secretário de Estado e rival de Carvalho e Melo, é afastado e desterrado.	scroll	0	D	166	M4 161, 415, ~417; RR 497, 505; FA5 1		auto
 hd2981	3	1756	1756	Carvalho e Melo nos Negócios do Reino	Carvalho e Melo deixa os Estrangeiros e a Guerra e assume a Secretaria dos Negócios do Reino.	scroll	0	D	166	M4 ~417, 418; RR 505, 1182; HG 1756; FA4 304		auto
-hd2982	3	1756	1756	Fábrica de cal de Guilherme Stephen	Um alvará autoriza Guilherme Stephen a montar uma fábrica de cal em Lisboa.	factory	0	D	166			a confirmar
+hd2982	3	1756	1756	Fábrica de cal de Guilherme Stephen	Um alvará autoriza Guilherme Stephen a montar uma fábrica de cal em Lisboa.	factory	0	D	166	DE 257-258; RR 567		a confirmar
 hd2983	3	1756	1756	Companhia de Pesca da Baleia	É criada uma companhia dedicada à pesca da baleia.	ship	0	D	166	OM1 ~529, ~626, ~639; M4 100; RR 563		auto
 hd2984	3	1756	1756	Relatório da embaixada à China	Francisco de Assis Pacheco de Sampaio escreve o relato da sua missão diplomática à China.	book	0	D	166			a confirmar
 hd2985	3	1756	1756	Princesa Joana venerada como santa	O livro regista a canonização da princesa Joana, filha de D. Afonso V.	church	0	D	166		Data a rever: a princesa Joana foi beatificada em 1693 e não chegou a ser canonizada. Facto a confirmar: a princesa Joana foi beatificada em 1693 e nunca canonizada; não se percebe o que aconteceu em 1756.	a confirmar
