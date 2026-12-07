@@ -3279,7 +3279,7 @@ hd3680	4	1808	1808	Wellesley desembarca no Mondego	Um exército inglês de cerca
 hd3684	4	1808	1808	Criado o Banco do Brasil	D. João cria no Rio de Janeiro o Banco do Brasil para apoiar as finanças do Estado.	coin	0	D	198			a confirmar
 4.03	4	1809	1809	A ponte das barcas	Na segunda invasão francesa, centenas morrem no Porto ao fugir pela ponte das barcas.	flame	1	D	198	M5 38; OM1 ~581; RR 609, 1183; DE 286, 350		
 hd3686	4	1809	1809	Prisões de maçons em Lisboa	Várias figuras ligadas à maçonaria são presas e afastadas de Lisboa, suspeitas de simpatia pelos franceses.	flame	0	D	198	M5 ~17; HG 1727		auto
-hd3687	4	1809	1809	Ocupação da Guiana Francesa	Tropas luso-brasileiras ocupam a Guiana Francesa, com a capital Caiena.	flag	0	D	198	OM1 ~609; FA4 513		auto
+hd3687	4	1809	1809	Ocupação da Guiana Francesa	Tropas luso-brasileiras ocupam a Guiana Francesa, com a capital Caiena.	flag	0	D	198	OM1 ~609; FA4 513; DE 452		auto
 hd3688	4	1809	1809	«Diário Lisbonense», primeiro diário	Começa a publicar-se o «Diário Lisbonense», o primeiro jornal português que sai todos os dias.	paper	0	D	198			a confirmar
 4.04	4	1810	1810	As Linhas de Torres	A terceira invasão para diante das fortificações que defendem Lisboa.	castle	1	D	198	OM1 ~581; RR 609, 1183; DE ~275, 350; CH8 28, 69		
 4.41	4	1810	1810	O Buçaco	Na serra do Buçaco, o exército anglo-português trava o avanço de Massena, que contorna a posição e segue para Lisboa.	swords	0	D	198	OM1 ~581; RR 609, 1183; DE 350		
@@ -3313,13 +3313,13 @@ hd3724	4	1821	1821	Abolição dos direitos banais	As Cortes liberais acabam com 
 hd3726	4	1821	1821	Extinção da Inquisição	As Cortes liberais acabam com o Tribunal do Santo Ofício, a Inquisição portuguesa.	church	0	D	202			a confirmar
 hd3727	4	1821	1821	Fundação do Banco de Lisboa	Nasce o Banco de Lisboa, a primeira instituição bancária do país.	coin	0	D	202			a confirmar
 hd3728	4	1821	1821	Início da desamortização liberal	Um decreto abre o processo de nacionalização e venda dos bens da coroa e de várias corporações.	coin	0	D	202			a confirmar
-hd3730	4	1821	1821	Liberdade de imprensa decretada	Termina a censura prévia e as Cortes aprovam regras para a liberdade de imprensa, segundo proposta de Soares Franco.	paper	0	D	202	CH8 ~573		auto
+hd3730	4	1821	1821	Liberdade de imprensa decretada	Termina a censura prévia e as Cortes aprovam regras para a liberdade de imprensa, segundo proposta de Soares Franco.	paper	0	D	202	CH8 ~573; DE 454		auto
 hd3731	4	1821	1821	Primeiros barcos a vapor no Tejo	A navegação a vapor começa no rio Tejo, anunciando uma nova época nos transportes.	ship	0	D	202			a confirmar
 hd3732	4	1821	1821	Província Cisplatina no Reino Unido	A Banda Oriental, atual Uruguai, é integrada na monarquia luso-brasileira com o nome de Província Cisplatina.	map	0	D	202	HG 1822		auto
-hd3733	4	1821	1821	Garrett publica «O Retrato de Vénus»	Almeida Garrett, ainda jovem, dá a público o poema «O Retrato de Vénus».	book	0	D	202	CH7 615; CH8 592; CH9 639		auto
+hd3733	4	1821	1821	Garrett publica «O Retrato de Vénus»	Almeida Garrett, ainda jovem, dá a público o poema «O Retrato de Vénus».	book	0	D	202	CH7 615; CH8 592; CH9 639; DE 454		auto
 4.11	4	1822	1822	A primeira Constituição	Portugal ganha a sua primeira constituição; o Brasil declara a independência.	scroll	1	D	202	M5 286, 284; M6 26; OM1 ~622, ~635; OM2 26, 36; RR 629, 638; HG 1822		
 hd3734	4	1822	1822	Lei dos forais de 1822	Um decreto alivia os camponeses, cortando para metade as rações e reduzindo os laudémios nas terras de foral.	scroll	0	D	202			a confirmar
-hd3738	4	1822	1822	D. João VI jura a Constituição	O rei jura a Constituição de 1822, mas a rainha D. Carlota Joaquina recusa fazê-lo.	crown	0	D	203	HG 1823; TG 266; FA6 55; CH8 220		auto
+hd3738	4	1822	1822	D. João VI jura a Constituição	O rei jura a Constituição de 1822, mas a rainha D. Carlota Joaquina recusa fazê-lo.	crown	0	D	203	HG 1823; TG 266; FA6 55; CH8 220; DE 454		auto
 hd3739	4	1822	1822	D. Pedro I, imperador do Brasil	D. Pedro, filho de D. João VI, é aclamado imperador do Brasil com o nome de D. Pedro I.	crown	0	D	203			a confirmar
 hd3740	4	1822	1822	Conspiração da Rua Formosa	Em Lisboa são presos absolutistas que preparavam, numa tipografia da Rua Formosa, um golpe contra o regime liberal.	flame	0	D	203			a confirmar
 hd3741	4	1822	1822	Sociedade Promotora da Indústria Nacional	Capitalistas, comerciantes, industriais e intelectuais fundam uma sociedade para defender a indústria portuguesa.	factory	0	D	203	DE 87; CH12 26		auto
@@ -3375,27 +3375,27 @@ hd3803	4	1832	1832	Cerco do Porto	As tropas miguelistas cercam o Porto, defendid
 hd3808	4	1833	1833	D. Pedro chega a Lisboa	O regente D. Pedro e o seu governo desembarcam em Lisboa, já nas mãos dos liberais.	crown	0	D	210	M8 328; OM2 93; RR 709; DE 230		auto
 hd3809	4	1833	1833	D. Miguel instala-se em Santarém	D. Miguel fixa o quartel-general em Santarém, de onde pretende preparar a reconquista de Lisboa.	castle	0	D	210			a confirmar
 hd3810	4	1833	1833	Código Comercial de Ferreira Borges	É aprovado o primeiro Código Comercial português, redigido pelo jurista José Ferreira Borges.	scroll	0	D	210	M5 394; OM2 18; RR 672		auto
-hd3811	4	1833	1833	Nasce o Supremo Tribunal de Justiça	São extintos os velhos tribunais da Casa da Suplicação e do Desembargo do Paço e instala-se o Supremo Tribunal de Justiça.	scroll	0	D	210	M4 146; M5 174; RR 598; FA6 176		auto
+hd3811	4	1833	1833	Nasce o Supremo Tribunal de Justiça	São extintos os velhos tribunais da Casa da Suplicação e do Desembargo do Paço e instala-se o Supremo Tribunal de Justiça.	scroll	0	D	210	M4 146; M5 174; RR 387, 598; FA6 176; OM1 ~399		auto
 hd3812	4	1833	1833	Epidemia de cólera de 1833	A cólera alastra a quase todo o país e causa cerca de 40 mil mortos.	bell	0	D	210	M5 12; RR 667; CH9 354		auto
 4.20	4	1834	1834	Évora-Monte	Fim da guerra civil. As ordens religiosas são extintas e os seus bens vendidos.	church	1	D	210	M5 341, ~339; OM2 94, ~140; RR 560, 679; HG 1823; DE 58, 85; TG 268		
 4.45	4	1834	1834	A Asseiceira	A última grande batalha da guerra civil, perto de Tomar, dá a vitória aos liberais. Dias depois, D. Miguel rende-se.	swords	0	D	210	OM2 94; RR 669, 1184; FA6 176		
 4.46	4	1834	1834	Morre D. Pedro IV	Poucos meses depois da vitória, D. Pedro morre no palácio de Queluz, onde nascera. D. Maria II reina sozinha.	crown	0	D	210	RR 682; FA6 185; CH12 418		
-hd3813	4	1834	1834	Saldanha toma Leiria	Saldanha conquista Leiria e Torres Novas e vence os miguelistas em Pernes.	swords	0	D	210	M8 18; FA6 176; CH8 539; CH10 148		auto
-hd3814	4	1834	1834	Batalha de Almoster	No Ribatejo, as tropas liberais derrotam os miguelistas na Batalha de Almoster.	swords	0	D	210	M5 253; M8 18; OM2 94; RR 669		auto
-hd3815	4	1834	1834	Liberais conquistam o Norte e as Beiras	Os liberais tomam o Minho, Trás-os-Montes e as Beiras, onde muitas terras os recebem sem resistência.	flag	0	D	210	M5 66; HG 1823; RR 672		auto
-hd3816	4	1834	1834	Tratado da Quádrupla Aliança	Portugal, Espanha, França e Inglaterra assinam a Quádrupla Aliança para acabar com as guerras civis da Península.	scroll	0	D	210	RR 669; HG 1823		auto
+hd3813	4	1834	1834	Saldanha toma Leiria	Saldanha conquista Leiria e Torres Novas e vence os miguelistas em Pernes.	swords	0	D	210	M8 18; FA6 176; CH8 539; CH10 148; RR 669		auto
+hd3814	4	1834	1834	Batalha de Almoster	No Ribatejo, as tropas liberais derrotam os miguelistas na Batalha de Almoster.	swords	0	D	210	M5 253; M8 18; OM2 93-94, 94; RR 669; DE 126		auto
+hd3815	4	1834	1834	Liberais conquistam o Norte e as Beiras	Os liberais tomam o Minho, Trás-os-Montes e as Beiras, onde muitas terras os recebem sem resistência.	flag	0	D	210	M5 66; HG 1823; RR 669, 672		auto
+hd3816	4	1834	1834	Tratado da Quádrupla Aliança	Portugal, Espanha, França e Inglaterra assinam a Quádrupla Aliança para acabar com as guerras civis da Península.	scroll	0	D	210	RR 669; HG 1823; DE 157		auto
 hd3817	4	1834	1834	Fim da Casa dos Vinte e Quatro	Os liberais extinguem a Casa dos Vinte e Quatro, que representava os mesteirais na câmara de Lisboa.	scroll	0	D	210	M5 318; OM2 ~81; RR 678; HG 1727		auto
 hd3824	4	1834	1834	Eleições para as Cortes de 1834	D. Pedro manda realizar eleições para as Cortes, com voto indireto e reservado a homens com rendimentos.	ballot	0	D	211			a confirmar
 hd3825	4	1834	1834	Cortes abrem em São Bento	As Cortes reabrem solenemente no antigo convento de São Bento da Saúde, em Lisboa, adaptado a parlamento.	ballot	0	D	211	M5 186; FA6 247; CH5 614; CH6 616		auto
 hd3827	4	1834	1834	Lei da Liberdade de Imprensa	É publicada uma nova lei que garante a liberdade de imprensa no regime liberal.	paper	0	D	211			a confirmar
 hd3828	4	1834	1834	Governo do duque de Palmela	D. Maria II escolhe o duque de Palmela para chefiar um novo ministério.	ballot	0	D	211			a confirmar
 hd3829	4	1834	1834	Casas de Asilo da Infância Desvalida	Abre o primeiro asilo para crianças pobres da nova associação chamada Casas de Asilo da Infância Desvalida.	church	0	D	211	M5 620; DE 7		auto
-hd3830	4	1834	1834	Código Comercial de Ferreira Borges	Começa a vigorar o Código Comercial preparado por José Ferreira Borges.	scroll	0	D	211	M5 702; M8 18; RR 1184; CH9 514		auto
+hd3830	4	1834	1834	Código Comercial de Ferreira Borges	Começa a vigorar o Código Comercial preparado por José Ferreira Borges.	scroll	0	D	211	M5 702; M8 18; RR 1184; CH9 514; OM2 18; DE 207		auto
 hd3831	4	1834	1834	Nascem as associações comerciais	Com a vitória liberal, os comerciantes criam associações próprias em várias cidades do país.	coin	0	D	211			a confirmar
 hd3833	4	1834	1834	Crise das finanças públicas	Endividado pela guerra civil, o Estado liberal enfrenta uma situação financeira gravíssima.	coin	0	D	211	M8 18		auto
 hd3835	4	1835	1835	D. Maria II casa com Leuchtenberg	A rainha D. Maria II casa com o príncipe Augusto de Leuchtenberg, que morre poucas semanas depois.	crown	0	D	212			a confirmar
 hd3836	4	1835	1835	Venda dos bens nacionais	Uma carta de lei manda leiloar os bens nacionais, sobretudo os das ordens religiosas extintas.	coin	0	D	212			a confirmar
-hd3837	4	1835	1835	Portugal dividido em distritos	Uma reforma administrativa divide o continente em dezassete distritos e as ilhas adjacentes em três.	map	0	D	212	M5 702		auto
+hd3837	4	1835	1835	Portugal dividido em distritos	Uma reforma administrativa divide o continente em dezassete distritos e as ilhas adjacentes em três.	map	0	D	212	M5 702; OM2 28		auto
 hd3838	4	1835	1835	Lei dos cemitérios públicos	Uma lei manda construir cemitérios e regulamenta os funerais, contra o costume de enterrar nas igrejas.	church	0	D	212			a confirmar
 hd3839	4	1835	1835	Conselho de Instrução falhado	O governo tenta criar em Lisboa um Conselho Superior de Instrução Pública, mas Coimbra trava a reforma.	book	0	D	212	M5 ~614		auto
 hd3840	4	1835	1835	Banco Comercial do Porto	Funda-se no Porto o Banco Comercial do Porto, num tempo de abertura da economia.	coin	0	D	212	M5 318		auto
@@ -3403,9 +3403,9 @@ hd3841	4	1835	1835	Sociedade Farmacêutica Lusitana	Os farmacêuticos portuguese
 hd3842	4	1835	1835	Código Farmacêutico Lusitano	Sai o Código Farmacêutico Lusitano, de Agostinho Albano da Silveira Pinto, que substitui a velha farmacopeia.	book	0	D	212	M5 665; DE 296		auto
 4.21	4	1836	1836	Fim do tráfico	O governo setembrista de Sá da Bandeira proíbe o tráfico de escravos nas colónias.	scroll	1	D	213	M5 298, 297; M6 30; OM2 ~137; RR 688, 1185; DE 194; FA6 362, 374		
 4.22	4	1836	1836	A Revolução de Setembro	Passos Manuel cria os liceus e as academias de belas-artes.	book	0	D	212	M5 385, 344; OM2 48, 49; RR 684, 685; DE 14, 80; TG 269; FA6 199, 200		
-hd3843	4	1836	1836	Casamento com D. Fernando II	D. Maria II casa com o príncipe alemão Fernando de Saxe-Coburgo-Gotha, futuro rei D. Fernando II.	crown	0	D	212	M5 96; OM2 95; RR 688; CH8 543		auto
+hd3843	4	1836	1836	Casamento com D. Fernando II	D. Maria II casa com o príncipe alemão Fernando de Saxe-Coburgo-Gotha, futuro rei D. Fernando II.	crown	0	D	212	M5 96; OM2 95, 95-96; RR 688; CH8 543		auto
 hd3844	4	1836	1836	Parlamento dissolvido em 1836	Perante a instabilidade política, a rainha dissolve o Parlamento, convoca Cortes extraordinárias e marca eleições.	ballot	0	D	212			a confirmar
-hd3849	4	1836	1836	Guerrilha do Remexido no Algarve	Guerrilhas miguelistas espalham o terror no Algarve, sobretudo a do célebre Remexido.	flame	0	D	213	FA6 223		auto
+hd3849	4	1836	1836	Guerrilha do Remexido no Algarve	Guerrilhas miguelistas espalham o terror no Algarve, sobretudo a do célebre Remexido.	flame	0	D	213	FA6 223; RR 699; DE 160		auto
 hd3852	4	1836	1836	Reforma do ensino de Passos Manuel	O governo setembrista faz a primeira grande reforma geral do ensino em Portugal.	book	0	D	213			a confirmar
 hd3854	4	1836	1836	Escolas Médico-Cirúrgicas de Lisboa e Porto	Lisboa e Porto passam a ter Escolas Médico-Cirúrgicas, que formam médicos fora de Coimbra.	book	0	D	213	M5 666		auto
 hd3855	4	1836	1836	Escolas de Farmácia	Abrem escolas de farmácia em Coimbra, Lisboa e Porto.	book	0	D	213	M5 624; OM2 50; RR 689		auto
@@ -3418,9 +3418,9 @@ hd3867	4	1837	1837	Nova reforma judiciária	O governo reorganiza mais uma vez os
 hd3868	4	1837	1837	Escola e Academia Politécnicas	Lisboa ganha a Escola Politécnica e o Porto a Academia Politécnica, novas escolas superiores de ciências.	book	0	D	214	M5 318		auto
 hd3869	4	1837	1837	Herculano e «O Panorama»	Começa a sair em Lisboa «O Panorama», revista redigida por Alexandre Herculano.	paper	0	D	214	M5 ~694; RR 704; DE ~75; FA1 137		auto
 4.48	4	1838	1838	A Constituição de 1838	Uma nova constituição tenta conciliar a de 1822 com a Carta. Durará só até 1842.	scroll	0	D	214	M5 266; OM2 64, 67; RR 692, 1185; DE 54		
-hd3870	4	1838	1838	Revolta do Arsenal	Setembristas radicais revoltam-se no Arsenal da Marinha, em Lisboa, exigindo um governo só de setembristas.	flame	0	D	214	M8 18; OM2 ~146; RR 692; CH8 547		auto
+hd3870	4	1838	1838	Revolta do Arsenal	Setembristas radicais revoltam-se no Arsenal da Marinha, em Lisboa, exigindo um governo só de setembristas.	flame	0	D	214	M8 18; OM2 ~146; RR 692; CH8 547; DE 223		auto
 hd3872	4	1838	1838	Lei eleitoral de 1838	Uma nova lei eleitoral divide o país em 27 círculos para eleger 142 deputados.	ballot	0	D	214			a confirmar
-hd3875	4	1839	1839	Queda dos governos setembristas	Chegam ao fim os governos setembristas, chefiados por Sá da Bandeira e pelo barão da Ribeira de Sabrosa.	ballot	0	D	215	M5 ~104; DE 194; FA2 108; FA6 300		auto
+hd3875	4	1839	1839	Queda dos governos setembristas	Chegam ao fim os governos setembristas, chefiados por Sá da Bandeira e pelo barão da Ribeira de Sabrosa.	ballot	0	D	215	M5 ~104; DE 194, 226; FA2 108; FA6 300; RR 1162		auto
 hd3876	4	1839	1839	Ascensão de Costa Cabral	António Bernardo da Costa Cabral, antigo radical, torna-se figura forte do novo governo cartista.	ballot	0	D	215	M5 205; OM2 98; RR 693; DE 223		auto
 hd3877	4	1839	1839	Silva Porto inicia viagens no Bié	O sertanejo Silva Porto começa, a partir do Bié, em Angola, décadas de viagens pela África Central.	map	0	D	215	DE 234		auto
 hd3878	4	1840	1840	Jornal A Revolução de Setembro	O orador José Estêvão lança o jornal «A Revolução de Setembro», voz das ideias setembristas.	paper	0	D	215	RR 703		auto
@@ -3433,16 +3433,16 @@ hd3886	4	1842	1842	Tráfico de escravos igualado à pirataria	Portugal e Inglate
 hd3887	4	1842	1842	Código Administrativo de Costa Cabral	Entra em vigor um Código Administrativo centralizador, que aperta o controlo do governo sobre os concelhos.	scroll	0	D	216	M5 174; OM2 28; FA6 304; CH9 635		auto
 hd3888	4	1842	1842	O Alfageme de Santarém e as Cartas	Garrett publica «O Alfageme de Santarém» e Herculano as «Cartas sobre a História de Portugal».	book	0	D	216	OM2 54		auto
 4.61	4	1843	1843	Garrett	Almeida Garrett publica Viagens na Minha Terra e Frei Luís de Sousa, obras maiores do romantismo português.	book	0	D	216	RR 694; TG 249; DE 141; FA6 258		
-hd3890	4	1843	1843	Viagem de Rodrigues Graça	O explorador Joaquim Rodrigues Graça viaja pelo interior de Angola, até ao Bié e às nascentes de grandes rios.	map	0	D	216	M8 18; OM2 34		auto
-hd3891	4	1844	1844	Revolta de Torres Novas	Setembristas radicais revoltam-se em Torres Novas contra o governo de Costa Cabral, sem sucesso.	flame	0	D	216	M5 218; M8 18; OM2 13; RR 695		auto
-hd3892	4	1844	1844	Conselho Superior de Instrução Pública	É criado em Coimbra o Conselho Superior de Instrução Pública, com o reitor da Universidade como vice-presidente.	book	0	D	216	M5 218; OM2 13; RR 714; DE ~273		auto
+hd3890	4	1843	1843	Viagem de Rodrigues Graça	O explorador Joaquim Rodrigues Graça viaja pelo interior de Angola, até ao Bié e às nascentes de grandes rios.	map	0	D	216	M8 18; OM2 34, 121		auto
+hd3891	4	1844	1844	Revolta de Torres Novas	Setembristas radicais revoltam-se em Torres Novas contra o governo de Costa Cabral, sem sucesso.	flame	0	D	216	M5 218; M8 18; OM2 13; RR 695; DE 223		auto
+hd3892	4	1844	1844	Conselho Superior de Instrução Pública	É criado em Coimbra o Conselho Superior de Instrução Pública, com o reitor da Universidade como vice-presidente.	book	0	D	216	M5 218; OM2 13, 30-31; RR 714; DE ~273		auto
 hd3893	4	1844	1844	Companhias dos Tabacos e das Obras Públicas	Fundam-se a Companhia Nacional dos Tabacos e a Companhia das Obras Públicas.	coin	0	D	216	OM2 13; RR 695; CH11 320; CH12 23		auto
 hd3894	4	1844	1844	Província de Macau, Solor e Timor	Macau, Solor e Timor deixam o Estado da Índia e formam uma província própria, governada a partir de Macau.	map	0	D	216			a confirmar
 hd3895	4	1844	1844	Escola primária obrigatória	Uma reforma torna obrigatória a ida à escola primária a quem tem entre 7 e 15 anos, nas terras com escola.	book	0	D	216			a confirmar
-hd3897	4	1844	1844	Herculano publica Eurico, o Presbítero	Alexandre Herculano edita «O Pároco da Aldeia» e o romance histórico «Eurico, o Presbítero».	book	0	D	216	M5 549; OM2 55; RR 26; FA6 219		auto
-hd3898	4	1844	1844	Leis de saúde proíbem enterros nas igrejas	Novas leis de saúde impõem os enterros em cemitérios, longe das igrejas, e revoltam o povo do campo.	church	0	D	216	M5 218; M8 18; OM2 13; RR 695		auto
+hd3897	4	1844	1844	Herculano publica Eurico, o Presbítero	Alexandre Herculano edita «O Pároco da Aldeia» e o romance histórico «Eurico, o Presbítero».	book	0	D	216	M5 549; OM2 55, 55-56; RR 26; FA6 219		auto
+hd3898	4	1844	1844	Leis de saúde proíbem enterros nas igrejas	Novas leis de saúde impõem os enterros em cemitérios, longe das igrejas, e revoltam o povo do campo.	church	0	D	216	M5 218; M8 18; OM2 13; RR 695, 700		auto
 hd3899	4	1845	1845	Macau, porto franco	Macau torna-se porto livre e começa a exportar trabalhadores chineses para a América.	ship	0	D	216	M8 18		auto
-hd3900	4	1845	1845	Garrett publica O Arco de Sant'Ana	Almeida Garrett publica o romance «O Arco de Sant'Ana» e os poemas de «Flores sem Fruto».	book	0	D	216	M5 549; RR 26; FA3 86; FA6 ~251		auto
+hd3900	4	1845	1845	Garrett publica O Arco de Sant'Ana	Almeida Garrett publica o romance «O Arco de Sant'Ana» e os poemas de «Flores sem Fruto».	book	0	D	216	M5 549; RR 26; FA3 86; FA6 ~251; OM2 55-56		auto
 4.24	4	1846	1846	Maria da Fonte	Uma revolta popular no Minho alastra e leva à guerra civil da Patuleia.	flame	1	D	217	M5 ~320, ~114; M6 109; OM2 76, 99; RR 688, 709; HG 1823; DE 9, 83		
 hd3901	4	1846	1846	Crise de subsistências de 1846	A praga da batata e uma grande seca arruínam as colheitas e fazem disparar o preço dos cereais.	bell	0	D	216	M8 18; CH8 601; CH9 634; CH11 313		auto
 hd3904	4	1846	1846	Governo do duque de Palmela	Depois da queda de Costa Cabral, o duque de Palmela é chamado a formar governo.	ballot	0	D	217	M5 205; M8 18; OM2 99; RR 693		auto
@@ -3457,7 +3457,7 @@ hd3913	4	1847	1847	Sociedade secreta de S. Miguel da Ala	Absolutistas fundam a s
 hd3914	4	1848	1848	Eleições de 1848	As eleições de 1848 aprofundam as divisões entre os cartistas.	ballot	0	D	218	OM2 239; RR 717; DE 46; CH11 328		auto
 hd3915	4	1848	1848	Fundação da Carbonária Lusitana	Nasce em Coimbra a Carbonária Lusitana, sociedade secreta anticlerical e de ideias republicanas.	scroll	0	D	218			a confirmar
 hd3916	4	1848	1848	Iluminação a gás em Lisboa	Faz-se a primeira experiência de iluminar Lisboa com gás.	bell	0	D	218			a confirmar
-hd3917	4	1848	1848	O Monge de Cister e A Sobrinha do Marquês	Saem «A Sobrinha do Marquês», de Garrett, e o romance «O Monge de Cister», de Herculano.	book	0	D	218	OM2 55; RR 26; CH8 614		auto
+hd3917	4	1848	1848	O Monge de Cister e A Sobrinha do Marquês	Saem «A Sobrinha do Marquês», de Garrett, e o romance «O Monge de Cister», de Herculano.	book	0	D	218	OM2 55, 55-56; RR 26; CH8 614		auto
 hd3918	4	1849	1849	Regresso de Costa Cabral	Com apoio de Saldanha, Costa Cabral volta ao poder e passa a chefiar o governo.	ballot	0	D	218	M5 205; M8 18; OM2 13; RR 1185		auto
 hd3919	4	1849	1849	Reorganização militar de 1849	O governo reorganiza o exército em três divisões territoriais, com sede em Lisboa, Porto e Évora.	helmet	0	D	218	M5 260		auto
 hd3920	4	1849	1849	Primeiros colonos em Moçâmedes	Um primeiro grupo de colonos instala-se em Moçâmedes, no sul de Angola.	ship	0	D	218			a confirmar
@@ -3470,19 +3470,19 @@ hd3928	4	1850	1850	Herculano publica «Lendas e Narrativas»	Alexandre Herculano
 hd3931	4	1850	1850	Parte de Timor cedida à Holanda	O governador Lopes de Lima entrega aos holandeses parte de Timor, sem autorização de Lisboa.	flag	0	D	218		Facto a confirmar: o livro chama ao governador Lopes da Silva, mas na entrada anterior nomeia Lopes de Lima; a cedência deu-se em 1851.	a confirmar
 4.25	4	1851	1851	A Regeneração	Saldanha toma o poder. Começa um tempo de estradas, pontes e caminhos de ferro.	flag	1			M5 300, 260; M6 270, 266; OM2 ~81, 101; RR 710, 711; DE 41, 42; TG 270		
 4.50	4	1852	1852	O Acto Adicional	Uma revisão da Carta torna as eleições diretas e acalma as lutas entre liberais.	ballot	0	D	218	M5 201; OM2 67; RR 711, 1185; DE 79; FA6 320		
-hd3933	4	1852	1852	Nasce o Partido Histórico	Os progressistas separam-se em históricos e regeneradores, abrindo caminho à alternância de dois partidos no governo.	ballot	0	D	219	M3 602; M5 337; RR 1185; DE 205		auto
-hd3934	4	1852	1852	Sistema métrico adotado	Portugal adota o sistema métrico decimal e acaba com a mistura de medidas locais.	scroll	0	D	219	M3 174		auto
+hd3933	4	1852	1852	Nasce o Partido Histórico	Os progressistas separam-se em históricos e regeneradores, abrindo caminho à alternância de dois partidos no governo.	ballot	0	D	219	M3 602; M5 337; RR 1185; DE 187, 205; OM2 77		auto
+hd3934	4	1852	1852	Sistema métrico adotado	Portugal adota o sistema métrico decimal e acaba com a mistura de medidas locais.	scroll	0	D	219	M3 174; RR 719		auto
 hd3935	4	1852	1852	Fundado o Instituto Agrícola	Abre em Lisboa o Instituto Agrícola, escola dedicada ao ensino da agricultura.	grapes	0	D	219	M5 647; CH8 617		auto
 hd3936	4	1852	1852	Fundado o Instituto Industrial	É criado em Lisboa o Instituto Industrial, para formar técnicos para a indústria.	factory	0	D	219			a confirmar
 hd3937	4	1852	1852	Regeneradores ganham eleições	Regeneradores e cartistas derrotam nas urnas a coligação de históricos, cartistas e miguelistas.	ballot	0	D	219			a confirmar
 hd3938	4	1852	1852	Ministério das Obras Públicas criado	Surge o Ministério das Obras Públicas, Comércio e Indústria, entregue a Fontes Pereira de Melo.	bridge	0	D	219	M3 174; M5 362; OM2 14; RR 695		auto
 hd3939	4	1852	1852	Primeira Exposição Agrícola Portuguesa	Realiza-se a primeira Exposição Agrícola Portuguesa.	grapes	0	D	219			a confirmar
-hd3941	4	1852	1852	Primeiro Código Penal português	Entra em vigor o primeiro Código Penal português, que põe de lado as velhas Ordenações.	scroll	0	D	220	M3 178; M5 394; OM2 30; RR 711		auto
+hd3941	4	1852	1852	Primeiro Código Penal português	Entra em vigor o primeiro Código Penal português, que põe de lado as velhas Ordenações.	scroll	0	D	220	M3 178; M5 394; OM2 30, 30-31; RR 711		auto
 hd3942	4	1852	1852	Revista «O Instituto» de Coimbra	Sai em Coimbra o primeiro número de «O Instituto», tida como a mais antiga revista científica portuguesa.	paper	0	D	220	M3 174; M5 610; OM2 49; DE 339		auto
 hd3943	4	1852	1852	Centro Promotor das Classes Laboriosas	Surge o Centro Promotor dos Melhoramentos das Classes Laboriosas, marco do nascimento do movimento operário português.	factory	0	D	220	M5 496; RR 7; DE 237; CH11 616		auto
 4.51	4	1853	1853	Morre D. Maria II	A rainha morre de parto. O marido, D. Fernando, governa como regente até à maioridade de D. Pedro V.	crown	0	D	220	RR 711, 737; FA6 320		
 hd3945	4	1853	1853	Silva Porto chega ao Barotze	O sertanejo Silva Porto alcança o Lui, no Barotze, e manda o pombeiro João da Silva seguir para leste.	map	0	D	220	OM2 121; DE 234		auto
-hd3946	4	1853	1853	Oídio ataca as vinhas	O fungo do oídio espalha-se pelas vinhas, sobretudo no Douro, no Minho, na Guarda e no Algarve.	grapes	0	D	220	CH11 631		auto
+hd3946	4	1853	1853	Oídio ataca as vinhas	O fungo do oídio espalha-se pelas vinhas, sobretudo no Douro, no Minho, na Guarda e no Algarve.	grapes	0	D	220	CH11 631; RR 721		auto
 hd3947	4	1853	1853	Garrett publica «Folhas Caídas»	Almeida Garrett lança «Folhas Caídas», livro de poesia amorosa.	book	0	D	220			a confirmar
 hd3948	4	1854	1854	Portugal adota o padrão-ouro	Portugal liga a sua moeda ao ouro, antes da maior parte dos países europeus.	coin	0	D	220			a confirmar
 hd3949	4	1854	1854	Abolidos os prazos de Moçambique	Acabam os prazos em Moçambique, trocados por arrendamentos com prazo limitado.	scroll	0	D	220			a confirmar
@@ -3494,22 +3494,22 @@ hd3955	4	1855	1855	Cresce a emigração para o Brasil	Muitos portugueses partem 
 hd3956	4	1855	1855	Epidemia de cólera	A cólera atinge o Centro e o Sul do país e a Madeira, causando milhares de mortos.	bell	0	D	220	M5 432; FA6 326; CH12 87		auto
 4.27	4	1856	1856	O primeiro comboio	Abre a primeira linha de caminho de ferro, entre Lisboa e o Carregado.	train	1	D	220	M5 122; OM2 14; RR 719, 721; DE 297; CH12 158		
 hd3957	4	1856	1856	Governo do marquês de Loulé	O marquês de Loulé, chefe dos históricos e tio de D. Pedro V, passa a chefiar o governo.	ballot	0	D	220	M5 ~128; RR 721; DE 144; FA6 328		auto
-hd3959	4	1856	1856	Camilo publica «Onde Está a Felicidade?»	Camilo Castelo Branco lança o romance «Onde Está a Felicidade?».	book	0	D	220	CH12 89		auto
+hd3959	4	1856	1856	Camilo publica «Onde Está a Felicidade?»	Camilo Castelo Branco lança o romance «Onde Está a Felicidade?».	book	0	D	220	CH12 89; DE 460		auto
 4.28	4	1857	1857	A febre amarela	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0	D	220	RR 1185; FA6 378	Rui Ramos situa a epidemia entre agosto e dezembro de 1857.	
 hd3961	4	1857	1857	Colónia militar na Huíla	Na Huíla, no sul de Angola, é instalada uma colónia militar agrícola.	map	0	D	220			a confirmar
 hd3962	4	1857	1857	Telégrafo elétrico aberto ao público	O telégrafo elétrico passa a estar ao serviço do público.	paper	0	D	220			a confirmar
 hd3963	4	1857	1857	Comissão Central de Estatística	É criada a Comissão Central de Estatística do Reino.	scroll	0	D	220			a confirmar
-hd3964	4	1857	1857	Polémica das Irmãs da Caridade	A chegada ilegal das Irmãs da Caridade francesas abre uma longa disputa entre liberais e católicos.	church	0	D	220	M5 276; M8 ~335; OM2 39; DE 158		auto
-hd3965	4	1858	1858	D. Pedro V casa com D. Estefânia	O rei D. Pedro V casa com a princesa alemã Estefânia de Hohenzollern-Sigmaringen.	crown	0	D	220	DE 95; FA6 379		auto
-hd3966	4	1858	1858	Vapores regulares para Angola	A Companhia União Mercantil abre as primeiras ligações regulares por navio a vapor entre Portugal e Angola.	ship	0	D	220	OM2 152		auto
-hd3967	4	1858	1858	Comboio chega à ponte de Asseca	A linha do Norte prolonga-se até à ponte de Asseca, perto de Santarém.	train	0	D	220	CH12 155		auto
-hd3968	4	1858	1858	Museu de História Natural fundado	Barbosa du Bocage funda em Lisboa o museu de história natural da Escola Politécnica.	book	0	D	220	FA6 350; CH8 610; CH12 592		auto
-hd3969	4	1858	1858	Curso Superior de Letras	Surgem as primeiras leis para criar em Lisboa o Curso Superior de Letras, com apoio pessoal de D. Pedro V.	book	0	D	220	M5 696		auto
-hd3970	4	1859	1859	Regeneradores regressam ao poder	O duque da Terceira chefia um novo governo regenerador, com Fontes Pereira de Melo no Reino.	ballot	0	D	220	M5 276; M8 ~335; OM2 70; RR 736		auto
-hd3971	4	1860	1860	Extinção de morgados e capelas	Uma lei extingue morgados e capelas que ainda restavam, afastando um velho privilégio da nobreza.	scroll	0	D	220	M8 ~335	Data a rever: a abolição geral dos morgados é de 1863; em 1860 terão sido extintos só parte deles.	auto
+hd3964	4	1857	1857	Polémica das Irmãs da Caridade	A chegada ilegal das Irmãs da Caridade francesas abre uma longa disputa entre liberais e católicos.	church	0	D	220	M5 276; M8 ~335; OM2 39; DE 158; RR 737		auto
+hd3965	4	1858	1858	D. Pedro V casa com D. Estefânia	O rei D. Pedro V casa com a princesa alemã Estefânia de Hohenzollern-Sigmaringen.	crown	0	D	220	DE 95; FA6 379; CH 104		auto
+hd3966	4	1858	1858	Vapores regulares para Angola	A Companhia União Mercantil abre as primeiras ligações regulares por navio a vapor entre Portugal e Angola.	ship	0	D	220	OM2 152, ~153		auto
+hd3967	4	1858	1858	Comboio chega à ponte de Asseca	A linha do Norte prolonga-se até à ponte de Asseca, perto de Santarém.	train	0	D	220	CH12 155; DE 460		auto
+hd3968	4	1858	1858	Museu de História Natural fundado	Barbosa du Bocage funda em Lisboa o museu de história natural da Escola Politécnica.	book	0	D	220	FA6 350; CH8 610; CH12 592; OM2 173		auto
+hd3969	4	1858	1858	Curso Superior de Letras	Surgem as primeiras leis para criar em Lisboa o Curso Superior de Letras, com apoio pessoal de D. Pedro V.	book	0	D	220	M5 696; DE 95; RR 749; OM2 ~264		auto
+hd3970	4	1859	1859	Regeneradores regressam ao poder	O duque da Terceira chefia um novo governo regenerador, com Fontes Pereira de Melo no Reino.	ballot	0	D	220	M5 276; M8 ~335; OM2 70; RR 736; DE 144		auto
+hd3971	4	1860	1860	Extinção de morgados e capelas	Uma lei extingue morgados e capelas que ainda restavam, afastando um velho privilégio da nobreza.	scroll	0	D	220	M8 ~335; DE 40, 339	Data a rever: a abolição geral dos morgados é de 1863; em 1860 terão sido extintos só parte deles.	auto
 hd3972	4	1860	1860	Associação Industrial Portuguesa	É criada a Associação Industrial Portuguesa, que reúne os industriais.	factory	0	D	220	TG 240; DE 87		auto
 hd3973	4	1860	1860	Ingleses em Lourenço Marques	Os ingleses voltam a tentar fixar-se na baía de Lourenço Marques, em Moçambique.	ship	0	D	221			a confirmar
-hd3974	4	1860	1860	Fontes reforma os liceus	Fontes Pereira de Melo publica o Regulamento para os Liceus Nacionais, que reorganiza o ensino secundário.	book	0	D	221	M5 624; OM2 ~81; RR 738		auto
+hd3974	4	1860	1860	Fontes reforma os liceus	Fontes Pereira de Melo publica o Regulamento para os Liceus Nacionais, que reorganiza o ensino secundário.	book	0	D	221	M5 624; OM2 47-48, ~81; RR 728, 738		auto
 4.52	4	1861	1861	D. Luís	D. Pedro V morre de febre tifoide, com 24 anos, e sobe ao trono o irmão, D. Luís.	crown	0	D	221	RR 736, 737; DE 95; FA6 380		
 hd3975	4	1861	1861	Desamortização dos bens das freiras	Os bens dos conventos de freiras e das igrejas passam para a Fazenda Nacional.	coin	0	D	221	M5 ~339		auto
 hd3976	4	1861	1861	Associação 1.º de Dezembro fundada	Nasce a Associação 1.º de Dezembro de 1640, contra a ideia de união com Espanha.	flag	0	D	221			a confirmar
@@ -3532,18 +3532,18 @@ hd3992	4	1863	1863	Cadeira de Histologia e Fisiologia	É instituída a cadeira d
 hd3994	4	1864	1864	A Rolinada em Coimbra	Estudantes de Coimbra revoltam-se contra o governo e partem em massa, de comboio, para o Porto.	flame	0	D	222	M6 186; M8 ~335; CH12 344		auto
 hd3995	4	1864	1864	Primeiro recenseamento geral	Faz-se o primeiro recenseamento sistemático da população portuguesa, que conta 3 829 618 habitantes.	scroll	0	D	222		Facto a confirmar: 3 829 618 parece ser só o continente; com as ilhas o total rondaria 4,2 milhões.	a confirmar
 hd3996	4	1864	1864	Comboio chega a Gaia e Beja	A linha do Norte termina em Gaia e a do Sul chega a Beja.	train	0	D	222			a confirmar
-hd3997	4	1864	1864	Fundado o Banco Nacional Ultramarino	Nasce o Banco Nacional Ultramarino, com forte atividade em Luanda e ligado ao comércio de Lisboa.	coin	0	D	222	M5 366; OM2 162; HG 1867		auto
+hd3997	4	1864	1864	Fundado o Banco Nacional Ultramarino	Nasce o Banco Nacional Ultramarino, com forte atividade em Luanda e ligado ao comércio de Lisboa.	coin	0	D	222	M5 366; OM2 162; HG 1867; RR 781		auto
 hd3998	4	1864	1864	Campanhas militares na Zambézia	Tropas portuguesas fazem campanhas militares na Zambézia, em Moçambique.	swords	0	D	222	DE 223; M8 ~335	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 4.30	4	1865	1865	A Questão Coimbrã	Antero de Quental e os jovens de Coimbra atacam os poetas consagrados.	book	0	D	222	RR 1186; DE 134	A polémica começou no fim de 1865; a cronologia de Rui Ramos regista-a em 1866, quando atingiu o auge.	
-hd4000	4	1865	1865	Governo da Fusão	Históricos e regeneradores juntam-se num só governo, o chamado governo de fusão.	ballot	0	D	222	M5 128; M6 186; RR 737; TG 271	Facto a confirmar: a 17 de abril de 1865 tomou posse um governo de Sá da Bandeira; o da Fusão, de setembro de 1865, foi presidido por Joaquim António de Aguiar, não por Loulé.	auto
-hd4001	4	1865	1865	Nasce o Partido Reformista	Forma-se o Partido Reformista, descontente com regeneradores e históricos.	ballot	0	D	222	M5 4; DE 187		auto
-hd4002	4	1865	1865	Exposição no Palácio de Cristal	O Porto acolhe a Exposição Internacional da indústria no recém-construído Palácio de Cristal.	factory	0	D	222	M5 128; DE 315; CH12 249		auto
-hd4003	4	1865	1865	Antero publica «Odes Modernas»	Antero de Quental lança as «Odes Modernas», poesia de ideias e de revolta.	book	0	D	222	DE 134		auto
+hd4000	4	1865	1865	Governo da Fusão	Históricos e regeneradores juntam-se num só governo, o chamado governo de fusão.	ballot	0	D	222	M5 128; M6 186; RR 737, 738; TG 271; DE 144	Facto a confirmar: a 17 de abril de 1865 tomou posse um governo de Sá da Bandeira; o da Fusão, de setembro de 1865, foi presidido por Joaquim António de Aguiar, não por Loulé.	auto
+hd4001	4	1865	1865	Nasce o Partido Reformista	Forma-se o Partido Reformista, descontente com regeneradores e históricos.	ballot	0	D	222	M5 4; DE 144, 187		auto
+hd4002	4	1865	1865	Exposição no Palácio de Cristal	O Porto acolhe a Exposição Internacional da indústria no recém-construído Palácio de Cristal.	factory	0	D	222	M5 128; DE 315, 462; CH12 249		auto
+hd4003	4	1865	1865	Antero publica «Odes Modernas»	Antero de Quental lança as «Odes Modernas», poesia de ideias e de revolta.	book	0	D	222	DE 134, 135		auto
 hd4005	4	1866	1866	Desamortização dos bens locais	Uma lei manda vender os bens de câmaras, paróquias, confrarias, misericórdias e hospitais.	coin	0	D	222	M8 ~335; RR 738		auto
 hd4006	4	1866	1866	Guerras do Bonga na Zambézia	Portugal envia quatro expedições à Alta Zambézia contra o Bonga, todas sem êxito.	swords	0	D	223	M8 ~335		auto
 4.31	4	1867	1867	Sem pena de morte	Portugal abole a pena de morte para os crimes civis, entre os primeiros países do mundo.	scroll	1		223	M6 112, 22; OM2 30; RR 1186; HG 1867; DE 9; CH8 556		
 4.53	4	1867	1867	O Código Civil	Entra em vigor o primeiro Código Civil português, preparado pelo visconde de Seabra.	scroll	0	D	223	M5 337; OM2 30; RR 1186; HG 1867		
-hd4008	4	1867	1867	Código Administrativo de 1867	Começa a vigorar um novo Código Administrativo, que reorganiza o poder local.	scroll	0	D	223	M5 128		auto
+hd4008	4	1867	1867	Código Administrativo de 1867	Começa a vigorar um novo Código Administrativo, que reorganiza o poder local.	scroll	0	D	223	M5 128; DE 462		auto
 hd4010	4	1867	1867	Fim das rodas dos expostos	Extinguem-se as rodas dos enjeitados, substituídas por hospícios para crianças abandonadas e pobres.	church	0	D	223			a confirmar
 hd4011	4	1867	1867	Júlio Dinis: «As Pupilas do Senhor Reitor»	Júlio Dinis lança em livro «As Pupilas do Senhor Reitor», romance da vida numa aldeia do Minho.	book	0	D	223	M5 1; M6 ~1	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 4.32	4	1868	1868	A Janeirinha	Uma revolta contra um novo imposto derruba o governo.	flame	0	D	223	M5 143, 128; M6 178; RR 758, 1186; DE 144, 187; CH8 554		
@@ -3564,8 +3564,8 @@ hd4028	4	1870	1870	«O Mistério da Estrada de Sintra»	Eça de Queirós e Ramal
 4.34	4	1871	1871	As Conferências do Casino	Antero de Quental, Eça de Queirós e outros discutem em Lisboa a decadência do país.	book	1	D	224	M5 242, 132; M6 60, 56; OM2 57, ~106; RR 748; DE 140; FA6 391		
 hd4031	4	1871	1871	A filoxera devasta as vinhas	A filoxera alastra pelas vinhas portuguesas e causa grandes estragos.	grapes	0	D	224			a confirmar
 hd4033	4	1871	1871	Começam «As Farpas»	Ramalho Ortigão e Eça de Queirós lançam «As Farpas», folhetos de crítica social.	book	0	D	224	M5 1; RR 749; TG 313; DE 138		auto
-hd4034	4	1871	1871	Revolta dos Dembos em Angola	Os Dembos, no norte de Angola, levantam-se contra a tentativa portuguesa de ocupar as suas terras.	flame	0	D	224	M8 ~335		auto
-hd4035	4	1872	1872	Associação Fraternidade Operária	Antero de Quental, José Fontana e outros fundam a Fraternidade Operária, de inspiração socialista.	factory	0	D	224	M8 ~335; DE 82; CH12 2		auto
+hd4034	4	1871	1871	Revolta dos Dembos em Angola	Os Dembos, no norte de Angola, levantam-se contra a tentativa portuguesa de ocupar as suas terras.	flame	0	D	224	M8 ~170, ~335		auto
+hd4035	4	1872	1872	Associação Fraternidade Operária	Antero de Quental, José Fontana e outros fundam a Fraternidade Operária, de inspiração socialista.	factory	0	D	224	M8 ~335; DE 82, 244; CH12 2		auto
 hd4036	4	1872	1872	Primeira grande vaga de greves	Portugal assiste ao primeiro grande surto de greves, com cerca de 29 paralisações num ano.	factory	0	D	224			a confirmar
 hd4037	4	1872	1872	Primeira escola Conde de Ferreira	Abre em Alenquer a primeira das escolas pagas pelo legado do conde de Ferreira.	book	0	D	224	M5 620		auto
 hd4038	4	1872	1872	Museu Zoológico de Coimbra	Albino Giraldes começa a reorganizar as coleções de zoologia do museu da Universidade de Coimbra.	book	0	D	224	M5 656		auto
