@@ -3418,82 +3418,82 @@ hd3867	4	1837	1837	Nova reforma judiciária	O governo reorganiza mais uma vez os
 hd3868	4	1837	1837	Escola e Academia Politécnicas	Lisboa ganha a Escola Politécnica e o Porto a Academia Politécnica, novas escolas superiores de ciências.	book	0	D	214	M5 318; OM2 50-51		auto
 hd3869	4	1837	1837	Herculano e «O Panorama»	Começa a sair em Lisboa «O Panorama», revista redigida por Alexandre Herculano.	paper	0	D	214	M5 690, ~694; RR 704; DE ~75; FA1 137		auto
 4.48	4	1838	1838	A Constituição de 1838	Uma nova constituição tenta conciliar a de 1822 com a Carta. Durará só até 1842.	scroll	0	D	214	M5 266; OM2 64, 67; RR 692, 1185; DE 54		
-hd3870	4	1838	1838	Revolta do Arsenal	Setembristas radicais revoltam-se no Arsenal da Marinha, em Lisboa, exigindo um governo só de setembristas.	flame	0	D	214	M8 18; OM2 ~146; RR 692; CH8 547; DE 223		auto
+hd3870	4	1838	1838	Revolta do Arsenal	Setembristas radicais revoltam-se no Arsenal da Marinha, em Lisboa, exigindo um governo só de setembristas.	flame	0	D	214	M8 18; OM2 97, ~146; RR 691-692, 692, 1185; CH8 547; DE 80, 223, 225		auto
 hd3872	4	1838	1838	Lei eleitoral de 1838	Uma nova lei eleitoral divide o país em 27 círculos para eleger 142 deputados.	ballot	0	D	214			a confirmar
-hd3875	4	1839	1839	Queda dos governos setembristas	Chegam ao fim os governos setembristas, chefiados por Sá da Bandeira e pelo barão da Ribeira de Sabrosa.	ballot	0	D	215	M5 ~104; DE 194, 226; FA2 108; FA6 300; RR 1162		auto
-hd3876	4	1839	1839	Ascensão de Costa Cabral	António Bernardo da Costa Cabral, antigo radical, torna-se figura forte do novo governo cartista.	ballot	0	D	215	M5 205; OM2 98; RR 693; DE 223		auto
-hd3877	4	1839	1839	Silva Porto inicia viagens no Bié	O sertanejo Silva Porto começa, a partir do Bié, em Angola, décadas de viagens pela África Central.	map	0	D	215	DE 234		auto
-hd3878	4	1840	1840	Jornal A Revolução de Setembro	O orador José Estêvão lança o jornal «A Revolução de Setembro», voz das ideias setembristas.	paper	0	D	215	RR 703		auto
+hd3875	4	1839	1839	Queda dos governos setembristas	Chegam ao fim os governos setembristas, chefiados por Sá da Bandeira e pelo barão da Ribeira de Sabrosa.	ballot	0	D	215	M5 ~104; DE 194, 225, 226; FA2 108; FA6 300; RR 688, 692, 1162; OM2 75		auto
+hd3876	4	1839	1839	Ascensão de Costa Cabral	António Bernardo da Costa Cabral, antigo radical, torna-se figura forte do novo governo cartista.	ballot	0	D	215	M5 205; OM2 97-98, 98; RR 693, 1185; DE 80, 223		auto
+hd3877	4	1839	1839	Silva Porto inicia viagens no Bié	O sertanejo Silva Porto começa, a partir do Bié, em Angola, décadas de viagens pela África Central.	map	0	D	215	DE 223, 234; OM2 120, 122		auto
+hd3878	4	1840	1840	Jornal A Revolução de Setembro	O orador José Estêvão lança o jornal «A Revolução de Setembro», voz das ideias setembristas.	paper	0	D	215	RR 692, 703; DE 80, 225, 226		auto
 hd3879	4	1840	1840	Garrett publica «D. Filipa de Vilhena»	Almeida Garrett publica a peça «D. Filipa de Vilhena».	book	0	D	215			a confirmar
-hd3880	4	1841	1841	Novíssima Reforma Judiciária	Um decreto aprova a «Novíssima Reforma Judiciária», que passa a vigorar em outubro.	scroll	0	D	216	M8 18; OM2 ~430		auto
-hd3881	4	1841	1841	Primeiro reitor leigo de Coimbra	O conde de Terena torna-se o primeiro reitor da Universidade de Coimbra que não é eclesiástico.	book	0	D	216	M5 634		auto
-hd3882	4	1841	1841	Reatadas relações com a Santa Sé	Portugal e a Santa Sé voltam a ter relações diplomáticas, aproximando a Igreja do regime liberal.	church	0	D	216	M8 18		auto
+hd3880	4	1841	1841	Novíssima Reforma Judiciária	Um decreto aprova a «Novíssima Reforma Judiciária», que passa a vigorar em outubro.	scroll	0	D	216	M8 18; OM2 26, ~430; M5 178-179, 180-181		auto
+hd3881	4	1841	1841	Primeiro reitor leigo de Coimbra	O conde de Terena torna-se o primeiro reitor da Universidade de Coimbra que não é eclesiástico.	book	0	D	216	M5 634, 634-635, 636-637		auto
+hd3882	4	1841	1841	Reatadas relações com a Santa Sé	Portugal e a Santa Sé voltam a ter relações diplomáticas, aproximando a Igreja do regime liberal.	church	0	D	216	M8 18; RR 679, 1185; OM2 37, 39; M5 270-271		auto
 4.23	4	1842	1842	Costa Cabral	A Carta volta a vigorar e Costa Cabral governa com mão de ferro.	scroll	0	D	216	M5 260, 201; OM2 13, 28; RR 693, 1185; DE 54, 80; FA6 ~301, 303; CH8 601		
-hd3886	4	1842	1842	Tráfico de escravos igualado à pirataria	Portugal e Inglaterra assinam um tratado que trata o tráfico negreiro como pirataria.	scroll	0	D	216	M5 297		auto
-hd3887	4	1842	1842	Código Administrativo de Costa Cabral	Entra em vigor um Código Administrativo centralizador, que aperta o controlo do governo sobre os concelhos.	scroll	0	D	216	M5 174; OM2 28; FA6 304; CH9 635		auto
-hd3888	4	1842	1842	O Alfageme de Santarém e as Cartas	Garrett publica «O Alfageme de Santarém» e Herculano as «Cartas sobre a História de Portugal».	book	0	D	216	OM2 54		auto
+hd3886	4	1842	1842	Tráfico de escravos igualado à pirataria	Portugal e Inglaterra assinam um tratado que trata o tráfico negreiro como pirataria.	scroll	0	D	216	M5 297; RR 688, 1185; OM2 137, 138, 167-168		auto
+hd3887	4	1842	1842	Código Administrativo de Costa Cabral	Entra em vigor um Código Administrativo centralizador, que aperta o controlo do governo sobre os concelhos.	scroll	0	D	216	M5 174, 174-175; OM2 27-28, 28; FA6 304; CH9 635; DE 83; RR 742		auto
+hd3888	4	1842	1842	O Alfageme de Santarém e as Cartas	Garrett publica «O Alfageme de Santarém» e Herculano as «Cartas sobre a História de Portugal».	book	0	D	216	OM2 53-54, 54; DE 270; RR 694, 704		auto
 4.61	4	1843	1843	Garrett	Almeida Garrett publica Viagens na Minha Terra e Frei Luís de Sousa, obras maiores do romantismo português.	book	0	D	216	RR 694; TG 249; DE 141; FA6 258		
-hd3890	4	1843	1843	Viagem de Rodrigues Graça	O explorador Joaquim Rodrigues Graça viaja pelo interior de Angola, até ao Bié e às nascentes de grandes rios.	map	0	D	216	M8 18; OM2 34, 121		auto
-hd3891	4	1844	1844	Revolta de Torres Novas	Setembristas radicais revoltam-se em Torres Novas contra o governo de Costa Cabral, sem sucesso.	flame	0	D	216	M5 218; M8 18; OM2 13; RR 695; DE 223		auto
-hd3892	4	1844	1844	Conselho Superior de Instrução Pública	É criado em Coimbra o Conselho Superior de Instrução Pública, com o reitor da Universidade como vice-presidente.	book	0	D	216	M5 218; OM2 13, 30-31; RR 714; DE ~273		auto
-hd3893	4	1844	1844	Companhias dos Tabacos e das Obras Públicas	Fundam-se a Companhia Nacional dos Tabacos e a Companhia das Obras Públicas.	coin	0	D	216	OM2 13; RR 695; CH11 320; CH12 23		auto
+hd3890	4	1843	1843	Viagem de Rodrigues Graça	O explorador Joaquim Rodrigues Graça viaja pelo interior de Angola, até ao Bié e às nascentes de grandes rios.	map	0	D	216	M8 18; OM2 34, 119-120, 121, 122, 124		auto
+hd3891	4	1844	1844	Revolta de Torres Novas	Setembristas radicais revoltam-se em Torres Novas contra o governo de Costa Cabral, sem sucesso.	flame	0	D	216	M5 218; M8 18; OM2 13; RR 693, 695; DE 223		auto
+hd3892	4	1844	1844	Conselho Superior de Instrução Pública	É criado em Coimbra o Conselho Superior de Instrução Pública, com o reitor da Universidade como vice-presidente.	book	0	D	216	M5 218, 614; OM2 13, 30-31; RR 714; DE ~273		auto
+hd3893	4	1844	1844	Companhias dos Tabacos e das Obras Públicas	Fundam-se a Companhia Nacional dos Tabacos e a Companhia das Obras Públicas.	coin	0	D	216	OM2 13, 14; RR 695, 695-696; CH11 320; CH12 23		auto
 hd3894	4	1844	1844	Província de Macau, Solor e Timor	Macau, Solor e Timor deixam o Estado da Índia e formam uma província própria, governada a partir de Macau.	map	0	D	216			a confirmar
 hd3895	4	1844	1844	Escola primária obrigatória	Uma reforma torna obrigatória a ida à escola primária a quem tem entre 7 e 15 anos, nas terras com escola.	book	0	D	216			a confirmar
-hd3897	4	1844	1844	Herculano publica Eurico, o Presbítero	Alexandre Herculano edita «O Pároco da Aldeia» e o romance histórico «Eurico, o Presbítero».	book	0	D	216	M5 549; OM2 55, 55-56; RR 26; FA6 219		auto
-hd3898	4	1844	1844	Leis de saúde proíbem enterros nas igrejas	Novas leis de saúde impõem os enterros em cemitérios, longe das igrejas, e revoltam o povo do campo.	church	0	D	216	M5 218; M8 18; OM2 13; RR 695, 700		auto
-hd3899	4	1845	1845	Macau, porto franco	Macau torna-se porto livre e começa a exportar trabalhadores chineses para a América.	ship	0	D	216	M8 18		auto
-hd3900	4	1845	1845	Garrett publica O Arco de Sant'Ana	Almeida Garrett publica o romance «O Arco de Sant'Ana» e os poemas de «Flores sem Fruto».	book	0	D	216	M5 549; RR 26; FA3 86; FA6 ~251; OM2 55-56		auto
+hd3897	4	1844	1844	Herculano publica Eurico, o Presbítero	Alexandre Herculano edita «O Pároco da Aldeia» e o romance histórico «Eurico, o Presbítero».	book	0	D	216	M5 549; OM2 55, 55-56; RR 26; FA6 219; DE 22		auto
+hd3898	4	1844	1844	Leis de saúde proíbem enterros nas igrejas	Novas leis de saúde impõem os enterros em cemitérios, longe das igrejas, e revoltam o povo do campo.	church	0	D	216	M5 218; M8 18; OM2 13, 98; RR 695, 700, 706; DE 9		auto
+hd3899	4	1845	1845	Macau, porto franco	Macau torna-se porto livre e começa a exportar trabalhadores chineses para a América.	ship	0	D	216	M8 18; M5 296-297; OM2 ~162, ~182		auto
+hd3900	4	1845	1845	Garrett publica O Arco de Sant'Ana	Almeida Garrett publica o romance «O Arco de Sant'Ana» e os poemas de «Flores sem Fruto».	book	0	D	216	M5 549; RR 26, 1185; FA3 86; FA6 ~251; OM2 54, 55-56; DE 223		auto
 4.24	4	1846	1846	Maria da Fonte	Uma revolta popular no Minho alastra e leva à guerra civil da Patuleia.	flame	1	D	217	M5 ~320, ~114; M6 109; OM2 76, 99; RR 688, 709; HG 1823; DE 9, 83		
-hd3901	4	1846	1846	Crise de subsistências de 1846	A praga da batata e uma grande seca arruínam as colheitas e fazem disparar o preço dos cereais.	bell	0	D	216	M8 18; CH8 601; CH9 634; CH11 313		auto
-hd3904	4	1846	1846	Governo do duque de Palmela	Depois da queda de Costa Cabral, o duque de Palmela é chamado a formar governo.	ballot	0	D	217	M5 205; M8 18; OM2 99; RR 693		auto
+hd3901	4	1846	1846	Crise de subsistências de 1846	A praga da batata e uma grande seca arruínam as colheitas e fazem disparar o preço dos cereais.	bell	0	D	216	M8 18; CH8 601; CH9 634; CH11 313; RR 706		auto
+hd3904	4	1846	1846	Governo do duque de Palmela	Depois da queda de Costa Cabral, o duque de Palmela é chamado a formar governo.	ballot	0	D	217	M5 205; M8 18; OM2 99, 99-100; RR 693, 708-709, 1185		auto
 hd3905	4	1846	1846	Fim dos forais	Uma lei completa a extinção dos forais, acabando com os últimos direitos senhoriais.	scroll	0	D	217			a confirmar
-hd3906	4	1846	1846	Golpe da Emboscada	Com o apoio de D. Maria II, um golpe palaciano dirigido por Saldanha derruba o governo de Palmela.	flame	0	D	217	M5 205; OM2 99; RR 693; DE 87		auto
+hd3906	4	1846	1846	Golpe da Emboscada	Com o apoio de D. Maria II, um golpe palaciano dirigido por Saldanha derruba o governo de Palmela.	flame	0	D	217	M5 205; OM2 99, 101; RR 688, 693, 709, 1185; DE 87		auto
 hd3908	4	1846	1846	Inauguração do Teatro D. Maria II	Abre em Lisboa o Teatro Nacional D. Maria II, no Rossio.	book	0	D	218			a confirmar
-hd3909	4	1846	1846	História de Portugal de Herculano	Alexandre Herculano publica o primeiro volume da sua «História de Portugal».	book	0	D	218	M5 549; OM2 55; RR 26; DE 252		auto
+hd3909	4	1846	1846	História de Portugal de Herculano	Alexandre Herculano publica o primeiro volume da sua «História de Portugal».	book	0	D	218	M5 549; OM2 55, 55-56; RR 26, 1185; DE 66, 210, 252		auto
 4.49	4	1847	1847	Gramido	Com tropas espanholas e navios ingleses a apoiar a rainha, a convenção de Gramido põe fim à Patuleia.	scroll	0	D	218	M5 116; OM2 101; RR 1185; DE 88; FA6 315		
-hd3911	4	1847	1847	Eleições de 1847	Em eleições desfavoráveis aos setembristas, vencem o governo de Saldanha e Costa Cabral.	ballot	0	D	218	M5 205; RR 1185; FA6 317; CH11 257		auto
+hd3911	4	1847	1847	Eleições de 1847	Em eleições desfavoráveis aos setembristas, vencem o governo de Saldanha e Costa Cabral.	ballot	0	D	218	M5 117, 205; RR 709-710, 1185; FA6 317; CH11 257; OM2 101		auto
 hd3912	4	1847	1847	Epidemia de febre tifoide	Uma epidemia de febre tifoide atinge Portugal e prolonga-se por dois anos.	bell	0	D	218			a confirmar
 hd3913	4	1847	1847	Sociedade secreta de S. Miguel da Ala	Absolutistas fundam a sociedade secreta de S. Miguel da Ala para derrubar o regime liberal.	scroll	0	D	218			a confirmar
-hd3914	4	1848	1848	Eleições de 1848	As eleições de 1848 aprofundam as divisões entre os cartistas.	ballot	0	D	218	OM2 239; RR 717; DE 46; CH11 328		auto
+hd3914	4	1848	1848	Eleições de 1848	As eleições de 1848 aprofundam as divisões entre os cartistas.	ballot	0	D	218	OM2 239; RR 710, 717; DE 46; CH11 328; M5 119		auto
 hd3915	4	1848	1848	Fundação da Carbonária Lusitana	Nasce em Coimbra a Carbonária Lusitana, sociedade secreta anticlerical e de ideias republicanas.	scroll	0	D	218			a confirmar
 hd3916	4	1848	1848	Iluminação a gás em Lisboa	Faz-se a primeira experiência de iluminar Lisboa com gás.	bell	0	D	218			a confirmar
-hd3917	4	1848	1848	O Monge de Cister e A Sobrinha do Marquês	Saem «A Sobrinha do Marquês», de Garrett, e o romance «O Monge de Cister», de Herculano.	book	0	D	218	OM2 55, 55-56; RR 26; CH8 614		auto
-hd3918	4	1849	1849	Regresso de Costa Cabral	Com apoio de Saldanha, Costa Cabral volta ao poder e passa a chefiar o governo.	ballot	0	D	218	M5 205; M8 18; OM2 13; RR 1185		auto
-hd3919	4	1849	1849	Reorganização militar de 1849	O governo reorganiza o exército em três divisões territoriais, com sede em Lisboa, Porto e Évora.	helmet	0	D	218	M5 260		auto
+hd3917	4	1848	1848	O Monge de Cister e A Sobrinha do Marquês	Saem «A Sobrinha do Marquês», de Garrett, e o romance «O Monge de Cister», de Herculano.	book	0	D	218	OM2 54-55, 55, 55-56; RR 26; CH8 614		auto
+hd3918	4	1849	1849	Regresso de Costa Cabral	Com apoio de Saldanha, Costa Cabral volta ao poder e passa a chefiar o governo.	ballot	0	D	218	M5 119, 205; M8 18; OM2 13, 101-102; RR 710, 1185		auto
+hd3919	4	1849	1849	Reorganização militar de 1849	O governo reorganiza o exército em três divisões territoriais, com sede em Lisboa, Porto e Évora.	helmet	0	D	218	M5 260, 261; RR 709-711		auto
 hd3920	4	1849	1849	Primeiros colonos em Moçâmedes	Um primeiro grupo de colonos instala-se em Moçâmedes, no sul de Angola.	ship	0	D	218			a confirmar
-hd3921	4	1849	1849	Criada a Comissão Geológica	Nasce a Comissão Geológica, ligada à Academia das Ciências, para estudar o subsolo do país.	book	0	D	218	M5 656		auto
+hd3921	4	1849	1849	Criada a Comissão Geológica	Nasce a Comissão Geológica, ligada à Academia das Ciências, para estudar o subsolo do país.	book	0	D	218	M5 656; OM2 58		auto
 hd3922	4	1850	1850	Brasil proíbe o tráfico de escravos	Uma lei brasileira reprime o tráfico negreiro e muitos traficantes refugiam-se em Portugal com as suas fortunas.	scroll	0	D	218			a confirmar
-hd3924	4	1850	1850	Lei das Rolhas	O governo de Costa Cabral aprova uma lei que limita a liberdade de imprensa, logo chamada «Lei das Rolhas».	paper	0	D	218	FA6 318		auto
+hd3924	4	1850	1850	Lei das Rolhas	O governo de Costa Cabral aprova uma lei que limita a liberdade de imprensa, logo chamada «Lei das Rolhas».	paper	0	D	218	FA6 318; OM2 52; M5 634; TG 274		auto
 hd3925	4	1850	1850	Timor separado de Macau	Para travar a influência holandesa, Portugal separa Solor e Timor do governo de Macau.	map	0	D	218			a confirmar
-hd3926	4	1850	1850	Associação dos Operários	Nasce a Associação dos Operários, marco inicial do movimento operário português.	factory	0	D	218	M5 496		auto
-hd3928	4	1850	1850	Herculano publica «Lendas e Narrativas»	Alexandre Herculano dá à estampa «Eu e o Clero», «Lendas e Narrativas» e outros escritos; Camilo lança «O Anátema».	book	0	D	218	M4 ~64; M5 ~590; OM2 121; TG 241	Data a rever: «Lendas e Narrativas» e «O Anátema» saíram em livro em 1851; os opúsculos contra o clero são de 1850.	auto
+hd3926	4	1850	1850	Associação dos Operários	Nasce a Associação dos Operários, marco inicial do movimento operário português.	factory	0	D	218	M5 496; OM2 45		auto
+hd3928	4	1850	1850	Herculano publica «Lendas e Narrativas»	Alexandre Herculano dá à estampa «Eu e o Clero», «Lendas e Narrativas» e outros escritos; Camilo lança «O Anátema».	book	0	D	218	M4 ~64; M5 ~590; OM2 121; TG 241; DE 210; RR 26, 1185	Data a rever: «Lendas e Narrativas» e «O Anátema» saíram em livro em 1851; os opúsculos contra o clero são de 1850.	auto
 hd3931	4	1850	1850	Parte de Timor cedida à Holanda	O governador Lopes de Lima entrega aos holandeses parte de Timor, sem autorização de Lisboa.	flag	0	D	218		Facto a confirmar: o livro chama ao governador Lopes da Silva, mas na entrada anterior nomeia Lopes de Lima; a cedência deu-se em 1851.	a confirmar
 4.25	4	1851	1851	A Regeneração	Saldanha toma o poder. Começa um tempo de estradas, pontes e caminhos de ferro.	flag	1			M5 300, 260; M6 270, 266; OM2 ~81, 101; RR 710, 711; DE 41, 42; TG 270		
 4.50	4	1852	1852	O Acto Adicional	Uma revisão da Carta torna as eleições diretas e acalma as lutas entre liberais.	ballot	0	D	218	M5 201; OM2 67; RR 711, 1185; DE 79; FA6 320		
-hd3933	4	1852	1852	Nasce o Partido Histórico	Os progressistas separam-se em históricos e regeneradores, abrindo caminho à alternância de dois partidos no governo.	ballot	0	D	219	M3 602; M5 337; RR 1185; DE 187, 205; OM2 77		auto
-hd3934	4	1852	1852	Sistema métrico adotado	Portugal adota o sistema métrico decimal e acaba com a mistura de medidas locais.	scroll	0	D	219	M3 174; RR 719		auto
-hd3935	4	1852	1852	Fundado o Instituto Agrícola	Abre em Lisboa o Instituto Agrícola, escola dedicada ao ensino da agricultura.	grapes	0	D	219	M5 647; CH8 617		auto
+hd3933	4	1852	1852	Nasce o Partido Histórico	Os progressistas separam-se em históricos e regeneradores, abrindo caminho à alternância de dois partidos no governo.	ballot	0	D	219	M3 602; M5 337; RR 737-738, 1185; DE 81, 144, 187, 205; OM2 77		auto
+hd3934	4	1852	1852	Sistema métrico adotado	Portugal adota o sistema métrico decimal e acaba com a mistura de medidas locais.	scroll	0	D	219	M3 174; RR 718-719, 719; OM2 18		auto
+hd3935	4	1852	1852	Fundado o Instituto Agrícola	Abre em Lisboa o Instituto Agrícola, escola dedicada ao ensino da agricultura.	grapes	0	D	219	M5 628, 647; CH8 617; RR 718, 1185; OM2 229		auto
 hd3936	4	1852	1852	Fundado o Instituto Industrial	É criado em Lisboa o Instituto Industrial, para formar técnicos para a indústria.	factory	0	D	219			a confirmar
 hd3937	4	1852	1852	Regeneradores ganham eleições	Regeneradores e cartistas derrotam nas urnas a coligação de históricos, cartistas e miguelistas.	ballot	0	D	219			a confirmar
-hd3938	4	1852	1852	Ministério das Obras Públicas criado	Surge o Ministério das Obras Públicas, Comércio e Indústria, entregue a Fontes Pereira de Melo.	bridge	0	D	219	M3 174; M5 362; OM2 14; RR 695		auto
+hd3938	4	1852	1852	Ministério das Obras Públicas criado	Surge o Ministério das Obras Públicas, Comércio e Indústria, entregue a Fontes Pereira de Melo.	bridge	0	D	219	M3 174; M5 362, 628; OM2 14, 30-31, 49; RR 695, 719, 721		auto
 hd3939	4	1852	1852	Primeira Exposição Agrícola Portuguesa	Realiza-se a primeira Exposição Agrícola Portuguesa.	grapes	0	D	219			a confirmar
-hd3941	4	1852	1852	Primeiro Código Penal português	Entra em vigor o primeiro Código Penal português, que põe de lado as velhas Ordenações.	scroll	0	D	220	M3 178; M5 394; OM2 30, 30-31; RR 711		auto
-hd3942	4	1852	1852	Revista «O Instituto» de Coimbra	Sai em Coimbra o primeiro número de «O Instituto», tida como a mais antiga revista científica portuguesa.	paper	0	D	220	M3 174; M5 610; OM2 49; DE 339		auto
-hd3943	4	1852	1852	Centro Promotor das Classes Laboriosas	Surge o Centro Promotor dos Melhoramentos das Classes Laboriosas, marco do nascimento do movimento operário português.	factory	0	D	220	M5 496; RR 7; DE 237; CH11 616		auto
+hd3941	4	1852	1852	Primeiro Código Penal português	Entra em vigor o primeiro Código Penal português, que põe de lado as velhas Ordenações.	scroll	0	D	220	M3 178; M5 180, 394, 504; OM2 30, 30-31; RR 711; DE 237		auto
+hd3942	4	1852	1852	Revista «O Instituto» de Coimbra	Sai em Coimbra o primeiro número de «O Instituto», tida como a mais antiga revista científica portuguesa.	paper	0	D	220	M3 174; M5 610, 638; OM2 49; DE 339		auto
+hd3943	4	1852	1852	Centro Promotor das Classes Laboriosas	Surge o Centro Promotor dos Melhoramentos das Classes Laboriosas, marco do nascimento do movimento operário português.	factory	0	D	220	M5 496; RR 7; DE 163, 237; CH11 616; OM2 44-45		auto
 4.51	4	1853	1853	Morre D. Maria II	A rainha morre de parto. O marido, D. Fernando, governa como regente até à maioridade de D. Pedro V.	crown	0	D	220	RR 711, 737; FA6 320		
-hd3945	4	1853	1853	Silva Porto chega ao Barotze	O sertanejo Silva Porto alcança o Lui, no Barotze, e manda o pombeiro João da Silva seguir para leste.	map	0	D	220	OM2 121; DE 234		auto
-hd3946	4	1853	1853	Oídio ataca as vinhas	O fungo do oídio espalha-se pelas vinhas, sobretudo no Douro, no Minho, na Guarda e no Algarve.	grapes	0	D	220	CH11 631; RR 721		auto
+hd3945	4	1853	1853	Silva Porto chega ao Barotze	O sertanejo Silva Porto alcança o Lui, no Barotze, e manda o pombeiro João da Silva seguir para leste.	map	0	D	220	OM2 121, 121-122; DE 223, 234; M5 306		auto
+hd3946	4	1853	1853	Oídio ataca as vinhas	O fungo do oídio espalha-se pelas vinhas, sobretudo no Douro, no Minho, na Guarda e no Algarve.	grapes	0	D	220	CH11 631; RR 705-706, 721; M5 403		auto
 hd3947	4	1853	1853	Garrett publica «Folhas Caídas»	Almeida Garrett lança «Folhas Caídas», livro de poesia amorosa.	book	0	D	220			a confirmar
 hd3948	4	1854	1854	Portugal adota o padrão-ouro	Portugal liga a sua moeda ao ouro, antes da maior parte dos países europeus.	coin	0	D	220			a confirmar
 hd3949	4	1854	1854	Abolidos os prazos de Moçambique	Acabam os prazos em Moçambique, trocados por arrendamentos com prazo limitado.	scroll	0	D	220			a confirmar
-hd3950	4	1854	1854	Herculano e a história da Inquisição	Alexandre Herculano lança o primeiro volume da sua obra sobre a origem e instalação da Inquisição em Portugal.	book	0	D	220	M5 304; HG 1911; CH11 634		auto
+hd3950	4	1854	1854	Herculano e a história da Inquisição	Alexandre Herculano lança o primeiro volume da sua obra sobre a origem e instalação da Inquisição em Portugal.	book	0	D	220	M5 304; HG 1911; CH11 634; RR 28		auto
 4.26	4	1855	1855	D. Pedro V	O jovem rei começa a governar; morrerá de febre tifoide seis anos depois.	crown	0	D	220	M5 96; OM2 ~104, ~420; RR 711, 721; CH8 552, 610; CH9 182; CH12 37, 47		
 hd3952	4	1855	1855	Exposição Industrial no Porto	O Porto acolhe uma exposição dedicada à indústria.	factory	0	D	220			a confirmar
-hd3953	4	1855	1855	Portugal na Exposição de Paris	Portugal leva os seus produtos à Exposição Universal de Paris, uma das grandes montras do século.	factory	0	D	220	CH12 26		auto
-hd3955	4	1855	1855	Cresce a emigração para o Brasil	Muitos portugueses partem para o Brasil, porque a economia não acompanha o aumento da população.	ship	0	D	220	M5 128		auto
-hd3956	4	1855	1855	Epidemia de cólera	A cólera atinge o Centro e o Sul do país e a Madeira, causando milhares de mortos.	bell	0	D	220	M5 432; FA6 326; CH12 87		auto
+hd3953	4	1855	1855	Portugal na Exposição de Paris	Portugal leva os seus produtos à Exposição Universal de Paris, uma das grandes montras do século.	factory	0	D	220	CH12 26; M5 361		auto
+hd3955	4	1855	1855	Cresce a emigração para o Brasil	Muitos portugueses partem para o Brasil, porque a economia não acompanha o aumento da população.	ship	0	D	220	M5 128, 129; OM2 33-35; RR 726		auto
+hd3956	4	1855	1855	Epidemia de cólera	A cólera atinge o Centro e o Sul do país e a Madeira, causando milhares de mortos.	bell	0	D	220	M5 432, 432-434; FA6 326; CH12 87; RR 728; CH 103		auto
 4.27	4	1856	1856	O primeiro comboio	Abre a primeira linha de caminho de ferro, entre Lisboa e o Carregado.	train	1	D	220	M5 122; OM2 14; RR 719, 721; DE 297; CH12 158		
-hd3957	4	1856	1856	Governo do marquês de Loulé	O marquês de Loulé, chefe dos históricos e tio de D. Pedro V, passa a chefiar o governo.	ballot	0	D	220	M5 ~128; RR 721; DE 144; FA6 328		auto
+hd3957	4	1856	1856	Governo do marquês de Loulé	O marquês de Loulé, chefe dos históricos e tio de D. Pedro V, passa a chefiar o governo.	ballot	0	D	220	M5 ~128; RR 721, 737; DE 144; FA6 328		auto
 hd3959	4	1856	1856	Camilo publica «Onde Está a Felicidade?»	Camilo Castelo Branco lança o romance «Onde Está a Felicidade?».	book	0	D	220	CH12 89; DE 460		auto
 4.28	4	1857	1857	A febre amarela	Uma epidemia mata milhares de pessoas em Lisboa.	bell	0	D	220	RR 1185; FA6 378	Rui Ramos situa a epidemia entre agosto e dezembro de 1857.	
 hd3961	4	1857	1857	Colónia militar na Huíla	Na Huíla, no sul de Angola, é instalada uma colónia militar agrícola.	map	0	D	220			a confirmar
