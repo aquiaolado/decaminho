@@ -2879,117 +2879,117 @@ hd3225	3	1771	1771	Real Fábrica de Lanifícios de Portalegre	Arrancam as obras 
 hd3226	3	1771	1771	Chapéus nacionais sem impostos	Os chapéus feitos no reino e nos domínios ficam livres de direitos.	factory	0	D	176	M4 85, 88, 89		a confirmar
 hd3227	3	1771	1771	Leis sobre libertação de escravos	São publicadas novas leis sobre a libertação de escravos negros.	scroll	0	D	176	RR 529; OM1 ~548		a confirmar
 hd3228	3	1771	1771	«O Hissope» de Cruz e Silva	António Dinis da Cruz e Silva escreve o poema satírico «O Hissope».	book	0	D	176	M4 ~371; OM1 558; DE 27, 136		a confirmar
-hd3229	3	1771	1771	Gramática de Reis Lobato nas escolas	A gramática de António José dos Reis Lobato é adotada oficialmente para ensinar a ler e a escrever.	book	0	D	176		Data a rever: a adoção oficial costuma ser datada do alvará de 30 de setembro de 1770.	a confirmar
-hd3230	3	1771	1771	Abolição de pequenos vínculos	Medidas de Pombal acabam com cerca de 15 mil vínculos de baixo rendimento.	scroll	0	D	176			a confirmar
+hd3229	3	1771	1771	Gramática de Reis Lobato nas escolas	A gramática de António José dos Reis Lobato é adotada oficialmente para ensinar a ler e a escrever.	book	0	D	176	M4 381-382	Data a rever: a adoção oficial costuma ser datada do alvará de 30 de setembro de 1770.	a confirmar
+hd3230	3	1771	1771	Abolição de pequenos vínculos	Medidas de Pombal acabam com cerca de 15 mil vínculos de baixo rendimento.	scroll	0	D	176	M4 81; DE 339		a confirmar
 3.33	3	1772	1772	A reforma da universidade	Pombal renova Coimbra: entram as ciências, a matemática e a experiência.	book	1	D	176	M4 391; M5 640, 665; OM1 ~560, 561, ~566; RR 483, 517, 520; DE 42, 118, 442; FA5 410, 434		
 hd3231	3	1772	1772	Decadência do Colégio dos Nobres	Um alvará analisa as razões da decadência do Colégio dos Nobres.	book	0	D	176	M4 370, 379, 379-380; OM1 560, ~566; DE 42, 174; CH7 64; OM2 50-51		auto
-hd3232	3	1772	1772	Sismos sem danos em Lisboa	Lisboa sente vários tremores de terra em abril, sem estragos.	quake	0	D	176			a confirmar
-hd3233	3	1772	1772	Sublevação no Maranhão	Negros e moradores das plantações do Maranhão revoltam-se.	flame	0	D	176			a confirmar
-hd3234	3	1772	1772	Chegada da «Nau dos Quintos»	A «Nau dos Quintos» aporta em Lisboa carregada de ouro e diamantes.	gold	0	D	176			a confirmar
-hd3235	3	1772	1772	Serralharia de Schiappa em Pernes	Pietro Schiappa recebe licença para fundar uma fábrica de serralharia em Pernes.	factory	0	D	176			a confirmar
+hd3232	3	1772	1772	Sismos sem danos em Lisboa	Lisboa sente vários tremores de terra em abril, sem estragos.	quake	0	D	176	RR 502, 505; OM1 570-571		a confirmar
+hd3233	3	1772	1772	Sublevação no Maranhão	Negros e moradores das plantações do Maranhão revoltam-se.	flame	0	D	176	OM1 596, ~598; TG 156; RR 580		a confirmar
+hd3234	3	1772	1772	Chegada da «Nau dos Quintos»	A «Nau dos Quintos» aporta em Lisboa carregada de ouro e diamantes.	gold	0	D	176	OM1 593-594; RR 489; M4 85, 99-100; TG 157		a confirmar
+hd3235	3	1772	1772	Serralharia de Schiappa em Pernes	Pietro Schiappa recebe licença para fundar uma fábrica de serralharia em Pernes.	factory	0	D	176	M4 85, 89		a confirmar
 hd3238	3	1772	1772	Morte de Barbosa Machado	Morre Diogo Barbosa Machado, autor da «Biblioteca Lusitana».	book	0	D	176	CH7 619; OM1 ~556; DE 250; M4 31		auto
 hd3239	3	1772	1772	Estatutos do Colégio Real de Mafra	O Colégio Real de Mafra recebe estatutos.	book	0	D	176	OM1 ~564, ~566; M4 368, 379, 414; RR 1181		auto
-hd3240	3	1772	1772	Maranhão separado do Pará	Um decreto volta a separar o Maranhão do Pará, no norte do Brasil.	map	0	D	176	OM1 ~586		a confirmar
+hd3240	3	1772	1772	Maranhão separado do Pará	Um decreto volta a separar o Maranhão do Pará, no norte do Brasil.	map	0	D	176	OM1 493, ~586, 587; RR 1178		a confirmar
 hd3241	3	1772	1772	Francisco de Lemos, reformador da universidade	D. Francisco de Lemos é nomeado reformador e reitor da Universidade de Coimbra.	book	0	D	176	M4 383, 384, 385, 386; DE 118		auto
-hd3242	3	1772	1772	Reforma da Inquisição	O governo de Pombal reforma o tribunal do Santo Ofício.	church	0	D	176	OM1 ~545		a confirmar
+hd3242	3	1772	1772	Reforma da Inquisição	O governo de Pombal reforma o tribunal do Santo Ofício.	church	0	D	176	OM1 544, ~545; M4 163, 224, 259, 263; RR 512; DE 54		a confirmar
 hd3243	3	1772	1772	Criação do Subsídio Literário	Um imposto sobre o vinho, a aguardente e o vinagre passa a pagar os professores régios.	coin	0	D	176	M4 ~104, 166, 194, 380, 382; M5 665; TG 158, 159, 197; FA5 428	Data a rever: a carta de lei do Subsídio Literário costuma ser datada de 10 de novembro de 1772, não 10 de setembro.	auto
-hd3244	3	1772	1772	Fábricas de chapéus em Porto e Lisboa	São autorizadas duas fábricas de chapéus finos, uma no Porto e outra em Lisboa.	factory	0	D	176			a confirmar
+hd3244	3	1772	1772	Fábricas de chapéus em Porto e Lisboa	São autorizadas duas fábricas de chapéus finos, uma no Porto e outra em Lisboa.	factory	0	D	176	M4 85		a confirmar
 hd3245	3	1772	1772	Colégio das Artes na universidade	O Colégio das Artes é integrado na Universidade de Coimbra.	book	0	D	176	TG 160; OM1 ~272; M3 390, 402-403, 539; DE 306; RR 337		auto
 hd3246	3	1772	1772	Sé Nova de Coimbra	A igreja do antigo colégio dos jesuítas de Coimbra passa a ser a Sé Nova.	church	0	D	176	M4 375; OM1 ~412, ~560; FA4 358; CH7 83; M3 148, 465; DE 132, 167, 284		auto
 hd3247	3	1772	1772	Reforma dos estudos menores	Uma lei cria centenas de lugares de professor de primeiras letras em todo o reino.	book	0	D	176	M4 375, 380; OM1 ~566; TG 158, 159; CH7 148		auto
 hd3248	3	1772	1772	Morte de Correia Garção	Morre Pedro António Correia Garção, o poeta mais prestigiado da Arcádia Lusitana.	book	0	D	176	DE 270, 444; OM1 ~556, ~558		auto
-hd3250	3	1772	1772	«Dona Inês de Castro» de Nicolau Luís	Nicolau Luís da Silva escreve a peça «Dona Inês de Castro».	book	0	D	176	DE 270		a confirmar
+hd3250	3	1772	1772	«Dona Inês de Castro» de Nicolau Luís	Nicolau Luís da Silva escreve a peça «Dona Inês de Castro».	book	0	D	176	DE 270; M2 ~487; M4 389		a confirmar
 3.34	3	1773	1773	Fim dos cristãos-novos	Acaba por lei a distinção entre cristãos-velhos e cristãos-novos.	scroll	1	D	177	OM1 ~544, ~545; RR 559, 1182		
-hd3252	3	1773	1773	Tabernas só com estalagem	Um alvará obriga quem quiser abrir taberna a construir também uma estalagem.	grapes	0	D	176			a confirmar
+hd3252	3	1773	1773	Tabernas só com estalagem	Um alvará obriga quem quiser abrir taberna a construir também uma estalagem.	grapes	0	D	176	M4 39; M2 ~382; TG 38		a confirmar
 hd3253	3	1773	1773	Companhia das Pescas do Algarve	Um alvará funda a companhia régia que vai explorar as pescas algarvias.	ship	0	D	177	OM1 ~207, ~529; DE 307, 308, 414; RR 563, 585		auto
-hd3254	3	1773	1773	Reforma territorial do Algarve	O governo reorganiza as divisões territoriais e judiciais do Algarve.	map	0	D	177	DE 308		a confirmar
-hd3256	3	1773	1773	Criação do Almirantado	É criado o Almirantado para dirigir a marinha de guerra.	ship	0	D	177			a confirmar
-hd3257	3	1773	1773	Instrumentos científicos em Coimbra	A universidade de Coimbra recebe máquinas e aparelhos para o ensino da física e da astronomia.	book	0	D	177			a confirmar
-hd3258	3	1773	1773	Auto de fé em Goa	Em Goa, a Inquisição sentencia 124 pessoas num auto de fé.	flame	0	D	177	OM1 ~643		a confirmar
-hd3259	3	1773	1773	Fim da «limpeza de sangue»	São abolidos os atestados de «limpeza de sangue» e queimados os registos dos cristãos-novos.	scroll	0	D	177	M4 ~21		a confirmar
+hd3254	3	1773	1773	Reforma territorial do Algarve	O governo reorganiza as divisões territoriais e judiciais do Algarve.	map	0	D	177	DE 307-308, 308; M4 39-40, 271; OM1 528		a confirmar
+hd3256	3	1773	1773	Criação do Almirantado	É criado o Almirantado para dirigir a marinha de guerra.	ship	0	D	177	RR 246, 563; M4 160, 161, 229, 417, 420		a confirmar
+hd3257	3	1773	1773	Instrumentos científicos em Coimbra	A universidade de Coimbra recebe máquinas e aparelhos para o ensino da física e da astronomia.	book	0	D	177	M4 370, 384, 387; DE 119, 306; OM1 560		a confirmar
+hd3258	3	1773	1773	Auto de fé em Goa	Em Goa, a Inquisição sentencia 124 pessoas num auto de fé.	flame	0	D	177	OM1 544, 642-643, ~643; RR 333, 582		a confirmar
+hd3259	3	1773	1773	Fim da «limpeza de sangue»	São abolidos os atestados de «limpeza de sangue» e queimados os registos dos cristãos-novos.	scroll	0	D	177	M4 ~21; RR 559, 1182; OM1 544-545		a confirmar
 hd3261	3	1773	1773	Fábricas de chapéus em Sobral e Porto	Dois alvarás permitem abrir fábricas de chapéus finos no Porto e em Sobral.	factory	0	D	177	M4 ~1, 84, 85, 88, 89; CH7 130		auto
-hd3262	3	1773	1773	Morte de Cândido Lusitano	Morre o padre Francisco José Freire, poeta e teórico conhecido como Cândido Lusitano.	book	0	D	177	DE 58, 323		a confirmar
-hd3263	3	1773	1773	Fábrica de lanifícios em Cascais	Um alvará cria em Cascais uma fábrica de tecidos de lã.	factory	0	D	177			a confirmar
-hd3264	3	1773	1773	Lei de defesa da propriedade agrícola	Uma carta de lei protege a propriedade agrícola e incentiva o seu bom aproveitamento.	grapes	0	D	177			a confirmar
-hd3265	3	1773	1773	Extinção da Companhia de Jesus	O papa Clemente XIV extingue a Companhia de Jesus em todo o mundo católico.	church	0	D	177	RR 516; OM1 ~543		a confirmar
+hd3262	3	1773	1773	Morte de Cândido Lusitano	Morre o padre Francisco José Freire, poeta e teórico conhecido como Cândido Lusitano.	book	0	D	177	DE 58, 323; OM1 556		a confirmar
+hd3263	3	1773	1773	Fábrica de lanifícios em Cascais	Um alvará cria em Cascais uma fábrica de tecidos de lã.	factory	0	D	177	M4 85; RR 567; DE 119		a confirmar
+hd3264	3	1773	1773	Lei de defesa da propriedade agrícola	Uma carta de lei protege a propriedade agrícola e incentiva o seu bom aproveitamento.	grapes	0	D	177	DE 119; OM1 519, ~529; M4 77		a confirmar
+hd3265	3	1773	1773	Extinção da Companhia de Jesus	O papa Clemente XIV extingue a Companhia de Jesus em todo o mundo católico.	church	0	D	177	RR 516, 1182; OM1 542, ~543, 572-573, ~574		a confirmar
 hd3266	3	1773	1773	Portimão com foro de cidade	Vila Nova de Portimão recebe o título de cidade, segundo o livro.	castle	0	D	177	FA5 37; M3 35, 232-233, 238, 262-263, 295	Data a rever: Portimão só foi elevada a cidade em 1924.	auto
-hd3267	3	1773	1773	Fábrica de linho em Alcobaça	Um alvará funda em Alcobaça uma fábrica régia de tecidos de linho.	factory	0	D	177			a confirmar
-hd3268	3	1773	1773	Porcos proibidos nas ruas de Lisboa	Proíbe-se que os porcos andem soltos pelas ruas de Lisboa.	scroll	0	D	177			a confirmar
-hd3269	3	1773	1773	Mais escolas menores	São criadas mais 47 cadeiras nas Escolas Menores, num total de 526.	book	0	D	177	OM1 561		a confirmar
+hd3267	3	1773	1773	Fábrica de linho em Alcobaça	Um alvará funda em Alcobaça uma fábrica régia de tecidos de linho.	factory	0	D	177	M4 77, 84, 85, 89; DE 119; RR 565		a confirmar
+hd3268	3	1773	1773	Porcos proibidos nas ruas de Lisboa	Proíbe-se que os porcos andem soltos pelas ruas de Lisboa.	scroll	0	D	177	DE 207, 308; M4 156, 158; RR 516		a confirmar
+hd3269	3	1773	1773	Mais escolas menores	São criadas mais 47 cadeiras nas Escolas Menores, num total de 526.	book	0	D	177	OM1 560, 561; M4 380, 381; DE 119		a confirmar
 hd3270	3	1773	1773	Afastamento de Seabra da Silva	Uma intriga na corte leva ao afastamento de José Seabra da Silva.	crown	0	D	177	M8 324; DE 118, ~215; M4 124, 160, 417, 418	Os outros livros falam disto perto de um ano depois; confirmar a data. Data a rever: Seabra da Silva foi demitido em janeiro de 1774.	auto
 hd3271	3	1773	1773	«Escola Moral» de Camacho de Aboim	Diogo Guerreiro Camacho de Aboim publica a «Escola Moral, Política, Cristã e Jurídica».	book	0	D	177	M4 117, 124, ~125, 334		auto
-hd3272	3	1773	1773	Laboratório Químico de Coimbra	A Universidade de Coimbra ganha laboratórios de química, fruto da reforma pombalina.	book	0	D	177	M4 ~375; DE 31		a confirmar
-hd3273	3	1773	1773	Demolição do castelo de Coimbra	Começa a ser deitado abaixo o castelo de Coimbra, na alta da cidade.	castle	0	D	177	M4 ~375		a confirmar
+hd3272	3	1773	1773	Laboratório Químico de Coimbra	A Universidade de Coimbra ganha laboratórios de química, fruto da reforma pombalina.	book	0	D	177	M4 ~375, 384; DE 31, 306; OM1 560-561		a confirmar
+hd3273	3	1773	1773	Demolição do castelo de Coimbra	Começa a ser deitado abaixo o castelo de Coimbra, na alta da cidade.	castle	0	D	177	M4 ~375, 384; DE ~175; M8 ~309		a confirmar
 hd3274	3	1774	1774	Reforma do governo da Índia	Uma carta de lei muda a administração do Estado da Índia e suprime a Relação de Goa.	scroll	0	D	177	M4 ~165; M3 46-47, 82-83		auto
-hd3275	3	1774	1774	Isenção para tecidos de algodão	As importações de tecidos de algodão ficam livres de direitos durante dez anos.	factory	0	D	178			a confirmar
-hd3276	3	1774	1774	Paz com Marrocos	D. José e o sultão de Marrocos assinam um tratado de paz.	scroll	0	D	178			a confirmar
-hd3277	3	1774	1774	Extinção da Inquisição de Goa	Pombal manda extinguir o tribunal da Inquisição de Goa.	church	0	D	178	RR 582; OM1 ~643		a confirmar
-hd3278	3	1774	1774	Criação do bispado de Aveiro	O papa Clemente XIV cria a diocese de Aveiro.	church	0	D	178	OM1 ~537; OM2 40		a confirmar
+hd3275	3	1774	1774	Isenção para tecidos de algodão	As importações de tecidos de algodão ficam livres de direitos durante dez anos.	factory	0	D	178	M4 85-86; RR 1182; OM1 598		a confirmar
+hd3276	3	1774	1774	Paz com Marrocos	D. José e o sultão de Marrocos assinam um tratado de paz.	scroll	0	D	178	RR 581-582; DE ~177		a confirmar
+hd3277	3	1774	1774	Extinção da Inquisição de Goa	Pombal manda extinguir o tribunal da Inquisição de Goa.	church	0	D	178	RR 333, 582; OM1 642-644, ~643		a confirmar
+hd3278	3	1774	1774	Criação do bispado de Aveiro	O papa Clemente XIV cria a diocese de Aveiro.	church	0	D	178	OM1 ~537; OM2 40; M4 40; DE 131		a confirmar
 hd3279	3	1774	1774	Prisão de Seabra da Silva	José Seabra da Silva, colaborador próximo de Pombal, cai em desgraça e é preso.	crown	0	D	178	M4 160, 161, 417, 420; RR 589; DE ~215, 216		auto
-hd3280	3	1774	1774	Fundação de Vila Real de Santo António	Pombal funda Vila Real de Santo António, na foz do Guadiana, junto à fronteira.	castle	0	D	178	DE 307; M4 ~264		a confirmar
-hd3281	3	1774	1774	Maranhão e Piauí separados do Pará	As capitanias do Maranhão e do Piauí deixam de depender do Pará.	map	0	D	178	OM1 ~586; RR 647		a confirmar
-hd3282	3	1774	1774	Fábrica régia de linhos	Um alvará cria uma nova fábrica régia de linhos.	factory	0	D	178			a confirmar
-hd3283	3	1774	1774	Fábrica de botões em Lisboa	A coroa funda em Lisboa uma fábrica de botões de casquinha.	factory	0	D	178			a confirmar
-hd3284	3	1774	1774	Reforma da organização judiciária	Uma lei reorganiza o funcionamento dos tribunais e da justiça.	scroll	0	D	178			a confirmar
-hd3285	3	1774	1774	Regimento pombalino da Inquisição	Um novo regimento faz da Inquisição um simples tribunal político ao serviço do Estado.	church	0	D	178	OM1 ~545; DE 260		a confirmar
-hd3286	3	1774	1774	Direitos iguais para os naturais da Índia	Os naturais da Índia portuguesa passam a ter os mesmos direitos que os da metrópole.	scroll	0	D	178			a confirmar
-hd3287	3	1774	1774	Mattiazzi no Jardim Botânico de Coimbra	O botânico Júlio Mattiazzi vai para Coimbra trabalhar no novo Jardim Botânico.	grapes	0	D	178	OM1 561		a confirmar
+hd3280	3	1774	1774	Fundação de Vila Real de Santo António	Pombal funda Vila Real de Santo António, na foz do Guadiana, junto à fronteira.	castle	0	D	178	DE 307, 307-308; M4 ~264, 271; RR 96		a confirmar
+hd3281	3	1774	1774	Maranhão e Piauí separados do Pará	As capitanias do Maranhão e do Piauí deixam de depender do Pará.	map	0	D	178	OM1 ~586, 587, 598; RR 500, 647; TG 159		a confirmar
+hd3282	3	1774	1774	Fábrica régia de linhos	Um alvará cria uma nova fábrica régia de linhos.	factory	0	D	178	M4 85-86, 89		a confirmar
+hd3283	3	1774	1774	Fábrica de botões em Lisboa	A coroa funda em Lisboa uma fábrica de botões de casquinha.	factory	0	D	178	M4 85-86; DE 294		a confirmar
+hd3284	3	1774	1774	Reforma da organização judiciária	Uma lei reorganiza o funcionamento dos tribunais e da justiça.	scroll	0	D	178	M4 175, 279; RR 520		a confirmar
+hd3285	3	1774	1774	Regimento pombalino da Inquisição	Um novo regimento faz da Inquisição um simples tribunal político ao serviço do Estado.	church	0	D	178	OM1 544-545, ~545; DE 260; M4 163, 259; RR 505-506, 512; M3 478-479		a confirmar
+hd3286	3	1774	1774	Direitos iguais para os naturais da Índia	Os naturais da Índia portuguesa passam a ter os mesmos direitos que os da metrópole.	scroll	0	D	178	OM1 ~643; RR 582; M4 248		a confirmar
+hd3287	3	1774	1774	Mattiazzi no Jardim Botânico de Coimbra	O botânico Júlio Mattiazzi vai para Coimbra trabalhar no novo Jardim Botânico.	grapes	0	D	178	OM1 561; DE 306, 315; M4 386, 387		a confirmar
 3.35	3	1775	1775	O rei a cavalo	É inaugurada a estátua de D. José no Terreiro do Paço.	palace	0	D	178	RR 516, 584; DE 120, 207, 308; FA4 422		
-hd3289	3	1775	1775	Limites aos privilégios da nobreza	Uma carta de lei começa a restringir a isenção da nobreza no pagamento da jugada.	coin	0	D	178			a confirmar
-hd3290	3	1775	1775	Leis sobre casamento e família	O governo publica legislação sobre o casamento e a família.	scroll	0	D	178			a confirmar
-hd3291	3	1775	1775	Primeira pedra da Candelária	No Rio de Janeiro, começam as obras da nova igreja de Nossa Senhora da Candelária.	church	0	D	178	RR 576		a confirmar
-hd3293	3	1775	1775	Fábrica de papel de escrever	A coroa dá licença para se fabricar papel de escrita no reino.	paper	0	D	178			a confirmar
+hd3289	3	1775	1775	Limites aos privilégios da nobreza	Uma carta de lei começa a restringir a isenção da nobreza no pagamento da jugada.	coin	0	D	178	M4 299, 300, 319, 333		a confirmar
+hd3290	3	1775	1775	Leis sobre casamento e família	O governo publica legislação sobre o casamento e a família.	scroll	0	D	178	M4 247, 248		a confirmar
+hd3291	3	1775	1775	Primeira pedra da Candelária	No Rio de Janeiro, começam as obras da nova igreja de Nossa Senhora da Candelária.	church	0	D	178	RR 576; OM1 ~589		a confirmar
+hd3293	3	1775	1775	Fábrica de papel de escrever	A coroa dá licença para se fabricar papel de escrita no reino.	paper	0	D	178	M4 85, 86; OM1 ~522, 561		a confirmar
 hd3294	3	1775	1775	Fábrica de chitas em Azeitão	Um alvará cria em Azeitão uma fábrica de chitas, da sociedade Magalhães e Larche.	factory	0	D	178	M8 324; M4 85, 86; RR 1182		auto
-hd3295	3	1775	1775	Execução de João Baptista Pelle	João Baptista Pelle, apontado como autor de um atentado contra o marquês de Pombal, é executado em Lisboa.	flame	0	D	178			a confirmar
-hd3296	3	1775	1775	Fábrica de lanifícios em Penafiel	É autorizada em Penafiel uma fábrica de tecidos de lã.	factory	0	D	178			a confirmar
-hd3297	3	1775	1775	Fábrica de linhas no Porto	A coroa dá licença para abrir no Porto uma fábrica de linhas.	factory	0	D	178			a confirmar
-hd3298	3	1775	1775	Mercado da Praça da Figueira	Abre em Lisboa o mercado da Praça da Figueira, na Baixa reconstruída.	coin	0	D	178			a confirmar
-hd3299	3	1775	1775	Tragédia «César» de Teotónio Gomes de Carvalho	Teotónio Gomes de Carvalho escreve a tragédia «César», de tema romano.	book	0	D	178			a confirmar
+hd3295	3	1775	1775	Execução de João Baptista Pelle	João Baptista Pelle, apontado como autor de um atentado contra o marquês de Pombal, é executado em Lisboa.	flame	0	D	178	RR 516, 584		a confirmar
+hd3296	3	1775	1775	Fábrica de lanifícios em Penafiel	É autorizada em Penafiel uma fábrica de tecidos de lã.	factory	0	D	178	M4 40, 85, 86, 88; RR 566; OM1 ~522		a confirmar
+hd3297	3	1775	1775	Fábrica de linhas no Porto	A coroa dá licença para abrir no Porto uma fábrica de linhas.	factory	0	D	178	RR 507, 566; OM1 ~522, ~529; M4 85, 86		a confirmar
+hd3298	3	1775	1775	Mercado da Praça da Figueira	Abre em Lisboa o mercado da Praça da Figueira, na Baixa reconstruída.	coin	0	D	178	M3 57, 184, 192-193, 426; RR 584; DE 185		a confirmar
+hd3299	3	1775	1775	Tragédia «César» de Teotónio Gomes de Carvalho	Teotónio Gomes de Carvalho escreve a tragédia «César», de tema romano.	book	0	D	178	DE 30, ~229, 270		a confirmar
 hd3300	3	1776	1776	Motim da Trafaria reprimido	Pina Manique esmaga com violência um motim na Trafaria, na margem sul do Tejo.	flame	0	D	179	M4 ~62, 148; M8 324; DE 110, 311, 446; RR 584	Data a rever: o incêndio da Trafaria foi em janeiro de 1777. Data a rever: o incêndio da Trafaria é geralmente datado de 24 de janeiro de 1777.	auto
-hd3301	3	1776	1776	Fábrica de camurças no Porto	Um alvará cria uma fábrica de camurças e pergaminhos no Porto.	factory	0	D	179			a confirmar
-hd3302	3	1776	1776	Fábrica de pratear metais	É dada licença para instalar em Lisboa uma fábrica de pratear metais.	factory	0	D	179			a confirmar
-hd3303	3	1776	1776	Rio Grande retomado aos espanhóis	As tropas portuguesas reconquistam o Rio Grande, no Sul do Brasil, que estava nas mãos de Espanha.	flag	0	D	179			a confirmar
-hd3304	3	1776	1776	Fábrica de fivelas em Lisboa	A Coroa autoriza Francisco Loian a abrir em Lisboa uma fábrica de fivelas de metal.	factory	0	D	179			a confirmar
-hd3305	3	1776	1776	Fábrica de quinquilharias em Lisboa	É dada licença para instalar em Lisboa uma fábrica de quinquilharias.	factory	0	D	179			a confirmar
-hd3306	3	1776	1776	Fábrica de limas em Pernes	O italiano Pietro Schiappa é autorizado a montar uma fábrica de limas em Pernes.	factory	0	D	179			a confirmar
+hd3301	3	1776	1776	Fábrica de camurças no Porto	Um alvará cria uma fábrica de camurças e pergaminhos no Porto.	factory	0	D	179	M4 85-86; RR 567		a confirmar
+hd3302	3	1776	1776	Fábrica de pratear metais	É dada licença para instalar em Lisboa uma fábrica de pratear metais.	factory	0	D	179	M4 85-86; RR 567; DE 294		a confirmar
+hd3303	3	1776	1776	Rio Grande retomado aos espanhóis	As tropas portuguesas reconquistam o Rio Grande, no Sul do Brasil, que estava nas mãos de Espanha.	flag	0	D	179	RR 515-516; OM1 610-611		a confirmar
+hd3304	3	1776	1776	Fábrica de fivelas em Lisboa	A Coroa autoriza Francisco Loian a abrir em Lisboa uma fábrica de fivelas de metal.	factory	0	D	179	M4 85-86; RR 567; DE 294		a confirmar
+hd3305	3	1776	1776	Fábrica de quinquilharias em Lisboa	É dada licença para instalar em Lisboa uma fábrica de quinquilharias.	factory	0	D	179	M4 85-86; RR 567		a confirmar
+hd3306	3	1776	1776	Fábrica de limas em Pernes	O italiano Pietro Schiappa é autorizado a montar uma fábrica de limas em Pernes.	factory	0	D	179	M4 85-86; DE 267		a confirmar
 hd3307	3	1776	1776	Fábrica de tapeçarias de Tavira	Um alvará autoriza a instalação de uma fábrica de tapeçarias em Tavira, no Algarve.	factory	0	D	179	DE 267, 308		auto
-hd3308	3	1776	1776	Fábrica de espelhos em Lisboa	A Coroa permite a abertura de uma fábrica de espelhos em Lisboa.	factory	0	D	179			a confirmar
-hd3309	3	1776	1776	Lei sobre a enfiteuse	Uma carta de lei distingue os contratos de emprazamento dos contratos de simples arrendamento.	scroll	0	D	179			a confirmar
-hd3310	3	1776	1776	Portos fechados aos rebeldes americanos	Portugal proíbe a entrada nos seus portos de navios das colónias inglesas da América em revolta.	ship	0	D	179	RR 1182; TG 121		a confirmar
-hd3311	3	1776	1776	Novas fábricas no Porto e Lisboa	Em outubro, autorizam-se uma fábrica de fogo na Panasqueira, outra de botões no Porto e uma de limas em Lisboa.	factory	0	D	179			a confirmar
-hd3312	3	1776	1776	Regência de D. Mariana Vitória	Com D. José gravemente doente, a rainha D. Mariana Vitória passa a governar como regente.	crown	0	D	179			a confirmar
-hd3313	3	1776	1776	Pombal afastado do rei	D. José impede o marquês de Pombal de entrar na Câmara Real.	crown	0	D	179			a confirmar
-hd3314	3	1776	1776	População do Brasil em 1776	Calcula-se que o Brasil tenha cerca de 1 900 000 habitantes.	scroll	0	D	179			a confirmar
-hd3315	3	1776	1776	«O Circo», de Manuel de Figueiredo	O dramaturgo Manuel de Figueiredo escreve a peça de teatro «O Circo».	book	0	D	179	DE 270; OM1 ~557		a confirmar
+hd3308	3	1776	1776	Fábrica de espelhos em Lisboa	A Coroa permite a abertura de uma fábrica de espelhos em Lisboa.	factory	0	D	179	RR 567; M4 85-86; DE 294		a confirmar
+hd3309	3	1776	1776	Lei sobre a enfiteuse	Uma carta de lei distingue os contratos de emprazamento dos contratos de simples arrendamento.	scroll	0	D	179	M4 79-80; OM1 ~384		a confirmar
+hd3310	3	1776	1776	Portos fechados aos rebeldes americanos	Portugal proíbe a entrada nos seus portos de navios das colónias inglesas da América em revolta.	ship	0	D	179	RR 564, 1182; TG 121		a confirmar
+hd3311	3	1776	1776	Novas fábricas no Porto e Lisboa	Em outubro, autorizam-se uma fábrica de fogo na Panasqueira, outra de botões no Porto e uma de limas em Lisboa.	factory	0	D	179	M4 85; DE 294, 385; RR 568, 584		a confirmar
+hd3312	3	1776	1776	Regência de D. Mariana Vitória	Com D. José gravemente doente, a rainha D. Mariana Vitória passa a governar como regente.	crown	0	D	179	RR 584; OM1 ~575; M4 420		a confirmar
+hd3313	3	1776	1776	Pombal afastado do rei	D. José impede o marquês de Pombal de entrar na Câmara Real.	crown	0	D	179	RR 584, 1182; OM1 ~575; M4 303		a confirmar
+hd3314	3	1776	1776	População do Brasil em 1776	Calcula-se que o Brasil tenha cerca de 1 900 000 habitantes.	scroll	0	D	179	OM1 589-590; RR 1108		a confirmar
+hd3315	3	1776	1776	«O Circo», de Manuel de Figueiredo	O dramaturgo Manuel de Figueiredo escreve a peça de teatro «O Circo».	book	0	D	179	DE 116, 136, 270; OM1 ~556, ~557		a confirmar
 hd3316	3	1776	1776	Cutelaria régia em Lisboa	Um contrato do rei prevê a criação em Lisboa de uma fábrica de cutelaria, depois entregue a António João Chalter.	factory	0	D	179	M4 85, 89, 236; RR 585		auto
-hd3317	3	1776	1776	Fábrica régia de relógios	A Coroa funda em Lisboa uma fábrica de relógios, que depois passa para António Durand.	factory	0	D	179			a confirmar
+hd3317	3	1776	1776	Fábrica régia de relógios	A Coroa funda em Lisboa uma fábrica de relógios, que depois passa para António Durand.	factory	0	D	179	M4 85; RR 585		a confirmar
 3.36	3	1777	1777	A Viradeira	Morre D. José, sobe ao trono D. Maria I e Pombal cai em desgraça.	crown	1	D	180	OM1 ~575, 610; RR 460, 519, 584, 586, 1182; HG 1727; DE 103, 117; TG 151, 154; FA4 324, 390		
 3.58	3	1777	1777	Tratado de Santo Ildefonso	Portugal e Espanha voltam a traçar as fronteiras na América do Sul. A Colónia do Sacramento fica para Espanha.	map	0	D	180	OM1 610, 611, ~632; DE 196, 197, 207; FA4 447; RR 516; TG 121		
 hd3318	3	1777	1777	Cevallos toma Santa Catarina	O general espanhol Pedro de Cevallos ocupa a ilha de Santa Catarina, no Sul do Brasil.	flag	0	D	180	CH7 206; OM1 ~585, 610; DE 196, 197, 207; RR 515		auto
 hd3319	3	1777	1777	Bispo de Coimbra libertado	Um perdão régio liberta o bispo de Coimbra, preso desde 1768 por ordem de Pombal.	scroll	0	D	180	FA4 418; DE 217; M4 397; RR 586	Facto a confirmar: o livro chama-lhe Manuel, mas as fontes chamam ao bispo D. Miguel da Anunciação.	auto
 hd3322	3	1777	1777	Perdão aos Távoras e Alornas	D. Maria I perdoa aos marqueses de Távora e de Alorna, perseguidos no tempo de Pombal.	scroll	0	D	180	DE 269, 359; FA4 418; CH6 573; CH7 75; RR 510, 585, 586		auto
 hd3323	3	1777	1777	Novo ministério de D. Maria I	D. Maria I nomeia um novo governo, onde o lugar de Pombal passa para Vila Nova de Cerveira e Angeja.	scroll	0	D	180	M4 160, 161, 419, 420, 421; DE 385; FA4 420; FA5 102; RR 584, 585, 589		auto
-hd3324	3	1777	1777	Nobres desafetos a Pombal promovidos	Um decreto promove vários nobres que se tinham mantido contra o marquês de Pombal.	crown	0	D	180			a confirmar
+hd3324	3	1777	1777	Nobres desafetos a Pombal promovidos	Um decreto promove vários nobres que se tinham mantido contra o marquês de Pombal.	crown	0	D	180	RR 584-586; M4 303, 332		a confirmar
 hd3326	3	1777	1777	Marquês de Alorna ilibado	O marquês de Alorna é declarado inocente de traição e recupera as suas honras.	scroll	0	D	180	M4 161; DE 209, 359; FA4 420; FA5 102		auto
 hd3327	3	1777	1777	Rendição da Colónia do Sacramento	A Colónia do Sacramento entrega-se sem combate às tropas espanholas de Pedro de Cevallos.	flag	0	D	180	CH7 206; DE 196, 197, 207; RR 468, 515; OM1 ~609, 610, 611	Data a rever: a capitulação é muitas vezes datada de 3 de junho de 1777; a 20 de maio terá começado o cerco.	auto
 hd3328	3	1777	1777	Junta das Fábricas e Águas Livres	Nasce uma junta para administrar as Fábricas do Reino e as Águas Livres de Lisboa.	factory	0	D	180	M4 ~85; RR 567, 585; HG ?; TG 165; DE 385, 442, 448; OM1 ~564		auto
 hd3330	3	1777	1777	Seabra da Silva ilibado	José Seabra da Silva, antigo secretário de Estado desterrado em Angola, é declarado inocente.	scroll	0	D	180	M4 160, 161, 417, 418, 420; RR 586, 589; DE 117, 118, ~215, 216; FA4 428		auto
 hd3331	3	1777	1777	Novo Regimento das Mercês	Sai um Novo Regimento das Mercês e Ribeiro Sanches escreve sobre as causas do atraso da agricultura.	scroll	0	D	180	M3 55; M4 70, ~104, 168, 303; OM1 ~596; RR 515; DE 178		auto
-hd3332	3	1778	1778	Academia Real de Fortificação	Surge a Academia Real de Fortificação, Artilharia e Desenho, escola de engenheiros militares.	castle	0	D	180	M8 ~327; DE 448; OM2 51	Data a rever: a Academia Real de Fortificação foi criada em 1790. Data a rever: a Academia Real de Fortificação foi criada em 1790, não em 1778.	a confirmar
-hd3333	3	1778	1778	Fim da Companhia do Grão-Pará	Um decreto acaba com a Companhia Geral do Grão-Pará e Maranhão.	ship	0	D	180			a confirmar
+hd3332	3	1778	1778	Academia Real de Fortificação	Surge a Academia Real de Fortificação, Artilharia e Desenho, escola de engenheiros militares.	castle	0	D	180	M8 ~327; DE 448; OM2 50-51, 51; M4 180-181; OM1 ~562, ~574	Data a rever: a Academia Real de Fortificação foi criada em 1790. Data a rever: a Academia Real de Fortificação foi criada em 1790, não em 1778.	a confirmar
+hd3333	3	1778	1778	Fim da Companhia do Grão-Pará	Um decreto acaba com a Companhia Geral do Grão-Pará e Maranhão.	ship	0	D	180	OM1 598-599, ~629; M4 100; RR 585		a confirmar
 hd3334	3	1778	1778	Tratado do Pardo	Portugal e Espanha assinam o tratado do Pardo, que encerra a guerra na América do Sul.	scroll	0	D	180	M5 17; RR 596, 1182; TG 121, 122; FA4 447; DE 197, 207; M8 ~309		auto
 hd3335	3	1778	1778	Relação de Goa restabelecida	O tribunal da Relação de Goa volta a funcionar.	scroll	0	D	180	OM1 ~642; M3 46-47, 82-83		auto
 hd3336	3	1778	1778	Anastácio da Cunha preso	O matemático José Anastácio da Cunha é detido pela Inquisição.	book	0	D	180	CH7 ~339; DE 446; OM1 561; M4 387		auto
 hd3337	3	1778	1778	Regimento dos oficiais da Armada	É publicado um regimento para todos os oficiais da Armada.	ship	0	D	180	TG 121, 122; DE 199, 312; RR 1182; OM2 50-51		auto
-hd3338	3	1778	1778	Concordata sobre o Padroado	O papa Pio VI e D. Maria I firmam uma concordata sobre o direito de Padroado.	church	0	D	180			a confirmar
+hd3338	3	1778	1778	Concordata sobre o Padroado	O papa Pio VI e D. Maria I firmam uma concordata sobre o direito de Padroado.	church	0	D	180	OM1 ~472, ~640; DE ~72, 206, 208-209; RR 512		a confirmar
 hd3339	3	1778	1778	Fuga de Filinto Elísio	Perseguido pela Inquisição, o poeta Filinto Elísio foge e chega a França.	book	0	D	180	M8 324; DE 26, 26-27, 64, 446; OM1 ~553, ~558	Os outros livros falam disto perto de um ano depois; confirmar a data.	auto
 hd3340	3	1778	1778	Trinitários partem para Argel	Frades da Ordem da Santíssima Trindade seguem para Argel para libertar portugueses cativos.	church	0	D	180	M3 ~154, 187, 344, 535; M2 257		auto
-hd3341	3	1778	1778	Regresso da Gazeta de Lisboa	A Gazeta de Lisboa volta a ser publicada.	paper	0	D	180			a confirmar
-hd3342	3	1778	1778	Sismo em Lisboa	Um tremor de terra é sentido na região de Lisboa.	quake	0	D	180			a confirmar
+hd3341	3	1778	1778	Regresso da Gazeta de Lisboa	A Gazeta de Lisboa volta a ser publicada.	paper	0	D	180	OM1 ~558, ~618; DE 26, 444		a confirmar
+hd3342	3	1778	1778	Sismo em Lisboa	Um tremor de terra é sentido na região de Lisboa.	quake	0	D	180	RR 505		a confirmar
 hd3343	3	1778	1778	Escola de Fiação de Trás-os-Montes	Cria-se a Escola de Fiação de Trás-os-Montes.	factory	0	D	180	M4 10; M1 44; M3 284-285; DE 314, 385		auto
-hd3344	3	1778	1778	Magalhães e a máquina a vapor	João Jacinto de Magalhães recebe a missão de comprar em Londres uma máquina a vapor.	train	0	D	180	DE 314; OM1 ~553		a confirmar
+hd3344	3	1778	1778	Magalhães e a máquina a vapor	João Jacinto de Magalhães recebe a missão de comprar em Londres uma máquina a vapor.	train	0	D	180	DE 12, 314, 315; OM1 ~553		a confirmar
 3.37	3	1779	1779	Academia das Ciências	É fundada em Lisboa a Academia Real das Ciências.	book	1	D	181	RR 587	Só confirmado em Rui Ramos.	
-hd3345	3	1779	1779	Criação da Aula de Pilotos	É fundada a Aula de Pilotos, destinada a ensinar a arte de navegar.	ship	0	D	180	OM2 50-51		a confirmar
+hd3345	3	1779	1779	Criação da Aula de Pilotos	É fundada a Aula de Pilotos, destinada a ensinar a arte de navegar.	ship	0	D	180	OM2 50-51; OM1 ~539, ~562; M4 180, 420; DE 110		a confirmar
 hd3346	3	1779	1779	Ano Bom entregue a Espanha	Cumprindo o Tratado do Pardo, Portugal cede a ilha de Ano Bom à Espanha.	flag	0	D	180	RR 1174; OM1 ~306; DE 210		a confirmar
 hd3347	3	1779	1779	Academia Real da Marinha	É criada em Lisboa a Academia Real da Marinha.	ship	0	D	181	OM1 ~562; OM2 50-51		a confirmar
 hd3348	3	1779	1779	Reforma dos Estudos Menores	Uma reforma do ensino básico fecha muitas das escolas públicas e entrega outras a religiosos.	book	0	D	181	TG 158; M8 37		a confirmar
