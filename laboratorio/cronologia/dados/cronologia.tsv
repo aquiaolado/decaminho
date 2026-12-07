@@ -2429,118 +2429,118 @@ hd2742	3	1736	1736	Ouro só nos cofres das frotas	Um decreto obriga a trazer o o
 hd2743	3	1736	1736	Regimento dos capitães-de-mar-e-guerra	É publicado o regimento que regula as funções dos capitães-de-mar-e-guerra.	ship	0	D	155	RR 490		a confirmar
 hd2745	3	1736	1736	Novas regras para as coudelarias	A coroa altera o regime das coudelarias, onde se criam cavalos para o reino.	scroll	0	D	155	M4 161; RR 1181; OM1 ~373, ~448; M1 ~37; DE 89		auto
 hd2746	3	1736	1736	Novo ataque a Mazagão	A praça portuguesa de Mazagão, em Marrocos, sofre mais um ataque.	castle	0	D	155	OM1 ~303; RR 581, 1182; DE ~177		a confirmar
-hd2747	3	1736	1736	Proibido o tabaco estrangeiro	Fica vedado vender tabaco de origem estrangeira no reino e em todo o império português.	coin	0	D	155			a confirmar
+hd2747	3	1736	1736	Proibido o tabaco estrangeiro	Fica vedado vender tabaco de origem estrangeira no reino e em todo o império português.	coin	0	D	155	DE ~53, 263, 440; RR 570		a confirmar
 hd2748	3	1736	1736	Forte Jesus Maria José	É fundado o forte de Jesus Maria José, que marca o domínio português sobre o futuro Rio Grande do Sul.	castle	0	D	155	RR 490; DE 197	Data a rever: o forte de Jesus-Maria-José foi fundado em 1737. Data a rever: o forte de Jesus Maria José foi fundado em 1737, não 1736.	a confirmar
-hd2749	3	1736	1736	Mandarinato chinês em Macau	As autoridades chinesas instalam um mandarinato com poder sobre Macau.	flag	0	D	155			a confirmar
-hd2750	3	1736	1736	Surto mineiro em Coimbra e Aveiro	Há em Portugal um surto de exploração mineira nas zonas de Coimbra e Aveiro.	factory	0	D	155			a confirmar
-hd2751	3	1736	1736	Gusmão contra o Tratado de Methuen	Alexandre de Gusmão critica a aliança inglesa e o Tratado de Methuen e sugere uma aproximação à França.	scroll	0	D	155	OM1 ~526, 567; RR 477, 499		a confirmar
-hd2753	3	1736	1736	«Ortografia da Língua Portuguesa»	O padre Luís Caetano de Lima publica uma «Ortografia da Língua Portuguesa».	book	0	D	155	DE 250, 440		a confirmar
-hd2754	3	1737	1737	Jesuítas degolados em Tonquim	Vários jesuítas são executados em Tonquim depois de julgados por um tribunal local.	church	0	D	155		O livro chama a Tonquim província chinesa; fica no norte do atual Vietname.	a confirmar
-hd2755	3	1737	1737	Cometa visto em Lisboa	Os habitantes de Lisboa observam um cometa no céu.	stars	0	D	155			a confirmar
-hd2756	3	1737	1737	Convenção de paz com Espanha	Portugal e Espanha assinam uma convenção que encerra o incidente diplomático de 1735.	scroll	0	D	155			a confirmar
-hd2757	3	1737	1737	Reatadas as relações com França	Portugal e a França restabelecem as relações diplomáticas, interrompidas por uma questão de protocolo.	scroll	0	D	155			a confirmar
-hd2758	3	1737	1737	D. Luís da Cunha embaixador em Paris	D. Luís da Cunha é nomeado embaixador de Portugal em Paris.	scroll	0	D	155	DE 310; OM1 ~553		a confirmar
+hd2749	3	1736	1736	Mandarinato chinês em Macau	As autoridades chinesas instalam um mandarinato com poder sobre Macau.	flag	0	D	155	OM1 ~644		a confirmar
+hd2750	3	1736	1736	Surto mineiro em Coimbra e Aveiro	Há em Portugal um surto de exploração mineira nas zonas de Coimbra e Aveiro.	factory	0	D	155	OM1 592-593		a confirmar
+hd2751	3	1736	1736	Gusmão contra o Tratado de Methuen	Alexandre de Gusmão critica a aliança inglesa e o Tratado de Methuen e sugere uma aproximação à França.	scroll	0	D	155	OM1 ~526, ~552, 567; RR 477, 499; DE 440		a confirmar
+hd2753	3	1736	1736	«Ortografia da Língua Portuguesa»	O padre Luís Caetano de Lima publica uma «Ortografia da Língua Portuguesa».	book	0	D	155	DE 18, 250, 440, 442		a confirmar
+hd2754	3	1737	1737	Jesuítas degolados em Tonquim	Vários jesuítas são executados em Tonquim depois de julgados por um tribunal local.	church	0	D	155	OM1 470, ~472, 473	O livro chama a Tonquim província chinesa; fica no norte do atual Vietname.	a confirmar
+hd2755	3	1737	1737	Cometa visto em Lisboa	Os habitantes de Lisboa observam um cometa no céu.	stars	0	D	155	M3 411; RR 506		a confirmar
+hd2756	3	1737	1737	Convenção de paz com Espanha	Portugal e Espanha assinam uma convenção que encerra o incidente diplomático de 1735.	scroll	0	D	155	RR 490; DE 197		a confirmar
+hd2757	3	1737	1737	Reatadas as relações com França	Portugal e a França restabelecem as relações diplomáticas, interrompidas por uma questão de protocolo.	scroll	0	D	155	OM1 567; DE 440		a confirmar
+hd2758	3	1737	1737	D. Luís da Cunha embaixador em Paris	D. Luís da Cunha é nomeado embaixador de Portugal em Paris.	scroll	0	D	155	DE 10, 310, ~441, 442; OM1 ~552, ~553		a confirmar
 hd2759	3	1737	1737	Fim da guerra no Prata	Terminam os combates entre portugueses e espanhóis na região do rio da Prata.	scroll	0	D	155	HG 1680; DE ~229; OM1 ~609, 610; RR 490		auto
-hd2760	3	1737	1737	Manufatura de couros em Lisboa	Abre em Lisboa uma nova fábrica dedicada ao trabalho dos couros.	factory	0	D	155			a confirmar
+hd2760	3	1737	1737	Manufatura de couros em Lisboa	Abre em Lisboa uma nova fábrica dedicada ao trabalho dos couros.	factory	0	D	155	OM1 ~522; RR 562		a confirmar
 hd2761	3	1737	1737	«Guerras do Alecrim e Manjerona»	Sobe à cena «Guerras do Alecrim e Manjerona», a peça mais famosa de António José da Silva.	book	0	D	155	HG 1680; DE 21, 228, ~229, 270, 442		auto
 hd2762	3	1737	1737	Teoria das marés de Castro Sarmento	Jacob de Castro Sarmento publica a «Teórica Verdadeira das Marés», segundo as ideias de Newton.	book	0	D	155	DE 213; OM1 ~553		auto
-hd2763	3	1737	1737	Tratados do padre Bernardes	Saem impressos os «Tratados Vários» do padre Manuel Bernardes.	book	0	D	155			a confirmar
-hd2764	3	1738	1738	Carvalho e Melo familiar do Santo Ofício	Sebastião José de Carvalho e Melo recebe o título de familiar do Santo Ofício.	scroll	0	D	156	RR 559, 1182		a confirmar
-hd2765	3	1738	1738	Armada contra os corsários mouros	Navios da Armada Real largam de Lisboa para perseguir os corsários que atacavam a costa.	ship	0	D	156			a confirmar
-hd2766	3	1738	1738	Lotaria da Misericórdia de Lisboa	A Santa Casa da Misericórdia de Lisboa cria uma lotaria.	coin	0	D	156	OM1 ~265	Data a rever: a lotaria da Misericórdia de Lisboa é de 1783. Data a rever: a lotaria da Misericórdia de Lisboa costuma ser datada de 1783.	a confirmar
-hd2767	3	1738	1738	Instruções de D. Luís da Cunha	O diplomata D. Luís da Cunha escreve a Azevedo Coutinho sobre a crise económica do reino.	book	0	D	156	DE 310; RR 477, 483		a confirmar
-hd2768	3	1738	1738	Ericeira escreve sobre a moeda	O 4.º conde da Ericeira publica uma memória sobre o valor da moeda portuguesa.	book	0	D	156	OM1 ~556		a confirmar
-hd2769	3	1738	1738	«Precipício de Faetonte»	Representa-se o «Precipício de Faetonte», a última peça de António José da Silva.	book	0	D	156	DE 228-229, 270		a confirmar
+hd2763	3	1737	1737	Tratados do padre Bernardes	Saem impressos os «Tratados Vários» do padre Manuel Bernardes.	book	0	D	155	DE 213, 442		a confirmar
+hd2764	3	1738	1738	Carvalho e Melo familiar do Santo Ofício	Sebastião José de Carvalho e Melo recebe o título de familiar do Santo Ofício.	scroll	0	D	156	RR 334, 496, 559, 1182; DE 110		a confirmar
+hd2765	3	1738	1738	Armada contra os corsários mouros	Navios da Armada Real largam de Lisboa para perseguir os corsários que atacavam a costa.	ship	0	D	156	M3 35; M2 388		a confirmar
+hd2766	3	1738	1738	Lotaria da Misericórdia de Lisboa	A Santa Casa da Misericórdia de Lisboa cria uma lotaria.	coin	0	D	156	OM1 ~265; M3 184, 188; RR 1174; M8 ~327	Data a rever: a lotaria da Misericórdia de Lisboa é de 1783. Data a rever: a lotaria da Misericórdia de Lisboa costuma ser datada de 1783.	a confirmar
+hd2767	3	1738	1738	Instruções de D. Luís da Cunha	O diplomata D. Luís da Cunha escreve a Azevedo Coutinho sobre a crise económica do reino.	book	0	D	156	DE 10, 126, 310; RR 477, 483; OM1 ~553		a confirmar
+hd2768	3	1738	1738	Ericeira escreve sobre a moeda	O 4.º conde da Ericeira publica uma memória sobre o valor da moeda portuguesa.	book	0	D	156	OM1 ~530, 532, ~556; RR 473; DE 251		a confirmar
+hd2769	3	1738	1738	«Precipício de Faetonte»	Representa-se o «Precipício de Faetonte», a última peça de António José da Silva.	book	0	D	156	DE 228-229, 228, ~229, 270, 442		a confirmar
 hd2770	3	1739	1739	Lei dos Tratamentos	Uma lei define quem pode ser tratado por «excelência» e por «senhoria».	scroll	0	D	156	M4 300, 334, 336, 368; RR 480, 481		auto
-hd2772	3	1739	1739	Carvalho e Melo em Londres	Carvalho e Melo entrega as credenciais como representante de Portugal em Inglaterra.	scroll	0	D	156			a confirmar
+hd2772	3	1739	1739	Carvalho e Melo em Londres	Carvalho e Melo entrega as credenciais como representante de Portugal em Inglaterra.	scroll	0	D	156	RR 496; DE 94, 116		a confirmar
 hd2773	3	1739	1739	Produtos do Oriente só em navios portugueses	A Alfândega de Lisboa deixa de despachar mercadorias do Oriente que não venham em navios portugueses.	ship	0	D	156	FA5 381; OM1 ~640		auto
-hd2774	3	1739	1739	Proibida a sola estrangeira	Um decreto volta a impedir o uso de sola e couros curtidos vindos do estrangeiro.	scroll	0	D	156			a confirmar
+hd2774	3	1739	1739	Proibida a sola estrangeira	Um decreto volta a impedir o uso de sola e couros curtidos vindos do estrangeiro.	scroll	0	D	156	OM1 ~520, ~522		a confirmar
 hd2775	3	1739	1739	Perda de Baçaim	Os maratas conquistam Baçaim, e Portugal perde a Província do Norte da Índia, exceto Damão e Diu.	flag	0	D	156	M8 ~322; OM1 ~640; DE 205; RR 309, 487; M4 363		auto
-hd2776	3	1739	1739	Franceses cobiçam Bissau	A França tenta tomar algumas zonas de Bissau, na costa da Guiné.	ship	0	D	156			a confirmar
-hd2777	3	1739	1739	António José da Silva executado	Condenado pela Inquisição, António José da Silva, o Judeu, morre num auto de fé em Lisboa.	flame	0	D	156	DE 228, 270		a confirmar
-hd2778	3	1739	1739	Sismo em Portimão	Tremores de terra abalam Portimão, no Algarve.	quake	0	D	156			a confirmar
-hd2779	3	1739	1739	Solar de Mateus	É construído o Solar de Mateus, perto de Vila Real.	palace	0	D	156	DE 27		a confirmar
+hd2776	3	1739	1739	Franceses cobiçam Bissau	A França tenta tomar algumas zonas de Bissau, na costa da Guiné.	ship	0	D	156	OM1 ~629		a confirmar
+hd2777	3	1739	1739	António José da Silva executado	Condenado pela Inquisição, António José da Silva, o Judeu, morre num auto de fé em Lisboa.	flame	0	D	156	DE 228, ~229, 270, 442; RR 559		a confirmar
+hd2778	3	1739	1739	Sismo em Portimão	Tremores de terra abalam Portimão, no Algarve.	quake	0	D	156	M3 216		a confirmar
+hd2779	3	1739	1739	Solar de Mateus	É construído o Solar de Mateus, perto de Vila Real.	palace	0	D	156	DE 27, ~177, 335; RR 474, 616		a confirmar
 hd2780	3	1739	1739	Memórias dos Grandes de Portugal	António Caetano de Sousa publica um livro de memórias sobre as famílias dos Grandes do reino.	book	0	D	156	M2 299; M4 300, 329; RR 481; TG 137; DE 250; OM1 ~556		auto
 hd2782	3	1740	1740	«O Expresso da Corte»	Começa a sair em Lisboa «O Expresso da Corte», semanário de notícias e curiosidades.	paper	0	D	156	M4 10; OM1 ~558, ~637; HG 1717; DE 205; RR 478, 480		auto
 hd2783	3	1740	1740	Cadeiras de Leis em Coimbra	São nomeados professores para várias cadeiras da Faculdade de Leis de Coimbra.	book	0	D	156	DE 286; FA5 50; M4 163, 386, 387; OM1 ~405, ~560		auto
-hd2784	3	1740	1740	Visita do conde de Chavigny	O novo enviado francês, conde de Chavigny, visita o secretário de Estado conforme o protocolo português.	scroll	0	D	156			a confirmar
+hd2784	3	1740	1740	Visita do conde de Chavigny	O novo enviado francês, conde de Chavigny, visita o secretário de Estado conforme o protocolo português.	scroll	0	D	156	RR 478, 480		a confirmar
 hd2785	3	1740	1740	Maratas tomam Chaul	Os maratas apoderam-se de Chaul e das aldeias que dependiam de Damão.	flag	0	D	156	OM1 641; RR 487; DE 205; M3 46-47		auto
-hd2786	3	1740	1740	Igreja do Senhor Jesus da Pedra	Óbidos vê arrancar as obras do santuário do Senhor Jesus da Pedra.	church	0	D	156			a confirmar
-hd2787	3	1740	1740	Campanha pela sesta em Lisboa	Em Lisboa defende-se publicamente o hábito de descansar depois do almoço.	scroll	0	D	156			a confirmar
+hd2786	3	1740	1740	Igreja do Senhor Jesus da Pedra	Óbidos vê arrancar as obras do santuário do Senhor Jesus da Pedra.	church	0	D	156	RR 329, 474, 478, 480		a confirmar
+hd2787	3	1740	1740	Campanha pela sesta em Lisboa	Em Lisboa defende-se publicamente o hábito de descansar depois do almoço.	scroll	0	D	156	OM1 ~514		a confirmar
 hd2788	3	1741	1741	Privilégios à fábrica de vidros de Coina	A fábrica de vidros de Coina recebe privilégios da coroa.	factory	0	D	156	FA5 358; M4 84; DE 257, 258		auto
-hd2789	3	1741	1741	Mercúrio Político e Histórico	Começa a publicar-se o periódico «Mercúrio Político e Histórico».	paper	0	D	156	OM1 ~558		a confirmar
-hd2790	3	1741	1741	Fim da Gazeta de Lisboa Ocidental	Deixa de sair a «Gazeta de Lisboa Ocidental».	paper	0	D	156	OM1 ~558; RR 1181		a confirmar
+hd2789	3	1741	1741	Mercúrio Político e Histórico	Começa a publicar-se o periódico «Mercúrio Político e Histórico».	paper	0	D	156	OM1 ~409, ~558; RR 472; DE 438		a confirmar
+hd2790	3	1741	1741	Fim da Gazeta de Lisboa Ocidental	Deixa de sair a «Gazeta de Lisboa Ocidental».	paper	0	D	156	OM1 ~558; RR 478, 480, 1181; DE 444		a confirmar
 hd2791	3	1741	1741	Fundado o Colégio da Patriarcal	É criado o Colégio da Patriarcal, em Lisboa.	church	0	D	156	M8 ~322; RR 478, 480, 1181; M4 261, 262, 328; DE 122, 254		auto
 hd2792	3	1741	1741	Cartas do Cavaleiro de Oliveira	O Cavaleiro de Oliveira publica um volume de cartas.	book	0	D	156	DE ~53, 54, ~55; M4 28, 29; OM1 ~553	Facto a confirmar: o livro diz «Cartas Femininas»; a obra conhecida é «Cartas Familiares».	auto
 hd2793	3	1741	1741	Suplemento da História dos Papas	João Evangelista publica um suplemento de cronologia dos papas, imperadores e reis da Europa.	book	0	D	156	OM1 ~556; DE 251		a confirmar
 hd2794	3	1741	1741	«Biblioteca Lusitana»	Sai o primeiro volume da «Biblioteca Lusitana», o dicionário de escritores portugueses de Diogo Barbosa Machado.	book	0	D	156	OM1 ~556; DE 230, 250, 442		auto
 hd2795	3	1741	1741	Carvalho e Melo e a ruína do comércio	Em Londres, Carvalho e Melo escreve as «Causas da Ruína do Comércio Português».	book	0	D	156	CH6 304; RR 496; DE 116		auto
-hd2796	3	1741	1741	Escadório do Bom Jesus de Braga	Prossegue a construção do escadório do santuário do Bom Jesus, em Braga.	church	0	D	156			a confirmar
-hd2797	3	1742	1742	Demarcação dos bairros de Lisboa	Um alvará fixa os limites dos bairros de Lisboa.	map	0	D	156	DE 311		a confirmar
-hd2798	3	1742	1742	D. João V fica paralisado	Atingido por uma doença grave, D. João V fica em parte paralisado.	crown	0	D	156	RR 474, 495		a confirmar
-hd2799	3	1742	1742	Rainha D. Maria Ana regente	Com o rei incapaz de governar, a rainha D. Maria Ana assume a regência.	crown	0	D	156	DE 174		a confirmar
-hd2800	3	1742	1742	D. João V nas Caldas	O rei passa um mês nas Caldas da Rainha à procura de cura.	crown	0	D	157	M3 187; RR 329		a confirmar
-hd2801	3	1742	1742	D. João V reconhece os Meninos de Palhavã	D. João V assume como seus três filhos ilegítimos, conhecidos como os Meninos de Palhavã.	crown	0	D	157	RR 512; DE 120		a confirmar
-hd2802	3	1742	1742	Morre Carlos Seixas	Morre em Lisboa o compositor e organista Carlos Seixas.	book	0	D	157	DE 219		a confirmar
-hd2803	3	1742	1742	«Orbe Celeste» de Madalena da Glória	A religiosa Sóror Madalena da Glória dá à estampa a obra «Orbe Celeste».	book	0	D	157			a confirmar
+hd2796	3	1741	1741	Escadório do Bom Jesus de Braga	Prossegue a construção do escadório do santuário do Bom Jesus, em Braga.	church	0	D	156	DE 132, 266		a confirmar
+hd2797	3	1742	1742	Demarcação dos bairros de Lisboa	Um alvará fixa os limites dos bairros de Lisboa.	map	0	D	156	DE 311; OM1 ~401, ~514		a confirmar
+hd2798	3	1742	1742	D. João V fica paralisado	Atingido por uma doença grave, D. João V fica em parte paralisado.	crown	0	D	156	RR 474, 484, 495, 512; TG 134		a confirmar
+hd2799	3	1742	1742	Rainha D. Maria Ana regente	Com o rei incapaz de governar, a rainha D. Maria Ana assume a regência.	crown	0	D	156	DE 94, 174; TG 117, 134; RR 478, 495		a confirmar
+hd2800	3	1742	1742	D. João V nas Caldas	O rei passa um mês nas Caldas da Rainha à procura de cura.	crown	0	D	157	M3 187, 426; RR 328-329, 329, 485		a confirmar
+hd2801	3	1742	1742	D. João V reconhece os Meninos de Palhavã	D. João V assume como seus três filhos ilegítimos, conhecidos como os Meninos de Palhavã.	crown	0	D	157	RR 498, 512; DE 120		a confirmar
+hd2802	3	1742	1742	Morre Carlos Seixas	Morre em Lisboa o compositor e organista Carlos Seixas.	book	0	D	157	DE 21, 219; OM1 ~557		a confirmar
+hd2803	3	1742	1742	«Orbe Celeste» de Madalena da Glória	A religiosa Sóror Madalena da Glória dá à estampa a obra «Orbe Celeste».	book	0	D	157	DE 368		a confirmar
 hd2804	3	1742	1742	A Velhice do padre Consciência	O padre Manuel Consciência publica «A Velhice Instruída e Destruída».	book	0	D	157			a confirmar
 hd2805	3	1743	1743	Prisão do maçon Jean Coustos	Jean Coustos, que dirigia uma loja maçónica em Lisboa, é detido.	scroll	0	D	157	FA5 66; RR 1181		auto
 hd2806	3	1743	1743	Carvalho e Melo volta de Londres	Sebastião de Carvalho e Melo regressa a Lisboa depois da missão diplomática em Londres.	ship	0	D	157	HG 1727; DE 116; RR 496		auto
-hd2807	3	1743	1743	Morre o conde da Ericeira	Morre o 4.º conde da Ericeira, grande erudito da corte de D. João V.	book	0	D	157	RR 473; DE 94		a confirmar
+hd2807	3	1743	1743	Morre o conde da Ericeira	Morre o 4.º conde da Ericeira, grande erudito da corte de D. João V.	book	0	D	157	RR 414, 468, 473; DE 94, 205, 249, 251, 368; OM1 ~556		a confirmar
 hd2809	3	1743	1743	Tábuas genealógicas dos reis	António Caetano de Sousa reúne em tábuas genealógicas a sucessão dos reis de Portugal.	book	0	D	157	DE 250, 442; OM1 ~556		auto
-hd2810	3	1743	1743	Repertório das Ordenações	Manuel Mendes de Castro publica um repertório das Ordenações do Reino.	book	0	D	157	M3 ~80		a confirmar
-hd2811	3	1743	1743	Obras de Duarte Ribeiro de Macedo	Saem num só conjunto os escritos de Duarte Ribeiro de Macedo, incluindo textos nunca publicados.	book	0	D	157	OM1 ~520; RR 468		a confirmar
+hd2810	3	1743	1743	Repertório das Ordenações	Manuel Mendes de Castro publica um repertório das Ordenações do Reino.	book	0	D	157	M3 ~80, 594-595; RR 1178; DE 178; OM1 ~402		a confirmar
+hd2811	3	1743	1743	Obras de Duarte Ribeiro de Macedo	Saem num só conjunto os escritos de Duarte Ribeiro de Macedo, incluindo textos nunca publicados.	book	0	D	157	OM1 ~520; RR 468; DE 94, 440		a confirmar
 hd2812	3	1743	1743	Palácio dos Governadores do Rio concluído	No Rio de Janeiro, fica pronto o palácio que serve de sede aos governadores.	palace	0	D	157	FA5 318; RR 576; DE 196; OM1 ~589		auto
-hd2813	3	1743	1743	Matriz da Póvoa de Varzim	Fica concluída a igreja matriz da Póvoa de Varzim.	church	0	D	157		Facto a confirmar: outras fontes dão 1743 como início das obras, concluídas anos depois.	a confirmar
-hd2814	3	1744	1744	Nova pauta de exportação	Uma nova pauta aduaneira fixa os direitos sobre os produtos que saem do reino, entre eles muitos tecidos nacionais.	coin	0	D	157	DE 94		a confirmar
-hd2816	3	1744	1744	Auto de fé contra maçons	Em Lisboa, um auto de fé condena 33 pessoas, homens e mulheres, acusadas de maçonaria.	flame	0	D	157			a confirmar
+hd2813	3	1743	1743	Matriz da Póvoa de Varzim	Fica concluída a igreja matriz da Póvoa de Varzim.	church	0	D	157	M2 317; DE 27, 308	Facto a confirmar: outras fontes dão 1743 como início das obras, concluídas anos depois.	a confirmar
+hd2814	3	1744	1744	Nova pauta de exportação	Uma nova pauta aduaneira fixa os direitos sobre os produtos que saem do reino, entre eles muitos tecidos nacionais.	coin	0	D	157	DE 94; RR 566, 1181		a confirmar
+hd2816	3	1744	1744	Auto de fé contra maçons	Em Lisboa, um auto de fé condena 33 pessoas, homens e mulheres, acusadas de maçonaria.	flame	0	D	157	RR 1181		a confirmar
 hd2817	3	1744	1744	Chafariz das Amoreiras	Começa a correr o Chafariz das Amoreiras, abastecido pelo Aqueduto das Águas Livres.	bridge	0	D	157	FA5 359; CH6 373; OM1 ~564; DE 442	Data a rever: a água do Aqueduto chegou às Amoreiras em 1748. Data a rever: a água do Aqueduto só chegou a Lisboa em 1748.	auto
-hd2818	3	1744	1744	Tratado da Esgrima de Martins Firme	Manuel Martins Firme dá à luz um tratado dedicado à esgrima.	book	0	D	157			a confirmar
+hd2818	3	1744	1744	Tratado da Esgrima de Martins Firme	Manuel Martins Firme dá à luz um tratado dedicado à esgrima.	book	0	D	157	OM1 ~560		a confirmar
 hd2820	3	1744	1744	«Lógica Racional» de Azevedo Fortes	Manuel de Azevedo Fortes publica uma lógica que ataca os métodos da escolástica.	book	0	D	157	M4 374; DE 250		auto
-hd2821	3	1745	1745	Incêndio na Ribeira das Naus	Na Ribeira das Naus, em Lisboa, o fogo deixa muitas casas em ruínas.	flame	0	D	158	DE 18		a confirmar
+hd2821	3	1745	1745	Incêndio na Ribeira das Naus	Na Ribeira das Naus, em Lisboa, o fogo deixa muitas casas em ruínas.	flame	0	D	158	DE 18, 283; M3 296, 298-299, 301, 430		a confirmar
 hd2822	3	1745	1745	Carvalho e Melo em Viena	D. João V envia Sebastião José de Carvalho e Melo a Viena, em missão diplomática especial.	scroll	0	D	158	RR 496; DE 116; CH6 463		auto
-hd2823	3	1745	1745	Regimento das fronteiras	A coroa publica um regimento para as fronteiras do reino.	map	0	D	158			a confirmar
-hd2824	3	1745	1745	Academia dos Aventureiros em Santarém	Nasce em Santarém a Academia dos Aventureiros, agremiação literária.	book	0	D	158	OM1 ~556; DE 251		a confirmar
-hd2826	3	1745	1745	Incêndio no Paço da Ribeira	Na noite de Natal, um grande fogo destrói parte do Paço Real da Ribeira, em Lisboa.	flame	0	D	158	DE 18		a confirmar
-hd2827	3	1745	1745	Antologia dos poetas latinos portugueses	Começa a sair o «Corpus Illustrium Poetarum Lusitanorum», reunião de poemas latinos de autores portugueses.	book	0	D	158			a confirmar
+hd2823	3	1745	1745	Regimento das fronteiras	A coroa publica um regimento para as fronteiras do reino.	map	0	D	158	DE ~57, 174, 266		a confirmar
+hd2824	3	1745	1745	Academia dos Aventureiros em Santarém	Nasce em Santarém a Academia dos Aventureiros, agremiação literária.	book	0	D	158	OM1 ~556, ~557; DE 250, 251		a confirmar
+hd2826	3	1745	1745	Incêndio no Paço da Ribeira	Na noite de Natal, um grande fogo destrói parte do Paço Real da Ribeira, em Lisboa.	flame	0	D	158	DE 18, 207, 241, 267, ~317; M3 430		a confirmar
+hd2827	3	1745	1745	Antologia dos poetas latinos portugueses	Começa a sair o «Corpus Illustrium Poetarum Lusitanorum», reunião de poemas latinos de autores portugueses.	book	0	D	158	DE 164; OM1 ~556; M3 360-361		a confirmar
 hd2829	3	1745	1745	«Mapa de Portugal» de Baptista de Castro	O padre João Baptista de Castro inicia a edição do «Mapa de Portugal, Antigo e Moderno».	book	0	D	158	M4 14, 25, 32, 39, 262		auto
-hd2830	3	1745	1745	Nasoni em Santo Ildefonso	No Porto, Nicolau Nasoni faz o retábulo principal da igreja de Santo Ildefonso.	church	0	D	158	DE 27, 364		a confirmar
+hd2830	3	1745	1745	Nasoni em Santo Ildefonso	No Porto, Nicolau Nasoni faz o retábulo principal da igreja de Santo Ildefonso.	church	0	D	158	DE 27, 168, 308, 364, 442		a confirmar
 hd2831	3	1745	1745	Ludovice e o altar de S. Domingos	João Frederico Ludovice desenha o altar principal da igreja de São Domingos, em Lisboa.	church	0	D	158	DE ~68, 168		auto
 3.71	3	1746	1746	O Verdadeiro Método de Estudar	Luís António Verney publica uma crítica demolidora do ensino da época e propõe novos métodos.	book	0	D	159	M4 343, 377, 378; OM1 ~553; RR 483; DE 323, 442; FA5 424		
 hd2832	3	1746	1746	Junta de Missões em São Paulo	Em São Paulo cria-se uma Junta de Missões para tratar dos assuntos dos índios.	church	0	D	158	HG 1514; OM1 ~586, ~633	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
 hd2833	3	1746	1746	Maria Bárbara, rainha de Espanha	Com a subida ao trono de Fernando VI, a filha de D. João V torna-se rainha de Espanha.	crown	0	D	159	RR 478, 490, 500; CH6 304; M4 413	Data a rever: Filipe V morreu e Fernando VI subiu ao trono a 9 de julho de 1746, não a 9 de junho.	auto
-hd2834	3	1746	1746	Casais açorianos levados para o Brasil	A coroa decide pagar a viagem aos casais dos Açores que queiram fixar-se no Brasil.	ship	0	D	159			a confirmar
+hd2834	3	1746	1746	Casais açorianos levados para o Brasil	A coroa decide pagar a viagem aos casais dos Açores que queiram fixar-se no Brasil.	ship	0	D	159	OM1 ~585, ~589, ~609, 610		a confirmar
 hd2835	3	1746	1746	Decisão de povoar Santa Catarina	O Conselho Ultramarino decide colonizar Santa Catarina, no sul do Brasil.	map	0	D	159	RR 491, 1181		auto
-hd2836	3	1746	1746	Academia dos Tirões Bracarenses	É fundada em Braga a academia literária dos Tirões Bracarenses.	book	0	D	159			a confirmar
+hd2836	3	1746	1746	Academia dos Tirões Bracarenses	É fundada em Braga a academia literária dos Tirões Bracarenses.	book	0	D	159	OM1 ~552, ~553, ~556		a confirmar
 hd2837	3	1746	1746	Querela do sigilismo	Estala a querela do sigilismo, um conflito religioso sobre o segredo da confissão.	church	0	D	159	M8 ~322; RR 1181; TG 138; M4 397; DE 217		auto
-hd2841	3	1746	1746	Memórias de viagem de Paris a Lisboa	Pedro de Aucourt e Padilha publica um relato histórico e geográfico de uma viagem de Paris até Lisboa.	book	0	D	160		Facto a confirmar: a ficha antiga atribuía a obra a Pedro de Azevedo Tojal; o livro indica Pedro de Aucourt e Padilha.	a confirmar
+hd2841	3	1746	1746	Memórias de viagem de Paris a Lisboa	Pedro de Aucourt e Padilha publica um relato histórico e geográfico de uma viagem de Paris até Lisboa.	book	0	D	160	RR 483; OM1 ~553	Facto a confirmar: a ficha antiga atribuía a obra a Pedro de Azevedo Tojal; o livro indica Pedro de Aucourt e Padilha.	a confirmar
 hd2842	3	1746	1746	Novo método de latim de Frei Manuel Monteiro	Frei Manuel Monteiro propõe um novo método para ensinar a gramática latina.	book	0	D	160	M3 360-361; TG 158; DE 58		a confirmar
 hd2843	3	1747	1747	Sagração da igreja das Necessidades	É consagrada a igreja do Palácio das Necessidades, em Lisboa.	church	0	D	160	DE 58		a confirmar
 hd2844	3	1747	1747	Catedral de Mariana concluída	Terminam as obras da catedral de Mariana, em Minas Gerais.	church	0	D	160	FA5 65; OM1 ~586, ~592		auto
-hd2845	3	1747	1747	Academia do Congresso dos Ocultos	No palácio do marquês de Alegrete, em Lisboa, forma-se a academia chamada Congresso dos Ocultos.	book	0	D	160			a confirmar
+hd2845	3	1747	1747	Academia do Congresso dos Ocultos	No palácio do marquês de Alegrete, em Lisboa, forma-se a academia chamada Congresso dos Ocultos.	book	0	D	160	DE 251, 312; RR 473, 482-483		a confirmar
 hd2846	3	1747	1747	Morte do cardeal da Mota	Morre o cardeal da Mota, que na prática chefiava o governo de D. João V.	church	0	D	160	M4 160, 415, 416; RR 484, 485, 495, 497; TG 138; DE 10		auto
-hd2847	3	1747	1747	Convenção postal com Espanha	Portugal e Espanha firmam um acordo sobre o correio entre os dois reinos.	paper	0	D	160			a confirmar
-hd2848	3	1747	1747	Começa o Palácio de Queluz	Arrancam as obras do Palácio de Queluz, perto de Lisboa.	palace	0	D	160	DE 31, 94, 134		a confirmar
+hd2847	3	1747	1747	Convenção postal com Espanha	Portugal e Espanha firmam um acordo sobre o correio entre os dois reinos.	paper	0	D	160	DE 97, 297, 376-377; RR 478, 491		a confirmar
+hd2848	3	1747	1747	Começa o Palácio de Queluz	Arrancam as obras do Palácio de Queluz, perto de Lisboa.	palace	0	D	160	DE 31, 94, 95, 133, 134; OM1 ~563, ~577		a confirmar
 hd2849	3	1747	1747	Capela de S. João Baptista em S. Roque	Na igreja de São Roque, em Lisboa, começa a montagem da capela de São João Baptista, vinda de Roma.	church	0	D	160	DE 168, 281; FA5 462; CH6 330; RR 479		auto
-hd2850	3	1747	1747	Cenáculo funda a Academia de Liturgia	Em Coimbra, Frei Manuel do Cenáculo cria uma academia dedicada à liturgia.	book	0	D	160	DE 18, 76, 118		a confirmar
+hd2850	3	1747	1747	Cenáculo funda a Academia de Liturgia	Em Coimbra, Frei Manuel do Cenáculo cria uma academia dedicada à liturgia.	book	0	D	160	DE 18, 76, 85, 118; RR 483		a confirmar
 hd2852	3	1747	1747	Elogios das Rainhas	D. José de Portugal publica elogios das rainhas casadas com os reis chamados João.	book	0	D	160	DE 133, 250		auto
-hd2853	3	1748	1748	Esquadra de cinco naus para a Índia	Cinco naus de guerra saem de Lisboa rumo à Índia para afirmar a soberania portuguesa.	ship	0	D	160			a confirmar
+hd2853	3	1748	1748	Esquadra de cinco naus para a Índia	Cinco naus de guerra saem de Lisboa rumo à Índia para afirmar a soberania portuguesa.	ship	0	D	160	DE 205; OM1 ~640, ~641; RR 487, 582		a confirmar
 hd2854	3	1748	1748	Criada a capitania de Mato Grosso	A coroa cria a capitania de Mato Grosso, no interior do Brasil.	map	0	D	160	OM1 ~585, ~592; RR 491, 1181		auto
-hd2855	3	1748	1748	Primeira pedra do Colégio de S. Paulo	Em Coimbra, é lançada a primeira pedra do Real Colégio de São Paulo.	book	0	D	160	OM1 ~405		a confirmar
+hd2855	3	1748	1748	Primeira pedra do Colégio de S. Paulo	Em Coimbra, é lançada a primeira pedra do Real Colégio de São Paulo.	book	0	D	160	OM1 ~272, ~405, ~560; DE ~317		a confirmar
 hd2856	3	1748	1748	Igreja dos Clérigos aberta	A igreja dos Clérigos, no Porto, abre ao culto.	church	0	D	160	CH5 629; DE 27, 364, 442		auto
 hd2857	3	1748	1748	D. João V, Rei Fidelíssimo	O papa Bento XIV atribui a D. João V e aos seus sucessores o título de Fidelíssimo.	crown	0	D	160	M8 ~322; RR 478, 479; TG 119, 120; FA5 95; M4 414; DE 206		auto
 hd2858	3	1748	1748	Fábrica de vidro vai para a Marinha Grande	A manufatura de vidros sai de Coina e instala-se na Marinha Grande.	factory	0	D	160	M4 ~84, 88; DE 257; FA5 359; RR 567		auto
-hd2859	3	1748	1748	Concluídos os Sermões de Vieira	Termina a edição dos «Sermões» do padre António Vieira.	book	0	D	160			a confirmar
+hd2859	3	1748	1748	Concluídos os Sermões de Vieira	Termina a edição dos «Sermões» do padre António Vieira.	book	0	D	160	RR 471, 473; OM1 ~398, ~410; DE 217, 291		a confirmar
 hd2860	3	1748	1748	Arte Poética de Cândido Lusitano	O padre Francisco José Freire, sob o nome de Cândido Lusitano, publica a sua «Arte Poética».	book	0	D	160	TG 136; DE 58, 323; OM1 ~556		auto
 hd2861	3	1748	1748	Testamento Político de D. Luís da Cunha	O diplomata D. Luís da Cunha redige conselhos ao príncipe D. José, o «Testamento Político».	book	0	D	160	FA4 287; M4 ~183, 415, 417; RR 497		auto
 hd2862	3	1749	1749	Morte de Azevedo Fortes	Morre o engenheiro-mor Manuel de Azevedo Fortes, autor de várias obras.	bridge	0	D	160	CH7 599; M4 374; DE 250		auto
 hd2863	3	1749	1749	Proibida a exportação de trapo	Um alvará impede a saída de trapo do reino, para abastecer a fábrica de papel da Lousã.	paper	0	D	160	FA5 336; M4 84; M7 ~30		auto
-hd2864	3	1749	1749	Pragmática de 1749 contra o luxo	Uma lei pragmática proíbe roupa branca bordada e tecidos de seda estrangeiros.	scroll	0	D	160			a confirmar
-hd2865	3	1749	1749	Quatro mil açorianos para Santa Catarina	É adjudicado o contrato para levar quatro mil colonos dos Açores até à ilha de Santa Catarina.	ship	0	D	160			a confirmar
-hd2866	3	1749	1749	Morre D. Luís da Cunha	O diplomata D. Luís da Cunha morre em Paris.	scroll	0	D	160	OM1 ~552, ~553		a confirmar
+hd2864	3	1749	1749	Pragmática de 1749 contra o luxo	Uma lei pragmática proíbe roupa branca bordada e tecidos de seda estrangeiros.	scroll	0	D	160	DE 126; OM1 ~526; RR 497; M3 363		a confirmar
+hd2865	3	1749	1749	Quatro mil açorianos para Santa Catarina	É adjudicado o contrato para levar quatro mil colonos dos Açores até à ilha de Santa Catarina.	ship	0	D	160	OM1 610, ~626		a confirmar
+hd2866	3	1749	1749	Morre D. Luís da Cunha	O diplomata D. Luís da Cunha morre em Paris.	scroll	0	D	160	OM1 ~552, ~553; DE 10, 310, 312; RR 477, 483		a confirmar
 hd2867	3	1749	1749	Plenos poderes a Vila Nova da Cerveira	O visconde de Vila Nova da Cerveira recebe autorização para negociar os limites do Brasil com Espanha.	scroll	0	D	160	RR 490, 491, 497, 498, 500, 1181; OM1 610		auto
 hd2868	3	1749	1749	Criada a capitania de Goiás	Surge a capitania de Goiás, no Brasil, com sede em Vila Boa.	map	0	D	160	M8 ~322; RR 1181; OM1 ~585, ~592	Data a rever: a capitania foi criada em 1748 e o primeiro governador tomou posse em 1749.	auto
-hd2869	3	1749	1749	História da Inquisição de Frei Pedro Monteiro	Frei Pedro Monteiro lança a primeira parte de uma história da Inquisição portuguesa.	book	0	D	160	OM1 ~289		a confirmar
+hd2869	3	1749	1749	História da Inquisição de Frei Pedro Monteiro	Frei Pedro Monteiro lança a primeira parte de uma história da Inquisição portuguesa.	book	0	D	160	OM1 ~289, ~303, ~544; RR 333, 471, 1182		a confirmar
 hd2870	3	1749	1749	Primeiro jornal do Porto	Sai o «Zodíaco Lusitano», o primeiro periódico publicado no Porto.	paper	0	D	160			a confirmar
 hd2871	3	1749	1749	Pareceres de Vaz de Carvalho e Almeida e Carvalho	Dois magistrados propõem medidas para a economia: um aposta na agricultura, outro no protecionismo.	book	0	D	161			a confirmar
 hd2872	3	1749	1749	Discurso de Nicolau Xavier da Silva	O desembargador Nicolau Xavier da Silva escreve em defesa das leis contra o luxo.	book	0	D	161	FA5 360; M4 84, 412; RR 468		auto
