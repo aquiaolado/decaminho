@@ -2889,55 +2889,55 @@ hd3234	3	1772	1772	Chegada da «Nau dos Quintos»	A «Nau dos Quintos» aporta e
 hd3235	3	1772	1772	Serralharia de Schiappa em Pernes	Pietro Schiappa recebe licença para fundar uma fábrica de serralharia em Pernes.	factory	0	D	176			a confirmar
 hd3238	3	1772	1772	Morte de Barbosa Machado	Morre Diogo Barbosa Machado, autor da «Biblioteca Lusitana».	book	0	D	176	CH7 619; OM1 ~556; DE 250; M4 31		auto
 hd3239	3	1772	1772	Estatutos do Colégio Real de Mafra	O Colégio Real de Mafra recebe estatutos.	book	0	D	176	OM1 ~564, ~566; M4 368, 379, 414; RR 1181		auto
-hd3240	3	1772	1772	Maranhão separado do Pará	Um decreto volta a separar o Maranhão do Pará, no norte do Brasil.	map	0	D	176			a confirmar
+hd3240	3	1772	1772	Maranhão separado do Pará	Um decreto volta a separar o Maranhão do Pará, no norte do Brasil.	map	0	D	176	OM1 ~586		a confirmar
 hd3241	3	1772	1772	Francisco de Lemos, reformador da universidade	D. Francisco de Lemos é nomeado reformador e reitor da Universidade de Coimbra.	book	0	D	176	M4 383, 384, 385, 386; DE 118		auto
-hd3242	3	1772	1772	Reforma da Inquisição	O governo de Pombal reforma o tribunal do Santo Ofício.	church	0	D	176			a confirmar
+hd3242	3	1772	1772	Reforma da Inquisição	O governo de Pombal reforma o tribunal do Santo Ofício.	church	0	D	176	OM1 ~545		a confirmar
 hd3243	3	1772	1772	Criação do Subsídio Literário	Um imposto sobre o vinho, a aguardente e o vinagre passa a pagar os professores régios.	coin	0	D	176	M4 ~104, 166, 194, 380, 382; M5 665; TG 158, 159, 197; FA5 428	Data a rever: a carta de lei do Subsídio Literário costuma ser datada de 10 de novembro de 1772, não 10 de setembro.	auto
 hd3244	3	1772	1772	Fábricas de chapéus em Porto e Lisboa	São autorizadas duas fábricas de chapéus finos, uma no Porto e outra em Lisboa.	factory	0	D	176			a confirmar
 hd3245	3	1772	1772	Colégio das Artes na universidade	O Colégio das Artes é integrado na Universidade de Coimbra.	book	0	D	176	TG 160; OM1 ~272; M3 390, 402-403, 539; DE 306; RR 337		auto
 hd3246	3	1772	1772	Sé Nova de Coimbra	A igreja do antigo colégio dos jesuítas de Coimbra passa a ser a Sé Nova.	church	0	D	176	M4 375; OM1 ~412, ~560; FA4 358; CH7 83; M3 148, 465; DE 132, 167, 284		auto
 hd3247	3	1772	1772	Reforma dos estudos menores	Uma lei cria centenas de lugares de professor de primeiras letras em todo o reino.	book	0	D	176	M4 375, 380; OM1 ~566; TG 158, 159; CH7 148		auto
 hd3248	3	1772	1772	Morte de Correia Garção	Morre Pedro António Correia Garção, o poeta mais prestigiado da Arcádia Lusitana.	book	0	D	176	DE 270, 444; OM1 ~556, ~558		auto
-hd3250	3	1772	1772	«Dona Inês de Castro» de Nicolau Luís	Nicolau Luís da Silva escreve a peça «Dona Inês de Castro».	book	0	D	176			a confirmar
+hd3250	3	1772	1772	«Dona Inês de Castro» de Nicolau Luís	Nicolau Luís da Silva escreve a peça «Dona Inês de Castro».	book	0	D	176	DE 270		a confirmar
 3.34	3	1773	1773	Fim dos cristãos-novos	Acaba por lei a distinção entre cristãos-velhos e cristãos-novos.	scroll	1	D	177	OM1 ~544, ~545; RR 559, 1182		
 hd3252	3	1773	1773	Tabernas só com estalagem	Um alvará obriga quem quiser abrir taberna a construir também uma estalagem.	grapes	0	D	176			a confirmar
 hd3253	3	1773	1773	Companhia das Pescas do Algarve	Um alvará funda a companhia régia que vai explorar as pescas algarvias.	ship	0	D	177	OM1 ~207, ~529; DE 307, 308, 414; RR 563, 585		auto
-hd3254	3	1773	1773	Reforma territorial do Algarve	O governo reorganiza as divisões territoriais e judiciais do Algarve.	map	0	D	177			a confirmar
+hd3254	3	1773	1773	Reforma territorial do Algarve	O governo reorganiza as divisões territoriais e judiciais do Algarve.	map	0	D	177	DE 308		a confirmar
 hd3256	3	1773	1773	Criação do Almirantado	É criado o Almirantado para dirigir a marinha de guerra.	ship	0	D	177			a confirmar
 hd3257	3	1773	1773	Instrumentos científicos em Coimbra	A universidade de Coimbra recebe máquinas e aparelhos para o ensino da física e da astronomia.	book	0	D	177			a confirmar
-hd3258	3	1773	1773	Auto de fé em Goa	Em Goa, a Inquisição sentencia 124 pessoas num auto de fé.	flame	0	D	177			a confirmar
-hd3259	3	1773	1773	Fim da «limpeza de sangue»	São abolidos os atestados de «limpeza de sangue» e queimados os registos dos cristãos-novos.	scroll	0	D	177			a confirmar
+hd3258	3	1773	1773	Auto de fé em Goa	Em Goa, a Inquisição sentencia 124 pessoas num auto de fé.	flame	0	D	177	OM1 ~643		a confirmar
+hd3259	3	1773	1773	Fim da «limpeza de sangue»	São abolidos os atestados de «limpeza de sangue» e queimados os registos dos cristãos-novos.	scroll	0	D	177	M4 ~21		a confirmar
 hd3261	3	1773	1773	Fábricas de chapéus em Sobral e Porto	Dois alvarás permitem abrir fábricas de chapéus finos no Porto e em Sobral.	factory	0	D	177	M4 ~1, 84, 85, 88, 89; CH7 130		auto
-hd3262	3	1773	1773	Morte de Cândido Lusitano	Morre o padre Francisco José Freire, poeta e teórico conhecido como Cândido Lusitano.	book	0	D	177			a confirmar
+hd3262	3	1773	1773	Morte de Cândido Lusitano	Morre o padre Francisco José Freire, poeta e teórico conhecido como Cândido Lusitano.	book	0	D	177	DE 58, 323		a confirmar
 hd3263	3	1773	1773	Fábrica de lanifícios em Cascais	Um alvará cria em Cascais uma fábrica de tecidos de lã.	factory	0	D	177			a confirmar
 hd3264	3	1773	1773	Lei de defesa da propriedade agrícola	Uma carta de lei protege a propriedade agrícola e incentiva o seu bom aproveitamento.	grapes	0	D	177			a confirmar
-hd3265	3	1773	1773	Extinção da Companhia de Jesus	O papa Clemente XIV extingue a Companhia de Jesus em todo o mundo católico.	church	0	D	177			a confirmar
+hd3265	3	1773	1773	Extinção da Companhia de Jesus	O papa Clemente XIV extingue a Companhia de Jesus em todo o mundo católico.	church	0	D	177	RR 516; OM1 ~543		a confirmar
 hd3266	3	1773	1773	Portimão com foro de cidade	Vila Nova de Portimão recebe o título de cidade, segundo o livro.	castle	0	D	177	FA5 37; M3 35, 232-233, 238, 262-263, 295	Data a rever: Portimão só foi elevada a cidade em 1924.	auto
 hd3267	3	1773	1773	Fábrica de linho em Alcobaça	Um alvará funda em Alcobaça uma fábrica régia de tecidos de linho.	factory	0	D	177			a confirmar
 hd3268	3	1773	1773	Porcos proibidos nas ruas de Lisboa	Proíbe-se que os porcos andem soltos pelas ruas de Lisboa.	scroll	0	D	177			a confirmar
-hd3269	3	1773	1773	Mais escolas menores	São criadas mais 47 cadeiras nas Escolas Menores, num total de 526.	book	0	D	177			a confirmar
+hd3269	3	1773	1773	Mais escolas menores	São criadas mais 47 cadeiras nas Escolas Menores, num total de 526.	book	0	D	177	OM1 561		a confirmar
 hd3270	3	1773	1773	Afastamento de Seabra da Silva	Uma intriga na corte leva ao afastamento de José Seabra da Silva.	crown	0	D	177	M8 324; DE 118, ~215; M4 124, 160, 417, 418	Os outros livros falam disto perto de um ano depois; confirmar a data. Data a rever: Seabra da Silva foi demitido em janeiro de 1774.	auto
 hd3271	3	1773	1773	«Escola Moral» de Camacho de Aboim	Diogo Guerreiro Camacho de Aboim publica a «Escola Moral, Política, Cristã e Jurídica».	book	0	D	177	M4 117, 124, ~125, 334		auto
-hd3272	3	1773	1773	Laboratório Químico de Coimbra	A Universidade de Coimbra ganha laboratórios de química, fruto da reforma pombalina.	book	0	D	177			a confirmar
-hd3273	3	1773	1773	Demolição do castelo de Coimbra	Começa a ser deitado abaixo o castelo de Coimbra, na alta da cidade.	castle	0	D	177			a confirmar
+hd3272	3	1773	1773	Laboratório Químico de Coimbra	A Universidade de Coimbra ganha laboratórios de química, fruto da reforma pombalina.	book	0	D	177	M4 ~375; DE 31		a confirmar
+hd3273	3	1773	1773	Demolição do castelo de Coimbra	Começa a ser deitado abaixo o castelo de Coimbra, na alta da cidade.	castle	0	D	177	M4 ~375		a confirmar
 hd3274	3	1774	1774	Reforma do governo da Índia	Uma carta de lei muda a administração do Estado da Índia e suprime a Relação de Goa.	scroll	0	D	177	M4 ~165; M3 46-47, 82-83		auto
 hd3275	3	1774	1774	Isenção para tecidos de algodão	As importações de tecidos de algodão ficam livres de direitos durante dez anos.	factory	0	D	178			a confirmar
 hd3276	3	1774	1774	Paz com Marrocos	D. José e o sultão de Marrocos assinam um tratado de paz.	scroll	0	D	178			a confirmar
-hd3277	3	1774	1774	Extinção da Inquisição de Goa	Pombal manda extinguir o tribunal da Inquisição de Goa.	church	0	D	178			a confirmar
-hd3278	3	1774	1774	Criação do bispado de Aveiro	O papa Clemente XIV cria a diocese de Aveiro.	church	0	D	178			a confirmar
+hd3277	3	1774	1774	Extinção da Inquisição de Goa	Pombal manda extinguir o tribunal da Inquisição de Goa.	church	0	D	178	RR 582; OM1 ~643		a confirmar
+hd3278	3	1774	1774	Criação do bispado de Aveiro	O papa Clemente XIV cria a diocese de Aveiro.	church	0	D	178	OM1 ~537; OM2 40		a confirmar
 hd3279	3	1774	1774	Prisão de Seabra da Silva	José Seabra da Silva, colaborador próximo de Pombal, cai em desgraça e é preso.	crown	0	D	178	M4 160, 161, 417, 420; RR 589; DE ~215, 216		auto
-hd3280	3	1774	1774	Fundação de Vila Real de Santo António	Pombal funda Vila Real de Santo António, na foz do Guadiana, junto à fronteira.	castle	0	D	178			a confirmar
-hd3281	3	1774	1774	Maranhão e Piauí separados do Pará	As capitanias do Maranhão e do Piauí deixam de depender do Pará.	map	0	D	178			a confirmar
+hd3280	3	1774	1774	Fundação de Vila Real de Santo António	Pombal funda Vila Real de Santo António, na foz do Guadiana, junto à fronteira.	castle	0	D	178	DE 307; M4 ~264		a confirmar
+hd3281	3	1774	1774	Maranhão e Piauí separados do Pará	As capitanias do Maranhão e do Piauí deixam de depender do Pará.	map	0	D	178	OM1 ~586; RR 647		a confirmar
 hd3282	3	1774	1774	Fábrica régia de linhos	Um alvará cria uma nova fábrica régia de linhos.	factory	0	D	178			a confirmar
 hd3283	3	1774	1774	Fábrica de botões em Lisboa	A coroa funda em Lisboa uma fábrica de botões de casquinha.	factory	0	D	178			a confirmar
 hd3284	3	1774	1774	Reforma da organização judiciária	Uma lei reorganiza o funcionamento dos tribunais e da justiça.	scroll	0	D	178			a confirmar
-hd3285	3	1774	1774	Regimento pombalino da Inquisição	Um novo regimento faz da Inquisição um simples tribunal político ao serviço do Estado.	church	0	D	178			a confirmar
+hd3285	3	1774	1774	Regimento pombalino da Inquisição	Um novo regimento faz da Inquisição um simples tribunal político ao serviço do Estado.	church	0	D	178	OM1 ~545; DE 260		a confirmar
 hd3286	3	1774	1774	Direitos iguais para os naturais da Índia	Os naturais da Índia portuguesa passam a ter os mesmos direitos que os da metrópole.	scroll	0	D	178			a confirmar
-hd3287	3	1774	1774	Mattiazzi no Jardim Botânico de Coimbra	O botânico Júlio Mattiazzi vai para Coimbra trabalhar no novo Jardim Botânico.	grapes	0	D	178			a confirmar
+hd3287	3	1774	1774	Mattiazzi no Jardim Botânico de Coimbra	O botânico Júlio Mattiazzi vai para Coimbra trabalhar no novo Jardim Botânico.	grapes	0	D	178	OM1 561		a confirmar
 3.35	3	1775	1775	O rei a cavalo	É inaugurada a estátua de D. José no Terreiro do Paço.	palace	0	D	178	RR 516, 584; DE 120, 207, 308; FA4 422		
 hd3289	3	1775	1775	Limites aos privilégios da nobreza	Uma carta de lei começa a restringir a isenção da nobreza no pagamento da jugada.	coin	0	D	178			a confirmar
 hd3290	3	1775	1775	Leis sobre casamento e família	O governo publica legislação sobre o casamento e a família.	scroll	0	D	178			a confirmar
-hd3291	3	1775	1775	Primeira pedra da Candelária	No Rio de Janeiro, começam as obras da nova igreja de Nossa Senhora da Candelária.	church	0	D	178			a confirmar
+hd3291	3	1775	1775	Primeira pedra da Candelária	No Rio de Janeiro, começam as obras da nova igreja de Nossa Senhora da Candelária.	church	0	D	178	RR 576		a confirmar
 hd3293	3	1775	1775	Fábrica de papel de escrever	A coroa dá licença para se fabricar papel de escrita no reino.	paper	0	D	178			a confirmar
 hd3294	3	1775	1775	Fábrica de chitas em Azeitão	Um alvará cria em Azeitão uma fábrica de chitas, da sociedade Magalhães e Larche.	factory	0	D	178	M8 324; M4 85, 86; RR 1182		auto
 hd3295	3	1775	1775	Execução de João Baptista Pelle	João Baptista Pelle, apontado como autor de um atentado contra o marquês de Pombal, é executado em Lisboa.	flame	0	D	178			a confirmar
@@ -2955,12 +2955,12 @@ hd3306	3	1776	1776	Fábrica de limas em Pernes	O italiano Pietro Schiappa é aut
 hd3307	3	1776	1776	Fábrica de tapeçarias de Tavira	Um alvará autoriza a instalação de uma fábrica de tapeçarias em Tavira, no Algarve.	factory	0	D	179	DE 267, 308		auto
 hd3308	3	1776	1776	Fábrica de espelhos em Lisboa	A Coroa permite a abertura de uma fábrica de espelhos em Lisboa.	factory	0	D	179			a confirmar
 hd3309	3	1776	1776	Lei sobre a enfiteuse	Uma carta de lei distingue os contratos de emprazamento dos contratos de simples arrendamento.	scroll	0	D	179			a confirmar
-hd3310	3	1776	1776	Portos fechados aos rebeldes americanos	Portugal proíbe a entrada nos seus portos de navios das colónias inglesas da América em revolta.	ship	0	D	179			a confirmar
+hd3310	3	1776	1776	Portos fechados aos rebeldes americanos	Portugal proíbe a entrada nos seus portos de navios das colónias inglesas da América em revolta.	ship	0	D	179	RR 1182; TG 121		a confirmar
 hd3311	3	1776	1776	Novas fábricas no Porto e Lisboa	Em outubro, autorizam-se uma fábrica de fogo na Panasqueira, outra de botões no Porto e uma de limas em Lisboa.	factory	0	D	179			a confirmar
 hd3312	3	1776	1776	Regência de D. Mariana Vitória	Com D. José gravemente doente, a rainha D. Mariana Vitória passa a governar como regente.	crown	0	D	179			a confirmar
 hd3313	3	1776	1776	Pombal afastado do rei	D. José impede o marquês de Pombal de entrar na Câmara Real.	crown	0	D	179			a confirmar
 hd3314	3	1776	1776	População do Brasil em 1776	Calcula-se que o Brasil tenha cerca de 1 900 000 habitantes.	scroll	0	D	179			a confirmar
-hd3315	3	1776	1776	«O Circo», de Manuel de Figueiredo	O dramaturgo Manuel de Figueiredo escreve a peça de teatro «O Circo».	book	0	D	179			a confirmar
+hd3315	3	1776	1776	«O Circo», de Manuel de Figueiredo	O dramaturgo Manuel de Figueiredo escreve a peça de teatro «O Circo».	book	0	D	179	DE 270; OM1 ~557		a confirmar
 hd3316	3	1776	1776	Cutelaria régia em Lisboa	Um contrato do rei prevê a criação em Lisboa de uma fábrica de cutelaria, depois entregue a António João Chalter.	factory	0	D	179	M4 85, 89, 236; RR 585		auto
 hd3317	3	1776	1776	Fábrica régia de relógios	A Coroa funda em Lisboa uma fábrica de relógios, que depois passa para António Durand.	factory	0	D	179			a confirmar
 3.36	3	1777	1777	A Viradeira	Morre D. José, sobe ao trono D. Maria I e Pombal cai em desgraça.	crown	1	D	180	OM1 ~575, 610; RR 460, 519, 584, 586, 1182; HG 1727; DE 103, 117; TG 151, 154; FA4 324, 390		
@@ -2975,7 +2975,7 @@ hd3327	3	1777	1777	Rendição da Colónia do Sacramento	A Colónia do Sacramento
 hd3328	3	1777	1777	Junta das Fábricas e Águas Livres	Nasce uma junta para administrar as Fábricas do Reino e as Águas Livres de Lisboa.	factory	0	D	180	M4 ~85; RR 567, 585; HG ?; TG 165; DE 385, 442, 448; OM1 ~564		auto
 hd3330	3	1777	1777	Seabra da Silva ilibado	José Seabra da Silva, antigo secretário de Estado desterrado em Angola, é declarado inocente.	scroll	0	D	180	M4 160, 161, 417, 418, 420; RR 586, 589; DE 117, 118, ~215, 216; FA4 428		auto
 hd3331	3	1777	1777	Novo Regimento das Mercês	Sai um Novo Regimento das Mercês e Ribeiro Sanches escreve sobre as causas do atraso da agricultura.	scroll	0	D	180	M3 55; M4 70, ~104, 168, 303; OM1 ~596; RR 515; DE 178		auto
-hd3332	3	1778	1778	Academia Real de Fortificação	Surge a Academia Real de Fortificação, Artilharia e Desenho, escola de engenheiros militares.	castle	0	D	180		Data a rever: a Academia Real de Fortificação foi criada em 1790. Data a rever: a Academia Real de Fortificação foi criada em 1790, não em 1778.	a confirmar
+hd3332	3	1778	1778	Academia Real de Fortificação	Surge a Academia Real de Fortificação, Artilharia e Desenho, escola de engenheiros militares.	castle	0	D	180	M8 ~327; DE 448; OM2 51	Data a rever: a Academia Real de Fortificação foi criada em 1790. Data a rever: a Academia Real de Fortificação foi criada em 1790, não em 1778.	a confirmar
 hd3333	3	1778	1778	Fim da Companhia do Grão-Pará	Um decreto acaba com a Companhia Geral do Grão-Pará e Maranhão.	ship	0	D	180			a confirmar
 hd3334	3	1778	1778	Tratado do Pardo	Portugal e Espanha assinam o tratado do Pardo, que encerra a guerra na América do Sul.	scroll	0	D	180	M5 17; RR 596, 1182; TG 121, 122; FA4 447; DE 197, 207; M8 ~309		auto
 hd3335	3	1778	1778	Relação de Goa restabelecida	O tribunal da Relação de Goa volta a funcionar.	scroll	0	D	180	OM1 ~642; M3 46-47, 82-83		auto
@@ -2987,29 +2987,29 @@ hd3340	3	1778	1778	Trinitários partem para Argel	Frades da Ordem da Santíssima
 hd3341	3	1778	1778	Regresso da Gazeta de Lisboa	A Gazeta de Lisboa volta a ser publicada.	paper	0	D	180			a confirmar
 hd3342	3	1778	1778	Sismo em Lisboa	Um tremor de terra é sentido na região de Lisboa.	quake	0	D	180			a confirmar
 hd3343	3	1778	1778	Escola de Fiação de Trás-os-Montes	Cria-se a Escola de Fiação de Trás-os-Montes.	factory	0	D	180	M4 10; M1 44; M3 284-285; DE 314, 385		auto
-hd3344	3	1778	1778	Magalhães e a máquina a vapor	João Jacinto de Magalhães recebe a missão de comprar em Londres uma máquina a vapor.	train	0	D	180			a confirmar
+hd3344	3	1778	1778	Magalhães e a máquina a vapor	João Jacinto de Magalhães recebe a missão de comprar em Londres uma máquina a vapor.	train	0	D	180	DE 314; OM1 ~553		a confirmar
 3.37	3	1779	1779	Academia das Ciências	É fundada em Lisboa a Academia Real das Ciências.	book	1	D	181	RR 587	Só confirmado em Rui Ramos.	
-hd3345	3	1779	1779	Criação da Aula de Pilotos	É fundada a Aula de Pilotos, destinada a ensinar a arte de navegar.	ship	0	D	180			a confirmar
-hd3346	3	1779	1779	Ano Bom entregue a Espanha	Cumprindo o Tratado do Pardo, Portugal cede a ilha de Ano Bom à Espanha.	flag	0	D	180			a confirmar
-hd3347	3	1779	1779	Academia Real da Marinha	É criada em Lisboa a Academia Real da Marinha.	ship	0	D	181			a confirmar
-hd3348	3	1779	1779	Reforma dos Estudos Menores	Uma reforma do ensino básico fecha muitas das escolas públicas e entrega outras a religiosos.	book	0	D	181			a confirmar
+hd3345	3	1779	1779	Criação da Aula de Pilotos	É fundada a Aula de Pilotos, destinada a ensinar a arte de navegar.	ship	0	D	180	OM2 50-51		a confirmar
+hd3346	3	1779	1779	Ano Bom entregue a Espanha	Cumprindo o Tratado do Pardo, Portugal cede a ilha de Ano Bom à Espanha.	flag	0	D	180	RR 1174; OM1 ~306; DE 210		a confirmar
+hd3347	3	1779	1779	Academia Real da Marinha	É criada em Lisboa a Academia Real da Marinha.	ship	0	D	181	OM1 ~562; OM2 50-51		a confirmar
+hd3348	3	1779	1779	Reforma dos Estudos Menores	Uma reforma do ensino básico fecha muitas das escolas públicas e entrega outras a religiosos.	book	0	D	181	TG 158; M8 37		a confirmar
 hd3349	3	1779	1779	Procissão do Senhor dos Passos	Lisboa sai à rua numa grande procissão do Senhor dos Passos para pedir o fim da seca.	church	0	D	181	M5 666; OM1 ~562; DE 248; M4 420		auto
-hd3350	3	1779	1779	Fim da Inquisição de Goa	É extinto o tribunal da Inquisição de Goa, como já ordenara uma carta régia de 1774.	church	0	D	181		Data a rever: a Inquisição de Goa foi extinta em 1774, restaurada em 1778 e abolida em 1812. Facto a confirmar: a supressão foi decidida em 1774 e o tribunal foi restaurado em 1778; não é claro o que aconteceu em 1779.	a confirmar
+hd3350	3	1779	1779	Fim da Inquisição de Goa	É extinto o tribunal da Inquisição de Goa, como já ordenara uma carta régia de 1774.	church	0	D	181	RR 582; OM1 ~643	Data a rever: a Inquisição de Goa foi extinta em 1774, restaurada em 1778 e abolida em 1812. Facto a confirmar: a supressão foi decidida em 1774 e o tribunal foi restaurado em 1778; não é claro o que aconteceu em 1779.	a confirmar
 hd3351	3	1779	1779	Aula de Desenho do Porto	É criada no Porto uma Aula Pública de Debuxo e Desenho.	book	0	D	181	M4 420; OM1 561		auto
-hd3353	3	1779	1779	Primeira pedra da Basílica da Estrela	Em Lisboa, começa a construção da Basílica da Estrela, prometida por D. Maria I.	church	0	D	181			a confirmar
-hd3354	3	1779	1779	Observatório Astronómico de Coimbra	Conclui-se a construção do Observatório Astronómico da Universidade de Coimbra.	stars	0	D	181		Data a rever: o Observatório de Coimbra só ficou pronto por volta de 1799. Data a rever: o edifício do Pátio das Escolas só ficou concluído por volta de 1799.	a confirmar
+hd3353	3	1779	1779	Primeira pedra da Basílica da Estrela	Em Lisboa, começa a construção da Basílica da Estrela, prometida por D. Maria I.	church	0	D	181	RR 588; DE 446		a confirmar
+hd3354	3	1779	1779	Observatório Astronómico de Coimbra	Conclui-se a construção do Observatório Astronómico da Universidade de Coimbra.	stars	0	D	181	DE 446	Data a rever: o Observatório de Coimbra só ficou pronto por volta de 1799. Data a rever: o edifício do Pátio das Escolas só ficou concluído por volta de 1799.	a confirmar
 hd3355	3	1779	1779	«La Galatea» em Queluz	O Real Teatro de Queluz apresenta a serenata «La Galatea», do maestro António da Silva.	book	0	D	181	CH8 588; DE 21, 254		auto
-hd3356	3	1779	1779	Estatutos da Academia das Ciências	A Academia Real das Ciências de Lisboa recebe o seu primeiro estatuto.	book	0	D	181			a confirmar
+hd3356	3	1779	1779	Estatutos da Academia das Ciências	A Academia Real das Ciências de Lisboa recebe o seu primeiro estatuto.	book	0	D	181	RR 587; OM1 ~556		a confirmar
 3.59	3	1780	1780	A Casa Pia	O intendente Pina Manique funda em Lisboa a Casa Pia, para recolher e educar crianças pobres e órfãs.	church	0	D	182	OM1 ~539; DE 110, 116, ~177; FA5 221; M4 156, 158		
 hd3359	3	1780	1780	Abertura da Academia do Nu	Abre em Lisboa a Academia do Nu, com o pintor Vieira Lusitano entre os seus grandes impulsionadores.	book	0	D	182	DE ~331; M4 420		auto
 hd3360	3	1780	1780	Fim da Companhia de Pernambuco	Um decreto extingue a Companhia de Pernambuco e Paraíba e liberta o comércio.	ship	0	D	182	DE 110, 385, 446; TG 156; OM1 ~529, ~589, ~596		auto
 hd3362	3	1780	1780	Mendigos expulsos de Lisboa	Um edital manda sair de Lisboa os mendigos que não tenham nascido na cidade.	scroll	0	D	182			a confirmar
 hd3366	3	1780	1780	Mapas estatísticos da população	A Intendência manda os provedores fazer mapas estatísticos dos habitantes.	scroll	0	D	182	M4 158, 422; DE 116; CH7 250; OM1 ~539		auto
 hd3367	3	1780	1780	Três abalos em Lisboa	Lisboa sente três tremores de terra fracos.	quake	0	D	182	DE 241, 315; FA4 328; CH7 212		auto
-hd3368	3	1780	1780	Junta da Fazenda da Guiné	É criada uma junta para cobrar e distribuir as receitas da Fazenda da Guiné.	coin	0	D	182			a confirmar
-hd3369	3	1780	1780	Sociedade de comércio para Cabo Verde	É instituída uma sociedade para o comércio das ilhas de Cabo Verde.	ship	0	D	182			a confirmar
+hd3368	3	1780	1780	Junta da Fazenda da Guiné	É criada uma junta para cobrar e distribuir as receitas da Fazenda da Guiné.	coin	0	D	182	DE 446		a confirmar
+hd3369	3	1780	1780	Sociedade de comércio para Cabo Verde	É instituída uma sociedade para o comércio das ilhas de Cabo Verde.	ship	0	D	182	DE 446		a confirmar
 hd3371	3	1780	1780	Vandelli e o fomento agrícola	Domingos Vandelli publica propostas para desenvolver a agricultura portuguesa.	book	0	D	182	OM1 ~592; CH7 194; DE 315; M4 39, 74, 75, 387, 420		auto
-hd3372	3	1781	1781	Morte de D. Mariana Vitória	Morre a rainha D. Mariana Vitória, viúva do rei D. José.	crown	0	D	182			a confirmar
+hd3372	3	1781	1781	Morte de D. Mariana Vitória	Morre a rainha D. Mariana Vitória, viúva do rei D. José.	crown	0	D	182	M8 ~327		a confirmar
 hd3374	3	1781	1781	Távoras reabilitados	Uma sentença reabilita a memória dos Távoras, executados em 1759.	scroll	0	D	182	RR 509, 510, 1182; DE 117; FA4 328		auto
 hd3377	3	1781	1781	Condenação do marquês de Pombal	Um decreto condena Pombal, mas poupa-o a castigos corporais e manda-o viver longe da corte.	scroll	0	D	182			a confirmar
 hd3378	3	1781	1781	Aula Régia de Desenho de Figura	Lisboa ganha a Aula Régia do Desenho de Figura e Arquitetura Civil.	book	0	D	182	CH7 361; M8 ~327; M4 420; OM1 561		auto
@@ -3019,13 +3019,13 @@ hd3381	3	1781	1781	Suposto atentado contra D. Maria I	Corre a notícia de uma te
 hd3382	3	1781	1781	Regulamento da cultura do arroz	Regula-se a produção de arroz e proíbe-se a sua importação.	grapes	0	D	182			a confirmar
 hd3383	3	1781	1781	Museu de História Natural da Academia	A Academia das Ciências começa a montar um Museu de História Natural.	book	0	D	182			a confirmar
 3.60	3	1782	1782	Morre Pombal	Afastado da corte e julgado, o marquês de Pombal morre na vila que lhe deu o título.	scroll	0	D	182	DE 116, 209, 446; FA4 446; CH7 199; RR 510, 584, 586, 1182; OM1 ~575		
-hd3384	3	1782	1782	Luísa Todi canta em Viena	A cantora Luísa Todi apresenta em Viena o seu segundo concerto.	book	0	D	182			a confirmar
+hd3384	3	1782	1782	Luísa Todi canta em Viena	A cantora Luísa Todi apresenta em Viena o seu segundo concerto.	book	0	D	182	DE 287		a confirmar
 hd3385	3	1782	1782	Reforma das pautas alfandegárias	Uma reforma das pautas procura reorganizar a economia das alfândegas.	coin	0	D	182			a confirmar
 hd3386	3	1782	1782	Companhia dos Guardas-Marinhas	É criada a Companhia dos Guardas-Marinhas, para formar oficiais da Armada.	ship	0	D	182	CH7 361; DE 446; OM2 50-51; RR 1182; TG 121		auto
 hd3388	3	1782	1782	Mulheres do Brasil sem licença	Fica proibido às mulheres do Brasil viajar para o reino sem autorização do rei.	scroll	0	D	182			a confirmar
 hd3389	3	1782	1782	Portugal na Liga dos Neutros	Neutral na guerra da independência americana, Portugal entra na Liga dos Neutros.	scroll	0	D	182	M5 17; RR 1182; TG 121, 122; DE 296		auto
 hd3390	3	1782	1782	Presídio de Lourenço Marques	É fundado o presídio de Lourenço Marques, início da colonização daquela zona de Moçambique.	castle	0	D	182			a confirmar
-hd3391	3	1782	1782	Teatro do Salitre em Lisboa	Abre em Lisboa o Teatro do Salitre.	book	0	D	182			a confirmar
+hd3391	3	1782	1782	Teatro do Salitre em Lisboa	Abre em Lisboa o Teatro do Salitre.	book	0	D	182	M6 ~169		a confirmar
 hd3392	3	1782	1782	«Despertar da Agricultura de Portugal»	Luís Ferrari de Mordau publica «Despertar da Agricultura de Portugal», de inspiração fisiocrática.	book	0	D	182	M4 73, 420; M5 222; DE 296		auto
 hd3393	3	1782	1782	Memória de Veríssimo Álvares da Silva	Veríssimo Álvares da Silva escreve uma memória histórica sobre a agricultura portuguesa.	book	0	D	183			a confirmar
 hd3395	3	1783	1783	Sociedade de Comércio de Cabo Verde	Funda-se a Sociedade de Comércio de Cabo Verde, com o exclusivo do arquipélago.	ship	0	D	183	FA5 375; M4 100; OM1 ~332, ~529, ~628		auto
@@ -3038,19 +3038,19 @@ hd3401	3	1783	1783	Drama de João de Sousa Carvalho	Estreia no Teatro da Real C�
 hd3402	3	1784	1784	Furacão em Santarém	Um furacão atinge a vila de Santarém.	flame	0	D	183			a confirmar
 hd3403	3	1784	1784	Bocage dado como desertor	O jovem Bocage é considerado desertor do exército.	book	0	D	183			a confirmar
 hd3404	3	1784	1784	Regras sobre os esponsais	Uma determinação régia regula os esponsais, a promessa formal de casamento.	scroll	0	D	183			a confirmar
-hd3405	3	1784	1784	Oratória de Haydn em Queluz	O Real Teatro de Queluz apresenta uma oratória sagrada com música de Haydn.	book	0	D	183			a confirmar
+hd3405	3	1784	1784	Oratória de Haydn em Queluz	O Real Teatro de Queluz apresenta uma oratória sagrada com música de Haydn.	book	0	D	183	DE 133		a confirmar
 hd3406	3	1784	1784	Bom Jesus do Monte em obras	Começam em Braga as obras da nova igreja do Bom Jesus do Monte.	church	0	D	183			a confirmar
 hd3407	3	1784	1784	Sousa Coutinho e a seda	Nas suas «Reflexões Políticas», D. Rodrigo de Sousa Coutinho defende a produção de seda em Portugal.	book	0	D	183	M4 ~72, 77, 84, 160, 161, 421; HG 1717; FA5 375; RR 591		auto
 hd3408	3	1785	1785	Casamentos com a casa de Espanha	Os infantes D. João e D. Mariana Vitória casam com infantes espanhóis.	crown	0	D	183	RR 587; CH7 617; M8 ~327		auto
-hd3409	3	1785	1785	Proibidas manufaturas no Brasil	Um alvará impede a criação de manufaturas no Brasil, salvo as de algodão grosso.	scroll	0	D	183			a confirmar
+hd3409	3	1785	1785	Proibidas manufaturas no Brasil	Um alvará impede a criação de manufaturas no Brasil, salvo as de algodão grosso.	scroll	0	D	183	OM1 ~596; M8 ~327		a confirmar
 hd3410	3	1785	1785	Morte da Madre Paula	Morre a Madre Paula, a famosa amante de D. João V.	church	0	D	183		Data a rever: a madre Paula morreu em 1768. Data a rever: as fontes habituais dão a morte da Madre Paula em 1768, não 1785.	a confirmar
-hd3411	3	1785	1785	Exploração do Sul de Angola	Uma missão parte a explorar as terras do Sul de Angola.	map	0	D	183			a confirmar
+hd3411	3	1785	1785	Exploração do Sul de Angola	Uma missão parte a explorar as terras do Sul de Angola.	map	0	D	183	M8 ~327		a confirmar
 hd3412	3	1785	1785	Aula Régia de Desenho em Lisboa	Cria-se em Lisboa a Aula Régia de Desenho e Arquitetura Civil.	book	0	D	183	M5 628; M4 420; M8 ~327	Facto a confirmar: parece repetir a Aula Régia de Desenho criada em Lisboa em 1781.	auto
 hd3413	3	1785	1785	Proibida a moeda estrangeira	Fica proibido usar moeda estrangeira em Portugal.	coin	0	D	183			a confirmar
 hd3414	3	1786	1786	Tratado com a França sobre Cabinda	Um tratado entre França e Portugal reconhece os direitos portugueses sobre Cabinda.	scroll	0	D	183			a confirmar
 hd3415	3	1786	1786	Meias de seda proibidas	Proíbe-se a entrada no reino de meias de seda de cor.	scroll	0	D	184			a confirmar
 hd3416	3	1786	1786	Bocage parte para a Índia	O poeta Bocage embarca rumo à Índia.	ship	0	D	184			a confirmar
-hd3417	3	1786	1786	Morte de D. Pedro III	Morre o rei consorte D. Pedro III, marido de D. Maria I e filho de D. João V.	crown	0	D	184			a confirmar
+hd3417	3	1786	1786	Morte de D. Pedro III	Morre o rei consorte D. Pedro III, marido de D. Maria I e filho de D. João V.	crown	0	D	184	DE 94		a confirmar
 hd3418	3	1786	1786	Breve papal sobre a China	O papa Pio VI escreve à rainha sobre a perseguição aos cristãos na China.	church	0	D	184			a confirmar
 hd3419	3	1786	1786	Lugares para venda de peixe	Lisboa passa a ter lugares públicos reservados à venda de peixe.	coin	0	D	184			a confirmar
 hd3420	3	1786	1786	Poesias do Abade de Jazente	Saem as «Poesias» do Abade de Jazente, Paulino António Cabral.	book	0	D	184			a confirmar
@@ -3062,7 +3062,7 @@ hd3425	3	1787	1787	Tratado com a Rússia	D. Maria I e Catarina II da Rússia ass
 hd3426	3	1787	1787	Ópera em Lisboa e Queluz	Os teatros de Lisboa e de Queluz vivem um período de intensa atividade de ópera.	book	0	D	184			a confirmar
 hd3427	3	1788	1788	Fábricas reais entregues a particulares	As fábricas de Portalegre, Fundão e Covilhã passam a ser exploradas por privados.	factory	0	D	184	M4 84, 88, 412, 419, ~427; DE 110; CH7 119		auto
 hd3428	3	1788	1788	Real Junta do Comércio criada	É criada a Real Junta do Comércio, com poderes sobre agricultura, fábricas e navegação.	coin	0	D	184	M3 113; M4 421, ~427; DE 110, 448; CH7 119; M8 ~327		auto
-hd3429	3	1788	1788	Privilégios aos lanifícios	As fábricas de lanifícios do reino recebem privilégios.	factory	0	D	184			a confirmar
+hd3429	3	1788	1788	Privilégios aos lanifícios	As fábricas de lanifícios do reino recebem privilégios.	factory	0	D	184	DE 448		a confirmar
 hd3430	3	1788	1788	Sedas da Índia proibidas	Proíbe-se a entrada das sedas vindas da Índia.	scroll	0	D	184			a confirmar
 hd3431	3	1788	1788	Morte do príncipe D. José	Morre o príncipe D. José, filho mais velho de D. Maria I, e o irmão D. João torna-se herdeiro do trono.	crown	0	D	184		Data a rever: o livro indica 11 de novembro, mas D. José morreu a 11 de setembro de 1788.	a confirmar
 hd3432	3	1788	1788	Secretaria de Estado da Fazenda	É criada a Secretaria de Estado dos Negócios da Fazenda.	coin	0	D	184	M4 ~159, 160, 161, 178, 421; M8 327		auto
@@ -3087,24 +3087,24 @@ hd3450	3	1790	1790	Proibida a entrada de noviços	Um aviso régio impede mosteir
 hd3451	3	1790	1790	Academia propõe escolas agrícolas	A Academia Real das Ciências apresenta um plano para abrir escolas de agricultura em cada província.	grapes	0	D	185			a confirmar
 hd3452	3	1790	1790	Primeiras escolas públicas para meninas	Uma resolução régia cria em Lisboa dezoito escolas para meninas, as primeiras escolas femininas públicas.	book	0	D	185	M4 380; RR 1183; DE 448; FA6 70; OM2 46; OM1 ~562		auto
 hd3453	3	1790	1790	Lei corta poderes dos donatários	Uma lei de julho de 1790 reduz a justiça dos senhores de terras e extingue as ouvidorias senhoriais.	map	0	D	185	M4 37, 145, 161, 312, 422, ~427; OM1 ~541; HG 1755		auto
-hd3454	3	1790	1790	Fim das donatarias no Brasil	As terras do Brasil entregues a donatários passam definitivamente para a posse da coroa.	map	0	D	185		Facto a confirmar: a maior parte das capitanias hereditárias já tinha voltado à coroa no tempo de Pombal; a entrada pode referir-se à aplicação ao Brasil da lei de 1790 sobre os donatários.	a confirmar
-hd3455	3	1790	1790	Demarcação das comarcas do reino	Uma carta de lei manda traçar de novo os limites das comarcas de Portugal.	map	0	D	185			a confirmar
-hd3457	3	1790	1790	Reforma da justiça de 1790	O governo reorganiza os tribunais e torna mais simples as regras dos processos judiciais.	scroll	0	D	185			a confirmar
+hd3454	3	1790	1790	Fim das donatarias no Brasil	As terras do Brasil entregues a donatários passam definitivamente para a posse da coroa.	map	0	D	185	OM1 ~539, ~541; DE 448	Facto a confirmar: a maior parte das capitanias hereditárias já tinha voltado à coroa no tempo de Pombal; a entrada pode referir-se à aplicação ao Brasil da lei de 1790 sobre os donatários.	a confirmar
+hd3455	3	1790	1790	Demarcação das comarcas do reino	Uma carta de lei manda traçar de novo os limites das comarcas de Portugal.	map	0	D	185	OM1 ~539		a confirmar
+hd3457	3	1790	1790	Reforma da justiça de 1790	O governo reorganiza os tribunais e torna mais simples as regras dos processos judiciais.	scroll	0	D	185	OM1 ~539		a confirmar
 hd3458	3	1790	1790	Escolas sob a Real Mesa da Censura	O organismo de censura dos livros passa a administrar as escolas do reino.	book	0	D	185	M4 263, 380; HG 1755; DE 114		auto
 hd3459	3	1790	1790	Basílica da Estrela concluída	Ficam concluídas em Lisboa as obras da Basílica da Estrela, mandada erguer por D. Maria I.	church	0	D	185	DE 448, ~453; RR 588		auto
 hd3460	3	1790	1790	«Princípios Matemáticos» de Anastácio da Cunha	Saem os «Princípios Matemáticos» de José Anastácio da Cunha, publicados depois da morte do autor.	book	0	D	185	M3 590; DE 446; M8 ~327		auto
-hd3462	3	1790	1790	Nasce o Correio Mercantil	Começa a sair «O Correio Mercantil e Económico de Portugal», periódico dedicado ao comércio.	paper	0	D	185			a confirmar
+hd3462	3	1790	1790	Nasce o Correio Mercantil	Começa a sair «O Correio Mercantil e Económico de Portugal», periódico dedicado ao comércio.	paper	0	D	185	DE 448		a confirmar
 hd3463	3	1790	1790	«O Príncipe Perfeito» de Moraes de Campos	Moraes de Campos dedica «O Príncipe Perfeito», obra dedicada à figura do rei ideal.	book	0	D	185			a confirmar
 hd3464	3	1790	1790	Obra sobre a agricultura alentejana	Manuel José Correia da Serra explica porque decaiu a agricultura do Alentejo e propõe soluções.	book	0	D	185	M2 296; M3 136; M4 63, 78; M5 224		auto
 hd3465	3	1791	1791	Tratado de paz com Sunda	O Estado da Índia assina a paz com o rei de Sunda, vizinho do território de Goa.	scroll	0	D	186			a confirmar
-hd3466	3	1791	1791	Contrato dos diamantes para Quintela	Joaquim Pedro Quintela recebe por decreto o contrato dos diamantes brutos do Brasil.	gold	0	D	186			a confirmar
+hd3466	3	1791	1791	Contrato dos diamantes para Quintela	Joaquim Pedro Quintela recebe por decreto o contrato dos diamantes brutos do Brasil.	gold	0	D	186	DE 136, 384		a confirmar
 hd3467	3	1791	1791	Obras no rio Mondego	Um alvará manda regularizar o leito do Mondego para controlar as cheias.	bridge	0	D	186			a confirmar
 hd3468	3	1791	1791	Alvará para a estrada Lisboa-Porto	Um alvará manda abrir estradas no reino, entre elas a ligação de Lisboa ao Porto.	bridge	0	D	186			a confirmar
 hd3469	3	1791	1791	Superintendente dos Tabacos	É criado o cargo de superintendente dos Tabacos das Províncias.	coin	0	D	186	CH8 ~573; M4 166, 196-197; DE 263		auto
 hd3470	3	1791	1791	Proteção aos negros do sertão angolano	Uma carta régia fixa regras para proteger os negros que vivem no interior de Angola.	scroll	0	D	186			a confirmar
 hd3471	3	1791	1791	Sismo em Lisboa e Beja	Um forte tremor de terra é sentido em Lisboa e em Beja.	quake	0	D	186			a confirmar
 hd3472	3	1791	1791	Luís XVI agradece a D. Maria I	O rei de França, Luís XVI, agradece à rainha portuguesa o apoio dado à causa monárquica.	paper	0	D	186			a confirmar
-hd3473	3	1791	1791	Abolição das corporações	O livro regista neste ano o fim das organizações corporativas dos ofícios.	factory	0	D	186		Facto a confirmar: em Portugal as corporações só foram abolidas em 1834; a entrada pode referir-se à Lei Le Chapelier, em França.	a confirmar
+hd3473	3	1791	1791	Abolição das corporações	O livro regista neste ano o fim das organizações corporativas dos ofícios.	factory	0	D	186	RR 678	Facto a confirmar: em Portugal as corporações só foram abolidas em 1834; a entrada pode referir-se à Lei Le Chapelier, em França.	a confirmar
 hd3474	3	1791	1791	Plano de novos cemitérios	A Intendência apresenta um plano para construir novos cemitérios, por razões de saúde pública.	church	0	D	186	M4 158, 422	Os outros livros falam disto perto de dois anos antes; confirmar a data. Data a rever: outras fontes situam este plano cerca de dois anos antes.	auto
 hd3475	3	1791	1791	Brotero na cadeira de Botânica	A Universidade de Coimbra cria a cadeira de Botânica e Agricultura, entregue a Avelar Brotero.	book	0	D	186	OM1 ~553, ~562; DE 243, 315, 446		auto
 hd3477	3	1791	1791	As «Rimas» de Bocage	Bocage publica o primeiro volume das suas «Rimas», a que se seguiram mais dois.	book	0	D	186			a confirmar
@@ -3114,28 +3114,28 @@ hd3479	3	1792	1792	Novas regras para o território	Um alvará fixa critérios pr
 hd3482	3	1792	1792	Lotaria da Misericórdia do Porto	A Misericórdia do Porto começa a sua lotaria.	coin	0	D	186			a confirmar
 hd3483	3	1792	1792	Morte de Luís António Verney	Luís António Verney, autor do «Verdadeiro Método de Estudar», morre em Roma.	book	0	D	186	M4 377, 378, 389; DE 323; CH6 564; M8 ~327		auto
 hd3484	3	1792	1792	Tomás António Gonzaga degredado	O poeta Tomás António Gonzaga é condenado ao degredo em Moçambique pela participação na Inconfidência Mineira.	book	0	D	186	OM1 ~612; DE 287, 448		auto
-hd3485	3	1792	1792	Morte de Vicente de Sousa Coutinho	O diplomata Vicente de Sousa Coutinho, que representou Portugal em França quase três décadas, morre em Paris.	scroll	0	D	186			a confirmar
+hd3485	3	1792	1792	Morte de Vicente de Sousa Coutinho	O diplomata Vicente de Sousa Coutinho, que representou Portugal em França quase três décadas, morre em Paris.	scroll	0	D	186	RR 595		a confirmar
 hd3486	3	1792	1792	Ingleses desembarcam em Bolama	Colonos ingleses chegam à ilha de Bolama, na Guiné, com autorização de chefes locais.	ship	0	D	186	CH7 ~611; OM2 126, ~166; OM1 ~630; TG 272		auto
-hd3487	3	1792	1792	Beatificação de D. Mafalda	O papa reconhece como beata a infanta D. Mafalda, filha de D. Sancho I.	church	0	D	186		Data a rever: o culto de D. Mafalda foi confirmado em 1793. Data a rever: o culto de D. Mafalda é geralmente dado como confirmado em 1793.	a confirmar
+hd3487	3	1792	1792	Beatificação de D. Mafalda	O papa reconhece como beata a infanta D. Mafalda, filha de D. Sancho I.	church	0	D	186	M2 259	Data a rever: o culto de D. Mafalda foi confirmado em 1793. Data a rever: o culto de D. Mafalda é geralmente dado como confirmado em 1793.	a confirmar
 hd3488	3	1792	1792	Casa Pia do Porto	Começam no Porto as obras de uma Casa Pia, para acolher e educar crianças pobres.	church	0	D	186	DE 110		auto
 hd3489	3	1792	1792	Travassos escreve sobre agricultura e moeda	António de Araújo Travassos publica discursos sobre a agricultura e a moeda em Portugal, influenciados por Adam Smith.	book	0	D	186	M4 224; OM1 ~541; RR 614		auto
 hd3490	3	1792	1792	Vilanova Portugal e os morgados	Tomás António de Vilanova Portugal estuda a origem e a evolução das leis dos morgados em Portugal.	book	0	D	186	M4 309; M5 ~88; OM1 ~541; RR 534-535, 564, 681; DE 334		auto
 hd3491	3	1792	1792	Caldas Barbosa publica a «História Sagrada»	Domingos Caldas Barbosa publica a «História Sagrada» em verso.	book	0	D	186	FA3 23; OM1 ~614; DE 358, 448		auto
-hd3492	3	1792	1792	«Memórias da Língua Portuguesa» da Academia	A Academia Real das Ciências começa a publicar as «Memórias da Língua Portuguesa».	book	0	D	186			a confirmar
+hd3492	3	1792	1792	«Memórias da Língua Portuguesa» da Academia	A Academia Real das Ciências começa a publicar as «Memórias da Língua Portuguesa».	book	0	D	186	RR 587; M8 ~327		a confirmar
 3.39	3	1793	1793	O Rossilhão	Tropas portuguesas combatem a França revolucionária ao lado de Espanha.	swords	0	D	186	RR 595, 1183; DE ~57, 153, 186, 186-187, 258, 359; M4 211		
-hd3493	3	1793	1793	França pede neutralidade a Portugal	A Convenção francesa procura, sem resultado, que Portugal se mantenha neutral na guerra.	scroll	0	D	186			a confirmar
-hd3494	3	1793	1793	Portugal na liga contra a França	Portugal comunica à Espanha a decisão de se juntar à coligação contra a França revolucionária.	scroll	0	D	186			a confirmar
-hd3495	3	1793	1793	Fim das designações de cristão-novo	Uma carta de lei acaba com as classificações e designações de cristão-novo.	scroll	0	D	186		Data a rever: a carta de lei de 25 de maio é de 1773 (o livro regista-a também nesse ano); em 1793 parece repetição.	a confirmar
+hd3493	3	1793	1793	França pede neutralidade a Portugal	A Convenção francesa procura, sem resultado, que Portugal se mantenha neutral na guerra.	scroll	0	D	186	RR 595		a confirmar
+hd3494	3	1793	1793	Portugal na liga contra a França	Portugal comunica à Espanha a decisão de se juntar à coligação contra a França revolucionária.	scroll	0	D	186	RR 595		a confirmar
+hd3495	3	1793	1793	Fim das designações de cristão-novo	Uma carta de lei acaba com as classificações e designações de cristão-novo.	scroll	0	D	186	RR 559, 1182	Data a rever: a carta de lei de 25 de maio é de 1773 (o livro regista-a também nesse ano); em 1793 parece repetição.	a confirmar
 hd3496	3	1793	1793	Contadoria dos Armazéns da Guiné e Índia	Cria-se a Contadoria dos Armazéns da Guiné e Índia, para fiscalizar as contas dos armazéns navais.	ship	0	D	186			a confirmar
 hd3497	3	1793	1793	Tratado militar luso-espanhol	Portugal e Espanha assinam um tratado de auxílio mútuo e uma convenção militar contra a França.	scroll	0	D	186			a confirmar
 hd3499	3	1793	1793	Tratado com a Inglaterra contra a França	D. Maria I e o rei de Inglaterra assinam um tratado de ajuda mútua contra a França.	scroll	0	D	186			a confirmar
-hd3500	3	1793	1793	Ingleses abandonam Bolama	Os colonos ingleses que tinham tentado fixar-se em Bolama deixam a ilha.	ship	0	D	186			a confirmar
+hd3500	3	1793	1793	Ingleses abandonam Bolama	Os colonos ingleses que tinham tentado fixar-se em Bolama deixam a ilha.	ship	0	D	186	OM2 ~166; TG 272; M5 46		a confirmar
 hd3502	3	1793	1793	Corsários franceses contra navios portugueses	A França lança o corso contra a navegação portuguesa.	ship	0	D	187			a confirmar
 hd3503	3	1793	1793	Lei para um cadastro do país	Uma lei procura criar um registo das terras e propriedades de todo o reino.	map	0	D	187			a confirmar
 hd3504	3	1793	1793	Inauguração do Teatro de São Carlos	Abre em Lisboa o Teatro de São Carlos, a nova sala de ópera da capital.	book	0	D	187			a confirmar
 hd3505	3	1793	1793	Dicionário da Academia fica no volume I	A Academia das Ciências publica o primeiro volume do seu «Dicionário da Língua Portuguesa», que não terá continuação.	book	0	D	187	DE 282		auto
 hd3507	3	1794	1794	Farmacopeia Geral do reino	Portugal e os seus domínios passam a ter uma Farmacopeia Geral, com regras para os medicamentos.	church	0	D	187			a confirmar
-hd3508	3	1794	1794	Derrota no Rossilhão	Os exércitos espanhol e português, comandados pelo conde de La Unión, são derrotados e desfeitos pelos franceses.	swords	0	D	187			a confirmar
+hd3508	3	1794	1794	Derrota no Rossilhão	Os exércitos espanhol e português, comandados pelo conde de La Unión, são derrotados e desfeitos pelos franceses.	swords	0	D	187	M5 189		a confirmar
 hd3509	3	1794	1794	Auto de fé em Lisboa	A Inquisição realiza em Lisboa um auto de fé com apenas um condenado.	flame	0	D	187			a confirmar
 hd3510	3	1794	1794	Combate de Palau	Tropas portuguesas enfrentam os franceses num duro combate perto de Palau, na Catalunha.	swords	0	D	187			a confirmar
 hd3511	3	1794	1794	Último diplomata português sai de Paris	O único funcionário ainda em serviço na legação portuguesa em Paris recebe ordem de sair.	scroll	0	D	187			a confirmar
@@ -3146,7 +3146,7 @@ hd3516	3	1794	1794	Fábrica de fiação de Tomar	Nasce em Tomar a primeira fábr
 hd3517	3	1794	1794	O «Mercúrio Histórico» de Lisboa	Começa a publicar-se em Lisboa o «Mercúrio Histórico, Político e Literário».	paper	0	D	187	HG 1867; CH11 637		auto
 hd3520	3	1794	1794	Corografia da Beira de Couceiro de Almeida	Jerónimo Couceiro de Almeida escreve uma corografia económica e política da província da Beira.	book	0	D	187	M4 40, 293; CH8 75; RR 525	Os outros livros falam disto perto de dois anos antes; confirmar a data. Data a rever: outras fontes situam esta obra cerca de dois anos antes.	auto
 hd3521	3	1794	1794	Nova Arte de Escrever	António Jacinto de Araújo publica um manual de caligrafia, a «Nova Arte de Escrever».	book	0	D	187			a confirmar
-hd3522	3	1794	1794	Palácio de Queluz concluído	Terminam as obras do Palácio de Queluz, residência da família real.	palace	0	D	187			a confirmar
+hd3522	3	1794	1794	Palácio de Queluz concluído	Terminam as obras do Palácio de Queluz, residência da família real.	palace	0	D	187	DE 442, ~443		a confirmar
 hd3523	3	1794	1794	Igreja da Conceição Nova concluída	Termina a construção da Igreja da Conceição Nova, na Baixa de Lisboa.	church	0	D	187			a confirmar
 hd3524	3	1795	1795	Concerto de Joaquina Lapinha	A cantora Joaquina Conceição Lapinha atua num concerto vocal no Teatro de São Carlos.	book	0	D	187			a confirmar
 hd3525	3	1795	1795	Espanha faz a paz sozinha	Depois de perder no Rossilhão, a Espanha negocia a paz diretamente com a França, deixando Portugal de fora.	scroll	0	D	188	M8 327; RR 595; DE 153, 187; FA4 460		auto
@@ -3163,46 +3163,46 @@ hd3536	3	1796	1796	Porto franco de Lisboa	Uma carta de lei cria em Lisboa um por
 hd3537	3	1796	1796	Corte de relações com a Holanda	Portugal suspende as relações políticas e comerciais com as Províncias Unidas.	scroll	0	D	188			a confirmar
 hd3538	3	1796	1796	Navios mercantes podem armar-se	Um alvará deixa os donos dos navios armá-los livremente.	ship	0	D	188			a confirmar
 hd3539	3	1796	1796	Decreto de neutralidade	Portugal fixa regras de neutralidade para os seus portos perante a guerra na Europa.	scroll	0	D	188			a confirmar
-hd3540	3	1796	1796	Clero perde isenção da décima	Os eclesiásticos passam a pagar o imposto da décima, e outros privilégios fiscais são cortados.	coin	0	D	188			a confirmar
+hd3540	3	1796	1796	Clero perde isenção da décima	Os eclesiásticos passam a pagar o imposto da décima, e outros privilégios fiscais são cortados.	coin	0	D	188	OM1 536		a confirmar
 hd3541	3	1796	1796	Junta da Fazenda da Marinha	É criada a Junta da Fazenda da Marinha, para gerir as finanças da armada.	ship	0	D	188			a confirmar
 hd3542	3	1796	1796	Empréstimo de 10 milhões de cruzados	O governo lança um empréstimo de 10 milhões de cruzados, com juro de 5%.	coin	0	D	188	RR 573, 589, 618; OM1 532		auto
 hd3543	3	1796	1796	Universidade de Coimbra livre de censura	Uma carta régia dispensa de censura prévia as publicações da Universidade de Coimbra.	book	0	D	188			a confirmar
-hd3544	3	1796	1796	D. Rodrigo e o crédito público	D. Rodrigo de Sousa Coutinho redige um projeto de lei para restabelecer o crédito público.	coin	0	D	188			a confirmar
-hd3546	3	1796	1796	Azeredo Coutinho e o tráfico de escravos	Azeredo Coutinho escreve uma análise que defende a justiça do comércio de escravos africanos.	book	0	D	188			a confirmar
+hd3544	3	1796	1796	D. Rodrigo e o crédito público	D. Rodrigo de Sousa Coutinho redige um projeto de lei para restabelecer o crédito público.	coin	0	D	188	OM1 536		a confirmar
+hd3546	3	1796	1796	Azeredo Coutinho e o tráfico de escravos	Azeredo Coutinho escreve uma análise que defende a justiça do comércio de escravos africanos.	book	0	D	188	OM1 ~614		a confirmar
 hd3548	3	1797	1797	Coroa toma os Correios	O Estado tira à família que o detinha o cargo de correio-mor e entrega os Correios para a Secretaria dos Negócios Estrangeiros.	paper	0	D	188	M4 41, ~166, 422; OM1 532; DE 297, 376-377		auto
 hd3549	3	1797	1797	Companhia de Seguros Tranquilidade Recíproca	Funda-se em Lisboa a Companhia de Seguros Tranquilidade Recíproca.	coin	0	D	188			a confirmar
 hd3550	3	1797	1797	Bocage nos cárceres da Inquisição	Preso por escritos ousados, Bocage sai da cadeia do Limoeiro e passa para as prisões da Inquisição.	book	0	D	188	HG 1867; DE 448	Data a rever: Bocage só foi preso em agosto de 1797, pelo que a entrada na Inquisição não pode ser de 7 de março.	auto
-hd3551	3	1797	1797	Regresso do papel selado	Um alvará volta a impor o uso de papel selado nos documentos.	coin	0	D	188			a confirmar
-hd3552	3	1797	1797	Empréstimo de 12 milhões	O Estado pede emprestados 12 milhões de cruzados, a um juro de 6%.	coin	0	D	188			a confirmar
-hd3553	3	1797	1797	Teatro de São João no Porto	O Porto ganha o Teatro de São João, a sua nova grande sala de espetáculos.	book	0	D	188		Data a rever: o Teatro de São João foi inaugurado em 1798.	a confirmar
-hd3554	3	1797	1797	Fim do «Mercúrio Histórico»	Deixa de sair em Lisboa o periódico «Mercúrio Histórico, Político e Literário».	paper	0	D	188			a confirmar
-hd3555	3	1797	1797	Tropas inglesas desembarcam em Lisboa	Desembarca em Lisboa uma força inglesa de 6000 soldados.	helmet	0	D	188			a confirmar
-hd3556	3	1797	1797	Conspiração no Rio Grande do Sul	No Rio Grande do Sul, no Brasil, as autoridades descobrem uma conspiração revolucionária.	flame	0	D	188			a confirmar
-hd3557	3	1797	1797	Apólices aceites pelo valor nominal	O governo manda aceitar as apólices de menos de 50 000 réis pelo seu valor nominal.	coin	0	D	188			a confirmar
-hd3558	3	1797	1797	Paz luso-francesa de Paris	Portugal e França acordam em Paris um tratado de paz com pesada indemnização, que nunca chega a vigorar.	scroll	0	D	188			a confirmar
+hd3551	3	1797	1797	Regresso do papel selado	Um alvará volta a impor o uso de papel selado nos documentos.	coin	0	D	188	OM1 536; M8 ~39		a confirmar
+hd3552	3	1797	1797	Empréstimo de 12 milhões	O Estado pede emprestados 12 milhões de cruzados, a um juro de 6%.	coin	0	D	188	OM1 536		a confirmar
+hd3553	3	1797	1797	Teatro de São João no Porto	O Porto ganha o Teatro de São João, a sua nova grande sala de espetáculos.	book	0	D	188	DE 384	Data a rever: o Teatro de São João foi inaugurado em 1798.	a confirmar
+hd3554	3	1797	1797	Fim do «Mercúrio Histórico»	Deixa de sair em Lisboa o periódico «Mercúrio Histórico, Político e Literário».	paper	0	D	188	RR 587; DE 116		a confirmar
+hd3555	3	1797	1797	Tropas inglesas desembarcam em Lisboa	Desembarca em Lisboa uma força inglesa de 6000 soldados.	helmet	0	D	188	RR 595		a confirmar
+hd3556	3	1797	1797	Conspiração no Rio Grande do Sul	No Rio Grande do Sul, no Brasil, as autoridades descobrem uma conspiração revolucionária.	flame	0	D	188	OM1 ~612; M8 ~327		a confirmar
+hd3557	3	1797	1797	Apólices aceites pelo valor nominal	O governo manda aceitar as apólices de menos de 50 000 réis pelo seu valor nominal.	coin	0	D	188	RR 573		a confirmar
+hd3558	3	1797	1797	Paz luso-francesa de Paris	Portugal e França acordam em Paris um tratado de paz com pesada indemnização, que nunca chega a vigorar.	scroll	0	D	188	RR 591, 595		a confirmar
 hd3559	3	1797	1797	Ratificação parcial do tratado	O governo português ratifica só em parte o tratado de paz assinado com a França em Paris.	scroll	0	D	188			a confirmar
-hd3560	3	1797	1797	Godoy, conde de Évora-Monte	Manuel Godoy, o «príncipe da Paz» espanhol, recebe o título português de conde de Évora-Monte.	crown	0	D	188			a confirmar
+hd3560	3	1797	1797	Godoy, conde de Évora-Monte	Manuel Godoy, o «príncipe da Paz» espanhol, recebe o título português de conde de Évora-Monte.	crown	0	D	188	RR 596; DE ~57		a confirmar
 hd3561	3	1797	1797	Araújo de Azevedo preso em Paris	O Diretório francês manda prender em Paris o negociador português António de Araújo de Azevedo.	flame	0	D	188	FA4 462; CH7 419; RR 591, 595; M4 423		auto
-hd3562	3	1797	1797	Alvará do papel-moeda	Um alvará regula a circulação de papel-moeda em Portugal.	coin	0	D	188			a confirmar
-hd3563	3	1797	1797	Acordo secreto para invadir Portugal	França e Espanha combinam em segredo invadir Portugal se o país não fechar os portos aos ingleses.	scroll	0	D	188			a confirmar
-hd3564	3	1797	1797	Academia lança «História e Memórias»	A Academia Real das Ciências começa a publicar a coleção «História e Memórias».	book	0	D	188			a confirmar
+hd3562	3	1797	1797	Alvará do papel-moeda	Um alvará regula a circulação de papel-moeda em Portugal.	coin	0	D	188	RR 573; OM1 532		a confirmar
+hd3563	3	1797	1797	Acordo secreto para invadir Portugal	França e Espanha combinam em segredo invadir Portugal se o país não fechar os portos aos ingleses.	scroll	0	D	188	RR 596; DE ~57		a confirmar
+hd3564	3	1797	1797	Academia lança «História e Memórias»	A Academia Real das Ciências começa a publicar a coleção «História e Memórias».	book	0	D	188	M8 ~327; RR 587		a confirmar
 hd3565	3	1797	1797	«O Secretário Português» de Francisco José Freire	Sai «O Secretário Português», manual do padre Francisco José Freire que ensina a redigir cartas.	book	0	D	188	M4 422; CH7 628; DE 58, 323		auto
 hd3566	3	1798	1798	Academia das Ciências livre de censura	A Academia Real das Ciências passa a imprimir os seus trabalhos sem censura prévia.	book	0	D	189			a confirmar
 hd3567	3	1798	1798	Inglaterra envia emissário a Espanha	O governo britânico avisa Portugal de que vai mandar um emissário a Espanha para negociar uma paz separada.	scroll	0	D	189			a confirmar
 hd3568	3	1798	1798	Araújo de Azevedo expulso de França	O Diretório francês expulsa de França o diplomata português António de Araújo de Azevedo, que estivera preso.	scroll	0	D	189			a confirmar
 hd3569	3	1798	1798	Fim do Diretório dos Índios	Uma carta régia extingue o Diretório dos Índios, o regime que governava as aldeias indígenas do Brasil.	scroll	0	D	189	RR 578	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
-hd3570	3	1798	1798	Pesca da baleia liberalizada	Um alvará permite que qualquer pessoa pratique a pesca da baleia.	ship	0	D	189			a confirmar
+hd3570	3	1798	1798	Pesca da baleia liberalizada	Um alvará permite que qualquer pessoa pratique a pesca da baleia.	ship	0	D	189	OM1 ~626		a confirmar
 hd3571	3	1798	1798	Marrocos ratifica a paz com Portugal	O sultão de Marrocos ratifica o tratado de paz celebrado com Portugal em janeiro de 1774.	scroll	0	D	189			a confirmar
 hd3572	3	1798	1798	Sociedade Real Marítima, Militar e Geográfica	Nasce a Sociedade Real Marítima, Militar e Geográfica, dedicada à ciência e à cartografia.	map	0	D	189	M4 40, ~42; OM1 ~629; DE 59, 245; CH11 629; RR 591		auto
 hd3573	3	1798	1798	Regulamento das estalagens e diligências	Um alvará fixa regras para estalagens, casas de pasto e diligências.	scroll	0	D	189			a confirmar
 hd3574	3	1798	1798	Diligência entre Lisboa e Coimbra	Começa a funcionar uma carreira de diligências a ligar Lisboa a Coimbra.	train	0	D	189			a confirmar
 hd3575	3	1798	1798	Escravos para o Grão-Pará	Um decreto toma medidas para incentivar a entrada de escravos na capitania do Grão-Pará, no Brasil.	scroll	0	D	189			a confirmar
-hd3576	3	1798	1798	Batata incentivada nos Açores	O governo publica uma portaria para promover a cultura da batata nas ilhas dos Açores.	grapes	0	D	189			a confirmar
+hd3576	3	1798	1798	Batata incentivada nos Açores	O governo publica uma portaria para promover a cultura da batata nas ilhas dos Açores.	grapes	0	D	189	RR 1182; M3 280-281; OM1 ~626		a confirmar
 hd3577	3	1798	1798	Tratado comercial com a Rússia ratificado	Em São Petersburgo, Portugal e a Rússia ratificam o tratado de comércio e navegação assinado em 1787.	scroll	0	D	189	M4 ~102, 103; HG 1807; TG 194		auto
 hd3578	3	1798	1798	Nova tentativa de acordo com França	Portugal procura de novo renegociar com a França o tratado de paz de 10 de agosto de 1797, sem resultado.	scroll	0	D	189	RR 591, 595, 598, 1183		auto
 hd3579	3	1798	1798	Mala-posta entre Lisboa e Porto	Abre um serviço regular de mala-posta que liga Lisboa ao Porto.	train	0	D	189	M5 530; FA5 405; M4 41, 166, 422	Data a rever: a carreira regular de mala-posta Lisboa–Porto costuma datar-se de meados do século XIX; em 1798 abriu a de Lisboa–Coimbra.	auto
 hd3580	3	1798	1798	Movimento do porto de Lisboa	Ao longo de 1798, o porto de Lisboa recebe 1696 navios e vê partir 1525.	ship	0	D	189			a confirmar
-hd3581	3	1798	1798	Expedição de Lacerda e Almeida	O matemático Francisco José de Lacerda e Almeida parte de Moçambique para tentar chegar por terra a Angola.	map	0	D	189			a confirmar
+hd3581	3	1798	1798	Expedição de Lacerda e Almeida	O matemático Francisco José de Lacerda e Almeida parte de Moçambique para tentar chegar por terra a Angola.	map	0	D	189	M8 ~327; OM2 ~118		a confirmar
 hd3582	3	1798	1798	Censo de Pina Manique	Faz-se o chamado Censo de Pina Manique, um recenseamento com fins militares.	scroll	0	D	189	M4 ~42, 46, 62; M5 20; DE 110		auto
 hd3583	3	1798	1798	Criado o Observatório Real da Marinha	É fundado em Lisboa o Observatório Real da Marinha.	stars	0	D	189			a confirmar
 hd3584	3	1798	1798	Diplomática de João Pedro Ribeiro	João Pedro Ribeiro publica as «Observações Históricas e Críticas», obra sobre o estudo dos documentos antigos portugueses.	book	0	D	189	FA2 498; FA3 24; DE 76, 178	Os outros livros falam disto perto de dois anos antes; confirmar a data. Data a rever: outras obras situam esta publicação cerca de dois anos antes; confirmar.	auto
@@ -3212,27 +3212,27 @@ hd3588	3	1798	1798	Elucidário de Viterbo	Frei Joaquim de Santa Rosa de Viterbo 
 3.62	3	1799	1799	O regente	D. João passa a governar oficialmente como príncipe regente, em nome da mãe, D. Maria I.	crown	0	D	190	RR 589, 591, 1183; FA4 449; M4 135, 421, 422, 423, 424		
 hd3589	3	1799	1799	Fábricas de Portalegre, Covilhã e Fundão unidas	As fábricas de lanifícios de Portalegre, da Covilhã e do Fundão passam a formar uma só administração.	factory	0	D	190			a confirmar
 hd3590	3	1799	1799	Regimento provisório do Correio	Um novo regimento do Correio estabelece serviço postal nas principais cidades e vilas do reino.	paper	0	D	190	M4 41, 166, 167		auto
-hd3591	3	1799	1799	Diamantes da indemnização regressam	Fracassadas as conversações com a França, regressam a Lisboa os diamantes destinados a pagar a indemnização de 1797.	gold	0	D	190			a confirmar
+hd3591	3	1799	1799	Diamantes da indemnização regressam	Fracassadas as conversações com a França, regressam a Lisboa os diamantes destinados a pagar a indemnização de 1797.	gold	0	D	190	RR 1183		a confirmar
 hd3592	3	1799	1799	Proteção dos pinhais	O governo toma medidas para defender os pinhais do reino.	grapes	0	D	190	OM1 ~628; M4 73, 190, 229; DE 110; RR 567		auto
-hd3594	3	1799	1799	Ingleses em Goa	Tropas inglesas instalam-se em Goa, numa ocupação de caráter simbólico.	flag	0	D	190			a confirmar
+hd3594	3	1799	1799	Ingleses em Goa	Tropas inglesas instalam-se em Goa, numa ocupação de caráter simbólico.	flag	0	D	190	M8 ~327		a confirmar
 hd3595	3	1799	1799	Queda de Seabra da Silva	A nova desgraça política de José Seabra da Silva provoca mudanças no governo.	scroll	0	D	190	M4 135, 161; DE 216; RR 589		auto
 hd3596	3	1799	1799	Plano de instrução de Garção Stockler	Francisco de Borja Garção Stockler apresenta um plano de instrução pública, o primeiro grande projeto do género em Portugal.	book	0	D	190	M8 327; M4 371		auto
 hd3597	3	1799	1799	Junta da Diretoria dos Estudos ativa	Começa a funcionar a Junta da Diretoria-Geral dos Estudos e Escolas do Reino, para coordenar o ensino.	book	0	D	190	M5 612; M8 327; FA5 427; M4 371, 380		auto
 hd3598	3	1800	1800	Napoleão volta a ameaçar Portugal	A França, agora governada por Napoleão, retoma o plano de invadir Portugal.	swords	0	D	190	CH8 593; RR 596, 602, 1183		auto
 3.40	3	1801	1801	Guerra das Laranjas	Espanha invade o Alentejo e Portugal perde Olivença.	swords	1	D	191	OM1 ~577, ~581; RR 596, 1183; DE ~57; FA4 465		
 hd3599	3	1801	1801	Empréstimo de 12 milhões de cruzados	O Estado lança mais um empréstimo de 12 milhões de cruzados, dividido em ações.	coin	0	D	191			a confirmar
-hd3600	3	1801	1801	Paz de Badajoz assinada	Depois da Guerra das Laranjas, Portugal firma acordos de paz com a Espanha e com a França.	scroll	0	D	191			a confirmar
+hd3600	3	1801	1801	Paz de Badajoz assinada	Depois da Guerra das Laranjas, Portugal firma acordos de paz com a Espanha e com a França.	scroll	0	D	191	RR 1183; DE ~57		a confirmar
 hd3602	3	1801	1801	Conselho de Estado interrompido	O Conselho de Estado suspende as suas reuniões, que só voltam com o liberalismo.	scroll	0	D	191	M8 327; M4 162, 422		auto
-hd3603	3	1801	1801	Inconfidência Pernambucana	É descoberta em Pernambuco, no Brasil, uma conspiração contra o domínio português.	flame	0	D	191			a confirmar
+hd3603	3	1801	1801	Inconfidência Pernambucana	É descoberta em Pernambuco, no Brasil, uma conspiração contra o domínio português.	flame	0	D	191	RR 1183		a confirmar
 hd3604	3	1801	1801	Ensino de medicina em Goa	Em Goa é criada uma escola de medicina e cirurgia, segundo o livro.	book	0	D	191	OM2 ~163, ~164; OM1 ~644; M8 ~327	Data a rever: a Escola Médico-Cirúrgica de Goa é de 1842.	auto
 hd3605	3	1801	1801	Pedido de 200 escolas	A Junta dos Estudos pede 200 escolas novas, mas poucas chegam a abrir.	book	0	D	191	CH8 ~573; M4 380		auto
 hd3606	3	1801	1801	Criada a Guarda Real da Polícia	É criada em Lisboa a Guarda Real da Polícia.	helmet	0	D	191	OM1 ~539; DE 116; FA5 225; M4 157, 158, 422		auto
 hd3607	3	1801	1801	Cinco lojas maçónicas em Lisboa	Lisboa conta já cinco lojas maçónicas.	scroll	0	D	191	DE 238, 270; OM2 61-62		auto
-hd3608	3	1801	1801	Portugal com três milhões de habitantes	A população de Portugal ronda os três milhões de pessoas, mais exatamente 2 931 930.	scroll	0	D	191			a confirmar
+hd3608	3	1801	1801	Portugal com três milhões de habitantes	A população de Portugal ronda os três milhões de pessoas, mais exatamente 2 931 930.	scroll	0	D	191	M8 ~327; M5 280; RR 1108, 1183		a confirmar
 hd3609	3	1801	1801	Recenseamento geral de 1801	Por ordem de Rodrigo de Sousa Coutinho, faz-se um recenseamento geral da população portuguesa.	scroll	0	D	191	M8 327; RR 523, 524, 530, 1183; HG 1297; FA5 161; M4 ~42, 46, 62		auto
 hd3610	3	1802	1802	Chegada do embaixador Lannes	O general Lannes, novo embaixador da França, é recebido em Lisboa com grande pompa.	crown	0	D	191	M5 23; M8 327; DE 377; RR 596		auto
 hd3611	3	1802	1802	Pina Manique afastado	O intendente Pina Manique perde o cargo, com intervenção do embaixador francês.	scroll	0	D	191	M8 327; HG 1834; FA5 221; M4 156, 228, 421; DE 110, ~177	Data a rever: Pina Manique foi afastado em 1803. Data a rever: o afastamento de Pina Manique costuma datar-se de 1803.	auto
-hd3612	3	1802	1802	Marselhesa no Santo António	Na noite de Santo António, o povo de Lisboa ouve tocar a Marselhesa em honra do santo.	flag	0	D	191			a confirmar
+hd3612	3	1802	1802	Marselhesa no Santo António	Na noite de Santo António, o povo de Lisboa ouve tocar a Marselhesa em honra do santo.	flag	0	D	191	M8 ~327		a confirmar
 hd3613	3	1802	1802	Fundação do Grande Oriente Lusitano	É fundado o Grande Oriente Lusitano, a grande loja da maçonaria portuguesa.	scroll	0	D	191	M8 327; HG 1727; OM2 61-62; RR 795		auto
 hd3614	3	1802	1802	Privilégios para as amoreiras	Quem plantar amoreiras passa a ter mais privilégios.	grapes	0	D	191			a confirmar
 hd3615	3	1802	1802	Fábrica de papel de Vizela	Instala-se uma fábrica de papel em Vizela.	paper	0	D	191			a confirmar
@@ -3248,15 +3248,15 @@ hd3624	3	1804	1804	Papel selado abolido outra vez	O imposto do papel selado volt
 hd3625	3	1804	1804	Aforamento dos maninhos	Um alvará regula o aforamento dos maninhos e montados, terrenos baldios ou incultos.	scroll	0	D	192			a confirmar
 hd3626	3	1804	1804	Napoleão aceita a neutralidade portuguesa	Napoleão reconhece oficialmente que Portugal é neutro no conflito europeu.	scroll	0	D	192	RR 1183; M8 ~327; DE 450		auto
 hd3627	3	1804	1804	Araújo de Azevedo nos Estrangeiros	António de Araújo de Azevedo chega a ministro dos Estrangeiros e reforça o partido francês.	scroll	0	D	192	M4 ~423		auto
-hd3628	3	1804	1804	Exploração até Tete	Uma expedição de exploração em Moçambique chega à região de Tete.	map	0	D	192		Facto a confirmar: o livro fala do «rio Tete», mas Tete é uma vila no Zambeze; não se identifica a expedição.	a confirmar
-hd3629	3	1804	1804	Tratado maçónico luso-francês	Os Grandes Orientes de França e de Portugal assinam um tratado de amizade e fraternidade.	scroll	0	D	192			a confirmar
+hd3628	3	1804	1804	Exploração até Tete	Uma expedição de exploração em Moçambique chega à região de Tete.	map	0	D	192	M8 ~327; OM2 ~118	Facto a confirmar: o livro fala do «rio Tete», mas Tete é uma vila no Zambeze; não se identifica a expedição.	a confirmar
+hd3629	3	1804	1804	Tratado maçónico luso-francês	Os Grandes Orientes de França e de Portugal assinam um tratado de amizade e fraternidade.	scroll	0	D	192	M8 ~327		a confirmar
 hd3631	3	1804	1804	«Diário da Agricultura» de Soares Franco	Francisco Soares Franco lança o «Diário da Agricultura», periódico dedicado à lavoura.	book	0	D	192	DE 234; CH8 ~573		auto
 hd3632	3	1805	1805	Regimento Geral do Correio	Um decreto aprova o Regimento Geral do Correio.	paper	0	D	192	M4 41; FA5 386; DE 297, 377; M8 ~327		auto
 hd3633	3	1805	1805	Junot embaixador em Lisboa	O general Junot chega a Lisboa como embaixador da França, depois de passar por Madrid.	crown	0	D	192	M5 23; RR 1183; DE 199; CH7 ~5; M8 ~327		auto
-hd3634	3	1805	1805	Seminários em todas as dioceses	O príncipe D. João propõe que cada diocese tenha o seu seminário.	church	0	D	192			a confirmar
-hd3635	3	1805	1805	Cemitérios públicos ordenados	O governo manda criar cemitérios públicos.	church	0	D	192			a confirmar
+hd3634	3	1805	1805	Seminários em todas as dioceses	O príncipe D. João propõe que cada diocese tenha o seu seminário.	church	0	D	192	M8 ~327; RR 1183		a confirmar
+hd3635	3	1805	1805	Cemitérios públicos ordenados	O governo manda criar cemitérios públicos.	church	0	D	192	DE 450		a confirmar
 3.41	3	1806	1806	O Bloqueio Continental	Napoleão exige que Portugal feche os portos aos ingleses.	ship	0	D	192	M5 ~15; OM1 ~528, ~578; HG 1807; DE 153, 157; FA4 468; CH7 490; RR 568, 1183; M4 103; M8 ~327		
-hd3637	3	1806	1806	Esquadra inglesa enviada a Lisboa	A Inglaterra manda uma esquadra a Portugal para negociar apoio militar e político contra a França.	ship	0	D	192			a confirmar
+hd3637	3	1806	1806	Esquadra inglesa enviada a Lisboa	A Inglaterra manda uma esquadra a Portugal para negociar apoio militar e político contra a França.	ship	0	D	192	M5 23		a confirmar
 hd3638	3	1806	1806	Conspiração de Mafra	Um grupo de aristocratas conspira em Mafra para afastar do poder o príncipe regente D. João.	flame	0	D	192	M5 ~50; M8 ~327		auto
 hd3639	3	1806	1806	Pombeiros chegam ao Cazembe	Partidos de Angola, Pedro João Baptista e Amaro José, dois pombeiros, atingem o reino africano do Cazembe.	map	0	D	192	OM1 ~635, ~636; M8 ~327		auto
 hd3640	3	1806	1806	Coleção de autores da História Portuguesa	A Academia Real das Ciências começa a publicar a «Coleção dos Principais Autores da História Portuguesa».	book	0	D	192			a confirmar
