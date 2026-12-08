@@ -3263,24 +3263,24 @@ hd3640	3	1806	1806	Coleção de autores da História Portuguesa	A Academia Real 
 3.42	3	1807	1807	A corte parte	Com as tropas de Junot a entrar no país, a família real embarca para o Brasil.	ship	1	D	192	M4 ~413; M5 ~15, ~17; OM1 ~528, ~578, ~579, ~615; RR 593, 596, 604, 605; HG 1727; DE 34, 94		
 3.73	3	1807	1807	Tratado de Fontainebleau	Napoleão e Espanha combinam, em segredo, invadir Portugal e dividi-lo em três partes.	scroll	0	D	192	OM1 ~578, ~579; RR 604, 605, 1183; HG 1807; FA4 470; CH7 496; DE ~57; M4 424		
 hd3642	4	1807	1807	Portos fechados aos ingleses	Sob pressão de Napoleão, o príncipe regente fecha os portos à Inglaterra, mas deixa os ingleses residir no reino.	ship	0	D	192	M8 327; OM1 576-577, ~578		auto
-hd3645	4	1807	1807	Convenção secreta com a Inglaterra	Lisboa e Londres combinam em segredo a ida da corte para o Brasil e a ocupação inglesa da Madeira.	scroll	0	D	192			a confirmar
-hd3647	4	1807	1807	Prisão dos ingleses em Portugal	Para tentar travar a invasão francesa, o governo manda prender ingleses e apreender os seus bens.	flame	0	D	192			a confirmar
+hd3645	4	1807	1807	Convenção secreta com a Inglaterra	Lisboa e Londres combinam em segredo a ida da corte para o Brasil e a ocupação inglesa da Madeira.	scroll	0	D	192	RR 605, 1183; DE 153		a confirmar
+hd3647	4	1807	1807	Prisão dos ingleses em Portugal	Para tentar travar a invasão francesa, o governo manda prender ingleses e apreender os seus bens.	flame	0	D	192	DE 153; OM1 ~578		a confirmar
 hd3649	4	1807	1807	Fuga de Lisboa antes de Junot	A polícia de Lisboa passa mais de 11 000 passaportes antes de o exército invasor chegar.	ship	0	D	192	M4 389; RR 602, 604; HG 1807; DE 212		auto
 hd3650	4	1807	1807	Conselho de Regência de 1807	Antes de embarcar, D. João entrega o governo a um Conselho de Regência de nove membros.	crown	0	D	192	M4 ~415; M5 ~7; OM1 ~578; RR 604, 1183		auto
 hd3655	4	1807	1807	Academia dos Guardas-Marinhas no Rio	A Academia Real dos Guardas-Marinhas acompanha a corte e instala-se no Rio de Janeiro.	ship	0	D	192	M5 166; HG 1755; OM1 562, 618; RR 1183		auto
-hd3656	4	1807	1807	Montepio dos arsenalistas	Os operários do Arsenal criam um montepio para se ajudarem uns aos outros.	factory	0	D	193			a confirmar
-hd3657	4	1807	1807	População segundo Balbi	O geógrafo Adriano Balbi calcula que Portugal tem cerca de 3,2 milhões de habitantes.	scroll	0	D	193			a confirmar
+hd3656	4	1807	1807	Montepio dos arsenalistas	Os operários do Arsenal criam um montepio para se ajudarem uns aos outros.	factory	0	D	193	DE 23-24, 237		a confirmar
+hd3657	4	1807	1807	População segundo Balbi	O geógrafo Adriano Balbi calcula que Portugal tem cerca de 3,2 milhões de habitantes.	scroll	0	D	193	RR 1108, 1183; M5 372, 687-688		a confirmar
 4.01	4	1808	1808	Roliça e Vimeiro	Com tropas inglesas, os franceses são derrotados e saem de Portugal.	swords	1	D	196	OM1 578-579, ~580; RR 609, 1183; DE 98, 181, 240, 336, 452		
 4.02	4	1808	1808	A Convenção de Sintra	Os franceses saem de Portugal nos navios ingleses, levando o saque.	scroll	0	D	196	M5 38; DE 98, 122, 153, 240, 452; CH9 633; RR 609; OM1 ~579		
-hd3672	4	1808	1808	Abertura dos portos do Brasil	Na Baía, D. João abre os portos brasileiros ao comércio das nações aliadas, sob pressão inglesa.	ship	0	D	196		Data a rever: D. João chegou à Baía a 22 de janeiro; a carta régia da abertura dos portos é de 28 de janeiro de 1808.	a confirmar
-hd3674	4	1808	1808	Junot desmantela o exército	Junot desfaz o exército português e envia os seus soldados para servir Napoleão.	helmet	0	D	196			a confirmar
-hd3679	4	1808	1808	Revolta do Porto contra os franceses	O Porto levanta-se contra os ocupantes franceses e a insurreição espalha-se rapidamente por todo o país.	flame	0	D	197			a confirmar
+hd3672	4	1808	1808	Abertura dos portos do Brasil	Na Baía, D. João abre os portos brasileiros ao comércio das nações aliadas, sob pressão inglesa.	ship	0	D	196	RR 1183; DE 343; TG 181	Data a rever: D. João chegou à Baía a 22 de janeiro; a carta régia da abertura dos portos é de 28 de janeiro de 1808.	a confirmar
+hd3674	4	1808	1808	Junot desmantela o exército	Junot desfaz o exército português e envia os seus soldados para servir Napoleão.	helmet	0	D	196	RR 605; DE 120, 126, 359		a confirmar
+hd3679	4	1808	1808	Revolta do Porto contra os franceses	O Porto levanta-se contra os ocupantes franceses e a insurreição espalha-se rapidamente por todo o país.	flame	0	D	197	RR 607-608		a confirmar
 hd3680	4	1808	1808	Wellesley desembarca no Mondego	Um exército inglês de cerca de 13 500 homens, chefiado por Arthur Wellesley, desembarca em Lavos.	ship	0	D	197	M5 36; OM1 578, ~580; RR 619; DE 98, 181		auto
 hd3684	4	1808	1808	Criado o Banco do Brasil	D. João cria no Rio de Janeiro o Banco do Brasil para apoiar as finanças do Estado.	coin	0	D	198			a confirmar
 4.03	4	1809	1809	A ponte das barcas	Na segunda invasão francesa, centenas morrem no Porto ao fugir pela ponte das barcas.	flame	1	D	198	M5 38; OM1 579, ~581; RR 609, 1183; DE 98-99, 249, 286, 350		
 hd3686	4	1809	1809	Prisões de maçons em Lisboa	Várias figuras ligadas à maçonaria são presas e afastadas de Lisboa, suspeitas de simpatia pelos franceses.	flame	0	D	198	M5 ~17, 41; HG 1727; OM1 ~579; DE 238		auto
 hd3687	4	1809	1809	Ocupação da Guiana Francesa	Tropas luso-brasileiras ocupam a Guiana Francesa, com a capital Caiena.	flag	0	D	198	OM1 ~609; FA4 513; DE 452; RR 612		auto
-hd3688	4	1809	1809	«Diário Lisbonense», primeiro diário	Começa a publicar-se o «Diário Lisbonense», o primeiro jornal português que sai todos os dias.	paper	0	D	198			a confirmar
+hd3688	4	1809	1809	«Diário Lisbonense», primeiro diário	Começa a publicar-se o «Diário Lisbonense», o primeiro jornal português que sai todos os dias.	paper	0	D	198	DE 452; RR 472		a confirmar
 4.04	4	1810	1810	As Linhas de Torres	A terceira invasão para diante das fortificações que defendem Lisboa.	castle	1	D	198	OM1 580, ~581; RR 609, 609-610, 1183; DE 99, ~275, 291, 350; CH8 28, 69		
 4.41	4	1810	1810	O Buçaco	Na serra do Buçaco, o exército anglo-português trava o avanço de Massena, que contorna a posição e segue para Lisboa.	swords	0	D	198	OM1 ~581; RR 609, 1183; DE 99, 350; M5 40, 255-256		
 4.58	4	1810	1810	Os tratados com a Inglaterra	No Rio de Janeiro, D. João assina tratados que dão grandes vantagens aos produtos ingleses no Brasil e em Portugal.	scroll	0	D	198	M5 287-288, 288; OM2 19; RR 613, 1183; DE 131, 154; FA4 499; OM1 ~528		
@@ -3568,91 +3568,91 @@ hd4034	4	1871	1871	Revolta dos Dembos em Angola	Os Dembos, no norte de Angola, l
 hd4035	4	1872	1872	Associação Fraternidade Operária	Antero de Quental, José Fontana e outros fundam a Fraternidade Operária, de inspiração socialista.	factory	0	D	224	M8 ~335; DE 82, 244; CH12 2		auto
 hd4036	4	1872	1872	Primeira grande vaga de greves	Portugal assiste ao primeiro grande surto de greves, com cerca de 29 paralisações num ano.	factory	0	D	224			a confirmar
 hd4037	4	1872	1872	Primeira escola Conde de Ferreira	Abre em Alenquer a primeira das escolas pagas pelo legado do conde de Ferreira.	book	0	D	224	M5 620; DE 139		auto
-hd4038	4	1872	1872	Museu Zoológico de Coimbra	Albino Giraldes começa a reorganizar as coleções de zoologia do museu da Universidade de Coimbra.	book	0	D	224	M5 656		auto
-hd4039	4	1872	1872	«Os Fidalgos da Casa Mourisca»	Sai o último romance de Júlio Dinis; Oliveira Martins publica «A Teoria do Socialismo».	book	0	D	224	M5 572; M6 206; M8 ~335; DE 56		auto
-hd4040	4	1873	1873	Linha férrea chega a Estremoz	Conclui-se a ligação ferroviária entre Évora e Estremoz.	train	0	D	224	M8 ~335		auto
-hd4041	4	1873	1873	Herculano publica os «Opúsculos»	Alexandre Herculano lança o primeiro volume dos «Opúsculos».	book	0	D	224	M5 274		auto
+hd4038	4	1872	1872	Museu Zoológico de Coimbra	Albino Giraldes começa a reorganizar as coleções de zoologia do museu da Universidade de Coimbra.	book	0	D	224	M5 656, 656-657; M4 384		auto
+hd4039	4	1872	1872	«Os Fidalgos da Casa Mourisca»	Sai o último romance de Júlio Dinis; Oliveira Martins publica «A Teoria do Socialismo».	book	0	D	224	M5 556, 572; M6 206; M8 ~335; DE 56; OM2 55-56		auto
+hd4040	4	1873	1873	Linha férrea chega a Estremoz	Conclui-se a ligação ferroviária entre Évora e Estremoz.	train	0	D	224	M8 ~335; OM2 15-16; RR 721; M3 324-325		auto
+hd4041	4	1873	1873	Herculano publica os «Opúsculos»	Alexandre Herculano lança o primeiro volume dos «Opúsculos».	book	0	D	224	M5 274; OM2 55-56; DE 86, 382		auto
 4.62	4	1875	1875	A Sociedade de Geografia	Luciano Cordeiro funda a Sociedade de Geografia de Lisboa, que vai promover a exploração de África.	map	0	D	224	M5 308; OM2 122, 122-123, 164; RR 762, 1186; TG 238; DE 245-246, 246		
-hd4042	4	1875	1875	Arbitragem de Mac-Mahon	A arbitragem do presidente francês Mac-Mahon dá razão a Portugal na disputa pela baía de Lourenço Marques.	map	0	D	224	M5 308; M6 138; M8 335; OM2 ~161		auto
-hd4043	4	1875	1875	Tratado com o Transval	Portugal e o Transval assinam um tratado de amizade e comércio; planeia-se um caminho de ferro em Moçambique.	scroll	0	D	224	M6 152; OM2 ~161		auto
-hd4044	4	1875	1875	Fundado o Partido Socialista	José Fontana e Antero de Quental criam o Partido Socialista Português.	ballot	0	D	224	M5 ~244; 20A 140; DE 82		auto
-hd4047	4	1875	1875	Eça publica «O Crime do Padre Amaro»	Eça de Queirós dá a conhecer «O Crime do Padre Amaro», na sua versão inicial.	book	0	D	225	M5 578; M6 112; CH8 582		auto
-hd4048	4	1875	1875	Brazza na África Central	O explorador Brazza abre um caminho para a África Central e assina um tratado com o rei dos Bateques.	map	0	D	225	M8 335	Data a rever: Brazza partiu em 1875, mas o tratado com o makoko é de 1880.	auto
+hd4042	4	1875	1875	Arbitragem de Mac-Mahon	A arbitragem do presidente francês Mac-Mahon dá razão a Portugal na disputa pela baía de Lourenço Marques.	map	0	D	224	M5 308; M6 138; M8 335; OM2 ~161, 169		auto
+hd4043	4	1875	1875	Tratado com o Transval	Portugal e o Transval assinam um tratado de amizade e comércio; planeia-se um caminho de ferro em Moçambique.	scroll	0	D	224	M6 152; OM2 154-155, ~161		auto
+hd4044	4	1875	1875	Fundado o Partido Socialista	José Fontana e Antero de Quental criam o Partido Socialista Português.	ballot	0	D	224	M5 ~244; 20A 140; DE 82, 244		auto
+hd4047	4	1875	1875	Eça publica «O Crime do Padre Amaro»	Eça de Queirós dá a conhecer «O Crime do Padre Amaro», na sua versão inicial.	book	0	D	225	M5 578; M6 112; CH8 582; OM2 55-56		auto
+hd4048	4	1875	1875	Brazza na África Central	O explorador Brazza abre um caminho para a África Central e assina um tratado com o rei dos Bateques.	map	0	D	225	M8 335; M5 306; OM2 171	Data a rever: Brazza partiu em 1875, mas o tratado com o makoko é de 1880.	auto
 4.35	4	1876	1876	O Partido Republicano	Os republicanos organizam-se num partido.	flag	1	D	225	M5 143, 250; M6 189, 264; OM2 ~227; RR 742, 1186; DE 81, 163; TG 270, 271, 277, 278		
 4.55	4	1876	1876	O Partido Progressista	Históricos e reformistas juntam-se no Partido Progressista, que vai alternar no governo com os regeneradores.	ballot	0	D	225	M6 338; RR 735, 742, 1186; DE 81, 370; TG 270-271, 271; OM2 104		
-hd4050	4	1876	1876	Centro Eleitoral Republicano Democrático	Nasce em Lisboa o Centro Eleitoral Republicano Democrático, defensor de uma via legal para a República.	ballot	0	D	225	M5 143; M6 189; M8 335; DE 81		auto
-hd4051	4	1876	1876	«Cartilha Maternal» de João de Deus	O poeta João de Deus publica a «Cartilha Maternal», método para aprender a ler.	book	0	D	225	M5 ~578; OM2 ~227		auto
+hd4050	4	1876	1876	Centro Eleitoral Republicano Democrático	Nasce em Lisboa o Centro Eleitoral Republicano Democrático, defensor de uma via legal para a República.	ballot	0	D	225	M5 135-137, 143; M6 189; M8 335; DE 81; RR 742		auto
+hd4051	4	1876	1876	«Cartilha Maternal» de João de Deus	O poeta João de Deus publica a «Cartilha Maternal», método para aprender a ler.	book	0	D	225	M5 ~578, 619; OM2 ~227, 228		auto
 4.36	4	1877	1877	A ponte Maria Pia	Eiffel assina a ponte de ferro que leva o comboio ao Porto.	bridge	0	D	225	M5 369; RR 722; CH12 451, 466; OM2 17	O Em Datas regista o início da construção em 1875; a ponte abriu em 1877.	
 4.63	4	1877	1877	Capelo, Ivens e Serpa Pinto	Parte a expedição de Capelo, Ivens e Serpa Pinto ao interior de Angola. Serpa Pinto acabará por atravessar a África até ao Natal.	map	0	D	225	M8 335; OM2 122, 124; RR 722, 762, 1186; DE 185, 223; FA6 407		
-hd4052	4	1877	1877	Código de Processo Civil em vigor	O novo Código de Processo Civil começa a aplicar-se e fecha o ciclo da reforma da justiça.	scroll	0	D	225	M5 ~170		auto
+hd4052	4	1877	1877	Código de Processo Civil em vigor	O novo Código de Processo Civil começa a aplicar-se e fecha o ciclo da reforma da justiça.	scroll	0	D	225	M5 ~170, 171, 181; OM2 30-31; DE 97		auto
 hd4053	4	1877	1877	Comboio chega ao Porto	O caminho de ferro alcança o Porto, ligando a cidade por via férrea a Lisboa.	train	0	D	225			a confirmar
-hd4056	4	1878	1878	Rodrigues de Freitas, primeiro deputado republicano	Os republicanos conseguem pela primeira vez um lugar no Parlamento, com Rodrigues de Freitas eleito no Porto.	ballot	0	D	226	M8 335		auto
-hd4057	4	1878	1878	Código Administrativo de 1878	Um novo Código Administrativo dá mais autonomia aos distritos e concelhos e reduz a tutela do governo.	scroll	0	D	226	M5 180; OM2 28; RR 811	Facto a confirmar: o livro chama-lhe o mais centralizador, mas descreve medidas descentralizadoras, e o código de 1878 é conhecido como descentralizador.	auto
-hd4058	4	1878	1878	Censo de 1878	O recenseamento de 1878 conta pouco mais de 4,1 milhões de habitantes em Portugal.	scroll	0	D	226	M4 ~54; M6 118		auto
+hd4056	4	1878	1878	Rodrigues de Freitas, primeiro deputado republicano	Os republicanos conseguem pela primeira vez um lugar no Parlamento, com Rodrigues de Freitas eleito no Porto.	ballot	0	D	226	M8 335; M5 137-138; DE 179		auto
+hd4057	4	1878	1878	Código Administrativo de 1878	Um novo Código Administrativo dá mais autonomia aos distritos e concelhos e reduz a tutela do governo.	scroll	0	D	226	M5 174-175, 180; OM2 28; RR 742, 811; M8 335	Facto a confirmar: o livro chama-lhe o mais centralizador, mas descreve medidas descentralizadoras, e o código de 1878 é conhecido como descentralizador.	auto
+hd4058	4	1878	1878	Censo de 1878	O recenseamento de 1878 conta pouco mais de 4,1 milhões de habitantes em Portugal.	scroll	0	D	226	M4 ~54; M6 118; OM2 32; RR 729; M8 335		auto
 hd4059	4	1878	1878	Primeira luz elétrica em Lisboa	Lisboa assiste à primeira experiência de iluminação com eletricidade.	bell	0	D	226			a confirmar
-hd4060	4	1878	1878	Observatório Astronómico da Ajuda	Entra em funcionamento o Observatório Astronómico, na Tapada da Ajuda, em Lisboa.	stars	0	D	226	M8 335; HG 155-139 a.C.; CH12 477		auto
-hd4061	4	1878	1878	«O Primo Basílio», de Eça	Eça de Queirós lança o romance «O Primo Basílio», retrato crítico da burguesia de Lisboa.	book	0	D	226	M5 578		auto
+hd4060	4	1878	1878	Observatório Astronómico da Ajuda	Entra em funcionamento o Observatório Astronómico, na Tapada da Ajuda, em Lisboa.	stars	0	D	226	M8 335; HG 155-139 a.C.; CH12 477; OM1 561; OM2 58		auto
+hd4061	4	1878	1878	«O Primo Basílio», de Eça	Eça de Queirós lança o romance «O Primo Basílio», retrato crítico da burguesia de Lisboa.	book	0	D	226	M5 578; OM2 55-56; DE 464; M8 335		auto
 hd4062	4	1878	1878	Tratado da Índia com Inglaterra	Portugal e Inglaterra acordam ligar por caminho de ferro o porto goês de Mormugão à Índia britânica.	scroll	0	D	226			a confirmar
-hd4063	4	1879	1879	Centro Republicano Federal	Nasce o Centro Republicano Federal, que quer os republicanos longe dos partidos da monarquia.	ballot	0	D	226	M5 138; M8 335; RR 742		auto
-hd4064	4	1879	1879	Governo de Anselmo Braamcamp	O Partido Progressista sobe ao poder, com Anselmo Braamcamp à frente do governo.	ballot	0	D	226	M5 138; M6 248		auto
+hd4063	4	1879	1879	Centro Republicano Federal	Nasce o Centro Republicano Federal, que quer os republicanos longe dos partidos da monarquia.	ballot	0	D	226	M5 137, 138; M8 335; RR 742		auto
+hd4064	4	1879	1879	Governo de Anselmo Braamcamp	O Partido Progressista sobe ao poder, com Anselmo Braamcamp à frente do governo.	ballot	0	D	226	M5 138; M6 248; RR 743, 753, 1163; DE 81; M8 335		auto
 hd4065	4	1879	1879	Guiné separada de Cabo Verde	A Guiné deixa de depender de Cabo Verde e passa a ter administração própria.	map	0	D	226			a confirmar
-hd4066	4	1879	1879	Tratado de Lourenço Marques	Um acordo com a Grã-Bretanha sobre Lourenço Marques, que proíbe a venda de armas aos Zulos, gera protestos.	scroll	0	D	226	M6 136; RR 763; TG 274; CH12 499		auto
-hd4067	4	1879	1879	Fundação da Sociedade Broteriana	É criada a Sociedade Broteriana, que dá novo impulso ao estudo das plantas de Portugal.	book	0	D	226	M5 656	Data a rever: a Sociedade Broteriana costuma datar-se de 1880, não 1879.	auto
+hd4066	4	1879	1879	Tratado de Lourenço Marques	Um acordo com a Grã-Bretanha sobre Lourenço Marques, que proíbe a venda de armas aos Zulos, gera protestos.	scroll	0	D	226	M6 136; RR 763; TG 273, 274; CH12 499; M5 138; OM2 169; M8 335		auto
+hd4067	4	1879	1879	Fundação da Sociedade Broteriana	É criada a Sociedade Broteriana, que dá novo impulso ao estudo das plantas de Portugal.	book	0	D	226	M5 656; M8 335	Data a rever: a Sociedade Broteriana costuma datar-se de 1880, não 1879.	auto
 4.56	4	1880	1880	O tricentenário de Camões	Lisboa celebra os 300 anos da morte de Camões com cortejos e festas. Os republicanos fazem dele uma bandeira.	book	0	D	226	RR 750, 1186; DE 163, 246; TG 272, 273; M8 ~335		
-hd4069	4	1880	1880	Republicanos procuram unir-se	Os republicanos tentam criar centros em Lisboa para juntar todas as correntes num só partido.	ballot	0	D	226	OM2 180; DE 81		auto
+hd4069	4	1880	1880	Republicanos procuram unir-se	Os republicanos tentam criar centros em Lisboa para juntar todas as correntes num só partido.	ballot	0	D	226	OM2 180; DE 81; M5 139; M8 335		auto
 hd4070	4	1880	1880	Fundação de «O Século»	Surge o jornal «O Século», que se tornará um dos diários mais lidos do país.	paper	0	D	226		Data a rever: o primeiro número saiu a 4 de janeiro de 1881.	a confirmar
-hd4071	4	1880	1880	Congresso de Pré-História em Lisboa	Lisboa acolhe um grande congresso internacional dedicado à pré-história e à antropologia.	book	0	D	226	M5 660; RR 747; DE 56; FA1 ~5		auto
-hd4072	4	1880	1880	Oliveira Martins, Eça e Camilo	Oliveira Martins lança duas obras de história e antropologia; Eça edita «O Mandarim» e Camilo «A Corja».	book	0	D	226	M5 572; M6 60; OM2 ~138; RR 750		auto
-hd4073	4	1881	1881	Clube Henriques Nogueira	Nasce em Lisboa um centro eleitoral republicano federal, o Clube Henriques Nogueira, que trabalha pela união republicana.	ballot	0	D	226	M5 140; CH12 26		auto
-hd4074	4	1881	1881	Estações civilizadoras em África	Arranca uma Subscrição Nacional Permanente para criar estações civilizadoras nos territórios africanos.	map	0	D	226	M5 310; OM2 40		auto
-hd4076	4	1881	1881	«Portugal Contemporâneo»	Oliveira Martins publica «Portugal Contemporâneo», uma leitura crítica do país liberal.	book	0	D	227	M5 106; M6 128; RR 663; DE 145		auto
-hd4077	4	1882	1882	Centenário do Marquês de Pombal	Republicanos e anticlericais celebram o centenário de Pombal em Lisboa, Porto e Coimbra.	flag	0	D	227	M5 140		auto
+hd4071	4	1880	1880	Congresso de Pré-História em Lisboa	Lisboa acolhe um grande congresso internacional dedicado à pré-história e à antropologia.	book	0	D	226	M5 659-660, 660; RR 747; DE 56; FA1 ~5; M8 335		auto
+hd4072	4	1880	1880	Oliveira Martins, Eça e Camilo	Oliveira Martins lança duas obras de história e antropologia; Eça edita «O Mandarim» e Camilo «A Corja».	book	0	D	226	M5 571-572, 572, 659-661; M6 60; OM2 ~138; RR 750, 751; DE 56		auto
+hd4073	4	1881	1881	Clube Henriques Nogueira	Nasce em Lisboa um centro eleitoral republicano federal, o Clube Henriques Nogueira, que trabalha pela união republicana.	ballot	0	D	226	M5 140, 140-141; CH12 26; M8 ~335; TG 271; DE 162		auto
+hd4074	4	1881	1881	Estações civilizadoras em África	Arranca uma Subscrição Nacional Permanente para criar estações civilizadoras nos territórios africanos.	map	0	D	226	M5 309-310, 310; OM2 40, 122; DE 245		auto
+hd4076	4	1881	1881	«Portugal Contemporâneo»	Oliveira Martins publica «Portugal Contemporâneo», uma leitura crítica do país liberal.	book	0	D	227	M5 106, 571-572; M6 128; RR 663, 751, 755; DE 56, 145; OM2 ~60		auto
+hd4077	4	1882	1882	Centenário do Marquês de Pombal	Republicanos e anticlericais celebram o centenário de Pombal em Lisboa, Porto e Coimbra.	flag	0	D	227	M5 140, 234-235, 278, 620-621; DE 81		auto
 hd4078	4	1882	1882	Linhas da Beira Alta e do Minho	Terminam as obras da linha da Beira Alta e da linha do Minho até Valença.	train	0	D	227	OM2 17; RR 722		auto
-hd4079	4	1882	1882	Primeiros jardins de infância	Abrem em Lisboa e no Porto os primeiros jardins de infância do país.	book	0	D	227	M5 620	Facto a confirmar: o livro atribui a iniciativa ao governo de José Luciano de Castro, mas em 1882 governava Fontes Pereira de Melo.	auto
-hd4080	4	1882	1882	«A Brasileira de Prazins», de Camilo	Camilo Castelo Branco lança o romance «A Brasileira de Prazins».	book	0	D	227	FA4 334; FA6 409; CH5 134		auto
-hd4081	4	1883	1883	Congresso republicano de 1883	Os republicanos reúnem-se em congresso no Clube Henriques Nogueira e unem as suas correntes.	ballot	0	D	227	M5 140; M6 680; M8 335; RR 757		auto
-hd4082	4	1883	1883	Museus Industriais de Lisboa e Porto	O governo de Fontes Pereira de Melo cria Museus Industriais em Lisboa e no Porto.	factory	0	D	227	M5 628; M8 335; RR 759; DE ~19		auto
-hd4083	4	1883	1883	Contos tradicionais de Teófilo Braga	Teófilo Braga reúne em livro os «Contos Tradicionais do Povo Português».	book	0	D	227	M5 ~578		auto
+hd4079	4	1882	1882	Primeiros jardins de infância	Abrem em Lisboa e no Porto os primeiros jardins de infância do país.	book	0	D	227	M5 620, 620-621	Facto a confirmar: o livro atribui a iniciativa ao governo de José Luciano de Castro, mas em 1882 governava Fontes Pereira de Melo.	auto
+hd4080	4	1882	1882	«A Brasileira de Prazins», de Camilo	Camilo Castelo Branco lança o romance «A Brasileira de Prazins».	book	0	D	227	FA4 334; FA6 409; CH5 134; RR 728		auto
+hd4081	4	1883	1883	Congresso republicano de 1883	Os republicanos reúnem-se em congresso no Clube Henriques Nogueira e unem as suas correntes.	ballot	0	D	227	M5 140, 140-141; M6 680; M8 335; RR 757; TG 271; DE 81		auto
+hd4082	4	1883	1883	Museus Industriais de Lisboa e Porto	O governo de Fontes Pereira de Melo cria Museus Industriais em Lisboa e no Porto.	factory	0	D	227	M5 628, 628-629; M8 335; RR 759; DE 18, ~19		auto
+hd4083	4	1883	1883	Contos tradicionais de Teófilo Braga	Teófilo Braga reúne em livro os «Contos Tradicionais do Povo Português».	book	0	D	227	M5 ~578; TG 271; DE 86		auto
 4.57	4	1884–1885	1884	A Conferência de Berlim	As potências europeias repartem África entre si. Portugal perde o direito histórico e passa a ter de ocupar o território.	map	0	D	227	M5 142, 310; OM2 171; HG 1884; DE 223; TG 273-274, 274; M8 ~335		
 4.64	4	1884	1884	O tratado do Zaire	A Inglaterra reconhece a Portugal a foz do Zaire, mas as outras potências opõem-se e o tratado nunca entra em vigor.	scroll	0	D	227	OM2 124, 171; RR 763; HG 1884; TG 275; FA6 407; M8 ~335		
-hd4085	4	1884	1884	Primeira fábrica de adubos químicos	Na Póvoa de Santa Iria abre a primeira fábrica portuguesa de adubos químicos.	factory	0	D	227	M8 335; HG 1911		auto
+hd4085	4	1884	1884	Primeira fábrica de adubos químicos	Na Póvoa de Santa Iria abre a primeira fábrica portuguesa de adubos químicos.	factory	0	D	227	M8 335; HG 1911; OM2 7; M7 ~363		auto
 hd4086	4	1884	1884	Henrique de Carvalho rumo à Lunda	Henrique Dias de Carvalho parte em expedição pelo Quibundo, o Cubango e o Cassai.	map	0	D	227			a confirmar
-hd4087	4	1884	1884	Serpa Pinto e Cardoso no Niassa	Serpa Pinto e Augusto Cardoso partem em expedição rumo à região do lago Niassa.	map	0	D	227	OM2 122; DE 223; FA6 407		auto
+hd4087	4	1884	1884	Serpa Pinto e Cardoso no Niassa	Serpa Pinto e Augusto Cardoso partem em expedição rumo à região do lago Niassa.	map	0	D	227	OM2 122, 124, ~172; DE 223; FA6 407; M5 310		auto
 hd4088	4	1884	1884	Colonos madeirenses em Angola	Os primeiros colonos vindos da Madeira partem para se fixar em Angola.	ship	0	D	227			a confirmar
-hd4089	4	1884	1884	Fontes reorganiza o exército	Fontes Pereira de Melo reorganiza o exército e alarga o serviço militar obrigatório para 12 anos.	helmet	0	D	227	OM2 69; DE 243		auto
-hd4092	4	1884	1884	Capelo e Ivens atravessam África	Hermenegildo Capelo e Roberto Ivens cruzam África de Angola a Moçambique, passando por Tete.	map	0	D	228	FA6 407; M5 310		auto
-hd4094	4	1884	1884	Henrique de Carvalho na Lunda	Henrique Dias de Carvalho parte para a Lunda, no nordeste de Angola.	map	0	D	228	FA6 407		auto
+hd4089	4	1884	1884	Fontes reorganiza o exército	Fontes Pereira de Melo reorganiza o exército e alarga o serviço militar obrigatório para 12 anos.	helmet	0	D	227	OM2 69; DE 243; M5 262		auto
+hd4092	4	1884	1884	Capelo e Ivens atravessam África	Hermenegildo Capelo e Roberto Ivens cruzam África de Angola a Moçambique, passando por Tete.	map	0	D	228	FA6 407; M5 308, 310; OM2 124		auto
+hd4094	4	1884	1884	Henrique de Carvalho na Lunda	Henrique Dias de Carvalho parte para a Lunda, no nordeste de Angola.	map	0	D	228	FA6 407; OM2 124; M5 307		auto
 hd4095	4	1884	1884	Ateneu Comercial do Porto	O Porto ganha o Ateneu Comercial, associação cultural dos comerciantes da cidade.	book	0	D	228		Data a rever: o Ateneu Comercial do Porto costuma datar-se de 1869.	a confirmar
-hd4096	4	1885	1885	Antropologia e Arqueologia em Coimbra	Por proposta de Bernardino Machado, Coimbra passa a ensinar Antropologia e Arqueologia Pré-Histórica.	book	0	D	228	M2 299; M5 645; M6 10; HG 1884		auto
-hd4097	4	1885	1885	Acto Adicional de 1885	Uma revisão da Carta Constitucional põe fim aos pares hereditários.	ballot	0	D	228	M5 164; OM2 41; RR 1186; DE 41		auto
-hd4099	4	1885	1885	Projeto «Vida Nova»	Oliveira Martins e outros progressistas propõem a «Vida Nova», inspirada no modelo alemão de Bismarck.	book	0	D	228	M6 259; OM2 171; RR 751; HG 1884		auto
+hd4096	4	1885	1885	Antropologia e Arqueologia em Coimbra	Por proposta de Bernardino Machado, Coimbra passa a ensinar Antropologia e Arqueologia Pré-Histórica.	book	0	D	228	M2 299; M5 645, 660; M6 10; HG 1884; RR 1160		auto
+hd4097	4	1885	1885	Acto Adicional de 1885	Uma revisão da Carta Constitucional põe fim aos pares hereditários.	ballot	0	D	228	M5 164; OM2 41, 42-43, 67; RR 752, 1186; DE 41		auto
+hd4099	4	1885	1885	Projeto «Vida Nova»	Oliveira Martins e outros progressistas propõem a «Vida Nova», inspirada no modelo alemão de Bismarck.	book	0	D	228	M6 259; OM2 171; RR 751, 752-753, 754; HG 1884; M5 143-144		auto
 4.37	4	1886	1886	O Mapa Cor-de-Rosa	Portugal sonha com uma faixa de território de Angola a Moçambique.	map	1	D	228	M5 310; M6 138; OM2 171, ~172; DE 304; RR 763		
 4.38	4	1886	1886	A ponte D. Luís	Abre a ponte de dois tabuleiros entre o Porto e Gaia.	bridge	0		229	OM2 13, 17; RR 722; M8 ~335	Só confirmado em Oliveira Marques, que dá a inauguração em 1886.	
-hd4101	4	1886	1886	Convenção luso-francesa sobre África	Portugal e a França assinam uma convenção em que Paris aceita as pretensões portuguesas entre Angola e Moçambique.	scroll	0	D	228	M8 335; HG 1514		auto
-hd4102	4	1886	1886	Convenção com a Alemanha e mapa cor-de-rosa	Um acordo com a Alemanha fixa fronteiras em África e anexa o mapa cor-de-rosa com as pretensões portuguesas.	scroll	0	D	228	M8 335; HG 1514		auto
+hd4101	4	1886	1886	Convenção luso-francesa sobre África	Portugal e a França assinam uma convenção em que Paris aceita as pretensões portuguesas entre Angola e Moçambique.	scroll	0	D	228	M8 335; HG 1514; OM2 ~166, ~172; M5 144		auto
+hd4102	4	1886	1886	Convenção com a Alemanha e mapa cor-de-rosa	Um acordo com a Alemanha fixa fronteiras em África e anexa o mapa cor-de-rosa com as pretensões portuguesas.	scroll	0	D	228	M8 335; HG 1514; OM2 ~172; M5 310; RR 764		auto
 hd4103	4	1886	1886	Inglaterra contra o mapa cor-de-rosa	A Inglaterra opõe-se ao mapa cor-de-rosa, que travava o seu projeto de ligar o Cabo ao Cairo.	map	0	D	229			a confirmar
 hd4104	4	1886	1886	Caminho de ferro de Lourenço Marques	Arranca a construção da via férrea que ligará Lourenço Marques ao interior da África austral.	train	0	D	229			a confirmar
-hd4106	4	1886	1886	Código Administrativo de 1886	Um novo Código Administrativo reforça o controlo do governo sobre as autarquias.	scroll	0	D	229	M5 196; OM2 24; RR 754		auto
-hd4107	4	1886	1886	Código Penal de 1886	É aprovado um novo Código Penal, que põe fim de vez ao código de 1852.	scroll	0	D	229	DE 319; HG 1834	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
-hd4108	4	1886	1886	Emídio Navarro reorganiza o ensino técnico	O ministro Emídio Navarro, no governo de José Luciano de Castro, legisla sobre a organização do ensino técnico.	bridge	0	D	229	M5 362; M6 248; OM2 14; RR 764		auto
-hd4109	4	1886	1886	Laboratório de Microbiologia em Coimbra	A Faculdade de Medicina de Coimbra passa a ter um laboratório de Microbiologia.	book	0	D	230	M5 665		auto
-hd4110	4	1886	1886	«Sonetos Completos» de Antero	Antero de Quental publica os «Sonetos Completos» e um ensaio sobre a filosofia dos naturalistas.	book	0	D	230	M8 335; HG 1934; DE 14		auto
+hd4106	4	1886	1886	Código Administrativo de 1886	Um novo Código Administrativo reforça o controlo do governo sobre as autarquias.	scroll	0	D	229	M5 174, 196; OM2 24, 28; RR 742, 754		auto
+hd4107	4	1886	1886	Código Penal de 1886	É aprovado um novo Código Penal, que põe fim de vez ao código de 1852.	scroll	0	D	229	DE 237, 319; HG 1834; OM2 30-31, 45; M5 180	Os outros livros falam disto perto de um ano antes; confirmar a data.	auto
+hd4108	4	1886	1886	Emídio Navarro reorganiza o ensino técnico	O ministro Emídio Navarro, no governo de José Luciano de Castro, legisla sobre a organização do ensino técnico.	bridge	0	D	229	M5 362, 629; M6 248; OM2 14, 49; RR 764		auto
+hd4109	4	1886	1886	Laboratório de Microbiologia em Coimbra	A Faculdade de Medicina de Coimbra passa a ter um laboratório de Microbiologia.	book	0	D	230	M5 664, 665; M8 ~335		auto
+hd4110	4	1886	1886	«Sonetos Completos» de Antero	Antero de Quental publica os «Sonetos Completos» e um ensaio sobre a filosofia dos naturalistas.	book	0	D	230	M8 335; HG 1934; DE 14, 135, 464; OM2 57		auto
 hd4111	4	1887	1887	«O Livro de Cesário Verde»	Sai «O Livro de Cesário Verde», que reúne os poemas do autor, já falecido.	book	0	D	230			a confirmar
-hd4112	4	1887	1887	Linha do Douro concluída	Fica pronta a linha do Douro, que liga o Porto à fronteira de Barca de Alva.	train	0	D	230	M6 200; M8 335; RR 755; HG 1914		auto
-hd4113	4	1887	1887	Fim das guerras do Bonga	Portugal vence as chamadas guerras do Bonga, na Alta Zambézia, em Moçambique.	swords	0	D	230	M8 335		auto
+hd4112	4	1887	1887	Linha do Douro concluída	Fica pronta a linha do Douro, que liga o Porto à fronteira de Barca de Alva.	train	0	D	230	M6 115, 200; M8 335; RR 747, 755; HG 1914		auto
+hd4113	4	1887	1887	Fim das guerras do Bonga	Portugal vence as chamadas guerras do Bonga, na Alta Zambézia, em Moçambique.	swords	0	D	230	M8 335; M5 263, 303; M6 184		auto
 hd4114	4	1888	1888	Centro Democrático Radical no Porto	Republicanos do Porto criam o Centro Democrático Radical, que desafia a direção lisboeta do partido.	ballot	0	D	230	M5 ~144; M8 335		auto
 hd4115	4	1888	1888	Regresso dos beneditinos	A Ordem de São Bento volta a instalar-se em Portugal, décadas depois de extinta.	church	0	D	230			a confirmar
-hd4116	4	1888	1888	António Maria Cardoso no Niassa	O explorador António Maria Cardoso alcança o Niassa e aí monta a sua missão de estudo.	map	0	D	230	M6 138; FA6 415		auto
-hd4117	4	1888	1888	Tratado inglês com Lobengula	Agentes britânicos percorrem terras reclamadas por Portugal e a Inglaterra firma um tratado com o régulo Lobengula.	map	0	D	230	HG 1911		auto
-hd4118	4	1888	1888	Paiva de Andrade cria Companhia de Moçambique	Joaquim Carlos Paiva de Andrade funda a Companhia de Moçambique.	ship	0	D	230	M6 138; OM2 ~178; FA6 415		auto
-hd4119	4	1888	1888	Código Comercial de Veiga Beirão	Portugal recebe um novo Código Comercial, preparado a partir de um projeto de Veiga Beirão.	scroll	0	D	230	OM2 18		auto
+hd4116	4	1888	1888	António Maria Cardoso no Niassa	O explorador António Maria Cardoso alcança o Niassa e aí monta a sua missão de estudo.	map	0	D	230	M6 138; FA6 415; OM2 124, 172		auto
+hd4117	4	1888	1888	Tratado inglês com Lobengula	Agentes britânicos percorrem terras reclamadas por Portugal e a Inglaterra firma um tratado com o régulo Lobengula.	map	0	D	230	HG 1911; RR 763; OM2 172; M6 139, 141; M8 ~335		auto
+hd4118	4	1888	1888	Paiva de Andrade cria Companhia de Moçambique	Joaquim Carlos Paiva de Andrade funda a Companhia de Moçambique.	ship	0	D	230	M6 138; OM2 158-159, ~178; FA6 415; RR 781		auto
+hd4119	4	1888	1888	Código Comercial de Veiga Beirão	Portugal recebe um novo Código Comercial, preparado a partir de um projeto de Veiga Beirão.	scroll	0	D	230	OM2 18; M5 181; RR 1163		auto
 hd4120	4	1888	1888	Fundação da Sociedade Carlos Ribeiro	Nasce no Porto a Sociedade Carlos Ribeiro, dedicada aos estudos de antropologia.	book	0	D	230			a confirmar
-hd4121	4	1888	1888	«Os Maias», de Eça	Eça de Queirós dá à estampa «Os Maias», o seu romance mais famoso.	book	0	D	230	M5 578; M6 329; OM2 55; RR 750		auto
+hd4121	4	1888	1888	«Os Maias», de Eça	Eça de Queirós dá à estampa «Os Maias», o seu romance mais famoso.	book	0	D	230	M5 578; M6 329; OM2 55, 55-56; RR 750		auto
 4.39	4	1889	1889	D. Carlos	Começa o reinado de D. Carlos, o último rei que morre no trono.	crown	0	D	230	M5 660; M6 140, 180; OM2 41, 108, 114, ~420; RR 775, 790, 792; DE 321; FA6 328, ~414; TG 274, 280, 298		
-hd4122	4	novembro-dezembro de 1889	1889	Disputa do Zumbo	Portugal e Inglaterra entram em atrito diplomático pela posse da região do Zumbo, em Moçambique.	scroll	0	D	230	M6 140; CH12 583		auto
+hd4122	4	novembro-dezembro de 1889	1889	Disputa do Zumbo	Portugal e Inglaterra entram em atrito diplomático pela posse da região do Zumbo, em Moçambique.	scroll	0	D	230	M6 140, 141; CH12 583; OM2 172		auto
 hd4124	4	1889	1889	Comboio chega a Faro	A linha do Sul alcança Faro e o Algarve fica ligado por comboio ao resto do país.	train	0	D	230			a confirmar
-hd4125	4	1889	1889	Luz elétrica na Avenida da Liberdade	A Avenida da Liberdade, em Lisboa, passa a ser iluminada a eletricidade.	bell	0	D	230	M6 ~174		auto
-hd4126	4	1889	1889	Paiva Couceiro no Barotze	Paiva Couceiro avança até ao Barotze, na região do Zambeze, em nome de Portugal.	flag	0	D	230	TG 275		auto
+hd4125	4	1889	1889	Luz elétrica na Avenida da Liberdade	A Avenida da Liberdade, em Lisboa, passa a ser iluminada a eletricidade.	bell	0	D	230	M6 ~174; RR 724; DE 186, 308		auto
+hd4126	4	1889	1889	Paiva Couceiro no Barotze	Paiva Couceiro avança até ao Barotze, na região do Zambeze, em nome de Portugal.	flag	0	D	230	TG 275; OM2 ~108, ~172		auto
 4.40	4	1890	1890	O Ultimato	A Inglaterra obriga Portugal a abandonar o Mapa Cor-de-Rosa. O país sente-se humilhado.	scroll	1	D	234	M5 142-143, 238, 309-310, 310; M6 138-141, 182-183, 302, 360; OM2 ~108, 109, 111, 172-173; RR 764, 764-765, 765; HG 1884; DE 14, 81, 256		
 5.35	5	1890	1890	A Portuguesa	Na onda de indignação contra o Ultimato, Alfredo Keil e Henrique Lopes de Mendonça compõem «A Portuguesa». Em 1910 a República faz dela o hino nacional.	flag	0	D	234	RR 765, 1186; OM2 ~244, ~265		
 5.42	5	1890	1890	O tratado de agosto	Depois do Ultimato, um tratado com a Inglaterra fixa as fronteiras em África. A oposição é tanta que o governo cai e o tratado não é aprovado.	scroll	0	D	235	OM2 ~172; TG 16; CH11 585		
