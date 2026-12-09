@@ -6107,22 +6107,22 @@ hd6939	7	17 de novembro de 1993	1993	Morre Mário Dionísio	Morre em Lisboa Már
 hd6940	7	12 de dezembro de 1993	1993	PS vence as autárquicas de 1993	Nas eleições autárquicas, o PS fica à frente em número de câmaras, à frente do PSD.	ballot	0	D	466	20A ~102-103, 487; RR 1072		auto
 7.29	7	1994	1994	Capital da Cultura	Lisboa é Capital Europeia da Cultura.	palace	1	D	466	20A ~472, ~478, ~482, ~489	Não encontrada nos livros consultados.	
 hd6941	7	1994	1994	PS vence as europeias de 1994	Nas eleições para o Parlamento Europeu, o PS elege dez deputados e fica à frente do PSD.	ballot	0	D	466	RR 1059, 1070, 1071, 1072, 1165		a confirmar
-8.01	8	1995	1995	António Guterres	O PS vence as eleições e termina uma década de governos do PSD.	ballot	0	W		RR 1072, 1191		
-8.02	8	1996	1996	Jorge Sampaio	Jorge Sampaio é eleito Presidente da República.	ballot	0			RR 1072	Confirmado só em Rui Ramos.	
-8.03	8	1998	1998	A Expo 98	Lisboa recebe a exposição mundial dedicada aos oceanos.	ship	1			RR 1191		
-8.04	8	1998	1998	Saramago	José Saramago recebe o Prémio Nobel da Literatura.	book	0	W		RR 1089, 1092	Confirmado só em Rui Ramos.	
-8.05	8	1998	1998	Dois referendos	Os eleitores rejeitam a despenalização do aborto e a regionalização.	ballot	0	W		RR 1191		
-8.06	8	1999	1999	Macau	Portugal entrega Macau à China. Termina o império.	ship	1			M8 79; 20A 69; RR 1191	O vol. VIII do Mattoso e 20 Anos de Democracia já anunciam a data acordada de 1999; a entrega está na cronologia de Rui Ramos.	
-8.07	8	1999	1999	Timor-Leste vota	Os timorenses escolhem a independência num referendo da ONU.	ballot	0	G		20A 69; RR 1014, 1191		
+8.01	8	1995	1995	António Guterres	O PS vence as eleições e termina uma década de governos do PSD.	ballot	0	W		RR 1061, 1072, 1092, 1165, 1191; 20A ~140		
+8.02	8	1996	1996	Jorge Sampaio	Jorge Sampaio é eleito Presidente da República.	ballot	0			RR 1014, 1072, 1092, 1161, 1190, 1191; 20A ~102-103	Confirmado só em Rui Ramos.	
+8.03	8	1998	1998	A Expo 98	Lisboa recebe a exposição mundial dedicada aos oceanos.	ship	1			RR 1092, 1093, 1191		
+8.04	8	1998	1998	Saramago	José Saramago recebe o Prémio Nobel da Literatura.	book	0	W		RR 1089, 1092; 20A ~482	Confirmado só em Rui Ramos.	
+8.05	8	1998	1998	Dois referendos	Os eleitores rejeitam a despenalização do aborto e a regionalização.	ballot	0	W		RR 1084, 1191; M8 ~198-199; 20A ~506		
+8.06	8	1999	1999	Macau	Portugal entrega Macau à China. Termina o império.	ship	1			M8 ~78-79, 79; 20A 69; RR 18, 1011, 1092, 1191	O vol. VIII do Mattoso e 20 Anos de Democracia já anunciam a data acordada de 1999; a entrega está na cronologia de Rui Ramos.	
+8.07	8	1999	1999	Timor-Leste vota	Os timorenses escolhem a independência num referendo da ONU.	ballot	0	G		20A 69; RR 1014, 1191; M8 ~83-84		
 8.08	8	2001	2001	Entre-os-Rios	A ponte de Entre-os-Rios cai e um autocarro e vários carros caem ao Douro.	bridge	0				Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
-8.09	8	2002	2002	O euro	As notas e moedas de euro substituem o escudo.	coin	1			RR 988, 1083, 1191		
+8.09	8	2002	2002	O euro	As notas e moedas de euro substituem o escudo.	coin	1			RR 988, 1061, 1062, 1083, 1095, 1191		
 8.10	8	2004	2004	O Euro 2004	Portugal organiza o campeonato europeu de futebol.	stars	0				Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
-8.11	8	2007	2007	Tratado de Lisboa	Os países da União Europeia assinam em Lisboa um novo tratado.	scroll	1				Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
+8.11	8	2007	2007	Tratado de Lisboa	Os países da União Europeia assinam em Lisboa um novo tratado.	scroll	1			RR 1057, 1062, 1092, 1191	Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
 8.12	8	2007	2007	Novo referendo	Um segundo referendo aprova a despenalização do aborto até às dez semanas.	ballot	0	W		RR 1084	Confirmado só em Rui Ramos.	
 8.13	8	2010	2010	Casamento para todos	É aprovado o casamento entre pessoas do mesmo sexo.	scroll	0	W			Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
-8.14	8	2011	2011	A troika	Portugal pede ajuda financeira internacional e passa por anos de austeridade.	coin	1			HG 2011	Confirmado só na História Global de Portugal.	
+8.14	8	2011	2011	A troika	Portugal pede ajuda financeira internacional e passa por anos de austeridade.	coin	1			HG 2011; RR 1070, 1095, 1190; M8 ~335-336	Confirmado só na História Global de Portugal.	
 8.15	8	2016	2016	Campeões da Europa	Portugal vence o campeonato europeu de futebol, em França.	stars	0	W			Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
-8.16	8	2017	2017	Os grandes incêndios	Os fogos de junho e outubro matam mais de cem pessoas.	flame	1				Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
+8.16	8	2017	2017	Os grandes incêndios	Os fogos de junho e outubro matam mais de cem pessoas.	flame	1			20A ~316-317; M5 ~480-481	Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
 8.17	8	2017	2017	Salvador Sobral	Portugal vence pela primeira vez o Festival da Eurovisão.	book	0	W			Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
-8.18	8	2017	2017	Guterres na ONU	António Guterres torna-se secretário-geral das Nações Unidas.	map	0	G			Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
+8.18	8	2017	2017	Guterres na ONU	António Guterres torna-se secretário-geral das Nações Unidas.	map	0	G		RR 1191	Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
 8.19	8	2020	2020	A pandemia	A covid-19 obriga ao primeiro confinamento geral do país.	bell	0				Posterior aos livros consultados: os mais recentes são Rui Ramos (2009) e a História Global de Portugal (2020).	
