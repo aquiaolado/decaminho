@@ -276,6 +276,68 @@ body.cmpv .pn.next{right:auto;left:calc(var(--pw) + 4px)}
 @media(min-width:761px) and (max-height:900px){.side p{-webkit-line-clamp:3}}
 @media(min-width:761px) and (max-height:680px){.side p{-webkit-line-clamp:2}}
 @media(prefers-reduced-motion:reduce){.side .in{animation:none}}
+
+/* grafismo «Claro» (11/12/2026): os tons claros do Mosaico substituem o «Breu»; mesmo layout, monocromático, as imagens são a única cor */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#efefed;--ink:#151515;--soft:#6a6a66;--card:#fafaf9;--line:#d2d2ce;--cob:#151515;--band:#efefed;--gold:#151515;
+--c0:#151515;--c1:#3d3d3a;--c2:#5c5b57;--c3:#7a7974;--c4:#94938e;--c5:#aaa9a4}
+header{color:var(--ink)}
+.sub,#count{color:var(--soft)}
+.chip,.btn,.speed,.zoom button,.zoom .home,.ft .fnav button,.fclose,.sdlg .acts button,.sgrid button,.sclose{border-color:#c4c4bf;color:var(--ink);background:var(--card)}
+.btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{background:#fff;color:var(--ink);border-color:#c4c4bf}
+#q::placeholder{color:#8f8f8b}
+.axis{background:#bdbdb8}
+.era{color:#3d3d3a;border-right-color:var(--card)}
+.mtk{background:#151515;opacity:.14}
+.win{border-color:#6a6a66;background:rgba(0,0,0,.05)}
+.m0 span{color:var(--ink)}
+.pinb{background:#fff;box-shadow:0 0 0 1px #e2e2de}
+.pinb.sel{background:var(--ink);color:var(--bg)}.pinb.sel b{color:var(--bg)}
+.tile{background:#e6e6e3;color:#8f8f8b;border-color:#d2d2ce}
+.foto img{border-color:#d2d2ce;background:#e6e6e3}
+.pano{background:var(--bg)}
+.pp{background:var(--card);color:var(--ink);filter:blur(3px);box-shadow:none}
+.pp.cur{filter:none;box-shadow:0 0 0 1px var(--line),0 18px 40px -26px rgba(0,0,0,.35)}
+.pp .bg{filter:blur(30px) saturate(.5);opacity:.22}
+.pp .pt{background:linear-gradient(90deg,rgba(250,250,249,.94),rgba(250,250,249,.75) 80%,transparent)}
+.pp h2{color:var(--ink)}
+.pp p{color:#3d3d3a}
+.pp .pk{color:var(--soft)}
+.pp .po{color:var(--ink)}
+.pp.cur .po:hover,.pp .po:focus-visible{color:var(--ink)}
+.pp .ph small,.fim figcaption{color:#3d3d3a;background:rgba(250,250,249,.85)}
+.duo .nm{background:rgba(250,250,249,.88);color:var(--ink)}
+.pn{border-color:#c4c4bf;background:rgba(250,250,249,.85);color:var(--ink)}
+.prog{background:rgba(0,0,0,.08)}
+.pano .ind{color:#3d3d3a;background:rgba(250,250,249,.85)}
+.cl.cur{background:#fff}
+.cl:hover{background:#f4f4f2}
+#ficha,.sdlg{box-shadow:0 30px 80px -20px rgba(0,0,0,.4)}
+#ficha::backdrop,.sdlg::backdrop{background:rgba(40,40,38,.55)}
+.fim{background:#e6e6e3}
+.fim .bg{filter:blur(24px) saturate(.5);opacity:.3}
+.ft .txt p{color:#262625}
+.fser button{background:#e6e6e3}
+.sbar,.fora{background:#f4f4f2;color:var(--soft)}
+.sbar strong{color:var(--ink)}
+.sbar .sdots button{background:rgba(0,0,0,.2)}.sbar .sdots button.v{background:#6a6a66}
+.sbar .sb{border-color:#c4c4bf;color:var(--ink)}
+.fora{border-left-color:#94938e}
+.fora .cmp{background:#e9e9e6}
+.eul{border-top-color:#bdbdb8}
+.eud{background:#7a7974}
+.eub{border-left-color:#7a7974;background:#f4f4f2}
+.eub:hover,.eub:focus-visible{background:#e9e9e6}
+body.cmpv .eub{border-left-color:#bdbdb8;background:#f4f4f2}
+body.cmpv .eub.near{border-left-color:var(--ink)}
+body.cmpv .eub.cur{background:var(--ink);color:var(--bg)}
+body.cmpv .side{background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.side>div[data-u]:hover{background:#f4f4f2}
+.side .lab em{border-color:#c4c4bf}
+.side h3{color:var(--ink)}
+.side p{color:#3d3d3a}
+.sgrid button:hover,.sgrid button:focus-visible{background:#f4f4f2}
+.sdlg .per{color:var(--ink)}
 </style>
 </head>
 <body class="cmpv">
@@ -375,7 +437,7 @@ const ALL=()=>new Set(CATS.map((_,i)=>i));
 let CMP=true,SC=[-1,-1],sideKey='',VY=[],EY=[],MY=[];
 const lb=(A,v)=>{let a=0,b=A.length;while(a<b){const m=(a+b)>>1;if(A[m]<v)a=m+1;else b=m}return a};
 const dist=d=>d===0?'no mesmo ano':`${Math.abs(d)} ${Math.abs(d)===1?'ano':'anos'} ${d<0?'antes':'depois'}`;
-const ERAC=['#2c2c2a','#363633','#2a2a28','#3a3a37','#30302e','#3e3e3b','#282826','#343432','#403f3c'];
+const ERAC=['#dcdcd8','#e4e4e0','#d6d6d2','#e0e0dc','#d9d9d5','#e2e2de','#d3d3cf','#dededa','#d0d0cc'];
 const $=id=>document.getElementById(id);
 const side=$('side'),stage=$('stage'),layer=$('layer'),mlayer=$('mlayer'),win=$('win'),q=$('q'),count=$('count'),pano=$('pano'),ptrack=$('ptrack'),cols=$('cols'),progb=$('progb'),ficha=$('ficha'),fx=$('fx');
 const serb=$('serb'),sbar=$('sbar'),smenu=$('smenu'),sdlg=$('sdlg'),smin=$('smin'),sdin=$('sdin');
